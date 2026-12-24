@@ -53,7 +53,7 @@
       "bullets": [
         "Cặn: hình thành khi giọt tạo màng trên thành; có thể tới nhiệt độ Leidenfrost [S12]",
         "Trên 400°C cặn giảm mạnh nhưng còn phần dư chịu nhiệt tới 700°C [S4]",
-        "DNOx: ngưỡng cắt phun 200–250°C, hệ tốt từ ~180°C; giọt nhỏ, mixer, sưởi, xả [S13]",
+        "DNOx (xử lý NOx của diesel): ngừng phun dưới ~200–250°C, hệ tốt từ ~180°C; giọt nhỏ, mixer, sưởi, xả [S13]",
         "Hạn chế: một số mốc chưa có nguồn đọc được (Leidenfrost, NH3 trên 450°C, rã đông)"
       ],
       "notes": "Ba ý còn lại nối hóa học với việc thiết kế hệ thống. Cặn không hình thành trong dòng khí mà trên thành, khi giọt tạo thành màng lỏng. Nghiên cứu quang học cho thấy cặn có thể hình thành tới nhiệt độ Leidenfrost. Biểu đồ cho thấy trên bốn trăm độ gần như hết cặn, nhưng báo cáo FVV tìm thấy phần dư chịu nhiệt tới bảy trăm độ, nên đừng coi bốn trăm độ là xóa cặn. Với DNOx, ngưỡng cắt phun thường hai trăm đến hai trăm năm mươi độ, hệ thiết kế tốt có thể phun từ khoảng một trăm tám mươi độ. Cuối cùng là hạn chế: bài ghi rõ chỗ nào chưa xác nhận được.",
@@ -99,7 +99,7 @@
       "layout": "lookup-table",
       "tone": "dark",
       "bullets": [
-        "A (dưới -5°C): Lỏng lạnh, kết tinh từ -11,5°C; hại: đóng băng, giãn nở [S6]",
+        "A (dưới -5°C): Vẫn lỏng đến khoảng -11,5°C, lạnh hơn thì đóng băng và nở ra; hại [S6]",
         "B (-5 đến 30°C): Dung dịch ổn định; lợi: bảo quản [S6]",
         "C (30 đến 70°C): Thủy phân chậm sinh NH3; hại nhẹ [S6]",
         "D (70 đến 130°C): Nước bay hơi, urea kết tinh [S11]",
@@ -493,10 +493,10 @@
       "layout": "numbered-rows",
       "tone": "light",
       "bullets": [
-        "Nước bay hơi: TGA cho 20–100°C [S11]",
+        "Nước bay hơi: trong khoảng 20–100°C, đo bằng cách nung mẫu rồi cân (TGA) [S11]",
         "Urea kết tinh khi dung dịch quá bão hòa; dưới 400°C urea dồn vào lõi giọt [S11]",
-        "Urea nóng chảy: 132°C (Tischer) hoặc 133°C (DSC của Bernhard) [S3][S5]",
-        "Hơi urea: ~120°C đủ để thăng hoa lượng cần cho SCR, nhưng SCR 120°C không khả thi [S5]"
+        "Urea nóng chảy: 132°C (Tischer) hoặc 133°C (Bernhard, đo nhiệt DSC) [S3][S5]",
+        "Hơi urea: ~120°C đủ để thăng hoa lượng cần cho bộ khử NOx (SCR), nhưng SCR ở 120°C không khả thi [S5]"
       ],
       "notes": "Bốn việc này diễn ra gần như cùng lúc nhưng có thứ tự. Nước bay hơi trước, trong phân tích nhiệt khoảng hai mươi đến một trăm độ. Urea cô đặc lại và kết tinh, nhất là dưới bốn trăm độ khi nước bay nhanh làm urea dồn vào lõi giọt. Urea tinh thể nóng chảy ở một trăm ba mươi hai hoặc ba mươi ba độ, tùy phép đo. Bernhard còn tính rằng khoảng một trăm hai mươi độ đã đủ để lượng urea cần thiết thăng hoa nếu phân hủy và khử NOx hoàn toàn, nhưng động học không cho phép SCR chạy ở nhiệt độ đó, nên một phần urea có thể tới xúc tác dưới dạng hơi.",
       "chapter": "Vùng D đến F, 70°C đến 250°C"
@@ -532,7 +532,7 @@
         "Đừng hiểu nhầm: NH3 không phải tất cả; một phần thành chất rắn"
       ],
       "notes": "Vùng E là nơi urea bắt đầu biến đổi. Tischer ghi phân hủy bắt đầu cùng lúc với nóng chảy ở khoảng một trăm ba mươi hai độ, và trong khoảng một trăm bốn mươi đến một trăm tám mươi độ tốc độ tăng gần như tuyến tính. Urea tách thành NH3 và HNCO, đồng thời hai urea ghép thành biuret. Cefic đặt ngưỡng thủy phân trong ống xả quanh một trăm tám mươi độ. Chỗ dễ nhầm: NH3 không phải là tất cả, phần HNCO không kịp gặp nước sẽ ghép thành biuret. Và phân hủy xảy ra ở mặt phân cách khí lỏng nên điều kiện thí nghiệm ảnh hưởng đến mốc. Chi tiết từng điểm đo của biểu đồ xem L17.",
-      "body": "Tischer ghi sự khởi đầu phân hủy **urea** cùng với nóng chảy ở 132°C; trong khoảng 140–180°C tốc độ biểu kiến tăng gần tuyến tính [S3]. Urea tách thành **NH3** và HNCO, và hai urea ghép thành **biuret** cộng NH3 [S3]. Cefic đặt ngưỡng thủy phân trong ống xả quanh 180°C [S6]. Biểu đồ S1 ở 190°C cho urea ~46%, biuret ~28% và tổng ~77% [S1].",
+      "body": "Tischer ghi sự khởi đầu phân hủy **urea** cùng với nóng chảy ở 132°C; trong khoảng 140–180°C tốc độ biểu kiến tăng gần tuyến tính [S3]. Urea tách thành **NH3** và HNCO, và hai urea ghép thành **biuret** cộng NH3 [S3]. Cefic đặt ngưỡng thủy phân trong ống xả quanh 180°C [S6]. Biểu đồ gia nhiệt urea ở 190°C cho urea ~46%, biuret ~28% và tổng ~77% [S1].",
       "chapter": "Vùng D đến F, 70°C đến 250°C"
     },
     {
@@ -550,7 +550,7 @@
         "Tổng thu hồi tụt vì khí"
       ],
       "notes": "Đây là biểu đồ của chủ repo vẽ lại từ số đọc bằng mắt, sai số khoảng hai phần trăm khối lượng. Ở một trăm chín mươi độ urea còn khoảng bốn mươi sáu phần trăm, biuret lên đỉnh khoảng hai mươi tám phần trăm, tổng thu hồi khoảng bảy mươi bảy phần trăm. Phần thiếu là khí NH3 và HNCO đã thoát ra. Đối chiếu: báo cáo FVV ghi cặn tạo dưới hai trăm độ chủ yếu là urea, và một mô phỏng ở một trăm tám mươi lăm độ thấy urea thành biuret rồi thành cyanuric acid. Hai kết quả cùng chiều với biểu đồ. Chi tiết từng điểm đo xem L17.",
-      "body": "Biểu đồ **gia nhiệt urea** vẽ lại từ S1 (đọc bằng mắt, sai số ±2%): ở 190°C urea còn ~46%, **biuret** đỉnh ~28%, tổng ~77% [S1]. Đối chiếu FVV: cặn tạo dưới 200°C chủ yếu là urea, và mô phỏng ở 185°C cho urea thành biuret rồi cyanuric acid [S4].",
+      "body": "Biểu đồ **gia nhiệt urea** vẽ lại (đọc bằng mắt, sai số ±2%): ở 190°C urea còn ~46%, **biuret** đỉnh ~28%, tổng ~77% [S1]. Đối chiếu FVV: cặn tạo dưới 200°C chủ yếu là urea, và mô phỏng ở 185°C cho urea thành biuret rồi cyanuric acid [S4].",
       "images": [
         {
           "file": "images/bieu-do-ve-lai.png",
@@ -671,11 +671,11 @@
         },
         {
           "label": "Số liệu",
-          "text": "Phân hủy từ ~250–260°C [S4]; thăng hoa trên 300°C [S3]; S1: ~24% ở 275°C"
+          "text": "Phân hủy từ ~250–260°C [S4]; thăng hoa trên 300°C [S3]; biểu đồ gia nhiệt: ~24% ở 275°C [S1]"
         },
         {
           "label": "Ý nghĩa với DNOx",
-          "text": "Hại vì độ bền của cặn, không vì khối lượng lớn nhất (tổng ~30% rồi ~8% trong S1); cần màng lỏng mới thành cặn"
+          "text": "Cặn rất khó mất dù không nhiều (~30% rồi ~8% [S1]); chỉ thành cặn khi giọt tạo lớp nước mỏng trên thành ống"
         }
       ],
       "chapter": "Vùng G đến I, trên 250°C"
@@ -747,7 +747,7 @@
       "layout": "lookup-table",
       "tone": "light",
       "bullets": [
-        "Biểu đồ S1: Tổng ~2,5% (gia nhiệt urea, đọc hình ±2%) [S1]",
+        "Biểu đồ gia nhiệt urea: tổng ~2,5% (đọc hình ±2%) [S1]",
         "Mazari 2025: 1,67% còn lại (TGA dung dịch, mất 98,33%) [S11]",
         "Dong (qua Zhu 2023): 9,2% (nhiệt phân urea) [S8]",
         "FVV 2019: tới 10% chịu nhiệt trong cặn lấy từ thử nghiệm [S4]"
@@ -787,7 +787,7 @@
         "Đừng hiểu nhầm: 'gần như hết cặn' không phải 'không còn gì'"
       ],
       "notes": "Trên bốn trăm năm mươi độ biểu đồ cho tổng thu hồi khoảng một phần trăm, nên người ta hay nói gần như không còn cặn urea. Câu này đúng cho khối lượng chính. Nhưng Schaber ghi ammelide hết ở sáu trăm độ và ammeline ở bảy trăm độ, Eichelbaum ghi phân hủy hoàn toàn trên sáu trăm hai mươi lăm độ, và FVV ghi phần dư chịu nhiệt tới bảy trăm độ. Ngoài cặn, ở nhiệt độ cao còn chuyện NH3 có thể bị oxy hóa thành NO thay vì khử NOx; DieselNet nêu phản ứng nhưng không cho nhiệt độ, và bài ghi chưa xác nhận thay vì điền số. Vùng làm việc của từng xúc tác cũng chưa có số.",
-      "body": "Biểu đồ S1 cho tổng thu hồi ~1% ở 450°C [S1], nhưng Schaber ghi **ammelide** hết ở 600°C, ammeline ở 700°C [S3] và FVV ghi phần dư chịu nhiệt tới 700°C [S4]. Phản ứng phụ 4 NH3 + 5 O2 → 4 NO + 6 H2O biến chất khử thành NO [S14]. Nhiệt độ bắt đầu oxy hóa mạnh trên 450°C: **CHƯA XÁC NHẬN**.",
+      "body": "Biểu đồ gia nhiệt urea cho tổng thu hồi ~1% ở 450°C [S1], nhưng Schaber ghi **ammelide** hết ở 600°C, ammeline ở 700°C [S3] và FVV ghi phần dư chịu nhiệt tới 700°C [S4]. Phản ứng phụ 4 NH3 + 5 O2 → 4 NO + 6 H2O biến chất khử thành NO [S14]. Nhiệt độ bắt đầu oxy hóa mạnh trên 450°C: **CHƯA XÁC NHẬN**.",
       "chapter": "Vùng G đến I, trên 250°C"
     },
     {
@@ -800,7 +800,7 @@
       "tone": "dark",
       "bullets": [
         "NH3 bị oxy hóa: 4 NH3 + 5 O2 → 4 NO + 6 H2O; nhiệt độ: CHƯA XÁC NHẬN [S14]",
-        "Đầu lạnh: amoni nitrat dưới ~100–200°C; amoni sunfat dưới ~250°C [S14]",
+        "Đầu lạnh, khi nguội: amoni nitrat hình thành dưới ~100–200°C; amoni sunfat có thể làm xúc tác mất hoạt tính khi khí xả dưới ~250°C [S14]",
         "ASC: oxy hóa NH3 dư sau SCR; NH3 thoát 10 ppm cho một số ứng dụng [S14]"
       ],
       "notes": "Ba thẻ này nhắc rằng ngoài cặn urea còn có chuyện khác ở hai đầu nhiệt độ. Ở đầu nóng, NH3 có thể bị oxy hóa thành NO thay vì khử NOx; DieselNet nêu phản ứng nhưng không cho nhiệt độ, và bài không điền số. Ở đầu lạnh, amoni nitrat hình thành dưới khoảng một trăm đến hai trăm độ và amoni sunfat có thể làm xúc tác mất hoạt tính dưới khoảng hai trăm năm mươi độ. ASC là bộ xúc tác chặn NH3 dư đặt sau SCR; DieselNet nêu giới hạn mười ppm NH3 thoát cho một số ứng dụng di động. Vùng làm việc của từng loại xúc tác chưa có số trong nguồn tôi đọc.",
@@ -905,7 +905,7 @@
       "bullets": [
         "Thanh: khoảng nhiệt độ",
         "Kim cương: mốc đơn",
-        "Nguồn từng thanh ở bảng của bài"
+        "Nguồn từng mốc xem ở slide kế tiếp"
       ],
       "notes": "Hình này đặt các mốc của nhiều nguồn trên cùng một trục. Cột đóng băng có thanh từ âm mười lăm đến âm mười một độ của OCI và mốc âm mười một độ rưỡi của Cefic. Cột nước bay hơi lấy từ phân tích nhiệt của Mazari. Các mốc urea nóng chảy, phân hủy, biuret chảy và đông, cyanuric acid phân hủy và thăng hoa, melamine, ammelide và ammeline xếp thành một bậc thang nhiệt độ. Ngưỡng cắt phun của DieselNet nằm giữa một trăm tám mươi và hai trăm năm mươi độ. Đọc hình để thấy các mốc chồng nhau nhiều: đó là lý do ranh giới vùng là quy ước.",
       "images": [
@@ -932,7 +932,7 @@
       "tone": "dark",
       "bullets": [
         "Đóng băng: -11,5°C (Cefic) / -11 đến -15°C (OCI) [S6]",
-        "Nóng chảy urea: 132°C (TG) / 133°C (DSC) [S3][S5]",
+        "Nóng chảy urea: 132°C (đo khối lượng khi nung, TG) / 133°C (đo nhiệt, DSC) [S3][S5]",
         "Biuret chảy/đông: 192,5°C; 193–230°C (eutectic) [S3]",
         "Cyanuric acid: phân hủy ~250–260°C [S4]; thăng hoa trên 300°C [S3]",
         "Ammelide: bắt đầu ~360°C [S4]; hết 600°C (Schaber) [S3]",

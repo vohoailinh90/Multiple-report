@@ -1,6 +1,6 @@
 {
-  "slides_sha256": "cd437819287e0bdf31686d1bdd7adc648d4bdd2b1e6f721a37d223bb80809ac9",
-  "pptx_sha256": "c007762cb2be3cd6ade1bd5f85e6c9836bc07b833adac6ca8dd54b480a3988fe",
+  "slides_sha256": "9018642378d70854f4d2ae2d6ffbeaa61832761e06d3f3d5b8f5afdbf4361feb",
+  "pptx_sha256": "913c83b2f2c7b89ab3bf3933d1606e2341b1f35eab8e75e1080e6cbd7738e7ab",
   "canvas": "https://moda.app/canvas/48453c09-f850-4e14-9363-fa5a436da431",
   "built": "2026-10-21",
   "slide_count": 40,
@@ -46,5 +46,6 @@
     "one-highlighted-sentence",
     "lookup-table"
   ],
-  "toc_added_by": "scripts/deckgen/add_toc.py (canvas Moda chưa có trang mục lục)"
+  "toc_added_by": "scripts/deckgen/add_toc.py (canvas Moda chưa có trang mục lục)",
+  "text_edited": "chữ sửa thẳng trong PPTX cho dễ hiểu; canvas Moda giữ chữ cũ"
 }

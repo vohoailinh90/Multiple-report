@@ -1,6 +1,6 @@
 {
-  "slides_sha256": "75d56584b1b22cc1cc3f22f3788e73be3939c44c742e9a86464a2a613c29b742",
-  "pptx_sha256": "7783b0c61256ef8f81bc1e8dbc4e9abfc80e97c934d879317539da1b949fab41",
+  "slides_sha256": "3bd151fe69918e6c1d2f2d413e630e0f611e45e90acab45361f6acdef9b7ff9b",
+  "pptx_sha256": "81bd21ea63b9f84e8eca4a186299dad20d015f2fb842d142b9e523b26e07c877",
   "canvas": "cvs_4ZJ7EKCG0H911TNV22Q6DDR0NC",
   "built": "2026-10-27",
   "slide_count": 59,
@@ -65,5 +65,6 @@
     "lookup-table",
     "references"
   ],
-  "toc_added_by": "scripts/deckgen/add_toc.py (canvas Moda chưa có trang mục lục)"
+  "toc_added_by": "scripts/deckgen/add_toc.py (canvas Moda chưa có trang mục lục)",
+  "text_edited": "chữ sửa thẳng trong PPTX cho dễ hiểu; canvas Moda giữ chữ cũ"
 }

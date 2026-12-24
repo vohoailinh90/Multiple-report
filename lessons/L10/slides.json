@@ -28,7 +28,7 @@
       "layout": "one-highlighted-sentence",
       "tone": "light",
       "bullets": [
-        "Mỗi cảm xúc dùng nhiều chất, mỗi chất tham gia nhiều cảm xúc: câu hỏi đúng là bằng chứng mạnh đến đâu."
+        "Trả lời ngắn: không. Mỗi cảm xúc dùng nhiều chất, mỗi chất tham gia nhiều cảm xúc: câu hỏi đúng là bằng chứng mạnh đến đâu."
       ],
       "notes": "Mở bài bằng câu hỏi ai cũng từng nghe: có thật có hormone hạnh phúc, hormone tình yêu, hormone căng thẳng không. Bài không trả lời bằng một chữ có hay không mà bằng một bảng: mỗi cảm xúc của L09 đặt cạnh mạch, chất dẫn truyền, hormone và mức bằng chứng, kèm năm thẻ hồ sơ. Điểm cần mang theo ngay từ đầu: chất nào cũng liên quan đến nhiều hành vi, cảm xúc nào cũng dùng nhiều chất, và vài kết luận nổi tiếng yếu hơn tiếng tăm của chúng. Mục cuối giải thích vì sao nhãn hormone hạnh phúc sai ở cả tên gọi lẫn nội dung. Chỗ dễ nhầm: bài không phủ nhận các chất này liên quan đến cảm xúc, chỉ đòi hỏi nói rõ bằng chứng mạnh đến đâu.",
       "chapter": "Hai hệ truyền tin và bảng ghép"
@@ -109,7 +109,7 @@
       "chapter": "Hai hệ truyền tin và bảng ghép"
     },
     {
-      "title": "Hai loại nhãn: mức bằng chứng và người nói",
+      "title": "Bốn mức độ chắc chắn",
       "section": "Bảng ghép cảm xúc, mạch, chất và hormone",
       "sources": [
         "S3"
@@ -135,9 +135,9 @@
       "layout": "lookup-table",
       "tone": "light",
       "bullets": [
-        "Muốn: accumbens, vỏ trán · dopamine · hormone chưa rõ · chủ yếu động vật [S3] [S13]",
-        "Thích: điểm nhỏ trong accumbens, pallidum bụng · opioid, endocannabinoid · chưa rõ · chủ yếu động vật [S3] [S13]",
-        "Sợ: hạnh nhân trung tâm, chất xám quanh cống não · glutamate · CRF, ACTH · hạnh nhân giáo khoa [S3]"
+        "Muốn: Nơi xử lý: accumbens, vỏ trán. Chất: dopamine. Hormone: chưa rõ. Bằng chứng: chủ yếu động vật [S3] [S13]",
+        "Thích: Nơi xử lý: điểm nhỏ trong accumbens, pallidum bụng. Chất: opioid, endocannabinoid. Hormone: chưa rõ. Bằng chứng: chủ yếu động vật [S3] [S13]",
+        "Sợ: Nơi xử lý: hạnh nhân trung tâm, chất xám quanh cống não. Chất: glutamate. Hormone: CRF, ACTH. Bằng chứng: hạnh nhân giáo khoa [S3]"
       ],
       "notes": "Ba hàng đầu của bảng, mỗi hàng viết theo thứ tự mạch, chất dẫn truyền, hormone, mức bằng chứng. Ham muốn dùng dopamine của mạch trung não–viền và trung não–vỏ, hormone chưa rõ, bằng chứng chủ yếu từ kích thích điện ở động vật. Thích dùng các vùng nhỏ trong nhân accumbens và nửa sau pallidum bụng, với opioid nội sinh và endocannabinoid; hormone chưa rõ. Sợ dùng mạch từ hạnh nhân trung tâm tới chất xám quanh cống não, với glutamate và neuropeptide, cùng CRF và ACTH, hai mắt xích đầu của trục căng thẳng, trục đầy đủ ở L05. Chỗ dễ nhầm: vai trò hạnh nhân là giáo khoa, nhưng mạch tới chất xám quanh cống não chủ yếu dựa trên kích thích ở động vật.",
       "chapter": "Hai hệ truyền tin và bảng ghép"
@@ -154,7 +154,7 @@
       "bullets": [
         "Muốn: sẵn sàng làm việc vất vả",
         "Thích: nét mặt vui, liếm nhanh",
-        "Đừng hiểu nhầm: muốn và thích là một"
+        "Lưu ý: muốn và thích là hai việc khác nhau"
       ],
       "body": "Mức **ham muốn** với một phần thưởng không nhất thiết khớp với mức **thích** nó, và hai việc dùng cấu trúc khác nhau [S3]. Kích thích các vùng khác của hệ thưởng làm tăng \"muốn\" mà không tăng \"thích\", có khi còn giảm \"thích\" [S3]. Người nghiện thường vẫn thèm chất ngay cả khi biết nó không còn đem lại khoái cảm [S3]. Theo Berridge và Kringelbach, \"thích\" do một tập nhỏ các điểm nóng trong hệ viền tạo ra [S13].",
       "notes": "Slide dạy cách đọc hai hàng đầu cùng nhau. Giáo trình nói lượng ham muốn với một phần thưởng không nhất thiết khớp với mức thích nó, và hai việc dùng cấu trúc khác nhau. Kích thích các vùng khác của hệ thưởng làm tăng muốn mà không tăng thích, có khi còn giảm thích. Berridge và Kringelbach nói muốn do một hệ lớn và phân tán tạo ra, còn thích do một tập nhỏ các điểm nóng trong hệ viền; chi tiết các điểm nóng ở L09. Chỗ dễ nhầm: người nghiện thường vẫn thèm chất ngay cả khi biết nó không còn đem lại khoái cảm; đó là muốn tách khỏi thích. Mục 8 xem bằng chứng cho phần dopamine.",
@@ -171,10 +171,10 @@
       "layout": "lookup-table",
       "tone": "light",
       "bullets": [
-        "Giận: hạnh nhân giữa · chưa rõ, chất P có thể · testosterone, vasopressin có thể · chưa rõ [S3]",
-        "Chăm con: vùng trước thị · opioid · oxytocin, prolactin, estradiol · động vật; người tương quan [S2] [S3]",
-        "Gắn đôi: hệ viền, hệ thưởng · dopamine · oxytocin, vasopressin · động vật; người tương quan [S2] [S11]",
-        "Đau buồn: chất xám quanh cống não · opioid · oxytocin, prolactin · chủ yếu động vật [S3]"
+        "Giận: Nơi xử lý: hạnh nhân giữa. Chất: chưa rõ, chất P có thể. Hormone: testosterone, vasopressin có thể. Bằng chứng: chưa rõ [S3]",
+        "Chăm con: Nơi xử lý: vùng trước thị. Chất: opioid. Hormone: oxytocin, prolactin, estradiol. Bằng chứng: động vật; người tương quan [S2] [S3]",
+        "Gắn đôi: Nơi xử lý: hệ viền, hệ thưởng. Chất: dopamine. Hormone: oxytocin, vasopressin. Bằng chứng: động vật; người tương quan [S2] [S11]",
+        "Đau buồn: Nơi xử lý: chất xám quanh cống não. Chất: opioid. Hormone: oxytocin, prolactin. Bằng chứng: chủ yếu động vật [S3]"
       ],
       "notes": "Bốn hàng còn lại, cùng thứ tự cột. Giận: hạnh nhân giữa, vùng dưới đồi, chất xám quanh cống não; chất dẫn truyền chưa rõ, chất P có thể quan trọng; testosterone và vasopressin có thể tham gia; mức bằng chứng chưa rõ. Chăm con: vùng trước thị và nhân giường vân tận, opioid nội sinh, oxytocin, prolactin, estradiol; chủ yếu từ động vật, ở người chủ yếu tương quan. Gắn đôi: hệ viền và hệ thưởng, dopamine, oxytocin và vasopressin, chủ yếu từ chuột đồng. Đau buồn: chất xám quanh cống não, đồi thị, vách bụng, opioid nội sinh, oxytocin, prolactin. Chỗ dễ nhầm: giận ở đây là cảm xúc, còn gây hấn ở người là hành vi, xem mục 7.",
       "chapter": "Hai hệ truyền tin và bảng ghép"
@@ -322,7 +322,7 @@
       "bullets": [
         "Ở đâu: tác động lên quá trình nhớ",
         "Làm gì: tăng củng cố, giảm nhớ lại",
-        "Đừng hiểu nhầm: cortisol chỉ làm hại trí nhớ"
+        "Lưu ý: cortisol không chỉ làm hại trí nhớ"
       ],
       "body": "**Cortisol** thuộc nhóm **glucocorticoid** [S1]. Hormone căng thẳng nhóm này tham gia then chốt vào việc điều biến trí nhớ về các trải nghiệm gây xúc động mạnh [S15]. Chúng tăng củng cố ký ức mới nhưng làm giảm khả năng nhớ lại thông tin đã lưu lâu [S15]. Vì ký ức sợ hãi mạnh nằm ở lõi của một số rối loạn liên quan đến sợ, tác động này được nghiên cứu nhiều [S15].",
       "notes": "De Quervain, Schwabe và Roozendaal năm 2017 tổng quan vai trò của glucocorticoid, nhóm hormone mà cortisol thuộc về. Tóm tắt của tổng quan nói glucocorticoid tham gia then chốt vào việc điều biến trí nhớ về các trải nghiệm gây xúc động mạnh: chúng tăng củng cố ký ức mới nhưng làm giảm khả năng nhớ lại thông tin đã lưu lâu. Vì ký ức sợ hãi mạnh nằm ở lõi của một số rối loạn liên quan đến sợ, tác động này được nghiên cứu nhiều. Ví dụ của người viết: bạn có thể quên bữa trưa thứ Ba tuần trước nhưng nhớ rõ lần suýt bị xe đâm. Chỗ dễ nhầm: tóm tắt không tách người và động vật, nên đừng nói đây là bằng chứng ở người. Trí nhớ cảm xúc chi tiết thuộc một bài sau.",
@@ -378,8 +378,8 @@
           "text": "Gắn bó: động vật, có can thiệp; người: tương quan [S2]; lòng tin: tranh luận [S8]"
         },
         {
-          "label": "Phần thuộc L03, L09",
-          "text": "Hồ sơ như một chất (L03); mạch của gắn bó (L09)"
+          "label": "Đọc thêm",
+          "text": "Bài L03 (hồ sơ như một chất) và L09 (mạch của gắn bó)"
         },
         {
           "label": "Đừng hiểu nhầm",
@@ -552,7 +552,7 @@
       "layout": "one-big-number",
       "tone": "dark",
       "bullets": [
-        "Testosterone lúc nghỉ và gây hấn ở người: liên hệ yếu [S12]",
+        "Testosterone lúc nghỉ và gây hấn ở người: liên hệ yếu (r ≈ 0,05; 0 là không liên hệ) [S12]",
         "Khi chủ động cho testosterone: không có ý nghĩa thống kê [S12]"
       ],
       "notes": "Con số lớn là hệ số tương quan giữa testosterone lúc nghỉ và gây hấn ở người trong phân tích gộp của Geniole và cộng sự năm 2020. Hệ số tương quan chạy từ trừ một đến một, và không là không liên hệ; để hình dung, 0,05 rất gần không. Đây là giải thích của người viết. Liên hệ rõ hơn ở nam, không thấy ở nữ. Thay đổi testosterone liên hệ mạnh hơn một chút, khoảng 0,11, chủ yếu ở nam. Khi chủ động cho người tham gia dùng testosterone để kiểm tra nhân quả, tác động khoảng 0,05 và không có ý nghĩa thống kê. Các tác giả lưu ý testosterone dao động theo tín hiệu thách thức. Chỗ dễ nhầm: yếu không có nghĩa là không có.",
@@ -653,7 +653,7 @@
       "chapter": "Dopamine, opioid, serotonin, noradrenaline"
     },
     {
-      "title": "Opioid \"ức chế cái ức chế\"",
+      "title": "Opioid nhả phanh cho dopamine",
       "section": "Dopamine và opioid: muốn và thích",
       "sources": [
         "S6"

@@ -173,7 +173,7 @@
       "bullets": [
         "Phòng vệ: nén, chối bỏ, phóng chiếu, dời đích, thăng hoa",
         "Giấc mơ: nội dung bề mặt che nội dung ẩn",
-        "Trị liệu: liên tưởng tự do, chuyển di, làm cho thấu"
+        "Trị liệu: liên tưởng tự do, chuyển di, làm cho thấu (quay lại nhiều lần đến khi hiểu thật)"
       ],
       "notes": "Chuyển di vừa là sức cản vừa là công cụ chính. Khuôn khổ nhiều buổi mỗi tuần là khuôn khổ cổ điển về sau.",
       "layout": "card-grid",
@@ -320,10 +320,10 @@
         "S34"
       ],
       "bullets": [
-        "Giấc mơ: ham muốn cải trang | thông điệp bù trừ",
-        "Tôn giáo: ảo tưởng | biểu hiện tự nhiên",
-        "Biểu tượng: ngụy trang | ngôn ngữ của tâm hồn",
-        "Cách đọc: giải mã | liên tưởng và khuếch đại"
+        "Freud: giấc mơ là ham muốn cải trang; tôn giáo là ảo tưởng",
+        "Jung: giấc mơ là thông điệp bù trừ; tôn giáo là biểu hiện tự nhiên",
+        "Biểu tượng: Freud coi là ngụy trang, Jung coi là ngôn ngữ của tâm hồn",
+        "Cách đọc: Freud giải mã; Jung liên tưởng và khuếch đại"
       ],
       "notes": "Jung không tuyên bố Thượng đế có thật hay không; ông nói hình ảnh Thượng đế là thực tại tâm lý.",
       "layout": "two-column-comparison",
@@ -402,7 +402,7 @@
         "S29"
       ],
       "bullets": [
-        "Mục tiêu hư cấu: \"đứng nhất mới an toàn\"",
+        "Mục tiêu hư cấu: hình dung ngầm, chưa chắc đúng: \"đứng nhất mới an toàn\"",
         "Lối sống hình thành sớm",
         "Logic riêng: \"không thử thì không thua\"",
         "Lẽ thường chung: người khác hiểu được"
@@ -443,7 +443,7 @@
         "Nuông chiều: học rằng người khác phải phục vụ mình",
         "Bỏ mặc: học rằng thế giới lạnh lẽo",
         "Thứ tự sinh: gợi ý, không phải quy luật (Rohrer 2015)",
-        "Khích lệ, ký ức sớm, \"như thể\""
+        "Khích lệ, ký ức sớm, \"như thể\" (thử làm như đã có điều mình sợ không có)"
       ],
       "notes": "Dreikurs phổ biến ý: đứa trẻ hư là đứa trẻ nản lòng, và bốn mục tiêu sai.",
       "layout": "lookup-table",
@@ -478,11 +478,11 @@
         "S18"
       ],
       "bullets": [
-        "Con người: bản năng | hành trình trọn vẹn | hướng mục tiêu",
-        "Tự do: hiểu nguyên nhân | giới hạn bởi vô thức | ý nghĩa ta gán",
-        "Đau khổ: xung đột nén | lệch lạc | nản lòng",
-        "Sống tốt: sự thật | trọn vẹn | can đảm, hợp tác",
-        "Người chữa: nhà khảo cổ | người dẫn đường | huấn luyện viên"
+        "Con người: Freud: bản năng · Jung: hành trình trọn vẹn · Adler: hướng mục tiêu",
+        "Tự do: Freud: hiểu nguyên nhân · Jung: giới hạn bởi vô thức · Adler: ý nghĩa ta gán",
+        "Đau khổ: Freud: xung đột nén · Jung: lệch lạc · Adler: nản lòng",
+        "Sống tốt: Freud: sự thật · Jung: trọn vẹn · Adler: can đảm, hợp tác",
+        "Người chữa: Freud: nhà khảo cổ · Jung: người dẫn đường · Adler: huấn luyện viên"
       ],
       "notes": "Bốn câu hỏi triết học và một câu hỏi về nghề chữa bệnh. Đây là tổng hợp của bài.",
       "layout": "lookup-table",
@@ -540,10 +540,10 @@
         "S18"
       ],
       "bullets": [
-        "Động lực: bản năng | trọn vẹn | vươn lên",
-        "Vô thức: ham muốn bị nén | cá nhân + tập thể | mục tiêu chưa hiểu",
-        "Hướng nhìn: quá khứ | cả hai | mục đích",
-        "Tính dục: trung tâm | một dạng năng lượng | một lĩnh vực"
+        "Động lực: Freud: bản năng · Jung: trọn vẹn · Adler: vươn lên",
+        "Vô thức: Freud: ham muốn bị nén · Jung: cá nhân + tập thể · Adler: mục tiêu chưa hiểu",
+        "Hướng nhìn: Freud: quá khứ · Jung: cả hai · Adler: mục đích",
+        "Tính dục: Freud: trung tâm · Jung: một dạng năng lượng · Adler: một lĩnh vực"
       ],
       "notes": "Cột: Freud, Jung, Adler.",
       "layout": "lookup-table",
@@ -561,10 +561,10 @@
         "S38"
       ],
       "bullets": [
-        "Xã hội: kiềm chế và gắn kết | persona | cộng đồng",
-        "Giấc mơ, tôn giáo: cải trang | thông điệp | diễn tập",
-        "Trị liệu: liên tưởng | biểu tượng | khích lệ",
-        "Gốc rối loạn: xung đột nén | mất cân bằng | nản lòng"
+        "Xã hội: Freud: kiềm chế và gắn kết · Jung: persona · Adler: cộng đồng",
+        "Giấc mơ, tôn giáo: Freud: cải trang · Jung: thông điệp · Adler: diễn tập cảm xúc cho mục tiêu",
+        "Trị liệu: Freud: liên tưởng · Jung: biểu tượng · Adler: khích lệ",
+        "Gốc rối loạn: Freud: xung đột nén · Jung: mất cân bằng · Adler: nản lòng"
       ],
       "notes": "Mỗi thẻ gồm ba dòng: Freud, Jung, Adler.",
       "layout": "card-grid",
@@ -578,12 +578,12 @@
         "S4"
       ],
       "bullets": [
-        "Xuất phát: sinh lý học | triết học Đức | y học xã hội",
-        "Hình ảnh con người: bản năng | trọn vẹn | hướng mục tiêu",
-        "Vô thức: nén | tập thể | mục tiêu chưa hiểu",
-        "Trị liệu: liên tưởng | biểu tượng | khích lệ",
-        "Lý tưởng: sự thật | trọn vẹn | can đảm, hợp tác",
-        "Người trị liệu: nhà khảo cổ | người dẫn đường | huấn luyện viên"
+        "Xuất phát: Freud: sinh lý học · Jung: triết học Đức · Adler: y học xã hội",
+        "Hình ảnh con người: Freud: bản năng · Jung: trọn vẹn · Adler: hướng mục tiêu",
+        "Vô thức: Freud: nén · Jung: tập thể · Adler: mục tiêu chưa hiểu",
+        "Trị liệu: Freud: liên tưởng · Jung: biểu tượng · Adler: khích lệ",
+        "Lý tưởng: Freud: sự thật · Jung: trọn vẹn · Adler: can đảm, hợp tác",
+        "Người trị liệu: Freud: nhà khảo cổ · Jung: người dẫn đường · Adler: huấn luyện viên"
       ],
       "notes": "Bản đầy đủ nhiều hàng hơn nằm trong lesson.md.",
       "layout": "lookup-table",
@@ -595,9 +595,9 @@
       "section": "Hai tình huống, ba cách giải thích",
       "sources": [],
       "bullets": [
-        "Freud: xung đột cũ, siêu ngã chấm điểm | sếp gợi hình ảnh người cha",
-        "Jung: mặt nạ phải giỏi, yếu đuối ở bóng tối | persona người tốt che cơn giận",
-        "Adler: né để khỏi bẽ mặt | để được yêu thì phải chiều"
+        "Freud: Sợ thất bại: xung đột cũ, siêu ngã chấm điểm. Không dám từ chối sếp: sếp gợi hình ảnh người cha",
+        "Jung: Sợ thất bại: mặt nạ phải giỏi, yếu đuối ở bóng tối. Với sếp: persona người tốt che cơn giận",
+        "Adler: Sợ thất bại: né để khỏi bẽ mặt. Với sếp: \"để được yêu thì phải chiều\""
       ],
       "notes": "Tình huống 1: sợ thất bại, né thử thách. Tình huống 2: nhường nhịn, không dám nói không với sếp. Ví dụ minh họa suy ra từ khái niệm, không phải ca bệnh; cả ba đọc từ bên trong người đó, không loại trừ sếp thật sự áp đặt.",
       "layout": "card-grid",

@@ -88,3 +88,9 @@ liền nhau (bài 15–20 mục `##` chỉ gom thành 5–8 chương), theo đú
 - Chỉ dùng hình mà mục *Media Attributions* của chương ghi giấy phép cho phép dùng lại (giáo trình là CC BY-NC-SA 4.0). Giấy phép riêng của từng hình ghi như sách nêu; hình đã đối chiếu trên Wikimedia Commons: Blausen (CC BY 3.0), Gage (CC BY 2.5).
 - Thêm một slide chen giữa làm dời chân trang (chấm tiến độ và NN/TT) của mọi slide sau, nên dựng lại cả deck trên canvas mới thay vì chèn.
 - Áp markup lên trang đã có nội dung sẽ **thêm chồng**, không thay thế; sửa trang thì xoá nút cũ bằng `canvas_delete` hoặc dùng `canvas_edit`.
+
+## Deck cũ thiếu mục lục
+
+Deck xuất trước 2026-11-08 mà `slides.json` đã có slide mục lục: `python3 scripts/deckgen/add_toc.py <id>` (cần `python-pptx`) chèn mục lục,
+nhãn chương, số trang mới, đổi Be Vietnam Pro sang Arial và gắn liên kết nguồn thẳng vào PPTX. Canvas Moda cũ không đổi theo, nên lần dựng lại sau
+vẫn đi theo quy trình ở trên. `tests/test_decks_toc.py` giữ trang mục lục, nhãn chương và số trang của các deck.

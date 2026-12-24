@@ -1,11 +1,12 @@
 {
-  "slides_sha256": "99f4ea47afd880c97a7f851c00c7221c093197d81deac33b79b33d3a0c0be639",
-  "pptx_sha256": "914f467907f509e58b2df1430bd2a1c93f718362381310dd9c956eee73539b46",
+  "slides_sha256": "75d56584b1b22cc1cc3f22f3788e73be3939c44c742e9a86464a2a613c29b742",
+  "pptx_sha256": "7783b0c61256ef8f81bc1e8dbc4e9abfc80e97c934d879317539da1b949fab41",
   "canvas": "cvs_4ZJ7EKCG0H911TNV22Q6DDR0NC",
   "built": "2026-10-27",
-  "slide_count": 58,
+  "slide_count": 59,
   "layouts": [
     "cover",
+    "contents",
     "numbered-rows",
     "card-grid",
     "figure",
@@ -63,5 +64,6 @@
     "card-grid",
     "lookup-table",
     "references"
-  ]
+  ],
+  "toc_added_by": "scripts/deckgen/add_toc.py (canvas Moda chưa có trang mục lục)"
 }

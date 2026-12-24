@@ -159,21 +159,21 @@ Giới hạn: đo ngay trên bo mạch cho kết quả sai vì các linh kiện 
 
 ## Nguồn tham khảo
 
-- [S1] Wikipedia, Transistor, https://en.wikipedia.org/wiki/Transistor
-- [S2] Wikipedia, Bipolar junction transistor, https://en.wikipedia.org/wiki/Bipolar_junction_transistor
-- [S3] Wikipedia, MOSFET, https://en.wikipedia.org/wiki/MOSFET
-- [S4] Wikipedia, JFET, https://en.wikipedia.org/wiki/JFET
-- [S5] SparkFun Electronics, Transistors (tutorial), https://learn.sparkfun.com/tutorials/transistors
-- [S6] Wikipedia, CMOS, https://en.wikipedia.org/wiki/CMOS
-- [S7] Wikipedia, Electronic control unit, https://en.wikipedia.org/wiki/Electronic_control_unit
-- [S8] Wikipedia, Small-outline transistor, https://en.wikipedia.org/wiki/Small-outline_transistor
-- [S9] Wikipedia, TO-220, https://en.wikipedia.org/wiki/TO-220
-- [S10] Wikipedia, Power MOSFET, https://en.wikipedia.org/wiki/Power_MOSFET
-- [S11] Suyash Dwivedi, BC547 Transistor - 01.jpg, 2025, CC BY-SA 4.0, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:BC547_Transistor_-_01.jpg
-- [S12] Mister rf, Transistorer (cropped).jpg, 2021, CC BY-SA 3.0, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Transistorer_(cropped).jpg
-- [S13] CyrilB, D2PAK.JPG, 2006, CC BY-SA 3.0 hoặc GFDL, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:D2PAK.JPG
-- [S14] Retired electrician, IRFI9540 MOS transistor 02.jpg, 2023, CC0, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:IRFI9540_MOS_transistor_02.jpg
-- [S15] Retired electrician, IRFIBC30 MOS transistor 01.jpg, 2023, CC0, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:IRFIBC30_MOS_transistor_01.jpg
-- [S16] Euler666, Encapsulado JFET.jpg, 2008, CC BY-SA 3.0, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Encapsulado_JFET.jpg
-- [S17] Raimond Spekking, Renault 8200607915 - main controller - On Semiconductor BH-16-7382.jpg, 2018, CC BY-SA 4.0, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Renault_8200607915_-_main_controller_-_On_Semiconductor_BH-16-7382.jpg
-- [S18] Axel Richter, Mosfet (ảnh MOSFET FQP30N06L vỏ TO-220), Unsplash License, https://unsplash.com/photos/w03bBxjXWvk
+- [S1] [Wikipedia, Transistor](https://en.wikipedia.org/wiki/Transistor)
+- [S2] [Wikipedia, Bipolar junction transistor](https://en.wikipedia.org/wiki/Bipolar_junction_transistor)
+- [S3] [Wikipedia, MOSFET](https://en.wikipedia.org/wiki/MOSFET)
+- [S4] [Wikipedia, JFET](https://en.wikipedia.org/wiki/JFET)
+- [S5] [SparkFun Electronics, Transistors (tutorial)](https://learn.sparkfun.com/tutorials/transistors)
+- [S6] [Wikipedia, CMOS](https://en.wikipedia.org/wiki/CMOS)
+- [S7] [Wikipedia, Electronic control unit](https://en.wikipedia.org/wiki/Electronic_control_unit)
+- [S8] [Wikipedia, Small-outline transistor](https://en.wikipedia.org/wiki/Small-outline_transistor)
+- [S9] [Wikipedia, TO-220](https://en.wikipedia.org/wiki/TO-220)
+- [S10] [Wikipedia, Power MOSFET](https://en.wikipedia.org/wiki/Power_MOSFET)
+- [S11] [Suyash Dwivedi, BC547 Transistor - 01.jpg, 2025, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BC547_Transistor_-_01.jpg)
+- [S12] [Mister rf, Transistorer (cropped).jpg, 2021, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Transistorer_%28cropped%29.jpg)
+- [S13] [CyrilB, D2PAK.JPG, 2006, CC BY-SA 3.0 hoặc GFDL, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:D2PAK.JPG)
+- [S14] [Retired electrician, IRFI9540 MOS transistor 02.jpg, 2023, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IRFI9540_MOS_transistor_02.jpg)
+- [S15] [Retired electrician, IRFIBC30 MOS transistor 01.jpg, 2023, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IRFIBC30_MOS_transistor_01.jpg)
+- [S16] [Euler666, Encapsulado JFET.jpg, 2008, CC BY-SA 3.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Encapsulado_JFET.jpg)
+- [S17] [Raimond Spekking, Renault 8200607915 - main controller - On Semiconductor BH-16-7382.jpg, 2018, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Renault_8200607915_-_main_controller_-_On_Semiconductor_BH-16-7382.jpg)
+- [S18] [Axel Richter, Mosfet (ảnh MOSFET FQP30N06L vỏ TO-220), Unsplash License](https://unsplash.com/photos/w03bBxjXWvk)

@@ -29,13 +29,15 @@ def pages(pptx):
 
 class DeckContents(unittest.TestCase):
     def test_contents_page_and_chapter_labels(self):
+        checked = 0
         for lesson in decks.lesson_ids(ROOT):
             folder = ROOT / "lessons" / lesson
             entries = json.loads((folder / "slides.json").read_text(encoding="utf-8"))["slides"]
-            if entries[0].get("layout") != "contents":
+            # A lesson merges before its deck is built: a missing or older deck is `decks.py todo`'s job, not a failure.
+            if entries[0].get("layout") != "contents" or decks.deck_problem(ROOT, lesson):
                 continue
+            checked += 1
             with self.subTest(lesson=lesson):
-                self.assertIsNone(decks.deck_problem(ROOT, lesson))
                 text = list(pages(folder / f"{lesson}.pptx"))
                 self.assertIn("Mục lục", text[1])
                 chapters = [b.split(": ", 1)[0] for b in entries[0]["bullets"]]
@@ -45,6 +47,7 @@ class DeckContents(unittest.TestCase):
                         self.assertIn(label, page, f"page {number}")
                     total = len(entries) + 1
                     self.assertTrue(re.search(rf"{lesson} · {number:02d}/{total:02d}", page), f"footer of page {number}")
+        self.assertGreater(checked, 0, "no current deck with a contents slide was checked")
 
 
 if __name__ == "__main__":

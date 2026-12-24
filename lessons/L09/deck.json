@@ -1,11 +1,12 @@
 {
-  "slides_sha256": "c425ff22f8e800fba95e5e1d1bd15881ca96a20fec8a3aa32a9f4bc1bd81d50a",
-  "pptx_sha256": "0bb883493a266401ae26f00c4abe39bac1ea1f31a290c731c963bf36fd318540",
+  "slides_sha256": "f45b5a3d914f11ae8796992f3b36535c092d71da7575f92e90718eae31c73266",
+  "pptx_sha256": "1bd0005a95f8e5c63e764cd574179492c97c875a5391984ae4396e12a3aadb01",
   "canvas": "https://moda.app/canvas/1756c1e5-b00f-465d-a381-dc4c8aa3ad97",
   "built": "2026-10-21",
-  "slide_count": 48,
+  "slide_count": 49,
   "layouts": [
     "cover",
+    "contents",
     "one-highlighted-sentence",
     "card-grid",
     "explainer",
@@ -53,5 +54,6 @@
     "numbered-rows",
     "one-highlighted-sentence",
     "references"
-  ]
+  ],
+  "toc_added_by": "scripts/deckgen/add_toc.py (canvas Moda chưa có trang mục lục)"
 }

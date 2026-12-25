@@ -1,0 +1,11 @@
+S('PAGE',7,BG[1],CH[1],CO[1],'Máy in mạch có trần: khoảng 858 mm²','Reticle limit (giới hạn khuôn): vùng lớn nhất máy chiếu sáng được trong một lần.','Nguồn: [S12][S8][S1]. Trần này tính cho một lần chiếu sáng');
+R(236,226,200,64,I,{r:12});T(236,226,200,64,'máy in',30,W,{b:1,c:1});
+[[286,292,130,372],[336,292,336,372],[386,292,542,372]].forEach(a=>L(...a,CO[1],12));
+R(116,380,440,440,'#9FC0F2',{sh:8,r:4});T(116,440,440,164,'858',130,I,{f:1,c:1});T(116,600,440,60,'mm² mỗi lần chiếu',36,I,{b:1,c:1});
+T(96,840,480,50,'Mỗi lần chiếu, tối đa ngần này',28,I,{b:1,c:1});
+L(600,600,740,600,I,14,{a:1,z:38});T(580,470,180,100,'Muốn\nlớn hơn?',32,I,{b:1,c:1});
+R(790,250,1034,600,W,{r:26,sh:8});T(790,262,1034,60,'Ghép hai die trong một gói',38,I,{b:1,c:1});
+R(1220,540,170,90,Y,{r:4});for(let i=0;i<4;i++)L(1226,556+i*20,1384,556+i*20,I,4);
+[830,1364].forEach((x,i)=>{R(x,360,420,420,F('g'),{r:4});T(x,470,420,170,'Die '+(i+1)+'\nsát trần',46,W,{b:1,c:1})});
+T(790,786,1034,60,'Ví dụ: GPU NVIDIA Blackwell',32,I,{b:1,c:1});
+T(790,872,1034,66,'Có cách ghép nhiều vùng chiếu để vượt trần, bài không đi sâu.',29);

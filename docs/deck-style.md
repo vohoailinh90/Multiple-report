@@ -5,6 +5,19 @@ Mọi deck của repo này dựng trên Moda theo một hệ thống chung, lấ
 là cùng một bộ, nhưng không deck nào giống deck nào. Phần cố định là thương hiệu (font, màu nền, footer, cỡ chữ tối thiểu);
 phần thay đổi là layout, nhịp sáng tối và ý tưởng hình ảnh của từng bài.
 
+## Phong cách sơ đồ khối (chủ repo duyệt mẫu, 2026-12-25)
+
+Chủ repo chê các deck gần đây đơn điệu, khó nhớ, và đã duyệt mẫu sơ đồ khối
+[Founder skill](https://moda.app/canvas/c3bc8d30-983f-4054-aace-dcc730195d1b). Phong cách này áp dụng khi dựng deck mới hoặc dựng lại deck cũ;
+chỗ nào khác với phần dưới của tài liệu (bảng màu, cách vẽ từng layout) thì theo mục này. Luật nội dung, mục lục, nhãn chương, nguồn bấm được và
+quy trình xuất PPTX giữ nguyên.
+
+- Quy tắc thiết kế và thông số nằm ở một chỗ: `.claude/agents/ppt-design.md` (hình ảnh xuyên suốt, 3-5 khối màu làm khung nhớ, mỗi slide một sơ đồ
+  đúng hình dạng của ý, ít chữ, slide tự kiểm tra). Mỗi deck có hình ảnh và bảng màu riêng.
+- Thứ tự làm: agent `ppt-design` viết bản thiết kế, phiên chính dựng trên Moda và xuất PPTX, `ppt-design` soi ảnh, `document-expert` chấm bản cuối
+  bằng ảnh từng slide, phiên chính sửa rồi mới giao. Hai agent không gọi Moda.
+- `scripts/deckgen/gen.py` chưa vẽ được phong cách này: markup từng trang viết riêng cho từng deck. Gate `check_lesson.py` vẫn kiểm `slides.json`.
+
 ## Cố định cho mọi deck
 
 - Canvas `1920x1080`, category `slides`, **không brand kit** (`skip_brand_kit=true`), không sinh ảnh bằng máy. Hình có giấy phép lấy từ giáo trình

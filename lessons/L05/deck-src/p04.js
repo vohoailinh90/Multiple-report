@@ -1,0 +1,4 @@
+Z(4,1,1,'Ba hệ, ba câu hỏi','Ba hệ không tách rời: chúng ảnh hưởng lẫn nhau suốt bài.','[S12] thưởng; [S13] chú ý; [S2][S16] căng thẳng. Buồm, đèn, chuông là so sánh');
+[[V,I,'HỆ THƯỞNG','Thứ gì đáng\ntheo đuổi?','Mạch nối vỏ não với hạch nền (cụm nhân nằm sâu), có dopamine từ não giữa'],[X,W,'CHÚ Ý','Nhìn vào đâu?','Một hệ theo mục tiêu; một hệ bị thứ nổi bật, bất ngờ kéo đi'],[D,W,'CĂNG THẲNG','Cơ thể nên\nchuẩn bị thế nào?','Đường thần kinh giao cảm; đường hormone qua trục HPA (dưới đồi – tuyến yên – thượng thận)']].forEach(([f,c,a,q,b],i)=>{const x=96+i*592;R(x,230,544,700,W);R(x,230,544,290,f,{r:20});T(x+24,244,300,50,a,32,c,{b:1});T(x+24,540,500,120,q,44,I,{f:1});T(x+24,684,500,236,b,37,I,{t:1})});
+buom(400,500,215);than(400,512,180,I);
+den(790,420,90,330,190);chu(1580,400,190,'#8E1F18');for(const s of [-1,1])AA(1580,390,140,s>0?-35:145,s>0?35:215,W,8);

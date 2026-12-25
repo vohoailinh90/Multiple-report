@@ -381,21 +381,21 @@ Bài này nhằm hiểu cơ chế, không phải lời khuyên y tế. Căng th�
 
 ## Nguồn tham khảo
 
-- [S1] Hove & Martinez, Biological Psychology (Revised Edition), Chương 10, mục 10.2 "Basic Emotions" (Desire, "Liking"), ROTEL Pressbooks https://rotel.pressbooks.pub/biologicalpsychology/chapter/basic-emotions/
-- [S2] Hove & Martinez, Biological Psychology (Revised Edition), Chương 2, mục 2.4 "The Peripheral Nervous System" (The Autonomic Nervous System), Hình 4 (hình minh họa), ROTEL Pressbooks https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-peripheral-nervous-system/
-- [S3] Hove & Martinez, Biological Psychology (Revised Edition), Chương 8, mục 8.3 "Brain Structures in Memory" (Striatum, Amygdala), Hình 8 (hình minh họa), ROTEL Pressbooks https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-3-brain-structures-in-memory/
-- [S4] Hove & Martinez, Biological Psychology (Revised Edition), Chương 12, mục 12.6 "Post-Traumatic Stress Disorder", Hình 9 (hình minh họa), ROTEL Pressbooks https://rotel.pressbooks.pub/biologicalpsychology/chapter/post-traumatic-stress-disorder/
-- [S5] Hove & Martinez, Biological Psychology (Revised Edition), Chương 10, mục 10.1 "Affective Neuroscience: What is it?", Hình 2 (hình minh họa), ROTEL Pressbooks https://rotel.pressbooks.pub/biologicalpsychology/chapter/affective-neuroscience-what-is-it/
-- [S6] Hove & Martinez, Biological Psychology (Revised Edition), Chương 6, mục 6.1 "Introduction" (hormone, cortisol, thang thời gian của tín hiệu), ROTEL Pressbooks https://rotel.pressbooks.pub/biologicalpsychology/chapter/introduction-5/
-- [S7] Schultz W., Dayan P., Montague P. R., A neural substrate of prediction and reward, Science, 1997 https://doi.org/10.1126/science.275.5306.1593
-- [S8] Schultz W., Multiple reward signals in the brain, Nature Reviews Neuroscience, 2000 https://doi.org/10.1038/35044563
-- [S9] Schultz W., Dopamine reward prediction error coding, Dialogues in Clinical Neuroscience, 2016 https://doi.org/10.31887/DCNS.2016.18.1/wschultz
-- [S10] Berridge K. C., Robinson T. E., What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?, Brain Research Reviews, 1998 https://doi.org/10.1016/S0165-0173(98)00019-8
-- [S11] Berridge K. C., Kringelbach M. L., Pleasure systems in the brain, Neuron, 2015 https://doi.org/10.1016/j.neuron.2015.02.018
-- [S12] Haber S. N., Knutson B., The reward circuit: linking primate anatomy and human imaging, Neuropsychopharmacology, 2010 https://doi.org/10.1038/npp.2009.129
-- [S13] Corbetta M., Shulman G. L., Control of goal-directed and stimulus-driven attention in the brain, Nature Reviews Neuroscience, 2002 https://doi.org/10.1038/nrn755
-- [S14] Anderson B. A., Laurent P. A., Yantis S., Value-driven attentional capture, Proceedings of the National Academy of Sciences, 2011 https://doi.org/10.1073/pnas.1104047108
-- [S15] McEwen B. S., Physiology and neurobiology of stress and adaptation: central role of the brain, Physiological Reviews, 2007 https://doi.org/10.1152/physrev.00041.2006
-- [S16] Smith S. M., Vale W. W., The role of the hypothalamic-pituitary-adrenal axis in neuroendocrine responses to stress, Dialogues in Clinical Neuroscience, 2006 https://doi.org/10.31887/DCNS.2006.8.4/ssmith
-- [S17] Arnsten A. F. T., Stress signalling pathways that impair prefrontal cortex structure and function, Nature Reviews Neuroscience, 2009 https://doi.org/10.1038/nrn2648
-- [S18] LeDoux J. E., Emotion circuits in the brain, Annual Review of Neuroscience, 2000 https://doi.org/10.1146/annurev.neuro.23.1.155
+- [S1] [Hove & Martinez, Biological Psychology (Revised Edition), Chương 10, mục 10.2 "Basic Emotions" (Desire, "Liking"), ROTEL Pressbooks](https://rotel.pressbooks.pub/biologicalpsychology/chapter/basic-emotions/)
+- [S2] [Hove & Martinez, Biological Psychology (Revised Edition), Chương 2, mục 2.4 "The Peripheral Nervous System" (The Autonomic Nervous System), Hình 4 (hình minh họa), ROTEL Pressbooks](https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-peripheral-nervous-system/)
+- [S3] [Hove & Martinez, Biological Psychology (Revised Edition), Chương 8, mục 8.3 "Brain Structures in Memory" (Striatum, Amygdala), Hình 8 (hình minh họa), ROTEL Pressbooks](https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-3-brain-structures-in-memory/)
+- [S4] [Hove & Martinez, Biological Psychology (Revised Edition), Chương 12, mục 12.6 "Post-Traumatic Stress Disorder", Hình 9 (hình minh họa), ROTEL Pressbooks](https://rotel.pressbooks.pub/biologicalpsychology/chapter/post-traumatic-stress-disorder/)
+- [S5] [Hove & Martinez, Biological Psychology (Revised Edition), Chương 10, mục 10.1 "Affective Neuroscience: What is it?", Hình 2 (hình minh họa), ROTEL Pressbooks](https://rotel.pressbooks.pub/biologicalpsychology/chapter/affective-neuroscience-what-is-it/)
+- [S6] [Hove & Martinez, Biological Psychology (Revised Edition), Chương 6, mục 6.1 "Introduction" (hormone, cortisol, thang thời gian của tín hiệu), ROTEL Pressbooks](https://rotel.pressbooks.pub/biologicalpsychology/chapter/introduction-5/)
+- [S7] [Schultz W., Dayan P., Montague P. R., A neural substrate of prediction and reward, Science, 1997](https://doi.org/10.1126/science.275.5306.1593)
+- [S8] [Schultz W., Multiple reward signals in the brain, Nature Reviews Neuroscience, 2000](https://doi.org/10.1038/35044563)
+- [S9] [Schultz W., Dopamine reward prediction error coding, Dialogues in Clinical Neuroscience, 2016](https://doi.org/10.31887/DCNS.2016.18.1/wschultz)
+- [S10] [Berridge K. C., Robinson T. E., What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?, Brain Research Reviews, 1998](https://doi.org/10.1016/S0165-0173%2898%2900019-8)
+- [S11] [Berridge K. C., Kringelbach M. L., Pleasure systems in the brain, Neuron, 2015](https://doi.org/10.1016/j.neuron.2015.02.018)
+- [S12] [Haber S. N., Knutson B., The reward circuit: linking primate anatomy and human imaging, Neuropsychopharmacology, 2010](https://doi.org/10.1038/npp.2009.129)
+- [S13] [Corbetta M., Shulman G. L., Control of goal-directed and stimulus-driven attention in the brain, Nature Reviews Neuroscience, 2002](https://doi.org/10.1038/nrn755)
+- [S14] [Anderson B. A., Laurent P. A., Yantis S., Value-driven attentional capture, Proceedings of the National Academy of Sciences, 2011](https://doi.org/10.1073/pnas.1104047108)
+- [S15] [McEwen B. S., Physiology and neurobiology of stress and adaptation: central role of the brain, Physiological Reviews, 2007](https://doi.org/10.1152/physrev.00041.2006)
+- [S16] [Smith S. M., Vale W. W., The role of the hypothalamic-pituitary-adrenal axis in neuroendocrine responses to stress, Dialogues in Clinical Neuroscience, 2006](https://doi.org/10.31887/DCNS.2006.8.4/ssmith)
+- [S17] [Arnsten A. F. T., Stress signalling pathways that impair prefrontal cortex structure and function, Nature Reviews Neuroscience, 2009](https://doi.org/10.1038/nrn2648)
+- [S18] [LeDoux J. E., Emotion circuits in the brain, Annual Review of Neuroscience, 2000](https://doi.org/10.1146/annurev.neuro.23.1.155)

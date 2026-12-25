@@ -1,0 +1,5 @@
+Z(32,2,1,'Căng thẳng cấp tính: có việc kém đi, có việc tốt lên','Theo tổng quan của Amy Arnsten (2009), dựa trên nghiên cứu ở người và động vật.','[S17]. Mức: giáo khoa. Bánh lái là so sánh');
+R(96,226,540,500,W);R(331,250,70,150,D,{s:0,r:0});GG(281,390,170,120,D,{s:0,a:180});T(116,520,500,60,'CÓ THỂ KÉM ĐI',40,D,{b:1,c:1});T(116,584,500,120,'việc cần suy nghĩ phức tạp,\nlinh hoạt',36,I,{b:1,c:1});
+R(676,226,540,500,W);R(911,360,70,150,TR,{s:0,r:0});GG(861,250,170,120,TR,{s:0});T(696,520,500,60,'CÓ THỂ TỐT HƠN',40,TR,{b:1,c:1});T(696,584,500,120,'việc đơn giản, hoặc\nđã luyện thuộc',36,I,{b:1,c:1});
+R(1256,226,568,500,BI,{s:W});E(1440,290,200,200,BI,{s:VL,w:24});for(let i=0;i<4;i++){const a=i*Math.PI/4,c=Math.cos(a)*145,s=Math.sin(a)*145;L(1540-c,390-s,1540+c,390+s,VL,16)}E(1506,356,68,68,V);T(1276,556,528,150,'CẢM GIÁC\nLÀM CHỦ',46,W,{f:1,c:1});
+R(96,762,1728,170,VL);T(122,768,1680,158,'Người cảm thấy làm chủ được tình huống, kể cả khi đó chỉ là ảo tưởng, thường không bị suy giảm như người cảm thấy mất kiểm soát.',40,I,{b:1});

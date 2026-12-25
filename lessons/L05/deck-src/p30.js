@@ -1,0 +1,5 @@
+Z(30,2,1,'Vượt một con sóng, hay sóng dồn không dứt?','Cùng những hormone ấy, phản ứng có thể thích nghi hoặc gây hại.','[S15], khái niệm của McEwen (giáo khoa). Con tàu và sóng là so sánh');
+[[230,VL,'ALLOSTASIS','Hormone căng thẳng bảo vệ cơ thể trong ngắn hạn, thúc đẩy thích nghi.','Diễn giải của người viết: giữ ổn định bằng cách thay đổi, rồi trở lại.'],[590,DL,'ALLOSTATIC LOAD','Gánh nặng allostatic: căng thẳng mãn tính gây hao mòn cơ thể theo thời gian.','Nguồn có thể là chính những sự kiện đời thường.']].forEach(([y,f,a,b,c],i)=>{R(96,y,1728,340,f);T(1090,y+16,710,64,a,46,I,{f:1});T(1090,y+82,710,130,b,35,I,{b:1});T(1090,y+216,710,110,c,32,I)});
+const s=(x,y,r)=>AA(x,y,r,-160,-20,'#2F8790',18);
+L(130,500,430,500,'#2F8790',18);AA(570,556,150,-158,-22,'#2F8790',18);L(710,500,1040,500,'#2F8790',18);buom(570,366,100);than(570,396,130,I);T(730,516,320,46,'rồi biển lặng',32,I,{b:1,c:1});
+for(let i=0;i<4;i++)AA(230+i*220,880,118,-160,-20,'#2F8790',18);buom(450,712,86,D);than(450,752,130,'#7C6A5A');L(410,730,440,748,W,6);L(470,728,456,750,W,6);T(560,602,470,80,'sóng này chưa qua,\nsóng khác đã tới',31,I,{b:1});

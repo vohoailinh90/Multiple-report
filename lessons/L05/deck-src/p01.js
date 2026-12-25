@@ -1,0 +1,10 @@
+P='PAGE';update(P,{background:DA});
+R(96,66,420,48,W,{s:0,r:24});T(96,66,420,48,'THẦN KINH HỌC · BÀI L05',25,I,{b:1,c:1});
+T(96,134,860,210,'Hệ thưởng, chú ý\nvà căng thẳng',84,W,{f:1});
+T(96,356,700,110,'Vì sao ta bị cuốn vào thứ\nkhông quan trọng?',40,'#FFE08A',{b:1});
+den(1290,632,70,400,300,4);
+buom(1010,650,540,W);than(1010,780,640,'#E9E2D0');den(1290,632,70);chu(760,600,100);
+R(0,780,1920,300,BI,{s:0,r:0});for(let i=0;i<9;i++)L(60+i*220,802,170+i*220,802,'#5FA39E',6);
+E(1580,770,250,60,D,{w:4});R(1635,540,140,250,I,{s:W,r:20});R(1652,566,106,180,W,{r:8,s:0});T(1640,590,130,120,'Ting!',36,D,{b:1,c:1});
+[['BUỒM = HỆ THƯỞNG','Thứ gì đáng theo đuổi?',V,I],['ĐÈN PHA = CHÚ Ý','Nhìn vào đâu?',X,W],['CHUÔNG = CĂNG THẲNG','Cơ thể chuẩn bị thế nào?',D,W]].forEach(([a,b,f,c],i)=>{const x=96+i*520;R(x,834,490,120,f,{s:W});T(x+12,844,466,48,a,34,c,{b:1,c:1});T(x+12,894,466,46,b,30,c,{c:1})});
+T(96,976,1540,48,'Con tàu là hình so sánh của bộ slide để dễ nhớ. Bài không phải lời khuyên y tế.',28,'#DCEAEA');

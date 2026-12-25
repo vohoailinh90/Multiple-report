@@ -51,12 +51,17 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | L13 | sửa | `claude/lesson-L13` | session_01CcCX9qwz… | xong | 2026-12-25 |
 | L15 | sửa | `claude/lesson-L15` | session_01CcCX9rDr… | xong | 2026-12-25 |
 | L10 | sửa | `claude/lesson-L10` | session_01CcCX9qwz… | xong | 2026-12-25 |
+| L01 | sửa | `claude/lesson-L01` | session_01CcCX9q4K… | giao | 2026-12-25 |
+| L03 | sửa | `claude/lesson-L03` | session_01CcCX9qf9… | giao | 2026-12-25 |
+| L00 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | đang làm | 2026-12-25 |
 
 Ghi chú: L11–L14 do phiên điều phối giao viết và phản biện (hai phiên phản biện chỉ đọc mỗi bài, không cần khoá); chưa có file khoá vì chúng viết trước khi có công cụ này.
 Mỗi bài đi qua một PR riêng, lần lượt L11 → L14; sau khi gộp mới dựng deck.
 
 Đợt dựng lại deck bằng sơ đồ khối (2026-12-25): một phiên làm L18 → L16 → L15, một phiên làm L14 → L13 → L10, phiên điều phối làm L19, L20, L21. Bảng chỉ ghi
 bài đang làm; bài sau thêm vào khi tới lượt. Phiên viết đẩy nhánh `claude/lesson-<id>`, phiên điều phối mở PR và gộp lần lượt.
+
+Đợt hai (giao 2026-12-25): một phiên làm L01 → L02 → L04, một phiên làm L03 → L05 → L06, phiên điều phối làm L00 → L17 → L07. Còn lại chưa giao: L08, L09, L11, L12.
 
 ### Nhánh tồn đọng (chủ repo để xoá sau, 2026-10-21: chưa xoá nhánh nào)
 

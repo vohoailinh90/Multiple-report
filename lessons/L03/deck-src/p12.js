@@ -1,5 +1,5 @@
 Z(12,1,DA,'Nơron sau cộng dồn, đủ ngưỡng mới phát xung','Không chất nào tự mình quyết định; quyết định là tổng của nhiều nghìn tín hiệu.','Nguồn: [S3]; nhiều nghìn tín hiệu [S11]. Biểu đồ: sơ đồ minh họa');
-R(330,250,520,450,W,{s:0});M(330,250,520,450,'file_3DEPP0EJHY8QBV78AVRTQ6SSAR',{fit:'contain',s:W});T(96,708,1000,40,'Hình: Noba, CC BY-NC-SA theo sách; Hove & Martinez, Hình 9 (chương 3)',22,'#DCEAEA');
+R(330,250,520,450,W,{s:0});M(330,250,520,450,'file_0PVGKVGRHV888S4VTYK2RZ1GZW',{fit:'contain',s:W});T(96,708,1000,40,'Hình: Noba, CC BY-NC-SA theo sách; Hove & Martinez, Hình 9 (chương 3)',22,'#DCEAEA');
 Q(96,250,214,170,'1. Xung','có hoặc\nkhông');mt(312,360,372,368);
 Q(872,250,232,170,'2. Thả chất','qua khe synapse');mt(870,360,820,362);
 Q(96,520,214,180,'3. EPSP','và IPSP cộng dồn');mt(312,590,484,574);

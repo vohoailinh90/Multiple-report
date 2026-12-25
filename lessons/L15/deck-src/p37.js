@@ -1,0 +1,11 @@
+S('PAGE',37,'#FBEAF3',C5,X5,'Kể lại trong hai phút: một ngôi nhà','Ba câu nói là lời minh họa do bài soạn, không phải lời của họ.','Hình ảnh ngôi nhà chỉ để gợi nhớ, không nói ai đi sâu hơn ai');
+R(0,560,1920,390,'#E3D3C2',{r:0,s:0});L(0,560,1920,560,I,8);
+for(const x of [820,1640])R(x-40,560,80,240,J,{r:0});R(0,790,1920,156,J,{r:0});
+R(620,330,400,230,W,{r:0});GG(560,214,520,120,3,X5);R(660,370,70,70,'#CFE6E3',{r:6});R(780,370,70,70,'#CFE6E3',{r:6});R(890,410,96,150,D,{r:0});
+R(620,564,400,216,F,{r:0});mat(0,730,668,150);cu(0,910,668,160,W);
+nha(1640,556,170,W,I);L(990,520,1530,520,D,16,{a:1,z:44});mat(2,1160,470,130);
+const q=(x,y,w,h,f,c,a,b)=>{R(x,y,w,h,f);T(x+22,y+10,w-44,46,a,32,c,{b:1});T(x+22,y+56,w-44,h-64,b,30,c,{t:1})};
+q(96,584,480,180,W,I,'Freud: tầng hầm','Xuống đó, nhìn rõ, để bớt bị điều khiển mà không hay.');L(580,670,612,670,I,8,{a:1});
+q(1240,232,560,150,W,I,'Adler: cánh cửa','Can đảm bước ra, hợp tác với người xung quanh.');L(1300,384,1226,430,I,7,{a:1});
+mat(1,190,866,130);T(280,800,1500,56,'Jung: nền móng mọi con người cùng thừa hưởng',36,W,{b:1});T(280,858,1500,56,'Đi hết ngôi nhà, từ hầm tới gác mái, để trở nên trọn vẹn.',32,W);
+T(96,250,420,200,'Ai sống trong nhà? Họ bước ra cửa thế nào? Dưới hầm có gì? Dưới nền là gì?',34,I,{b:1});

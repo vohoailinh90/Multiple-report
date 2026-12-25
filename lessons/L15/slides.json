@@ -5,13 +5,13 @@
     {
       "title": "Mục lục",
       "bullets": [
-        "Bối cảnh chung: tóm tắt và bối cảnh của ba nhà tư tưởng",
+        "Bối cảnh chung: tóm tắt bài và châu Âu quanh năm 1900",
         "Freud, Jung và Adler: mỗi người một con đường vào vô thức",
-        "Ba triết học và quan hệ giữa ba người: ba cách nhìn về con người và quan hệ giữa Freud, Jung và Adler",
-        "So sánh: tám trục so sánh, bảng tóm tắt, hai tình huống và ba cách giải thích",
-        "Phê bình, ảnh hưởng và kết luận: hạn chế, ảnh hưởng đến ngày nay, hiểu lầm thường gặp, kết luận và lưu ý"
+        "Ba triết học và quan hệ giữa ba người: ba cách nhìn con người, hai cuộc chia tay",
+        "So sánh: tám trục, bảng tóm tắt, hai tình huống",
+        "Phê bình, ảnh hưởng và kết luận: hạn chế, dấu vết ngày nay, hiểu lầm, lưu ý"
       ],
-      "notes": "Trang này là bản đồ của cả bài, để bạn biết trước các chương lớn trước khi đi vào chi tiết. Bài chia thành 5 chương. Chương 1, Bối cảnh chung: tóm tắt và bối cảnh của ba nhà tư tưởng. Chương 2, Freud, Jung và Adler: mỗi người một con đường vào vô thức. Chương 3, Ba triết học và quan hệ giữa ba người: ba cách nhìn về con người và quan hệ giữa Freud, Jung và Adler. Chương 4, So sánh: tám trục so sánh, bảng tóm tắt, hai tình huống và ba cách giải thích. Chương 5, Phê bình, ảnh hưởng và kết luận: hạn chế, ảnh hưởng đến ngày nay, hiểu lầm thường gặp, kết luận và lưu ý. Mỗi trang sau có nhãn chương ở đầu trang, cùng màu với số chương ở đây. Muốn tìm lại một ý, nhìn nhãn chương rồi lần theo mục lục này.",
+      "notes": "Trang này là bản đồ của cả bài, vẽ như một ngôi nhà năm phòng. Tầng dưới có phòng 1, bối cảnh chung, và phòng 2 rộng nhất với ba cánh cửa: đỏ là Freud, xanh lam là Jung, vàng là Adler. Ba màu này giữ nguyên ý nghĩa trong cả deck. Tầng trên là phòng 3, ba triết học và quan hệ giữa ba người; phòng 4, phần so sánh; phòng 5, phê bình, ảnh hưởng và kết luận. Nhãn ở đầu mỗi trang cho biết bạn đang ở phòng nào. Ngôi nhà nhỏ ở chân trang đi dần sang phải theo tiến độ đọc.",
       "section": "Tóm tắt",
       "sources": [],
       "layout": "contents",
@@ -19,72 +19,72 @@
       "chapter": "Mục lục"
     },
     {
-      "title": "Ba nhánh sông, ba quan niệm về con người",
+      "title": "Ba nhánh sông từ cùng một nguồn",
       "section": "Tóm tắt",
       "sources": [
         "S1"
       ],
       "bullets": [
-        "Ba bác sĩ cùng nguồn, ba quan niệm khác nhau về con người",
-        "Freud hỏi \"vì sao\", Jung hỏi \"phần nào bị bỏ rơi\", Adler hỏi \"để làm gì\"",
-        "Vô thức: điều tác động lên ta mà ta không nhận ra"
+        "Nguồn chung: tâm lý có phần vô thức, và nói chuyện có thể chữa bệnh",
+        "Freud hỏi \"Vì sao?\", Jung hỏi \"Phần nào bị bỏ rơi?\", Adler hỏi \"Để làm gì?\"",
+        "Vô thức: điều đang tác động lên ta mà ta không nhận ra. Không phải là bất tỉnh"
       ],
-      "notes": "Phân tâm học do Freud lập ra. Jung gọi hệ thống của mình là tâm lý học phân tích, Adler là tâm lý học cá nhân. Cả ba là bác sĩ, nhưng học thuyết ngầm chứa nền triết học.",
+      "notes": "Phân tâm học là cách chữa bệnh tâm lý bằng trò chuyện do Freud lập ra. Sau khi tách khỏi Freud, Jung gọi hệ thống của mình là tâm lý học phân tích, Adler gọi hệ thống của mình là tâm lý học cá nhân; chữ \"cá nhân\" ở đây gần nghĩa \"không thể chia cắt\", không phải tách khỏi xã hội. Cả ba là bác sĩ, không phải triết gia hàn lâm, nhưng học thuyết của họ ngầm chứa quan niệm khác nhau về con người. Ví dụ về vô thức: bạn luôn khó chịu với một kiểu đồng nghiệp mà không biết vì sao. Cả ba đồng ý có một lý do bạn chưa thấy, họ chỉ bất đồng lý do đó là gì. Ba câu hỏi trên trang là cách bài này tóm.",
       "layout": "one-highlighted-sentence",
       "tone": "light",
       "chapter": "Bối cảnh chung"
     },
     {
-      "title": "Bản đồ một phút",
+      "title": "Một người đào, một người dẫn, một người cổ vũ",
       "section": "Tóm tắt",
       "sources": [
         "S1"
       ],
       "bullets": [
-        "Freud: đối diện sự thật. Hình ảnh: nhà khảo cổ",
-        "Jung: trọn vẹn thay vì hoàn hảo. Hình ảnh: người dẫn đường",
-        "Adler: can đảm và hợp tác. Hình ảnh: huấn luyện viên"
+        "Freud: nhà khảo cổ. Đối diện sự thật, kể cả khi khó chịu",
+        "Jung: người dẫn đường. Trọn vẹn thay vì hoàn hảo",
+        "Adler: huấn luyện viên. Can đảm và hợp tác"
       ],
-      "notes": "Lý tưởng là cách bài tóm từ tác phẩm, không phải lời tự nhận của mỗi người.",
+      "notes": "Đây là bản đồ một phút của cả bài. Freud (1856–1939) nhìn con người như bị bản năng và quá khứ chưa giải quyết chi phối, nên ông giống nhà khảo cổ đào xuống tìm điều bị chôn. Jung (1875–1961) nhìn con người như đang trên hành trình trở nên trọn vẹn, nên ông giống người dẫn đường cùng đi vào rừng biểu tượng. Adler (1870–1937) nhìn con người như hướng mục tiêu và sống trong cộng đồng, nên ông giống huấn luyện viên đứng cạnh sân. Lý tưởng của mỗi người là cách bài này tóm từ tác phẩm, không phải lời tự nhận của họ; học giả có thể tóm khác. Ba hình ảnh cũng là minh họa của bài.",
       "layout": "card-grid",
       "tone": "dark",
       "chapter": "Bối cảnh chung"
     },
     {
-      "title": "Bối cảnh: ba dòng chảy quanh năm 1900",
+      "title": "Khoảng năm 1900: ba dòng chảy gặp nhau",
       "section": "Bối cảnh chung",
       "sources": [
         "S1"
       ],
       "bullets": [
-        "Khoa học tự nhiên đang thắng thế",
-        "Y học bế tắc trước \"bệnh thần kinh\" (hysteria)",
-        "Văn hóa Trung Âu nhiều mâu thuẫn, bài Do Thái gia tăng"
+        "1. Khoa học tự nhiên thắng thế: tâm trí có giải thích được như thế không?",
+        "2. Y học bế tắc: hysteria, liệt, mất tiếng, co giật mà cơ thể không có tổn thương",
+        "3. Văn hóa Trung Âu đầy mâu thuẫn: nghệ thuật nở rộ; quy tắc nặng; bài Do Thái tăng"
       ],
-      "notes": "Vienna và Zurich. Charcot cho thấy triệu chứng thể xác có thể do ý nghĩ gây ra.",
+      "notes": "Hãy hình dung châu Âu nói tiếng Đức khoảng năm 1900. Vật lý, hóa học và thuyết tiến hóa của Darwin giải thích được rất nhiều thứ, nên người ta hỏi tâm trí có thể giải thích theo cách tương tự không. Trong khi đó, nhiều bệnh nhân bị liệt, mất tiếng, co giật mà cơ thể không có tổn thương; thời đó gọi chung là hysteria. Thuật thôi miên của bác sĩ Charcot ở Paris cho thấy triệu chứng thể xác có thể do ý nghĩ gây ra. Vienna vừa rực rỡ về âm nhạc, văn chương, triết học, vừa nặng quy tắc ứng xử, đặc biệt về tính dục, và có làn sóng bài Do Thái gia tăng. Freud và Adler xuất thân từ gia đình Do Thái.",
       "layout": "numbered-rows",
       "tone": "light",
       "chapter": "Bối cảnh chung"
     },
     {
-      "title": "Ba xuất thân",
+      "title": "Hai người lớn lên ở Vienna, một người ở Thụy Sĩ",
       "section": "Bối cảnh chung",
       "sources": [
         "S1",
         "S3"
       ],
       "bullets": [
-        "Freud: 1856, Freiberg rồi Vienna: nhà thần kinh học",
-        "Jung: 1875, Thụy Sĩ, con mục sư: bác sĩ tâm thần",
-        "Adler: 1870, Vienna, nhà buôn ngũ cốc: bác sĩ mắt, đa khoa"
+        "Freud, sinh 1856: Freiberg, lên bốn tới Vienna. Bác sĩ thần kinh",
+        "Adler, sinh 1870: cha buôn ngũ cốc. Bác sĩ mắt, rồi đa khoa",
+        "Jung, sinh 1875: con mục sư. Bác sĩ tâm thần ở Burghölzli"
       ],
-      "notes": "Cả ba học y. Họ là ba cái tên nổi tiếng nhất của tâm lý học chiều sâu (depth psychology).",
+      "notes": "Cả ba học y và là ba cái tên nổi tiếng nhất của tâm lý học chiều sâu, tức quan điểm cho rằng nhiều điều chi phối ta nằm dưới mặt ý thức. Freud sinh ở Freiberg, nay là Příbor thuộc Cộng hòa Séc, và khởi đầu bằng nghiên cứu thần kinh học trong phòng thí nghiệm. Adler sinh ở Rudolfsheim, ngoại ô Vienna, trong một gia đình Do Thái gốc Hungary; về sau ông cải sang đạo Tin Lành. Jung sinh ở Kesswil, lớn lên gần Basel, rồi làm việc ở Zurich. Ba hướng học cũng khác nhau: Freud từ sinh lý học, Jung từ tâm thần học và triết học Đức, Adler từ y học xã hội. Bản đồ trên trang chỉ vẽ tượng trưng, không đúng tỷ lệ.",
       "layout": "lookup-table",
       "tone": "dark",
       "chapter": "Bối cảnh chung"
     },
     {
-      "title": "Freud: hành trình",
+      "title": "Freud: lớp đất càng sâu, chuyện càng xưa",
       "section": "Freud: nhà khảo cổ của tâm trí",
       "sources": [
         "S1",
@@ -92,78 +92,83 @@
         "S9"
       ],
       "bullets": [
-        "1856: sinh ở Freiberg; 1860 cả nhà tới Vienna",
-        "1881: tốt nghiệp y; làm với Brücke",
-        "1885–86: học Charcot ở Paris",
-        "1895: Nghiên cứu về hysteria (cùng Breuer)",
-        "1897: tự phân tích; 1899/1900: Giải mã giấc mơ",
-        "1938: sang London; 1939: mất"
+        "1856: sinh ở Freiberg; 1860 cả nhà tới Vienna. 1881: tốt nghiệp y",
+        "1885–86: sang Paris học Charcot",
+        "1895: Nghiên cứu về hysteria, viết cùng Breuer",
+        "1897: bắt đầu tự phân tích, phần lớn qua thư",
+        "1899: Giải mã giấc mơ ra cuối năm, sách đề 1900",
+        "1938–39: rời Vienna sang London, mất năm 1939"
       ],
-      "notes": "Mẹ Amalia thường được kể là người vợ thứ ba của Jacob. Diễn giải theo tiểu sử: quan hệ với người cha để lại dấu vết trong lý thuyết.",
+      "notes": "Đọc trang này từ đáy hố lên, như đọc các lớp đất khảo cổ. Freud là con cả của Amalia, thường được kể là người vợ thứ ba của Jacob. Ông tốt nghiệp y năm 1881, làm nghiên cứu ở phòng thí nghiệm của Brücke, rồi sang Paris học Charcot. Breuer kể về bệnh nhân \"Anna O.\", người tự gọi cách chữa của mình là chữa bằng lời nói. Cha ông mất năm 1896; từ 1897 ông tự phân tích, phần lớn qua thư với Wilhelm Fliess. Diễn giải theo tiểu sử: vị trí trong gia đình và quan hệ với người cha để lại dấu vết trong lý thuyết sau này. Năm 1938, sau khi Đức sáp nhập Áo, ông sang London.",
       "layout": "timeline",
       "tone": "light",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Freud: từ khoa học tự nhiên đến phân tâm học",
+      "title": "Năm bậc thang dẫn Freud xuống tầng hầm",
       "section": "Freud: nhà khảo cổ của tâm trí",
       "sources": [
         "S1",
         "S2",
-        "S9"
+        "S9",
+        "S41",
+        "S42",
+        "S43",
+        "S44"
       ],
       "bullets": [
-        "Helmholtz, Brücke, Darwin: tâm trí vận hành theo lực",
-        "Charcot: triệu chứng có thể do ý tưởng",
-        "Breuer: nói ra giúp giải tỏa",
-        "Liên tưởng tự do: nói mọi điều thoáng qua",
-        "Ký ức bị nén tìm đường khác để biểu hiện"
+        "1. Lực và bản năng. Lực: Helmholtz, Brücke; bản năng: Darwin",
+        "2. Triệu chứng có nghĩa. Charcot: có thể do ý tưởng gây ra",
+        "3. Nói ra thì nhẹ đi: bệnh nhân của Breuer",
+        "4. Liên tưởng tự do: nói mọi điều thoáng qua đầu",
+        "5. Ký ức bị nén: tìm đường khác để hiện ra"
       ],
-      "notes": "Quyết định luận tâm lý: mọi ý nghĩ, giấc mơ, câu nói nhầm đều có nguyên nhân.",
+      "notes": "Bậc một: trường phái Helmholtz và Brücke tin mọi hiện tượng sống giải thích được bằng lực vật lý và hóa học; Darwin cho thấy con người có bản năng. Bậc hai và ba: triệu chứng mang nghĩa, và kể lại ký ức đau cùng cảm xúc thì triệu chứng nhẹ đi. Bậc bốn: Freud dần bỏ thôi miên. Bậc năm: điều quá khó chịu bị đẩy khỏi ý thức nhưng tìm đường khác qua triệu chứng, giấc mơ và nói nhầm. Niềm tin nền là quyết định luận tâm lý: không có gì ngẫu nhiên trong đời sống tinh thần. Còn tranh cãi: năm 1897 Freud viết cho Fliess rằng không còn tin lý thuyết quy bệnh thần kinh cho việc bị xâm hại thật thời thơ ấu. Masson, Esterson và người khác đọc chuyện này rất khác nhau; Freud không phủ nhận xâm hại có xảy ra.",
       "layout": "flow",
       "tone": "dark",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Freud: bản đồ tâm trí",
+      "title": "Người cưỡi nhỏ, con ngựa khỏe hơn",
       "section": "Freud: nhà khảo cổ của tâm trí",
       "sources": [
+        "S2",
         "S13",
         "S31"
       ],
       "bullets": [
-        "Cái tôi ở giữa",
-        "Cái nó: ham muốn, đòi thỏa mãn ngay",
-        "Siêu ngã: tiếng nói của quy tắc",
-        "Thực tế: điều kiện bên ngoài"
+        "Cái nó (id): ham muốn, đòi thỏa mãn ngay. Muốn ăn bánh!",
+        "Cái tôi (ego): tìm cách khả thi. Phục vụ ba ông chủ nên dễ lo âu",
+        "Siêu ngã (superego): tiếng nói của quy tắc, nuốt vào từ cha mẹ, xã hội",
+        "Thực tế: điều kiện bên ngoài. Cửa hàng đã đóng!"
       ],
-      "notes": "Người cưỡi ngựa: con ngựa là cái nó, khỏe hơn người cưỡi. Cái tôi phục vụ ba ông chủ nên dễ rơi vào lo âu (diễn giải của bài). Vô thức không còn là một tầng riêng.",
+      "notes": "Trước đó, khoảng 1900, Freud chia tâm trí thành ý thức, tiền ý thức và vô thức. Bản đồ năm 1923 thêm ba phần: cái nó, cái tôi, siêu ngã; bản sau không xóa bản trước. Freud so cái tôi với người cưỡi ngựa: ngựa khỏe hơn, nên người cưỡi chỉ kìm nó bằng sức mượn, và nhiều khi phải đi theo hướng ngựa muốn rồi hành động như thể đó là ý mình. Năm 1933 ông nói cái tôi phục vụ ba ông chủ: cái nó, siêu ngã và thế giới bên ngoài (dịch gần nghĩa); ý dễ lo âu là diễn giải của bài. Cái nó hoàn toàn vô thức, nhưng một phần cái tôi và siêu ngã cũng vô thức, nên vô thức rộng hơn cái bị nén. Tảng băng chìm chỉ là ẩn dụ phổ biến về sau.",
       "layout": "connection-diagram",
       "tone": "light",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Freud: libido, giai đoạn, bản năng chết",
+      "title": "Một dòng năng lượng, năm chặng, hai lực kéo",
       "section": "Freud: nhà khảo cổ của tâm trí",
       "sources": [
         "S10",
         "S12",
-        "S55",
-        "S45"
+        "S45",
+        "S55"
       ],
       "bullets": [
-        "Libido: năng lượng tính dục theo nghĩa rộng, không chỉ giao hợp",
-        "Miệng, hậu môn, dương vật, tiềm ẩn, sinh dục",
-        "Phức cảm Oedipus: bị phê bình nhiều nhất",
-        "1920: thêm bản năng chết, đối lập Eros"
+        "Libido: năng lượng của bản năng tính dục theo nghĩa rộng, gồm cả khoái cảm thể xác và gắn bó",
+        "Năm giai đoạn: miệng, hậu môn, dương vật (phức cảm Oedipus), tiềm ẩn, sinh dục",
+        "Ý năng lượng \"kẹt\" ở một chặng định hình tính cách: hầu như không được bằng chứng hiện đại ủng hộ",
+        "1920: bản năng sống (Eros) đối lập bản năng chết, gây tranh cãi"
       ],
-      "notes": "Sơ đồ năm giai đoạn là cách giáo trình tóm lại. Ý \"kẹt\" ở một giai đoạn hầu như không được bằng chứng hiện đại ủng hộ (nhận định chung của bài).",
+      "notes": "Libido không chỉ là chuyện tình dục: bú mút, được vuốt ve, nhớ người thương cũng thuộc về nó. Trước 1920 Freud tách nó khỏi nhu cầu tự bảo tồn như đói, khát; sau 1920 ông gom cả hai vào Eros, đối lập với bản năng chết. Sơ đồ năm giai đoạn là cách giáo trình tóm lại. Phức cảm Oedipus: trẻ có tình cảm chiếm hữu với cha hoặc mẹ và ganh với người còn lại, ví dụ cậu bé nói lớn lên sẽ cưới mẹ; Freud coi là phổ quát, và đây là phần bị phê bình nhiều nhất. Ý rằng bị chiều quá hay cấm quá khiến năng lượng \"kẹt\" lại và định hình tính cách hầu như không được bằng chứng thực nghiệm hiện đại ủng hộ. Hai nhận xét phê bình này là nhận định chung của bài. Bản năng chết cũng bị nhiều người trong giới phân tâm không chấp nhận.",
       "layout": "numbered-rows",
       "tone": "dark",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Freud: phòng vệ, giấc mơ, trị liệu",
+      "title": "Tâm trí tự che, rồi lộ ra trong mơ",
       "section": "Freud: nhà khảo cổ của tâm trí",
       "sources": [
         "S2",
@@ -171,249 +176,262 @@
         "S37"
       ],
       "bullets": [
-        "Phòng vệ: nén, chối bỏ, phóng chiếu, dời đích, thăng hoa",
-        "Giấc mơ: nội dung bề mặt che nội dung ẩn",
-        "Trị liệu: liên tưởng tự do, chuyển di, làm cho thấu (quay lại nhiều lần đến khi hiểu thật)"
+        "Khiên phòng vệ: nén, chối bỏ, phóng chiếu, dời đích, thăng hoa",
+        "Giấc mơ có hai lớp: bề mặt và ẩn",
+        "Trên đi-văng: nói tự do, chuyển di (cảm xúc cũ đặt lên người mới), làm cho thấu"
       ],
-      "notes": "Chuyển di vừa là sức cản vừa là công cụ chính. Khuôn khổ nhiều buổi mỗi tuần là khuôn khổ cổ điển về sau.",
+      "notes": "Cái tôi bảo vệ mình khỏi lo âu bằng cơ chế phòng vệ; Anna Freud hệ thống hóa chúng năm 1936. Nén khác với quên bình thường; thăng hoa là chuyển năng lượng thành điều xã hội coi trọng như sáng tác, thể thao, nghiên cứu. Giấc mơ, theo Freud, là sự thỏa mãn đã ngụy trang của ham muốn bị nén; về sau ông thừa nhận ngoại lệ như giấc mơ lặp lại sau chấn thương. Hai thao tác ngụy trang nổi tiếng là cô đặc và dời đích. Ví dụ về sếp trên trang do bài soạn, không phải ca của Freud. Trong trị liệu, chuyển di vừa là sức cản vừa là công cụ chính; ví dụ sợ một bác sĩ vì giọng giống thầy cũ. Nhiều buổi mỗi tuần, nằm đi-văng là khuôn khổ cổ điển hình thành về sau.",
       "layout": "card-grid",
       "tone": "light",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Lý tưởng của Freud: sự thật",
+      "title": "Freud chọn sự thật, dù nó làm ta đau",
       "section": "Freud: nhà khảo cổ của tâm trí",
       "sources": [
+        "S6",
+        "S9",
         "S11",
         "S14",
-        "S9"
+        "S31",
+        "S38"
       ],
       "bullets": [
-        "Can đảm nhìn vào điều khó chịu",
-        "Ba vết thương lên lòng tự ái ngây thơ: Copernicus, Darwin, phân tâm học",
-        "Khiêm tốn về hạnh phúc: nỗi khổ thành nỗi bất hạnh thông thường",
-        "Tin lý trí, nhưng không ngây thơ"
+        "\"Ba vết thương\": Copernicus, Darwin, phân tâm học",
+        "Can đảm nhìn vào điều khó chịu. Tin lý trí, nhưng không ngây thơ",
+        "Không hứa hạnh phúc trọn vẹn, chỉ bớt bị chi phối mù quáng",
+        "Bị phê bình: khó bác bỏ (Popper), mẫu bệnh nhân hẹp, quan điểm về nữ giới"
       ],
-      "notes": "Cách bài tóm. Văn minh đòi từ bỏ bản năng; sự gây hấn bị kìm lại thành cảm giác tội lỗi. Tôn giáo là ảo tưởng sinh từ ước muốn.",
+      "notes": "Đây là cách bài tóm lý tưởng của Freud, không phải lời tự nhận. Ông xếp phân tâm học vào chuỗi ba vết thương lên lòng tự ái ngây thơ của nhân loại; câu cái tôi không phải chủ nhân trong nhà mình là dịch gần nghĩa. Ông khiêm tốn về kết quả: đạt được nhiều rồi nếu biến nỗi khổ hysteria thành nỗi bất hạnh thông thường. Trong sách năm 1930 ông cho rằng văn minh đòi mỗi người từ bỏ một phần bản năng, và sự gây hấn bị kìm lại quay vào trong thành cảm giác tội lỗi. Ông gọi tôn giáo là ảo tưởng theo nghĩa niềm tin sinh từ ước muốn, chưa hẳn là sai. Phê bình riêng: phương pháp gần nhân văn hơn khoa học tự nhiên, bệnh nhân chủ yếu là trung lưu Vienna, quan điểm về nữ giới bị phê phán mạnh, đặc biệt từ Karen Horney.",
       "layout": "one-highlighted-sentence",
       "tone": "dark",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Jung: hành trình",
+      "title": "Jung: con đường có một khúc rừng tối",
       "section": "Jung: người dẫn đường vào chiều sâu",
       "sources": [
         "S1",
         "S3",
         "S5",
+        "S16",
         "S20"
       ],
       "bullets": [
-        "1875: Kesswil; cha là mục sư",
-        "1900: Burghölzli, dưới Bleuler",
-        "1906–07: thư từ rồi gặp Freud",
-        "1913: chia tay; khủng hoảng nội tâm",
-        "2009: Sách đỏ xuất bản",
-        "1961: mất"
+        "1875: sinh ở Kesswil, cha là mục sư. 1900: vào Burghölzli, dưới quyền Bleuler",
+        "1906–07: viết thư rồi gặp Freud",
+        "1913–17: chia tay Freud, khủng hoảng nội tâm",
+        "1921: Các kiểu tâm lý. Đến khoảng 1930: chép và vẽ Sách đỏ, rồi để dở",
+        "1961: qua đời",
+        "2009: Sách đỏ mới được xuất bản"
       ],
-      "notes": "Thí nghiệm liên tưởng từ dẫn tới khái niệm phức cảm. Theo tự truyện, nhân cách số 1 và số 2.",
+      "notes": "Ở Burghölzli, Jung dùng thí nghiệm liên tưởng từ: bác sĩ đọc một từ, người tham gia nói từ đầu tiên nảy ra, và bác sĩ đo thời gian trả lời. Chỗ ngập ngừng gợi ra phức cảm, tức cụm ý nghĩ và cảm xúc gắn chặt quanh một lõi cảm xúc. Ông gặp Freud năm 1907, rời Burghölzli năm 1909. Sau khi chia tay Freud, ông trải qua khủng hoảng, theo tự truyện khoảng 1913–1917, ghi hình ảnh nội tâm vào các sổ đen rồi chép và vẽ thành Sách đỏ. Tự truyện do Aniela Jaffé ghi lại, có biên tập đáng kể, nên chuyện hai nhân cách, người cha mất dần niềm tin và người mẹ bất ổn cần được đọc như lời kể, không phải bằng chứng.",
       "layout": "timeline",
       "tone": "light",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Jung: học từ ai",
+      "title": "Cây của Jung mọc từ bốn chùm rễ",
       "section": "Jung: người dẫn đường vào chiều sâu",
       "sources": [
+        "S1",
         "S3",
+        "S18",
         "S19",
         "S32",
         "S33"
       ],
       "bullets": [
         "Kant: ta chỉ thấy vật qua \"cặp kính\" của tâm trí",
-        "Schopenhauer, Nietzsche, Goethe",
-        "Truyền thống Lãng mạn Đức",
-        "Giả kim, Đạo giáo, huyền học"
+        "Triết gia và thi hào: Schopenhauer, Nietzsche, Goethe",
+        "Lãng mạn Đức: Carus, von Hartmann nói về vô thức trước Freud",
+        "Huyền học: giả kim, Đạo giáo, kho biểu tượng"
       ],
-      "notes": "Diễn giải: Lãng mạn kết hợp cách Kant hiểu việc ta biết thế giới. Jung tự xem mình là nhà kinh nghiệm luận.",
+      "notes": "Kant cho rằng ta không thấy vật tự nó, chỉ thấy qua cách tâm trí sắp xếp, như người đeo kính màu thấy cả thế giới ngả màu. Nhiều học giả thấy nguyên mẫu của Jung giống cặp kính có sẵn ấy; đó là diễn giải. Jung kể mình đọc Kant, Schopenhauer và Nietzsche thời sinh viên, và dành nhiều buổi hội thảo 1934–1939 để đọc Zarathustra. Faust của Goethe cho ông hình ảnh con người ôm cả sáng lẫn tối. Ông nghiên cứu giả kim và viết lời bình cho Bí mật của Hoa Vàng, một sách Đạo giáo nội đan. Bài đọc triết học của ông như Lãng mạn kết hợp cách Kant hiểu việc ta biết thế giới. Bản thân Jung tự xem mình là nhà kinh nghiệm luận, người dựa vào quan sát.",
       "layout": "card-grid",
       "tone": "dark",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Jung: ba lớp tâm hồn",
+      "title": "Trên mặt nước là nhiều đảo, dưới đáy là một nền",
       "section": "Jung: người dẫn đường vào chiều sâu",
       "sources": [
         "S18"
       ],
       "bullets": [
-        "Ý thức: phần đảo nhô lên",
-        "Vô thức cá nhân: phần đảo chìm, phức cảm",
-        "Vô thức tập thể: nền đất chung dưới đáy biển"
+        "1. Ý thức: phần đảo nhô lên, cái tôi, phần ta biết là \"tôi\"",
+        "2. Vô thức cá nhân: phần đảo chìm, riêng từng người, gồm các phức cảm",
+        "3. Vô thức tập thể: nền đất chung, chứa nguyên mẫu, khuôn bẩm sinh để tạo hình ảnh"
       ],
-      "notes": "Nguyên mẫu là khuôn hình thức bẩm sinh để tạo hình ảnh; chính nguyên mẫu không quan sát được.",
+      "notes": "Mỗi người như một hòn đảo. Phần nhô lên là ý thức, có cái tôi làm trung tâm. Phần chìm là vô thức cá nhân: điều bị quên, bị nén hoặc chưa thành ý thức. Dưới đáy, mọi đảo nối vào một nền đất chung: vô thức tập thể. Nguyên mẫu không phải hình ảnh có sẵn mà là khả năng bẩm sinh tạo ra hình ảnh giống nhau; ta chỉ gặp các hình ảnh nguyên mẫu như người mẹ, người anh hùng, kẻ lừa đảo trong thần thoại, truyện cổ và giấc mơ. So sánh của bài: trẻ sinh ra có sẵn khả năng học nói nhưng chưa biết câu nào. Diễn giải: trong tác phẩm đầu, Jung có lúc nói như thể hình ảnh được thừa kế, nên phê bình nhắm vào đó vẫn có cơ sở. Lưu ý \"cái tôi\" của Jung khác \"cái tôi\" của Freud.",
       "layout": "layers",
       "tone": "light",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Jung: persona, bóng tối, Tự thể",
+      "title": "Mặt nạ ở phía trước, bóng tối ở phía sau",
       "section": "Jung: người dẫn đường vào chiều sâu",
       "sources": [
         "S18"
       ],
       "bullets": [
-        "Persona: vai ta đeo với xã hội",
-        "Bóng tối: phần ta không nhận ở mình",
-        "Tự thể: toàn thể, lớn hơn cái tôi"
+        "Persona (mặt nạ): vai ta đeo với xã hội; tưởng mình là vai thì mất chính mình",
+        "Bóng tối (shadow): phần ta không nhận ở mình, và cả tiềm năng chưa dùng",
+        "Tự thể (Self): trọn vẹn, lớn hơn cái tôi. Cái tôi là nhạc công, Tự thể là cả dàn nhạc",
+        "Anima, animus: bị phê phán là gắn khuôn mẫu giới"
       ],
-      "notes": "Anima và animus bị phê phán là gắn khuôn mẫu giới (diễn giải). Cái tôi giống nhạc công; Tự thể giống cả dàn nhạc.",
+      "notes": "Persona là vai ta đeo với xã hội; nó cần thiết, nhưng nếu đồng nhất mình với vai, ta mất liên lạc với chính mình. Bóng tối là những phần ta không nhận hoặc không muốn nhận, như tức giận, ích kỷ, yếu đuối. Nó chủ yếu thuộc vô thức cá nhân nhưng có gốc nguyên mẫu, và không chỉ xấu: nó giữ cả năng lượng chưa dùng. Tự thể là nguyên mẫu của sự trọn vẹn, vừa là trung tâm vừa là toàn thể của tâm hồn. Theo Jung, mục tiêu của đời sống tinh thần là cái tôi có quan hệ đúng với Tự thể. Anima và animus, hình ảnh nữ tính trong người đàn ông và nam tính trong người phụ nữ, là cầu nối tới vô thức theo ông; khái niệm này bị phê phán là gắn khuôn mẫu giới (diễn giải).",
       "layout": "card-grid",
       "tone": "dark",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Jung: hai thái độ, bốn chức năng",
+      "title": "Một bản hợp đồng, bốn cách nhìn",
       "section": "Jung: người dẫn đường vào chiều sâu",
       "sources": [
         "S16",
         "S52"
       ],
       "bullets": [
-        "Tư duy: đúng hay sai",
-        "Cảm xúc: quan trọng với tôi và người khác",
-        "Giác quan: điều đang hiện ra trước mắt",
-        "Trực giác: điều có thể xảy ra"
+        "Tư duy: đúng hay sai?",
+        "Cảm xúc: quan trọng với tôi và người khác không?",
+        "Giác quan: điều gì đang hiện ra trước mắt?",
+        "Trực giác: điều gì có thể xảy ra?",
+        "Hướng nội: năng lượng quay vào trong. Hướng ngoại: năng lượng quay ra thế giới",
+        "MBTI do Briggs và Myers phát triển từ ý này, không phải công trình của Jung"
       ],
-      "notes": "Thái độ: hướng nội, hướng ngoại. MBTI dựa trên ý tưởng này nhưng do Briggs và Myers phát triển.",
+      "notes": "Trong Các kiểu tâm lý (1921), Jung đưa ra hai thái độ, hướng nội và hướng ngoại, cùng bốn chức năng, tức bốn cách tiếp nhận và xử lý thế giới. Ví dụ của bài: hai người cùng xem một bản hợp đồng; một người soi từng điều khoản, tức tư duy cộng giác quan, người kia thấy có gì đó không ổn, tức trực giác. Cảm xúc ở đây là cân nhắc điều gì quan trọng, không phải cơn xúc động. Mỗi người có một chức năng trội và một chức năng yếu nhất. Bài trắc nghiệm MBTI do Katharine Briggs và Isabel Myers phát triển dựa trên ý tưởng này. Việc MBTI đơn giản hóa Jung, và nhiều nhà nghiên cứu tính cách ưu tiên mô hình khác, là nhận định của bài.",
       "layout": "lookup-table",
       "tone": "light",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Jung: hai nửa đời người",
+      "title": "Nửa đầu leo ra ngoài, nửa sau đi vào trong",
       "section": "Jung: người dẫn đường vào chiều sâu",
       "sources": [
         "S17",
         "S18"
       ],
       "bullets": [
-        "Nửa đầu: xây cái tôi và persona",
-        "Giữa đời: \"thành tựu này nghĩa là gì?\"",
-        "Quay vào trong, gặp bóng tối",
-        "Hòa giải các mặt đối lập",
-        "Cá thể hóa: trọn vẹn, không phải cô lập"
+        "1. Nửa đầu: xây cái tôi và persona, học nghề, lập gia đình",
+        "2. Giữa đời hỏi: \"Thành tựu này nghĩa là gì?\"",
+        "3. Quay vào trong, gặp bóng tối",
+        "4. Hòa giải các mặt đối lập",
+        "5. Cá thể hóa (individuation): trọn vẹn, không phải cô lập"
       ],
-      "notes": "Cá thể hóa không phải chủ nghĩa cá nhân. Khoảng một phần ba ca của ông khổ vì vô nghĩa (nhận xét lâm sàng của riêng ông).",
+      "notes": "Jung cho rằng đời người có hai nửa với hai nhiệm vụ. Nửa đầu mở rộng: xây cái tôi, học nghề, lập gia đình, tìm chỗ đứng. Nửa sau quay vào trong: hỏi về ý nghĩa, gặp bóng tối, hòa giải các mặt đối lập. Ông gọi quá trình đó là cá thể hóa. Nó không phải chủ nghĩa cá nhân: ví dụ một người thành đạt nhưng trống rỗng bắt đầu để ý những phần mình đã bỏ rơi, và thường gắn bó sâu hơn với người khác. Jung ước lượng khoảng một phần ba số ca của ông không mắc bệnh tâm thần xác định được mà khổ vì sự vô nghĩa và vô định trong đời. Đó là nhận xét lâm sàng của riêng ông, không phải nghiên cứu có đối chứng.",
       "layout": "flow",
       "tone": "dark",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Giấc mơ và tôn giáo: Freud và Jung",
+      "title": "Giấc mơ: tấm mặt nạ hay lá thư?",
       "section": "Jung: người dẫn đường vào chiều sâu",
       "sources": [
         "S2",
         "S14",
         "S18",
-        "S34"
+        "S34",
+        "S48"
       ],
       "bullets": [
-        "Freud: giấc mơ là ham muốn cải trang; tôn giáo là ảo tưởng",
-        "Jung: giấc mơ là thông điệp bù trừ; tôn giáo là biểu hiện tự nhiên",
-        "Biểu tượng: Freud coi là ngụy trang, Jung coi là ngôn ngữ của tâm hồn",
-        "Cách đọc: Freud giải mã; Jung liên tưởng và khuếch đại"
+        "Giấc mơ. Freud: ham muốn bị nén, đã cải trang. Jung: thông điệp bù cho thái độ ban ngày",
+        "Biểu tượng. Freud: lớp ngụy trang. Jung: ngôn ngữ của tâm hồn",
+        "Tôn giáo. Freud: ảo tưởng, niềm tin sinh từ ước muốn, chưa hẳn sai. Jung: biểu hiện tự nhiên",
+        "Cách đọc. Freud: liên tưởng để lộ lớp ẩn. Jung: liên tưởng, rồi so với thần thoại"
       ],
-      "notes": "Jung không tuyên bố Thượng đế có thật hay không; ông nói hình ảnh Thượng đế là thực tại tâm lý.",
+      "notes": "Với Freud, giấc mơ che giấu ham muốn. Với Jung, giấc mơ biểu đạt trực tiếp nhưng bằng ngôn ngữ biểu tượng nên khó đọc; chức năng chính là bù trừ. Ban ngày quá lý trí thì giấc mơ có thể mang về hình ảnh cảm xúc. Jung dùng liên tưởng cá nhân rồi khuếch đại, tức so hình ảnh với thần thoại và truyện cổ. Ông phân biệt dấu hiệu, như biển cấm hút thuốc chỉ một ý đã rõ, với biểu tượng, như con rắn trong mơ không nói hết bằng một khái niệm. Về tôn giáo, Jung không tuyên bố Thượng đế có thật hay không, chỉ nói hình ảnh Thượng đế là một thực tại tâm lý. Diễn giải: lập trường này không phải lúc nào cũng nhất quán, và ông bị phê phán từ cả phía thần học lẫn khoa học.",
       "layout": "two-column-comparison",
       "tone": "light",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Jung: trị liệu và lý tưởng",
+      "title": "Jung ngồi đối diện, và cả hai cùng thay đổi",
       "section": "Jung: người dẫn đường vào chiều sâu",
       "sources": [
         "S17",
         "S18",
-        "S20"
+        "S20",
+        "S39",
+        "S49",
+        "S51"
       ],
       "bullets": [
-        "Bốn giai đoạn: thú nhận, làm sáng tỏ, giáo dục, chuyển hóa",
-        "Tưởng tượng tích cực: đối thoại với hình ảnh nội tâm",
-        "Người trị liệu cũng bị thay đổi",
-        "Lý tưởng: trọn vẹn thay vì hoàn hảo"
+        "Bốn giai đoạn: thú nhận, làm sáng tỏ (gần Freud), giáo dục (gần Adler), chuyển hóa",
+        "Hai người ngồi đối diện; không ai là \"người biết\" đứng ngoài",
+        "Trọn vẹn thay vì hoàn hảo. Tưởng tượng tích cực: trò chuyện với hình ảnh nội tâm",
+        "Bị phê bình: vô thức tập thể khó đo; tranh cãi chính trị thập niên 1930"
       ],
-      "notes": "Cách bài tóm. Jung cảnh giác tâm lý đám đông nhưng đánh giá cao nghi lễ. Bị chỉ trích: khó kiểm chứng; tranh cãi chính trị thập niên 1930.",
+      "notes": "Lý tưởng trọn vẹn thay vì hoàn hảo là cách bài tóm: nhận ra và tích hợp phần tối, tìm ý nghĩa, khiêm nhường trước vô thức. Jung cảnh giác tâm lý đám đông nhưng đánh giá cao nghi lễ. Về thập niên 1930: từ 1933 (có nguồn ghi 1934) ông làm chủ tịch hội trị liệu quốc tế; chi nhánh Đức do Göring dẫn dắt đi theo đường lối Quốc xã. Có tài liệu cho thấy ông sửa điều lệ để bác sĩ Do Thái Đức có thể là hội viên cá nhân, và ông nói mình nhận chức để giữ hội trung lập. Ông bị chỉ trích vì bài năm 1934 đối lập \"tâm lý Do Thái\" với \"tâm lý Đức/Aryan\", và vì không công khai bác bài xã luận thân Quốc xã của Göring. Học giả bất đồng đó là bài Do Thái, cơ hội hay ngây thơ chính trị. Ông còn bị dè dặt vì quan tâm giả kim, chiêm tinh và đồng bộ.",
       "layout": "numbered-rows",
       "tone": "dark",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Adler: hành trình",
+      "title": "Adler: một vòng chạy từ Vienna tới Aberdeen",
       "section": "Adler: huấn luyện viên của can đảm",
       "sources": [
         "S1",
         "S21",
-        "S22",
         "S50"
       ],
       "bullets": [
-        "1870: Rudolfsheim, ngoại ô Vienna",
-        "1895: tốt nghiệp y; 1897: kết hôn",
-        "1902: vào nhóm quanh Freud",
-        "1907: khiếm khuyết cơ quan và bù trừ",
+        "1870: sinh ở Rudolfsheim, ngoại ô Vienna",
+        "1895: tốt nghiệp y; 1897 kết hôn",
+        "Khoảng 1902: vào nhóm quanh Freud",
+        "1907: viết về cơ quan khiếm khuyết và bù trừ",
         "1911: rời hội, lập nhóm riêng",
-        "1937: mất ở Aberdeen"
+        "1937: mất ở Aberdeen, giữa chuyến diễn thuyết"
       ],
-      "notes": "Phòng tư vấn nuôi dạy trẻ ở Vienna mở từ khoảng 1919–1922, đóng năm 1934. Adler tự coi mình là đồng nghiệp, không phải học trò của Freud.",
+      "notes": "Adler khởi đầu là bác sĩ mắt rồi bác sĩ đa khoa, bệnh nhân phần lớn thuộc tầng lớp lao động. Ông kết hôn với Raissa Epstein, một phụ nữ sinh ở Nga có quan điểm xã hội chủ nghĩa. Khoảng 1902 ông tham gia nhóm quanh Freud; việc được mời hay tự đến vẫn còn tranh luận, và ông luôn coi mình là đồng nghiệp chứ không phải học trò. Phòng tư vấn nuôi dạy trẻ gắn với trường học ở Vienna mở từ khoảng 1919–1922, bị đóng năm 1934. Đầu thập niên 1930 ông gần như chuyển hẳn sang Mỹ. Theo tiểu sử dựa nhiều vào lời ông kể, thuở nhỏ ông ốm yếu và suýt chết vì viêm phổi; nhiều người xem đó là gốc của ý vượt lên, nhưng đây là diễn giải, không phải bằng chứng.",
       "layout": "timeline",
       "tone": "light",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Adler: từ khiếm khuyết đến vươn lên",
+      "title": "Thấy mình thiếu là bậc thang, không phải cái hố",
       "section": "Adler: huấn luyện viên của can đảm",
       "sources": [
         "S4",
         "S21",
         "S23",
-        "S25"
+        "S24"
       ],
       "bullets": [
-        "Cơ quan khiếm khuyết",
-        "Cảm giác tự ti: bình thường, là động lực",
-        "Bù trừ",
-        "Vươn tới ưu thế rồi hoàn thiện",
-        "Mặc cảm tự tôn: bù trừ sai hướng"
+        "1. Điểm yếu cơ thể: Adler bắt đầu từ cơ quan khiếm khuyết (1907)",
+        "2. Cảm giác tự ti: bình thường, là động lực",
+        "3. Bù trừ: vượt thiếu sót bằng học, luyện tập, sáng tạo",
+        "4. Vươn tới hoàn thiện: hướng về sự đầy đủ và đóng góp",
+        "Rẽ sai hướng: mặc cảm tự ti làm tê liệt; mặc cảm tự tôn ra vẻ hơn người để che"
       ],
-      "notes": "Vaihinger: hư cấu hữu ích. Hoàn thiện không có nghĩa là không bao giờ sai mà là hướng về sự đầy đủ và đóng góp cộng đồng.",
+      "notes": "Ý tưởng khởi đầu từ quan sát rằng người có khiếm khuyết thể chất đôi khi dốc sức bù lại bằng tài năng nổi bật. Adler mở rộng ra: làm người nghĩa là cảm thấy mình còn thiếu (diễn đạt lại), và cảm giác ấy bình thường, thậm chí cần thiết. Tên gọi cho lực vươn lên thay đổi theo thời gian: bản năng gây hấn, ý chí quyền lực, vươn tới ưu thế, rồi vươn tới sự hoàn thiện. Hoàn thiện không có nghĩa là không bao giờ sai hay hơn người. Mặc cảm tự ti xuất hiện khi cảm giác thiếu bị phóng đại tới mức tê liệt hoặc thành cái cớ; mặc cảm tự tôn thường che nó. \"Bù trừ\" của Adler khác \"bù trừ\" trong giấc mơ của Jung, và \"mặc cảm\" ở đây khác \"phức cảm\" của Jung.",
       "layout": "flow",
       "tone": "dark",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Adler: mục tiêu hư cấu và lối sống",
+      "title": "La bàn tự vẽ: nó dẫn đường, dù chưa chắc đúng",
       "section": "Adler: huấn luyện viên của can đảm",
       "sources": [
         "S4",
+        "S24",
         "S25",
         "S28",
         "S29"
       ],
       "bullets": [
-        "Mục tiêu hư cấu: hình dung ngầm, chưa chắc đúng: \"đứng nhất mới an toàn\"",
-        "Lối sống hình thành sớm",
-        "Logic riêng: \"không thử thì không thua\"",
-        "Lẽ thường chung: người khác hiểu được"
+        "Mục tiêu hư cấu (fictional goal): hình dung ngầm về điều khiến ta an toàn, ví dụ \"đứng nhất mới an toàn\"",
+        "Lối sống: hình thành từ rất sớm",
+        "Logic riêng: \"Không thử thì không thua\"",
+        "Lẽ thường chung: cách nghĩ người khác hiểu và chia sẻ được"
       ],
-      "notes": "Vô thức theo Adler là phần mục tiêu và lối sống ta chưa hiểu.",
+      "notes": "Adler lấy ý từ Hans Vaihinger: ta sống bằng những hư cấu hữu ích, biết là không hoàn toàn đúng nhưng giúp hành động. Ví dụ của bài là kinh tuyến và vĩ tuyến: không có thật trên mặt đất nhưng giúp tìm đường. Điểm khác của Adler là người ta thường không biết mục tiêu của mình là hư cấu. Từ mục tiêu ấy, trẻ hình thành lối sống, tức kiểu nhìn người, nhìn đời và hành xử; nó khá ổn định nếu không được nhận ra, nhưng ý nghĩa ta gán cho nó có thể được xem lại. Adler gọi là trí tuệ riêng; Dreikurs và Ansbacher về sau gọi là logic riêng. Vô thức theo Adler không phải căn hầm chứa ham muốn mà là phần mục tiêu và lối sống ta chưa hiểu.",
       "layout": "connection-diagram",
       "tone": "light",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Adler: cảm giác cộng đồng, ba nhiệm vụ",
+      "title": "Ba rào chắn ai cũng gặp trên đường chạy",
       "section": "Adler: huấn luyện viên của can đảm",
       "sources": [
         "S4",
@@ -422,75 +440,82 @@
         "S30"
       ],
       "bullets": [
-        "Cộng đồng: sống giữa người khác",
+        "Cộng đồng: sống giữa những người khác",
         "Nghề nghiệp: đóng góp bằng công việc",
-        "Tình yêu: gắn bó thân mật"
+        "Tình yêu: gắn bó thân mật",
+        "Đích: cảm giác cộng đồng. Đường vòng: triệu chứng, viện cớ, đề cao mình"
       ],
-      "notes": "Cảm giác cộng đồng: nhìn bằng mắt, nghe bằng tai, cảm bằng tim người khác. Các nhà Adler về sau thêm hai nhiệm vụ.",
+      "notes": "Cảm giác cộng đồng (Gemeinschaftsgefühl) là cảm giác thuộc về loài người và mong muốn đóng góp. Một cách mô tả quen thuộc: nhìn bằng mắt người khác, nghe bằng tai người khác, cảm bằng tim người khác. Adler xem nó là khả năng bẩm sinh cần được nuôi dưỡng, thường bắt đầu từ gắn bó giữa mẹ và con, và là thước đo của sức khỏe tâm lý. Ba nhiệm vụ cuộc sống là cộng đồng, nghề nghiệp, tình yêu. Theo ông, ai gặp khó khăn tâm lý thì thường đang tránh một trong ba nhiệm vụ. Các nhà Adler về sau thêm nhiệm vụ bản thân và tâm linh; đó không phải bản gốc của Adler. Hình đường chạy và rào chắn là so sánh của bài.",
       "layout": "card-grid",
       "tone": "dark",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Adler: gia đình và trị liệu",
+      "title": "Tưới quá tay hay bỏ khô đều dễ làm cây lệch",
       "section": "Adler: huấn luyện viên của can đảm",
       "sources": [
+        "S4",
         "S8",
         "S23",
+        "S28",
         "S36"
       ],
       "bullets": [
         "Nuông chiều: học rằng người khác phải phục vụ mình",
         "Bỏ mặc: học rằng thế giới lạnh lẽo",
-        "Thứ tự sinh: gợi ý, không phải quy luật (Rohrer 2015)",
-        "Khích lệ, ký ức sớm, \"như thể\" (thử làm như đã có điều mình sợ không có)"
+        "Thứ tự sinh: gợi ý, không phải quy luật. Nghiên cứu 2015 không thấy ảnh hưởng đáng kể lên tính cách",
+        "Khích lệ là trung tâm; ký ức sớm; \"như thể\""
       ],
-      "notes": "Dreikurs phổ biến ý: đứa trẻ hư là đứa trẻ nản lòng, và bốn mục tiêu sai.",
+      "notes": "Adler nêu ba hoàn cảnh dễ dẫn đến lối sống lệch: cơ quan khiếm khuyết, nuông chiều và bỏ mặc. Về thứ tự sinh, một nghiên cứu lớn năm 2015 với khoảng 20.000 người ở Mỹ, Anh và Đức không thấy ảnh hưởng đáng kể lên năm nét tính cách chính, chỉ có chênh lệch rất nhỏ ở trí tuệ. Tuy vậy Adler nhấn mạnh vị trí tâm lý mà trẻ tự cảm nhận, nên nghiên cứu này không bác trực tiếp toàn bộ ý của ông. Trị liệu của Adler gần với giáo dục lại: hai người ngồi đối diện, hỏi về gia đình, ký ức sớm, giấc mơ. Rudolf Dreikurs, người kế tục, phổ biến ý đứa trẻ hư là đứa trẻ nản lòng và sơ đồ bốn mục tiêu sai; sơ đồ đó là của Dreikurs, không phải của Adler.",
       "layout": "lookup-table",
       "tone": "light",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Lý tưởng của Adler: can đảm và hợp tác",
+      "title": "Adler bỏ chiếc thang, chọn vòng tròn",
       "section": "Adler: huấn luyện viên của can đảm",
       "sources": [
         "S4",
+        "S6",
+        "S8",
         "S23",
         "S24"
       ],
       "bullets": [
-        "Can đảm sống bất toàn",
-        "Giá trị nằm ở đóng góp, không ở thứ hạng",
-        "Hợp tác thay cho cạnh tranh",
-        "Nguyên tắc nền: bình đẳng giá trị giữa người với người"
+        "Can đảm sống bất toàn. Hợp tác thay cho cạnh tranh",
+        "Giá trị ở đóng góp, không ở thứ hạng",
+        "Bình đẳng giá trị: trẻ em và người lớn, nam và nữ. Quá khứ không phải bản án",
+        "Bị phê bình: khái niệm rộng, khó đo; thứ tự sinh; \"phản kháng nam tính\"; dễ trách cá nhân quá nhiều"
       ],
-      "notes": "Cách bài tóm. Bị chỉ trích: khái niệm rộng khó đo; thứ tự sinh; phản kháng nam tính.",
+      "notes": "Can đảm và hợp tác là cách bài tóm lý tưởng của Adler, không phải lời tự nhận. Can đảm là chấp nhận có thể sai mà vẫn bước tới; giá trị của một người nằm ở đóng góp, không ở việc hơn người. Vì hành vi hướng về mục tiêu mà ta có thể đổi, mỗi người có thể thay lối sống. Theo một số học giả, ông lạc quan hơn Freud về khả năng thay đổi. Phê bình: khái niệm cảm giác cộng đồng và lối sống khó kiểm tra, Popper cũng xếp Adler vào nhóm lý thuyết khó bác bỏ; nhiều tài liệu nền là lời kể của chính ông và học trò. Khái niệm phản kháng nam tính bị một số học giả cho là mang định kiến thời đại, và việc nhấn mạnh trách nhiệm cá nhân có thể xem nhẹ sinh học và hoàn cảnh (diễn giải).",
       "layout": "one-highlighted-sentence",
       "tone": "dark",
       "chapter": "Freud, Jung và Adler"
     },
     {
-      "title": "Ba quan niệm về con người",
+      "title": "Năm câu hỏi cũ, ba lời đáp",
       "section": "Ba triết học về con người",
       "sources": [
         "S4",
+        "S9",
         "S13",
-        "S18"
+        "S18",
+        "S44"
       ],
       "bullets": [
-        "Con người: Freud: bản năng · Jung: hành trình trọn vẹn · Adler: hướng mục tiêu",
-        "Tự do: Freud: hiểu nguyên nhân · Jung: giới hạn bởi vô thức · Adler: ý nghĩa ta gán",
-        "Đau khổ: Freud: xung đột nén · Jung: lệch lạc · Adler: nản lòng",
-        "Sống tốt: Freud: sự thật · Jung: trọn vẹn · Adler: can đảm, hợp tác",
+        "Con người: Freud: sinh vật bản năng · Jung: hành trình trọn vẹn · Adler: hướng mục tiêu, cùng người khác",
+        "Tự do: Freud: khi hiểu nguyên nhân · Jung: vô thức có sức riêng · Adler: ta gán nghĩa cho hoàn cảnh",
+        "Đau khổ: Freud: xung đột bị nén · Jung: tâm hồn lệch · Adler: nản lòng, né nhiệm vụ",
+        "Sống tốt: Freud: nhìn thấy sự thật · Jung: trọn vẹn, có ý nghĩa · Adler: can đảm, có ích",
         "Người chữa: Freud: nhà khảo cổ · Jung: người dẫn đường · Adler: huấn luyện viên"
       ],
-      "notes": "Bốn câu hỏi triết học và một câu hỏi về nghề chữa bệnh. Đây là tổng hợp của bài.",
+      "notes": "Bảng này là tổng hợp của bài, không phải lập trường mỗi người từng phát biểu thành hệ thống. Về tự do: Freud cho rằng mọi ý nghĩ đều có nguyên nhân, và tự do là phần ta giành thêm khi hiểu nguyên nhân, ví dụ biết mình hay cáu khi đói thì ăn trước buổi họp. Với Jung, cái tôi có thể hợp tác hoặc chống lại sự phát triển của tâm hồn, nhưng vô thức có sức riêng (diễn giải). Với Adler, hoàn cảnh và quá khứ chỉ là nguyên liệu; ý nghĩa ta gán cho chúng mới quyết định hướng đi. Nhãn quyết định luận mềm là của người đọc sau. Tóm một câu: Freud giúp gỡ rối quá khứ, Jung đồng hành vào chiều sâu, Adler giúp can đảm hướng về phía trước cùng người khác.",
       "layout": "lookup-table",
       "tone": "light",
       "chapter": "Ba triết học và quan hệ giữa ba người"
     },
     {
-      "title": "Quan hệ và các mốc 1902–1914",
+      "title": "Ba tuyến tàu chung ga, rồi rẽ",
       "section": "Quan hệ giữa Freud, Jung và Adler",
       "sources": [
         "S1",
@@ -498,20 +523,20 @@
         "S5"
       ],
       "bullets": [
-        "1902: nhóm thảo luận quanh Freud",
-        "3/1907: Freud gặp Jung, 13 giờ",
-        "1909: cùng sang Clark University",
-        "1910: Jung chủ tịch IPA; Adler chủ tịch hội Vienna",
-        "1911: Adler rời hội",
-        "1913–14: thư từ chấm dứt; Jung rời hiệp hội"
+        "1902: nhóm thảo luận tại nhà Freud",
+        "1906: Jung gửi công trình. 3/1907: Freud gặp Jung, nói chuyện khoảng 13 tiếng",
+        "1909: Freud và Jung cùng sang Clark (Mỹ)",
+        "1910: Jung chủ tịch hội quốc tế, Adler chủ tịch hội Vienna",
+        "1911: Adler rời hội; sau đó lập Tâm lý học cá nhân",
+        "1913–14: hết thư từ; Jung rời hiệp hội"
       ],
-      "notes": "Năm có thể lệch theo nguồn. 13 giờ là theo lời kể của Jung.",
+      "notes": "Các mốc là sự kiện, nhưng năm có thể lệch theo nguồn. Nhóm họp vào thứ Tư ở nhà Freud năm 1902 đổi tên thành Hội Phân tâm Vienna năm 1908. Con số nói chuyện khoảng 13 tiếng nói chuyện là theo lời Jung. Ảnh hưởng không một chiều: Freud là nguồn chung, nhưng Jung đem lại uy tín học thuật và chỗ đứng quốc tế, còn Adler đem lại góc nhìn xã hội và giáo dục. Adler trình bày bản năng gây hấn năm 1908, lúc đó Freud bác; từ 1920 Freud đưa dần sự gây hấn vào lý thuyết, và ông nhắc Sabina Spielrein như người đã nói trước về ý gần với nó. Adler có tác động gián tiếp hay không vẫn là diễn giải.",
       "layout": "timeline",
       "tone": "dark",
       "chapter": "Ba triết học và quan hệ giữa ba người"
     },
     {
-      "title": "Hai cuộc chia tay",
+      "title": "Hai cây cầu gãy ở hai chỗ khác nhau",
       "section": "Quan hệ giữa Freud, Jung và Adler",
       "sources": [
         "S1",
@@ -520,92 +545,102 @@
         "S35"
       ],
       "bullets": [
-        "Adler (1911): tự ti và xã hội trên tính dục",
-        "Jung (1911–14): libido là năng lượng chung, thêm thần thoại",
-        "Lời hai bên: Freud thấy bỏ cốt lõi, lo thần bí",
-        "Diễn giải: xung đột vị thế cũng góp phần"
+        "Adler, 1911: trẻ lớn lên bằng cách vượt cảm giác yếu kém, và nhờ quan hệ xã hội",
+        "Jung, 1911–14: libido là năng lượng sống chung; thần thoại, tôn giáo cũng quan trọng",
+        "Freud đáp: Adler bỏ mất cốt lõi; ông lo Jung nghiêng về thần bí",
+        "Diễn giải: với Adler, xung đột vị thế cũng góp phần; Jung không muốn làm \"người thừa kế\""
       ],
-      "notes": "Jung và Adler không cộng tác sâu. Jung cho rằng lý thuyết Freud hướng ngoại, lý thuyết Adler hướng nội.",
+      "notes": "Các câu trong ô là diễn đạt lại, không phải trích nguyên văn. Adler từ chức chủ tịch Hội Vienna năm 1911 rồi rời hội cùng một nhóm người ủng hộ; ông chê cách làm của Freud là cứng nhắc. Freud từng coi Jung là người có thể kế tục; Jung công bố Biến hóa và biểu tượng của libido năm 1911–1912, thư từ chấm dứt đầu 1913, và ông rời hiệp hội năm 1914. Diễn giải: Jung không muốn đứng vai người thừa kế. Jung và Adler không cộng tác sâu; điểm chung là không chấp nhận tính dục làm trung tâm duy nhất. Jung còn cho rằng lý thuyết của Freud mang thái độ hướng ngoại, của Adler mang thái độ hướng nội; đó là diễn giải của chính ông.",
       "layout": "two-column-comparison",
       "tone": "light",
       "chapter": "Ba triết học và quan hệ giữa ba người"
     },
     {
-      "title": "Tám trục: bốn trục đầu",
+      "title": "Tám trục, phần 1: ta bị gì đẩy, gì kéo?",
       "section": "So sánh theo tám trục",
       "sources": [
         "S4",
+        "S10",
         "S12",
         "S13",
         "S18"
       ],
       "bullets": [
-        "Động lực: Freud: bản năng · Jung: trọn vẹn · Adler: vươn lên",
-        "Vô thức: Freud: ham muốn bị nén · Jung: cá nhân + tập thể · Adler: mục tiêu chưa hiểu",
-        "Hướng nhìn: Freud: quá khứ · Jung: cả hai · Adler: mục đích",
-        "Tính dục: Freud: trung tâm · Jung: một dạng năng lượng · Adler: một lĩnh vực"
+        "Điều gì thúc đẩy ta? Freud: bản năng · Jung: nhu cầu trọn vẹn · Adler: vươn từ thiếu tới đủ",
+        "Vô thức là gì? Freud: nhất là ham muốn, ký ức bị nén · Jung: phần riêng, cộng nền chung · Adler: mục tiêu chưa hiểu",
+        "Nhìn về phía nào? Freud: quá khứ · Jung: cả hai · Adler: mục đích",
+        "Tính dục đứng ở đâu? Freud: trung tâm · Jung: một dạng năng lượng · Adler: một lĩnh vực của lối sống"
       ],
-      "notes": "Cột: Freud, Jung, Adler.",
+      "notes": "Mỗi ô là một trục, mỗi màu một người. Ở trục vô thức, nói vô thức của Freud là cái bị nén chỉ là cách nói rút gọn: vô thức rộng hơn, gồm cả điều chưa bao giờ vào ý thức. Ở trục thời gian, Freud hỏi vì sao, Adler hỏi để làm gì, Jung hỏi điều này đang gọi mình đi đâu. Adler nhấn mạnh mục đích dù lối sống hình thành sớm. Ở trục tính dục, Jung vẫn thừa nhận tính dục quan trọng nhưng không coi nó là chìa khóa của mọi thứ (nhận định chung của bài). Adler không phủ nhận tính dục; ví dụ minh họa của bài: người sợ gần gũi có thể đang tránh nhiệm vụ tình yêu vì sợ thất bại.",
       "layout": "lookup-table",
       "tone": "dark",
       "chapter": "So sánh"
     },
     {
-      "title": "Tám trục: bốn trục sau",
+      "title": "Tám trục, phần 2: đọc ngang để theo một người",
       "section": "So sánh theo tám trục",
       "sources": [
         "S2",
+        "S4",
         "S14",
+        "S17",
         "S18",
         "S23",
+        "S34",
+        "S37",
         "S38"
       ],
       "bullets": [
-        "Xã hội: Freud: kiềm chế và gắn kết · Jung: persona · Adler: cộng đồng",
-        "Giấc mơ, tôn giáo: Freud: cải trang · Jung: thông điệp · Adler: diễn tập cảm xúc cho mục tiêu",
-        "Trị liệu: Freud: liên tưởng · Jung: biểu tượng · Adler: khích lệ",
-        "Gốc rối loạn: Freud: xung đột nén · Jung: mất cân bằng · Adler: nản lòng"
+        "Xã hội: Freud: kiềm chế và gắn kết · Jung: persona · Adler: trung tâm",
+        "Giấc mơ, tôn giáo: Freud: cải trang, ảo tưởng · Jung: thông điệp, tự nhiên · Adler: diễn tập cảm xúc",
+        "Trị liệu: Freud: liên tưởng, chuyển di · Jung: đối thoại, biểu tượng · Adler: khích lệ, lối sống",
+        "Gốc rối loạn: Freud: xung đột nén · Jung: mất cân bằng · Adler: nản lòng, cô lập"
       ],
-      "notes": "Mỗi thẻ gồm ba dòng: Freud, Jung, Adler.",
+      "notes": "Với Freud, xã hội vừa kiềm chế bản năng vừa nhờ Eros mà gắn kết, nên văn minh có giá bằng bất mãn. Jung quan tâm trước hết tới thế giới bên trong và cảnh giác tâm lý đám đông, nhưng cá thể hóa không tách người ta khỏi xã hội. Với Adler, sống cùng và vì người khác là thước đo trung tâm. Về giấc mơ, Adler xem đó là buổi diễn tập cảm xúc cho mục tiêu của lối sống. Bài không có nguồn đủ để tóm lập trường của Adler về tôn giáo, nên không suy ra ông phủ nhận hay đề cao nó. Về gốc rối loạn, Adler nêu mặc cảm tự ti quá mức và thiếu cảm giác cộng đồng; nuông chiều hay bỏ mặc làm nặng thêm.",
       "layout": "card-grid",
       "tone": "light",
       "chapter": "So sánh"
     },
     {
-      "title": "Bảng tóm tắt",
+      "title": "Ba ngôi nhà, mỗi nhà sáu tầng",
       "section": "Bảng tóm tắt so sánh",
       "sources": [
-        "S4"
+        "S2",
+        "S4",
+        "S13",
+        "S17",
+        "S18",
+        "S37"
       ],
       "bullets": [
-        "Xuất phát: Freud: sinh lý học · Jung: triết học Đức · Adler: y học xã hội",
-        "Hình ảnh con người: Freud: bản năng · Jung: trọn vẹn · Adler: hướng mục tiêu",
-        "Vô thức: Freud: nén · Jung: tập thể · Adler: mục tiêu chưa hiểu",
-        "Trị liệu: Freud: liên tưởng · Jung: biểu tượng · Adler: khích lệ",
-        "Lý tưởng: Freud: sự thật · Jung: trọn vẹn · Adler: can đảm, hợp tác",
-        "Người trị liệu: Freud: nhà khảo cổ · Jung: người dẫn đường · Adler: huấn luyện viên"
+        "Xuất phát: Freud: sinh lý học · Jung: triết học Đức, tâm thần học, huyền học · Adler: y học xã hội, triết học \"như thể\" của Vaihinger",
+        "Con người: Freud: sinh vật bản năng · Jung: hành trình trọn vẹn · Adler: xã hội, hướng mục tiêu",
+        "Vô thức: Freud: ham muốn, ký ức bị nén · Jung: cá nhân + tập thể · Adler: mục tiêu chưa hiểu",
+        "Trị liệu: Freud: liên tưởng, chuyển di · Jung: đối thoại, biểu tượng · Adler: khích lệ, lối sống",
+        "Người chữa là: Freud: nhà khảo cổ · Jung: người dẫn đường · Adler: huấn luyện viên",
+        "Lý tưởng: Freud: sự thật · Jung: trọn vẹn · Adler: can đảm, hợp tác"
       ],
-      "notes": "Bản đầy đủ nhiều hàng hơn nằm trong lesson.md.",
+      "notes": "Đây là bảng tra nhanh, vẽ thành ba ngôi nhà. Đọc từ nền lên: mỗi người xuất phát từ một nền khác nhau, nên nhìn con người khác nhau, hiểu vô thức khác nhau, chữa khác nhau và cuối cùng hướng tới một lý tưởng khác nhau. Đọc ngang một tầng để so ba người, đọc dọc một nhà để thấy mỗi hệ thống liền mạch ra sao. Sáu hàng này được chọn từ bảng mười hai hàng trong bài; các hàng về động lực, hướng nhìn, tính dục, xã hội, giấc mơ và gốc rối loạn đã có ở hai trang trước. Dòng lý tưởng là cách bài tóm, không phải lời tự nhận. Ô vô thức của Freud là cách nói rút gọn, vì vô thức của ông rộng hơn cái bị nén.",
       "layout": "lookup-table",
       "tone": "dark",
       "chapter": "So sánh"
     },
     {
-      "title": "Hai tình huống, ba cách giải thích",
+      "title": "Hai tình huống, mỗi người hỏi một câu khác",
       "section": "Hai tình huống, ba cách giải thích",
       "sources": [],
       "bullets": [
-        "Freud: Sợ thất bại: xung đột cũ, siêu ngã chấm điểm. Không dám từ chối sếp: sếp gợi hình ảnh người cha",
-        "Jung: Sợ thất bại: mặt nạ phải giỏi, yếu đuối ở bóng tối. Với sếp: persona người tốt che cơn giận",
-        "Adler: Sợ thất bại: né để khỏi bẽ mặt. Với sếp: \"để được yêu thì phải chiều\""
+        "Freud: có xung đột cũ nào quay lại? Sếp giống ai ngày xưa?",
+        "Jung: phần nào bị đẩy vào bóng tối? Cơn giận trốn ở đâu?",
+        "Adler: né để được gì? Chiều người để làm gì?"
       ],
-      "notes": "Tình huống 1: sợ thất bại, né thử thách. Tình huống 2: nhường nhịn, không dám nói không với sếp. Ví dụ minh họa suy ra từ khái niệm, không phải ca bệnh; cả ba đọc từ bên trong người đó, không loại trừ sếp thật sự áp đặt.",
+      "notes": "Tình huống một: một người luôn sợ thất bại và né thử thách. Tình huống hai: một người luôn nhường nhịn, không dám nói không với sếp. Các cách đọc này suy ra từ khái niệm của mỗi người, không phải điều họ từng viết về đúng tình huống đó, và một nhà trị liệu thực tế có thể làm khác. Theo hướng Freud, cơn tức bị nén có thể chuyển thành mệt mỏi, đau đầu hoặc bùng phát ở nơi khác. Theo hướng Jung, bóng tối không được nhìn có thể bị phóng chiếu lên người khác. Theo hướng Adler, cần khích lệ và thử lại từng bước. Cả ba cách đọc đều tập trung vào bên trong người đó, không loại trừ khả năng người sếp thật sự áp đặt; tình huống thật cần xét cả yếu tố ấy.",
       "layout": "card-grid",
       "tone": "light",
       "chapter": "So sánh"
     },
     {
-      "title": "Phê bình: điều bị chỉ trích và điều còn lại",
+      "title": "Cân lại: điều bị chỉ trích, điều còn lại",
       "section": "Phê bình và hạn chế",
       "sources": [
         "S6",
@@ -615,105 +650,107 @@
         "S27"
       ],
       "bullets": [
-        "Khó kiểm chứng (Popper, Grünbaum)",
-        "Dữ liệu là ca bệnh, không đối chứng",
-        "Nguyên mẫu khó đo; thứ tự sinh không được ủng hộ",
-        "Xử lý ngoài ý thức vẫn được ghi nhận (1987)",
-        "Liệu pháp tâm động học có hiệu quả (2010)",
-        "Bài không có nguồn so sánh trị liệu theo Jung hay Adler"
+        "Khó bác bỏ (Popper); bằng chứng dễ nhiễm gợi ý (Grünbaum)",
+        "Dữ liệu chủ yếu là ca do người chữa chọn và kể, không có nhóm đối chứng; mẫu của Freud hẹp",
+        "Nguyên mẫu khó đo. Thứ tự sinh: nghiên cứu 2015 không ủng hộ khuôn mẫu này",
+        "Nhiều xử lý tâm lý diễn ra ngoài ý thức (bài năm 1987)",
+        "Liệu pháp tâm động học: hiệu quả cỡ các liệu pháp khác (tổng hợp 2010, còn tranh luận)",
+        "Trị liệu theo Jung hay Adler: bài không có nguồn so sánh"
       ],
-      "notes": "Bên trái bị chỉ trích, bên phải còn giá trị. Bài không đo mức hiệu quả của trị liệu theo Jung hay Adler.",
+      "notes": "Popper dùng Freud và Adler làm ví dụ về lý thuyết giải thích được mọi hành vi: cả người cứu lẫn người đẩy một đứa trẻ xuống nước đều giải thích được, nên không có kết quả nào làm lý thuyết sai. Grünbaum phản bác: lý thuyết Freud có thể kiểm chứng về nguyên tắc, nhưng bằng chứng trong buổi phân tích dễ bị chính nhà trị liệu gợi ý. Các giai đoạn tâm tính dục, bản năng chết và quan điểm về nữ giới của Freud, ranh giới khoa học và thần bí cùng tranh cãi thập niên 1930 của Jung cũng bị phê phán. Bên kia, tâm lý học nhận thức ghi nhận nhiều xử lý ngoài ý thức, nhưng không xác nhận nội dung cụ thể như ham muốn bị nén, nguyên mẫu hay lối sống ngầm. Hình cái cân chỉ để xếp ý.",
       "layout": "two-column-comparison",
       "tone": "dark",
       "chapter": "Phê bình, ảnh hưởng và kết luận"
     },
     {
-      "title": "Ảnh hưởng đến ngày nay",
+      "title": "Ba dòng sông vẫn chảy tới hôm nay",
       "section": "Ảnh hưởng đến ngày nay",
       "sources": [
-        "S1",
         "S7",
         "S15",
         "S16",
+        "S17",
         "S18",
         "S36",
         "S37",
         "S52",
+        "S58",
         "S59"
       ],
       "bullets": [
-        "Freud: từ vựng nén, phòng vệ; liệu pháp tâm động học; gắn bó (Bowlby) là nhánh riêng",
-        "Jung: hướng nội, hướng ngoại, persona, bóng tối; MBTI do người khác phát triển",
-        "Adler: khích lệ và hậu quả tự nhiên trong nuôi dạy con (Dreikurs)"
+        "Freud: \"nén\", \"phòng vệ\"; liệu pháp tâm động học; thuyết gắn bó của Bowlby là nhánh tách riêng",
+        "Jung: hướng nội, hướng ngoại, mặt nạ, bóng tối; nửa sau cuộc đời; MBTI do Briggs và Myers phát triển",
+        "Adler: mục tiêu, bối cảnh; khích lệ, hợp tác; nuôi dạy con do Dreikurs phổ biến"
       ],
-      "notes": "Mỗi ý hoặc có nguồn hoặc là diễn giải. Bài không đo mức ảnh hưởng lên văn học hay các liệu pháp khác.",
+      "notes": "Từ Freud: từ vựng như nén, phòng vệ, và việc xem nói chuyện là phương pháp chữa; liệu pháp tâm động học có hiệu quả tương đương nhiều liệu pháp khác theo một tổng quan năm 2010, dù cách tổng hợp còn tranh luận. Thuyết gắn bó của John Bowlby xuất phát từ giới phân tâm học nhưng bác thuyết bản năng của Freud và dựa vào tập tính học. Từ Jung: hướng nội, hướng ngoại, persona, bóng tối; bàn luận về nửa sau cuộc đời có thể xem là tiền thân của khái niệm khủng hoảng giữa đời, thuật ngữ do Elliott Jaques đặt năm 1965 (diễn giải). Từ Adler: khích lệ, hợp tác và hậu quả tự nhiên trong nuôi dạy con, do Dreikurs phổ biến. Bài không đo mức ảnh hưởng, nên các ý này không phải số liệu.",
       "layout": "card-grid",
       "tone": "light",
       "chapter": "Phê bình, ảnh hưởng và kết luận"
     },
     {
-      "title": "Hiểu lầm thường gặp",
+      "title": "Bảy câu hay nghe, và chỗ cần sửa",
       "section": "Hiểu lầm thường gặp và cách giải thích cho người khác",
       "sources": [
+        "S7",
         "S10",
         "S12",
         "S27",
-        "S52"
+        "S52",
+        "S55"
       ],
       "bullets": [
-        "Freud không nghĩ mọi thứ đều là tính dục",
-        "Tảng băng chìm không phải câu của Freud",
-        "MBTI không phải của Jung",
-        "Adler không nói tự ti là xấu",
-        "Ba người không cùng một trường phái",
-        "Họ là bác sĩ, nhưng học thuyết có quan điểm triết học"
+        "Freud: mọi thứ đều là tính dục? Nghĩa của ông rộng hơn, và còn các bản năng khác",
+        "Tảng băng chìm là của Freud? Là ẩn dụ phổ biến về sau",
+        "MBTI là của Jung? Do hai người khác làm ra từ ý tưởng của Jung",
+        "Adler nói tự ti là xấu? Tự ti là bình thường, là động lực",
+        "Ba người cùng một trường phái? Là triết gia? Ba hệ thống khác nhau; họ là bác sĩ",
+        "Phân tâm học bị bác bỏ hoàn toàn? Nhiều giả thuyết không được ủng hộ, vài ý nền còn giá trị"
       ],
-      "notes": "Còn một câu hỏi tranh luận: Jung là nhà thần bí hay nhà khoa học?",
+      "notes": "Hiểu lầm thứ nhất: nghĩa tính dục của Freud rộng hơn nhiều; trước 1920 ông còn có bản năng tự bảo tồn, về sau thêm bản năng gây hấn. Hiểu lầm thứ tư: theo Adler, vấn đề không phải cảm giác tự ti mà là phản ứng sai hướng với nó. Hiểu lầm thứ sáu: họ là bác sĩ, nhưng học thuyết ngầm chứa quan điểm về con người, tự do và ý nghĩa. Hiểu lầm thứ bảy quá đơn giản: nhiều giả thuyết cụ thể không được ủng hộ, nhưng ý về xử lý ngầm, quan hệ sớm và hiệu quả của liệu pháp nói chuyện vẫn có giá trị. Còn một câu hỏi thật sự tranh luận: Jung là nhà thần bí hay nhà khoa học? Ông tự gọi mình là nhà thực nghiệm, nhưng học giả chưa thống nhất.",
       "layout": "numbered-rows",
       "tone": "dark",
       "chapter": "Phê bình, ảnh hưởng và kết luận"
     },
     {
-      "title": "Giải thích trong hai phút: một ngôi nhà",
+      "title": "Kể lại trong hai phút: một ngôi nhà",
       "section": "Hiểu lầm thường gặp và cách giải thích cho người khác",
       "sources": [],
       "bullets": [
-        "Freud: kiểm tra tầng hầm",
-        "Jung: tầng hầm thông xuống nền móng chung của loài người",
-        "Adler: ngôi nhà dùng để làm gì, ai sống ở đó",
-        "Ba câu mô phỏng là lời minh họa của bài"
+        "Freud: tầng hầm. Xuống đó, nhìn rõ, để bớt bị điều khiển mà không hay",
+        "Jung: nền móng mọi con người cùng thừa hưởng. Đi hết ngôi nhà, từ hầm tới gác mái",
+        "Adler: cánh cửa. Can đảm bước ra, hợp tác với người xung quanh"
       ],
-      "notes": "Hình ảnh chỉ gợi nhớ; không nói ai đi sâu hơn ai. Nền móng chung của Jung là thứ thừa hưởng, không phải cộng đồng của Adler.",
+      "notes": "Dùng trang này để kể lại bài cho người khác trong hai phút. Freud kiểm tra tầng hầm, nơi chứa những điều ta không dám nhìn và âm thầm ảnh hưởng cả ngôi nhà. Jung cũng quan tâm tầng hầm, rồi tin rằng bên dưới còn một nền móng mà mọi ngôi nhà cùng thừa hưởng. Nền móng chung này là thứ thừa hưởng của loài người, không phải cộng đồng hàng xóm của Adler. Adler quan tâm ngôi nhà dùng để làm gì: ai sống trong đó, họ bước ra cửa thế nào, quan hệ với hàng xóm ra sao. Ba câu mô phỏng do bài soạn, không phải lời của họ. Hình ảnh chỉ để gợi nhớ, không nói ai đi sâu hay nông hơn ai.",
       "layout": "connection-diagram",
       "tone": "light",
       "chapter": "Phê bình, ảnh hưởng và kết luận"
     },
     {
-      "title": "Nhớ mỗi người một câu",
+      "title": "Tự kiểm tra: nhìn dụng cụ, nhớ ra ai?",
       "section": "Kết luận",
       "sources": [],
       "bullets": [
-        "Freud: bản năng và quá khứ đẩy ta đi; nhà khảo cổ",
-        "Jung: hành trình trọn vẹn qua biểu tượng; người dẫn đường",
-        "Adler: vươn tới mục tiêu cùng người khác; huấn luyện viên",
-        "Chung: điều ta không nhận ra vẫn tác động",
-        "Dùng: ba góc nhìn, không kết luận ai đúng"
+        "Freud: bản năng và quá khứ chưa giải quyết đẩy ta. Đối diện sự thật",
+        "Jung: đời người là hành trình trở nên trọn vẹn. Trọn vẹn thay vì hoàn hảo",
+        "Adler: ta vươn tới mục tiêu, cùng người khác. Can đảm và hợp tác",
+        "Điểm chung: điều ta không nhận ra vẫn tác động, và nói chuyện có thể chữa lành",
+        "Ba góc nhìn để đặt câu hỏi. Bài không kết luận ai đúng"
       ],
-      "notes": "Chúng không luôn tương thích và không có bằng chứng ngang nhau.",
+      "notes": "Che phần chữ, nhìn xẻng, đèn và còi, rồi nói lại mỗi người một câu. Xẻng là nhà khảo cổ Freud, đèn là người dẫn đường Jung, còi là huấn luyện viên Adler. Sau đó thử ba câu hỏi của bài: Freud và Adler khác nhau ở chỗ nào khi giải thích một nỗi sợ? Vì sao Jung coi giữa đời là bước ngoặt? Vì sao nói ba người khác quan niệm về con người chứ không chỉ khác kỹ thuật? Chưa trả lời được câu nào thì quay lại trang 33, 18 và 27. Ba cách nhìn không luôn tương thích và không có bằng chứng ngang nhau; bài không kết luận ai đúng. Dùng chúng để đặt câu hỏi, không để chẩn đoán.",
       "layout": "layers",
       "tone": "dark",
       "chapter": "Phê bình, ảnh hưởng và kết luận"
     },
     {
-      "title": "Lưu ý",
+      "title": "Bài này để hiểu, không để chữa",
       "section": "Lưu ý",
       "sources": [],
       "bullets": [
-        "Bài về lịch sử và ý tưởng, không phải lời khuyên y tế",
-        "Ví dụ chỉ để minh họa, không chẩn đoán",
-        "Lo âu kéo dài: gặp bác sĩ hoặc chuyên gia tâm lý"
+        "Đọc để hiểu lịch sử và ý tưởng. Không phải lời khuyên y tế",
+        "Không dùng để chẩn đoán: các ví dụ chỉ là minh họa",
+        "Lo âu kéo dài, ảnh hưởng công việc và đời sống: gặp bác sĩ hoặc chuyên gia tâm lý"
       ],
-      "notes": "Nhiều chi tiết tiểu sử dựa trên tự truyện và tiểu sử, cần đọc như diễn giải. Bài chưa đối chiếu từng chi tiết với bản gốc.",
+      "notes": "Bài này nhằm hiểu lịch sử và ý tưởng, không phải lời khuyên y tế. Ví dụ sợ thất bại hay nhường nhịn sếp chỉ để minh họa, không phải chẩn đoán. Nỗi sợ hoặc lo âu kéo dài, ảnh hưởng đến công việc và đời sống, nên được trao đổi với bác sĩ hoặc chuyên gia tâm lý. Nhiều chi tiết tiểu sử, nhất là về tuổi thơ và các ảnh hưởng triết học, dựa trên tự truyện và tiểu sử do người trong cuộc hoặc người đời sau viết, nên cần được đọc như diễn giải. Bài chưa đối chiếu từng chi tiết với bản gốc; người muốn trích lại nên kiểm tra nguồn.",
       "layout": "one-highlighted-sentence",
       "tone": "light",
       "chapter": "Phê bình, ảnh hưởng và kết luận"
@@ -784,13 +821,12 @@
         "S60"
       ],
       "bullets": [
-        "S1–S6: Ellenberger; Freud 1900; Jung tự truyện; Adler 1927; Freud–Jung thư từ; Popper",
-        "S7–S8, S26–S27: Shedler 2010; Rohrer 2015; Grünbaum 1984; Kihlstrom 1987",
-        "S9–S15, S31, S37–S38, S43–S47, S54–S56, S60: Freud và các nguồn về Freud",
-        "S16–S20, S32–S35, S48–S49, S51–S52, S57: Jung và các nguồn về Jung",
-        "S21–S25, S28–S30, S36, S40, S50, S58–S59: Adler, Vaihinger, Adlerpedia, Dreikurs, Bowlby, Jaques"
+        "Freud: S2, S9–S15, S26, S31, S37–S38, S41–S47, S53–S56, S60",
+        "Jung: S3, S5, S16–S20, S32–S35, S39, S48–S49, S51–S52, S57",
+        "Adler: S4, S8, S21–S25, S28–S30, S36, S40, S50",
+        "Chung: S1, S6, S7, S27, S58, S59"
       ],
-      "notes": "Danh sách đầy đủ có tên sách, năm và URL ở mục Nguồn tham khảo của lesson.md.",
+      "notes": "Trang này xếp 60 nguồn theo màu của người mà nguồn nói tới: đỏ cho Freud, xanh lam cho Jung, vàng cho Adler, xám cho nguồn chung. Tên trên trang đã rút gọn hoặc dịch gần nghĩa; tên gốc đầy đủ, nhà xuất bản và năm nằm ở mục Nguồn tham khảo của bài. Sáu dòng gạch chân bấm được là S7, S8 và bốn trang Adlerpedia: S28, S29, S30, S40. Các nguồn còn lại là sách và bài báo mà bài chưa ghi địa chỉ mạng. Nguồn nhiều loại khác nhau: tác phẩm gốc, thư từ, tự truyện, tiểu sử và nghiên cứu, nên mức tin cậy cho mỗi loại ý cũng khác nhau.",
       "layout": "lookup-table",
       "tone": "dark",
       "chapter": "Nguồn tham khảo"

@@ -1,0 +1,10 @@
+S('PAGE',10,DK[0],C2,X2,'Một dòng năng lượng, năm chặng, hai lực kéo','Libido: năng lượng của bản năng tính dục theo nghĩa rộng, gồm cả khoái cảm thể xác và gắn bó.','Nguồn: [S10][S12][S45][S55]. Phê bình: nhận định chung của bài',{k:1});
+L(128,420,1720,420,F,64);GG(1704,350,140,120,3,F,{a:90,s:0});
+const a=[['Miệng','Bú mút, gắn bó đầu tiên'],['Hậu môn','Tập kiểm soát, gặp quy tắc'],['Dương vật','Quyến luyến cha hoặc mẹ (phức cảm Oedipus)'],['Tiềm ẩn','Học tập, bạn bè'],['Sinh dục','Quan hệ người lớn']];
+a.forEach(([t,b],i)=>{const x=110+i*320;E(x+40,320,200,200,i==2?W:'#F3D3C6',{w:6});T(x+40,340,200,160,(i+1)+'\n'+t,32,I,{b:1,c:1});T(x-5,528,290,100,b,27,W,{c:1,t:1})});
+T(96,232,1728,56,'Năm giai đoạn: sơ đồ do giáo trình tóm lại, Freud không liệt kê đủ ở một chỗ',30,'#F3D3C6');
+B(96,634,1728,72,'#F3D3C6','Ý năng lượng "kẹt" ở một chặng rồi định hình tính cách: hầu như không được bằng chứng hiện đại ủng hộ',30);
+E(900,780,120,120,W);T(900,780,120,120,'1920',36,I,{b:1,c:1});
+Q(96,744,470,190,F,'Bản năng sống (Eros)','Gom cả libido lẫn nhu cầu tự bảo tồn',W);
+Q(1354,744,470,190,'#1C1210','Bản năng chết','Lực kéo về trạng thái yên tĩnh, vô cơ. Gây tranh cãi',W,28,{s:W});
+L(890,840,604,840,W,16,{a:1,z:44});L(1030,840,1328,840,W,16,{a:1,z:44});

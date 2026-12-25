@@ -1,0 +1,11 @@
+S('PAGE',23,TI[2],C2,X2,'La bàn tự vẽ: nó dẫn đường, dù chưa chắc đúng','Mục tiêu hư cấu (fictional goal): hình dung ngầm về điều khiến ta an toàn.','Nguồn: [S4][S24][S25][S28][S29]. "Như thể": ý của Hans Vaihinger. Bản đồ: so sánh của bài');
+R(96,232,1140,600,W,{r:8});for(let i=1;i<6;i++)L(96+i*190,240,96+i*190,824,'#C9D3D1',4,{d:1});for(let i=1;i<4;i++)L(104,232+i*150,1228,232+i*150,'#C9D3D1',4,{d:1});
+PP([180,760,420,760,520,640,760,640,850,500,960,420],D,40);PP([180,760,420,760,520,640,760,640,850,500,960,420],I,5,{d:1});
+E(120,640,110,110,'#F6D3B3');T(120,640,110,110,'🧒',70,I,{c:1});T(250,776,520,48,'Lối sống: hình thành từ rất sớm',30,I,{b:1});
+E(890,250,310,230,'#FFF1CB',{d:1,w:7});T(910,262,270,60,'⭐',50,I,{c:1});T(905,318,280,130,'"Đứng nhất\nmới an toàn"',36,I,{b:1,c:1});
+E(150,256,260,260,D,{w:8,sh:8});E(182,288,196,196,W);L(280,386,212,424,'#9AA8AB',20);L(280,386,326,360,I,18,{a:1,z:48});E(268,374,24,24,W);
+T(430,262,420,160,'Mục tiêu hư cấu là chiếc la bàn chỉ tới ngôi sao tự vẽ',32,I,{b:1});
+const q=(y,f,a,b,o)=>{R(1290,y,534,284,f,{sh:8});T(1314,y+14,490,54,a,34,I,{b:1});T(1314,y+72,490,200,b,32,I,{t:1})};
+q(232,'#F0D9A8','Logic riêng','"Không thử thì không thua."\n\nChỉ có lý với riêng mình, để bảo vệ ngôi sao ấy.');
+q(548,W,'Lẽ thường chung','Cách nghĩ người khác hiểu và chia sẻ được, gắn với lợi ích chung.');
+B(96,852,1520,86,D,'Vô thức theo Adler: phần mục tiêu và lối sống của mình mà ta chưa hiểu.',34);

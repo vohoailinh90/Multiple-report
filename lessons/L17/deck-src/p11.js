@@ -1,4 +1,4 @@
-Z('PAGE',11,2,'350–450°C: đáy cốc gần như trống','Kính lúp phóng to đáy cốc để thấy ai còn ở lại.','Nguồn: [S1] số liệu, ±2%; [S4] trên 360°C ammelide phân hủy');
+Z('PAGE',11,2,'350–450°C: đáy cốc gần như trống','Kính lúp phóng to đáy cốc. Tổng lệch với cộng từng chất: nằm trong sai số ±2%.','Nguồn: [S1] số liệu, ±2%; [S4] trên 360°C ammelide phân hủy');
 [[350,[0,0,5.5,2],'Tổng ~8%'],[400,[0,0,1],'Tổng ~2,5%'],[450,[1e-9],'Tổng ~1%']].forEach((c,i)=>{const x=110+i*590;
 cup(x,300,170,400,c[1]);tag(x+85,216,170,c[0]+'°C',W);lua(x+85,834,92+i*16);
 L(x+196,684,x+262,600,I,16);E(x+226,316,310,310,W,{w:10});

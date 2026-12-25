@@ -73,7 +73,7 @@
    "layout": "lookup-table",
    "tone": "light",
    "bullets": [
-    "Total recovery (navy): tổng bốn chất rắn còn lại; khoảng trống phía trên đã thành khí",
+    "Total recovery (xanh đậm): tổng bốn chất còn lại; khoảng trống phía trên đã thành khí",
     "Urea (hồng): về 0 sau ~250°C",
     "Biuret (xanh lá): đỉnh ~28% ở 190°C",
     "Cyanuric acid (tím): ~22–24% ở 225–275°C",
@@ -205,7 +205,7 @@
     "Biuret: đỉnh ~28% ở 190°C, hết ở ~250°C vì urea cạn và nó tự phân hủy",
     "Cyanuric acid: vọt từ ~2,5% lên ~22%, giữ ~22–24% đến 275°C",
     "Ammelide: lên chậm tới ~5,5%, bền đến ~350°C",
-    "Tổng chất rắn: 100% xuống ~1%, chất rắn đã thành khí",
+    "Tổng còn lại: 100% xuống ~1%, phần lớn đã thành khí",
     "Từ khoảng 400°C: gần như không còn cặn"
    ],
    "notes": "Mỗi hàng là một chất, mỗi cột là một trong chín điểm đo, khung vàng là chỗ ngoặt. Biuret lên rồi xuống, vì urea cạn dần nên hết nguồn tạo ra nó, trong khi nó tự phân hủy. Cyanuric acid nhảy vọt giữa 190 và 225°C vì biuret và HNCO đổ vào nó. Ammelide hình thành chậm, từ khoảng 0,5% lên khoảng 5,5%, và bền đến khoảng 350°C, nên các tài liệu coi nó là sản phẩm phụ bền. Tổng chất rắn giảm dần vì chuyển thành khí. Dải sáng ở 400 và 450°C là vùng gần như sạch. Lưu ý thang vẽ: ba hàng đầu phóng to theo thang 0–30%, hàng cuối theo thang 0–100%.",
@@ -262,7 +262,7 @@
     "Urea nóng chảy ở mấy độ? ~133°C, rồi tách thành NH3 và HNCO",
     "Trạm trung gian lên đỉnh khi nào? Biuret ~28% ở 190°C, hết ở ~250°C",
     "Ai là cặn chính, ai bền hơn? Cyanuric acid ~22–24% ở 225–275°C; ammelide ít nhưng bền đến ~350°C",
-    "Phần vơi đi của cốc ở đâu? Thành khí: chất rắn từ 100% còn ~1%",
+    "Phần vơi đi của cốc ở đâu? Thành khí: trong cốc từ 100% còn ~1%",
     "Vùng nào dễ đóng cặn? 190–325°C; từ ~400°C gần như sạch"
    ],
    "notes": "Trang tự kiểm tra: che cột màu bên phải, nhìn hình và câu hỏi rồi tự kể lại. Năm câu trả lời chính là năm ý cần nhớ của bài. Một: urea nóng chảy ở khoảng 133°C rồi tách NH3 và HNCO. Hai: biuret là trạm trung gian. Ba: cyanuric acid là cặn chính, còn ammelide ít hơn nhưng bền đến khoảng 350°C. Bốn: tổng chất rắn giảm vì phần còn lại thành khí. Năm: vùng nguy cơ đóng cặn là 190 đến 325°C, từ khoảng 400°C gần như sạch. Nếu quên câu nào, quay lại chương 2 cho bốn câu đầu và chương 3 cho câu cuối.",
@@ -285,7 +285,7 @@
    "chapter": "Tóm tắt, câu hỏi và lưu ý"
   },
   {
-   "title": "Nét liền là số đo, nét đứt là suy luận",
+   "title": "Cốc nét liền: đọc từ hình; cốc nét đứt: ước tính",
    "section": "Lưu ý",
    "sources": [
     "S1",
@@ -297,7 +297,7 @@
    "bullets": [
     "Đọc từ hình [S1]: % khối lượng của bốn chất và total recovery; chín điểm đo, sai số khoảng ±2%",
     "Suy luận của bài: số ở 160 và 170°C (nội suy), tên phản ứng (đối chiếu tài liệu), tốt hay xấu, vùng rủi ro và biện pháp",
-    "Tổng ở 400°C (~2,5%) cao hơn cộng từng chất (~1%)",
+    "Tổng ở 400°C (~2,5%) cao hơn cộng từng chất (~1%): chênh nhỏ, trong sai số đọc hình",
     "Trong xe, giá trị có thể khác vì tốc độ gia nhiệt, dòng khí, chất xúc tác và dạng giọt phun"
    ],
    "notes": "Bên trái là phần đọc từ hình Source number 3: chín điểm đo, đọc bằng mắt, sai số khoảng ±2%. Bên phải là phần của bài: nội suy ở 160 và 170°C, tên phản ứng đã đối chiếu với tài liệu, việc xếp tốt hay xấu, vùng rủi ro và các biện pháp. Hình chưa rõ tác giả và năm, nên bài chưa đối chiếu từng con số với bài gốc. Đây là thí nghiệm gia nhiệt urea trong phòng thí nghiệm, nên giá trị trong xe có thể khác. Muốn kiểm chứng, hãy đối chiếu với nghiên cứu nhiệt phân urea trong bình hở của Schaber và cộng sự, và mô hình động học của Kuntz và cộng sự.",

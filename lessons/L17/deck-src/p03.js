@@ -1,4 +1,4 @@
-Z('PAGE',3,1,'AdBlue là kho chứa NH3, nhưng có thể để lại cặn','SCR (khử xúc tác chọn lọc) cần NH3, tức amoniac, để biến NOx thành nitơ và hơi nước.','Nguồn: [S7] AdBlue, SCR; [S1] 133°C; [S2] tách NH3, HNCO; [S8] ảnh');
+Z('PAGE',3,1,'AdBlue là kho chứa NH3, nhưng có thể để lại cặn','SCR (khử xúc tác chọn lọc) cần NH3, tức amoniac, để biến NOx (khí độc) thành nitơ và hơi nước.','Nguồn: [S7] AdBlue, SCR; [S1] 133°C; [S2] tách NH3, HNCO; [S8] ảnh');
 M(96,226,760,570,'file_0C50HVE765931SHY1A4Q0PH0A4');T(96,802,760,36,'Ảnh: Hino SCR Unit, z22, CC BY-SA 3.0, Wikimedia Commons [S8]',24,'#3E565A');
 B(120,250,280,58,W,'Cụm SCR thật',30,I,{r:12});L(300,312,400,450,YE,12,{a:1,z:30});
 B(560,716,276,58,W,'Bình AdBlue',30,I,{r:12});L(690,710,672,570,YE,12,{a:1,z:30});

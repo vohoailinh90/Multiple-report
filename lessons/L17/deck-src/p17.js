@@ -1,7 +1,7 @@
-Z('PAGE',17,4,'Nét liền là số đo, nét đứt là suy luận','Hình gốc chưa rõ tác giả và năm; bài chưa đối chiếu từng con số với bài gốc.','Nguồn: [S1] hình; [S3][S4] nơi để kiểm chứng');
+Z('PAGE',17,4,'Cốc nét liền: đọc từ hình; cốc nét đứt: ước tính','Hình gốc chưa rõ tác giả và năm; bài chưa đối chiếu từng con số với bài gốc.','Nguồn: [S1] hình; [S3][S4] nơi để kiểm chứng');
 R(96,226,842,420,W,{sh:8});R(982,226,842,420,'#F7F9FA',{d:1});
 cup(140,310,150,290,[46,28,.5,2.5]);cup(1026,310,150,290,[74,13],{d:1});
-T(330,246,590,60,'Đọc từ hình [S1]',40,CH[4],{b:1});T(330,312,580,310,'% khối lượng của bốn chất\nvà total recovery\nChín điểm đo, sai số khoảng ±2%\nTổng ở 400°C (~2,5%) cao hơn cộng từng chất (~1%)',34,I,{t:1});
+T(330,246,590,60,'Đọc từ hình [S1]',40,CH[4],{b:1});T(330,312,580,310,'% khối lượng của bốn chất\nvà total recovery\nChín điểm đo, sai số khoảng ±2%\nTổng ở 400°C (~2,5%) cao hơn cộng từng chất (~1%): chênh nhỏ, trong sai số đọc hình',34,I,{t:1});
 T(1216,246,590,60,'Suy luận của bài',40,CH[4],{b:1});T(1216,312,590,310,'Số ở 160 và 170°C (nội suy)\nTên phản ứng (đối chiếu tài liệu)\nTốt hay xấu\nVùng rủi ro và biện pháp',34,I,{t:1});
 R(96,690,1728,250,NV);
 cup(170,740,96,110,[60],{k:1});lua(218,926,62);T(310,730,330,160,'Cốc urea trong phòng thí nghiệm',34,W,{b:1});

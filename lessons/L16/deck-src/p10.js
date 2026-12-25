@@ -5,4 +5,4 @@ T(96,640,800,130,'Gigazine: mỗi agent điều khiển một PC đám mây riê
 R(1024,296,800,330,W,{s:C1,w:10});[1064,1344,1624].forEach(x=>bt(x,316,150));L(1050,490,1798,490,C1,10);ky(1340,515,170);
 T(1024,640,800,130,'Mọi Bot của một người dùng chung một máy. Màn hình riêng không phải ranh giới bảo mật',30,LT,{c:1});
 E(908,416,104,104,Y);T(908,416,104,104,'≠',64,I,{b:1,c:1});
-ar(1424,776,1424,804,Y);R(96,828,1728,106,Y,{r:20});T(130,832,1660,98,'Lệch nhau thì theo tài liệu bảo mật của Cursor, và coi máy là dùng chung',38,I,{b:1,c:1});
+ar(1424,756,1424,824,Y);R(96,828,1728,106,Y,{r:20});T(130,832,1660,98,'Lệch nhau thì theo tài liệu bảo mật của Cursor, và coi máy là dùng chung',38,I,{b:1,c:1});

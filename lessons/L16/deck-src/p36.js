@@ -1,0 +1,10 @@
+Q(36,5,0,'Bài này nhìn qua kính mờ ở đâu?','Biết chỗ mờ để tự kiểm trước khi trả tiền hay cấp quyền.','Nguồn: [S1][S4][S9]. Nội dung phản ánh tình hình đến 21/10/2026');
+dc(110,300,190,240,C1);dc(150,330,190,240,C1);T(96,590,300,100,'Tài liệu\nxAI và Cursor',36,W,{b:1,c:1});
+L(380,440,470,440,LT,9,{a:1,d:1});
+E(500,270,340,340,'#9FB8B6',{s:W,w:16});L(796,566,880,670,W,30);T(530,350,280,180,'Bản tóm tắt\ncủa công cụ\ntìm kiếm',36,I,{b:1,c:1});
+L(880,440,960,440,LT,9,{a:1,d:1});
+R(990,300,230,280,W,{r:10});cl(1035,320,140,90,BO,4,4);T(1000,420,210,150,'Bài học này',40,I,{b:1,c:1});
+T(900,600,420,90,'Chưa đọc toàn văn\ntài liệu gốc',34,Y,{b:1,c:1});
+ar(1236,520,1344,520,Y);pe(1500,250,170);R(1360,440,464,250,Y,{r:22});T(1380,450,424,230,'Bạn: mở trang chính thức, xem lại giá, gói, nền tảng, hạn mức',37,I,{b:1,c:1});
+R(96,740,840,190,C3,{s:W,r:22});so(126,776,116,'!',60);T(270,750,650,170,'Không phải lời khuyên tài chính hay bảo mật cho một tổ chức cụ thể',36,W,{b:1});
+R(968,740,856,190,DK,{s:LT,d:1,r:22});T(990,750,816,170,'Đã bỏ một thông tin (bán qua một gói đăng ký khác từ tháng 10/2026): chỉ có một nguồn không xác định được',31,W);

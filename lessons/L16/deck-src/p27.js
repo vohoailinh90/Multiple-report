@@ -1,0 +1,4 @@
+Q(27,4,T4,'Cần hỏi gì thì gõ cửa ai?','Hai quầy trên là tài liệu chính thức. Quầy cuối là bài đánh giá, đọc để tham khảo.','Nguồn: [S2][S4][S5][S8][S12][S16][S17]');
+[['xAI','Sản phẩm, mô hình AI; tài liệu chat, cộng tác và bảo mật',C4,'Chính thức',1],['Cursor','Máy đám mây; tài liệu\nbắt đầu, bảo mật, trợ giúp',C4,'Chính thức',1],['Gói đăng ký','The X Subscription, gói Cursor cũ, liên kết SuperGrok','#9FDCC2','Xem trang gói của Cursor',2],['Mem0, Vellum, Toolradar','Trải nghiệm và so sánh của bên thứ ba',GR,'Phải đối chiếu',0]].forEach(([a,b,c,d,k],i)=>{const y=232+i*178,q=k==1?W:I;
+R(96,y,1728,158,W,{sh:6});R(96,y,430,158,c,{});T(112,y+8,398,142,a,k?46:38,q,{b:1,c:1});T(560,y+8,700,142,b,34,I);
+L(1290,y+20,1290,y+138,GR,4);if(k==1)ck(1316,y+44,70,1);else if(!k)nm(1316,y+44,70,'?',Y,I);else ic(2,1306,y+34,90);T(1406,y+8,400,142,d,34,k==1?C4:I,{b:1})});

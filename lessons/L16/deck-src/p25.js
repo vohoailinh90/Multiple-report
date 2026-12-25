@@ -1,0 +1,10 @@
+Q(25,3,T3,'Vòng đời của chiếc chìa: cấp ít, canh kỹ, thu về','Năm bước giảm rủi ro, chia theo ba lúc.','Nguồn: [S5][S16][S18]. Bước 4 theo gợi ý của người viết');
+[[96,640,'Trước khi giao','#8E1B44'],[784,640,'Khi Bot chạy',C3],[1472,352,'Khi ngừng','#8E1B44']].forEach(([x,w,t,c],i)=>{R(x,236,w,690,W,{s:c,w:8,r:30});R(x,236,w,84,c,{s:c,r:28});T(x,238,w,80,t,40,W,{b:1,c:1})});
+const s=[[116,'Quyền tối thiểu','Chỉ cấp đăng nhập thật sự cần'],[424,'Tự tay giao','Bạn nhập đăng nhập thủ công'],[804,'Luật Ask first','Cho hành động ra ngoài. Ít dùng Always allow'],[1112,'Đọc bản ghi','Sau vài lần chạy, xem Bot đã làm gì'],[1498,'Thu chìa','Thu hồi quyền ở phía nguồn']];
+s.forEach(([x,a,b],i)=>{nm(x+116,350,64,i+1,I);T(x,672,300,66,a,36,I,{b:1,c:1});T(x+2,750,296,170,b,34,I,{c:1,t:1})});
+ky(196,444,140);ky(196,512,140,GR);ky(196,580,140,GR);
+pe(440,490,130);ky(580,520,120);
+so(884,470,150);
+dc(1190,460,140,170,C3);E(1270,530,90,90,'#CFE8FF',{w:8});L(1348,610,1382,646,I,12);
+ky(1582,518,140);A(1650,546,100,-150,110,C3,9,{a:1});
+ar(740,540,768,540);ar(1428,540,1456,540);

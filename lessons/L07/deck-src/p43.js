@@ -1,0 +1,4 @@
+S('PAGE',43,I,CH[3],c4,'Bỏ nhãn sai, đừng bỏ cả phần đúng','Ba toa chở phần đúng cần giữ lại.','Nguồn: [S2][S7][S14]. Đoàn tàu: hình so sánh',{k:1});
+L(96,850,1824,850,'#8FD9A8',14);
+[[0,'Hạnh nhân','Tổn thương hai bên đi kèm thiếu trạng thái sợ','ca bệnh nhân SM'],[1,'Hải mã','Cần cho việc tạo trí nhớ tường thuật mới','ca bệnh nhân H.M.'],[4,'Nhân accumbens','Hoạt động khi chờ tiền thưởng','ảnh chụp não ở người']].forEach(([k,a,b,c],i)=>{const x=96+i*588;if(i)L(x-34,760,x-2,760,W,16);R(x,240,552,572,M7[k],{s:W,r:44});R(x+30,270,492,390,W,{r:24});ga(k,x+276,370,170,k>3?{}:{});T(x+46,462,460,56,a,38,I,{f:1,c:1});T(x+46,520,460,130,b,33,I,{b:1,c:1});B(x+90,690,372,66,I,c,29,W,{r:33,s:W});E(x+90,782,96,96,I,{s:W,w:9});E(x+366,782,96,96,I,{s:W,w:9})});
+T(96,890,1540,50,'Quan trọng cho việc ấy, nhưng không phải nơi duy nhất làm việc ấy.',34,'#8FD9A8',{b:1});

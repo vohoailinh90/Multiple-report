@@ -1,0 +1,5 @@
+S('PAGE',39,D7[1],CH[3],c4,'Một tiếng chó sủa chạy qua bảy chặng','Tối, bạn đi bộ về. Chó sủa to sau hàng rào. Bạn khựng lại, rồi đi tiếp.','Nguồn: [S1][S2][S6][S16]. Ví dụ và cách chia bước: suy luận của người viết',{k:1});
+L(380,330,1640,330,'#8FD9A8',24);A(1640,520,190,-90,90,'#8FD9A8',24);L(1640,710,420,710,'#8FD9A8',24,{a:1,z:60});
+R(96,250,210,170,W);T(96,250,210,170,'🐕\n🌙',62,I,{c:1});L(306,330,380,330,'#8FD9A8',24);
+[[2,480,330,'1. Tiếng sủa vào','qua đồi thị lên vỏ thính giác'],[0,870,330,'2. "Đáng chú ý!"','hạnh nhân tham gia phản ứng sợ'],[3,1260,330,'3. Cơ thể phản ứng','hormone, đứng sững, hệ giao cảm'],[5,1640,330,'4. Thấy mình căng','thùy đảo: cảm nhận\ntrạng thái cơ thể'],[1,1590,710,'5. "Chó quen mà"','hải mã đặt vào bối cảnh'],[6,1180,710,'6. Chọn: đi tiếp','vòng đai trước, hạch nền'],[0,770,710,'7. Nhớ lâu','noradrenaline ở hạnh nhân củng cố ký ức']].forEach(([k,x,y,a,b])=>{ga(k,x,y,150);T(x-185,y+80,370,46,a,32,W,{b:1,c:1});T(x-175,y+126,350,76,b,28,'#E4D5F8',{c:1,t:1})});ga(4,1040,710,110);
+ng(290,620,200,'#8FD9A8');T(96,826,390,86,'Tối sau, tới góc đó, bạn tự đi chậm lại.',28,W,{b:1,c:1});

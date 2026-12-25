@@ -1,0 +1,11 @@
+P='PAGE';update(P,{background:I});
+T(96,60,900,44,'Bài L07 · Não bộ',28,'#8FD9A8',{b:1});
+T(96,112,900,300,'Hệ viền và các nhân\nnằm sâu của não',82,W,{f:1});
+T(96,400,820,140,'Vì sao vài khối nhỏ nằm sâu trong não lại dính đến nỗi sợ, trí nhớ, cơn đói và thói quen?',36,'#8FD9A8',{b:1});
+T(96,556,800,84,'Hãy nghĩ tới một mạng tàu điện ngầm (hình so sánh): bảy ga, ga nào cũng nối nhiều nơi.',29,'#CFE3E0');
+nao(960,70,880,'#28545A','#7FB3AE');
+const p=[[1250,480],[1440,545],[1440,290],[1370,420],[1270,320],[1590,410],[1180,190]];
+[[6,4],[4,2],[4,3],[3,0],[3,1],[0,1],[2,3],[1,5],[2,5]].forEach(([a,b])=>L(...p[a],...p[b],'#CFE3E0',10));
+p.forEach(([x,y],k)=>ga(k,x,y,104));
+[[c1,'TUYẾN 1','Cảm xúc và trí nhớ',[0,1]],[c2,'TUYẾN 2','Trung chuyển, hormone, chọn hành động',[2,3,4]],[c3,'TUYẾN 3','Cơ thể và chú ý',[5,6]]].forEach(([f,a,b,s],i)=>{const x=96+[0,520,1220][i],w=[500,680,508][i];R(x,796,w,150,f,{s:W,w:4});T(x+24,806,w-40,42,a,30,W,{b:1});T(x+24,848,w-232-(i==1)*98,86,b,28,W);s.forEach((k,j)=>ga(k,x+w-64-(s.length-1-j)*98,876,92))});
+T(96,960,1500,60,'Vị trí ga chỉ gần đúng, để dễ hình dung. Bài để hiểu bộ não, không để chẩn đoán bệnh.',27,'#CFE3E0');

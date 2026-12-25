@@ -1,0 +1,10 @@
+S('PAGE',13,D7[1],CH[0],c1,'Hải mã gắn chuyện vào nơi và lúc','Tên hippocampus: tiếng Hy Lạp, nghĩa là cá ngựa. Nằm sâu trong thùy thái dương giữa.','Nguồn: [S1][S2]. Tế bào vị trí: ở chuột cống và chuột nhắt',{k:1});
+R(96,232,850,700,W);T(124,244,794,50,'Bản đồ trong đầu',36,M7[1],{b:1});
+[0,1,2,3].forEach(i=>L(130,330+i*130,912,330+i*130,'#E3D8F4',5));[0,1,2,3,4].forEach(i=>L(160+i*180,306,160+i*180,740,'#E3D8F4',5));
+const q=[[210,680],[350,440],[560,590],[740,400]];PP(q.flat(),I,7,{d:1});q.forEach(([x,y],i)=>E(x-62,y-62,124,124,i==2?M7[1]:'#D9C6F3',{w:4}));
+chuot(490,520,150);
+T(124,764,794,150,'Tế bào vị trí (place cells): nhiều nơron phát xung khi con vật đi qua một chỗ nhất định.',32,I,{b:1});
+R(986,232,838,330,W);T(1014,244,780,50,'Buộc ba thứ vào nhau',36,M7[1],{b:1});L(1110,375,1700,375,M7[1],14);
+[['việc gì',1014],['ở đâu',1284],['lúc nào',1554]].forEach(([t,x])=>B(x,325,240,100,'#E4D5F8',t,34));T(1014,440,780,110,'Gắn kết quan hệ (relational binding): gắn thông tin với bối cảnh nơi chốn, thời gian.',30);
+R(986,592,838,230,W);ga(1,1096,707,170);T(1210,606,596,60,'Củng cố trí nhớ',36,M7[1],{b:1});T(1210,666,596,140,'Loại trí nhớ tường thuật (declarative memory): sự việc và kiến thức kể lại được.',30,I,{t:1});
+nham(986,852,838,'Không phải "ổ cứng" giữ mọi ký ức mãi mãi');

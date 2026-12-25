@@ -1,0 +1,10 @@
+S('PAGE',14,L7[1],CH[0],c1,'Con cá ngựa nối với cả mạng lưới','Hải mã: mỗi bên não một cái, ở mặt dưới và mặt trong, sâu trong thùy thái dương giữa.','Nguồn: [S1][S2][S5][S9][S14][S18]');
+E(690,240,540,580,W,{w:20,s:M7[1]});ga(1,972,525,500,{n:1});
+Q(96,236,520,170,W,'Đi cùng ba vùng vỏ','Vỏ khứu trong, vỏ quanh khứu, vỏ cạnh hải mã.',I,30);
+Q(96,440,520,170,W,'Tổn thương','Suy giảm trí nhớ. Bị tổn thương sớm trong bệnh Alzheimer.',I,30);
+R(96,644,520,186,W,{d:1});ve(116,660,'GIẢ THUYẾT',216);T(118,712,480,110,'Khi bị đe dọa, noradrenaline có thể chuyển việc xử lý khỏi hải mã.',29);
+Q(1304,236,520,170,W,'Hai chiều với hạnh nhân','Nối với nhiều vùng vỏ và dưới vỏ.',I,30);
+Q(1304,440,520,170,W,'Tới thể vân bụng','Phần phía bụng của thể vân, dính với phần thưởng.',I,30);
+Q(1304,644,520,186,'#E4D5F8','Người lập chỉ mục','NINDS: gửi ký ức tới đúng phần vỏ não để lưu lâu dài.',I,30);
+[321,525,737].forEach(y=>{const d=y==525?0:46;L(626,y,694+d,y,M7[1],9);L(1294,y,1226-d,y,M7[1],9,y<400?{a:1,b:1}:{b:1})});
+nham(330,862,1260,'Không phải kho mãi mãi: ký ức lâu năm dần dựa vào mạng lưới vỏ não.');

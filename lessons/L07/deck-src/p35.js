@@ -1,0 +1,7 @@
+S('PAGE',35,D7[6],CH[2],c3,'Từ "vùng cảm xúc" tới "chuông báo sai"','Câu chuyện nghiên cứu vỏ vòng đai trước (ACC), theo Bush, Luu và Posner (2000).','Nguồn: [S1][S16]. Chuông báo là hình so sánh',{k:1});
+L(130,300,1790,300,M7[6],20);
+[[96,'1','Ban đầu','Gắn với cảm xúc','Dựa trên nghiên cứu tổn thương ở người và động vật.','😢'],[684,'2','Từ cuối thập niên 1980','Có cả nhận thức','Ảnh chụp não thấy nó hoạt động trong nhiều nhiệm vụ nhận thức.','🧩']].forEach(([x,n,a,b,c,e])=>{E(x+20,250,100,100,W,{s:M7[6],w:9});T(x+20,250,100,100,n,46,I,{f:1,c:1});R(x,376,552,390,W);T(x+26,390,500,44,a,30,'#6B5200',{b:1});T(x+26,436,500,56,b,38,I,{f:1});T(x+26,500,500,120,c,31,I,{t:1});T(x+26,640,500,110,e,76,I,{c:1})});
+E(1292,250,100,100,W,{s:M7[6],w:9});T(1292,250,100,100,'3',46,I,{f:1,c:1});R(1272,376,552,390,W);T(1298,390,500,44,'Ghi điện não (EEG)',30,'#6B5200',{b:1});T(1298,436,500,56,'Báo khi làm sai?',38,I,{f:1});
+L(1300,590,1796,590,GR,5);L(1450,516,1450,640,M7[0],6,{d:1});T(1300,506,140,44,'làm sai',28,M7[0],{b:1});PP([1300,582,1350,596,1400,580,1450,592,1480,576,1530,690,1580,566,1640,598,1700,584,1790,590],I,8);T(1290,694,516,64,'sóng điện âm ngay sau đó',28,I,{b:1,c:1});
+ve(96,800,'Ý TƯỞNG, CHƯA CHẮC',360);T(480,788,1344,70,'"Có thể là bộ phát hiện và sửa lỗi của não": chữ "có thể" là của các tác giả.',31,W,{b:1});
+T(96,872,1540,66,'Hồi đai (cingulate gyrus) là nếp vỏ não ở mặt trong bán cầu; phần trước của nó là ACC.',30,'#FFF1B8');

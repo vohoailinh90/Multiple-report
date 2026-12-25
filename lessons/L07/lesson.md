@@ -371,7 +371,7 @@ Mỗi hiểu lầm đã được nói ở thẻ của bộ phận tương ứng;
 5. Vùng dưới đồi điều khiển tuyến yên, nối nhu cầu cơ thể với hormone [S11].
 6. Hạch nền chọn hành động và học thói quen; thể vân thiếu dopamine gây các đặc điểm chính của Parkinson [S1] [S13].
 7. Thùy đảo tham gia cảm nhận trạng thái cơ thể; vỏ vòng đai trước tham gia cả cảm xúc lẫn chú ý [S1] [S16].
-8. Một cấu trúc gồm nhiều nhân, làm nhiều việc; một chức năng cần nhiều cấu trúc [S3] [S4].
+8. Một cấu trúc làm nhiều việc; một chức năng cần nhiều cấu trúc [S3] [S4].
 
 ## Nguồn tham khảo
 

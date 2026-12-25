@@ -1,4 +1,4 @@
-S('PAGE',25,D7[3],CH[1],c2,'Swanson: đầu tàu lo ăn uống, đuôi tàu lo đi tìm','Cột điều khiển hành vi (behavior control column): một dãy nhân của vùng dưới đồi. Đoàn tàu là so sánh.','Nguồn: [S12]',{k:1});
+S('PAGE',25,D7[3],CH[1],c2,'Swanson: phần trước lo ăn uống, phần sau lo đi tìm','Cột điều khiển hành vi (behavior control column): một dãy nhân của vùng dưới đồi. Đoàn tàu là so sánh.','Nguồn: [S12]',{k:1});
 R(96,232,1728,96,'#F3C9BE',{r:48});T(96,232,1728,96,'Hầu như mọi phần của hai bán cầu gửi tín hiệu xuống',36,I,{b:1,c:1});
 [260,520,780,1040].forEach(x=>L(x,334,x,424,'#F3C9BE',14,{a:1,z:36}));
 L(96,752,1824,752,'#8FD9CF',10);

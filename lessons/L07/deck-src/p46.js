@@ -3,7 +3,7 @@ const R0='https://rotel.pressbooks.pub/biologicalpsychology/chapter/',D0='https:
 [['GIÁO TRÌNH, TRANG PHỔ BIẾN',c1,[['S1','Hove & Martinez, mục 2.6: The Brain',R0+'the-brain/'],
 ['S2','Hove & Martinez, mục 8.3: Trí nhớ',R0+'8-3-brain-structures-in-memory/'],
 ['S3','Hove & Martinez, mục 10.1: Cảm xúc',R0+'affective-neuroscience-what-is-it/'],
-['S4','Hove & Martinez, mục 10.4: Nhiều chức năng',R0+'brain-structures-have-multiple-functions/'],
+['S4','Hove & Martinez, mục 10.4: Đa chức năng',R0+'brain-structures-have-multiple-functions/'],
 ['S5','Hove & Martinez, mục 12.6: PTSD',R0+'post-traumatic-stress-disorder/'],
 ['S11','OpenStax, mục 17.3: tuyến yên','https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus'],
 ['S18','NINDS, 2025: Know Your Brain','https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain']]],

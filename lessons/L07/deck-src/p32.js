@@ -1,4 +1,4 @@
 S('PAGE',32,L7[5],CH[2],c3,'Tấm bản đồ còn nhiều ô trắng','Giáo trình tự nhận: thùy đảo là một trong những cấu trúc vỏ não ít được hiểu nhất.','Nguồn: [S1][S17]');
 const p=[['Ở đâu','Gấp sâu trong rãnh bên, dưới vùng nắp (operculum)',1],['Gồm những phần nào?','Nguồn đã đọc không chia tiểu vùng',0],['Kết nối','Rộng khắp, như một trạm trung chuyển',1],['Chất dẫn truyền?','Nguồn đã đọc không nêu riêng',0],['Khi trục trặc','Được cho là liên quan tới lo âu, trầm cảm, tự kỷ, nghiện',2],['Nối cụ thể với đâu?','Chưa có danh sách chi tiết',0]];
 p.forEach(([a,b,k],i)=>{const x=96+(i%3)*580,y=236+(i/3|0)*318;R(x,y,568,306,k?(k>1?'#FDEBF3':M7[5]):'#F4F1E8',{r:0,d:k!=1});T(x+30,y+20,508,56,a,36,I,{b:1});T(x+30,y+80,k?508:380,140,b,32,I,{t:1});if(!k)T(x+400,y+130,150,160,'?',130,'#8A6A7A',{f:1,c:1});if(k==1)ga(5,x+490,y+226,110);if(k>1)ve(x+30,y+234,'MỨC LIÊN QUAN',290)});
-nham(96,882,1500,'Hoạt động ở phần trước không đặc hiệu cho ghê tởm, mà đi kèm cảm nhận nội tạng.',62);
+nham(96,882,1500,'Hoạt động ở phần trước không đặc hiệu cho ghê tởm, mà hợp hơn với cảm nhận nội tạng.',62);

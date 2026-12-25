@@ -1,0 +1,13 @@
+P='PAGE';update(P,{background:D});
+T(96,60,900,44,'Kỹ thuật · Bài L16',30,Y,{b:1});
+T(96,110,930,264,'Grok Bot:\nđội agent AI chạy trên\nmáy tính đám mây',70,W,{f:1});
+T(96,392,860,96,'Bạn tắt laptop rồi đi ngủ.\nAi vẫn đang làm việc cho bạn?',38,Y,{b:1});
+T(96,506,860,84,'Agent AI: phần mềm AI nhận việc, tự thao tác trên máy tính rồi báo lại.',30,LT);
+cl(1040,70,760,440);
+[1120,1320,1520].forEach(x=>bt(x+20,190,160));
+R(1110,360,620,34,C1,{r:8});ky(1330,415,150);
+T(1500,410,260,56,'Chung một máy',30,I,{b:1});
+L(1420,516,1420,602,Y,6);
+lp(1270,606,220,0,'Đã tắt');T(1520,620,260,60,'z z z',44,LT,{b:1});
+['MÂY','PHIẾU','KHÓA','LỊCH','CÂN'].forEach((t,i)=>{const x=96+i*350;R(x,770,328,150,W,{r:18,sh:8,sc:CC[i+1],s:CC[i+1]});ic(i+1,x+26,796,100);T(x+146,770,172,150,t,38,I,{b:1})});
+T(96,968,1540,52,'Early beta (thử nghiệm sớm). Nội dung đến 21/10/2026. Không phải lời khuyên tài chính hay bảo mật.',26,LT);

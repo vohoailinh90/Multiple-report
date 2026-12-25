@@ -1,0 +1,12 @@
+Q(7,1,T1,'Chatbot trả lời rồi dừng. Bot làm tiếp khi bạn đi','Cùng một trục thời gian, hai cách làm việc.','Nguồn: [S8][S9]');
+R(1010,226,814,560,'#C6D6EC',{s:0,r:28});T(1030,236,774,50,'Bạn rời khỏi máy',32,I,{b:1,c:1});
+T(96,236,400,50,'Bạn đang ngồi đây',32,I,{b:1});
+T(96,300,300,50,'Chatbot',40,MU,{b:1});
+B(96,356,300,130,W,'Bạn hỏi',34);ar(400,421,514,421);B(530,356,300,130,GR,'Nó trả lời',34);ar(834,421,892,421);so(908,350,142);
+T(1090,380,700,84,'Không có gì xảy ra nữa',34,MU,{c:1});
+T(96,540,300,50,'Bot',40,C1,{b:1});
+B(96,600,300,150,W,'Bạn giao việc',34);ar(400,675,514,675);
+R(530,600,940,150,C1,{sh:8});bt(556,612,124);T(700,606,750,138,'Dùng trình duyệt, file, terminal trên máy đám mây. Có thể đăng nhập ứng dụng của bạn',31,W,{b:1});
+ar(1484,675,1574,675);R(1590,600,210,150,W,{sh:8});T(1590,606,210,138,'Báo lại cho bạn',32,I,{b:1,c:1});
+T(96,816,330,110,'Việc hợp với Bot khi:',34,I,{b:1});
+['Lặp lại theo lịch','Không cần file trên laptop','Kết quả để bạn kiểm tra sau'].forEach((t,i)=>{const x=430+i*470;R(x,820,440,104,W,{r:52});ck(x+20,840,64,1);T(x+98,824,320,96,t,31,I,{b:1})});

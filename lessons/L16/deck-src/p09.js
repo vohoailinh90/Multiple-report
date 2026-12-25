@@ -1,0 +1,10 @@
+Q(9,1,T1,'Nhà của bạn trên mây: nhiều Bot, một phòng','Tường dày nằm giữa hai người dùng, không nằm giữa các Bot của bạn.','Nguồn: [S4][S5]');
+R(96,226,1080,96,W,{r:48});T(130,230,1010,88,'Bạn: giao việc qua chat, duyệt khi cần',34,I,{b:1,c:1});ar(636,326,636,362);
+R(96,384,1080,556,C1,{sh:8,r:16});
+[0,1,2].forEach(i=>{const x=126+i*344;R(x,410,332,196,'#CFE8FF',{r:14});bt(x+20,440,130);T(x+156,420,170,176,'Bot '+'ABC'[i]+'\nmàn hình riêng',29,I,{b:1})});
+R(126,626,1020,140,Y,{r:14});ky(150,660,170);T(340,632,800,128,'Dùng chung: trình duyệt, file, terminal và mọi đăng nhập',36,I,{b:1});
+R(126,786,1020,130,I,{r:14});T(150,790,970,122,'Nền Firecracker microVM (máy ảo nhỏ): nhân, bộ nhớ, thiết bị ảo riêng cho từng người dùng',32,W,{b:1,c:1});
+for(let i=0;i<9;i++)for(let j=0;j<2;j++)R(1212+j*46-(i%2)*0,384+i*62,46,62,i%2==j?C3:'#E07A9B',{r:0,w:3});
+T(1196,250,260,110,'Tường giữa hai người',31,C3,{b:1});
+R(1340,384,484,556,GR,{r:16,d:1});T(1360,400,444,60,'Máy của người khác',34,I,{b:1,c:1});bt(1410,490,150,'#AEBBBA');bt(1600,490,150,'#AEBBBA');ky(1500,665,160,'#AEBBBA');
+T(1370,760,424,150,'Bạn không vào được máy này, và ngược lại',32,I,{b:1,c:1});

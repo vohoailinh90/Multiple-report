@@ -1,0 +1,12 @@
+Q=I;S('PAGE',32,'#F7F4EC','CHƯƠNG 4 · Điểm chung và lưu ý','#5A6B7D','Hai chìa khác nhau cùng gỡ một chiếc phanh','Mạch thưởng: nơron dopamine ở vùng mái bụng (VTA) gửi dopamine đến nhân accumbens.','Nguồn: [S1][S16]');
+R(420,240,800,480,'#E3ECEB',{r:60});T(450,250,740,56,'Vùng mái bụng (VTA)',32,I,{b:1,c:1});
+key(140,370,110,3,1);key(140,590,110,2,1);T(96,430,280,46,'opioid',34,q[3],{b:1});T(96,650,280,46,'cần sa (THC)',34,q[2],{b:1});
+L(320,370,424,400,q[3],9,{a:1});L(320,590,424,555,q[2],9,{a:1});
+cell(640,480,220,BL,'nơron GABA',34);R(440,372,110,76,W);T(440,372,110,76,'mu',32,q[3],{b:1,c:1});R(440,510,110,76,W);T(440,510,110,76,'CB1',32,q[2],{b:1,c:1});
+L(800,480,890,480,I,12,{d:1});L(900,425,900,535,I,14);T(780,350,180,60,'phanh',34,I,{b:1,c:1});
+cell(1060,480,220,YL,'nơron dopamine',34);L(1220,480,1380,480,'#C99700',18,{a:1,z:46});
+E(1420,320,404,320,'#FFF3C9',{sh:8});T(1450,360,344,90,'Nhân accumbens',34,I,{b:1,c:1});[0,1,2,3,4,5].forEach(i=>ball(1530+(i%3)*92,490+(i>2?70:0),52,YL));
+R(96,750,560,120,W,{sh:8,s:q[3]});T(116,756,520,108,'Opioid: có bằng chứng ở lát cắt não chuột, ngoài cơ thể [S16]',30,I,{b:1});
+R(680,750,560,120,W,{sh:8,s:q[2]});T(700,756,520,108,'Cần sa: chuỗi này do giáo trình nêu [S1]',30,I,{b:1});
+R(1264,750,560,120,W,{sh:8,s:q[0]});T(1284,756,520,108,'Rượu: dopamine cũng tăng, cơ chế chưa rõ [S1]',30,I,{b:1});
+T(96,884,1560,56,'Phanh GABA yếu đi thì dopamine tăng. Theo giáo trình, nơron dopamine không có CB1.',30,I);

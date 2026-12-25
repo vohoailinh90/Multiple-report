@@ -1,0 +1,6 @@
+Q=W;S('PAGE',39,I,'CHƯƠNG 4 · Điểm chung và lưu ý','#5A6B7D','Nghiện là một vòng lặp, không chỉ là dopamine','Mô hình ghép từ nghiên cứu ở người và động vật, không phải lời giải cuối cùng.','Nguồn: vòng ba giai đoạn [S17], giai đoạn muộn [S18]',{k:1});
+PL([740,404,815,470,850,560,850,704],YL,16,{a:1,z:46});PL([270,722,270,560,305,470,372,414],YL,16,{a:1,z:46});L(636,815,582,815,YL,14,{a:1,z:34});T(395,520,330,140,'chuyển sang nghiện\nkéo theo thay đổi\nở não',32,W,{b:1,c:1});
+[[330,226,'1. Say, hưng phấn','vùng mái bụng, thể vân bụng',YL],[640,730,'2. Cai, cảm xúc âm tính','hạnh nhân mở rộng',OR],[96,730,'3. Bận tâm, mong đợi','tức là thèm; một mạng rộng nhiều vùng',TK]].forEach(a=>{R(a[0],a[1],460,170,a[4],{s:W});T(a[0]+16,a[1]+14,428,60,a[2],34,I,{b:1,c:1});T(a[0]+16,a[1]+76,428,84,a[3],30,I,{c:1})});
+R(1150,222,674,678,DK,{s:TK});T(1176,234,620,60,'Giai đoạn muộn',42,TK,{f:1});
+B(1180,316,614,90,W,'vỏ não trước trán',34);L(1487,410,1487,500,OR,16,{a:1,z:44});T(1530,414,264,80,'đường glutamate thích nghi',28,W,{b:1});B(1180,524,614,90,YL,'nhân accumbens',34);
+T(1180,636,614,260,'Dopamine quan trọng lúc khởi đầu. Giai đoạn muộn chủ yếu do đường glutamate thay đổi: khó kiểm soát việc tìm chất, phản ứng quá mạnh với tín hiệu báo có chất.',32,W,{b:1});

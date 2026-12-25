@@ -1,0 +1,6 @@
+Q=I;S('PAGE',38,'#F7F4EC','CHƯƠNG 4 · Điểm chung và lưu ý','#5A6B7D','Nghiện là dạng nặng của rối loạn sử dụng chất','Đọc từ khung ngoài vào khung trong. Dung nạp và cai chỉ là hai mảnh nhỏ.','Nguồn: [S11][S12][S13][S14]. NIDA: viện nghiên cứu về lạm dụng chất của Mỹ');
+R(96,222,1728,560,'#DDF1EE',{sh:8,r:40});T(136,240,800,60,'Rối loạn sử dụng chất',42,I,{b:1});T(136,304,760,100,'đo bằng hai hay nhiều triệu chứng và hành vi, theo tiêu chuẩn chẩn đoán DSM-5',31,I);
+const t=['dung nạp','hội chứng cai','…','…','…','…'];t.forEach((s,i)=>{const x=136+(i%3)*256,y=430+(i>2?160:0);R(x,y,236,140,i<2?TK:W,{d:i>1});T(x+8,y,220,140,i<2?s:'tiêu chí khác',i<2?34:30,i<2?I:'#3E565A',{b:i<2,c:1})});
+R(944,256,840,492,I,{r:40});T(984,276,760,70,'Nghiện (addiction)',46,YL,{f:1});T(984,346,760,46,'chữ NIDA dùng cho dạng nặng',30,'#DCECEA');
+Q=W;A(1080,540,70,-60,230,YL,14,{a:1,z:40});T(1180,410,570,120,'mạn tính, hay tái phát',36,W,{b:1});T(1180,520,570,130,'tìm và dùng chất cưỡng bức, dù có hậu quả xấu',36,W,{b:1});T(984,660,770,80,'thay đổi ở mạch thưởng, căng thẳng, tự kiểm soát',30,'#DCECEA');Q=I;
+B(96,812,1728,126,W,'Lần đầu thường là tự nguyện; dùng tiếp thì khả năng tự kiểm soát có thể suy giảm [S13].\nBài này không chẩn đoán ai.',34,I,{sh:8});

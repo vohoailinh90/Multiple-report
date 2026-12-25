@@ -8,7 +8,8 @@ phần thay đổi là layout, nhịp sáng tối và ý tưởng hình ảnh c�
 ## Phong cách sơ đồ khối (chủ repo duyệt mẫu, 2026-12-25)
 
 Chủ repo chê các deck gần đây đơn điệu, khó nhớ, và đã duyệt mẫu sơ đồ khối
-[Founder skill](https://moda.app/canvas/c3bc8d30-983f-4054-aace-dcc730195d1b). Phong cách này áp dụng khi dựng deck mới hoặc dựng lại deck cũ;
+[Founder skill](https://moda.app/canvas/c3bc8d30-983f-4054-aace-dcc730195d1b)
+và deck [L22](https://moda.app/canvas/d7142979-4a3f-4121-9b6a-f4380c207ab4). Phong cách này áp dụng khi dựng deck mới hoặc dựng lại deck cũ;
 chỗ nào khác với phần dưới của tài liệu (bảng màu, cách vẽ từng layout) thì theo mục này. Luật nội dung, mục lục, nhãn chương, nguồn bấm được và
 quy trình xuất PPTX giữ nguyên.
 
@@ -17,6 +18,8 @@ quy trình xuất PPTX giữ nguyên.
 - Thứ tự làm: agent `ppt-design` viết bản thiết kế, phiên chính dựng trên Moda và xuất PPTX, `ppt-design` soi ảnh, `document-expert` chấm bản cuối
   bằng ảnh từng slide, phiên chính sửa rồi mới giao. Hai agent không gọi Moda.
 - `scripts/deckgen/gen.py` chưa vẽ được phong cách này: markup từng trang viết riêng cho từng deck. Gate `check_lesson.py` vẫn kiểm `slides.json`.
+- `slides.json` viết theo deck đã dựng: `layout` là kiểu gần nhất với sơ đồ, `tone` là nền thật. Nhịp sáng tối vẫn giữ: không quá ba slide liền nhau cùng
+  sáng hoặc tối, slide nguồn nền tối. Số slide ít thì hạ `slides.min` trong `expected.json` khi chủ repo đồng ý.
 
 ## Cố định cho mọi deck
 

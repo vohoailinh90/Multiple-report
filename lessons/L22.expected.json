@@ -37,7 +37,8 @@
   "min_independent_sources": 8,
   "min_layouts": 8,
   "section_min_slides": 1,
+  "section_min_exempt": ["Tóm tắt"],
   "notes_words": [80, 200],
   "language": "vi",
-  "slides": {"min": 22, "max": 28}
+  "slides": {"min": 12, "max": 28}
 }

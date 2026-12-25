@@ -57,7 +57,7 @@ Tự tính hệ quả: ký quỹ chéo giúp tận dụng vốn nhưng cũng ngh
 
 Với hợp đồng tuyến tính (linear) tính và thanh toán bằng USDT, lãi lỗ của vị thế mua là số lượng × (giá đóng − giá vào), và của vị thế bán là số lượng × (giá vào − giá đóng) [S3]. Ví dụ của OKX: mua 0,1 BTC ở 60.000 USDT, đóng ở 61.000 USDT, lãi giá là 0,1 × 1.000 = 100 USDT, chưa tính phí [S3].
 
-**Đòn bẩy** (leverage) đến từ việc ký quỹ thấp hơn giá trị danh nghĩa. Ví dụ trên có giá trị danh nghĩa 6.000 USDT; với 600 USDT vốn ký quỹ, tỷ lệ đơn giản là 10 lần, nhưng lãi lỗ vẫn tính trên 0,1 BTC [S3]. Nền tảng so vốn với yêu cầu duy trì; thua lỗ giá, phí funding hoặc tài sản ký quỹ mất giá có thể khiến lệnh bị hủy, giảm vị thế hoặc thanh lý **mà không chờ mất hết vốn ban đầu** [S3]. Tự tính: ở 10 lần, giá đi ngược khoảng 10% đã xóa gần hết ký quỹ ban đầu, và thanh lý đến sớm hơn mức đó.
+**Đòn bẩy** (leverage) đến từ việc ký quỹ thấp hơn giá trị danh nghĩa. Ví dụ trên có giá trị danh nghĩa 6.000 USDT; với 600 USDT vốn ký quỹ, tỷ lệ đơn giản là 10 lần, nhưng lãi lỗ vẫn tính trên 0,1 BTC [S3]. Nền tảng so vốn với yêu cầu duy trì; thua lỗ giá, phí funding hoặc tài sản ký quỹ mất giá có thể khiến lệnh bị hủy, giảm vị thế hoặc thanh lý **mà không chờ mất hết vốn ban đầu** [S3]. Tự tính: ở 10 lần, giá đi ngược 10% gây lỗ 600 USDT, bằng cả ký quỹ ban đầu (chưa kể phí), và thanh lý đến sớm hơn mức đó.
 
 Ba loại giá không thay thế nhau: **giá khớp gần nhất** (last) cho thấy hoạt động giao dịch, **giá chỉ số** (index) là tham chiếu giao ngay dùng cho funding, và **giá đánh dấu** (mark) dùng để định giá rủi ro, như lãi lỗ chưa thực hiện và đủ ký quỹ hay chưa [S3].
 

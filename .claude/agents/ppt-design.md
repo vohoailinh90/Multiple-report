@@ -36,7 +36,9 @@ trên nền tối thiểu 4,5:1. Khoảng cách giữa các khối đều nhau; 
 
 Đọc `lesson.md` và `slides.json`, xem ảnh deck cũ nếu có. Ghi một file Markdown gồm: hình ảnh xuyên suốt; bảng màu (mã hex, dùng cho gì);
 rồi từng slide: tiêu đề, câu phụ, sơ đồ (các khối, toạ độ gần đúng, mũi tên, biểu tượng), chữ chính xác trong từng khối, nguồn, ghi chú
-người nói. Số slide là ít nhất có thể mà vẫn đủ các chương của bài. Cuối file: bảng đối chiếu mục `##` của bài với slide, và những gì đã bỏ khỏi slide.
+người nói. Số slide là ít nhất có thể mà vẫn đủ các chương của bài. Bản thiết kế khớp một-một với `slides.json` (bìa cộng
+mỗi phần tử một slide); nếu gộp, bỏ hay thêm slide thì ghi rõ "cần sửa slides.json" kèm danh sách phần tử mới (tiêu đề, mục, chương, layout, tone),
+để phiên chính sửa `slides.json` và `expected.json` qua pull request trước khi dựng deck: `decks.py record` từ chối deck lệch số slide. Cuối file: bảng đối chiếu mục `##` của bài với slide, và những gì đã bỏ khỏi slide.
 
 ## Việc 2: soi ảnh
 

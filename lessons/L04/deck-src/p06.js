@@ -1,0 +1,10 @@
+S('PAGE',6,SAN,C1,X1,'Thùy trán: mọi thứ phía trước rãnh trung tâm','Nhìn từ bên trái, mặt quay về bên trái. Hình khối đơn giản hóa.','Nguồn: [S1]. Mức: giáo khoa',{k:1});
+nao(250,390,1000,430);
+T(270,500,300,120,'3 Vỏ não\ntrước trán',38,I,{b:1,c:1});T(430,744,170,40,'Broca',28,I,{b:1,c:1});
+B(300,226,300,92,MN,'2 Tiền vận động và vùng nhìn trán',28);L(600,320,638,384,W,7,{a:1});
+B(630,226,220,92,MO,'1 Vỏ vận động chính',28);L(742,324,742,384,W,7,{a:1});
+T(890,226,360,92,'Rãnh trung tâm: ranh giới với thùy đỉnh',30,W,{b:1});L(884,300,798,384,W,7,{a:1});
+T(850,500,300,100,'Thùy đỉnh và\ncác thùy khác',30,I,{c:1});
+L(800,900,300,900,W,9,{a:1,z:30});T(820,876,400,48,'Từ sau ra trước: 1, 2, 3',30,W,{b:1});
+Q(1360,300,464,300,TN,'Thùy trán (frontal lobe) tham gia','Lập kế hoạch và thực hiện cử động; chú ý, ngôn ngữ, lập luận, giải quyết vấn đề',I,30,{l:2});
+Q(1360,630,464,280,W,'Khi bị tổn thương','Có thể đổi nhân cách, ra quyết định, ức chế hành vi, tùy vị trí và mức độ',I,30);

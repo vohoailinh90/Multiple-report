@@ -1,0 +1,10 @@
+S('PAGE',42,D,CH[3],c4,'Cảm xúc là bản hoà tấu, không phải nút bấm','Suy luận và so sánh của người viết: nhiều nhạc công cùng chơi mới thành một khúc nhạc.','Nguồn: vùng não và cảm xúc [S18]',{k:1});
+E(140,330,320,250,'#000000',{s:0});E(140,300,320,250,GR,{s:W});E(195,310,210,170,c4);xx(180,300,240,'#FF6B81',18);
+T(96,600,410,60,'Một nút bấm',38,W,{b:1,c:1});
+L(560,240,560,700,'#5E8A8C',5,{d:1});
+A(1200,740,480,184,356,'#3F6A70',14);A(1200,740,310,186,354,'#3F6A70',14);
+const p=(r,a)=>[1200+r*Math.cos(a*Math.PI/180),740+r*Math.sin(a*Math.PI/180)];
+[[480,195,'Dopamine',c3,W],[480,225,'Serotonin',SE,I],[480,255,'Oxytocin',OX,I],[480,285,'Cortisol',c2,W],[480,315,'Opioid',OP,I],[480,345,'Vaso-\npressin',VA,I],[310,205,'Nor-\nadrenaline',NO,W],[310,245,'Testos-\nterone',TE,W],[310,295,'GABA',Y,I],[310,335,'Prolactin',GR,I]].forEach(([r,a,t,f,c])=>{const [x,y]=p(r,a);E(x-80,y-56,160,112,f,{s:W});T(x-80,y-56,160,112,t,24,c,{b:1,c:1})});
+E(1110,600,180,130,W);T(1110,600,180,130,'Cảm xúc',34,I,{b:1,c:1});
+R(96,770,1728,166,W);R(130,800,130,106,OX,{r:50});T(130,800,130,106,'1 vùng',28,I,{b:1,c:1});T(266,800,60,106,'≠',56,c2,{b:1,c:1});R(332,800,190,106,Y,{r:20});T(332,800,190,106,'1 cảm xúc',30,I,{b:1,c:1});
+T(556,780,1100,146,'Gộp nhiều nghiên cứu, Lindquist (2012) thấy rất ít bằng chứng rằng mỗi cảm xúc gắn riêng với một vùng não. Tranh luận này: bài L09.',32,I,{b:1});

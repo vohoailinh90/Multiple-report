@@ -1,0 +1,10 @@
+S('PAGE',38,D,CH[2],c3,'Lo âu: chuông báo quá to, tay chỉnh quá yếu','So sánh đời thường: hạnh nhân như chuông báo, vỏ não trước trán như tay chỉnh âm lượng.','Nguồn: [S5]. Kích thước hình: minh hoạ',{k:1});
+const g=(x,t,a,b,m)=>{R(x,226,540,470,W);T(x+20,236,500,46,t,32,c3,{b:1,c:1});E(x+175-a,370-a*.55,a*2,a*1.1,SE);T(x+175-a,370-a*.55,a*2,a*1.1,'vỏ não\ntrước trán',a>99?31:23,I,{b:1,c:1});E(x+175-b,580-b*.6,b*2,b*1.2,'#F0704A');T(x+175-b,580-b*.6,b*2,b*1.2,'hạnh\nnhân',b<99?24:30,I,{b:1,c:1});
+L(x+365,520,x+365,420,'#F0704A',m?20:10,{a:1,z:m?46:28});L(x+455,400,x+455,500,'#5E7FE0',m?8:16,{a:1,z:m?24:40});T(x+318,540,100,70,'báo\nđộng',25,I,{b:1,c:1});T(x+405,318,110,70,'kiểm\nsoát',25,I,{b:1,c:1})};
+g(96,'Mạch lo âu',130,75,0);g(690,'Khi có rối loạn lo âu',82,125,1);
+R(1284,226,540,470,D2,{s:W});T(1304,240,500,50,'Chất trong mạch này',32,Y,{b:1,c:1});
+env(1324,306,210,Y,'GABA',42,I,{s:W});T(1550,300,260,140,'chất ức chế chính; hãm không đủ thì hạnh nhân có thể quá mức',27,W);
+T(1304,460,500,50,'Cũng quan trọng:',29,'#D6E8E5',{c:1});
+[['Serotonin',SE],['Oxytocin',OX],['Endocan-\nnabinoid',GR]].forEach(([t,f],i)=>env(1300+i*172,526,162,f,t,i>1?22:26,I,{s:W}));
+[['Thuốc',96],['Liệu pháp nhận thức hành vi',390],['Giả dược',860]].forEach(([t,x],i)=>B(x,726,[270,446,230][i],76,D2,t,29,W,{s:W}));L(1106,764,1180,764,Y,10,{a:1});T(1210,720,614,90,'đều có thể giảm lo âu, qua việc làm dịu hạnh nhân hoặc tăng các mạch điều hoà',27,W,{b:1});
+T(96,826,1560,100,'Muốn hiểu lo âu, hãy nhìn cả mạch, đừng nhìn một chất.',42,Y,{b:1});

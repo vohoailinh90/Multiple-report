@@ -1,0 +1,4 @@
+S('PAGE',2,b0,'MỤC LỤC',I,'Mục lục','Theo tuyến thư 2, 3, 4, 0. Bốn con số là mẹo nhớ, không phải số chương.','');
+const k=[[96,236,c1,'2','Hai hệ truyền tin và bảng ghép','Thư qua synapse, thư qua máu. Con dấu bằng chứng.'],[990,236,c2,'3','Cortisol, oxytocin, testosterone','Căng thẳng, gắn bó, tin tưởng, gây hấn'],[990,600,c3,'4','Dopamine, opioid, serotonin, noradrenaline','Muốn và thích. Tâm trạng và lo âu.'],[96,600,c4,'0','Không có "hormone hạnh phúc"','Vì sao nhãn này sai, điều cần nhớ, lưu ý']];
+k.forEach(([x,y,f,n,a,b],i)=>{R(x,y,834,310,W,{sh:8});env(x+28,y+62,300,f,n,80,W);T(x+356,y+26,450,40,'Chương '+(i+1),28,f,{b:1});T(x+356,y+70,456,120,a,35,I,{b:1,t:1});T(x+356,y+200,456,90,b,28,I,{t:1})});
+tri(934,372,52,48,I,{s:0,a:90});tri(1380,552,52,42,I,{s:0,a:180});tri(934,736,52,48,I,{s:0,a:-90});

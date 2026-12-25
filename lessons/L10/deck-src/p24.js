@@ -1,0 +1,11 @@
+S('PAGE',24,D,CH[1],c2,'Bạn thân cộng oxytocin: bình tĩnh nhất','Thí nghiệm của Heinrichs (2003): chia ngẫu nhiên, mù đôi (cả hai phía không biết ai nhận gì).','Nguồn: [S10]',{k:1});
+B(430,226,470,64,D2,'Không có bạn thân',32,W,{s:W});B(930,226,470,64,D2,'Có bạn thân hỗ trợ',32,W,{s:W});
+R(96,310,304,230,GR,{s:W});T(106,320,284,210,'Giả dược xịt mũi\n(không có hoạt chất)',32,I,{b:1,c:1});
+env(106,590,284,OX,'Oxytocin\nxịt mũi',36,I,{s:W});
+[[430,310,GR,0,0],[930,310,OX,1,0],[430,560,OX,0,1],[930,560,Y,1,1]].forEach(([x,y,f,b,o])=>{R(x,y,470,230,f,{s:W});man(x+30,y+(b?30:70),110,I,{s:0});if(b)man(x+110,y+30,110,c2,{s:0});if(o)env(x+36,y+(b?150:14),86,OX);
+T(x+(b?200:140),y+16,b?258:316,198,b&&o?'Cortisol thấp nhất, bình tĩnh nhất':b?'Cortisol giảm':o?'Lo âu giảm':'Mốc để so sánh',b&&o?36:34,I,{b:1})});
+T(1440,226,384,50,'37 nam giới khoẻ mạnh',31,Y,{b:1});
+for(let i=0;i<37;i++)E(1444+i%8*46,292+(i/8|0)*46,30,30,OX,{s:0});
+ev(1440,560,'N',110);T(1566,556,258,120,'Có bằng chứng ở người',32,W,{b:1});
+T(1440,690,384,110,'nhưng mẫu nhỏ, chỉ nam giới, một thí nghiệm',30,'#D6E8E5');
+T(96,826,1500,100,'Tác giả kết luận: oxytocin có vẻ làm tăng tác dụng đệm của hỗ trợ xã hội.\nĐây không phải lời khuyên tự dùng.',31,W);

@@ -1,0 +1,12 @@
+S('PAGE',2,KEM,'MỤC LỤC',I,'Mục lục','Năm căn phòng của bài. Vào cổng bên trái, đi hết tầng dưới rồi lên lầu.','');
+GG(150,212,1620,150,3,I);
+const p=(x,y,w,h,c,n,a,b)=>{R(x,y,w,h,W,{r:0,w:7});E(x+24,y+24,68,68,c);T(x+24,y+24,68,68,''+n,38,W,{b:1,c:1});T(x+108,y+18,w-126,84,a,32,I,{b:1});T(x+28,y+108,w-50,96,b,28,I,{t:1})};
+p(240,362,480,250,X3,3,'Ba triết học và quan hệ giữa ba người','Ba cách nhìn con người, hai cuộc chia tay');
+p(720,362,480,250,X4,4,'So sánh','Tám trục, bảng tóm tắt, hai tình huống');
+p(1200,362,480,250,X5,5,'Phê bình, ảnh hưởng và kết luận','Hạn chế, dấu vết ngày nay, hiểu lầm, lưu ý');
+p(240,612,480,328,X1,1,'Bối cảnh chung','Tóm tắt bài và châu Âu quanh năm 1900');
+p(720,612,960,328,X2,2,'Freud, Jung và Adler','Mỗi người một con đường vào vô thức');
+[0,1,2].forEach(i=>{const x=900+i*220;R(x,762,150,178,CO[i],{r:0});mat(i,x+75,840,110);T(x,896,150,40,TEN[i],26,TC[i],{b:1,c:1})});
+R(330,800,120,140,X1,{r:0});E(420,862,16,16,W,{s:0});
+L(110,890,322,890,X1,12,{a:1,z:32});T(96,820,136,50,'Vào đây',28,I,{b:1});
+PP([1690,776,1790,776,1790,480,1706,480],I,8,{a:1});

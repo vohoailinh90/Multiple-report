@@ -1,0 +1,12 @@
+S('PAGE',30,D,CH[2],c3,'Dopamine và opioid: hai nửa của phần thưởng','Hồ sơ. Opioid nội sinh là chất giống thuốc phiện do chính cơ thể tạo ra.','Nguồn: [S1] [S3] [S6] [S13]. Vị trí trong não: minh hoạ',{k:1});
+E(96,236,860,560,'#F3DCE2',{s:W});[[446,412],[528,536],[610,676]].forEach(([x,y])=>L(720,600,x,y,c3,14,{a:1,z:34}));
+const n=(x,y,w,h,f,t,c)=>{E(x,y,w,h,f);T(x,y,w,h,t,28,c,{b:1,c:1})};
+n(150,300,290,150,W,'vỏ não\ntrước trán',I);n(250,470,250,130,W,'nhân\naccumbens',I);n(376,640,210,110,W,'hạnh nhân',I);n(680,550,230,130,c3,'vùng mái\nbụng (VTA)',W);
+env(690,330,200,c3,'Dopamine',34,W);T(360,240,330,60,'Đường đi của dopamine',28,I,{b:1,c:1});
+T(96,806,860,56,'Dopamine gắn với "muốn"',38,W,{b:1,c:1});
+R(1010,236,814,560,W);env(1036,262,300,OP,'Opioid\nnội sinh',34);T(1360,262,440,190,'endorphin\nenkephalin\ndynorphin',36,I,{b:1});
+T(1036,470,760,50,'Ba loại thụ thể, có khắp não',32,c3,{b:1});
+['mu','delta','kappa'].forEach((t,i)=>{const x=1036+i*256;R(x,530,236,130,OP);E(x+22,560,50,50,I,{s:0});tri(x+30,590,34,50,I,{s:0});T(x+84,530,146,130,t,36,I,{b:1})});
+T(1036,676,760,110,'Gắn với "thích", chăm con và đau buồn',36,I,{b:1,c:1});
+T(96,868,860,70,'Dopamine không phải "chất khoái lạc".',36,Y,{b:1,c:1});
+tag(1010,822,360,'D','Chủ yếu động vật',26,70);tag(1390,822,434,'N','Người: có ủng hộ',28,70);

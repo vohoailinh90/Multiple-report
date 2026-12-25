@@ -1,0 +1,14 @@
+S('PAGE',6,D,CH[0],c1,'Cortisol và testosterone là họ hàng','Cây gia đình hormone steroid: chung một gốc cholesterol. Đã lược bớt vài chất trung gian.','Nguồn: [S1]',{k:1});
+const n=(x,y,w,t,f=W,c=I)=>B(x,y,w,84,f,t,30,c,{s:I,r:16}),l=(...p)=>PL(p,'#8FB5B5',8,{a:1});
+l(620,304,620,346);l(620,440,400,486);l(400,580,260,626);
+L(650,440,800,614,'#8FB5B5',8,{a:1,d:1});l(840,710,660,786);l(840,710,1030,786);
+n(450,220,340,'Cholesterol',Y);n(450,356,340,'Pregnenolone');n(230,496,340,'Progesterone');
+n(96,636,300,'Cortisol',c2,W);n(690,626,300,'Testosterone',TE,W);R(690,626,300,84,TE,{s:W,r:16});T(690,626,300,84,'Testosterone',30,W,{b:1,c:1});
+n(500,796,280,'DHT');n(880,796,300,'Estradiol',OX);
+T(1000,696,250,72,'enzyme aromatase',28,Y,{b:1});
+T(96,890,1090,56,'DHT: một androgen khác. Estradiol: một estrogen.',28,'#D6E8E5');
+R(1260,226,564,520,c1,{s:W});
+T(1290,250,504,130,'Nhãn "hormone nam", "hormone nữ" là nói đơn giản hoá',34,W,{b:1});
+env(1300,420,190,TE,'Tes',34,W,{s:W});L(1500,480,1570,480,W,9,{a:1});env(1600,420,190,OX,'Estr',34);
+T(1290,570,504,160,'Nhiều hành vi kiểu "đực" thật ra gắn với estrogen.',34,W);
+T(1260,770,564,130,'Vẽ lại từ hình của Noba, giấy phép theo sách CC BY-SA; Hove & Martinez, Hình 1 (mục 6.1).',24,'#B9D3D1');

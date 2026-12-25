@@ -1,0 +1,10 @@
+S('PAGE',18,D,CH[1],c2,'Cortisol giúp ghi thư mới, khó mở thư cũ hơn','Nhóm glucocorticoid điều biến trí nhớ về trải nghiệm gây xúc động mạnh.','Nguồn: nhóm glucocorticoid [S1]; trí nhớ [S15]',{k:1});
+const t=(x,l,n)=>{R(x,440,420,390,'#C9A27A',{s:W,r:12});for(let i=0;i<3;i++){R(x+24,464+i*120,372,100,'#EED9BE',{r:8});L(x+170,514+i*120,x+250,514+i*120,I,9)}T(x,842,420,60,l,36,W,{b:1,c:1})};
+t(560,'Củng cố ký ức mới');t(1080,'Nhớ lại điều đã lưu lâu');
+env(96,300,330,c2,'CORTISOL',40,W,{s:W});L(440,340,650,340,Y,10,{a:1});
+env(670,250,210,Y,'mới',42,I,{s:W});ar(720,392,110,130,0,Y);
+B(860,560,190,130,c1,'Tăng ▲',38,W,{s:W});B(1380,560,190,130,c2,'Giảm ▼',38,W,{s:W});
+env(1180,250,210,'#EED9BE','cũ',42,I,{s:W});L(1285,408,1285,488,'#FF6B81',24,{a:1,z:56});L(1285,408,1285,440,'#FF6B81',24);
+T(96,530,420,250,'Ký ức sợ hãi mạnh là lõi của một số rối loạn như ám ảnh sợ và rối loạn sau sang chấn.',30,'#D6E8E5');
+ev(1636,250,'?',150);T(1570,410,254,250,'Tổng quan không tách người và động vật nên ghi: chưa rõ',28,W,{b:1,c:1,t:1});
+T(1600,700,224,230,'Ví dụ của người viết: quên bữa trưa, nhớ lần suýt bị xe đâm.',27,Y,{c:1});

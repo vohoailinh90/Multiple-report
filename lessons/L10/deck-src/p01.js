@@ -1,0 +1,12 @@
+P='PAGE';update(P,{background:D});
+T(96,60,1100,44,'Bài L10 · Thần kinh học',28,Y,{b:1});
+T(96,116,1130,250,'Chất dẫn truyền,\nhormone và cảm xúc',88,W,{f:1});
+T(96,384,1080,56,'Có thật có "hormone hạnh phúc"?',42,Y,{b:1});
+T(96,446,1040,88,'Mỗi chất hoá học trong bài là một lá thư. Con dấu trên thư cho biết bằng chứng mạnh đến đâu.',30,'#D6E8E5');
+env(1230,120,560,Y,'Gửi: cảm xúc',46,I,{sh:12,sc:'#000000',r:20});
+ev(1650,76,'S',170);ev(1172,376,'T',150);
+L(96,870,1824,870,'#5E8A8C',6,{d:1});
+const k=[[c1,'2','hệ truyền tin'],[c2,'3','hormone nổi tiếng'],[c3,'4','nhóm chất: muốn, thích, tâm trạng'],[c4,'0','"hormone hạnh phúc"']];
+k.forEach(([f,n,t],i)=>{const x=96+440*i;R(x,600,408,236,W,{sh:8,sc:'#000000'});R(x,600,136,236,f,{r:20});T(x,600,136,236,n,120,W,{f:1,c:1});T(x+152,616,244,204,t,32,I,{b:1})});
+k.forEach((q,i)=>env(270+440*i,852,60,q[0],'',0,W,{s:W}));
+T(96,930,1500,60,'Để hiểu cơ chế, không phải lời khuyên y tế. Số 2, 3, 4, 0 là mẹo nhớ của bản slide này.',26,'#B9D3D1');

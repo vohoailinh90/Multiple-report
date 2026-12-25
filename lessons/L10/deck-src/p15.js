@@ -1,0 +1,10 @@
+S('PAGE',15,b1,CH[0],c1,'Một nghiên cứu nổi bật chưa phải kết luận','Câu hỏi trên cân: oxytocin xịt mũi có làm tăng lòng tin không?','Nguồn: [S7] [S8] [S9]. Cái cân là hình so sánh, không theo tỷ lệ');
+tri(840,592,240,320,I,{s:0});R(700,900,520,30,I,{s:0,r:8});L(330,490,1590,690,I,20);E(930,560,60,60,Y);
+L(330,490,190,600,I,5);L(330,490,470,600,I,5);R(150,596,360,26,c1,{r:12});
+L(1590,690,1400,800,I,5);L(1590,690,1780,800,I,5);R(1340,796,480,26,c1,{r:12});
+env(210,440,240,Y,'2005',44,I);ev(400,400,'N',90);
+env(1370,642,220,OX,'2015',44,I);env(1596,642,220,OX,'2020',44,I);
+B(96,226,560,150,W,'Một thí nghiệm, đăng trên Nature: có, lòng tin tăng',33,I,{sh:8});
+R(1010,226,814,240,W,{sh:8});T(1034,238,766,220,'2015, tổng quan cả lĩnh vực: không lặp lại tốt.\n2020, lặp lại quy mô lớn: không thấy tác động khi có tiếp xúc xã hội tối thiểu.',33,I,{b:1});
+B(96,670,560,220,I,'Kết quả nổi bật là điểm bắt đầu để kiểm tra',38,W,{sh:0});
+tag(1250,860,420,'T','Đang tranh luận',32);

@@ -4,4 +4,4 @@ T(1330,808,472,100,'tác động lên nhiều mô;\nhormone steroid',33,W,{c:1})
 [['CRF',316,420],['ACTH',720,580]].forEach(([t,x,y])=>{B(x-160,y-8,140,60,V,t,30,I,{r:10,w:4})});
 L(1700,722,1700,290,I,12,{d:1});L(1700,290,496,290,I,12,{d:1});L(486,254,486,326,I,18);
 B(900,230,640,120,GR,'ỨC CHẾ NGƯỢC: cortisol hãm lại trục\nở vùng dưới đồi và hải mã',32,I);
-R(96,690,740,236,VL,{w:4});T(120,700,700,216,'CRF: yếu tố giải phóng corticotropin\nACTH: hormone hướng vỏ thượng thận\nCortisol: glucocorticoid ở người; ở loài gặm nhấm là corticosterone',32,I);
+R(96,690,740,236,VL,{w:4});T(120,700,700,216,'CRF: tín hiệu gọi tuyến yên tiết ACTH\nACTH: hormone hướng vỏ thượng thận\nCortisol: thuộc nhóm glucocorticoid (hormone vỏ thượng thận); ở loài gặm nhấm là corticosterone',31,I);

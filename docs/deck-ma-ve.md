@@ -38,3 +38,14 @@ Vùng sơ đồ y 220-945, x 96-1824; chữ thân >= 28 (chú thích, ghi công 
 Thiết kế cả deck trước, viết prelude và 4-5 trang đầu, xem ảnh, chỉnh hệ thống, rồi viết tiếp theo cụm 8 trang. **Mở ảnh từng trang** (sheet rồi trang nghi lỗi) và tự sửa: chữ đè, lệch, khoảng trống chết, mũi tên không chạm khối, hình không nói lên ý.
 Đừng dừng ở mức đúng mẫu: mỗi trang phải có thứ để nhớ. Cuối cùng đối chiếu lại từng con số với `lesson.md`.
 Báo cáo ngắn: số trang, kết quả preview và cổng kiểm, điểm còn yếu, số liệu hay ý nào của slide cũ bạn thấy sai so với bài.
+
+## Gửi lên Moda (phiên chính, sau khi ảnh xem trước đã đạt)
+
+1. `canvas_create` đủ số trang (1920 × 1080, `skip_brand_kit`), rồi `node scripts/deckgen/blocks/bundle.js lessons/<id>/deck-src <thư mục tạm>`: gói bộ vẽ, prelude và các trang thành
+   `send-1.js`, `send-2.js`... dưới giới hạn 16.384 ký tự mỗi lệnh, thay `PAGE` bằng mã trang Moda.
+2. Gửi nguyên văn từng gói bằng `canvas_edit`. Trang gửi lại phải xoá phần tử cũ trước (`canvas_delete` theo id), nếu không hình sẽ chồng lên nhau.
+3. Ảnh chưa có trong `scripts/deckgen/file_ids.json`, hoặc mã `file_...` không mở được ở tài khoản Moda hiện tại: `upload` lại, ghi mã mới vào `prelude.js` của bài.
+4. Xuất PPTX (`fresh`), `finish_deck.py`, soi ảnh, `document-expert` chấm, sửa, `decks.py record`: như `docs/deck-so-do-khoi.md`.
+
+Điều đã thử trên Moda: `path` không hiện hình; đường thẳng chỉ nhận hai điểm, toạ độ tuyệt đối; chữ Arial hiện thành Inter trên canvas (finish_deck đổi lại); chữ quá khung bị tự thu nhỏ kèm cảnh báo.
+Bài cũ chưa có mục lục: thêm slide mục lục và `chapter` khi dựng lại, nên deck dài hơn một trang.

@@ -1,0 +1,10 @@
+S('PAGE',23,b2,CH[1],c2,'Ở người: thấy đi cùng, chưa thấy gây ra','Người ta chụp não khi xem ảnh, không can thiệp vào hormone.','Nguồn: [S2]. Chiều cao cột: minh hoạ, không theo tỷ lệ');
+M(96,230,600,600,'file_2PFZK1SY3D9C491A38VKX3HTK7',{w:6});
+T(96,838,640,72,'Ảnh mẹ và con gái: Noba, CC BY; Hove & Martinez, Hình 11 (mục 6.4)',24,'#3E565A',{t:1});
+R(740,230,640,600,W,{sh:8});T(764,244,592,90,'Vùng thưởng hoạt động mạnh hơn khi nhìn ảnh người thân',32,I,{b:1,c:1});
+L(790,740,1330,740,I,7);R(850,400,170,337,c2,{r:8});R(1100,570,170,167,GR,{r:8});T(850,410,170,80,'♥',60,W,{c:1});
+T(800,748,270,76,'con hoặc bạn đời',29,I,{b:1,c:1});T(1060,748,250,76,'bạn bè',29,I,{b:1,c:1});
+env(1430,240,180,OX,'Oxytocin',30);env(1640,240,184,VA,'Vasopressin',27);
+T(1424,370,400,250,'Các vùng này có thụ thể của hai chất. Hai chất được giải phóng khi cho con bú hay quan hệ tình dục.',30);
+R(1424,650,400,180,c2,{sh:8});ev(1444,690,'N',100);T(1560,660,250,160,'Chủ yếu tương quan',34,W,{b:1});
+T(760,850,1064,84,'Chú thích giáo trình: cortisol cũng là một trong các hormone đi cùng cái ôm, có thể không trực tiếp làm tăng việc làm mẹ.',28);

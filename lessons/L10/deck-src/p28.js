@@ -1,0 +1,12 @@
+S('PAGE',28,D,CH[1],c2,'Ở người, con số chỉ là r ≈ 0,05','r là hệ số tương quan, chạy từ −1 đến 1; 0 là không liên hệ. 0,05 rất gần 0 (người viết giải thích).','Nguồn: phân tích gộp của Geniole (2020) [S12]. Thước vẽ đúng tỷ lệ',{k:1});
+T(96,216,760,210,'r ≈ 0,05',150,Y,{f:1});
+T(880,226,944,190,'Testosterone lúc nghỉ và gây hấn: liên hệ có, nhưng yếu. Rõ hơn ở nam, không thấy ở nữ.',38,W,{b:1});
+const X=r=>960+800*r,y=610;
+R(160,y-44,1600,88,W,{s:0,r:10});
+for(let i=-9;i<10;i++)L(X(i/10),y-44,X(i/10),y-(i%5?18:-6),I,i%5?4:7);
+[[-1,'−1'],[-.5,'−0,5'],[0,'0'],[.5,'0,5'],[1,'1']].forEach(([v,t])=>T(X(v)-90,y+52,180,50,t,34,W,{b:1,c:1}));
+T(96,y+100,330,50,'ngược chiều hoàn toàn',26,'#D6E8E5');T(1494,y+100,330,50,'cùng chiều hoàn toàn',26,'#D6E8E5',{r:1});
+L(X(.05),500,X(.05),y+36,c2,12);L(X(.11),500,X(.11),y+36,'#E0671B',12);
+B(700,440,310,60,c2,'0,05 lúc nghỉ',30,W,{s:W,r:14});B(1036,440,420,60,Y,'0,11 khi testosterone đổi',30,I,{s:W,r:14});
+R(96,780,860,150,D2,{s:W});T(120,786,812,138,'Chủ động cho testosterone: khoảng 0,05 và không có ý nghĩa thống kê (chưa phân biệt được với ngẫu nhiên)',32,W,{b:1});
+tag(996,790,690,'N','Nhiều nghiên cứu gộp lại',32);T(1000,872,690,60,'"Yếu" không có nghĩa là "không có".',32,Y,{b:1});

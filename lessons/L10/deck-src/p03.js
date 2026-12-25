@@ -1,0 +1,11 @@
+S('PAGE',3,b1,CH[0],c1,'Có thật có "hormone hạnh phúc"? Không.','Hormone: chất truyền tin đi theo máu. Chất dẫn truyền: chất truyền tin giữa hai tế bào thần kinh.','Nguồn: [S2] [S3] [S11]. Opioid nội sinh: chất giống thuốc phiện cơ thể tự tạo [S6]');
+T(96,236,560,50,'Ta hay tưởng: một nút bấm',34,I,{b:1,c:1});
+E(166,380,420,360,I,{s:0});E(166,350,420,340,GR);E(226,370,300,250,c4,{w:6});A(376,480,70,30,150,W,12);E(330,440,20,30,W,{s:0});E(402,440,20,30,W,{s:0});
+xx(206,360,340,I,20);T(96,768,560,60,'"Nút hạnh phúc": không có',34,c4,{b:1,c:1});
+L(700,250,700,836,I,5,{d:1});
+T(760,236,1064,50,'Thật ra: một mạng thư',34,I,{b:1,c:1});
+const a=['Muốn','Gắn đôi','Chăm con'],q=[['Dopamine',c3,W],['Oxytocin',OX,I],['Opioid\nnội sinh',OP,I]],y=[310,500,690];
+[[0,0],[1,0],[1,1],[2,1],[2,2]].forEach(([i,j])=>L(1080,y[i]+68,1520,y[j]+68,q[j][1],14));
+a.forEach((t,i)=>{E(800,y[i],280,136,W,{sh:8});T(800,y[i],280,136,t,36,I,{b:1,c:1})});
+q.forEach(([t,f,c],i)=>env(1520,y[i]-14,264,f,t,31,c,{sh:8}));
+R(96,860,1728,76,I,{s:0});T(120,860,1680,76,'Nhiều chất cho một cảm xúc, nhiều cảm xúc cho một chất. Hãy hỏi: bằng chứng mạnh đến đâu?',34,W,{b:1,c:1});

@@ -1,0 +1,12 @@
+S('PAGE',26,D,CH[1],c2,'Testosterone: rõ ở động vật, mờ ở người','Hồ sơ. Hormone steroid, một androgen (nhóm hormone sinh dục) phổ biến.','Nguồn: [S1]; gây hấn ở động vật [S2]; giận, chia ly [S3]; ở người [S12]',{k:1});
+env(96,250,470,TE,'TESTOSTERONE',46,W,{s:W});
+L(331,548,331,600,OX,10,{a:1});env(206,622,250,OX,'Estradiol',36,I,{s:W});T(352,550,214,50,'có thể đổi thành',26,'#D6E8E5');
+T(96,806,470,120,'Nó cũng đổi theo thắng thua, tức theo chính hành vi.',30,Y,{b:1,c:1});
+R(620,250,560,300,W);ev(640,270,'S',90);T(748,270,410,90,'Trong cơ thể',36,c2,{b:1});T(644,370,512,170,'Sản xuất tinh trùng, đặc điểm sinh dục thứ phát ở nam, động cơ và hành vi tình dục',32);
+R(620,586,560,344,W);T(644,600,512,56,'Trong cảm xúc, hành vi',36,c2,{b:1});
+[['Gây hấn','+'],['Có thể tham gia giận','?'],['Làm giảm nỗi đau chia ly','−']].forEach(([t,k],i)=>{E(644,672+i*82,62,62,k=='−'?Y:W);T(644,670+i*82,62,62,k,38,I,{b:1,c:1});T(724,672+i*82,440,62,t,32,I,{b:1})});
+R(1234,250,590,680,D2,{s:W});T(1254,264,550,96,'Có gây ra gây hấn không?',34,Y,{b:1,c:1});
+ev(1270,390,'D',150);T(1440,380,370,170,'Can thiệp được: cắt tinh hoàn rồi bổ sung',33,W,{b:1});
+L(1270,580,1788,580,'#8FA9A9',5,{d:1});
+ev(1270,620,'N',150);T(1440,610,370,170,'Liên hệ yếu, nhân quả chưa rõ',33,'#D6E8E5',{b:1});
+T(1262,800,534,120,'Nó không quyết định một người hung hăng hay không.',33,Y,{b:1,c:1});

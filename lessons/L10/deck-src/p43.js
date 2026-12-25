@@ -1,0 +1,10 @@
+S('PAGE',43,b4,CH[3],c4,'Điều cần nhớ: nhìn hình, thử kể lại','Không có "hormone hạnh phúc". Che phần chữ, nhìn hình, tự nói thành lời rồi mới đọc để kiểm tra.','Nguồn: 1 [S1]; 2 [S2] [S3]; 3 [S2] [S8] [S9]; 4 [S2] [S12]; 5 [S13]; 6 [S16] [S17]');
+const k=['Synapse: nhanh, tại chỗ. Hormone: theo máu, chậm, rộng.','Không một đối một. Luôn hỏi con dấu bằng chứng.','Gắn bó: can thiệp ở động vật, chủ yếu tương quan ở người. Lòng tin: chưa lặp lại được.','Testosterone, gây hấn: can thiệp rõ ở động vật; ở người liên hệ yếu, nhân quả chưa rõ.','Dopamine gắn với "muốn", opioid với "thích".','"Trầm cảm do thiếu serotonin": đang tranh luận.'];
+const X=i=>96+i%3*584,Yy=i=>226+(i/3|0)*362;
+k.forEach((t,i)=>{const x=X(i),y=Yy(i);R(x,y,560,340,W,{sh:8});R(x,y,560,190,b0);E(x+14,y+14,52,52,c4);T(x+14,y+14,52,52,''+(i+1),30,W,{b:1,c:1});T(x+20,y+196,520,140,t,31,I,{b:1})});
+R(180,280,90,80,SE,{r:36});env(286,300,54,Y);R(356,280,90,80,SE,{r:36});R(470,280,160,80,'#D9415D',{r:40});env(520,300,60,Y);
+[0,1].forEach(j=>[0,1].forEach(l=>L(840,280+j*84,1050,280+l*84,I,7)));[0,1].forEach(j=>{face(790,246+j*84,68,Y,j?-1:1);env(1040,252+j*84,90,[OX,c3][j],'',0,j?W:I)});
+ev(1350,254,'D',130);ev(1510,254,'N',130);ev(1670,254,'T',130);
+ev(176,626,'D',104);ar(294,616,76,124,1,TE);ev(400,626,'N',104);R(516,672,124,16,GR,{r:4,w:3});R(574,656,12,48,c2,{r:2,s:0});
+env(790,626,170,c3,'muốn',34,W);env(1000,626,170,OP,'thích',34);
+env(1350,626,170,SE,'?',44);ev(1580,610,'T',130);

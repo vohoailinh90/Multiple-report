@@ -1,0 +1,12 @@
+Z('PAGE',13,3,'Vùng 190–325°C dễ đóng cặn nhất','Cột: phần cặn bền (cyanuric acid và ammelide) trong cốc. Thang màu là suy luận của bài.','Nguồn: [S1] số liệu, ±2%; [S5] màng lỏng trên thành; [S6] cặn đổi theo nhiệt độ khí');
+const X=t=>96+(t-133)*5.451,t=[133,190,225,250,275,325,350,400,450];
+[[133,190,Z1,'CHÚ Ý','urea, biuret\ncòn nhiều'],[190,325,Z2,'NGUY HIỂM','cyanuric acid đạt ~22–24%, ammelide ~5,5%'],[325,400,Z3,'GIẢM DẦN','tổng ~20% rồi ~2,5%'],[400,450,Z4,'AN TOÀN','cặn ≤ ~2,5%']].forEach(z=>{const a=X(z[0]),w=X(z[1])-a;R(a,424,w,64,z[2],{r:0});T(a,424,w,64,z[3],34,I,{b:1,c:1});T(a+4,530,w-8,78,z[4],28,I,{b:1,c:1,t:1})});
+[[2.5,.5],[22,3.5],[23.5,4],[24,5.5],[15,5.5],[2,5.5],[0,1]].forEach((q,i)=>{const x=X(t[i+1])-30,a=q[0]*6,b=q[1]*6;if(a)R(x,421-a,60,a,CA,{r:0,w:3});R(x,421-a-b,60,b,AM,{r:0,w:3})});
+t.forEach((a,i)=>T(X(a)-(i?i==8?90:45:0),490,90,40,a+'°',28,I,{b:1,c:i>0&&i<8,r:i==8}));
+T(96,622,1728,50,'Vì sao khí đã nóng mà thành ống vẫn trong vùng nguy hiểm?',36,CH[3],{f:1});
+R(96,860,1728,40,ST,{r:0});T(96,860,1728,40,'thành ống',28,I,{b:1,c:1});
+const s=[[250,'Giọt chạm\nthành ống'],[690,'Trải thành\nmàng lỏng'],[1130,'Bay hơi,\nhút nhiệt'],[1590,'Thành nguội thêm,\ncặn dễ bám']];
+s.forEach((a,i)=>{T(a[0]-170,680,340,80,a[1],30,I,{b:1,c:1});if(i<3)L(a[0]+130,800,s[i+1][0]-150,800,I,9,{a:1})});
+drop(250,804,92);E(595,826,190,34,WA);E(1035,826,190,34,WA);[0,1,2].forEach(i=>L(1075+i*55,816,1075+i*55,782,GS,9,{a:1}));
+['C','A','C','C'].forEach((k,i)=>mol(k,1485+i*70,826,60));
+T(96,904,1580,42,'Vì vậy phải nhìn nhiệt độ thành ống, không chỉ nhiệt độ khí xả.',30,I,{b:1});

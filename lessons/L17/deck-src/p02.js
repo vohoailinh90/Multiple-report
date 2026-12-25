@@ -1,0 +1,10 @@
+S('PAGE',2,'#F3F6F4','MỤC LỤC',I,'Mục lục','Bốn chương xếp như bốn lớp trong cốc nung. Độ cao các lớp chỉ để minh họa.','');
+const D=['AdBlue, mục tiêu của SCR, bốn chất\nvà cách đọc biểu đồ','Từng mốc và vùng nhiệt độ từ 133 đến 450°C,\nrồi các điểm ngoặt','Bản đồ nhiệt độ và rủi ro đóng cặn;\nứng dụng cho thiết kế và vận hành DNOx','Tóm tắt, câu hỏi thảo luận và lưu ý'];
+cup(160,250,360,592,[]);
+D.forEach((t,i)=>{const y=250+i*148;R(164,y,352,145,CH[i+1],{s:0,r:0});T(164,y,352,145,''+(i+1),84,W,{f:1,c:1});L(530,y+74,640,y+74,CH[i+1],9);E(632,y+62,24,24,CH[i+1],{s:0});
+T(690,y+4,880,54,NM[i+1],42,CH[i+1],{b:1});T(690,y+58,880,80,t,30,I,{t:1})});
+drop(1700,324,90);
+lua(1700,518,110);
+R(1610,656,180,24,ST,{r:6});['C','A','C'].forEach((k,i)=>mol(k,1642+i*58,630,50));
+T(1610,700,180,130,'?',100,CH[4],{f:1,c:1});
+lua(260,942,76);lua(340,942,76);lua(420,942,76);

@@ -1,0 +1,17 @@
+Z('PAGE',3,1,'AdBlue là kho chứa NH3, nhưng có thể để lại cặn','SCR (khử xúc tác chọn lọc) cần NH3, tức amoniac, để biến NOx thành nitơ và hơi nước.','Nguồn: [S7] AdBlue, SCR; [S1] 133°C; [S2] tách NH3, HNCO; [S8] ảnh');
+M(96,226,760,570,'file_6FM5VZ6KNV8MKRVVE79M0Y00H2');T(96,802,760,36,'Ảnh: Hino SCR Unit, z22, CC BY-SA 3.0, Wikimedia Commons [S8]',24,'#3E565A');
+B(120,250,280,58,W,'Cụm SCR thật',30,I,{r:12});L(300,312,400,450,YE,12,{a:1,z:30});
+B(560,716,276,58,W,'Bình AdBlue',30,I,{r:12});L(690,710,672,570,YE,12,{a:1,z:30});
+B(96,852,760,88,NV,'Urea không tự khử khí độc; nó sinh ra NH3',30,W,{r:14});
+cup(930,252,130,220,[]);R(934,252,122,146,WA,{s:0,r:0});R(934,397,122,72,U,{s:0,r:0});
+T(934,300,122,44,'nước',28,W,{b:1,c:1});T(934,411,122,44,'urea',28,W,{b:1,c:1});
+T(1084,250,270,150,'AdBlue là dung dịch urea 32,5% trong nước',30,I,{b:1,t:1});
+L(1084,428,1340,428,I,9,{a:1});mol('U',1440,412,130,'urea');
+T(1530,320,294,170,'Nước bay hơi trước, urea nóng chảy ở khoảng 133°C',30,I,{b:1});
+L(1400,480,1190,548,I,9,{a:1});L(1480,480,1610,548,I,9,{a:1});
+R(910,570,440,370,'#D3ECDD',{sh:8});T(930,584,400,46,'Đường tốt',36,I,{b:1,c:1});
+mol('N',1040,700,104,'NH3');T(1096,670,60,60,'+',44,I,{b:1,c:1});mol('N',1210,700,104,'HNCO');
+T(930,766,400,162,'NH3 gặp NOx trên xúc tác. HNCO (isocyanic acid) gặp nước cho thêm NH3',30,I,{c:1});
+R(1384,570,440,370,'#FFD9C9',{sh:8});T(1404,584,400,46,'Đường xấu',36,I,{b:1,c:1});
+R(1410,744,388,30,ST,{r:6});[0,1,2,3,4].forEach(i=>mol(i%2?'A':'C',1470+i*67,712,60));
+T(1404,790,400,134,'Thành chất rắn bám lại thành ống: đóng cặn (deposit)',30,I,{c:1});

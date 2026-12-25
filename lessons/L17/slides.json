@@ -6,11 +6,11 @@
    "title": "Mục lục",
    "bullets": [
     "Bối cảnh và cách đọc biểu đồ: AdBlue, mục tiêu của SCR, bốn chất và cách đọc biểu đồ",
-    "Các mốc và điểm ngoặt: từng mốc và vùng nhiệt độ, các điểm ngoặt",
+    "Các mốc và điểm ngoặt: từng mốc và vùng nhiệt độ từ 133 đến 450°C, rồi các điểm ngoặt",
     "Rủi ro đóng cặn và ứng dụng: bản đồ nhiệt độ và rủi ro đóng cặn; ứng dụng cho thiết kế và vận hành DNOx",
     "Tóm tắt, câu hỏi và lưu ý: tóm tắt, câu hỏi thảo luận và lưu ý"
    ],
-   "notes": "Trang này là bản đồ của cả bài, để bạn biết trước các chương lớn trước khi đi vào chi tiết. Bài chia thành 4 chương. Chương 1, Bối cảnh và cách đọc biểu đồ: AdBlue, mục tiêu của SCR, bốn chất và cách đọc biểu đồ. Chương 2, Các mốc và điểm ngoặt: từng mốc và vùng nhiệt độ, các điểm ngoặt. Chương 3, Rủi ro đóng cặn và ứng dụng: bản đồ nhiệt độ và rủi ro đóng cặn; ứng dụng cho thiết kế và vận hành DNOx. Chương 4, Tóm tắt, câu hỏi và lưu ý: tóm tắt, câu hỏi thảo luận và lưu ý. Mỗi trang sau có nhãn chương ở đầu trang, cùng màu với số chương ở đây. Muốn tìm lại một ý, nhìn nhãn chương rồi lần theo mục lục này.",
+   "notes": "Hình theo ta suốt bài là một cốc nung. Chiều cao cốc là 100% khối lượng urea ban đầu; lớp màu là chất rắn còn lại, phần trống là phần đã thành khí. Ở trang này cốc chỉ dùng để xếp bốn chương, độ cao các lớp không phải số liệu. Chương 1 giới thiệu AdBlue, bốn chất và cách đọc biểu đồ. Chương 2 đi qua từng mốc nhiệt độ rồi gom thành năm điểm ngoặt. Chương 3 trả lời vùng nào dễ đóng cặn và can thiệp ở đâu. Chương 4 để tự kiểm tra, thảo luận và nhớ giới hạn của số liệu. Mỗi trang có nhãn chương cùng màu với lớp ở đây.",
    "section": "Bối cảnh: AdBlue và mục tiêu của SCR",
    "sources": [],
    "layout": "contents",
@@ -18,7 +18,7 @@
    "chapter": "Mục lục"
   },
   {
-   "title": "AdBlue là gì và SCR cần nó để làm gì",
+   "title": "AdBlue là kho chứa NH3, nhưng có thể để lại cặn",
    "section": "Bối cảnh: AdBlue và mục tiêu của SCR",
    "sources": [
     "S1",
@@ -26,15 +26,15 @@
     "S7",
     "S8"
    ],
-   "layout": "annotated-figure",
+   "layout": "figure",
    "tone": "light",
    "bullets": [
-    "Phun: AdBlue vào ống xả nóng",
-    "Mục tiêu: sinh NH3 để khử NOx",
-    "Rủi ro: urea hóa chất rắn thành cặn"
+    "AdBlue: dung dịch urea 32,5% trong nước; urea không tự khử khí độc, nó sinh ra NH3",
+    "Khi nóng: nước bay hơi trước, urea nóng chảy ở khoảng 133°C",
+    "Đường tốt: NH3 gặp NOx trên xúc tác; HNCO (isocyanic acid) gặp nước cho thêm NH3",
+    "Đường xấu: thành chất rắn bám lại thành ống, đó là đóng cặn (deposit)"
    ],
-   "notes": "AdBlue là nước có 32,5% urea. Kỹ sư hay nghĩ urea là chất khử, nhưng thật ra nó chỉ là kho chứa NH3: nhiệt của ống xả bẻ urea thành NH3, rồi NH3 mới khử NOx trên chất xúc tác. Nước bay hơi trước, urea nóng chảy ở khoảng 133°C và biểu đồ của bài bắt đầu từ đó. Chỗ dễ nhầm: urea không biến hết thành NH3. Nếu nhiệt độ không đủ, một phần thành chất rắn bám lại. Cả bài là câu chuyện của phần rơi vào đường thứ hai đó.",
-   "body": "**AdBlue** là dung dịch **urea** 32,5% trong nước, phun vào ống xả diesel [S7]. Urea không tự khử khí độc: nó cho **NH3**, và trong bộ **SCR** NH3 biến NOx thành nitơ và hơi nước [S7]. Nước bay hơi trước, urea nóng chảy ở khoảng 133°C, nơi biểu đồ bắt đầu [S1]. Urea tách NH3 và HNCO theo đường tốt [S2]; nếu hóa thành chất rắn, đó là cặn.",
+   "notes": "AdBlue còn gọi là diesel exhaust fluid, được phun vào ống xả của xe diesel. SCR là selective catalytic reduction, khử xúc tác chọn lọc: trong bộ SCR, NH3 gặp NOx trên chất xúc tác và biến NOx thành nitơ và hơi nước. Khi giọt vào ống xả nóng, nước bay hơi trước, urea còn lại nóng chảy ở khoảng 133°C, và biểu đồ của bài bắt đầu từ đó. Đường tốt: urea tách thành NH3 và HNCO, rồi HNCO phản ứng với nước cho thêm NH3 và CO2. Đường xấu: urea hoặc HNCO biến thành chất rắn bám lại. Chỗ dễ nhầm là nghĩ urea tự khử khí độc; thật ra nó chỉ là nguồn cho NH3.",
    "images": [
     {
      "file": "images/bo-scr-hino.jpg",
@@ -46,84 +46,61 @@
    "chapter": "Bối cảnh và cách đọc biểu đồ"
   },
   {
-   "title": "Bốn chất: ai là ai",
+   "title": "Hai chất đi qua, hai chất ở lại làm cặn",
    "section": "Bốn chất trong biểu đồ",
    "sources": [
     "S4",
     "S5",
     "S8"
    ],
-   "layout": "figure",
+   "layout": "connection-diagram",
    "tone": "dark",
    "bullets": [
-    "Urea: nguyên liệu, tốt, cho NH3",
-    "Biuret: trung gian, từ urea cộng HNCO",
-    "Ammelide: cặn bền, hình thành chậm",
-    "Cyanuric acid: cặn chính, bền"
+    "Urea: nguyên liệu, cho NH3",
+    "Biuret: trung gian, chưa bền; hình thành khi urea gặp HNCO",
+    "Cyanuric acid: cặn chính, rắn, bền",
+    "Ammelide: cặn bền, lên chậm"
    ],
-   "notes": "Bốn chất đứng cạnh nhau để người nghe nhận ra mặt chữ. Urea là chất mình muốn có, vì nó cho NH3. Biuret giống bột nhào chưa thành bánh: nó chưa phải cặn cuối nhưng cũng không còn là urea. Cyanuric acid và ammelide là hai chất rắn bền, khó bay hơi, nên là thứ bám lại trong ống. Cấu trúc đơn giản là hai nhóm NH2 quanh một carbon (urea), và các vòng sáu cạnh gồm carbon và nitơ (hai chất cuối). Việc xếp tốt hay xấu là kiến thức của bài, không đọc từ hình.",
-   "images": [
-    {
-     "file": "images/cau-truc-bon-chat.png",
-     "alt": "Cấu trúc phân tử urea, biuret, ammelide, cyanuric acid",
-     "credit": "Wikimedia Commons, public domain: Urea-2D.png; Biuret_struct.svg (Odysseus1479); Ammelide.png (Tsiaojian lee); Cyanuric_acid.svg (Leyo) [S8]",
-     "url": "https://commons.wikimedia.org/wiki/File:Cyanuric_acid.svg"
-    }
-   ],
+   "notes": "Hai ô bên trái là hai chất đi qua: urea là nguyên liệu và là chất mình muốn có, biuret là bước trung gian. Bài so sánh biuret với bột nhào chưa thành bánh, chỉ là so sánh cho dễ nhớ. Hai ô bên phải là hai chất ở lại: cyanuric acid và ammelide là chất rắn bền, khó bay hơi, là phần cặn còn lại khi biuret bị phân hủy tiếp. Bốn công thức vẽ lại theo hình trên Wikimedia Commons, đều public domain: urea, biuret của Odysseus1479, ammelide của Tsiaojian lee, cyanuric acid của Leyo. Hai chất cặn đều có vòng sáu cạnh, khác nhau ở một nhánh. Trong cả deck, tròn hồng là urea, hai tròn xanh là biuret, lục giác tím là cyanuric acid, lục giác đỏ có nhánh là ammelide. Xếp tốt hay xấu là kiến thức của bài, không đọc từ hình.",
    "chapter": "Bối cảnh và cách đọc biểu đồ"
   },
   {
-   "title": "Cách đọc biểu đồ: năm đường và chín điểm đo",
+   "title": "Năm đường, nhưng chỉ có chín điểm đo thật",
    "section": "Cách đọc biểu đồ",
    "sources": [
     "S1"
    ],
-   "layout": "annotated-figure",
+   "layout": "lookup-table",
    "tone": "light",
    "bullets": [
+    "Total recovery (navy): tổng bốn chất rắn còn lại; khoảng trống phía trên đã thành khí",
     "Urea (hồng): về 0 sau ~250°C",
     "Biuret (xanh lá): đỉnh ~28% ở 190°C",
-    "Tím, đỏ: cyanuric acid, ammelide"
+    "Cyanuric acid (tím): ~22–24% ở 225–275°C",
+    "Ammelide (đỏ): ~5,5%, bền đến ~350°C",
+    "Đoạn nối: chỉ giúp mắt theo dõi; hình không cho số đo ở 160 hay 170°C"
    ],
-   "notes": "Đọc biểu đồ theo ba bước. Một: trục ngang là nhiệt độ gia nhiệt, trục dọc là phần trăm khối lượng so với urea ban đầu. Hai: đường navy là total recovery, tổng của bốn chất rắn còn lại; phần thiếu so với 100% đã thành khí chứ không biến mất. Ba: chỉ có chín điểm đo, các đoạn thẳng nối chúng chỉ để mắt dễ theo dõi. Vì vậy hình không cho số đo ở 160 hay 170°C; slide sau sẽ nói rõ chỗ đó. Sai số đọc bằng mắt khoảng ±2%.",
-   "body": "Hình có **9 điểm đo**: 133, 190, 225, 250, 275, 325, 350, 400 và 450°C. Trục dọc là % khối lượng, urea ban đầu bằng 100%. Đường navy là **total recovery**, tổng bốn chất rắn; phần thiếu là khí. Đoạn nối giữa hai điểm chỉ để dễ nhìn, nên hình không cho số đo ở 160 hay 170°C [S1].",
-   "images": [
-    {
-     "file": "images/bieu-do-ve-lai.png",
-     "alt": "Biểu đồ vẽ lại",
-     "credit": "Tự vẽ lại từ số liệu của biểu đồ S1 (đọc bằng mắt, ±2%)",
-     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L17/images"
-    }
-   ],
+   "notes": "Đọc theo ba bước. Một: trục ngang là nhiệt độ gia nhiệt, trục dọc là phần trăm khối lượng, urea ban đầu ở 133°C được quy về 100%. Hai: đường navy là total recovery, tổng khối lượng bốn chất rắn còn thu hồi được. Phần thiếu so với 100% không biến mất mà đã thành khí: NH3, HNCO, CO2. Ba: chỉ có chín điểm đo là 133, 190, 225, 250, 275, 325, 350, 400 và 450°C. Đoạn nối giữa hai điểm không phải số đo, nên hình không cho biết chắc chắn điều gì ở 160 hay 170°C. Số đọc bằng mắt có sai số khoảng ±2%.",
    "chapter": "Bối cảnh và cách đọc biểu đồ"
   },
   {
-   "title": "133°C: urea vừa nóng chảy",
+   "title": "133°C: cốc đầy, mới chỉ có urea nóng chảy",
    "section": "Từng mốc và vùng nhiệt độ",
    "sources": [
     "S1"
    ],
-   "layout": "figure",
+   "layout": "one-big-number",
    "tone": "dark",
    "bullets": [
-    "Chiếm ưu thế: urea 100%, các chất khác 0%",
-    "Phản ứng: urea rắn thành urea lỏng, chưa phân hủy",
-    "Ý nghĩa: chưa có cặn mới",
-    "Nước: đã bay hơi trước, hình không vẽ"
+    "100% khối lượng là urea: urea rắn thành urea lỏng, gần như chưa đổi chất",
+    "Biuret 0%, cyanuric acid 0%, ammelide 0%: chưa có cặn mới",
+    "Nước của AdBlue đã bay hơi từ trước nên hình không vẽ"
    ],
-   "notes": "Đây là điểm xuất phát: urea nguyên chất, 100% khối lượng, bốn chất còn lại bằng 0. Urea đã nóng chảy thành chất lỏng nhưng gần như chưa phân hủy. Nước trong AdBlue đã bay hơi từ trước nên không có trên đồ thị. Ý nghĩa thực tế: ở mốc này chưa có cặn mới sinh ra, nhưng cũng chưa có nhiều NH3. Chỗ dễ nhầm: 133°C là nhiệt độ của mẫu trong thí nghiệm, không phải nhiệt độ khí xả; trong xe, giọt chạm thành ống thì nhiệt độ thành mới quyết định.",
-   "images": [
-    {
-     "file": "images/vung-133.png",
-     "alt": "Bảng và thanh thành phần ở 133°C",
-     "credit": "Tự vẽ lại từ số liệu của biểu đồ S1 (đọc bằng mắt, ±2%)",
-     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L17/images"
-    }
-   ],
+   "notes": "Đây là vạch xuất phát của biểu đồ: mẫu là urea nguyên chất, 100% khối lượng, ba chất kia bằng 0. Urea đã nóng chảy thành chất lỏng nhưng gần như chưa đổi thành chất khác, nên ở mốc này chưa có cặn mới. Nước trong AdBlue đã bay hơi trước đó nên không xuất hiện trên đồ thị. Chỗ dễ nhầm: 133°C là nhiệt độ của mẫu trong thí nghiệm, không phải nhiệt độ khí xả của xe. Hãy nhớ hình cái cốc đầy màu hồng này, vì các trang sau dùng đúng cái cốc đó, chỉ thay lớp màu và mực vơi dần.",
    "chapter": "Các mốc và điểm ngoặt"
   },
   {
-   "title": "160–170°C: khoảng trống giữa hai điểm đo",
+   "title": "160–170°C: hai cốc nét đứt là ước tính, không phải số đo",
    "section": "Từng mốc và vùng nhiệt độ",
    "sources": [
     "S1",
@@ -132,40 +109,34 @@
    "layout": "lookup-table",
    "tone": "light",
    "bullets": [
-    "133°C (số đo): Urea 100% · biuret 0% · tổng 100%",
-    "160°C (ước tính): Urea ~74% · biuret ~13% · tổng ~89%",
-    "170°C (ước tính): Urea ~65% · biuret ~18% · tổng ~85%",
-    "190°C (số đo): Urea ~46% · biuret ~28% · tổng ~77%",
-    "Cẩn thận: nối thẳng hai điểm; đường thật có thể cong"
+    "133°C (số đo): urea 100% · biuret 0% · tổng 100%",
+    "160°C (ước tính): urea ~74% · biuret ~13% · tổng ~89%",
+    "170°C (ước tính): urea ~65% · biuret ~18% · tổng ~85%",
+    "190°C (số đo): urea ~46% · biuret ~28% · tổng ~77%",
+    "Cẩn thận: nối thẳng hai điểm đo; đường thật có thể cong"
    ],
-   "notes": "Chủ repo muốn nhìn các mốc 160 và 170°C, nhưng hình không có điểm đo ở đó. Hai hàng ước tính là nội suy tuyến tính giữa 133 và 190°C, nên chỉ là hướng đi: urea giảm dần, biuret tăng dần, tổng chất rắn bắt đầu tụt vì NH3 và HNCO bay đi. Đừng dùng các con số này làm số liệu thiết kế. Muốn số thật ở 160 và 170°C thì phải có thí nghiệm riêng hoặc bài gốc có thêm điểm đo.",
+   "notes": "Giữa 133 và 190°C hình không có điểm đo nào. Hai cốc nét đứt ở 160 và 170°C là nội suy tuyến tính của bài: nối thẳng hai điểm đo rồi đọc giá trị ở giữa. Đường thật có thể cong, nên đừng coi các con số này là số liệu thiết kế. Hướng đi thì rõ: urea giảm, biuret tăng, tổng chất rắn bắt đầu giảm vì NH3 và HNCO bay đi. Trong deck này, nét liền là số đọc từ hình, nét đứt là phần bài tự ước tính. Lớp mỏng cyanuric acid và ammelide trong hai cốc nét đứt cũng nối thẳng theo cùng cách, nên không ghi số.",
    "chapter": "Các mốc và điểm ngoặt"
   },
   {
-   "title": "190°C: biuret lên đỉnh",
+   "title": "190°C: biuret lên đỉnh rồi quay đầu",
    "section": "Từng mốc và vùng nhiệt độ",
    "sources": [
     "S1",
     "S2",
+    "S3",
     "S4"
    ],
-   "layout": "annotated-figure",
+   "layout": "flow",
    "tone": "dark",
    "bullets": [
-    "Giảm: urea ~46%, tổng ~77%",
-    "Tăng: biuret ~28% (đỉnh)",
-    "Phản ứng: urea cộng HNCO thành biuret"
+    "Trong cốc: urea ~46%, biuret ~28%, cyanuric acid ~2,5%, ammelide ~0,5%, tổng ~77%, khí ~23%",
+    "Phản ứng 1: urea tách ra thành NH3 và HNCO",
+    "Phản ứng 2: urea cộng HNCO ghép thành biuret",
+    "Biuret lên rồi xuống: 0% ở 133°C, ~28% ở 190°C, ~14% ở 225°C, ~1% ở 250°C",
+    "Quay đầu: ngay từ khoảng 190°C, biuret cũng bắt đầu phân hủy"
    ],
-   "notes": "Ở 190°C urea đã mất khoảng một nửa. Hai phản ứng chạy song song: urea tách thành NH3 và HNCO, và một phần urea gặp HNCO tạo biuret. Biuret đạt đỉnh khoảng 28%. Cyanuric acid (2,5%) và ammelide (0,5%) mới xuất hiện. Tổng chất rắn còn khoảng 77%, tức khoảng 23% khối lượng đã thành khí. Theo mô tả bốn vùng nhiệt độ của Schaber, từ khoảng 190°C biuret bắt đầu phân hủy, nên đây vừa là đỉnh vừa là điểm quay đầu của biuret.",
-   "body": "Ở **190°C** urea còn ~46%: đã mất một nửa. **Biuret** lên đỉnh ~28%, còn **cyanuric acid** (~2,5%) và **ammelide** (~0,5%) mới xuất hiện [S1]. Urea tách NH3 và HNCO, rồi urea gặp HNCO tạo biuret [S2]. Tổng chất rắn ~77%: khoảng 23% khối lượng đã thành khí. Từ vùng này biuret bắt đầu phân hủy [S4].",
-   "images": [
-    {
-     "file": "images/vung-190.png",
-     "alt": "Bảng và thanh thành phần ở 190°C",
-     "credit": "Tự vẽ lại từ số liệu của biểu đồ S1 (đọc bằng mắt, ±2%)",
-     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L17/images"
-    }
-   ],
+   "notes": "Ở 190°C urea chỉ còn khoảng 46%, tức chưa tới một nửa. Hai phản ứng chính: urea tách thành NH3 và HNCO, và urea gặp HNCO tạo biuret. Biuret đạt đỉnh khoảng 28%, còn cyanuric acid và ammelide mới xuất hiện rất ít. Tổng chất rắn còn khoảng 77%, nghĩa là khoảng 23% khối lượng ban đầu đã thành khí. Theo mô tả bốn vùng nhiệt độ của Schaber, từ khoảng 190°C biuret bắt đầu phân hủy, nên đây vừa là đỉnh vừa là điểm quay đầu. Biểu đồ cột bên phải cho thấy điều đó: hai mốc sau, biuret chỉ còn khoảng 14% rồi khoảng 1%.",
    "chapter": "Các mốc và điểm ngoặt"
   },
   {
@@ -175,79 +146,54 @@
     "S1",
     "S4"
    ],
-   "layout": "figure",
+   "layout": "two-column-comparison",
    "tone": "light",
    "bullets": [
-    "Chiếm ưu thế: cyanuric acid ~22% rồi ~23,5%",
-    "Giảm: biuret ~14% rồi ~1%; urea ~4,5% rồi ~0,5%",
-    "Phản ứng: biuret thành cyanuric acid và ammelide; 3 HNCO thành cyanuric acid",
-    "Ý nghĩa: cặn rắn bền bắt đầu; tổng ~43% rồi ~30%"
+    "225°C, tổng ~43%: urea ~4,5%, biuret ~14%, ammelide ~3,5%, cyanuric acid ~22%",
+    "250°C, tổng ~30%: urea ~0,5%, biuret ~1%, ammelide ~4%, cyanuric acid ~23,5%",
+    "Biuret vỡ ra: thành cyanuric acid và ammelide",
+    "3 HNCO ghép lại: cũng thành cyanuric acid"
    ],
-   "notes": "Đây là vùng chuyển giao. Urea gần cạn, biuret rơi từ 28% xuống 14% rồi còn khoảng 1%. Biuret không biến mất vô cớ: nó bị phân hủy và tạo cyanuric acid cùng ammelide. Ngoài ra ba phân tử HNCO có thể ghép thành một cyanuric acid (kiến thức của bài). Cyanuric acid nhảy từ 2,5% lên 22% rồi 23,5%, trở thành chất chiếm ưu thế. Ý nghĩa thực tế: từ đây cặn không còn là chất mềm, đang đổi tiếp mà là chất rắn bền khó tan.",
-   "images": [
-    {
-     "file": "images/vung-225-250.png",
-     "alt": "Bảng và thanh thành phần ở 225 và 250°C",
-     "credit": "Tự vẽ lại từ số liệu của biểu đồ S1 (đọc bằng mắt, ±2%)",
-     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L17/images"
-    }
-   ],
+   "notes": "Đây là vùng chuyển giao. Ở 225°C cyanuric acid đã khoảng 22%, vượt biuret và trở thành chất chiếm ưu thế. Đến 250°C urea và biuret gần như hết; cặn là cyanuric acid cộng một ít ammelide. Có hai đường tạo cyanuric acid. Một là biuret phân hủy, đường này cho cả ammelide. Hai là ba phân tử HNCO ghép lại với nhau; ý này là kiến thức của bài, không đọc từ hình. Phần trống trong cốc lớn dần vì khối lượng tiếp tục rời đi dưới dạng khí. Cộng bốn chất có thể lệch tổng khoảng 1% vì mọi số đều đọc bằng mắt, sai số khoảng ±2%.",
    "chapter": "Các mốc và điểm ngoặt"
   },
   {
-   "title": "275–325°C: cyanuric acid đỉnh rồi giảm",
+   "title": "275–325°C: tím bay bớt, đỏ đứng yên",
    "section": "Từng mốc và vùng nhiệt độ",
    "sources": [
     "S1",
     "S4"
    ],
-   "layout": "annotated-figure",
+   "layout": "one-big-number",
    "tone": "dark",
    "bullets": [
-    "Chiếm ưu thế: cyanuric acid ~24% rồi ~15%",
-    "Không còn: urea và biuret bằng 0",
-    "Ammelide: ~5,5%, gần như không đổi"
+    "~24% xuống ~15%: cyanuric acid thăng hoa (rắn bay thẳng thành khí), trong vùng 250–360°C",
+    "~5,5%: ammelide gần như không đổi; urea và biuret đã về 0",
+    "Tổng ~30% rồi ~20%: cặn còn nhiều và đều là chất bền, vùng thành ống nên tránh"
    ],
-   "notes": "Từ 275°C trở lên chỉ còn hai chất rắn. Cyanuric acid đạt đỉnh khoảng 24% ở 275°C rồi tụt còn 15% ở 325°C; ammelide đứng yên quanh 5,5%. Theo mô tả của Schaber, vùng 250–360°C là nơi cyanuric acid thăng hoa, nên đường tím đi xuống. Tổng chất rắn còn khoảng 30% rồi 20%: vẫn là lượng đáng kể và đều là chất bền. Đây là vùng thành ống nên tránh nếu muốn không bị đóng cặn.",
-   "body": "Từ **275°C** urea và biuret đã về 0. **Cyanuric acid** đạt đỉnh ~24% rồi tụt còn ~15% ở 325°C, còn **ammelide** đứng yên ~5,5% [S1]. Cyanuric acid giảm vì thăng hoa trong vùng 250–360°C [S4]. Tổng chất rắn còn ~30% rồi ~20%: vẫn nhiều và bền, nên đây là vùng thành ống cần tránh.",
-   "images": [
-    {
-     "file": "images/vung-275-325.png",
-     "alt": "Bảng và thanh thành phần ở 275 và 325°C",
-     "credit": "Tự vẽ lại từ số liệu của biểu đồ S1 (đọc bằng mắt, ±2%)",
-     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L17/images"
-    }
-   ],
+   "notes": "Mỗi hình lục giác là khoảng 1% khối lượng ban đầu, nên bạn có thể đếm. Ở 275°C có 24 hình tím, là đỉnh của cyanuric acid, và năm hình rưỡi màu đỏ là ammelide. Ở 325°C chín hình tím đã bay đi, còn 15, trong khi hàng đỏ giữ nguyên. Theo Schaber, vùng 250 đến 360°C là nơi cyanuric acid thăng hoa (sublimate), nên đường tím đi xuống. Tổng chất rắn còn khoảng 30% rồi 20%. Ở 275°C, cặn còn gần một phần ba khối lượng ban đầu và đều là chất bền, nên thành ống không nên nằm lâu trong vùng này; đây là suy luận của bài.",
    "chapter": "Các mốc và điểm ngoặt"
   },
   {
-   "title": "350–450°C: cặn gần như biến mất",
+   "title": "350–450°C: đáy cốc gần như trống",
    "section": "Từng mốc và vùng nhiệt độ",
    "sources": [
     "S1",
     "S4"
    ],
-   "layout": "figure",
+   "layout": "timeline",
    "tone": "light",
    "bullets": [
-    "Chiếm ưu thế: ammelide ~5,5% ở 350°C, ~1% ở 400°C",
-    "Giảm: cyanuric acid ~2% rồi ~0; ammelide về 0 ở 450°C",
-    "Phản ứng: cyanuric acid thăng hoa, ammelide phân hủy trên ~360°C",
-    "Ý nghĩa: từ 400°C tổng chỉ còn ~2,5% rồi ~1%"
+    "350°C: tổng ~8%, gồm ammelide ~5,5% và cyanuric acid ~2%",
+    "Trên 360°C: ammelide cũng bị phân hủy",
+    "400°C: tổng ~2,5%; ammelide ~1%, cyanuric acid gần 0",
+    "450°C: tổng ~1%; cả bốn chất về 0, gần như không còn cặn"
    ],
-   "notes": "Ở 350°C chỉ còn cyanuric acid khoảng 2% và ammelide 5,5%. Ammelide là chất bền nhất: còn khoảng 1% ở 400°C và về 0 ở 450°C. Tổng chất rắn còn khoảng 2,5% ở 400°C và 1% ở 450°C. Một lưu ý nhỏ: tổng trong hình ở 400°C (khoảng 2,5%) cao hơn tổng bốn chất đọc được (khoảng 1%), chênh nằm trong sai số đọc hình. Ý nghĩa thực tế: ống xả nóng từ khoảng 400°C trở lên gần như tự sạch cặn.",
-   "images": [
-    {
-     "file": "images/vung-350-450.png",
-     "alt": "Bảng và thanh thành phần ở 350, 400 và 450°C",
-     "credit": "Tự vẽ lại từ số liệu của biểu đồ S1 (đọc bằng mắt, ±2%)",
-     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L17/images"
-    }
-   ],
+   "notes": "Ở 350°C cyanuric acid chỉ còn khoảng 2%, nên ammelide với khoảng 5,5% trở thành chất rắn chính còn lại. Trên 360°C các cặn như ammelide bị phân hủy. Ở 400°C ammelide còn khoảng 1% và cyanuric acid gần 0. Một chỗ dễ thắc mắc: tổng đọc từ hình ở 400°C là khoảng 2,5%, cao hơn tổng bốn chất đọc được là khoảng 1%; chênh lệch này nằm trong sai số đọc hình. Ở 450°C bốn chất đều về 0, tổng còn khoảng 1%. Hình lục giác trong kính lúp chỉ để thấy ai còn ở lại, không vẽ đúng tỷ lệ phần trăm.",
    "chapter": "Các mốc và điểm ngoặt"
   },
   {
-   "title": "Năm điểm ngoặt của đồ thị",
+   "title": "Năm chỗ ngoặt: lên đỉnh, nhảy vọt, bền, cạn, sạch",
    "section": "Các điểm ngoặt",
    "sources": [
     "S1",
@@ -256,44 +202,38 @@
    "layout": "numbered-rows",
    "tone": "dark",
    "bullets": [
-    "Biuret đỉnh ~28% ở 190°C, hết ở ~250°C: urea cạn nên hết nguồn, biuret tự phân hủy",
-    "Cyanuric acid tăng mạnh từ ~2,5% (190°C) lên ~22% (225°C), giữ ~22–24% đến 275°C",
-    "Ammelide lên chậm (~0,5% đến ~5,5%) và bền đến khoảng 350°C",
-    "Total recovery giảm từ 100% xuống ~1%: chất rắn chuyển thành khí NH3, HNCO, CO2",
-    "Từ khoảng 400°C gần như không còn cặn (≤ ~2,5%)"
+    "Biuret: đỉnh ~28% ở 190°C, hết ở ~250°C vì urea cạn và nó tự phân hủy",
+    "Cyanuric acid: vọt từ ~2,5% lên ~22%, giữ ~22–24% đến 275°C",
+    "Ammelide: lên chậm tới ~5,5%, bền đến ~350°C",
+    "Tổng chất rắn: 100% xuống ~1%, chất rắn đã thành khí",
+    "Từ khoảng 400°C: gần như không còn cặn"
    ],
-   "notes": "Năm điểm ngoặt là xương sống của bài. Một: biuret lên rồi xuống, vì nguồn tạo ra nó là urea đang cạn và nó cũng tự phân hủy. Hai: cyanuric acid là nơi biuret và HNCO đổ vào nên tăng vọt giữa 190 và 225°C. Ba: ammelide lên chậm nhưng sống lâu nhất. Bốn: total recovery giảm liên tục, nghĩa là mỗi bước đều nhả khí. Năm: từ 400°C gần như sạch. Nhắc người nghe rằng các lý do là phần giải thích của bài, đối chiếu với tài liệu, còn hình chỉ cho số liệu.",
+   "notes": "Mỗi hàng là một chất, mỗi cột là một trong chín điểm đo, khung vàng là chỗ ngoặt. Biuret lên rồi xuống, vì urea cạn dần nên hết nguồn tạo ra nó, trong khi nó tự phân hủy. Cyanuric acid nhảy vọt giữa 190 và 225°C vì biuret và HNCO đổ vào nó. Ammelide hình thành chậm, từ khoảng 0,5% lên khoảng 5,5%, và bền đến khoảng 350°C, nên các tài liệu coi nó là sản phẩm phụ bền. Tổng chất rắn giảm dần vì chuyển thành khí. Dải sáng ở 400 và 450°C là vùng gần như sạch. Lưu ý thang vẽ: ba hàng đầu phóng to theo thang 0–30%, hàng cuối theo thang 0–100%.",
    "chapter": "Các mốc và điểm ngoặt"
   },
   {
-   "title": "Bản đồ nhiệt độ: vùng nào dễ đóng cặn",
+   "title": "Vùng 190–325°C dễ đóng cặn nhất",
    "section": "Bản đồ nhiệt độ và rủi ro đóng cặn",
    "sources": [
     "S1",
     "S5",
     "S6"
    ],
-   "layout": "figure",
+   "layout": "layers",
    "tone": "light",
    "bullets": [
-    "133–190°C, chú ý: urea và biuret còn nhiều, cặn chưa bền",
-    "190–325°C, nguy hiểm: cyanuric acid ~22–24%, ammelide ~5,5%",
-    "325–400°C, giảm dần: cyanuric về ~0, ammelide còn",
-    "≥400°C, an toàn: cặn rắn ≤ ~2,5%"
+    "133–190°C, chú ý: urea, biuret còn nhiều",
+    "190–325°C, nguy hiểm: cyanuric acid đạt ~22–24%, ammelide ~5,5%",
+    "325–400°C, giảm dần: tổng ~20% rồi ~2,5%",
+    "400–450°C, an toàn: cặn ≤ ~2,5%",
+    "Giọt chạm thành ống, trải thành màng lỏng, bay hơi hút nhiệt, thành nguội thêm, cặn dễ bám",
+    "Vì vậy phải nhìn nhiệt độ thành ống, không chỉ nhiệt độ khí xả"
    ],
-   "notes": "Thang màu này là suy luận của bài từ hình, không phải ngưỡng hiệu chỉnh của hãng nào. Vùng đỏ 190–325°C nguy hiểm vì đó là nơi chất rắn nhiều nhất và bền nhất. Vì sao nhiệt độ thành ống thấp lại đáng lo? Giọt AdBlue chạm thành tạo màng chất lỏng; khi màng bay hơi nó hút nhiệt làm thành nguội thêm, nên có lúc khí xả nóng mà thành vẫn nằm trong vùng đỏ. Vì vậy cần nhìn nhiệt độ thành, không chỉ nhiệt độ khí.",
-   "images": [
-    {
-     "file": "images/ban-do-rui-ro.png",
-     "alt": "Thang màu rủi ro đóng cặn theo nhiệt độ",
-     "credit": "Tự vẽ lại từ số liệu của biểu đồ S1 (đọc bằng mắt, ±2%)",
-     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L17/images"
-    }
-   ],
+   "notes": "Thang màu là suy luận của bài từ hình, không phải ngưỡng của nhà sản xuất. Các cột tím và đỏ là phần cặn bền đọc được ở từng mốc. Vùng 190–325°C bị xếp nguy hiểm vì cyanuric acid đạt khoảng 22–24% ở giữa vùng và tổng chất rắn còn từ khoảng 77% xuống khoảng 20%; ngay ở 190°C cyanuric acid mới khoảng 2,5%. Cặn chủ yếu hình thành khi giọt chạm thành ống và tạo màng chất lỏng, không phải khi còn lơ lửng trong dòng khí. Màng bay hơi hút nhiệt làm thành nguội thêm, nên có lúc khí đã nóng mà thành vẫn nằm trong vùng nguy hiểm. Thành phần cặn cũng thay đổi theo nhiệt độ khí.",
    "chapter": "Rủi ro đóng cặn và ứng dụng"
   },
   {
-   "title": "Gợi ý cho thiết kế và vận hành DNOx",
+   "title": "Bốn chỗ can thiệp trên ống xả để ít cặn hơn",
    "section": "Ứng dụng cho thiết kế và vận hành DNOx",
    "sources": [
     "S1",
@@ -303,15 +243,15 @@
    "tone": "dark",
    "bullets": [
     "Ngưỡng phun: Chỉ phun khi thành ống và mixer đã ra khỏi vùng 190–325°C",
-    "Strategy phun: Giọt nhỏ, lượng vừa đủ, tránh bắn vào thành lạnh",
-    "Mixer: Giúp giọt bay hơi nhanh, ít góc chết để giọt không đọng",
-    "Làm sạch nhiệt: Đưa thành ống lên ≥400°C đủ lâu để cặn biến mất"
+    "Cách phun: Giọt nhỏ, lượng vừa đủ, tránh bắn vào thành lạnh",
+    "Mixer (bộ trộn): Giúp giọt bay hơi nhanh, ít góc chết để giọt không đọng",
+    "Làm sạch bằng nhiệt: Đưa thành ống lên khoảng 400°C trở lên, giữ đủ lâu"
    ],
-   "notes": "Bốn gợi ý này là suy luận từ biểu đồ và hóa học, không phải thông số của một hãng. Một: đặt nhiệt độ tối thiểu bắt đầu dosing theo nhiệt độ thành, không chỉ khí. Hai: strategy phun giữ giọt nhỏ và tránh chạm thành lạnh, giảm lượng khi nhiệt độ thấp. Ba: thiết kế mixer giúp giọt bay hơi nhanh và hạn chế vùng đọng. Bốn: làm sạch bằng nhiệt, tức regeneration, đưa thành lên khoảng 400°C trở lên, vì ở đó biểu đồ cho thấy cặn gần như biến mất. Ngưỡng cụ thể phải do nhà sản xuất hiệu chỉnh.",
+   "notes": "Bốn gợi ý này là suy luận của bài từ biểu đồ và hóa học, không phải thông số hiệu chỉnh của một hãng nào. Một: nhiệt độ tối thiểu để bắt đầu phun (dosing) nên xét theo thành ống và mixer, không chỉ theo khí xả. Hai: giọt nhỏ, lượng vừa đủ, tránh thành lạnh và giảm lượng phun khi nhiệt độ xuống thấp. Ba: mixer giúp giọt bay hơi nhanh, hạn chế góc chết để giọt không đọng thành màng. Bốn: làm sạch bằng nhiệt, còn gọi là regeneration, đưa thành ống lên khoảng 400°C trở lên và giữ đủ lâu, vì ở đó biểu đồ cho thấy cặn gần như biến mất. Biểu đồ không cho biết phải giữ bao lâu.",
    "chapter": "Rủi ro đóng cặn và ứng dụng"
   },
   {
-   "title": "Năm ý cần nhớ",
+   "title": "Che cột phải: nhìn hình, bạn kể lại được năm ý?",
    "section": "Tóm tắt và câu hỏi thảo luận",
    "sources": [
     "S1"
@@ -319,17 +259,17 @@
    "layout": "numbered-rows",
    "tone": "light",
    "bullets": [
-    "Urea nóng chảy ở ~133°C rồi tách NH3 và HNCO, một phần thành biuret",
-    "Biuret là trạm trung gian: đỉnh ~28% ở 190°C, hết ở ~250°C",
-    "Cyanuric acid là cặn chính (~22–24% trong 225–275°C); ammelide ít nhưng bền đến ~350°C",
-    "Tổng chất rắn giảm từ 100% xuống ~1% vì phần còn lại thành khí",
-    "Vùng nguy cơ đóng cặn là 190–325°C; từ ~400°C gần như sạch"
+    "Urea nóng chảy ở mấy độ? ~133°C, rồi tách thành NH3 và HNCO",
+    "Trạm trung gian lên đỉnh khi nào? Biuret ~28% ở 190°C, hết ở ~250°C",
+    "Ai là cặn chính, ai bền hơn? Cyanuric acid ~22–24% ở 225–275°C; ammelide ít nhưng bền đến ~350°C",
+    "Phần vơi đi của cốc ở đâu? Thành khí: chất rắn từ 100% còn ~1%",
+    "Vùng nào dễ đóng cặn? 190–325°C; từ ~400°C gần như sạch"
    ],
-   "notes": "Năm ý này đủ để người nghe kể lại câu chuyện. Một: urea nóng chảy rồi tách khí. Hai: biuret là trạm trung gian, lên đỉnh ở 190°C rồi hết. Ba: cyanuric acid là cặn chính, ammelide ít hơn nhưng bền hơn. Bốn: khối lượng chất rắn giảm dần vì chuyển thành khí. Năm: vùng nguy hiểm là 190–325°C, từ khoảng 400°C gần như sạch. Hỏi người nghe: trong xe của mình, vùng nào hay xảy ra nhất, và thành ống nóng lên chậm hơn khí bao lâu?",
+   "notes": "Trang tự kiểm tra: che cột màu bên phải, nhìn hình và câu hỏi rồi tự kể lại. Năm câu trả lời chính là năm ý cần nhớ của bài. Một: urea nóng chảy ở khoảng 133°C rồi tách NH3 và HNCO. Hai: biuret là trạm trung gian. Ba: cyanuric acid là cặn chính, còn ammelide ít hơn nhưng bền đến khoảng 350°C. Bốn: tổng chất rắn giảm vì phần còn lại thành khí. Năm: vùng nguy cơ đóng cặn là 190 đến 325°C, từ khoảng 400°C gần như sạch. Nếu quên câu nào, quay lại chương 2 cho bốn câu đầu và chương 3 cho câu cuối.",
    "chapter": "Tóm tắt, câu hỏi và lưu ý"
   },
   {
-   "title": "Câu hỏi thảo luận",
+   "title": "Khí đã nóng, thành mixer mới ~250°C: phun hay chờ?",
    "section": "Tóm tắt và câu hỏi thảo luận",
    "sources": [
     "S1"
@@ -337,30 +277,30 @@
    "layout": "one-highlighted-sentence",
    "tone": "dark",
    "bullets": [
-    "Nếu khí xả đã nóng nhưng thành mixer mới ~250°C, ta nên phun hay chờ?",
-    "Làm sao biết nhiệt độ thành thật, không chỉ nhiệt độ khí?",
-    "Chu trình lái nào hay kéo xe vào vùng 190–325°C quá lâu?",
-    "Khi cặn đã hình thành, regeneration cần nóng bao nhiêu và bao lâu?"
+    "Khí xả đã nóng nhưng thành mixer mới ~250°C, nằm trong vùng 190–325°C: phun hay chờ?",
+    "Đo ở đâu? Làm sao biết nhiệt độ thành thật, thay vì nhiệt độ khí?",
+    "Lái thế nào? Chu trình lái nào hay kéo xe vào vùng 190–325°C quá lâu?"
    ],
-   "notes": "Dùng ba bốn câu hỏi này để mở thảo luận. Câu đầu là tình huống thật: khí xả nóng nhưng thành mixer nguội hơn. Câu hai hỏi cách đo hoặc ước tính nhiệt độ thành. Câu ba đưa vào chu trình lái: xe chạy tải nhẹ, chạy thành phố hoặc dừng lâu hay ở vùng nguy hiểm. Câu bốn về làm sạch bằng nhiệt. Không có đáp án duy nhất; mục tiêu là để người nghe tự gắn các mốc của biểu đồ vào hệ thống của mình.",
+   "notes": "Ba câu hỏi này để bạn tự gắn các mốc của biểu đồ vào hệ thống của mình, bài không đưa đáp án. Câu đầu là tình huống khí xả đã nóng nhưng thành mixer còn nguội hơn: nhìn lại cốc 250°C, trong đó cặn chủ yếu là cyanuric acid. Bài cũng gợi ý chỉ phun khi thành ống và mixer đã ra khỏi vùng 190 đến 325°C, nhưng đó là suy luận, không phải thông số của hãng. Câu hai hỏi cách biết nhiệt độ thành thật. Câu ba hỏi về chu trình lái. Khi thảo luận, hãy nói rõ mình đang dựa vào số đo, vào suy luận của bài hay vào kinh nghiệm riêng.",
    "chapter": "Tóm tắt, câu hỏi và lưu ý"
   },
   {
-   "title": "Số liệu từ hình và phần suy luận",
+   "title": "Nét liền là số đo, nét đứt là suy luận",
    "section": "Lưu ý",
    "sources": [
     "S1",
-    "S3"
+    "S3",
+    "S4"
    ],
    "layout": "two-column-comparison",
    "tone": "light",
    "bullets": [
-    "Đọc từ hình (S1): Phần trăm khối lượng của bốn chất và total recovery tại chín điểm đo, sai số khoảng ±2%",
-    "Suy luận của bài: Tên phản ứng, tốt hay xấu, vùng rủi ro, biện pháp và các giá trị nội suy ở 160, 170°C",
-    "Đây là thí nghiệm gia nhiệt urea trong phòng thí nghiệm: trong xe, tốc độ gia nhiệt, dòng khí, xúc tác và dạng giọt phun làm giá trị khác đi",
-    "Tổng ở 400°C trong hình (~2,5%) cao hơn tổng bốn chất đọc được (~1%)"
+    "Đọc từ hình [S1]: % khối lượng của bốn chất và total recovery; chín điểm đo, sai số khoảng ±2%",
+    "Suy luận của bài: số ở 160 và 170°C (nội suy), tên phản ứng (đối chiếu tài liệu), tốt hay xấu, vùng rủi ro và biện pháp",
+    "Tổng ở 400°C (~2,5%) cao hơn cộng từng chất (~1%)",
+    "Trong xe, giá trị có thể khác vì tốc độ gia nhiệt, dòng khí, chất xúc tác và dạng giọt phun"
    ],
-   "notes": "Slide này tách rõ phần nào là số liệu, phần nào là suy luận. Số liệu: chín điểm đo của hình Source number 3, đọc bằng mắt, sai số khoảng ±2%. Suy luận: tên phản ứng, việc xếp tốt hay xấu, thang rủi ro, các biện pháp, và hai giá trị nội suy ở 160 và 170°C. Đây là thí nghiệm gia nhiệt urea trong phòng thí nghiệm, nên trong xe có thể khác vì tốc độ gia nhiệt, dòng khí, chất xúc tác và dạng giọt phun. Hình chưa rõ tác giả và năm, nên bài chưa đối chiếu từng con số với bài gốc.",
+   "notes": "Bên trái là phần đọc từ hình Source number 3: chín điểm đo, đọc bằng mắt, sai số khoảng ±2%. Bên phải là phần của bài: nội suy ở 160 và 170°C, tên phản ứng đã đối chiếu với tài liệu, việc xếp tốt hay xấu, vùng rủi ro và các biện pháp. Hình chưa rõ tác giả và năm, nên bài chưa đối chiếu từng con số với bài gốc. Đây là thí nghiệm gia nhiệt urea trong phòng thí nghiệm, nên giá trị trong xe có thể khác. Muốn kiểm chứng, hãy đối chiếu với nghiên cứu nhiệt phân urea trong bình hở của Schaber và cộng sự, và mô hình động học của Kuntz và cộng sự.",
    "chapter": "Tóm tắt, câu hỏi và lưu ý"
   },
   {
@@ -370,16 +310,16 @@
    "layout": "references",
    "tone": "dark",
    "bullets": [
-    "S1: Biểu đồ \"Source number 3\": gia nhiệt urea, do chủ repo cung cấp (tác giả, năm chưa rõ)",
-    "S2: Koebel, Strutz, 2003, Ind. Eng. Chem. Res. 42, 2093–2100, doi 10.1021/ie020950o",
-    "S3: Schaber và cs., 2004, Thermochimica Acta 424, 131–142, doi 10.1016/j.tca.2004.05.018",
-    "S4: Kuntz và cs., 2021, Chem. Eng. Sci. 246, 116876, doi 10.1016/j.ces.2021.116876",
-    "S5: Li và cs., 2021, ACS Omega 6(8), 5921–5932, doi 10.1021/acsomega.1c00021",
-    "S6: Eakle và cs., 2016, SAE Technical Paper 2016-01-2327",
-    "S7: Vauxhall, What is SCR technology? (AdBlue, urea 32,5%)",
-    "S8: Wikimedia Commons: bốn cấu trúc public domain; ảnh Hino SCR Unit (z22, CC BY-SA 3.0)"
+    "S1: Biểu đồ “Source number 3”, gia nhiệt urea; do chủ repo cung cấp, không có URL",
+    "S2: Koebel, Strutz, 2003, Ind. Eng. Chem. Res.: urea tách thành NH3 và HNCO",
+    "S3: Schaber và cs., 2004, Thermochimica Acta: nhiệt phân urea trong bình hở",
+    "S4: Kuntz và cs., 2021, Chem. Eng. Sci.: mô hình động học của sản phẩm phụ",
+    "S5: Li và cs., 2021, ACS Omega: cặn hình thành trong hệ SCR",
+    "S6: Eakle và cs., 2016, SAE 2016-01-2327: thành phần cặn trong hệ SCR",
+    "S7: Vauxhall, What is SCR technology?: AdBlue, dung dịch urea 32,5%",
+    "S8: Wikimedia Commons, ảnh Hino SCR Unit (z22, CC BY-SA 3.0); bốn cấu trúc public domain"
    ],
-   "notes": "Các nguồn của bài. S1 là chính biểu đồ do chủ repo cung cấp. S2 và S3 là hai bài kinh điển về phân hủy nhiệt urea cho SCR. S4 là bài mô hình hóa động học mở (CC BY) tóm tắt bốn vùng nhiệt độ của Schaber. S5 về quá trình đóng cặn urea trong hệ SCR, S6 về thành phần cặn, S7 giải thích AdBlue, S8 là hình từ Wikimedia Commons. Mời người nghe đọc S4 và S5 nếu muốn đi sâu.",
+   "notes": "Bấm vào tên nguồn trên slide để mở trang gốc. S1 là chính biểu đồ do chủ repo cung cấp ngày 2026-10-27; tác giả và năm chưa rõ, không có đường dẫn. S2 nói về phân hủy nhiệt và thủy phân urea cho SCR trên xe. S3 là nghiên cứu nhiệt phân urea trong bình hở. S4 là mô hình động học, nguồn bài dùng cho các vùng nhiệt độ theo Schaber. S5 về quá trình hình thành cặn trong hệ SCR của động cơ diesel, S6 về thành phần cặn. S7 giải thích AdBlue và SCR. S8 là hình trên Wikimedia Commons. Muốn đi sâu, hãy bắt đầu từ S4 và S5.",
    "chapter": "Nguồn tham khảo"
   }
  ]

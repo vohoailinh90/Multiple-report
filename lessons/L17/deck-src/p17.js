@@ -1,0 +1,10 @@
+Z('PAGE',17,4,'Nét liền là số đo, nét đứt là suy luận','Hình gốc chưa rõ tác giả và năm; bài chưa đối chiếu từng con số với bài gốc.','Nguồn: [S1] hình; [S3][S4] nơi để kiểm chứng');
+R(96,226,842,420,W,{sh:8});R(982,226,842,420,'#F7F9FA',{d:1});
+cup(140,310,150,290,[46,28,.5,2.5]);cup(1026,310,150,290,[74,13],{d:1});
+T(330,246,590,60,'Đọc từ hình [S1]',40,CH[4],{b:1});T(330,312,580,310,'% khối lượng của bốn chất\nvà total recovery\nChín điểm đo, sai số khoảng ±2%\nTổng ở 400°C (~2,5%) cao hơn cộng từng chất (~1%)',34,I,{t:1});
+T(1216,246,590,60,'Suy luận của bài',40,CH[4],{b:1});T(1216,312,590,310,'Số ở 160 và 170°C (nội suy)\nTên phản ứng (đối chiếu tài liệu)\nTốt hay xấu\nVùng rủi ro và biện pháp',34,I,{t:1});
+R(96,690,1728,250,NV);
+cup(170,740,96,110,[60],{k:1});lua(218,926,62);T(310,730,330,160,'Cốc urea trong phòng thí nghiệm',34,W,{b:1});
+[0,1].forEach(i=>L(670,790+i*36,750,790+i*36,W,10));L(680,850,742,766,YE,12);
+R(800,754,250,110,GS,{r:0,s:W});E(1026,754,48,110,DN,{s:W});E(776,754,48,110,GS,{s:W});[0,1,2].forEach(i=>drop(850+i*66,806,42,WA,W));T(790,876,300,46,'ống xả xe thật',30,W,{b:1,c:1});
+T(1130,710,670,210,'Trong xe, giá trị có thể khác vì tốc độ gia nhiệt, dòng khí, chất xúc tác\nvà dạng giọt phun',34,W,{b:1});

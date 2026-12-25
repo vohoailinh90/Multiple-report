@@ -1,0 +1,4 @@
+Z(36,3,1,'Không nguồn nào nối trọn hai bờ','Mỗi nguồn chỉ đứng được ở một bên, hoặc ở ngoài.','[S2] [S3] [S4] [S5] [S6] [S7]');
+T(860,226,460,84,'Đo trên\nmạng xã hội?',34,HG,{b:1,c:1});T(1340,226,484,84,'Đo trạng thái\nkhỏe mạnh?',34,'#CBB8F0',{b:1,c:1});
+[[1,'Sherman 2016 [S2]','thực nghiệm nhỏ','mô phỏng',HG,'không',GR],[2,'Brady 2017 [S4]','dữ liệu quan sát','Twitter',HG,'không',GR],[2,'Orben 2019 [S3]','dữ liệu quan sát lớn','công nghệ số nói chung',GR,'có: liên hệ âm, tối đa 0,4%','#CBB8F0'],[0,'Schultz [S5], Corbetta [S6], Berridge [S7]','cơ chế nền: linh trưởng, mô hình, chuột','không',GR,'không',GR]].forEach(([k,a,b,c,f,d,g],i)=>{const y=322+i*128;R(96,y,740,114,VC[k],{r:8});T(114,y+4,706,54,a,34,I,{b:1});T(114,y+56,706,50,b,32,I);B(860,y,460,114,f,c,36);B(1340,y,484,114,g,d,36)});
+R(96,846,1728,84,W,{s:D,w:7});T(116,850,1688,76,'Còn thiếu mảnh nối từ lượt thích hay ngôn từ đến sức khỏe tinh thần',42,D,{b:1,c:1});

@@ -1,0 +1,13 @@
+Z(35,3,0,'Sáu dấu hỏi còn để ngỏ','Bản đồ những điều các nguồn đã đọc chưa trả lời được.','[S2] [S3] [S4]. Ý 4 là suy luận của người viết');
+const c=(x,y,w,h,n,t,z=35)=>{R(x,y,w,h,W);N1(x+4,y+4,n,D,W,64);T(x+46,y+8,w-60,h-16,t,z,I,{b:1})};
+B(96,420,360,170,XN,'CÔNG NGHỆ SỐ',42);B(1464,420,360,170,TM,'TRẠNG THÁI KHỎE MẠNH',42,W);
+L(480,505,1440,505,I,16,{a:1,b:1,z:48});
+c(620,430,680,150,1,'Chiều nào? Cái này gây ra cái kia, ngược lại, hay yếu tố thứ ba? [S3]');
+c(96,240,560,150,2,'Riêng mạng xã hội, từng tính năng: chưa có số liệu [S3]');
+c(1264,240,560,150,4,'Trung bình có thể che một nhóm nhỏ');
+c(690,240,540,150,3,'Có phản biện (17/4/2020);\nngười viết chưa đọc');
+B(96,640,360,120,HG,'lượt thích [S2]',38);B(96,790,360,120,CM,'ngôn từ [S4]',38);
+L(456,700,570,740,I,8,{d:1});L(456,850,570,800,I,8,{d:1});
+c(570,660,600,220,5,'Từ lượt thích, ngôn từ tới sức khỏe tinh thần: chưa nghiên cứu nào nối. Hai nghiên cứu này không đo tác hại [S2] [S4]');
+PL([1170,770,1220,770,1220,640,1520,640,1520,612],I,8,{d:1});Y(1520,640,1520,592,I,8);
+c(1264,690,560,190,6,'Người lớn, và tác động qua nhiều năm: các nguồn đã đọc không cho biết');

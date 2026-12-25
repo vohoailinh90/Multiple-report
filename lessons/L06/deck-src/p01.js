@@ -1,0 +1,15 @@
+P='PAGE';update(P,{background:DA});
+R(96,56,470,48,W,{s:0,r:24});T(96,56,470,48,'MẠNG XÃ HỘI · BÀI L06',26,I,{b:1,c:1});
+T(96,118,1300,210,'Mạng xã hội và truyền thông\ntác động lên não',78,W,{f:1});
+T(96,336,1200,60,'Mạng xã hội có “thao túng” não không?',42,QS,{b:1});
+R(0,640,400,330,DK,{r:0});R(1520,640,400,300,TM,{r:0});
+for(const x of [510,730,950])R(x-14,700,28,240,'#5B7183',{s:0,r:0});
+[[1,'thí nghiệm'],[2,'dữ liệu\nquan sát'],[3,'suy luận']].forEach(([k,t],i)=>V(k,404+i*220,640,214,96,t,33));
+T(1070,640,440,96,'? chưa biết ?',44,W,{b:1,c:1});
+const q=nao(70,440,250);TI(...q(50,32),100);
+T(20,660,360,110,'BỜ CƠ CHẾ\ncủa não',36,I,{b:1,c:1});T(1540,660,360,110,'BỜ ĐỜI THẬT\nsức khỏe, hành vi',34,W,{b:1,c:1});
+NG(510,480,154,HG);F(556,540,44,76);
+F(1620,400,150,236);T(1630,420,130,196,'?',130,TM,{f:1,c:1});
+R(0,900,1920,180,NC,{s:0,r:0});
+T(96,918,1500,50,'Ván đặc: có bằng chứng. Ván nét đứt: người viết suy luận. Chỗ hở: chưa biết.',33,W,{b:1});
+T(96,976,1540,48,'Cây cầu đang xây là hình so sánh cho dễ nhớ. Bài không phải lời khuyên y tế.',29,W);

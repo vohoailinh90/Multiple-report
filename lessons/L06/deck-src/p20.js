@@ -1,0 +1,10 @@
+Z(20,1,1,'Ví dụ: một thông báo đi qua hai hệ chú ý','Ví dụ của người viết, dựa trên mô hình hai hệ.','[S6]');
+const x=i=>96+i*444;[X,XN,XN,X].forEach((f,i)=>{R(x(i),226,396,400,W);if(i<3)Y(x(i)+398,426,x(i)+442,426,QS,12,{z:30})});
+const tb=(a,b,s)=>{F(a,b,130,220,s?QS:GR);for(const k of [-1,1])for(const j of [0,1])if(s)L(a+65+k*(88+j*24),b+50-j*16,a+65+k*(88+j*24),b+170+j*16,D,8)};
+R(200,260,190,250,KE,{r:6});for(let i=0;i<4;i++)L(224,300+i*46,i==3?300:366,300+i*46,I,8);
+tb(673,276,1);
+R(1062,290,240,210,GR,{r:14});E(1096,390,44,44,I);E(1220,390,44,44,I);L(1118,412,1200,320,D,18);
+E(1476,300,220,150,W);E(1590,320,100,110,I);
+Y(1700,376,1736,376,X,10);F(1740,320,68,116,QS);
+['Đang viết báo cáo: hệ theo mục tiêu giữ chú ý','Điện thoại rung, sáng: nổi bật, bất ngờ','“Cầu dao” ngắt hướng chú ý cũ, theo mô hình','Mắt nhìn sang màn hình dù không định'].forEach((t,i)=>{N1(x(i)+34,250,i+1);T(x(i)+14,i==1?510:510,368,112,t,30,I,{b:1,c:1})});
+V(3,96,680,1728,240,'SUY LUẬN CỦA NGƯỜI VIẾT\nChưa nguồn nào trong bài đo xem thông báo có hoạt động như vậy \ntrong não hay không.',44);

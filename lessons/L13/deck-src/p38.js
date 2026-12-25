@@ -1,4 +1,4 @@
-S('PAGE',38,'#F7F4EC','CHƯƠNG 4 · Điểm chung và lưu ý','#5A6B7D','Nghiện là dạng nặng của rối loạn sử dụng chất','Đọc từ khung ngoài vào khung trong. Dung nạp và cai chỉ là hai mảnh nhỏ.','Nguồn: [S11][S12][S13][S14]. NIDA: viện nghiên cứu về lạm dụng chất của Mỹ');
+Q=I;S('PAGE',38,'#F7F4EC','CHƯƠNG 4 · Điểm chung và lưu ý','#5A6B7D','Nghiện là dạng nặng của rối loạn sử dụng chất','Đọc từ khung ngoài vào khung trong. Dung nạp và cai chỉ là hai mảnh nhỏ.','Nguồn: [S11][S12][S13][S14]. NIDA: viện nghiên cứu về lạm dụng chất của Mỹ');
 R(96,222,1728,560,'#DDF1EE',{sh:8,r:40});T(136,240,800,60,'Rối loạn sử dụng chất',42,I,{b:1});T(136,304,760,100,'đo bằng hai hay nhiều triệu chứng và hành vi, theo tiêu chuẩn chẩn đoán DSM-5',31,I);
 const t=['dung nạp','hội chứng cai','…','…','…','…'];t.forEach((s,i)=>{const x=136+(i%3)*256,y=430+(i>2?160:0);R(x,y,236,140,i<2?TK:W,{d:i>1});T(x+8,y,220,140,i<2?s:'tiêu chí khác',i<2?34:30,i<2?I:'#3E565A',{b:i<2,c:1})});
 R(944,256,840,492,I,{r:40});T(984,276,760,70,'Nghiện (addiction)',46,YL,{f:1});T(984,346,760,46,'chữ NIDA dùng cho dạng nặng',30,'#DCECEA');

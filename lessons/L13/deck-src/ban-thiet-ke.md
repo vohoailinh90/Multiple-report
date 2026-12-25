@@ -66,3 +66,6 @@ Viền liền là có bằng chứng, viền đứt là chưa chắc. Nền sán
 45. Nguồn tham khảo (references, dark).
 
 **Bỏ vì không có trong lesson.md:** mức nhẹ/vừa/nặng theo số tiêu chí và mốc 12 tháng (38); vỏ trước trán và hải mã trong mạng thèm (39); thưởng tự nhiên, thức ăn, tương tác xã hội (30, 31); "giảm hại" (44); vi thấu phân của nghiên cứu 1988 (34); hai nguồn không đọc được (45).
+
+## Lưu ý khi vẽ lại
+Tam giác vẽ bằng `tri` trong `prelude.js`, bù vì Moda vẽ đa giác nội tiếp trong khung. Đã sửa theo góp ý của document-expert trước khi gửi lên Moda.

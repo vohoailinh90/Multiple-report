@@ -1,4 +1,4 @@
-Q=W;S('PAGE',33,I,'CHƯƠNG 4 · Điểm chung và lưu ý','#5A6B7D','Nhân accumbens ở đâu? Tìm vòng vàng','Mặt cắt giữa não. Hình chỉ cho thấy vị trí tương đối, không vẽ dòng dopamine.','Nguồn hình ghi trên slide',{k:1});
+Q=W;S('PAGE',33,I,'CHƯƠNG 4 · Điểm chung và lưu ý','#5A6B7D','Nhân accumbens ở đâu? Tìm vòng vàng','Mặt cắt giữa não. Hình chỉ cho thấy vị trí tương đối, không vẽ dòng dopamine.','Nguồn: [S1]. Nguồn hình ghi trên slide',{k:1});
 R(700,226,1124,650,W,{s:TK,r:16});M(829,230,856,642,'file_3JGKQ248X799TBKXMA0T5PV3BT',{fit:'contain',s:W,w:1,r:0});
 const X=x=>829+x*1.07,Y=y=>230+y*1.07;
 A(X(300),Y(304),44,0,360,'#E0A100',11);A(X(355),Y(370),34,0,360,TE,7);
@@ -8,3 +8,4 @@ R(96,474,524,170,DK,{s:TK});T(120,484,480,56,'Vỏ trán ổ mắt',36,W,{b:1});
 R(96,690,524,170,DK,{s:TK});T(120,700,480,56,'Hạnh nhân',36,W,{b:1});T(120,756,480,90,'amygdala',30,'#DCECEA',{t:1});
 T(96,872,560,70,'VTA ở não giữa, không có trên hình này.',28,YL,{b:1});
 T(700,888,1124,44,'Hình: Noba, CC BY-NC-SA theo sách; Hove & Martinez, Hình 2 (chương 10)',24,'#B9D3D1');
+L(620,560,698,562.5,TK,7);L(620,816,698,816,TK,7);

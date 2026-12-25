@@ -1,4 +1,4 @@
-S('PAGE',4,'#F7F4EC','CHƯƠNG 1 · Chất đến synapse thế nào',TE,'Bốn chất, bốn ổ khóa khác nhau','Ổ khóa là thụ thể: chỗ trên nơron để một chất gắn vào.','Nguồn: [S1][S12]. Ổ và chìa là cách so sánh');
+Q=I;S('PAGE',4,'#F7F4EC','CHƯƠNG 1 · Chất đến synapse thế nào',TE,'Bốn chất, bốn ổ khóa khác nhau','Ổ khóa là thụ thể: chỗ trên nơron để một chất gắn vào.','Nguồn: [S1][S12]. Ổ và chìa là cách so sánh');
 R(96,640,1728,300,'#CFE7E2',{r:30});
 const a=[['Rượu',380,'gắn vào hai ổ'],['Caffeine',850,'chắn ổ, không mở'],['Cần sa',1200,'chìa tên là THC'],['Opioid',1590,'nhóm thuốc phiện']];
 a.forEach((b,i)=>{T(b[1]-(i?170:220),222,i?340:440,50,b[0],38,q[i],{b:1,c:1});T(b[1]-170,270,340,42,b[2],28,I,{c:1})});

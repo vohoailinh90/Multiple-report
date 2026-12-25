@@ -1,4 +1,4 @@
-S('PAGE',32,'#F7F4EC','CHƯƠNG 4 · Điểm chung và lưu ý','#5A6B7D','Hai chìa khác nhau cùng gỡ một chiếc phanh','Mạch thưởng: nơron dopamine ở vùng mái bụng (VTA) gửi dopamine đến nhân accumbens.','Nguồn: [S1][S16]');
+Q=I;S('PAGE',32,'#F7F4EC','CHƯƠNG 4 · Điểm chung và lưu ý','#5A6B7D','Hai chìa khác nhau cùng gỡ một chiếc phanh','Mạch thưởng: nơron dopamine ở vùng mái bụng (VTA) gửi dopamine đến nhân accumbens.','Nguồn: [S1][S16]');
 R(420,240,800,480,'#E3ECEB',{r:60});T(450,250,740,56,'Vùng mái bụng (VTA)',32,I,{b:1,c:1});
 key(140,370,110,3,1);key(140,590,110,2,1);T(96,430,280,46,'opioid',34,q[3],{b:1});T(96,650,280,46,'cần sa (THC)',34,q[2],{b:1});
 L(320,370,424,400,q[3],9,{a:1});L(320,590,424,555,q[2],9,{a:1});

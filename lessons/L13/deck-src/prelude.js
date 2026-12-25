@@ -13,4 +13,4 @@ const cell=(x,y,d,f,t,z=28,c=I)=>{for(let i=0;i<7;i++){const a=i*.9+.35,u=Math.c
 const ball=(x,y,d,f,t,z=24)=>{E(x-d/2,y-d/2,d,d,f,{s:Q,w:d<40?3:4});if(t)T(x-d/2,y-d/2,d,d,t,z,I,{b:1,c:1})};
 const tag=(x,y,w,t,f=W,c=I,o={})=>{R(x,y,w,o.h||48,f,{s:Q,w:4,r:24,d:o.d});T(x+8,y,w-16,o.h||48,t,o.z||26,c,{b:1,c:1})};
 const pro=(rows)=>rows.forEach((r,i)=>{const y=222+i*120;R(690,y,1134,108,DK,{s:'#4E7F86',w:3,r:16});R(690,y,250,108,r[2]||GY,{s:0,r:16});T(702,y,226,108,r[0],26,I,{b:1,c:1});T(962,y+4,844,100,r[1],27,W)});
-const arr=(x,y,e,w,c,s=I)=>{const z=w*1.9,d=e>y?1:-1,b=e-d*z*.9;R(x-w/2,Math.min(y,b),w,Math.abs(b-y),c,{s:0,r:0});L(x,b,x,b+d*z*.45,c,2,{a:1,z})};
+const arr=(x,y,e,w,c)=>{const z=w*1.9,d=e>y,b=d?e-z*.9:e+z*.9;R(x-w/2,Math.min(y,b),w,Math.abs(b-y),c,{s:0,r:0});tri(x-z/2,d?b:e,z,z*.9,c,{s:0,a:d?180:0})};

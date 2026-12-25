@@ -1,4 +1,4 @@
-S('PAGE',8,'#F7F4EC','CHƯƠNG 1 · Chất đến synapse thế nào',TE,'ADME: cơ thể làm bốn việc với một chất','Bốn việc này gọi chung là dược động học (pharmacokinetics).','Nguồn: [S2]. Mức bằng chứng: giáo khoa');
+Q=I;S('PAGE',8,'#F7F4EC','CHƯƠNG 1 · Chất đến synapse thế nào',TE,'ADME: cơ thể làm bốn việc với một chất','Bốn việc này gọi chung là dược động học (pharmacokinetics).','Nguồn: [S2]. Mức bằng chứng: giáo khoa');
 [['A','Hấp thu','Absorption','chất đi vào máu'],['D','Phân bố','Distribution','chất đến cơ quan đích, ở đây là não'],['M','Chuyển hóa','Metabolism','gan phân giải; nhiều chất dùng chung một họ enzyme, cytochrome P450'],['E','Đào thải','Excretion','chất rời khỏi cơ thể']].forEach((a,i)=>{const y=222+i*136;R(96,y,1728,122,i==2?'#FFF3C9':W,{r:18});B(96,y,130,122,TE,a[0],70,W,{r:18});T(256,y+14,300,50,a[1],36,I,{b:1});T(256,y+64,300,42,a[2],28,'#3E565A');T(1010,y+8,790,106,a[3],32)});
 const k=(x,y)=>key(x,y,56,-1,1,TK);
 k(610,283);L(720,283,790,283,I,7,{a:1});R(830,238,90,90,'#A9DDD3',{r:45});

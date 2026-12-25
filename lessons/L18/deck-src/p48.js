@@ -1,0 +1,5 @@
+P2(48,5,'Phun cho đúng: qua bốn lớp lọc','Dosing là phun có định lượng. Mỗi lớp chặn bớt một nguy cơ cặn. Độ hẹp chỉ minh họa.','Nguồn: [S13] nhiệt độ, cỡ giọt; [S4][S12] màng; [S4] làm sạch',1);
+const c=['#F5873B',WA,'#0B6E77','#4A5B5E'];
+[['Nhiệt độ','Thường chỉ phun khi trên 200–250°C, hệ tốt từ ~180°C','thành quá nguội'],['Giọt','Giọt nhỏ, có thể cần dưới 10 µm; tránh bắn vào thành lạnh','giọt to'],['Màng và mixer','Không để màng lỏng đứng yên (suy luận từ hai nguồn)','màng đọng'],['Làm sạch nhiệt','Đốt làm giảm cặn, không xóa hết','cặn đã bám']].forEach((q,i)=>{const w=1240-i*150,x=716-w/2,y=276+i*168,k=i==0?I:W;R(x,y,w,118,c[i],{s:W,r:16});E(x+18,y+27,64,64,W);T(x+18,y+27,64,64,''+(i+1),36,I,{f:1,c:1});T(x+100,y+6,w-120,50,q[0],36,k,{f:1});T(x+100,y+52,w-116,62,q[1],i==2||i==1||i==3?28:30,k,{});
+L(x+w+14,y+59,1420,y+59,'#FFB59A',7,{a:1,d:1});R(1444,y+19,380,80,'#FFB59A',{s:W});T(1444,y+19,380,80,'chặn: '+q[2],30,I,{b:1,c:1});if(i<3)L(716,y+124,716,y+158,'#FFC83D',11,{a:1,z:26})});
+drop(716,246,54,WA,0,W);T(760,222,400,44,'giọt AdBlue vào',28,W);T(1444,226,380,44,'nguy cơ bị chặn lại',28,'#FFB59A',{b:1,c:1});

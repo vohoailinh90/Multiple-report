@@ -1,0 +1,5 @@
+P2(45,5,'Bốn núm vặn làm cùng một mốc chạy đi chỗ khác','Vì vậy hãy đọc mốc nhiệt độ cùng với điều kiện đo.','Nguồn: [S3] nung, chén, HNCO; [S3][S5] nước; [S4][S10][S11] chất đầu vào');
+E(740,370,440,440,W,{sh:8});T(780,470,360,60,'Mốc đo được',38,I,{f:1,c:1});T(780,530,360,110,'? °C',84,CH[5],{f:1,c:1});L(880,700,1040,700,AM,12,{a:1,b:1,z:30});A(960,590,180,150,390,CH[5],10);
+[['Tốc độ nung, khối lượng mẫu','Đổi là mốc phân hủy đổi theo',96,240,0],['Hình chén, HNCO loãng hay đặc','Cân bằng biuret và cyanuric acid phụ thuộc điều này',1224,240,1],['Có hay không có nước','Nước thủy phân HNCO,\nbớt sản phẩm phụ',96,640,2],['Chất đem đo','Urea nguyên chất, dung dịch, hay cặn; động cơ còn có màng lỏng',1224,640,3]].forEach(q=>{const [a,b,x,y,i]=q;R(x,y,600,280,W,{sh:8});const c=x+90,d=y+90;E(c-60,d-60,120,120,['#FFC83D',ST,WA,U][i]);
+if(i==0)L(c,d,c+34,d-36,I,11);if(i==1)PL([c-32,d-24,c-32,d+26,c+32,d+26,c+32,d-24],I,9);if(i==2)drop(c,d-4,70,WA,1,W);if(i==3)eye(c,d,96);
+T(x+170,y+20,410,140,a,36,I,{f:1});T(x+30,y+166,544,100,b,30,I,{t:1});const l=x<900;L(l?x+610:x-4,y+(i<2?200:90),l?766:1156,i<2?500:680,I,9,{a:1,z:26})});

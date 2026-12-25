@@ -1,0 +1,7 @@
+P2(41,5,'Chảo ấm thì dính, chảo rất nóng thì nảy','Ví dụ của người viết: giọt nước muối rơi lên chảo. Nảy trên lớp hơi là hiệu ứng Leidenfrost.','Nguồn: tự vẽ, ý từ [S12][S4]. Sơ đồ khái niệm, không theo tỷ lệ');
+T(96,226,820,56,'Thành dưới Leidenfrost: dính',40,I,{f:1,c:1});T(1004,226,820,56,'Thành trên Leidenfrost: nảy',40,I,{f:1,c:1});L(960,240,960,820,'#CDB79E',6,{d:1});
+R(126,690,760,70,'#FFC83D',{r:14});R(1034,690,760,70,'#D9481C',{r:14});T(126,690,760,70,'thành ấm',32,I,{b:1,c:1});T(1034,690,760,70,'thành rất nóng',32,W,{b:1,c:1});
+drop(240,400,120,WA,1);L(240,480,240,630,I,8,{a:1,z:26});E(300,640,460,60,WA);eye(520,662,70);[0,1,2,3].forEach(i=>mol(i%2?'B':'U',[270,318,744,792][i],660,50));for(let i=0;i<3;i++)L(430+i*100,620,430+i*100,540,WA,9,{a:1,z:24});T(560,440,340,90,'nước bay đi',30,WA,{b:1});L(850,590,806,634,I,7,{a:1});T(660,514,250,80,'mép màng: cặn kết tinh',30,I,{b:1,c:1});
+for(let i=0;i<9;i++)E(1090+i*72,650,64,26,'#DDE6E8',{w:3});T(1050,590,300,50,'lớp hơi',30,GS,{b:1});
+drop(1150,400,96,WA,1);L(1180,470,1290,620,I,8,{a:1,z:26});L(1310,620,1420,480,I,8,{a:1,z:26});drop(1470,410,96,WA,1);L(1510,480,1610,620,I,8,{a:1,z:26});L(1630,620,1720,500,I,8,{a:1,z:26});T(1540,320,280,100,'ít dính hơn,\ncặn khó bám',32,I,{b:1});
+R(96,794,1540,140,W,{sh:8});T(124,802,1484,124,'Mốc Leidenfrost của dung dịch urea: CHƯA XÁC NHẬN, còn tùy điều kiện phun.\nNghiên cứu quang học: cặn có thể hình thành tới tận nhiệt độ đó.',32,I,{b:1});

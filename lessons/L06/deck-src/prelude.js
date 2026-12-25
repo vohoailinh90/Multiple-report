@@ -3,8 +3,8 @@ const ID='L06',N=42,CH=['Cơ chế mạng xã hội chạm vào','Nội dung và
 const X='#2C66C9',XN='#A9D0FF',HG='#FF93AB',CM='#F6953F',TM='#6F4BB8',D='#D0383B',KE='#EDF3F7',DA='#14283F',NC='#2E7FA0',GR='#D5DEE4';
 // ván cầu: 0 đá (cơ chế nền), 1 xanh lá (thí nghiệm), 2 vàng (quan sát), 3 trắng nét đứt (suy luận)
 const VC=['#B4BFC7','#55C595','#FFD056',W],[DK,TN,QS]=VC;
-const Z=(n,k,d,t,s,f)=>S('PAGE',n,d?DA:KE,`CHƯƠNG ${k} · ${CH[k-1]}`,[X,CM,TM][k-1],t,s,f&&'Nguồn: '+f,{k:d,cx:k==2?I:W});
-const V=(k,x,y,w,h,t,z=32)=>{R(x,y,w,h,VC[k],{d:k>2,r:8});if(t)T(x+14,y+6,w-28,h-12,t,z,I,{b:1,c:1})};
+let dk=1;const Z=(n,k,d,t,s,f)=>{dk=d;S('PAGE',n,d?DA:KE,`CHƯƠNG ${k} · ${CH[k-1]}`,[X,CM,TM][k-1],t,s,f&&'Nguồn: '+f,{k:d,cx:k==2?I:W})};
+const V=(k,x,y,w,h,t,z=32)=>{const q=k>2&&dk;R(x,y,w,h,q?DA:VC[k],{d:k>2,r:8,s:q?W:I});if(t)T(x+14,y+6,w-28,h-12,t,z,q?W:I,{b:1,c:1})};
 const N1=(x,y,t,f=I,c=W,d=60)=>{E(x-d/2,y-d/2,d,d,f,{s:c,w:4});T(x-d/2,y-d/2,d,d,''+t,d*.55,c,{b:1,c:1})};
 // mũi tên: đầu nhọn chạm đúng (c,d)
 const Y=(a,b,c,d,k=I,w=10,o={})=>{const z=o.z||30,q=z/2/Math.hypot(c-a,d-b);L(a,b,c-(c-a)*q,d-(d-b)*q,k,w,{a:1,z,d:o.d})};

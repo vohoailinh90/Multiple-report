@@ -1,4 +1,4 @@
-Z(3,1,0,'Mạng xã hội “thao túng” não, hay chỉ dùng cách não vận hành?','Câu trả lời chia ba tầng, mỗi tầng chắc chắn một mức khác nhau.','[S3]. Cây cầu là so sánh');
+Z(3,1,0,'Mạng xã hội “thao túng” não, hay chỉ dùng cách não vận hành?','Câu trả lời chia ba tầng, mỗi tầng chắc chắn một mức khác nhau.','[S3]. “Âm”: dùng nhiều hơn đi cùng khỏe mạnh kém hơn. Cây cầu là so sánh');
 R(0,800,1920,140,NC,{s:0,r:0});
 R(0,500,560,440,DK,{r:0});R(1540,500,380,440,TM,{r:0});
 T(60,526,470,140,'Cơ chế\ncó thật',54,I,{b:1,c:1});T(60,670,470,120,'nghiên cứu lâu năm, phần\nlớn ngoài mạng xã hội',34,I,{c:1});

@@ -4,7 +4,7 @@ const tb=(a,b,s)=>{F(a,b,130,220,s?QS:GR);for(const k of [-1,1])for(const j of [
 R(200,260,190,250,KE,{r:6});for(let i=0;i<4;i++)L(224,300+i*46,i==3?300:366,300+i*46,I,8);
 tb(673,276,1);
 R(1062,290,240,210,GR,{r:14});E(1096,390,44,44,I);E(1220,390,44,44,I);L(1118,412,1200,320,D,18);
-E(1476,300,220,150,W);E(1590,320,100,110,I);
-Y(1700,376,1736,376,X,10);F(1740,320,68,116,QS);
+E(1476,300,220,150,W);E(1560,320,100,110,I);
+Y(1668,376,1736,376,X,10);F(1740,320,68,116,QS);
 ['Đang viết báo cáo: hệ theo mục tiêu giữ chú ý','Điện thoại rung, sáng: nổi bật, bất ngờ','“Cầu dao” ngắt hướng chú ý cũ, theo mô hình','Mắt nhìn sang màn hình dù không định'].forEach((t,i)=>{N1(x(i)+34,250,i+1);T(x(i)+14,i==1?510:510,368,112,t,30,I,{b:1,c:1})});
 V(3,96,680,1728,240,'SUY LUẬN CỦA NGƯỜI VIẾT\nChưa nguồn nào trong bài đo xem thông báo có hoạt động như vậy \ntrong não hay không.',44);

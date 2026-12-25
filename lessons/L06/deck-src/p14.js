@@ -6,5 +6,5 @@ T(760,878,400,60,'148 ảnh, mỗi ảnh 3 giây',32,W,{b:1,c:1});
 Y(1164,560,1236,560,W,12,{z:36});
 R(1240,226,584,700,HG);N1(1284,274,5);T(1330,240,480,70,'SỐ DO NHÓM ẤN ĐỊNH',36,I,{b:1});
 [['nhiều','23–45',1270],['ít','0–22',1546]].forEach(([a,b,x])=>{R(x,320,248,190,W);TI(x+60,400,60);T(x+96,365,150,70,b,40,I,{b:1});T(x,440,248,60,a,38,I,{b:1,c:1})});
-T(1270,530,530,380,'Ảnh dùng chung có hai phiên bản: nửa số em thấy “nhiều”, nửa kia thấy “ít”.\nẢnh của chính em: chia ngẫu nhiên hai nửa, nên không so được cùng một ảnh.',36,I,{b:1});
+T(1270,530,530,380,'Ảnh trung tính và ảnh nguy cơ (em nào cũng xem) có hai phiên bản: nửa số em thấy “nhiều”, nửa kia thấy “ít”.\nẢnh của chính em: chia ngẫu nhiên hai nửa, nên không so được cùng một ảnh.',33,I,{b:1});
 V(1,130,740,520,186,'THỰC NGHIỆM:\nsố lượt thích được đổi\ncó kiểm soát',36);

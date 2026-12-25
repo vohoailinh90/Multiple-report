@@ -1,6 +1,6 @@
 Z(12,1,1,'Máy quét và ảnh fMRI trông thế nào?','Ảnh minh hoạ chung từ giáo trình, không phải ảnh của nghiên cứu Sherman.','[S8]');
 M(96,226,434,650,'file_11EH1R9KHV83FV0AY7WN0HF5QC',{s:W});M(824,226,1000,482,'file_7KZ0VSE6X8826ADX29FR60P3PF',{s:W});
-const m=(a,b,c,d)=>{L(a,b,c,d,I,16);Y(a,b,c,d,QS,9,{z:34})};
+const m=(a,b,c,d)=>{const h=34/Math.hypot(c-a,d-b);L(a,b,c-(c-a)*h,d-(d-b)*h,I,16);Y(a,b,c,d,QS,9,{z:34})};
 B(560,226,240,170,W,'lòng máy: ống tròn bao quanh đầu',29);m(556,360,400,512);
 B(560,420,240,130,W,'người nằm trên bàn máy',29);m(556,500,330,600);
 B(824,736,560,126,'#FFB199','Màu nóng (đỏ, cam): hoạt động cao hơn mức nền',35);m(1240,732,1326,446);

@@ -29,7 +29,7 @@
     "Cơ chế: nghiên cứu lâu năm, phần lớn ngoài mạng xã hội",
     "Công nghệ số và trạng thái khỏe mạnh ở thiếu niên: liên hệ âm, nhỏ [S3]"
    ],
-   "notes": "Câu trả lời cho câu hỏi mở bài không phải có hoặc không. Bài chia thành ba tầng với mức chắc chắn khác nhau. Tầng thứ nhất là cơ chế của não, như hệ thưởng và chú ý, được nghiên cứu lâu năm ngoài mạng xã hội. Tầng thứ hai là vài thí nghiệm và quan sát thật sự làm trên mạng xã hội. Tầng thứ ba là bằng chứng về tác hại, mà nghiên cứu bài dùng thấy mối liên hệ âm nhưng nhỏ. Chỗ dễ nhầm: nhiều người nghe cơ chế có thật rồi suy ra tính năng nào cũng gây hại. Bước nối đó là suy luận, và bài sẽ gắn nhãn mỗi lần dùng nó. Bài cũng không dùng chữ nghiện như một chẩn đoán.",
+   "notes": "Câu trả lời cho câu hỏi mở bài không phải có hoặc không. Bài chia thành ba tầng với mức chắc chắn khác nhau. Tầng thứ nhất là cơ chế của não, như hệ thưởng và chú ý, được nghiên cứu lâu năm ngoài mạng xã hội. Tầng thứ hai là vài thí nghiệm và quan sát thật sự làm trên mạng xã hội. Tầng thứ ba là bằng chứng về tác hại, mà nghiên cứu bài dùng thấy mối liên hệ âm nhưng nhỏ. Chỗ dễ nhầm: nhiều người nghe cơ chế có thật rồi suy ra tính năng nào cũng gây hại. Bước nối đó là suy luận, và bài sẽ gắn nhãn mỗi lần dùng nó. Bài cũng không dùng chữ nghiện như một chẩn đoán. Liên hệ âm nghĩa là dùng nhiều hơn đi cùng trạng thái khỏe mạnh kém hơn, chưa nói cái nào gây ra cái nào.",
    "chapter": "Cơ chế mạng xã hội chạm vào"
   },
   {
@@ -161,7 +161,7 @@
    "tone": "dark",
    "bullets": [
     "Đo được: oxy trong máu ở nhân accumbens cao hơn khi ảnh trung tính hoặc ảnh của mình có nhiều lượt thích [S2]",
-    "Tác giả diễn giải: nhân accumbens là một đầu mối của mạch thưởng [S2]",
+    "Tác giả diễn giải: nhân accumbens là một đầu mối của mạch thưởng, nên được tán thành có thể liên quan đến phần thưởng [S2]",
     "Người viết nhắc: “vùng sáng” chưa chắc là “thấy được thưởng”; một vùng làm nhiều việc",
     "Không suy ra: “dopamine tăng”; fMRI không đo chất dẫn truyền [S8]"
    ],
@@ -218,7 +218,7 @@
    "chapter": "Cơ chế mạng xã hội chạm vào"
   },
   {
-   "title": "Đo được ba thứ, không suy ra được ba thứ",
+   "title": "Đo được hai thứ, không suy ra được ba thứ",
    "section": "Phần thưởng xã hội: được chú ý như một phần thưởng",
    "sources": [
     "S2",
@@ -227,11 +227,11 @@
    "layout": "two-column-comparison",
    "tone": "light",
    "bullets": [
-    "Đo được: số lượt thích hiển thị, nút được bấm, tín hiệu BOLD (oxy trong máu) [S2] [S8]",
+    "Đo được: nút được bấm và tín hiệu BOLD (oxy trong máu), khi nhóm nghiên cứu đổi số lượt thích [S2] [S8]",
     "Không suy ra được: cảm giác sướng, mức dopamine, tác động của lượt thích ngoài đời thật",
     "Đi xa khỏi dữ liệu không bị cấm, nhưng phải gọi đúng tên là suy luận"
    ],
-   "notes": "Slide này tóm lại mục phần thưởng xã hội bằng hai bên. Bờ trái liệt kê điều thí nghiệm đo thật: số lượt thích do người nghiên cứu ấn định, việc em đó bấm Like hay Next, và tín hiệu BOLD ở từng vùng não. Biển báo bên phải liệt kê điều không thể suy ra từ những đo đạc đó: cảm giác sướng chủ quan, mức dopamine, và tác động của lượt thích trong đời thật, vì thí nghiệm là mô phỏng trong máy quét. Câu phụ là quy tắc của bài: đi xa khỏi dữ liệu không bị cấm, nhưng phải được gọi đúng tên là suy luận. Ví dụ của người viết: nếu bản tin viết rằng lượt thích làm dopamine tăng, hãy hỏi họ đo dopamine bằng gì; với fMRI thì không thể.",
+   "notes": "Slide này tóm lại mục phần thưởng xã hội bằng hai bên. Bờ trái liệt kê hai điều thí nghiệm đo thật: việc em đó bấm Like hay Next, và tín hiệu BOLD ở từng vùng não. Số lượt thích thì không phải kết quả đo: nó do người nghiên cứu ấn định. Biển báo bên phải liệt kê điều không thể suy ra từ những đo đạc đó: cảm giác sướng chủ quan, mức dopamine, và tác động của lượt thích trong đời thật, vì thí nghiệm là mô phỏng trong máy quét. Câu phụ là quy tắc của bài: đi xa khỏi dữ liệu không bị cấm, nhưng phải được gọi đúng tên là suy luận. Ví dụ của người viết: nếu bản tin viết rằng lượt thích làm dopamine tăng, hãy hỏi họ đo dopamine bằng gì; với fMRI thì không thể.",
    "chapter": "Cơ chế mạng xã hội chạm vào"
   },
   {
@@ -247,7 +247,7 @@
     "Nộp ảnh từ Instagram của chính mình",
     "Được báo: khoảng 50 bạn khác đã xem và bấm thích",
     "148 ảnh, mỗi ảnh 3 giây; nút Like hoặc Next",
-    "Số do nhóm ấn định: nhiều 23–45, ít 0–22; ảnh dùng chung có hai phiên bản, ảnh của chính em chia ngẫu nhiên hai nửa"
+    "Số do nhóm ấn định: nhiều 23–45, ít 0–22; ảnh trung tính và ảnh nguy cơ có hai phiên bản, ảnh của chính em chia ngẫu nhiên hai nửa"
    ],
    "notes": "Đọc từ trái sang phải. Sherman và cộng sự tuyển 34 thiếu niên, hai em bị loại khỏi phân tích fMRI vì máy báo lỗi và vì cử động quá nhiều. Các em được báo là nghiên cứu xem não phản ứng thế nào khi dùng mạng xã hội, được nhờ nộp ảnh từ tài khoản Instagram thật, và được báo rằng khoảng 50 thiếu niên khác đã xem và bấm thích. Trên thực tế số lượt thích do nhóm nghiên cứu ấn định. Mỗi em xem 148 ảnh: 66 trung tính, 42 về hành vi nguy cơ và 40 ảnh của chính em. Với ảnh trung tính và ảnh nguy cơ dùng chung, có hai phiên bản đảo ngược nhau, nên cùng một ảnh được thấy với nhiều lượt thích ở nửa số em và ít ở nửa kia. Ảnh của chính em thì được xếp nhóm theo nội dung rồi chia ngẫu nhiên làm hai nửa, không đảo, nên không có đối chứng cùng một ảnh. Vì có đổi điều kiện có kiểm soát, đây là thực nghiệm.",
    "chapter": "Cơ chế mạng xã hội chạm vào"
@@ -297,12 +297,12 @@
    "bullets": [
     "Mẫu nhỏ: 32 em trong phân tích fMRI [S2]",
     "Mô phỏng, không phải mạng thật",
-    "Các em tin lượt thích là thật; thực ra do nhóm đặt",
+    "Các em được bảo là lượt thích thật; thực ra do nhóm đặt",
     "Chỉ đo lúc xem, không đo về sau",
     "Ảnh nguy cơ: accumbens không đổi theo lượt thích [S2]",
     "Không thể nói: lượt thích kéo thiếu niên vào hành vi nguy cơ qua hệ thưởng (suy luận của người viết)"
    ],
-   "notes": "Đây là các giới hạn do chính bài báo nêu hoặc suy ra trực tiếp từ phương pháp. Mẫu nhỏ, và các tác giả viết đó là số tối đa tuyển được. Thí nghiệm là mô phỏng trong máy quét, và bài viết nói nghiên cứu không cho so sánh trực tiếp ảnh hưởng của bạn bè ngoài đời với trên mạng. Lượt thích do người nghiên cứu ấn định trong khi các em tin đó là lượt thích thật. Chỉ đo phản ứng trong lúc xem, không đo điều xảy ra sau. Cuối cùng là chi tiết dễ bỏ sót: với ảnh nguy cơ, nhân accumbens không phân biệt nhiều với ít lượt thích. Suy luận của người viết: vì vậy kết quả không cho phép nói lượt thích kéo thiếu niên vào hành vi nguy cơ qua hệ thưởng.",
+   "notes": "Đây là các giới hạn do chính bài báo nêu hoặc suy ra trực tiếp từ phương pháp. Mẫu nhỏ, và các tác giả viết đó là số tối đa tuyển được. Thí nghiệm là mô phỏng trong máy quét, và bài viết nói nghiên cứu không cho so sánh trực tiếp ảnh hưởng của bạn bè ngoài đời với trên mạng. Lượt thích do người nghiên cứu ấn định trong khi các em được bảo đó là lượt thích thật. Chỉ đo phản ứng trong lúc xem, không đo điều xảy ra sau. Cuối cùng là chi tiết dễ bỏ sót: với ảnh nguy cơ, nhân accumbens không phân biệt nhiều với ít lượt thích. Suy luận của người viết: vì vậy kết quả không cho phép nói lượt thích kéo thiếu niên vào hành vi nguy cơ qua hệ thưởng.",
    "chapter": "Cơ chế mạng xã hội chạm vào"
   },
   {
@@ -527,10 +527,10 @@
     "Lượt thích tăng: tín hiệu xã hội [S2]",
     "Kéo làm mới: không biết trước [S5]",
     "Cuộn tiếp: không có trang cuối",
-    "Bài phẫn nộ: muốn chia sẻ [S4]",
+    "Bài phẫn nộ: từ ngữ đạo đức-cảm xúc [S4]",
     "Các bước không bắt buộc theo thứ tự này; chưa nguồn nào đo trọn chuỗi"
    ],
-   "notes": "Dòng thời gian này chỉ để hình dung, không phải kết quả đo. Mỗi mốc có một cơ chế có nguồn đứng sau: thông báo kéo chú ý theo mô hình hai hệ, lượt thích là tín hiệu xã hội trong thí nghiệm mô phỏng, kéo làm mới tạo kết quả không báo trước giống tình huống sai số dự đoán ở linh trưởng, luồng không dừng buộc ta quyết định dừng nhiều lần, và bài gây phẫn nộ có ngôn từ đạo đức-cảm xúc dễ được đăng lại. Nhưng cả chuỗi là sự nối của người viết. Không nguồn nào đo một người dùng đi qua cả năm mốc. Chỗ dễ nhầm: các mốc không bắt buộc xảy ra theo thứ tự này, và không phải mọi lượt dùng đều như vậy. Ví dụ này giúp ta đặt câu hỏi, không để trả lời câu hỏi.",
+   "notes": "Dòng thời gian này chỉ để hình dung, không phải kết quả đo. Mỗi mốc có một cơ chế có nguồn đứng sau: thông báo kéo chú ý theo mô hình hai hệ, lượt thích là tín hiệu xã hội trong thí nghiệm mô phỏng, kéo làm mới tạo kết quả không báo trước giống tình huống sai số dự đoán ở linh trưởng, luồng không dừng buộc ta quyết định dừng nhiều lần, và bài gây phẫn nộ có thể chứa ngôn từ đạo đức-cảm xúc, loại từ đi cùng nhiều lượt đăng lại hơn. Nhưng cả chuỗi là sự nối của người viết. Không nguồn nào đo một người dùng đi qua cả năm mốc. Chỗ dễ nhầm: các mốc không bắt buộc xảy ra theo thứ tự này, và không phải mọi lượt dùng đều như vậy. Ví dụ này giúp ta đặt câu hỏi, không để trả lời câu hỏi.",
    "chapter": "Nội dung và thiết kế"
   },
   {
@@ -558,7 +558,7 @@
    "bullets": [
     "0,4% là mức tối đa mà công nghệ số giải thích khác biệt về trạng thái khỏe mạnh giữa các thiếu niên [S3]",
     "Nếu có 1.000 phần khác biệt giữa các em, công nghệ số giải thích tối đa khoảng 4 phần",
-    "Liên hệ âm nhưng nhỏ; các tác giả cho là quá nhỏ để biện minh cho thay đổi chính sách. Là tương quan, không phải nhân quả [S3]"
+    "Âm nhưng nhỏ: dùng nhiều hơn đi cùng khỏe mạnh kém hơn một chút; tác giả cho là quá nhỏ để đổi chính sách. Tương quan, không phải nhân quả [S3]"
    ],
    "notes": "Con số này đến từ phần tóm tắt của Orben và Przybylski: liên hệ giữa dùng công nghệ số và trạng thái khỏe mạnh của thiếu niên là âm nhưng nhỏ, giải thích tối đa 0,4 phần trăm biến thiên về trạng thái khỏe mạnh. Phép tính đơn giản: 0,4 phần trăm là 4 phần nghìn. Các tác giả kết luận rằng hiệu ứng quá nhỏ để biện minh cho thay đổi chính sách; đó là kết luận của họ, không phải của bài này. Chỗ dễ nhầm có ba. Một, đây là tương quan nên không cho biết cái nào gây ra cái nào. Hai, đây là công nghệ số nói chung, không riêng mạng xã hội. Ba, nhỏ ở mức trung bình không có nghĩa là không ai bị ảnh hưởng; ý đó là suy luận của người viết và chưa được kiểm chứng trong nguồn này.",
    "chapter": "Bằng chứng và tự bảo vệ"
@@ -610,7 +610,7 @@
    "bullets": [
     "Chiều nào? Cái này gây ra cái kia, ngược lại, hay yếu tố thứ ba? [S3]",
     "Riêng mạng xã hội, từng tính năng: chưa có số liệu [S3]",
-    "Có phản biện (17/4/2020); người viết chưa đọc",
+    "Bài [S3] có bình luận phản biện (17/4/2020); người viết chưa đọc",
     "Trung bình có thể che một nhóm nhỏ (suy luận của người viết)",
     "Từ lượt thích, ngôn từ tới sức khỏe tinh thần: chưa nghiên cứu nào nối [S2] [S4]",
     "Người lớn, và tác động qua nhiều năm: các nguồn đã đọc không cho biết"
@@ -655,7 +655,7 @@
     "Tắt thông báo không cần thiết: điều nổi bật kéo chú ý [S6]",
     "Đặt điểm dừng từ trước: hẹn giờ; xong việc thì đóng (L04)",
     "Hỏi: muốn hay thích? Có thể tách nhau, ở chuột [S7]",
-    "Chậm lại trước khi chia sẻ: nhất là bài gây phẫn nộ [S4]",
+    "Chậm lại trước khi chia sẻ: từ đạo đức-cảm xúc đi cùng nhiều lượt đăng lại [S4]",
     "Chăm nền tảng sức khỏe và quan hệ ngoài mạng (L05, L10); áp dụng vào mạng xã hội cũng là suy luận"
    ],
    "notes": "Năm gợi ý, mỗi gợi ý đi từ một cơ chế, và cả năm đều là suy luận của người viết. Tắt thông báo dựa trên ý rằng kích thích nổi bật kéo chú ý; việc tắt có giúp thật hay không thì phần đã đọc chưa kiểm chứng. Đặt điểm dừng dựa trên nhận xét về cuộn vô tận và kiểm soát bản thân ở L04. Hỏi muốn hay thích dựa trên kết quả ở chuột; câu hỏi này để quan sát bản thân, không phải phép đo. Chậm lại trước khi chia sẻ dựa trên dữ liệu Twitter rằng ngôn từ đạo đức-cảm xúc đi cùng nhiều lượt đăng lại hơn. Gợi ý thứ năm nói về sức khỏe và quan hệ ngoài mạng, đã có ở L05 và L10; các nguồn ở bài này không đo điều đó. Chỗ dễ nhầm: có cơ chế đứng sau không có nghĩa gợi ý đã được thử nghiệm.",
@@ -680,7 +680,6 @@
    "title": "Vòng tự kiểm trước khi bấm tiếp",
    "section": "Cách tự bảo vệ (gợi ý suy ra từ cơ chế)",
    "sources": [
-    "S4",
     "S7"
    ],
    "layout": "flow",
@@ -688,7 +687,7 @@
    "bullets": [
     "Dừng: khi có thông báo hoặc bài gây phẫn nộ",
     "Hỏi: muốn hay thích? Câu hỏi để quan sát mình, không phải phép đo [S7]",
-    "Hỏi: vì sao chia sẻ? Bài này có làm mình phẫn nộ không? [S4]",
+    "Hỏi: vì sao chia sẻ? Bài này có làm mình phẫn nộ không?",
     "Đặt điểm dừng: xong một việc thì đóng ứng dụng"
    ],
    "notes": "Một cách dùng các gợi ý như một vòng tự kiểm ngắn, mỗi lần chỉ mất vài giây. Bước một, dừng một nhịp khi có thông báo hoặc gặp bài khiến bạn phẫn nộ, vì đó là lúc cơ chế chú ý và dữ liệu về ngôn từ đạo đức-cảm xúc nói nhiều nhất. Bước hai, tự hỏi muốn hay thích; câu hỏi này mượn từ kết quả ở chuột và chỉ để quan sát bản thân. Bước ba, tự hỏi vì sao muốn chia sẻ nội dung đó. Bước bốn, đặt điểm dừng bằng một việc cụ thể. Nhãn: suy luận của người viết, chưa kiểm chứng. Ví dụ của người viết: sau khi trả lời xong tin nhắn cần trả lời thì đóng ứng dụng, thay vì cuộn tiếp. Nếu cách này không hợp, bỏ nó; bài không đòi hỏi bạn làm đúng.",
@@ -711,7 +710,7 @@
    "bullets": [
     "Cơ chế thưởng, chú ý, ảnh hưởng xã hội là có thật, phần lớn nghiên cứu ngoài mạng xã hội [S5] [S6] [S7]",
     "Thí nghiệm mô phỏng: thiếu niên bấm theo số đông. fMRI đo oxy trong máu, không đo dopamine [S2] [S8]",
-    "Twitter: ngôn từ đạo đức-cảm xúc đi cùng nhiều lượt đăng lại, nhất là trong nhóm. Dữ liệu quan sát [S4]",
+    "Twitter: ngôn từ đạo đức-cảm xúc đi cùng nhiều lượt đăng lại, nhất là trong nhóm cùng quan điểm. Dữ liệu quan sát [S4]",
     "Công nghệ số và trạng thái khỏe mạnh ở thiếu niên: âm nhưng nhỏ, tối đa 0,4%; nhân quả chưa rõ [S3]",
     "Nối cơ chế sang tính năng, và các gợi ý tự bảo vệ: phần lớn là suy luận"
    ],

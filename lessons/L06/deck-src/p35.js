@@ -5,7 +5,7 @@ L(480,505,1440,505,I,16,{a:1,b:1,z:48});
 c(620,430,680,150,1,'Chiều nào? Cái này gây ra cái kia, ngược lại, hay yếu tố thứ ba? [S3]');
 c(96,240,560,150,2,'Riêng mạng xã hội, từng tính năng: chưa có số liệu [S3]');
 c(1264,240,560,150,4,'Trung bình có thể che một nhóm nhỏ');
-c(690,240,540,150,3,'Có phản biện (17/4/2020);\nngười viết chưa đọc');
+c(690,240,540,150,3,'Bài [S3] có bình luận phản biện (17/4/2020); người viết chưa đọc',32);
 B(96,640,360,120,HG,'lượt thích [S2]',38);B(96,790,360,120,CM,'ngôn từ [S4]',38);
 L(456,700,570,740,I,8,{d:1});L(456,850,570,800,I,8,{d:1});
 c(570,660,600,220,5,'Từ lượt thích, ngôn từ tới sức khỏe tinh thần: chưa nghiên cứu nào nối. Hai nghiên cứu này không đo tác hại [S2] [S4]');

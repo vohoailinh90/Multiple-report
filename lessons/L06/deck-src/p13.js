@@ -1,9 +1,9 @@
-Z(13,1,0,'Đo được ba thứ, không suy ra được ba thứ','Đi xa khỏi dữ liệu không bị cấm, nhưng phải gọi đúng tên là suy luận.','[S2] [S8]');
+Z(13,1,0,'Đo được hai thứ, không suy ra được ba thứ','Đi xa khỏi dữ liệu không bị cấm, nhưng phải gọi đúng tên là suy luận.','[S2] [S8]');
 R(0,860,1920,84,NC,{s:0,r:0});
 R(0,640,880,304,TN,{r:0});T(96,660,760,70,'ĐO ĐƯỢC',50,I,{f:1});
 F(110,260,210,360);TI(215,390,110);T(130,456,170,60,'23–45',44,I,{b:1,c:1});
 B(400,300,190,80,W,'Like',38);B(400,420,190,80,W,'Next',38);const q=nao(630,240,210);E(...q(45,18),60,60,D,{w:4});
-T(96,740,770,120,'số lượt thích hiển thị, nút được bấm, tín hiệu BOLD (oxy trong máu) [S2] [S8]',36,I,{b:1});
+T(96,740,770,120,'nút được bấm và tín hiệu BOLD (oxy trong máu), khi nhóm nghiên cứu đổi số lượt thích [S2] [S8]',33,I,{b:1});
 R(1060,226,60,718,D,{r:6});R(1060,300,130,70,D,{s:0,r:0});
 R(1100,226,724,618,W,{s:D,w:8});T(1130,240,670,70,'KHÔNG SUY RA ĐƯỢC',50,D,{f:1});
 ['cảm giác sướng','mức dopamine','tác động của lượt thích ngoài đời thật'].forEach((t,i)=>{const y=330+i*170;R(1130,y,664,150,GR);L(1160,y+45,1220,y+105,D,16);L(1220,y+45,1160,y+105,D,16);T(1260,y+8,520,134,t,42,I,{b:1})});

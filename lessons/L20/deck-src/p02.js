@@ -1,0 +1,10 @@
+S('PAGE',2,'#F2F0E8','MỤC LỤC',I,'Mục lục','Năm chương nằm như năm mảnh trong một gói chip. Đi theo con đường vàng.','');
+R(96,222,1728,718,W,{r:28,sh:8});
+PL([360,520,360,640,760,640,760,580,980,580],Y,34);PL([980,580,1100,580,1100,400,1400,400,1400,640],Y,34);
+const b=(k,x,y,w,h,t,d,p)=>{R(x,y,w,h,CO[k],{r:14,sh:8});nu(x+22,y+22,k,W,I,64);T(x+100,y+10,w-110,92,t,33,W,{b:1});T(x+26,y+116,w-50,h-180,d,29,W,{t:1});T(x+26,y+h-60,w-50,42,p,27,W,{b:1})};
+b(1,136,258,500,296,'TÓM TẮT VÀ NỀN TẢNG','chip, wafer, die và\nvì sao phải chia chip','trang 3-10');
+b(2,136,620,500,284,'CHIPLET\nVÀ CÁCH GHÉP','là gì, gồm những mảnh nào, ghép 2D, 2.5D, 3D, UCIe','trang 11-24');
+b(3,720,330,480,500,'CÔNG DỤNG\nVÀ ỨNG DỤNG','chiplet giúp được gì, HBM, máy tính, AI và trung tâm dữ liệu','trang 25-38');
+b(4,1284,258,500,296,'THÁCH THỨC VÀ TƯƠNG LAI','cái giá của chiplet\nvà hướng đi sắp tới','trang 39-44');
+b(5,1284,620,500,284,'HẠN CHẾ, GHI NHỚ VÀ THUẬT NGỮ','điểm chưa chắc chắn, điều cần nhớ, từ Việt-Anh','trang 45-47');
+[['c',770,620,100,120],['g',906,600,100,140],['m',1050,580,90,160]].forEach(q=>nh(...q,'',0,{sh:0}));R(752,740,416,30,Y,{r:4});

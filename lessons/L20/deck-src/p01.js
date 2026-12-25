@@ -1,0 +1,13 @@
+P='PAGE';update(P,{background:DK});
+T(96,56,1300,44,'Bài L20 · Chiplet là gì: những mảnh chip nhỏ ghép thành một bộ xử lý lớn',30,Y,{b:1});
+T(96,116,1350,130,'Từ tòa tháp đến khu phố',104,W,{f:1});
+T(96,262,1290,100,'Vì sao các hãng chip thôi làm một khối khổng lồ, chuyển sang ghép nhiều mảnh nhỏ gọi là chiplet?',36,W);
+nh('c',130,590,270,250,'TÍNH TOÁN\nnhư xưởng',30);
+nh('v',470,660,270,180,'VÀO RA\nnhư nhà ga',28);
+nh('g',810,580,270,260,'ĐỒ HỌA\nnhư rạp phim',30);
+nh('m',1150,480,220,360,'NHỚ\nnhư kho',30);
+sl(96,840,1330,74,'TẤM NỐI: con đường chung');
+R(1530,150,250,764,'#24484D',{s:'#B9D3D1',d:1,r:10});
+for(let i=0;i<15;i++)R(1562+(i%3)*66,186+(i/3|0)*76,54,46,'#3E666B',{s:0,r:4});
+T(1540,590,230,210,'Một khối\nkhổng lồ',38,W,{b:1,c:1});
+T(96,975,1500,44,'Khu phố, xưởng, ga, rạp, kho: phép so sánh cho dễ nhớ, xuyên suốt deck này.',28,'#B9D3D1');

@@ -1,0 +1,10 @@
+S('PAGE',19,I,H2,BL,'SATA là đường một làn, NVMe là cao tốc','Hai cách nối SSD với máy. Con đường là ví dụ của người viết.','Nguồn: [S8][S9]',{k:1});
+cpu(130,440,220);T(110,680,260,50,'CPU',36,W,{b:1,c:1});
+T(440,222,900,50,'SATA: thiết kế từ thời HDD',36,LO,{b:1});
+R(440,318,960,94,'#6B7F83',{r:8});L(470,365,1370,365,W,6,{d:1});for(let i=0;i<3;i++){R(590+i*250,296,36,132,OR,{r:6});R(560+i*250,284,96,36,Y,{r:6,w:4})}fol(690,342,62);
+L(372,500,436,360,OR,12,{a:1,z:28});L(372,590,436,700,LB,12,{a:1,z:28});
+B(1440,266,384,168,OR,'tối đa\n600 MB/s',46,I);T(440,432,960,46,'SATA 3.0: 6 Gbit/s, như phải qua nhiều trạm thu phí',30,W);
+T(440,506,1000,50,'NVMe: giao thức cho flash, đi trên đường PCIe',36,LB,{b:1});
+R(440,570,960,268,'#6B7F83',{r:8});for(let i=1;i<4;i++)L(460,570+i*67,1380,570+i*67,W,5,{d:1});for(let i=0;i<4;i++)for(let j=0;j<4;j++)fol(480+j*220+(i%2)*80,582+i*67,58);
+B(1440,570,384,268,BL,'Nhiều hàng đợi lệnh dài, độ trễ thấp hơn',38,W);
+R(96,866,1728,68,Y);T(120,866,1680,68,'Đừng lẫn: M.2 là hình dáng của ổ, còn NVMe là cách ổ nói chuyện với máy.',33,I,{b:1,c:1});

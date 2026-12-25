@@ -1,0 +1,10 @@
+S('PAGE',17,LO,C2,OR,'Cửa sổ rộng, và một ô nhỏ bên trong','Hai khái niệm lồng nhau: tới hạn là một phần của nhạy cảm.','Nguồn: [S3]');tag('GIÁO KHOA');
+R(120,236,852,640,'#CDEBFA',{w:16,s:OR,r:10,sh:8});E(146,262,110,110,Y,{});
+T(276,254,690,64,'GIAI ĐOẠN NHẠY CẢM',44,OR,{b:1});T(276,322,690,96,'(sensitive period)\ntrải nghiệm tác động đặc biệt mạnh',32,I,{b:1});
+tree(296,866,350,'#6CC98C');
+R(470,470,470,340,YL,{w:12,s:I,r:8});L(705,476,705,560,I,8);T(490,566,430,60,'GIAI ĐOẠN TỚI HẠN',36,I,{b:1,c:1});T(490,628,430,160,'(critical period)\nthiếu trải nghiệm có thể gây thay đổi không đảo ngược',31,I,{b:1,c:1});
+R(96,872,900,40,BR,{w:6,r:6});
+const c=(y,h,f,t,s,k)=>{R(1160,y,664,h,f,{sh:8});T(1190,y+18,604,60,t,38,k||I,{b:1});T(1190,y+82,604,h-96,s,34,k||I)};
+c(236,300,W,'Ngoài cửa sổ rộng','Trải nghiệm tương tự\nvẫn tác động, chỉ yếu hơn.');
+c(576,300,I,'Trong ô nhỏ','Có trải nghiệm hay thiếu trải nghiệm đều để lại tác động lâu dài.',W);
+L(1160,386,1000,386,I,9,{a:1});L(1160,690,950,690,I,9,{a:1});

@@ -1,0 +1,12 @@
+S('PAGE',28,B3,H3,PU,'SRAM nhớ chắc nhưng tốn chỗ, DRAM gọn nhưng rò','Mỗi hình giữ một bit. Transistor: công tắc điện tí hon. Cả hai đều mất dữ liệu khi tắt điện.','Nguồn: [S22][S23]. Xô rò là cách so sánh',{});
+R(96,236,1010,560,W,{sh:8});T(126,250,600,60,'SRAM (static RAM)',42,TE,{f:1});
+for(let i=0;i<6;i++){const x=136+(i%3)*190,y=340+Math.floor(i/3)*170;B(x,y,150,120,LT,'T'+(i+1),40);if(i%3<2)L(x+150,y+60,x+190,y+60,I,7)}L(210,460,210,510,I,7);L(590,460,590,510,I,7);
+T(126,652,560,130,'Thường 6 transistor ôm nhau giữ một bit, không cần nhắc lại',33,I,{b:1});
+B(740,340,330,100,TE,'Nhanh',38,W);B(740,470,330,100,TE,'Không cần\nlàm tươi',30,W);B(740,600,330,130,PK,'Tốn diện tích, đắt',34);
+R(1170,236,654,560,W,{sh:8});T(1200,250,600,60,'DRAM (dynamic RAM)',42,TE,{f:1});
+B(1206,350,130,120,LT,'T',44);L(1336,410,1420,410,I,7);
+R(1424,360,170,190,W,{r:10});R(1430,430,158,114,Y,{s:0,r:6});T(1424,440,170,90,'tụ điện',30,I,{b:1,c:1});
+for(let i=0;i<3;i++)E(1500+(i%2)*14,562+i*34,18,24,OR,{w:3});
+A(1510,455,150,60,-66,TE,12);L(1571,318,1528,350,TE,12,{a:1,z:32});T(1670,410,144,90,'làm tươi\nliên tục',30,TE,{b:1,c:1});
+T(1200,660,600,126,'1 transistor + 1 tụ. Điện tích rò dần nên phải nạp lại (refresh)',33,I,{b:1});
+B(96,828,1010,100,TE,'Làm cache trong CPU',38,W,{sh:8});B(1170,828,654,100,TE,'Làm RAM chính',38,W,{sh:8});

@@ -1,0 +1,11 @@
+P='PAGE';update(P,{background:DK});
+T(96,56,1100,40,'Bài L18 · các pha và biến đổi từ -5°C đến 450°C',30,'#FFC83D',{b:1});
+T(96,104,1150,110,'AdBlue từ lạnh đến nóng',88,W,{f:1});
+T(96,226,980,130,'Một giọt AdBlue leo từng bậc nhiệt. Ở mỗi bậc nó biến thành chất gì, có lợi hay có hại cho hệ xử lý khí xả DNOx?',34,W,{t:1});
+const y=[];[...'ABCDEFGHI'].forEach((c,i)=>{const h=170+i*58,x=96+i*192;y.push(980-h);R(x,980-h,192,h-36,ZC[c],{r:0});T(x,980-h+14,192,60,c,46,I,{f:1,c:1});T(x,980-h+72,192,44,['dưới -5°C','-5 đến 30°C','30–70°C','70–130°C','130–190°C','190–250°C','250–350°C','350–450°C','trên 450°C'][i],27,I,{c:1,b:1})});
+R(146,y[0]-96,92,92,IC,{r:14});eye(192,y[0]-50,84);
+drop(384,y[1]-58,104,WA,1,W);drop(576,y[2]-58,104,WA,1,W);
+drop(744,y[3]-48,80,WA,0,W);mol('U',806,y[3]-40,72,1,W);
+mol('U',960,y[4]-56,104,1,W);mol('B',1152,y[5]-50,110,1,W);mol('C',1344,y[6]-60,112,1,W);mol('A',1536,y[7]-54,100,1,W);
+mol('A',1728,y[8]-22,36,0,W);
+R(96,962,1500,56,DK,{r:28,s:0});T(120,966,1460,48,'Băng → nước → urea → biuret → cyanuric acid → ammelide → vệt cặn chịu nhiệt',30,W,{b:1});

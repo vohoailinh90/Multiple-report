@@ -11,12 +11,12 @@ PRELUDE = "const ID='L99',N=60;const tok=()=>{};\n"
 
 @unittest.skipUnless(shutil.which("node"), "node is not installed")
 class BundleTest(unittest.TestCase):
-    def bundle(self, pages, *args):
+    def bundle(self, pages, *args, prelude=PRELUDE):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         src, out = Path(self.tmp.name, "src"), Path(self.tmp.name, "out")
         src.mkdir()
-        (src / "prelude.js").write_text(PRELUDE)
+        (src / "prelude.js").write_text(prelude)
         for number, code in pages.items():
             (src / f"p{number:02d}.js").write_text(code)
         run = subprocess.run(["node", str(BUNDLE), str(src), str(out), *args], capture_output=True, text=True)
@@ -36,6 +36,12 @@ class BundleTest(unittest.TestCase):
     def test_page_ids_follow_moda_order(self):
         _, sends = self.bundle({n: "P='PAGE';" for n in (1, 26, 27, 52, 53)})
         self.assertEqual(re.findall(r"P='(p_\w+)'", "".join(sends)), ["p_a", "p_z", "p_aa", "p_az", "p_ba"])
+
+    def test_page_id_reaches_prelude_helpers(self):
+        _, sends = self.bundle({n: "D();" for n in (2, 3)}, prelude=PRELUDE + "const D=()=>create('text',{pageId:'PAGE'});\n")
+        script = "const a=[];new Function('create','update',require('fs').readFileSync(0,'utf8'))((t,o)=>{a.push(o.pageId)},()=>{});console.log(a.join())"
+        run = subprocess.run(["node", "-e", script], input=sends[0], capture_output=True, text=True)
+        self.assertEqual(run.stdout.strip(), "p_b,p_c", run.stderr)
 
     def test_splits_by_node_count_and_by_length(self):
         many = "P='PAGE';for(let i=0;i<200;i++)R(i,0,9,9,W);"

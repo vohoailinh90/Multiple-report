@@ -1,0 +1,12 @@
+P='PAGE';update(P,{background:I});
+T(96,56,1728,44,'Bài L21 · Bản đồ ổ đĩa và bộ nhớ máy tính: HDD, SSD, RAM, HBM và hơn thế nữa',30,Y,{b:1});
+T(96,108,1600,136,'Dữ liệu của bạn nằm ở đâu?',104,W,{f:1});
+T(96,250,1400,96,'Loại nào thật sự giữ dữ liệu, loại nào chỉ là mặt bàn làm việc,\nvà khi nào nên chọn loại nào?',36,'#D9E8E6');
+R(0,820,1920,260,B4,{s:0,r:0});L(0,820,1920,820,Y,8);
+tow(130,440,190,380,7);
+desk(420,650,440,170);cpu(500,452,164);fol(720,566,110);
+cab(980,440,260,380,4);fol(1030,366,110);
+wh(1360,380,440,440);for(let r=0;r<2;r++)for(let i=0;i<4;i++)fol(1385+i*100,570+r*115,84,LO);
+fol(1485,570,84);
+[[96,258,'HBM','tòa tháp cạnh GPU',RD],[420,440,'RAM','mặt bàn làm việc',TE],[950,320,'SSD','tủ hồ sơ',BL],[1360,440,'HDD, băng từ','nhà kho',OR]].forEach(a=>{R(a[0],850,a[1],58,a[4],{r:29});T(a[0],850,a[1],58,a[2],34,a[4]==OR?I:W,{b:1,c:1});T(a[0]-20,914,a[1]+40,44,a[3],29,I,{c:1})});
+T(96,990,1540,44,'Văn phòng là phép so sánh của bài cho dễ nhớ. Số liệu tham khảo, tính đến 11/2026.',28,'#3E565A');

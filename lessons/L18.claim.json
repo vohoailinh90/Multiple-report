@@ -1,8 +1,8 @@
 {
-  "claimed_at": "2026-10-27T13:41:00Z",
-  "done_at": "2026-10-27T13:55:56Z",
-  "heartbeat_at": "2026-10-27T13:55:56Z",
+  "claimed_at": "2026-12-25T03:10:14Z",
+  "done_at": "2026-12-25T03:46:24Z",
+  "heartbeat_at": "2026-12-25T03:46:24Z",
   "id": "L18",
-  "owner": "claude/epic-knuth-dulhrm",
+  "owner": "claude/lesson-L18",
   "status": "done"
 }

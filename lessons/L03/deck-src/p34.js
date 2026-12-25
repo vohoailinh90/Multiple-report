@@ -1,0 +1,6 @@
+Z(34,4,DK[6],'Opiate tăng dopamine bằng cách hãm cái hãm','Opiate: nhóm heroin, morphin. Nhìn cần gạt nào xuống, cần nào lên.','Nguồn: [S1]. Vị trí cần gạt là minh họa. Nêu để giải thích cơ chế, không khuyến khích dùng');
+[['1. Opiate đến VTA','gắn thụ thể mu trên nơron GABA',CC[6],0],['2. Nơron GABA','thả ít GABA hơn: cái phanh yếu đi',CC[1],-1],['3. Nơron dopamine','bớt bị hãm',CC[2],1],['4. Nhân accumbens','nhận nhiều dopamine hơn',CC[2],2]].forEach(([a,b,f,m],i)=>{const x=96+i*442,w=402;R(x,300-i%2*0,w,630,'#6B2348',{s:W});T(x+10,316,w-20,60,a,34,W,{b:1,c:1});T(x+24,790,w-48,120,b,32,W,{b:1,c:1});if(i<3)GG(x+w-4,570,50,70,W,{a:90,s:0});
+if(!m){R(x+130,560,140,190,CC[1],{r:40,s:W});T(x+130,630,140,90,'GABA',34,W,{b:1,c:1});R(x+150,520,100,60,W,{r:10});T(x+150,520,100,60,'mu',32,I,{b:1,c:1});E(x+151,410,98,98,f,{s:W});T(x+121,400,160,118,'opiate',28,I,{b:1,c:1})}
+else if(m<2){fa(x+140,420,330,f,m<0?.2:.85,'#1E0713',1.6);L(x+280,m<0?460:710,x+280,m<0?690:480,W,18,{a:1,z:56})}
+else{E(x+90,430,220,220,W,{w:8});for(let j=0;j<26;j++){const r=16*Math.sqrt(j);E(x+188+r*Math.cos(j*2.4),528+r*Math.sin(j*2.4),24,24,f,{w:3})}T(x+40,680,w-80,60,'dopamine',32,CC[2],{b:1,c:1})}});
+T(96,222,1728,64,'Bình thường, nơron GABA ở VTA (vùng mái bụng, não giữa) hãm nơron dopamine.',34,CC[2],{b:1});

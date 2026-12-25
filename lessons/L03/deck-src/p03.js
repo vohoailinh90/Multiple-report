@@ -1,0 +1,10 @@
+Z(3,1,KE,'Có phải mỗi cảm xúc do một chất quyết định?','Chất dẫn truyền thần kinh: thông điệp hóa học đi qua khe nhỏ (synapse) giữa hai nơron.','Nguồn: [S11][S12]; một cảm xúc cần nhiều chất [S6]. Bàn trộn là so sánh');
+R(96,240,560,430,GR,{d:1});T(116,250,520,56,'Cách nghĩ quen: một nút',32,I,{b:1,c:1});
+R(140,480,180,60,I,{r:14});E(150,380,160,130,W);L(340,450,440,450,I,10,{a:1,z:34});mat(470,370,150,1);X(270,345,220,I,22);
+T(116,590,520,60,'Không.',50,I,{b:1,c:1});
+R(700,240,1124,430,W,{sh:8});T(730,250,1064,56,'Thật ra: nhiều chất cùng chỉnh, mỗi chất làm nhiều việc',32,I,{b:1,c:1});
+CC.forEach((c,i)=>fa(770+i*84,330,270,c,[.7,.4,.55,.8,.3,.6,.45,.7][i],I,.95));
+[0,1,0].forEach((m,i)=>mat(1660,322+i*112,96,m));for(let i=0;i<3;i++)L(1420,[430,465,500][i],1640,370+i*112,I,8,{a:1,z:26});
+Q(96,714,844,216,'Phân tử nhỏ','Thường tác động nhanh.\nVí dụ: glutamate, GABA, dopamine.',W,I,32);
+Q(980,714,844,216,'Neuropeptide: chuỗi amino acid','Thường điều chỉnh chậm và kéo dài.\nVí dụ: endorphin, oxytocin.',W,I,32);
+for(let i=0;i<3;i++)E(740+i*62,732,48,48,CC[i]);for(let i=0;i<9;i++)E(1490+i*34,850+(i%2)*22,42,42,CC[7]);

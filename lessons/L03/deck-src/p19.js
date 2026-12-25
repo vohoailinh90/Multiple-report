@@ -1,0 +1,12 @@
+Z(19,2,TI[1],'Hai cái phanh: một nhanh, một chậm','Vài chất làm phanh nhanh GABA-A mạnh thêm.','Nguồn: [S11]; rượu [S1]. Sơ đồ minh họa');
+R(96,230,1080,700,W,{sh:8});T(120,240,700,64,'GABA-A: phanh nhanh',42,I,{b:1});
+R(98,560,1076,70,'#C9D6EE',{r:0});R(500,480,100,230,CC[1],{r:30});R(680,480,100,230,CC[1],{r:30});R(604,560,72,70,W,{s:0,r:0});
+[330,390,450].forEach((y,i)=>E(616+(i%2)*10,y,44,44,GR));T(690,340,300,60,'ion Cl- đi vào',32,I,{b:1});L(640,510,640,740,I,12,{a:1,z:40});
+B(330,420,150,70,CC[1],'GABA',32,W,{r:35});L(484,462,508,480,I,7);
+Q(120,650,360,250,'Hai nhóm thuốc','Benzodiazepine, barbiturate: làm GABA tác động mạnh hơn.',GR);L(484,750,540,716,I,9,{a:1,z:26});
+Q(800,650,356,250,'Rượu','Gắn trực tiếp vào thụ thể GABA, tăng tác dụng của GABA.',GR);L(796,750,740,716,I,9,{a:1,z:26});
+T(490,770,300,140,'Benzodiazepine không tự mở kênh',28,I,{b:1,c:1});
+R(1216,230,608,700,W,{sh:8});T(1240,240,560,64,'GABA-B: phanh chậm',42,I,{b:1});
+R(1218,560,604,70,'#C9D6EE',{r:0});R(1300,480,110,230,CC[1],{r:40});B(1280,390,150,70,CC[1],'GABA',32,W,{r:35});
+[1480,1600,1720].forEach((x,i)=>{E(x-30,690,64,64,GR);L(i?x-86:1414,i?722:694,x-36,718,I,7,{a:1,z:22})});
+T(1240,790,560,120,'Kết cặp protein G: qua chuỗi phản ứng, nên chậm. Cũng ức chế.',30,I,{b:1});

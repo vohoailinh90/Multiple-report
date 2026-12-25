@@ -1,0 +1,5 @@
+Z(51,6,KE,'17 nghiên cứu: nhóm Moncrieff thấy gì?','Umbrella review (tổng quan ô dù): tổng quan của các tổng quan. Moncrieff và cộng sự, 2022.','Nguồn: [S13]. Có bài phản biện [S14]: xem trang sau');
+GG(96,226,560,170,CC[3]);T(226,300,300,90,'17',72,W,{f:1,c:1});R(366,396,20,60,I,{s:0,r:0});
+for(let i=0;i<17;i++)R(110+i%6*90,456+(i/6|0)*84,78,70,i<12?CC[3]:W,{r:8});
+T(96,716,580,90,'12 ô xanh: tổng quan hệ thống và phân tích gộp',32,I,{b:1});T(96,820,580,100,'Ô trắng: 5 nghiên cứu còn lại (17 trừ 12)',30,I);
+[['Serotonin huyết tương, chất 5-HIAA','Không liên quan đến trầm cảm; serotonin thấp đi kèm việc dùng thuốc chống trầm cảm'],['Thụ thể 5-HT1A, chất vận chuyển','Bằng chứng yếu, không nhất quán; chưa loại trừ ảnh hưởng của thuốc đã dùng'],['Làm giảm tryptophan','Không ảnh hưởng ở phần lớn người khỏe; bằng chứng yếu ở người có tiền sử gia đình trầm cảm'],['Gen của chất vận chuyển','Hai nghiên cứu lớn nhất (115.257 và 43.165 người): không thấy liên quan']].forEach(([a,b],i)=>{const y=226+i*180;R(724,y,1100,160,W,{sh:6});T(748,y+6,430,148,a,33,I,{b:1});L(1200,y+16,1200,y+144,'#C9BFA6',5);T(1224,y+6,585,148,b,31)});

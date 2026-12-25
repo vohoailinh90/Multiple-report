@@ -1,0 +1,10 @@
+Z(36,4,DK[7],'Oxytocin: chín hạt, và bối cảnh mới cho ý nghĩa','Không có gì "xã hội" tự thân trong một peptide chín amino acid; nó khuếch đại tín hiệu đang đến.','Nguồn: [S17]; chuột đồng và người [S5]; cơn giận [S6]');
+the(7,'và VASOPRESSIN.\nHai peptide họ hàng, cùng một gen tổ tiên.\nTừ vùng dưới đồi.',W);
+R(936,226,448,460,'#6E3A10',{s:W});for(let i=0;i<9;i++){const a=i*Math.PI*2/9;E(1160+155*Math.cos(a)-46,450+155*Math.sin(a)-46,92,92,CC[7],{s:W})}T(1060,370,200,160,'vòng 9\namino acid',34,W,{b:1,c:1});
+Q(496,226,410,220,'Đường đi','Vào máu qua thùy sau tuyến yên; nhánh bên tới nhiều vùng não.');
+Q(496,466,410,220,'Thụ thể','Protein G, chủ yếu Gq. Ở vỏ não: chủ yếu trên nơron ức chế.');
+Q(1414,226,410,220,'Ngoài não','Oxytocin gây co tử cung khi sinh, tiết sữa khi cho bú.');
+Q(1414,466,410,220,'Thuốc, rối loạn','Chưa rõ trong các nguồn đã đọc.',GR);
+Q(496,716,424,214,'Chuột đồng: NHÂN QUẢ','Chặn thụ thể làm giảm gắn đôi.');
+Q(948,716,424,214,'Người: TƯƠNG QUAN','Vùng thưởng có thụ thể hoạt động khi nhìn ảnh con, bạn đời.',W,I,29,{d:1});
+Q(1400,716,424,214,'GIẢ THUYẾT','Vasopressin có thể tham gia cơn giận.',W,I,30,{d:1,w:7});

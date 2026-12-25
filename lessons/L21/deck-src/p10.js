@@ -1,0 +1,11 @@
+S('PAGE',10,B1,H1,OR,'HDD hôm nay: kho rẻ và lớn, nhưng đi lấy lâu','Chỗ dùng quen thuộc: NAS, camera giám sát, trung tâm dữ liệu, backup.','Nguồn: [S1][S3][S4][S35]. Giá tham khảo tháng 11/2026',{cx:I});
+wh(150,226,900,714);
+R(190,500,820,410,W,{r:6});
+for(let k=0;k<2;k++)for(let i=0;i<(k?10:9);i++)R(230+k*400+(i%5)*70,790-Math.floor(i/5)*72,62,64,k?Y:LO,{r:6});
+T(214,512,370,70,'36 TB',54,I,{f:1,c:1});T(614,512,370,70,'40 TB',54,I,{f:1,c:1});
+T(214,584,370,80,'đã có mặt\nnăm 2025',28,I,{c:1});T(604,584,390,80,'Seagate giao số lượng\ngiới hạn (ghi HAMR)',28,I,{c:1});
+T(214,866,770,40,'mỗi thùng = 4 TB',28,'#3E565A',{c:1});
+T(400,330,400,80,'KHO HDD',50,I,{f:1,c:1});
+R(1130,240,694,220,Y,{sh:8});E(1154,264,40,40,W);T(1210,254,600,70,'22–40 USD mỗi TB',48,I,{f:1});T(1210,330,600,110,'khoảng giá bán lẻ;\nrẻ hơn SSD nhiều trên mỗi TB',30,I);
+T(1130,490,694,50,'Cái giá phải trả',34,RD,{b:1});
+['Chậm khi truy cập ngẫu nhiên','Ồn','Sợ va đập (có bộ phận\nchuyển động)'].forEach((t,i)=>{const y=550+i*130;R(1130,y,694,106,W,{sh:8});X(1184,y+53);T(1234,y+8,570,90,t,32,I,{b:1})});

@@ -1,0 +1,5 @@
+S('PAGE',4,I,H1,OR,'Càng gần CPU càng nhanh, càng nhỏ và càng đắt','Kim tự tháp bộ nhớ. Số tham khảo, tính đến 11/2026.','Nguồn giá: [S34][S35][S36]; giá SSD tự tính. Độ trễ: kiến thức nền của người viết',{k:1,cx:I});
+const a=[['Thanh ghi','dưới 1 ns','',LT],['Cache SRAM','khoảng 1–10 ns','',LT],['RAM (DRAM)','khoảng 50–100 ns','khoảng 13–19 USD/GB',TE],['SSD','khoảng 10–100 µs','khoảng 0,08–0,19 USD/GB',BL],['HDD','khoảng 5–15 ms','khoảng 0,02–0,04 USD/GB',OR],['Băng từ (tape)','giây đến phút','',LO]];
+T(1040,222,340,40,'Chờ bao lâu',28,Y,{b:1});T(1400,222,424,40,'Giá mỗi GB',28,Y,{b:1});
+a.forEach((q,i)=>{const w=270+i*116,y=268+i*106,d=i==2||i==3;R(530-w/2,y,w,98,q[3],{r:8,s:W,w:3});T(530-w/2,y,w,98,q[0],i?36:32,d?W:I,{b:1,c:1});L(530+w/2+12,y+49,1020,y+49,'#4F6E73',4,{d:1});T(1040,y+14,340,70,q[1],30,W,{b:1});T(1400,y+14,424,70,q[2]||(i<2?'nằm trong CPU':'bài không nêu giá'),30,q[2]?W:'#9FBAB8',{b:q[2]})});
+T(96,250,250,90,'Nhanh, nhỏ,\nđắt',32,Y,{b:1});L(130,350,130,560,Y,10,{a:1,b:1,z:32});T(96,570,190,130,'Chậm,\nlớn, rẻ',32,Y,{b:1,t:1});

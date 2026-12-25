@@ -1,0 +1,4 @@
+S('PAGE',16,B2,H2,BL,'Nhét thêm bit vào ô: rẻ hơn, nhưng dễ đọc nhầm','Mỗi cốc là một ô nhớ cùng cỡ. Thêm một bit thì số vạch phải phân biệt tăng gấp đôi.','Nguồn: [S5]. Số mức 2, 4, 8, 16, 32: người viết tự tính. Cốc là cách so sánh',{});
+[['SLC',1],['MLC',2],['TLC',3],['QLC',4],['PLC',5]].forEach((q,i)=>{const x=96+i*354,n=2**q[1],h=360,w=250;pl(x,232,w+62,58,BL,q[0]+' · '+q[1]+' bit',32);R(x+30,320,w,h+16,W,{r:14});R(x+38,328+h*.35,w-16,h*.65,LB,{s:0,r:8});for(let k=1;k<n;k++)L(x+42,328+h*k/n,x+w+18,328+h*k/n,I,n>8?4:6);T(x,704,w+62,60,n+' mức',44,I,{f:1,c:1})});
+R(96,790,1728,146,W,{sh:8});L(130,862,1790,862,BL,12,{a:1,z:36});
+T(130,796,700,56,'Nhanh, bền, đắt',34,BL,{b:1});T(1000,796,780,56,'Rẻ hơn trên mỗi GB',34,BL,{b:1,r:1});T(700,874,1080,52,'các mức sát nhau: ghi chậm, dễ sai, mòn nhanh hơn',31,RD,{b:1,r:1});

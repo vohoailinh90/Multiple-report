@@ -1,0 +1,10 @@
+Z(35,4,TI[7],'Oxytocin: một nơi tạo ra, hai con đường đi','Từ vùng dưới đồi, nó vừa vào máu như hormone vừa tỏa đi trong não.','Nguồn: [S17]; vasopressin [S5][S17]. Sơ đồ minh họa');
+B(96,440,420,250,CC[7],'VÙNG DƯỚI ĐỒI\nnhân PVN và SON',38,I,{sh:8});
+L(640,330,760,330,CC[7],20,{a:1,z:50});[[518,490,132,20],[630,320,20,190],[518,618,144,44],[618,618,44,194],[618,768,110,44]].forEach(([x,y,w,h])=>R(x,y,w,h,CC[7],{r:0,s:0}));GG(712,744,92,76,CC[7],{a:90,s:0});
+T(660,232,500,54,'nhánh bên, trong não',32,I,{b:1});T(620,890,300,50,'phần lớn',34,I,{b:1});
+R(800,300,1024,200,W,{sh:8});T(824,306,980,50,'Điều hòa ngay trong não',34,I,{b:1});['đồi thị','vỏ não','hạnh nhân','thể vân','hải mã'].forEach((t,i)=>B(820+i*198,380,186,90,TI[7],t,27,I,{r:14}));
+R(820,670,440,240,W,{sh:8});T(836,680,410,220,'Thùy sau tuyến yên\n↓\nvào máu',38,I,{b:1,c:1});L(1276,790,1350,790,CC[7],16,{a:1,z:44});
+B(1376,670,448,110,'#F2C9BF','co tử cung khi sinh',34);B(1376,800,448,110,'#F2C9BF','tiết sữa khi cho bú',34);
+T(800,540,1024,100,'Vasopressin là peptide họ hàng, cũng do vùng dưới đồi giải phóng. Nhân cụ thể: chưa rõ trong các nguồn đã đọc.',30,I);
+Q(96,236,420,170,'PVN, SON là gì?','Nhân cạnh não thất và nhân trên thị.');
+Q(96,724,480,206,'Đừng hiểu nhầm','Oxytocin không "xã hội" tự thân.',I,W);

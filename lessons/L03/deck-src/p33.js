@@ -1,0 +1,10 @@
+Z(33,4,TI[6],'"Thích" chỉ tăng ở vài điểm nóng rất nhỏ','Ngay cạnh điểm nóng, cùng chất đó lại làm giảm phản ứng thích.','Nguồn: điểm nóng [S15]; thụ thể, thuốc [S1]; peptide [S12]; xa cách [S6]. Minh họa');
+the(6,'Neuropeptide, cắt ra từ protein tiền chất.\nNhân nguồn cụ thể: chưa rõ trong các nguồn đã đọc.');
+E(496,226,760,440,'#F7D9E6');T(620,560,520,50,'nhân accumbens (chuột)',30,I,{b:1,c:1});
+E(560,330,250,210,GR);T(560,330,250,210,'cùng thuốc:\n"thích" giảm',32,I,{b:1,c:1});GG(660,500,50,34,I,{a:180,s:0});
+E(850,310,130,130,CC[6],{w:8});for(let i=0;i<8;i++){const a=i*Math.PI/4;L(915+78*Math.cos(a),375+78*Math.sin(a),915+100*Math.cos(a),375+100*Math.sin(a),'#C2185B',8)}T(850,310,130,130,'điểm\nnóng',30,I,{b:1,c:1});T(1022,290,200,200,'"thích" vị ngọt tăng ít nhất gấp đôi',31,I,{b:1});
+Q(1286,226,538,210,'Thụ thể','Mu, delta, kappa. Hưng phấn của opiate: được cho là qua mu và delta.');
+Q(1286,456,538,210,'Vai trò','Phản ứng với đau, đói và khát, khí sắc, miễn dịch.');
+Q(496,696,424,234,'Chất tác động','Heroin, morphin gắn vào chính các thụ thể này, có thể gây nghiện.');
+Q(948,696,424,234,'GIẢ THUYẾT','Mạch đau khổ khi xa cách nhạy với opioid (Panksepp; chủ yếu ở động vật).',W,I,30,{d:1,w:7});
+Q(1400,696,424,234,'Hay hiểu nhầm','"Mọi niềm vui là endorphin" là nói quá.',I,W);

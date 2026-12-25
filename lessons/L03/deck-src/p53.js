@@ -1,0 +1,3 @@
+Z(53,6,KE,'Đọc đúng phạm vi: ba dấu "khác" cần giữ','Dù bạn nghiêng về bên nào.','Nguồn: 1 [S13]; 2 [S14]; 3 suy luận của người viết');
+[['Hỏi nguyên nhân: trầm cảm có do serotonin thấp?','Hỏi thuốc chống trầm cảm có hiệu quả không'],['Chưa thấy bằng chứng nhất quán','Đã chứng minh serotonin không có vai trò nào'],['Thuốc có tác dụng','Biết được nguyên nhân bệnh']].forEach(([a,b],i)=>{const y=230+i*180;E(96,y+42,76,76,I);T(96,y+42,76,76,''+(i+1),42,W,{b:1,c:1});B(200,y,700,160,W,a,38,I,{sh:8});B(1124,y,700,160,GR,b,38,I,{d:1});L(950,y+62,1074,y+62,I,16);L(950,y+100,1074,y+100,I,16);L(980,y+134,1044,y+28,'#B3261E',14)});
+R(96,780,1728,150,'#FFE08A',{w:8});T(130,790,1660,130,'Đừng tự ngừng thuốc vì đọc một tổng quan. Hãy hỏi bác sĩ; xem trang Lưu ý.',44,I,{b:1,c:1});

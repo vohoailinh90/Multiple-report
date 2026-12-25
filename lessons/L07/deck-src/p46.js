@@ -1,0 +1,20 @@
+S('PAGE',46,I,'NGUỒN THAM KHẢO','#5B6E71','Nguồn tham khảo','Bấm vào tên để mở nguồn. Năm mục đầu là cùng một giáo trình (Biological Psychology, 2024).','Mục Nguồn tham khảo của bài ghi đủ tên và đường dẫn',{k:1});
+const R0='https://rotel.pressbooks.pub/biologicalpsychology/chapter/',D0='https://doi.org/';
+[['GIÁO TRÌNH, TRANG PHỔ BIẾN',c1,[['S1','Hove & Martinez, mục 2.6: The Brain',R0+'the-brain/'],
+['S2','Hove & Martinez, mục 8.3: Trí nhớ',R0+'8-3-brain-structures-in-memory/'],
+['S3','Hove & Martinez, mục 10.1: Cảm xúc',R0+'affective-neuroscience-what-is-it/'],
+['S4','Hove & Martinez, mục 10.4: Đa chức năng',R0+'brain-structures-have-multiple-functions/'],
+['S5','Hove & Martinez, mục 12.6: PTSD',R0+'post-traumatic-stress-disorder/'],
+['S11','OpenStax, mục 17.3: tuyến yên','https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus'],
+['S18','NINDS, 2025: Know Your Brain','https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain']]],
+['HẠNH NHÂN, HẢI MÃ, ĐỒI THỊ',c2,[['S6','LeDoux, 2000: mạch cảm xúc',D0+'10.1146/annurev.neuro.23.1.155'],
+['S7','Feinstein và cộng sự, 2011: ca SM',D0+'10.1016/j.cub.2010.11.042'],
+['S8','Bechara và cộng sự, 1995: phân ly kép',D0+'10.1126/science.7652558'],
+['S9','Frankland & Bontempi, 2005: ký ức cũ, mới',D0+'10.1038/nrn1607'],
+['S10','Sherman, 2007: đồi thị',D0+'10.1016/j.conb.2007.07.003'],
+['S12','Swanson, 2000: hành vi có động lực',D0+'10.1016/s0006-8993(00)02905-x']]],
+['HẠCH NỀN, ĐẢO, VÒNG ĐAI',c3,[['S13','Lanciego và cộng sự, 2012: hạch nền',D0+'10.1101/cshperspect.a009621'],
+['S14','Haber & Knutson, 2010: mạch thưởng',D0+'10.1038/npp.2009.129'],
+['S15','Craig, 2002: cảm nhận nội tạng',D0+'10.1038/nrn894'],
+['S16','Bush, Luu, Posner, 2000: vòng đai trước',D0+'10.1016/s1364-6613(00)01483-2'],
+['S17','Lindquist và cộng sự, 2012: phân tích gộp',D0+'10.1017/s0140525x11000446']]]].forEach(([t,c,s],i)=>{const x=96+i*584;R(x,232,560,700,W);R(x,232,560,64,c);T(x+10,232,540,64,t,28,W,{b:1,c:1});s.forEach(([k,n,u],j)=>H(x+20,308+j*88,520,80,`<b>[${k}]</b> <a href="${u}" style="color:#1F4FB5;text-decoration:underline">${n}</a>`,27))});

@@ -1,1059 +1,908 @@
 {
-  "title": "Hệ viền và các nhân nằm sâu của não",
-  "subtitle": "Não bộ · Bài L07",
-  "slides": [
+ "title": "Hệ viền và các nhân nằm sâu của não",
+ "subtitle": "Não bộ · Bài L07",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "bullets": [
+    "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ: hệ viền chỉ là một quy ước, rồi tới nỗi sợ và trí nhớ",
+    "ĐỒI THỊ, VÙNG DƯỚI ĐỒI VÀ HẠCH NỀN: nút trung chuyển, hormone, cách chọn hành động",
+    "THÙY ĐẢO VÀ HỒI ĐAI: cảm nhận cơ thể, cảm xúc và chú ý",
+    "LÀM VIỆC CÙNG NHAU: các ga phối hợp, sáu hiểu lầm, điều cần nhớ"
+   ],
+   "notes": "Trang này là bản đồ của cả bài. Bài được vẽ như một mạng tàu điện ngầm: bảy bộ phận nằm sâu là bảy ga, gom thành ba tuyến, và chương cuối là lúc cả mạng chạy cùng nhau. Đây là hình so sánh, không phải cấu tạo thật của não. Chương 1 mở bằng câu hỏi hệ viền là gì, rồi tới hạnh nhân và hải mã. Chương 2 đi qua đồi thị, vùng dưới đồi cùng tuyến yên, rồi hạch nền với nhân accumbens. Chương 3 là thùy đảo và hồi đai. Chương 4 ghép các ga lại, gỡ sáu hiểu lầm và chốt điều cần nhớ. Nhãn chương ở đầu mỗi trang cùng màu với số chương ở đây.",
+   "section": "Tóm tắt",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "chapter": "Mục lục"
+  },
+  {
+   "title": "Vì sao khối nhỏ mà dính nhiều việc?",
+   "section": "Tóm tắt",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Nỗi sợ, trí nhớ, cơn đói, thói quen: một khối nằm sâu là nút giao, tham gia nhiều việc cùng lúc"
+   ],
+   "notes": "Mở bài bằng câu hỏi thay vì định nghĩa. Người nghe thường đã nghe \"hạnh nhân là trung tâm sợ\" hay \"hải mã là kho ký ức\", nên câu hỏi giúp họ chờ một câu trả lời khác. Câu trả lời ngắn mà bài sẽ chứng minh dần: các khối nằm sâu là những nút giao, nhận tín hiệu từ nhiều nơi và gửi đi nhiều nơi, nên tham gia nhiều việc cùng lúc. Nhắc người nghe rằng bài này nói ở mức cấu trúc: ở đâu, gồm gì, nối với đâu, bằng chứng nào. Mạch của từng cảm xúc để dành cho L09, từng chất dẫn truyền cho L03, hệ thưởng cho L05. Mạng tàu điện ngầm là hình so sánh của bản slide, dùng suốt bài.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "Bảy ga ngầm, ba tuyến",
+   "section": "Tóm tắt",
+   "sources": [
+    "S1"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Tuyến 1: hạnh nhân (hạt hạnh), hải mã (cá ngựa)",
+    "Tuyến 2: đồi thị (quả đồi), vùng dưới đồi (giọt dưới đồi), hạch nền (đường rẽ)",
+    "Tuyến 3: thùy đảo (đảo có trái tim), vỏ vòng đai trước (chiếc đai)"
+   ],
+   "notes": "Đây là bản đồ của bài: bảy bộ phận gom thành ba tuyến để dễ nhớ; cách gom và mẹo hình là của bản slide. Mỗi bộ phận được trình bày theo cùng một khung bảy ý: ở đâu, gồm những phần nào, vai trò và bằng chứng, kết nối, chất dẫn truyền, khi tổn thương, và đừng hiểu nhầm. Khung cố định giúp so sánh: muốn biết bộ phận nào có bằng chứng từ bệnh nhân tổn thương thì nhìn cùng một ô ở mỗi bộ phận. Vỏ (cortex) là tấm mỏng nơron xếp thành lớp; nhân (nucleus) là cụm thân tế bào thần kinh. Thùy đảo và vỏ vòng đai là vỏ; hạnh nhân, đồi thị, vùng dưới đồi và hạch nền là những tập hợp nhân. Nhân accumbens đi cùng hạch nền, tuyến yên đi cùng vùng dưới đồi.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "Hệ viền: chữ \"viền\" chỉ chỗ nằm",
+   "section": "Hệ viền là gì và vì sao chỉ là một quy ước",
+   "sources": [
+    "S1"
+   ],
+   "layout": "layers",
+   "tone": "dark",
+   "bullets": [
+    "Hai bán cầu",
+    "Viền (limbus): Paul Broca, thế kỷ 19; tiếng Latin nghĩa là đường viền",
+    "Thân não",
+    "Ba thành phần chính: hải mã, hạnh nhân, vỏ vòng đai",
+    "Giống chữ \"miền Trung\": mỗi người vẽ ranh giới một kiểu"
+   ],
+   "notes": "Nhấn hai ý. Một, chữ \"limbus\" nghĩa là đường viền: Broca đặt tên theo vị trí, không theo chức năng. Hai, giáo trình nói thẳng rằng danh sách cấu trúc của hệ viền đã đổi nhiều lần, nên khi hai tài liệu liệt kê khác nhau thì không phải một bên sai. Ví dụ của người viết: \"miền Trung\" là cách gọi tiện, nhưng mỗi người vẽ ranh giới một kiểu. Chỗ dễ nhầm: nhiều người nghĩ hệ viền chỉ gồm các nhân dưới vỏ; thực ra giáo trình tính cả vỏ vòng đai, một phần của vỏ não. Mức chắc chắn: định nghĩa là giáo khoa; so sánh với miền Trung là ví dụ của người viết. Hệ viền liên quan đến trí nhớ, cảm xúc, hành vi, động lực và khứu giác. Chữ này có hại khi bị hiểu là \"bộ não cảm xúc\" tách khỏi phần còn lại; đó cũng là suy luận của người viết. Hình vòng lồng nhau chỉ là sơ đồ.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "Nhìn vào mặt cắt giữa não",
+   "section": "Hệ viền là gì và vì sao chỉ là một quy ước",
+   "sources": [
+    "S1"
+   ],
+   "layout": "figure",
+   "tone": "light",
+   "bullets": [
+    "Hồi đai",
+    "Vùng dưới đồi, tuyến yên",
+    "Đồi thị",
+    "Hạnh nhân, hải mã: sâu trong thùy thái dương"
+   ],
+   "images": [
     {
-      "title": "Mục lục",
-      "bullets": [
-        "Hệ viền, hạnh nhân và hải mã: hệ viền chỉ là một quy ước, rồi đến hạnh nhân và hải mã",
-        "Đồi thị, vùng dưới đồi và hạch nền: đồi thị, vùng dưới đồi và tuyến yên, hạch nền và nhân accumbens",
-        "Thùy đảo và hồi đai: thùy đảo, hồi đai và vỏ vòng đai trước",
-        "Làm việc cùng nhau: các cấu trúc phối hợp, những hiểu lầm thường gặp và điều cần nhớ"
-      ],
-      "notes": "Trang này là bản đồ của cả bài, để bạn biết trước các chương lớn trước khi đi vào chi tiết. Bài chia thành 4 chương. Chương 1, Hệ viền, hạnh nhân và hải mã: hệ viền chỉ là một quy ước, rồi đến hạnh nhân và hải mã. Chương 2, Đồi thị, vùng dưới đồi và hạch nền: đồi thị, vùng dưới đồi và tuyến yên, hạch nền và nhân accumbens. Chương 3, Thùy đảo và hồi đai: thùy đảo, hồi đai và vỏ vòng đai trước. Chương 4, Làm việc cùng nhau: các cấu trúc phối hợp, những hiểu lầm thường gặp và điều cần nhớ. Mỗi trang sau có nhãn chương ở đầu trang, cùng màu với số chương ở đây. Muốn tìm lại một ý, nhìn nhãn chương rồi lần theo mục lục này.",
-      "section": "Tóm tắt",
-      "sources": [],
-      "layout": "contents",
-      "tone": "light",
-      "chapter": "Mục lục"
-    },
-    {
-      "title": "Câu hỏi của bài",
-      "section": "Tóm tắt",
-      "sources": [
-        "S1",
-        "S4"
-      ],
-      "layout": "one-highlighted-sentence",
-      "tone": "light",
-      "bullets": [
-        "Vì sao vài khối nhỏ nằm sâu trong não lại dính đến nỗi sợ, trí nhớ, cơn đói và thói quen?"
-      ],
-      "notes": "Mở bài bằng câu hỏi thay vì định nghĩa. Người nghe thường đã nghe \"hạnh nhân là trung tâm sợ\" hay \"hải mã là kho ký ức\", nên câu hỏi giúp họ chờ một câu trả lời khác. Câu trả lời ngắn mà bài sẽ chứng minh dần: các khối nằm sâu là những nút giao, nhận tín hiệu từ nhiều nơi và gửi đi nhiều nơi, nên tham gia nhiều việc cùng lúc. Nhắc người nghe rằng bài này nói ở mức cấu trúc: ở đâu, gồm gì, nối với đâu, bằng chứng nào. Mạch của từng cảm xúc để dành cho L09, từng chất dẫn truyền cho L03, hệ thưởng cho L05.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "Bảy bộ phận, xếp thành bốn nhóm",
-      "section": "Tóm tắt",
-      "sources": [
-        "S1"
-      ],
-      "layout": "card-grid",
-      "tone": "light",
-      "bullets": [
-        "Trí nhớ và cảm xúc: hạnh nhân, hải mã",
-        "Trạm và hormone: đồi thị, vùng dưới đồi",
-        "Hành động và thói quen: hạch nền, nhân accumbens",
-        "Cơ thể và chú ý: thùy đảo, vỏ vòng đai trước"
-      ],
-      "notes": "Đây là bản đồ của bài: bảy bộ phận gom thành bốn nhóm để dễ nhớ; cách gom là của người viết. Mỗi bộ phận được trình bày theo cùng một khung bảy ý: ở đâu, gồm những phần nào, vai trò và bằng chứng, kết nối, chất dẫn truyền, khi tổn thương, và đừng hiểu nhầm. Khung cố định giúp so sánh: muốn biết bộ phận nào có bằng chứng từ bệnh nhân tổn thương thì nhìn cùng một ô ở mỗi bộ phận. Chỗ dễ nhầm: thùy đảo và vỏ vòng đai trước là vỏ não, không phải nhân; hạnh nhân, đồi thị, vùng dưới đồi và hạch nền là những tập hợp nhân, còn hải mã là cấu trúc cuộn thành lớp tế bào, không phải một cụm nhân.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "Hệ viền: một cái nhãn chỉ khu vực",
-      "section": "Hệ viền là gì và vì sao chỉ là một quy ước",
-      "sources": [
-        "S1"
-      ],
-      "layout": "explainer",
-      "tone": "dark",
-      "bullets": [
-        "Ở đâu: quanh ranh giới thân não và bán cầu",
-        "Làm gì: trí nhớ, cảm xúc, động lực, khứu giác",
-        "Đừng hiểu nhầm: không có ranh giới cố định"
-      ],
-      "body": "**Hệ viền** (limbic system) là tập hợp các cấu trúc, có cái nằm dưới vỏ và có cái thuộc vỏ não, ở phía trên thân não [S1]. Tên gọi đến từ Paul Broca: \"limbus\" là đường viền, chỉ dãy cấu trúc gần ranh giới giữa thân não và hai bán cầu [S1]. Hệ viền liên quan đến trí nhớ, cảm xúc, hành vi, động lực và khứu giác [S1]. Danh sách cấu trúc đã đổi qua nhiều lần; ba thành phần chính là **hải mã**, **hạnh nhân** và **vỏ vòng đai** [S1].",
-      "notes": "Nhấn hai ý. Một, chữ \"limbus\" nghĩa là đường viền: Broca đặt tên theo vị trí, không theo chức năng. Hai, giáo trình nói thẳng rằng danh sách cấu trúc của hệ viền đã đổi nhiều lần, nên khi hai tài liệu liệt kê khác nhau thì không phải một bên sai. Ví dụ của người viết: \"miền Trung\" là cách gọi tiện, nhưng mỗi người vẽ ranh giới một kiểu. Chỗ dễ nhầm: nhiều người nghĩ hệ viền chỉ gồm các nhân dưới vỏ; thực ra giáo trình tính cả vỏ vòng đai, một phần của vỏ não. Mức chắc chắn: định nghĩa là giáo khoa; so sánh với miền Trung là ví dụ của người viết.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "Hệ viền nhìn từ mặt cắt giữa",
-      "section": "Hệ viền là gì và vì sao chỉ là một quy ước",
-      "sources": [
-        "S1"
-      ],
-      "layout": "figure",
-      "tone": "dark",
-      "bullets": [
-        "Cingulate gyrus: hồi đai",
-        "Thalamus, hypothalamus: đồi thị, vùng dưới đồi",
-        "Amygdala: hạnh nhân",
-        "Hippocampus: hải mã"
-      ],
-      "images": [
-        {
-          "file": "images/he-vien.jpeg",
-          "alt": "Mặt cắt giữa não với các cấu trúc thường xếp vào hệ viền",
-          "credit": "Wikimedia, giấy phép theo sách CC BY-NC-SA; Hove & Martinez, Hình 19 (chương 2.6)",
-          "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-brain/"
-        }
-      ],
-      "notes": "Hình giáo trình dùng cho mục hệ viền. Chỉ cho người học các nhãn: hồi đai cong ở phía trên, đồi thị ở giữa, vùng dưới đồi ngay dưới đồi thị, tuyến yên treo bên dưới, hạnh nhân và hải mã ở thấp. Slide chỉ ghi bốn nhãn chính; tuyến yên và hồi đai được nói lại ở các mục sau. Chỗ dễ nhầm: trên mặt cắt giữa, hạnh nhân và hải mã được vẽ chồng lên, nhưng thật ra chúng nằm sâu trong thùy thái dương giữa ở hai bên não. Hình chỉ cho thấy vị trí; chức năng nằm ở các phần sau.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "Hai cách chia não, hai danh sách",
-      "section": "Hệ viền là gì và vì sao chỉ là một quy ước",
-      "sources": [
-        "S1"
-      ],
-      "layout": "two-column-comparison",
-      "tone": "light",
-      "bullets": [
-        "Theo phôi: đồi thị, vùng dưới đồi thuộc não trung gian; hải mã, hạnh nhân, hạch nền thuộc đại não",
-        "Theo chức năng: gom những cấu trúc hay cùng tham gia cảm xúc và trí nhớ"
-      ],
-      "notes": "Giáo trình nhắc rằng việc gọi tên các phần não trong lịch sử không nhất quán, và dẫn Swanson năm 2000. Slide cho thấy vì sao. Chia theo phát triển phôi thì đồi thị và vùng dưới đồi thuộc não trung gian, còn hải mã, hạnh nhân, hạch nền là cấu trúc dưới vỏ của đại não. Chia theo chức năng thì người ta gom những cấu trúc hay cùng tham gia cảm xúc và trí nhớ. Hai danh sách khác nhau và không cái nào sai. Đó là lý do tên bài thêm \"các nhân nằm sâu\": đồi thị, hạch nền và thùy đảo không phải lúc nào cũng được xếp vào hệ viền.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "Hạnh nhân: gắn nhãn \"đáng chú ý về cảm xúc\"",
-      "section": "Hạnh nhân (amygdala)",
-      "sources": [
-        "S1",
-        "S2",
-        "S6"
-      ],
-      "layout": "explainer",
-      "tone": "light",
-      "bullets": [
-        "Ở đâu: cạnh hải mã, thùy thái dương giữa",
-        "Làm gì: học sợ, ký ức cảm xúc",
-        "Đừng hiểu nhầm: không chỉ lo nỗi sợ"
-      ],
-      "body": "**Hạnh nhân** (amygdala) mang tên theo hình quả hạnh, nằm cạnh hải mã, dưới vỏ não [S1]. Giáo trình mô tả nó xử lý cảm xúc, tạo phản ứng như sợ, lo âu, hung hăng, và giúp học cảm xúc như **điều kiện hóa sợ** (fear conditioning) [S1]. LeDoux tổng hợp rằng hạnh nhân là một thành phần quan trọng của hệ thống tiếp nhận, lưu giữ và thể hiện ký ức sợ [S6]. Ở chuột, làm chết tế bào nhân bên của hạnh nhân thì ký ức sợ một âm thanh mờ đi [S2].",
-      "notes": "Bắt đầu bằng vị trí, rồi đến vai trò. Nhấn vào chữ \"một thành phần quan trọng của hệ thống\" trong tổng kết của LeDoux: ông không nói hạnh nhân là cả hệ thống. Điều kiện hóa sợ là thí nghiệm ở chuột: một âm thanh đi kèm sốc nhẹ, rồi về sau chỉ âm thanh cũng đủ gây phản ứng sợ. Giáo trình kể lại thí nghiệm của Josselyn: làm chết tế bào nhân bên của hạnh nhân thì ký ức sợ đó mờ đi. Mức chắc chắn: giáo khoa, bằng chứng ở động vật. Câu hỏi hạnh nhân có phải \"trung tâm sợ\" hay không được bàn ở mục hiểu lầm.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "Hạnh nhân: thẻ hồ sơ",
-      "section": "Hạnh nhân (amygdala)",
-      "sources": [
-        "S1",
-        "S2",
-        "S4"
-      ],
-      "layout": "profile-card",
-      "tone": "dark",
-      "bullets": [],
-      "facts": [
-        {
-          "label": "Ở đâu",
-          "text": "Cạnh hải mã, dưới vỏ não, trong thùy thái dương giữa; mỗi bên một khối [S1] [S2]"
-        },
-        {
-          "label": "Gồm",
-          "text": "Phức hợp; ở linh trưởng 13 nhân và vùng vỏ: nhân bên, đáy bên, trung tâm, đáy [S2] [S4]"
-        },
-        {
-          "label": "Kết nối",
-          "text": "Nhận từ vỏ cảm giác, trước trán, hải mã, thân não; gửi tới vùng dưới đồi, hạch nền, đồi thị [S1]"
-        },
-        {
-          "label": "Chất dẫn truyền",
-          "text": "Noradrenaline ở vùng đáy bên giúp củng cố ký ức cảm xúc (chuột); xem L03 [S2]"
-        },
-        {
-          "label": "Khi tổn thương",
-          "text": "Cảm xúc phẳng (flat affect), khó học về kích thích đáng sợ [S1]"
-        },
-        {
-          "label": "Đừng hiểu nhầm",
-          "text": "Còn hoạt động khi không chắc chắn và với cảm xúc tích cực [S4]"
-        }
-      ],
-      "notes": "Đọc thẻ theo hàng. Ô \"Gồm\" hay bị bỏ qua: hạnh nhân là một phức hợp, ở linh trưởng chia được thành 13 nhân và vùng vỏ. Nhân trung tâm gửi tín hiệu xuống thân não cho biểu hiện cảm xúc và phản ứng sinh lý; nhân đáy nối với thể vân cho hành động như chạy về chỗ an toàn. Ô \"Chất dẫn truyền\" chỉ gọi tên noradrenaline, vì giáo trình nhấn mạnh nó ở vùng đáy bên; thí nghiệm tiêm noradrenaline là ở chuột. Hồ sơ đầy đủ ở L03. Ô \"Khi tổn thương\" là mô tả chung của giáo trình; ca bệnh cụ thể ở slide bằng chứng.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "Tín hiệu vào và ra khỏi hạnh nhân",
-      "section": "Hạnh nhân (amygdala)",
-      "sources": [
-        "S1"
-      ],
-      "layout": "flow",
-      "tone": "dark",
-      "bullets": [
-        "Vào: vỏ cảm giác, vỏ trước trán, hải mã, thân não",
-        "Ghép: tình huống, bối cảnh, ký ức, cơ thể",
-        "Ra: vùng dưới đồi, đổi việc tiết hormone",
-        "Ra: thân não, đứng sững và hệ giao cảm",
-        "Ra: thùy trán, hải mã, hạch nền, đồi thị"
-      ],
-      "notes": "Sơ đồ ở mức cấu trúc, không phải mạch sợ đầy đủ (để dành cho L09). Giáo trình mô tả: hạnh nhân nhận tín hiệu từ vỏ cảm giác, vỏ trước trán, hải mã và thân não, nên ghép được tình huống, bối cảnh, ký ức và trạng thái cơ thể. Đầu ra đi tới thùy trán, hải mã, hạch nền, đồi thị và vùng dưới đồi. Ví dụ của giáo trình: một kích thích từng đi với hình phạt có thể đổi việc tiết hormone qua vùng dưới đồi, gây đứng sững, và kích hoạt hệ thần kinh giao cảm qua thân não. Mức chắc chắn: giáo khoa.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "Hạnh nhân trên lát cắt đứng ngang",
-      "section": "Hạnh nhân (amygdala)",
-      "sources": [
-        "S2"
-      ],
-      "layout": "annotated-figure",
-      "tone": "light",
-      "bullets": [
-        "Coronal: lát cắt đứng ngang",
-        "Amygdala: hạnh nhân, màu tím"
-      ],
-      "body": "Lát cắt đứng ngang (coronal) từ sách giải phẫu Gray (1918); mũi tên chỉ **hạnh nhân** tô tím, nằm sâu trong thùy thái dương [S2]. Giáo trình đặt hình này ở mục ký ức cảm xúc: noradrenaline ở vùng đáy bên giúp củng cố ký ức về sự kiện gây xúc động [S2].",
-      "images": [
-        {
-          "file": "images/hanh-nhan-gray.png",
-          "alt": "Lát cắt đứng ngang của não, hạnh nhân tô tím",
-          "credit": "Henry Gray, Anatomy of the Human Body (1918), Public Domain; Hove & Martinez, Hình 10 (chương 8.3)",
-          "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-3-brain-structures-in-memory/"
-        }
-      ],
-      "notes": "Hình là một lát cắt đứng ngang (coronal). Mũi tên chỉ khối tô tím: đó là hạnh nhân, nằm sâu ở phần dưới, bên trong thùy thái dương. Đây là hình vẽ tay từ sách giải phẫu Gray năm 1918, nay thuộc phạm vi công cộng. Hình chỉ vẽ một nửa não, nên chỉ thấy một hạnh nhân; nửa bên kia có một khối tương ứng. Giáo trình đặt hình trong mục ký ức cảm xúc của chương trí nhớ, nhắc rằng hạnh nhân quan trọng cho ký ức cảm xúc chứ không chỉ cho phản ứng tức thì.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "Bằng chứng từ người bị tổn thương",
-      "section": "Hạnh nhân (amygdala)",
-      "sources": [
-        "S7",
-        "S8"
-      ],
-      "layout": "two-column-comparison",
-      "tone": "light",
-      "bullets": [
-        "Bechara 1995: tổn thương hạnh nhân hai bên, không học phản ứng có điều kiện nhưng nhớ sự việc; tổn thương hải mã thì ngược lại",
-        "Feinstein 2011: SM, tổn thương hạnh nhân hai bên, không biểu hiện sợ nhưng vẫn có các cảm xúc khác"
-      ],
-      "notes": "Hai nghiên cứu bệnh nhân. Bechara và cộng sự năm 1995 mô tả một phân ly kép (double dissociation): người bị tổn thương chọn lọc hạnh nhân hai bên không học được phản ứng tự động có điều kiện, nhưng vẫn kể lại được hình ảnh hay âm thanh nào đã được ghép với kích thích gây phản ứng; người tổn thương hải mã hai bên thì ngược lại. Feinstein và cộng sự năm 2011 nghiên cứu SM, người có tổn thương khu trú ở hạnh nhân hai bên: với rắn, nhện, nhà ma và phim, bà không biểu hiện sợ nhưng vẫn cảm nhận các cảm xúc khác. Chỗ dễ nhầm: đây là tổn thương, không phải mất hẳn cấu trúc; và vài ca bệnh không đủ để vẽ toàn bộ mạch.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "Hải mã: gắn sự việc vào bối cảnh",
-      "section": "Hải mã (hippocampus)",
-      "sources": [
-        "S1",
-        "S2"
-      ],
-      "layout": "explainer",
-      "tone": "dark",
-      "bullets": [
-        "Ở đâu: sâu trong thùy thái dương giữa",
-        "Làm gì: tạo trí nhớ tường thuật, định hướng",
-        "Đừng hiểu nhầm: không phải kho chứa mãi mãi"
-      ],
-      "body": "**Hải mã** (hippocampus) mang tên tiếng Hy Lạp nghĩa là cá ngựa, nằm sâu trong thùy thái dương giữa [S2]. Nó tham gia trí nhớ, học tập và xử lý không gian [S1]: củng cố **trí nhớ tường thuật**, gắn sự việc vào bối cảnh không gian hay thời gian (**gắn kết quan hệ**, relational binding) và tạo bản đồ trong đầu về thế giới [S2]. Ở chuột, nhiều nơron hải mã là **tế bào vị trí** (place cells), phát xung khi con vật đi qua một chỗ nhất định [S1].",
-      "notes": "Hải mã là bộ phận có bằng chứng lâu đời nhất trong bài, nhờ bệnh nhân H.M. Nhấn vào chữ \"gắn kết quan hệ\": hải mã gắn sự việc với nơi chốn và thời điểm, và về sau nhớ lại bối cảnh giúp gợi ra sự việc. Trí nhớ tường thuật là trí nhớ về sự việc và kiến thức mà ta kể lại được. Ở chuột cống và chuột nhắt, nhiều nơron hải mã là tế bào vị trí, phát xung khi con vật đi qua một chỗ nhất định; đó là bằng chứng ở động vật. Chỗ dễ nhầm: hải mã cần cho tạo trí nhớ tường thuật mới, nhưng không phải nơi giữ mọi ký ức mãi mãi.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "Hải mã: thẻ hồ sơ",
-      "section": "Hải mã (hippocampus)",
-      "sources": [
-        "S1",
-        "S2",
-        "S5",
-        "S9",
-        "S14"
-      ],
-      "layout": "profile-card",
-      "tone": "dark",
-      "bullets": [],
-      "facts": [
-        {
-          "label": "Ở đâu",
-          "text": "Mặt dưới, mặt trong não, sâu trong thùy thái dương giữa; mỗi bên một cái [S2]"
-        },
-        {
-          "label": "Gồm",
-          "text": "Thuộc thùy thái dương giữa cùng vỏ khứu trong, quanh khứu, cạnh hải mã [S2]"
-        },
-        {
-          "label": "Kết nối",
-          "text": "Nhiều vùng vỏ và dưới vỏ; hai chiều với hạnh nhân; tới thể vân bụng [S1] [S14]"
-        },
-        {
-          "label": "Chất dẫn truyền",
-          "text": "Nguồn đã đọc không nêu riêng; giả thuyết về noradrenaline khi bị đe dọa [S5]"
-        },
-        {
-          "label": "Khi tổn thương",
-          "text": "Quên thuận chiều như H.M.; tổn thương sớm trong Alzheimer [S1] [S2]"
-        },
-        {
-          "label": "Đừng hiểu nhầm",
-          "text": "Ký ức lâu năm dần dựa vào mạng lưới vỏ não [S2] [S9]"
-        }
-      ],
-      "notes": "Ô \"Gồm\" nhắc rằng hải mã thuộc một cụm lớn hơn, thùy thái dương giữa, với ba vùng vỏ lân cận. Ô \"Kết nối\" có một chi tiết của Haber và Knutson: hải mã gửi tín hiệu dày đặc tới thể vân bụng. Ô \"Chất dẫn truyền\": nguồn đã đọc không nêu riêng; giáo trình chỉ ghi một giả thuyết rằng noradrenaline khi bị đe dọa có thể chuyển xử lý ra khỏi hải mã. Ô \"Khi tổn thương\": quên thuận chiều nghĩa là không tạo được ký ức mới kể từ lúc tổn thương. Quan hệ giữa hải mã và PTSD trong bài là quan hệ đi kèm, không phải nguyên nhân.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "Bệnh nhân H.M.: một ca thay đổi ngành trí nhớ",
-      "section": "Hải mã (hippocampus)",
-      "sources": [
-        "S2"
-      ],
-      "layout": "timeline",
-      "tone": "light",
-      "bullets": [
-        "1926: Henry Molaison ra đời; về sau động kinh nặng",
-        "1953: cắt khoảng 8 cm thùy thái dương giữa hai bên",
-        "Sau mổ: quên thuận chiều, không tạo trí nhớ tường thuật mới",
-        "Tập vẽ theo gương: nhanh hơn mười lần, giữ kỹ năng đến một năm",
-        "2008: ông qua đời"
-      ],
-      "notes": "Kể ca H.M. theo thời gian. Henry Molaison bị động kinh nặng, thuốc không đỡ. Năm 1953 bác sĩ William Scoville cắt bỏ khoảng 8 cm thùy thái dương giữa hai bên, gồm một phần hạnh nhân và phần lớn hải mã. Động kinh bớt, nhưng ông bị quên thuận chiều: không tạo được trí nhớ tường thuật mới. Brenda Milner cho ông tập vẽ theo hình trong gương: qua nhiều ngày ông làm nhanh hơn mười lần và giữ kỹ năng đến một năm, dù lần nào cũng quên đã gặp bà. Chỗ dễ nhầm: ca này không nói hải mã là \"trung tâm trí nhớ\"; nó cho thấy có nhiều loại trí nhớ, dựa vào những hệ khác nhau.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "Vì sao gọi là hải mã",
-      "section": "Hải mã (hippocampus)",
-      "sources": [
-        "S2"
-      ],
-      "layout": "annotated-figure",
-      "tone": "light",
-      "bullets": [
-        "Hippocampus: hải mã",
-        "Seahorse: cá ngựa"
-      ],
-      "body": "Hải mã người đã bóc tách (trái) đặt cạnh một con cá ngựa (phải). Tên **hải mã** đến từ tiếng Hy Lạp nghĩa là cá ngựa, chỉ vì hình dạng giống nhau [S2]. Mỗi bên não có một hải mã, nằm sâu trong thùy thái dương giữa [S2].",
-      "images": [
-        {
-          "file": "images/hai-ma-ca-ngua.jpeg",
-          "alt": "Hải mã người đặt cạnh một con cá ngựa",
-          "credit": "Laszlo Seress, giấy phép theo sách CC BY-SA; Hove & Martinez, Hình 4 (chương 8.3)",
-          "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-3-brain-structures-in-memory/"
-        }
-      ],
-      "notes": "Hình đặt một hải mã người đã bóc tách cạnh một con cá ngựa. Tên gọi chỉ là phép so sánh hình dạng, không nói gì về chức năng. Tác giả hình là Laszlo Seress, giấy phép theo sách là CC BY-SA. Chỗ dễ nhầm: tên gọi không cho biết gì về chức năng. Nối với slide trước: phần bị cắt bỏ ở H.M. gồm phần lớn cấu trúc này ở cả hai bên não, và hậu quả là quên thuận chiều.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "H.M. mất gì, giữ được gì",
-      "section": "Hải mã (hippocampus)",
-      "sources": [
-        "S2",
-        "S8"
-      ],
-      "layout": "two-column-comparison",
-      "tone": "dark",
-      "bullets": [
-        "Mất: trí nhớ tường thuật mới, như nghĩa từ \"granola\"; nhiều ký ức hai năm trước mổ",
-        "Còn: trí thông minh, ngôn ngữ, ký ức thơ ấu, học kỹ năng vẽ theo gương"
-      ],
-      "notes": "Đây là bằng chứng chính cho ý \"có nhiều loại trí nhớ\". Cột trái: H.M. không học được nghĩa của từ mới như \"granola\", và nhiều ký ức trong hai năm trước mổ mất hẳn; mất trí nhớ có phân bậc theo thời gian, ký ức gần cuộc mổ mất nhiều hơn ký ức xa. Cột phải: trí thông minh, ngôn ngữ, ký ức thời thơ ấu và khả năng học kỹ năng vận động còn nguyên. Kết quả của Bechara khớp với điều này: tổn thương hải mã cho kết quả ngược với tổn thương hạnh nhân. Mức chắc chắn: giáo khoa.",
-      "chapter": "Hệ viền, hạnh nhân và hải mã"
-    },
-    {
-      "title": "Đồi thị: nút giao hai chiều",
-      "section": "Đồi thị (thalamus)",
-      "sources": [
-        "S1",
-        "S10"
-      ],
-      "layout": "explainer",
-      "tone": "dark",
-      "bullets": [
-        "Ở đâu: não trung gian, trên vùng dưới đồi",
-        "Làm gì: chuyển tiếp và vòng với vỏ não",
-        "Đừng hiểu nhầm: không chỉ chuyển tin thụ động"
-      ],
-      "body": "**Đồi thị** (thalamus) thuộc não trung gian, nằm ngay trên vùng dưới đồi [S1]. Mọi giác quan trừ khứu giác đều có một nhân đồi thị chuyển tín hiệu lên vỏ sơ cấp [S1]. Tín hiệu cũng đi xuống từ vỏ, tạo **vòng đồi thị - vỏ não** tham gia trí nhớ, chú ý, vận động và ra quyết định; là nút cảm giác, đồi thị còn góp phần chuyển giữa ngủ và thức [S1]. Sherman đề xuất phần lớn đồi thị là **chuyển tiếp bậc cao**, nối các vùng vỏ với nhau [S10].",
-      "notes": "Đồi thị thường được giới thiệu như trạm chuyển tiếp, và điều đó đúng một nửa. Nửa thứ nhất: mọi giác quan trừ khứu giác đều có một nhân đồi thị chuyển tín hiệu lên vỏ. Nửa còn lại: vỏ não gửi tín hiệu ngược xuống, tạo vòng đồi thị - vỏ não, tham gia trí nhớ, chú ý, vận động và ra quyết định. Riêng việc chuyển giữa ngủ và thức, giáo trình gán cho đồi thị vì nó là nút cảm giác. Sherman đề xuất phần lớn đồi thị là chuyển tiếp bậc cao, nối vùng vỏ này với vùng vỏ khác; ông nói rõ đây là giả thuyết.",
-      "chapter": "Đồi thị, vùng dưới đồi và hạch nền"
-    },
-    {
-      "title": "Đồi thị: thẻ hồ sơ",
-      "section": "Đồi thị (thalamus)",
-      "sources": [
-        "S1",
-        "S10",
-        "S18"
-      ],
-      "layout": "profile-card",
-      "tone": "light",
-      "bullets": [],
-      "facts": [
-        {
-          "label": "Ở đâu",
-          "text": "Não trung gian, trên vùng dưới đồi; NINDS gọi là trạm thanh toán bù trừ [S1] [S18]"
-        },
-        {
-          "label": "Gồm",
-          "text": "Các nhân chuyên biệt: thể gối ngoài, thể gối trong, nhân pulvinar [S1] [S10]"
-        },
-        {
-          "label": "Kết nối",
-          "text": "Tỏa lên vỏ, vào lớp 4; nhận từ hạnh nhân; mắt xích của vòng qua hạch nền [S1]"
-        },
-        {
-          "label": "Chất dẫn truyền",
-          "text": "Nguồn đã đọc không nêu riêng; xem L02, L03"
-        },
-        {
-          "label": "Khi tổn thương",
-          "text": "Chưa rõ trong các nguồn đã đọc"
-        },
-        {
-          "label": "Đừng hiểu nhầm",
-          "text": "Không chỉ chuyển tin thụ động: vòng hai chiều, chuyển tiếp bậc cao [S1] [S10]"
-        }
-      ],
-      "notes": "Thẻ này có hai ô ghi \"chưa rõ\": các nguồn đã đọc không nêu chất dẫn truyền riêng của đồi thị và không mô tả hội chứng tổn thương cụ thể. Bài có một đoạn suy luận của người viết về hậu quả có thể có, ghi rõ là suy luận. Ô \"Gồm\" có nguồn chắc nhất: các nhân chuyên biệt như thể gối ngoài cho thị giác, thể gối trong cho thính giác, và nhân pulvinar mà Sherman dùng làm ví dụ cho chuyển tiếp bậc cao. Ô \"Kết nối\": vỏ não phần lớn có sáu lớp nơron, và lớp 4 là lớp nhận tín hiệu từ đồi thị.",
-      "chapter": "Đồi thị, vùng dưới đồi và hạch nền"
-    },
-    {
-      "title": "Chuyển tiếp bậc một và bậc cao",
-      "section": "Đồi thị (thalamus)",
-      "sources": [
-        "S10"
-      ],
-      "layout": "two-column-comparison",
-      "tone": "light",
-      "bullets": [
-        "Bậc một: tín hiệu chính từ dưới vỏ, ví dụ võng mạc tới thể gối ngoài",
-        "Bậc cao: tín hiệu từ một vùng vỏ, chuyển sang vùng vỏ khác, ví dụ nhân pulvinar"
-      ],
-      "notes": "Sherman chia các nhân đồi thị theo nguồn của tín hiệu chính. Bậc một nhận tín hiệu từ dưới vỏ, như võng mạc với thể gối ngoài. Bậc cao nhận tín hiệu từ một vùng vỏ rồi chuyển sang vùng vỏ khác, ví dụ nhân pulvinar. Ông đề xuất phần lớn đồi thị là bậc cao, nên một phần lớn việc các vùng vỏ nói chuyện với nhau có thể đi vòng qua đồi thị. Mức chắc chắn: cách chia này là của Sherman; ý \"phần lớn là bậc cao\" là giả thuyết, chính ông ghi cần thêm dữ liệu. Chỗ dễ nhầm: tên \"pulvinar\" không liên quan đến \"thể gối\".",
-      "chapter": "Đồi thị, vùng dưới đồi và hạch nền"
-    },
-    {
-      "title": "Đường thị giác đi qua đồi thị",
-      "section": "Đồi thị (thalamus)",
-      "sources": [
-        "S1"
-      ],
-      "layout": "annotated-figure",
-      "tone": "dark",
-      "bullets": [
-        "LGN: thể gối ngoài của đồi thị",
-        "Optic nerve: dây thần kinh thị giác",
-        "Visual cortex: vỏ thị giác"
-      ],
-      "body": "Tín hiệu từ võng mạc đi theo dây thần kinh thị giác tới **thể gối ngoài** (LGN) của đồi thị, rồi lên vỏ thị giác sơ cấp [S1]. Màu xanh là đường của thị trường trái, màu đỏ là thị trường phải [S1]. Hình chỉ vẽ chiều đi lên.",
-      "images": [
-        {
-          "file": "images/duong-thi-giac.jpeg",
-          "alt": "Đường thị giác từ mắt qua thể gối ngoài của đồi thị tới vỏ thị giác",
-          "credit": "Wikipedia, giấy phép theo sách CC BY-SA; Hove & Martinez, Hình 22B (chương 2.6)",
-          "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-brain/"
-        }
-      ],
-      "notes": "Ví dụ rõ nhất của chuyển tiếp bậc một. Tín hiệu đi từ võng mạc theo dây thần kinh thị giác tới thể gối ngoài của đồi thị, rồi lên vỏ thị giác sơ cấp. Màu xanh là đường của thị trường trái, màu đỏ là thị trường phải, đúng như chú thích của giáo trình. Chỗ dễ nhầm: hình chỉ vẽ chiều đi lên; nó không vẽ các sợi đi xuống từ vỏ về đồi thị, vốn là nửa còn lại của câu chuyện ở slide trước. Khứu giác là giác quan duy nhất không có nhân đồi thị như vậy.",
-      "chapter": "Đồi thị, vùng dưới đồi và hạch nền"
-    },
-    {
-      "title": "Từ vùng dưới đồi tới hormone trong máu",
-      "section": "Vùng dưới đồi (hypothalamus) và tuyến yên",
-      "sources": [
-        "S11"
-      ],
-      "layout": "layers",
-      "tone": "dark",
-      "bullets": [
-        "Vùng dưới đồi: vừa là mô thần kinh vừa tiết hormone",
-        "Thùy sau: sợi trục mang oxytocin, ADH xuống và tiết vào máu",
-        "Thùy trước: nhận hormone giải phóng, ức chế qua hệ cửa tuyến yên",
-        "Thùy trước làm hormone điều khiển các tuyến nội tiết khác",
-        "Ví dụ: mất nước, thùy sau tiết ADH, thận giữ nước"
-      ],
-      "notes": "Mở mục bằng cơ chế giáo khoa nhất, đọc từ trên xuống. Vùng dưới đồi điều khiển hai thùy tuyến yên theo hai cách. Thùy sau thực ra không tự làm hormone: oxytocin và ADH được làm ở nhân cạnh não thất và nhân trên thị, đi dọc sợi trục xuống thùy sau, rồi được tiết vào máu. Thùy trước tự làm hormone, nhưng bị điều khiển bởi hormone giải phóng và ức chế của vùng dưới đồi, đi qua hệ cửa tuyến yên. Ví dụ của OpenStax: khi mất nước, tế bào cảm nhận trong vùng dưới đồi báo cho thùy sau tiết ADH, giúp thận giữ nước. Mức chắc chắn: giáo khoa.",
-      "chapter": "Đồi thị, vùng dưới đồi và hạch nền"
-    },
-    {
-      "title": "Vùng dưới đồi: nối não với hormone",
-      "section": "Vùng dưới đồi (hypothalamus) và tuyến yên",
-      "sources": [
-        "S1",
-        "S11",
-        "S18"
-      ],
-      "layout": "explainer",
-      "tone": "light",
-      "bullets": [
-        "Ở đâu: trước và dưới đồi thị",
-        "Làm gì: hormone qua tuyến yên, xung lực",
-        "Đừng hiểu nhầm: không tự tạo ra cảm xúc"
-      ],
-      "body": "**Vùng dưới đồi** (hypothalamus) nằm phía trước và phía dưới đồi thị, cỡ một hạt ngọc trai [S11] [S18]. Giáo trình mô tả nó chủ yếu điều hòa hormone nội tiết cùng **tuyến yên** (pituitary gland), treo bên dưới bằng cái phễu [S1] [S11]. Hormone này quan trọng cho tâm trạng, phát triển, tăng trưởng và sinh sản [S1]. Vừa chuyển tin cảm giác - vận động vừa tiết hormone, vùng dưới đồi ở vị trí tốt để điều hòa **xung lực** (drives) và động lực [S1].",
-      "notes": "Vùng dưới đồi nhỏ, NINDS ví cỡ một hạt ngọc trai, nhưng nối với thân não, vỏ não, hải mã, hạnh nhân và đồi thị. Đặc điểm khiến nó khác các bộ phận khác: nó vừa là mô thần kinh vừa tiết hormone. Tuyến yên treo bên dưới bằng cái phễu. Chỗ dễ nhầm: \"điều hòa xung lực và động lực\" không có nghĩa vùng dưới đồi tự tạo ra cảm xúc; giáo trình chương 10.1 nói cảm xúc là hoạt động của mạng lưới. Trục căng thẳng HPA chỉ nhắc ở đây; nội dung đầy đủ ở L05.",
-      "chapter": "Đồi thị, vùng dưới đồi và hạch nền"
-    },
-    {
-      "title": "Vùng dưới đồi: thẻ hồ sơ",
-      "section": "Vùng dưới đồi (hypothalamus) và tuyến yên",
-      "sources": [
-        "S1",
-        "S3",
-        "S11",
-        "S12"
-      ],
-      "layout": "profile-card",
-      "tone": "light",
-      "bullets": [],
-      "facts": [
-        {
-          "label": "Ở đâu",
-          "text": "Não trung gian, phía trước và dưới đồi thị; tuyến yên treo bằng phễu [S11]"
-        },
-        {
-          "label": "Gồm",
-          "text": "Nhiều nhân: cạnh não thất, trên thị; cột điều khiển hành vi của Swanson [S11] [S12]"
-        },
-        {
-          "label": "Kết nối",
-          "text": "Thân não, vỏ não, hải mã, hạnh nhân, đồi thị [S1]"
-        },
-        {
-          "label": "Chất dẫn truyền",
-          "text": "Tiết hormone oxytocin và ADH (vasopressin); xem L03, L10 [S11]"
-        },
-        {
-          "label": "Khi tổn thương",
-          "text": "Chưa rõ trong các nguồn đã đọc"
-        },
-        {
-          "label": "Đừng hiểu nhầm",
-          "text": "Cảm xúc là hoạt động của mạng lưới, không nằm ở một cấu trúc [S3]"
-        }
-      ],
-      "notes": "Ô \"Gồm\" lấy từ hai nguồn: OpenStax nêu hai nhân làm hormone cho thùy sau tuyến yên; Swanson đề xuất một cột điều khiển hành vi gồm nhiều nhân vùng dưới đồi, nối xuống liềm đen và vùng mái bụng ở não giữa. Ô \"Chất dẫn truyền\" khác các thẻ khác vì vùng dưới đồi tiết hormone: oxytocin và ADH, còn gọi vasopressin. Hormone khác chất dẫn truyền thế nào thì xem L03; oxytocin trong cảm xúc xem L10. Ô \"Khi tổn thương\" ghi chưa rõ; bài chỉ có một suy luận của người viết rằng rối loạn ở đây có thể kéo theo nhiều tuyến nội tiết.",
-      "chapter": "Đồi thị, vùng dưới đồi và hạch nền"
-    },
-    {
-      "title": "Cột điều khiển hành vi (giả thuyết của Swanson)",
-      "section": "Vùng dưới đồi (hypothalamus) và tuyến yên",
-      "sources": [
-        "S1",
-        "S12"
-      ],
-      "layout": "card-grid",
-      "tone": "dark",
-      "bullets": [
-        "Phần trước: ăn, uống, tự vệ, sinh sản",
-        "Phần sau: khám phá, tìm kiếm mục tiêu",
-        "Đầu vào: hầu như mọi phần của hai bán cầu",
-        "Mức chắc chắn: giả thuyết, động học chưa xác định"
-      ],
-      "notes": "Slide này nói vai trò hành vi của vùng dưới đồi theo đề xuất của Swanson năm 2000. Cột điều khiển hành vi gồm nhiều nhân vùng dưới đồi, nối xuống liềm đen và vùng mái bụng. Phần trước lo ăn uống và hành vi xã hội như tự vệ, sinh sản; phần sau lo hành vi khám phá, tìm kiếm cần cho mọi mục tiêu. Hầu như mọi phần của hai bán cầu gửi tín hiệu xuống cột này. Mức chắc chắn: giả thuyết có cơ sở giải phẫu; Swanson ghi rõ động học của mạch còn phải xác định.",
-      "chapter": "Đồi thị, vùng dưới đồi và hạch nền"
-    },
-    {
-      "title": "Hạch nền: chọn và khởi động hành động",
-      "section": "Hạch nền (basal ganglia) và nhân accumbens",
-      "sources": [
-        "S1",
-        "S2",
-        "S13"
-      ],
-      "layout": "explainer",
-      "tone": "dark",
-      "bullets": [
-        "Ở đâu: dưới vỏ, quây quanh đồi thị",
-        "Làm gì: chọn hành động, thói quen",
-        "Đừng hiểu nhầm: không chỉ lo vận động"
-      ],
-      "body": "**Hạch nền** (basal ganglia) là nhóm nhân dưới vỏ, theo truyền thống gồm nhân đuôi, bèo sẫm và cầu nhạt [S1]. Thông tin đi từ vỏ, qua hạch nền và đồi thị, rồi quay lại vỏ; các **vòng** này quan trọng cho chọn hành động, khởi động và dừng hành vi [S1]. **Thể vân** (striatum), gồm nhân đuôi và bèo sẫm, cần cho học thói quen ở chuột [S2]. Mô hình cổ điển có hai đường: **đường trực tiếp** như nhả phanh, **đường gián tiếp** như đạp phanh; mô hình đã được sửa nhiều lần [S13].",
-      "notes": "Hạch nền là nhóm nhân, không phải một khối. Chỗ cần giải thích: hạch nền không tự ra lệnh cho cơ bắp, mà nằm trong một vòng: vỏ não, hạch nền, đồi thị, rồi quay lại vỏ não. Mô hình cổ điển có hai đường ngược nhau; theo diễn giải của người viết, đường trực tiếp như nhả phanh, đường gián tiếp như đạp phanh. Thí nghiệm mê cung chữ T ở chuột cho thấy thể vân cần cho học thói quen để được thưởng. Lanciego và cộng sự ghi mô hình hai đường đã được sửa và mở rộng. Mức chắc chắn: giáo khoa, có bằng chứng động vật.",
-      "chapter": "Đồi thị, vùng dưới đồi và hạch nền"
-    },
-    {
-      "title": "Hạch nền: thẻ hồ sơ",
-      "section": "Hạch nền (basal ganglia) và nhân accumbens",
-      "sources": [
-        "S1",
-        "S2",
-        "S13",
-        "S14",
-        "S18"
-      ],
-      "layout": "profile-card",
-      "tone": "light",
-      "bullets": [],
-      "facts": [
-        {
-          "label": "Ở đâu",
-          "text": "Nhóm nhân dưới vỏ, quây quanh đồi thị [S1] [S18]"
-        },
-        {
-          "label": "Gồm",
-          "text": "Nhân đuôi, bèo sẫm, cầu nhạt; nhân accumbens ở thể vân bụng [S1] [S13] [S14]"
-        },
-        {
-          "label": "Kết nối",
-          "text": "Vòng vỏ não - hạch nền - đồi thị - vỏ não; liềm đen, nhân dưới đồi thị [S1]"
-        },
-        {
-          "label": "Chất dẫn truyền",
-          "text": "Nơron thể vân dùng GABA; dopamine từ liềm đen; xem L03, L00 [S13]"
-        },
-        {
-          "label": "Khi tổn thương",
-          "text": "Thể vân thiếu dopamine gây đặc điểm chính của Parkinson; Huntington [S1] [S13]"
-        },
-        {
-          "label": "Đừng hiểu nhầm",
-          "text": "Không chỉ lo vận động: còn thói quen và hành vi có động lực [S1] [S2]"
-        }
-      ],
-      "notes": "Thẻ này có ô \"Chất dẫn truyền\" rõ nhất trong bài: nơron chính của thể vân, nơron gai cỡ trung, dùng GABA nên có tác dụng ức chế; dopamine đến từ phần đặc của liềm đen. Ô \"Khi tổn thương\": theo Lanciego và cộng sự, thể vân thiếu dopamine do tế bào phần đặc liềm đen chết đi là nguyên nhân của các đặc điểm lâm sàng chính của Parkinson; giáo trình kể thêm Huntington ở mức mất cân bằng kích thích - ức chế. Đây là mức cơ chế, không phải hướng dẫn chẩn đoán. Chỗ dễ nhầm: nhân dưới đồi thị là một nhân của hệ vận động, khác với vùng dưới đồi.",
-      "chapter": "Đồi thị, vùng dưới đồi và hạch nền"
-    },
-    {
-      "title": "Vòng vỏ não, hạch nền, đồi thị",
-      "section": "Hạch nền (basal ganglia) và nhân accumbens",
-      "sources": [
-        "S1",
-        "S13"
-      ],
-      "layout": "connection-diagram",
-      "tone": "light",
-      "bullets": [
-        "Vỏ não: gửi tín hiệu vào thể vân",
-        "Thể vân: nhân đầu vào, nơron GABA",
-        "Đầu ra (cầu nhạt trong, liềm đen lưới): kìm đồi thị",
-        "Đồi thị: gửi lên vỏ não, khép vòng"
-      ],
-      "notes": "Sơ đồ vòng mà giáo trình mô tả. Đi theo mũi tên: vỏ não gửi tín hiệu vào thể vân, là nhân đầu vào; thể vân tác động lên các nhân đầu ra, gồm phần trong của cầu nhạt và phần lưới của liềm đen; đầu ra kìm đồi thị; đồi thị gửi lên vỏ, khép vòng. Theo Lanciego, đường trực tiếp làm giảm hoạt động ức chế thường trực của các nhân đầu ra; đường gián tiếp đi qua phần ngoài cầu nhạt rồi gỡ ức chế nhân dưới đồi thị. Ý \"nhả phanh, đạp phanh\" là diễn giải của người viết theo mô hình.",
-      "chapter": "Đồi thị, vùng dưới đồi và hạch nền"
-    },
-    {
-      "title": "Hạch nền và các cấu trúc liên quan",
-      "section": "Hạch nền (basal ganglia) và nhân accumbens",
-      "sources": [
-        "S1"
-      ],
-      "layout": "figure",
-      "tone": "dark",
-      "bullets": [
-        "Caudate nucleus, putamen: nhân đuôi, bèo sẫm",
-        "Globus pallidus: cầu nhạt",
-        "Nucleus accumbens: nhân accumbens",
-        "Substantia nigra: liềm đen"
-      ],
-      "images": [
-        {
-          "file": "images/hach-nen.png",
-          "alt": "Hạch nền và các cấu trúc liên quan nhìn từ bên cạnh",
-          "credit": "Wikimedia, giấy phép theo sách CC BY-NC-SA; Hove & Martinez, Hình 21 (chương 2.6)",
-          "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-brain/"
-        }
-      ],
-      "notes": "Hình của giáo trình tô hạch nền màu đỏ và các cấu trúc liên quan màu xanh. Chỉ cho người học: nhân đuôi cong ở phía trên; bèo sẫm và cầu nhạt ở giữa; nhân accumbens ở phía trước, thấp; liềm đen ở não giữa, bên dưới. Hình còn hai nhãn không nói trong bài là củ khứu và cầu nhạt bụng. Chỗ đáng chú ý: hình tô nhân accumbens màu đỏ như hạch nền, trong khi định nghĩa truyền thống của giáo trình chỉ kể nhân đuôi, bèo sẫm, cầu nhạt; đây là thêm một ví dụ cho chuyện danh sách tùy tài liệu.",
-      "chapter": "Đồi thị, vùng dưới đồi và hạch nền"
-    },
-    {
-      "title": "Nhân accumbens: thể vân phía bụng",
-      "section": "Hạch nền (basal ganglia) và nhân accumbens",
-      "sources": [
-        "S14"
-      ],
-      "layout": "two-column-comparison",
-      "tone": "dark",
-      "bullets": [
-        "Vị trí: phần nhỏ phía trước, bụng - giữa của thể vân; nhận dày đặc từ hạnh nhân, hải mã",
-        "Ảnh chụp não: hoạt động khi chờ tiền thưởng, không khi chờ khoản lỗ; mạch thưởng xem L05"
-      ],
-      "notes": "Nhân accumbens là lý do hạch nền có mặt trong các bài về động lực. Haber và Knutson mô tả nó là một phần nhỏ phía trước, bụng - giữa của thể vân, thuộc thể vân bụng; thể vân bụng nhận tín hiệu từ vỏ trước trán bụng - giữa, vỏ ổ mắt và phần lưng vỏ vòng đai trước, và chỉ thể vân bụng nhận tín hiệu dày đặc từ hạnh nhân và hải mã. Ở người, nhân accumbens hoạt động ưu tiên khi chờ tiền thưởng, không khi chờ khoản lỗ. Chỗ dễ nhầm: điều này không biến nó thành \"trung tâm khoái lạc\". Mạch phần thưởng và \"muốn khác thích\" ở L05.",
-      "chapter": "Đồi thị, vùng dưới đồi và hạch nền"
-    },
-    {
-      "title": "Thùy đảo: cảm nhận trạng thái cơ thể",
-      "section": "Thùy đảo (insula)",
-      "sources": [
-        "S1",
-        "S15"
-      ],
-      "layout": "explainer",
-      "tone": "light",
-      "bullets": [
-        "Ở đâu: gấp sâu trong rãnh bên",
-        "Làm gì: cảm nhận cơ thể, nối các hệ thống lớn",
-        "Đừng hiểu nhầm: không phải \"vùng ghê tởm\""
-      ],
-      "body": "**Thùy đảo** (insula) là phần vỏ não gấp sâu trong rãnh bên, dưới thùy trán, thái dương và đỉnh [S1]. Giáo trình liệt kê nhiều chức năng: vị giác, cảm nhận đói, đau, hưng phấn, biểu diễn cảm xúc, đồng cảm, dự đoán rủi ro [S1]. Craig mô tả một hệ thần kinh biểu diễn trạng thái sinh lý của cơ thể, gọi là **cảm nhận nội tạng** (interoception), và đề xuất nó có thể là nền cho cảm nhận chủ quan và tự nhận thức [S15].",
-      "notes": "Giáo trình liệt kê một danh sách chức năng rất dài cho thùy đảo; ý chung là nó nối các hệ thống lớn của não. Craig gom một phần danh sách vào khái niệm cảm nhận nội tạng: cảm nhận trạng thái sinh lý của cơ thể. Hai nguồn độc lập đi cùng hướng: Lindquist và cộng sự thấy hoạt động thùy đảo đi kèm cảm nhận nội tạng. Mức chắc chắn: danh sách chức năng là giáo khoa; ý thùy đảo là nền cho cảm nhận chủ quan là giả thuyết của Craig, chữ \"có thể\" là của chính ông.",
-      "chapter": "Thùy đảo và hồi đai"
-    },
-    {
-      "title": "Thùy đảo: thẻ hồ sơ",
-      "section": "Thùy đảo (insula)",
-      "sources": [
-        "S1",
-        "S17"
-      ],
-      "layout": "profile-card",
-      "tone": "light",
-      "bullets": [],
-      "facts": [
-        {
-          "label": "Ở đâu",
-          "text": "Vỏ não gấp sâu trong rãnh bên, dưới vùng nắp (operculum) [S1]"
-        },
-        {
-          "label": "Gồm",
-          "text": "Chưa rõ ở mức tiểu vùng; Lindquist phân tích riêng phần trước [S17]"
-        },
-        {
-          "label": "Kết nối",
-          "text": "Kết nối rộng, như một trạm trung chuyển giữa các hệ thống lớn [S1]"
-        },
-        {
-          "label": "Chất dẫn truyền",
-          "text": "Nguồn đã đọc không nêu riêng; xem L03"
-        },
-        {
-          "label": "Khi tổn thương",
-          "text": "Được cho là liên quan lo âu, trầm cảm, tự kỷ, nghiện [S1]"
-        },
-        {
-          "label": "Đừng hiểu nhầm",
-          "text": "Hoạt động không đặc hiệu cho ghê tởm; đi kèm cảm nhận nội tạng [S17]"
-        }
-      ],
-      "notes": "Thẻ này có nhiều chỗ \"chưa rõ\" hơn các thẻ khác, và giáo trình cũng nhận như vậy: thùy đảo là một trong những cấu trúc vỏ não ít được hiểu nhất. Ô \"Gồm\" ghi chưa rõ vì các nguồn đã đọc toàn văn không chia tiểu vùng; Lindquist chỉ phân tích riêng phần trước. Ô \"Khi tổn thương\" dùng chữ \"được cho là liên quan\", đúng như giáo trình: lo âu, trầm cảm, khó điều hòa cảm xúc, tự kỷ, nghiện. Đó là mức liên quan, chưa phải cơ chế. Ô \"Chất dẫn truyền\" để trống có lý do: nguồn đã đọc không nêu.",
-      "chapter": "Thùy đảo và hồi đai"
-    },
-    {
-      "title": "Đừng hiểu nhầm về thùy đảo",
-      "section": "Thùy đảo (insula)",
-      "sources": [
-        "S17"
-      ],
-      "layout": "one-highlighted-sentence",
-      "tone": "dark",
-      "bullets": [
-        "Thùy đảo hoạt động cùng cảm nhận về cơ thể, không riêng một cảm xúc nào"
-      ],
-      "notes": "Câu này dành cho một hiểu lầm cụ thể: \"thùy đảo là vùng ghê tởm\". Lindquist và cộng sự tổng hợp các nghiên cứu ảnh chụp não và thấy hoạt động ở thùy đảo trước không đặc hiệu cho ghê tởm; kết quả phù hợp hơn với ý thùy đảo đi kèm cảm nhận nội tạng. Giáo trình cũng tự nhận thùy đảo là một trong những cấu trúc vỏ não ít được hiểu nhất, nên cần thận trọng với mọi nhãn ngắn gọn gán cho nó. Mức chắc chắn: kết quả phân tích gộp; tranh luận rộng hơn về cảm xúc và vùng não ở L09.",
-      "chapter": "Thùy đảo và hồi đai"
-    },
-    {
-      "title": "Thùy đảo lộ ra dưới vùng nắp",
-      "section": "Thùy đảo (insula)",
-      "sources": [
-        "S1"
-      ],
-      "layout": "annotated-figure",
-      "tone": "dark",
-      "bullets": [
-        "Insula: thùy đảo",
-        "Operculum: vùng nắp phủ ngoài"
-      ],
-      "body": "Atlas Sobotta (1908): các phần vỏ trán, đỉnh, thái dương phủ bên ngoài (vùng **nắp**, operculum) đã được bỏ đi để lộ **thùy đảo** phải [S1]. Thùy đảo nằm gấp sâu trong rãnh bên, nên không thấy được khi nhìn não từ bên ngoài [S1].",
-      "images": [
-        {
-          "file": "images/thuy-dao.png",
-          "alt": "Thùy đảo phải lộ ra sau khi bỏ vùng nắp, atlas Sobotta 1908",
-          "credit": "Atlas Sobotta (1908) qua Wikipedia, giấy phép theo sách CC BY-SA; Hove & Martinez, Hình 18 (chương 2.6)",
-          "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-brain/"
-        }
-      ],
-      "notes": "Khép mục thùy đảo bằng vị trí của nó. Hình từ atlas giải phẫu Sobotta năm 1908, giáo trình dùng để chỉ thùy đảo bên phải. Người vẽ đã bỏ phần vỏ trán, đỉnh và thái dương phủ lên trên, gọi là vùng nắp, nên thấy được các nếp của thùy đảo nằm bên trong. Chỗ dễ nhầm: nhìn não từ bên ngoài, bạn không thấy thùy đảo; đó là lý do nó ít được nhắc khi người ta kể \"bốn thùy\" ở L01. Thùy đảo đôi khi được gọi là thùy thứ năm của vỏ não. Hình cũ nhưng dùng tốt để chỉ vị trí.",
-      "chapter": "Thùy đảo và hồi đai"
-    },
-    {
-      "title": "Vỏ vòng đai trước: cảm xúc và chú ý",
-      "section": "Hồi đai và vỏ vòng đai trước",
-      "sources": [
-        "S1",
-        "S16"
-      ],
-      "layout": "explainer",
-      "tone": "light",
-      "bullets": [
-        "Ở đâu: mặt trong bán cầu, phần trước hồi đai",
-        "Làm gì: cảm xúc, chú ý; có thể phát hiện lỗi",
-        "Đừng hiểu nhầm: không phải \"vùng buồn\""
-      ],
-      "body": "**Hồi đai** (cingulate gyrus) là nếp vỏ não ở mặt trong bán cầu; **vỏ vòng đai** là lớp vỏ của nếp ấy, được giáo trình xếp vào hệ viền, tham gia cảm xúc, động lực, học tập và trí nhớ [S1]. Bush, Luu và Posner kể: ban đầu **vỏ vòng đai trước** (ACC) gắn với cảm xúc dựa trên nghiên cứu tổn thương; về sau ảnh chụp não thấy nó hoạt động trong nhiều nhiệm vụ nhận thức, và một sóng EEG ngay sau khi làm sai dẫn đến ý tưởng nó có thể phát hiện lỗi [S16].",
-      "notes": "Trước hết gỡ chuyện tên: hồi đai là tên của nếp gấp, vỏ vòng đai là lớp vỏ của chính nếp ấy; hai tên chỉ cùng một vùng. Bush, Luu và Posner kể lịch sử vùng này: ban đầu nghiên cứu tổn thương gắn nó với cảm xúc; từ cuối thập niên 1980 ảnh chụp não thấy nó hoạt động trong nhiều nhiệm vụ nhận thức; rồi EEG thấy một sóng âm ngay sau khi làm sai, dẫn đến ý tưởng vùng này có thể là bộ phát hiện và sửa lỗi. Mức chắc chắn: phần lịch sử là mô tả; \"phát hiện lỗi\" và \"mạch chú ý\" là ý tưởng, giả thuyết của các tác giả.",
-      "chapter": "Thùy đảo và hồi đai"
-    },
-    {
-      "title": "Ba vai trò được đề xuất cho vỏ vòng đai trước",
-      "section": "Hồi đai và vỏ vòng đai trước",
-      "sources": [
-        "S14",
-        "S16",
-        "S17"
-      ],
-      "layout": "numbered-rows",
-      "tone": "light",
-      "bullets": [
-        "Giả thuyết: điều hòa nhận thức và cảm xúc qua một mạch chú ý",
-        "Ý tưởng: có thể phát hiện lỗi, từ sóng EEG ngay sau khi làm sai",
-        "Tổng hợp giải phẫu: một cấu trúc then chốt của mạch phần thưởng",
-        "Phân tích gộp: không đặc hiệu cho nỗi buồn"
-      ],
-      "notes": "Sau phần lịch sử, gom các nguồn thành ba vai trò, đều ở mức đề xuất hoặc tổng hợp. Một, điều hòa cả nhận thức lẫn cảm xúc qua một mạch chú ý, theo đề xuất của Bush, Luu và Posner. Hai, ý tưởng phát hiện lỗi từ sóng âm trên EEG ngay sau khi làm sai; các tác giả ghi sóng này chịu ảnh hưởng của cảm xúc và động lực. Ba, Haber và Knutson xếp nó vào các cấu trúc then chốt của mạch phần thưởng. Dòng cuối là phần phản bác: Lindquist và cộng sự không thấy các tiểu vùng hoạt động nhất quán hơn với nỗi buồn.",
-      "chapter": "Thùy đảo và hồi đai"
-    },
-    {
-      "title": "Vỏ vòng đai trước: thẻ hồ sơ",
-      "section": "Hồi đai và vỏ vòng đai trước",
-      "sources": [
-        "S1",
-        "S5",
-        "S14",
-        "S16",
-        "S17"
-      ],
-      "layout": "profile-card",
-      "tone": "dark",
-      "bullets": [],
-      "facts": [
-        {
-          "label": "Ở đâu",
-          "text": "Phần trước của hồi đai, mặt trong bán cầu, cạnh vỏ trước trán giữa [S1] [S5]"
-        },
-        {
-          "label": "Gồm",
-          "text": "Nhiều tiểu vùng: dưới gối, trước gối, vỏ vòng đai giữa phía trước [S17]"
-        },
-        {
-          "label": "Kết nối",
-          "text": "Phần lưng gửi tới thể vân bụng; then chốt trong mạch phần thưởng [S14]"
-        },
-        {
-          "label": "Chất dẫn truyền",
-          "text": "Nguồn đã đọc không nêu riêng; xem L03"
-        },
-        {
-          "label": "Khi tổn thương",
-          "text": "Chưa rõ trong nguồn đã đọc; thường được liên hệ với PTSD [S5]"
-        },
-        {
-          "label": "Đừng hiểu nhầm",
-          "text": "Không đặc hiệu cho nỗi buồn; tham gia cả nhận thức lẫn cảm xúc [S16] [S17]"
-        }
-      ],
-      "notes": "Thẻ dựa nhiều vào nguồn độc lập vì giáo trình chỉ định nghĩa ngắn. Ô \"Gồm\": vỏ vòng đai trước là tên chung cho nhiều tiểu vùng; Lindquist và cộng sự phân tích riêng phần dưới gối, trước gối và vỏ vòng đai giữa phía trước. Ô \"Kết nối\": phần lưng của nó gửi tín hiệu tới thể vân bụng, và Haber và Knutson xếp nó vào các cấu trúc then chốt của mạch phần thưởng (chi tiết mạch ở L05). Ô \"Khi tổn thương\" ghi chưa rõ vì nguồn đã đọc không mô tả hậu quả tổn thương cụ thể; giáo trình chỉ xếp nó trong nhóm vùng thường liên hệ với PTSD.",
-      "chapter": "Thùy đảo và hồi đai"
-    },
-    {
-      "title": "Vỏ vòng đai trước giữa các vùng liên quan",
-      "section": "Hồi đai và vỏ vòng đai trước",
-      "sources": [
-        "S5"
-      ],
-      "layout": "annotated-figure",
-      "tone": "dark",
-      "bullets": [
-        "Anterior cingulate cortex: vỏ vòng đai trước",
-        "Medial prefrontal cortex: vỏ trước trán giữa",
-        "Amygdala, hippocampus: hạnh nhân, hải mã"
-      ],
-      "body": "Trên mặt cắt giữa, **vỏ vòng đai trước** (vàng) nằm cạnh vỏ trước trán giữa (tím); hạnh nhân (đỏ) và hải mã (xanh lá) ở phía dưới [S5]. Giáo trình dùng hình này để chỉ các vùng thường được liên hệ với rối loạn căng thẳng sau sang chấn (PTSD), ở mức liên quan [S5].",
-      "images": [
-        {
-          "file": "images/vung-ptsd.png",
-          "alt": "Vỏ trước trán, vỏ vòng đai trước, hạnh nhân và hải mã trên mặt cắt giữa",
-          "credit": "Wikipedia, giấy phép theo sách CC BY; Hove & Martinez, Hình 9 (chương 12.6)",
-          "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/post-traumatic-stress-disorder/"
-        }
-      ],
-      "notes": "Hình lấy từ chương PTSD của giáo trình, giấy phép CC BY. Nó hữu ích ở đây vì đặt vỏ vòng đai trước (vàng) cạnh vỏ trước trán giữa (tím), hạnh nhân (đỏ) và hải mã (xanh lá) trên cùng một mặt cắt giữa. Chỗ dễ nhầm: hình chỉ các vùng \"thường được liên hệ\" với PTSD, tức có liên quan trong nghiên cứu, chứ không nói chúng gây ra PTSD. PTSD là rối loạn căng thẳng sau sang chấn. Nối với mục sau: bốn vùng trên hình đều xuất hiện trong tình huống tiếng chó sủa.",
-      "chapter": "Thùy đảo và hồi đai"
-    },
-    {
-      "title": "Một tiếng chó sủa, sáu bước",
-      "section": "Các cấu trúc làm việc cùng nhau",
-      "sources": [
-        "S1",
-        "S2",
-        "S16"
-      ],
-      "layout": "sequence-diagram",
-      "tone": "light",
-      "bullets": [
-        "Đồi thị: âm thanh qua thể gối trong lên vỏ thính giác",
-        "Hạnh nhân: nhận tín hiệu, gắn nhãn đáng chú ý",
-        "Vùng dưới đồi, thân não: hormone, đứng sững, hệ giao cảm",
-        "Thùy đảo: cảm nhận trạng thái cơ thể",
-        "Hải mã: con chó quen, ở sau rào",
-        "Vỏ vòng đai trước, hạch nền: chọn đi tiếp; ký ức được củng cố"
-      ],
-      "notes": "Ví dụ của người viết: đi bộ về tối, một con chó sủa to ngay sau hàng rào. Bài chia bảy bước; slide gộp bước cuối vào bước sáu. Cách chia bước là suy luận của người viết; vai trò gán cho mỗi cấu trúc thì có nguồn. Âm thanh qua thể gối trong của đồi thị lên vỏ thính giác. Hạnh nhân nhận tín hiệu và kích hoạt phản ứng qua vùng dưới đồi và thân não. Thùy đảo tham gia cảm nhận trạng thái cơ thể. Hải mã đặt sự việc vào bối cảnh. Vỏ vòng đai trước và hạch nền tham gia chọn hành động, và noradrenaline ở hạnh nhân giúp nhớ góc đường ấy. Chỗ dễ nhầm: các bước chồng lên nhau, không chạy lần lượt.",
-      "chapter": "Làm việc cùng nhau"
-    },
-    {
-      "title": "Một số cấu trúc tham gia xử lý cảm xúc",
-      "section": "Các cấu trúc làm việc cùng nhau",
-      "sources": [
-        "S3"
-      ],
-      "layout": "figure",
-      "tone": "light",
-      "bullets": [
-        "Orbital frontal cortex: vỏ ổ mắt trán",
-        "Nucleus accumbens, hypothalamus: nhân accumbens, vùng dưới đồi",
-        "Amygdala, thalamus: hạnh nhân, đồi thị",
-        "Periaqueductal gray: chất xám quanh cống não"
-      ],
-      "images": [
-        {
-          "file": "images/cau-truc-cam-xuc.png",
-          "alt": "Một số cấu trúc tham gia xử lý cảm xúc trên mặt cắt giữa",
-          "credit": "Noba, giấy phép theo sách CC BY-NC-SA; Hove & Martinez, Hình 2 (chương 10.1)",
-          "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/affective-neuroscience-what-is-it/"
-        }
-      ],
-      "notes": "Hình của chương 10.1, chú thích của giáo trình ghi \"một số\" cấu trúc tham gia xử lý cảm xúc. Các cấu trúc nằm rải từ vỏ ổ mắt trán ở phía trước tới chất xám quanh cống não ở thân não. Điểm cần nói: giáo trình viết rằng cảm xúc cụ thể không nằm ở một cấu trúc duy nhất mà là hoạt động của mạng lưới. Chất xám quanh cống não và các cấu trúc khác trên hình chưa được bàn trong bài này; L09 sẽ nói khi ghép các cấu trúc thành mạch của từng cảm xúc.",
-      "chapter": "Làm việc cùng nhau"
-    },
-    {
-      "title": "Một cấu trúc, nhiều chức năng",
-      "section": "Các cấu trúc làm việc cùng nhau",
-      "sources": [
-        "S2",
-        "S3",
-        "S4"
-      ],
-      "layout": "explainer",
-      "tone": "dark",
-      "bullets": [
-        "Phức hợp: nhiều nhân, nhiều việc",
-        "Mạng lưới: một chức năng cần nhiều cấu trúc",
-        "Tranh luận: cảm xúc và vùng não, xem L09"
-      ],
-      "body": "Giáo trình chương 10.4 nêu: nhiều cấu trúc như hạnh nhân, nhân accumbens là **phức hợp** gồm nhiều nhóm nhân làm việc khác nhau, và ảnh chụp não ở người chưa xem được từng nhân [S4]. Ngược lại, một chức năng cần nhiều cấu trúc: cảm xúc cụ thể không nằm ở một cấu trúc duy nhất mà là hoạt động của **mạng lưới** [S3], và một ký ức có thể được lưu ở nhiều vùng như một bức tranh khảm [S2].",
-      "notes": "Quy tắc này ở mức cấu trúc, lấy từ chương 10.4. Nhiều cấu trúc như hạnh nhân và nhân accumbens là phức hợp nhiều nhân làm việc khác nhau, như nhân trung tâm và nhân đáy của hạnh nhân. Giới hạn kỹ thuật: ảnh chụp não ở người chưa xem được từng nhân như kỹ thuật xâm lấn ở động vật, nên khi đọc tin \"vùng X sáng lên\", hãy nhớ X là cả một phức hợp. Chiều ngược lại, một chức năng cần nhiều cấu trúc, với cảm xúc và với trí nhớ. Vì sao không ghép một - một cảm xúc với vùng não, và các quan điểm tranh luận: xem L09.",
-      "chapter": "Làm việc cùng nhau"
-    },
-    {
-      "title": "Sáu hiểu lầm và điều nguồn nói",
-      "section": "Những hiểu lầm thường gặp",
-      "sources": [
-        "S1",
-        "S2",
-        "S3",
-        "S4",
-        "S9",
-        "S10",
-        "S13",
-        "S17"
-      ],
-      "layout": "lookup-table",
-      "tone": "dark",
-      "bullets": [
-        "Hạnh nhân là trung tâm sợ: còn hoạt động khi không chắc chắn, với cảm xúc tích cực",
-        "Hải mã là kho chứa mọi ký ức: ký ức lâu năm dần dựa vào vỏ não",
-        "Đồi thị chỉ là trạm chuyển tiếp: có vòng hai chiều với vỏ não",
-        "Hệ viền tách khỏi vỏ não: hệ viền có cả vỏ vòng đai",
-        "Hạch nền chỉ lo vận động: còn hành vi có động lực, mạch cảm xúc",
-        "Thùy đảo là vùng ghê tởm, vòng đai là vùng buồn: không đặc hiệu"
-      ],
-      "notes": "Sáu hiểu lầm, mỗi cái đã nói ở thẻ của bộ phận tương ứng, gom lại kèm nguồn phản bác. Hạnh nhân: còn hoạt động khi không chắc chắn và với cảm xúc tích cực, và không đặc hiệu cho nỗi sợ trong ảnh chụp não. Hải mã: ký ức lâu năm dần dựa vào vỏ não. Đồi thị: có vòng hai chiều với vỏ, và Sherman đề xuất phần lớn đồi thị chuyển tin giữa các vùng vỏ. Hệ viền: có cả vỏ não, và mạch cảm xúc gồm gần như cả não. Hạch nền: còn hành vi có động lực và mạch cảm xúc. Thùy đảo và vỏ vòng đai trước: không đặc hiệu cho ghê tởm hay nỗi buồn.",
-      "chapter": "Làm việc cùng nhau"
-    },
-    {
-      "title": "Phần đúng cần giữ lại",
-      "section": "Những hiểu lầm thường gặp",
-      "sources": [
-        "S2",
-        "S7",
-        "S14"
-      ],
-      "layout": "card-grid",
-      "tone": "light",
-      "bullets": [
-        "Hạnh nhân: tổn thương hai bên đi kèm thiếu trạng thái sợ (SM)",
-        "Hải mã: vẫn cần cho tạo trí nhớ tường thuật mới (H.M.)",
-        "Nhân accumbens: vẫn hoạt động khi chờ tiền thưởng"
-      ],
-      "notes": "Phản bác một hiểu lầm không có nghĩa là bỏ hết điều nó nói. Ba phần đúng cần giữ. Một, tổn thương hạnh nhân hai bên đi kèm thiếu trạng thái sợ ở bệnh nhân SM, nên hạnh nhân vẫn quan trọng cho nỗi sợ. Hai, hải mã vẫn cần cho tạo trí nhớ tường thuật mới, như ca H.M. cho thấy. Ba, nhân accumbens vẫn hoạt động khi người ta chờ tiền thưởng. Cách nói đúng mức: những cấu trúc này quan trọng cho các việc ấy, nhưng không phải nơi duy nhất làm việc ấy, và còn làm những việc khác.",
-      "chapter": "Làm việc cùng nhau"
-    },
-    {
-      "title": "Câu nên thay cho \"vùng X là trung tâm của Y\"",
-      "section": "Những hiểu lầm thường gặp",
-      "sources": [
-        "S4",
-        "S7"
-      ],
-      "layout": "explainer",
-      "tone": "light",
-      "bullets": [
-        "Câu cũ: vùng X là trung tâm của Y",
-        "Câu mới: vùng X tham gia vào Y, cùng vùng khác",
-        "Tranh luận đầy đủ: xem L09"
-      ],
-      "body": "Suy luận của người viết: thay \"vùng X là trung tâm của Y\" bằng \"vùng X tham gia vào Y, cùng nhiều vùng khác\". Cơ sở là chương 10.4 của giáo trình: nhiều cấu trúc như hạnh nhân là **phức hợp** gồm nhiều nhóm nhân làm việc khác nhau, và hạnh nhân còn hoạt động khi không chắc chắn và với cảm xúc tích cực [S4]. Phần đúng vẫn giữ: tổn thương hạnh nhân hai bên đi kèm thiếu trạng thái sợ ở bệnh nhân SM [S7].",
-      "notes": "Câu thay thế để người học mang về. Thay vì \"vùng X là trung tâm của Y\", hãy nói \"vùng X tham gia vào Y, cùng nhiều vùng khác\". Câu thay thế là cách diễn đạt của người viết, dựa trên chương 10.4 của giáo trình: các cấu trúc là phức hợp nhiều nhân, làm nhiều việc. Lần tới đọc tin \"nhà khoa học tìm ra vùng não của Y\", hãy tự hỏi vùng đó còn làm gì khác, và Y còn cần những vùng nào nữa. Phần đúng vẫn giữ: ca SM cho thấy hạnh nhân quan trọng cho nỗi sợ. Tranh luận khoa học về cảm xúc và vùng não để dành cho L09.",
-      "chapter": "Làm việc cùng nhau"
-    },
-    {
-      "title": "Sáu điều cần nhớ",
-      "section": "Điều cần nhớ",
-      "sources": [
-        "S1",
-        "S2",
-        "S3",
-        "S4",
-        "S7",
-        "S9",
-        "S11",
-        "S13",
-        "S16"
-      ],
-      "layout": "numbered-rows",
-      "tone": "dark",
-      "bullets": [
-        "Hệ viền là quy ước; danh sách tùy tài liệu",
-        "Hạnh nhân: học sợ, ký ức cảm xúc, không chỉ nỗi sợ",
-        "Hải mã: tạo trí nhớ tường thuật mới; ký ức cũ dần về vỏ não",
-        "Đồi thị: vòng hai chiều; vùng dưới đồi: hormone qua tuyến yên",
-        "Hạch nền: chọn hành động; thùy đảo, vòng đai: cơ thể, chú ý",
-        "Một cấu trúc nhiều nhân, nhiều việc; một chức năng nhiều cấu trúc"
-      ],
-      "notes": "Bài có tám điều cần nhớ; slide gộp thành sáu. Đọc như một bài tự kiểm tra: che vế sau, xem có nhớ được không. Hệ viền là quy ước. Hạnh nhân quan trọng cho học sợ, nhưng không chỉ lo nỗi sợ; hải mã cần cho tạo trí nhớ tường thuật mới, ký ức lâu năm dần về vỏ não. Đồi thị có vòng hai chiều; vùng dưới đồi điều khiển tuyến yên. Hạch nền chọn hành động; thùy đảo và vỏ vòng đai trước nối cơ thể, cảm xúc và chú ý. Một cấu trúc nhiều chức năng. Nối bài sau: L03 lập hồ sơ các chất dẫn truyền vừa nhắc; L09 ghép các cấu trúc thành mạch.",
-      "chapter": "Làm việc cùng nhau"
-    },
-    {
-      "title": "Nguồn tham khảo",
-      "section": "Nguồn tham khảo",
-      "sources": [
-        "S1",
-        "S2",
-        "S3",
-        "S4",
-        "S5",
-        "S6",
-        "S7",
-        "S8",
-        "S9",
-        "S10",
-        "S11",
-        "S12",
-        "S13",
-        "S14",
-        "S15",
-        "S16",
-        "S17",
-        "S18"
-      ],
-      "layout": "references",
-      "tone": "dark",
-      "bullets": [
-        "S1: Hove & Martinez, Biological Psychology, mục 2.6 The Brain",
-        "S2: Hove & Martinez, mục 8.3 Brain Structures in Memory",
-        "S3: Hove & Martinez, mục 10.1 Affective Neuroscience",
-        "S4: Hove & Martinez, mục 10.4 Brain Structures have Multiple Functions",
-        "S5: Hove & Martinez, mục 12.6 Post-Traumatic Stress Disorder",
-        "S6: LeDoux, Emotion circuits in the brain, Annu Rev Neurosci, 2000",
-        "S7: Feinstein và cộng sự, Current Biology, 2011",
-        "S8: Bechara và cộng sự, Science, 1995",
-        "S9: Frankland & Bontempi, Nat Rev Neurosci, 2005",
-        "S10: Sherman, The thalamus is more than just a relay, 2007",
-        "S11: Betts và cộng sự, Anatomy and Physiology 2e, mục 17.3, OpenStax",
-        "S12: Swanson, Brain Research, 2000",
-        "S13: Lanciego, Luquin, Obeso, Cold Spring Harb Perspect Med, 2012",
-        "S14: Haber & Knutson, Neuropsychopharmacology, 2010",
-        "S15: Craig, How do you feel? Interoception, Nat Rev Neurosci, 2002",
-        "S16: Bush, Luu, Posner, Trends Cogn Sci, 2000",
-        "S17: Lindquist và cộng sự, Behavioral and Brain Sciences, 2012",
-        "S18: NINDS, Brain Basics: Know Your Brain, 2025"
-      ],
-      "notes": "Đường dẫn đầy đủ của 18 nguồn ở mục Nguồn tham khảo của lesson.md. Năm nguồn đầu là giáo trình Hove và Martinez; mười ba nguồn còn lại là nguồn độc lập.",
-      "chapter": "Nguồn tham khảo"
+     "file": "images/he-vien.jpeg",
+     "alt": "Mặt cắt giữa não với các cấu trúc thường xếp vào hệ viền",
+     "credit": "Wikimedia, giấy phép theo sách CC BY-NC-SA; Hove & Martinez, Hình 19 (chương 2.6)",
+     "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-brain/"
     }
-  ]
+   ],
+   "notes": "Hình giáo trình dùng cho mục hệ viền. Chỉ cho người học các nhãn: hồi đai cong ở phía trên, đồi thị ở giữa, vùng dưới đồi ngay dưới đồi thị, tuyến yên treo bên dưới, hạnh nhân và hải mã ở thấp. Các nhãn này được nói kỹ ở những trang sau. Chỗ dễ nhầm: trên mặt cắt giữa, hạnh nhân và hải mã được vẽ chồng lên, nhưng thật ra chúng nằm sâu trong thùy thái dương giữa ở hai bên não. Hình chỉ cho thấy vị trí; chức năng nằm ở các phần sau.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "Cùng những ga ấy, hai cách xếp danh sách",
+   "section": "Hệ viền là gì và vì sao chỉ là một quy ước",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Theo phát triển phôi: não trung gian (đồi thị, vùng dưới đồi); đại não dưới vỏ (hải mã, hạnh nhân, hạch nền)",
+    "Theo chức năng: hay cùng lo cảm xúc, trí nhớ; hình của giáo trình ghi thêm đồi thị, vùng dưới đồi, tuyến yên"
+   ],
+   "notes": "Giáo trình nhắc rằng việc gọi tên các phần não trong lịch sử không nhất quán, và dẫn Swanson năm 2000. Slide cho thấy vì sao. Chia theo phát triển phôi thì đồi thị và vùng dưới đồi thuộc não trung gian, còn hải mã, hạnh nhân, hạch nền là cấu trúc dưới vỏ của đại não. Chia theo chức năng thì người ta gom những cấu trúc hay cùng tham gia cảm xúc và trí nhớ. Hai danh sách khác nhau và không cái nào sai. Đó là lý do tên bài thêm \"các nhân nằm sâu\": đồi thị, hạch nền và thùy đảo không phải lúc nào cũng được xếp vào hệ viền.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "Hạnh nhân giúp học nỗi sợ",
+   "section": "Hạnh nhân (amygdala)",
+   "sources": [
+    "S1",
+    "S2",
+    "S6"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Âm thanh đi kèm sốc nhẹ",
+    "Chuột học sợ âm thanh ấy",
+    "Làm chết tế bào nhân bên: ký ức sợ mờ đi",
+    "LeDoux: hạnh nhân là một thành phần quan trọng của hệ thống ký ức sợ"
+   ],
+   "notes": "Bắt đầu bằng vị trí, rồi đến vai trò. Nhấn vào chữ \"một thành phần quan trọng của hệ thống\" trong tổng kết của LeDoux: ông không nói hạnh nhân là cả hệ thống. Điều kiện hóa sợ là thí nghiệm ở chuột: một âm thanh đi kèm sốc nhẹ, rồi về sau chỉ âm thanh cũng đủ gây phản ứng sợ. Giáo trình kể lại thí nghiệm của Josselyn: làm chết tế bào nhân bên của hạnh nhân thì ký ức sợ đó mờ đi. Mức chắc chắn: giáo khoa, bằng chứng ở động vật. Câu hỏi hạnh nhân có phải \"trung tâm sợ\" hay không được bàn ở mục hiểu lầm. Ảnh chụp não ở người còn đang tranh luận: Lindquist và cộng sự thấy hạnh nhân tăng hoạt động khi người ta nhận ra nỗi sợ, nhưng không đặc hiệu cho nỗi sợ.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "Bên trong hạt hạnh có nhiều phòng",
+   "section": "Hạnh nhân (amygdala)",
+   "sources": [
+    "S1",
+    "S2",
+    "S4"
+   ],
+   "layout": "connection-diagram",
+   "tone": "dark",
+   "bullets": [
+    "Vùng đáy bên: noradrenaline giúp củng cố ký ức cảm xúc (ở chuột)",
+    "Nhân trung tâm: tới thân não, biểu hiện cảm xúc",
+    "Nhân đáy: tới thể vân, chạy tới chỗ an toàn",
+    "Không chỉ sợ: còn hoạt động khi không chắc chắn, với cảm xúc tích cực"
+   ],
+   "notes": "Hình là một hạt hạnh cắt ngang, mỗi ô là một phòng; vị trí các phòng chỉ là sơ đồ. hạnh nhân là một phức hợp, ở linh trưởng không phải người chia được thành 13 nhân và vùng vỏ. Nhân trung tâm gửi tín hiệu xuống thân não cho biểu hiện cảm xúc và phản ứng sinh lý; nhân đáy nối với thể vân cho hành động như chạy về chỗ an toàn. Noradrenaline được giải phóng khi có sự kiện cảm xúc; thí nghiệm tiêm noradrenaline là ở chuột. Hồ sơ đầy đủ ở L03. Ý về tổn thương là mô tả chung của giáo trình; ca bệnh cụ thể ở slide bằng chứng.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "Bốn đường vào, nhiều đường ra",
+   "section": "Hạnh nhân (amygdala)",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Vào: vỏ cảm giác, vỏ trước trán, hải mã, thân não",
+    "Hạnh nhân",
+    "Ra: vùng dưới đồi, đổi việc tiết hormone",
+    "Ra: thân não, đứng sững, hệ giao cảm",
+    "Ra: thùy trán, hải mã, hạch nền, đồi thị"
+   ],
+   "notes": "Sơ đồ ở mức cấu trúc, không phải mạch sợ đầy đủ (để dành cho L09). Giáo trình mô tả: hạnh nhân nhận tín hiệu từ vỏ cảm giác, vỏ trước trán, hải mã và thân não, nên ghép được tình huống, bối cảnh, ký ức và trạng thái cơ thể. Đầu ra đi tới thùy trán, hải mã, hạch nền, đồi thị và vùng dưới đồi. Ví dụ của giáo trình: một kích thích từng đi với hình phạt có thể đổi việc tiết hormone qua vùng dưới đồi, gây đứng sững, và kích hoạt hệ thần kinh giao cảm qua thân não. Mức chắc chắn: giáo khoa.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "Khối tím nhỏ, chôn sâu bên dưới",
+   "section": "Hạnh nhân (amygdala)",
+   "sources": [
+    "S2"
+   ],
+   "layout": "figure",
+   "tone": "dark",
+   "bullets": [
+    "Hạnh nhân (amygdala), được tô tím",
+    "Vỏ não, thùy thái dương, phần giữa",
+    "Quan trọng cho cả ký ức cảm xúc"
+   ],
+   "images": [
+    {
+     "file": "images/hanh-nhan-gray.png",
+     "alt": "Lát cắt đứng ngang của não, hạnh nhân tô tím",
+     "credit": "Henry Gray, Anatomy of the Human Body (1918), Public Domain; Hove & Martinez, Hình 10 (chương 8.3)",
+     "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-3-brain-structures-in-memory/"
+    }
+   ],
+   "notes": "Hình là một lát cắt đứng ngang (coronal). Mũi tên chỉ khối tô tím: đó là hạnh nhân, nằm sâu ở phần dưới, bên trong thùy thái dương. Đây là hình vẽ tay từ sách giải phẫu Gray năm 1918, nay thuộc phạm vi công cộng. Hình chỉ vẽ một nửa não, nên chỉ thấy một hạnh nhân; nửa bên kia có một khối tương ứng. Giáo trình đặt hình trong mục ký ức cảm xúc của chương trí nhớ, nhắc rằng hạnh nhân quan trọng cho ký ức cảm xúc chứ không chỉ cho phản ứng tức thì.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "Hai ga hỏng, hai kiểu trục trặc",
+   "section": "Hạnh nhân (amygdala)",
+   "sources": [
+    "S7",
+    "S8"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Bechara 1995: tổn thương hạnh nhân, không học phản ứng tự động nhưng kể lại được; hải mã thì ngược lại; cả hai thì mất cả hai",
+    "Feinstein 2011: SM không lần nào biểu hiện sợ, vẫn cảm nhận các cảm xúc khác"
+   ],
+   "notes": "Hai nghiên cứu bệnh nhân. Bechara và cộng sự năm 1995 mô tả một phân ly kép (double dissociation): người bị tổn thương chọn lọc hạnh nhân hai bên không học được phản ứng tự động có điều kiện, nhưng vẫn kể lại được hình ảnh hay âm thanh nào đã được ghép với kích thích gây phản ứng; người tổn thương hải mã hai bên thì ngược lại. Feinstein và cộng sự năm 2011 nghiên cứu SM, người có tổn thương khu trú ở hạnh nhân hai bên: với rắn, nhện, nhà ma và phim, bà không biểu hiện sợ nhưng vẫn cảm nhận các cảm xúc khác. Chỗ dễ nhầm: đây là tổn thương, không phải mất hẳn cấu trúc; và vài ca bệnh không đủ để vẽ toàn bộ mạch. Người tổn thương cả hai thì không học được cả hai.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "Hải mã gắn chuyện vào nơi và lúc",
+   "section": "Hải mã (hippocampus)",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Bản đồ trong đầu: tế bào vị trí (place cells)",
+    "Buộc ba thứ vào nhau: việc gì, ở đâu, lúc nào",
+    "Củng cố trí nhớ tường thuật: kể lại được",
+    "Không phải \"ổ cứng\" giữ mọi ký ức mãi mãi"
+   ],
+   "notes": "Hải mã là bộ phận có bằng chứng lâu đời nhất trong bài, nhờ bệnh nhân H.M. Nhấn vào chữ \"gắn kết quan hệ\": hải mã gắn sự việc với nơi chốn và thời điểm, và về sau nhớ lại bối cảnh giúp gợi ra sự việc. Trí nhớ tường thuật là trí nhớ về sự việc và kiến thức mà ta kể lại được. Ở chuột cống và chuột nhắt, nhiều nơron hải mã là tế bào vị trí, phát xung khi con vật đi qua một chỗ nhất định; đó là bằng chứng ở động vật. Chỗ dễ nhầm: hải mã cần cho tạo trí nhớ tường thuật mới, nhưng không phải nơi giữ mọi ký ức mãi mãi. Hai việc khác của hải mã là củng cố trí nhớ và tạo bản đồ trong đầu về thế giới. Hình mê cung và các chấm chỉ là sơ đồ.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "Con cá ngựa nối với cả mạng lưới",
+   "section": "Hải mã (hippocampus)",
+   "sources": [
+    "S1",
+    "S2",
+    "S5",
+    "S9",
+    "S14",
+    "S18"
+   ],
+   "layout": "connection-diagram",
+   "tone": "light",
+   "bullets": [
+    "Hai chiều với hạnh nhân; tới thể vân bụng",
+    "Tổn thương: suy giảm trí nhớ, sớm trong bệnh Alzheimer",
+    "Giả thuyết: noradrenaline có thể chuyển việc xử lý khỏi hải mã",
+    "NINDS: người lập chỉ mục"
+   ],
+   "notes": "Hải mã thuộc một cụm lớn hơn, thùy thái dương giữa, với ba vùng vỏ lân cận. Theo Haber và Knutson, hải mã gửi tín hiệu dày đặc tới thể vân bụng. Về chất dẫn truyền, nguồn đã đọc không nêu riêng; giáo trình chỉ ghi một giả thuyết rằng noradrenaline khi bị đe dọa có thể chuyển xử lý ra khỏi hải mã. Quên thuận chiều nghĩa là không tạo được ký ức mới kể từ lúc tổn thương. Quan hệ giữa hải mã và PTSD trong bài là quan hệ đi kèm, không phải nguyên nhân. NINDS gọi hải mã là người lập chỉ mục: gửi ký ức tới đúng phần vỏ não để lưu lâu dài và lấy lại khi cần.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "H.M.: một ca mổ, hai loại trí nhớ tách ra",
+   "section": "Hải mã (hippocampus)",
+   "sources": [
+    "S2"
+   ],
+   "layout": "timeline",
+   "tone": "dark",
+   "bullets": [
+    "1926: ra đời",
+    "1953: ca mổ, cắt khoảng 8 cm thùy thái dương giữa",
+    "Sau mổ: quên thuận chiều",
+    "Vẫn học được kỹ năng vẽ theo gương",
+    "2008: qua đời"
+   ],
+   "notes": "Kể ca H.M. theo thời gian. Henry Molaison bị động kinh nặng, thuốc không đỡ. Năm 1953 bác sĩ William Scoville cắt bỏ khoảng 8 cm thùy thái dương giữa hai bên, gồm một phần hạnh nhân và phần lớn hải mã. Sau mổ, ông bị quên thuận chiều: không tạo được trí nhớ tường thuật mới. Brenda Milner cho ông tập vẽ theo hình trong gương: qua nhiều ngày ông làm nhanh hơn mười lần và giữ kỹ năng đến một năm, dù lần nào cũng quên đã gặp bà. Chỗ dễ nhầm: ca này không nói hải mã là \"trung tâm trí nhớ\"; nó cho thấy có nhiều loại trí nhớ, dựa vào những hệ khác nhau.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "Nhìn là hiểu vì sao tên \"cá ngựa\"",
+   "section": "Hải mã (hippocampus)",
+   "sources": [
+    "S2"
+   ],
+   "layout": "figure",
+   "tone": "light",
+   "bullets": [
+    "Hải mã người (hippocampus)",
+    "Cá ngựa (seahorse)",
+    "Tên chỉ tả hình dạng, không nói gì về việc nó làm"
+   ],
+   "images": [
+    {
+     "file": "images/hai-ma-ca-ngua.jpeg",
+     "alt": "Hải mã người đặt cạnh một con cá ngựa",
+     "credit": "Laszlo Seress, giấy phép theo sách CC BY-SA; Hove & Martinez, Hình 4 (chương 8.3)",
+     "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-3-brain-structures-in-memory/"
+    }
+   ],
+   "notes": "Hình đặt một hải mã người đã bóc tách cạnh một con cá ngựa. Tên gọi chỉ là phép so sánh hình dạng, không nói gì về chức năng. Tác giả hình là Laszlo Seress, giấy phép theo sách là CC BY-SA. Mỗi bên não có một hải mã, nằm sâu trong thùy thái dương giữa. Nối với slide trước: phần bị cắt bỏ ở H.M. gồm phần lớn cấu trúc này ở cả hai bên não, và hậu quả là quên thuận chiều.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "Sau ca mổ: ngăn nào trống, ngăn nào còn?",
+   "section": "Hải mã (hippocampus)",
+   "sources": [
+    "S2",
+    "S8"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Mất: trí nhớ tường thuật mới; nhiều ký ức trong hai năm trước ca mổ",
+    "Còn: trí thông minh, ngôn ngữ, ký ức thời thơ ấu, học kỹ năng vận động"
+   ],
+   "notes": "Đây là bằng chứng chính cho ý \"có nhiều loại trí nhớ\". Tủ bên trái, các ngăn trống: H.M. không học được nghĩa của từ mới như \"granola\", và nhiều ký ức trong hai năm trước mổ mất hẳn; mất trí nhớ có phân bậc theo thời gian, ký ức gần cuộc mổ mất nhiều hơn ký ức xa. Tủ bên phải: trí thông minh, ngôn ngữ, ký ức thời thơ ấu và khả năng học kỹ năng vận động còn nguyên. Kết quả của Bechara khớp với điều này: tổn thương hải mã cho kết quả ngược với tổn thương hạnh nhân. Mức chắc chắn: giáo khoa.",
+   "chapter": "HỆ VIỀN, HẠNH NHÂN VÀ HẢI MÃ"
+  },
+  {
+   "title": "Đồi thị: tin đi lên, và cả đi xuống",
+   "section": "Đồi thị (thalamus)",
+   "sources": [
+    "S1",
+    "S10"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Nhìn, nghe, nếm, chạm đi vào; ngửi là ngoại lệ",
+    "Đồi thị",
+    "Vỏ não",
+    "Vỏ gửi xuống, tạo thành vòng",
+    "Giả thuyết của Sherman: phần lớn đồi thị nối vùng vỏ với vùng vỏ"
+   ],
+   "notes": "Đồi thị thường được giới thiệu như trạm chuyển tiếp, và điều đó đúng một nửa. Nửa thứ nhất: mọi giác quan trừ khứu giác đều có một nhân đồi thị chuyển tín hiệu lên vỏ. Nửa còn lại: vỏ não gửi tín hiệu ngược xuống, tạo vòng đồi thị - vỏ não, tham gia trí nhớ, chú ý, vận động và ra quyết định. Riêng việc chuyển giữa ngủ và thức, giáo trình gán cho đồi thị vì nó là nút cảm giác. Sherman đề xuất phần lớn đồi thị là chuyển tiếp bậc cao, nối vùng vỏ này với vùng vỏ khác; ông nói rõ đây là giả thuyết. Bốn biểu tượng nhìn, nghe, nếm, chạm chỉ là ví dụ.",
+   "chapter": "ĐỒI THỊ, VÙNG DƯỚI ĐỒI VÀ HẠCH NỀN"
+  },
+  {
+   "title": "Mỗi nhân đồi thị lo một loại tin",
+   "section": "Đồi thị (thalamus)",
+   "sources": [
+    "S1",
+    "S10",
+    "S18"
+   ],
+   "layout": "layers",
+   "tone": "dark",
+   "bullets": [
+    "Thể gối ngoài: tin từ mắt",
+    "Thể gối trong: tin từ tai",
+    "Nhân pulvinar: tin từ vỏ sang vỏ",
+    "Lớp 4: nhận tin từ đồi thị",
+    "Lớp 5, 6: gửi tin ra khỏi vỏ",
+    "Khi tổn thương: chưa rõ trong nguồn đã đọc"
+   ],
+   "notes": "Hai ô nét đứt là chỗ chưa rõ: các nguồn đã đọc không nêu chất dẫn truyền riêng của đồi thị và không mô tả hội chứng tổn thương cụ thể. Bài có một đoạn suy luận của người viết về hậu quả có thể có, ghi rõ là suy luận. Phần có nguồn chắc nhất là các nhân chuyên biệt như thể gối ngoài cho thị giác, thể gối trong cho thính giác, và nhân pulvinar mà Sherman dùng làm ví dụ cho chuyển tiếp bậc cao. Vỏ não phần lớn có sáu lớp nơron, và lớp 4 là lớp nhận tín hiệu từ đồi thị.",
+   "chapter": "ĐỒI THỊ, VÙNG DƯỚI ĐỒI VÀ HẠCH NỀN"
+  },
+  {
+   "title": "Hai loại chuyến tàu qua đồi thị",
+   "section": "Đồi thị (thalamus)",
+   "sources": [
+    "S10"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Bậc một: tin từ dưới vỏ đi lên, ví dụ võng mạc tới thể gối ngoài",
+    "Bậc cao: tin từ vỏ này sang vỏ khác, ví dụ nhân pulvinar"
+   ],
+   "notes": "Sherman chia các nhân đồi thị theo nguồn của tín hiệu chính. Bậc một nhận tín hiệu từ dưới vỏ, như võng mạc với thể gối ngoài. Bậc cao nhận tín hiệu từ một vùng vỏ rồi chuyển sang vùng vỏ khác, ví dụ nhân pulvinar. Ông đề xuất phần lớn đồi thị là bậc cao, nên một phần lớn việc các vùng vỏ nói chuyện với nhau có thể đi vòng qua đồi thị. Mức chắc chắn: cách chia này là của Sherman; ý \"phần lớn là bậc cao\" là giả thuyết, chính ông ghi cần thêm dữ liệu. Chỗ dễ nhầm: tên \"pulvinar\" không liên quan đến \"thể gối\".",
+   "chapter": "ĐỒI THỊ, VÙNG DƯỚI ĐỒI VÀ HẠCH NỀN"
+  },
+  {
+   "title": "Đi theo tia sáng: từ mắt lên vỏ não",
+   "section": "Đồi thị (thalamus)",
+   "sources": [
+    "S1"
+   ],
+   "layout": "figure",
+   "tone": "dark",
+   "bullets": [
+    "Võng mạc, dây thần kinh thị giác",
+    "Thể gối ngoài của đồi thị (LGN)",
+    "Vỏ thị giác sơ cấp (V1)",
+    "Xanh: vùng nhìn bên trái; đỏ: vùng nhìn bên phải"
+   ],
+   "images": [
+    {
+     "file": "images/duong-thi-giac.jpeg",
+     "alt": "Đường thị giác từ mắt qua thể gối ngoài của đồi thị tới vỏ thị giác",
+     "credit": "Wikipedia, giấy phép theo sách CC BY-SA; Hove & Martinez, Hình 22B (chương 2.6)",
+     "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-brain/"
+    }
+   ],
+   "notes": "Ví dụ rõ nhất của chuyển tiếp bậc một. Tín hiệu đi từ võng mạc theo dây thần kinh thị giác tới thể gối ngoài của đồi thị, rồi lên vỏ thị giác sơ cấp. Màu xanh là đường của thị trường trái, màu đỏ là thị trường phải, đúng như chú thích của giáo trình. Chỗ dễ nhầm: hình chỉ vẽ chiều đi lên; nó không vẽ các sợi đi xuống từ vỏ về đồi thị, vốn là nửa còn lại của câu chuyện ở slide trước. Khứu giác là giác quan duy nhất không có nhân đồi thị như vậy. Thị trường (visual field) ở đây là vùng nhìn thấy; slide ghi là vùng nhìn bên trái và bên phải.",
+   "chapter": "ĐỒI THỊ, VÙNG DƯỚI ĐỒI VÀ HẠCH NỀN"
+  },
+  {
+   "title": "Một nhạc trưởng nhỏ, hai cách gửi hormone",
+   "section": "Vùng dưới đồi (hypothalamus) và tuyến yên",
+   "sources": [
+    "S11"
+   ],
+   "layout": "layers",
+   "tone": "light",
+   "bullets": [
+    "Vùng dưới đồi: vừa là mô thần kinh, vừa tiết hormone",
+    "Thùy trước tự làm hormone: nhận lệnh theo đường máu",
+    "Thùy sau chỉ giữ và tiết: nhận oxytocin, ADH theo sợi trục",
+    "Mất nước, thùy sau tiết ADH, thận giữ nước"
+   ],
+   "notes": "Mở mục bằng cơ chế giáo khoa nhất, đọc từ trên xuống. Vùng dưới đồi điều khiển hai thùy tuyến yên theo hai cách. Thùy sau thực ra không tự làm hormone: oxytocin và ADH được làm ở nhân cạnh não thất và nhân trên thị, đi dọc sợi trục xuống thùy sau, rồi được tiết vào máu. Thùy trước tự làm hormone, nhưng bị điều khiển bởi hormone giải phóng và ức chế của vùng dưới đồi, đi qua hệ cửa tuyến yên. Ví dụ của OpenStax: khi mất nước, tế bào cảm nhận trong vùng dưới đồi báo cho thùy sau tiết ADH, giúp thận giữ nước. Mức chắc chắn: giáo khoa.",
+   "chapter": "ĐỒI THỊ, VÙNG DƯỚI ĐỒI VÀ HẠCH NỀN"
+  },
+  {
+   "title": "Cỡ hạt ngọc trai, việc của cả cơ thể",
+   "section": "Vùng dưới đồi (hypothalamus) và tuyến yên",
+   "sources": [
+    "S1",
+    "S11",
+    "S18"
+   ],
+   "layout": "connection-diagram",
+   "tone": "dark",
+   "bullets": [
+    "Cỡ một hạt ngọc trai",
+    "Tâm trạng, phát triển, tăng trưởng, sinh sản",
+    "Vừa chuyển tin, vừa tiết hormone",
+    "Không tự \"tạo ra cảm xúc\""
+   ],
+   "notes": "Vùng dưới đồi nhỏ, NINDS ví cỡ một hạt ngọc trai, nhưng nối với thân não, vỏ não, hải mã, hạnh nhân và đồi thị. Đặc điểm khiến nó khác các bộ phận khác: nó vừa là mô thần kinh vừa tiết hormone. Tuyến yên treo bên dưới bằng cái phễu. Chỗ dễ nhầm: \"điều hòa xung lực và động lực\" không có nghĩa vùng dưới đồi tự tạo ra cảm xúc; giáo trình chương 10.1 nói cảm xúc là hoạt động của mạng lưới. Trục căng thẳng HPA chỉ nhắc ở đây; nội dung đầy đủ ở L05. Hormone do nó điều hòa quan trọng cho tâm trạng, phát triển, tăng trưởng và sinh sản.",
+   "chapter": "ĐỒI THỊ, VÙNG DƯỚI ĐỒI VÀ HẠCH NỀN"
+  },
+  {
+   "title": "Nhỏ mà nối năm nơi, dẫn tới nhiều tuyến",
+   "section": "Vùng dưới đồi (hypothalamus) và tuyến yên",
+   "sources": [
+    "S1",
+    "S3",
+    "S11"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Nối thân não, vỏ não, hải mã, hạnh nhân, đồi thị",
+    "Nhân cạnh não thất làm oxytocin; nhân trên thị làm ADH",
+    "Suy luận của người viết: hỏng ở đây có thể kéo nhiều tuyến nội tiết đổ theo",
+    "Hội chứng tổn thương cụ thể: chưa rõ"
+   ],
+   "notes": "OpenStax nêu hai nhân làm hormone cho thùy sau tuyến yên; Swanson đề xuất một cột điều khiển hành vi gồm nhiều nhân vùng dưới đồi, nối xuống liềm đen và vùng mái bụng ở não giữa. Khác các bộ phận khác, vùng dưới đồi tiết hormone: oxytocin và ADH, còn gọi vasopressin. Hormone khác chất dẫn truyền thế nào thì xem L03; oxytocin trong cảm xúc xem L10. Hậu quả tổn thương chưa rõ trong nguồn đã đọc; bài chỉ có một suy luận của người viết rằng rối loạn ở đây có thể kéo theo nhiều tuyến nội tiết.",
+   "chapter": "ĐỒI THỊ, VÙNG DƯỚI ĐỒI VÀ HẠCH NỀN"
+  },
+  {
+   "title": "Swanson: phần trước lo ăn uống, phần sau lo đi tìm",
+   "section": "Vùng dưới đồi (hypothalamus) và tuyến yên",
+   "sources": [
+    "S12"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Hầu như mọi phần của hai bán cầu gửi tín hiệu xuống",
+    "Phần trước: ăn uống, tự vệ, sinh sản",
+    "Phần sau: khám phá, tìm kiếm",
+    "Nối tiếp xuống liềm đen, vùng mái bụng",
+    "Giả thuyết: mạch vận hành thế nào còn phải xác định"
+   ],
+   "notes": "Slide này nói vai trò hành vi của vùng dưới đồi theo đề xuất của Swanson năm 2000. Cột điều khiển hành vi gồm nhiều nhân vùng dưới đồi, nối xuống liềm đen và vùng mái bụng. Phần trước lo ăn uống và hành vi xã hội như tự vệ, sinh sản; phần sau lo hành vi khám phá, tìm kiếm cần cho mọi mục tiêu. Hầu như mọi phần của hai bán cầu gửi tín hiệu xuống cột này. Mức chắc chắn: giả thuyết có cơ sở giải phẫu; Swanson ghi rõ động học của mạch còn phải xác định.",
+   "chapter": "ĐỒI THỊ, VÙNG DƯỚI ĐỒI VÀ HẠCH NỀN"
+  },
+  {
+   "title": "Hạch nền chọn hành động, như bẻ ghi tàu",
+   "section": "Hạch nền (basal ganglia) và nhân accumbens",
+   "sources": [
+    "S1",
+    "S2",
+    "S13"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Mê cung chữ T: chuột bị tổn thương thể vân làm kém việc chọn ngả theo âm thanh",
+    "Mô hình hai đường: trực tiếp như nhả phanh, gián tiếp như đạp phanh (diễn giải của người viết)"
+   ],
+   "notes": "Hạch nền là nhóm nhân, không phải một khối. Chỗ cần giải thích: hạch nền nằm trong một vòng: vỏ não, hạch nền, đồi thị, rồi quay lại vỏ não. Mô hình cổ điển có hai đường ngược nhau; theo diễn giải của người viết, đường trực tiếp như nhả phanh, đường gián tiếp như đạp phanh. Thí nghiệm mê cung chữ T ở chuột cho thấy thể vân cần cho học thói quen để được thưởng. Lanciego và cộng sự ghi mô hình hai đường đã được sửa và mở rộng. Mức chắc chắn: giáo khoa, có bằng chứng động vật. Theo định nghĩa truyền thống, hạch nền gồm nhân đuôi, bèo sẫm và cầu nhạt.",
+   "chapter": "ĐỒI THỊ, VÙNG DƯỚI ĐỒI VÀ HẠCH NỀN"
+  },
+  {
+   "title": "Khi thể vân cạn dopamine",
+   "section": "Hạch nền (basal ganglia) và nhân accumbens",
+   "sources": [
+    "S1",
+    "S13",
+    "S18"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Tế bào phần đặc liềm đen chết đi",
+    "Thể vân thiếu dopamine",
+    "Parkinson: run, cứng cơ, dáng đi cứng, lê bước",
+    "Đây là mức cơ chế, không phải hướng dẫn chẩn đoán"
+   ],
+   "notes": "Nơron chính của thể vân, nơron gai cỡ trung, dùng GABA nên có tác dụng ức chế; dopamine đến từ phần đặc của liềm đen. Theo Lanciego và cộng sự, thể vân thiếu dopamine do tế bào phần đặc liềm đen chết đi là nguyên nhân của các đặc điểm lâm sàng chính của Parkinson; giáo trình kể thêm Huntington, tâm thần phân liệt, hội chứng Tourette, rối loạn ám ảnh cưỡng chế và nghiện, ở mức mất cân bằng giữa kích thích và ức chế. Đây là mức cơ chế, không phải hướng dẫn chẩn đoán. Chỗ dễ nhầm: nhân dưới đồi thị là một nhân của hệ vận động, khác với vùng dưới đồi.",
+   "chapter": "ĐỒI THỊ, VÙNG DƯỚI ĐỒI VÀ HẠCH NỀN"
+  },
+  {
+   "title": "Vòng tàu: vỏ não, hạch nền, đồi thị, về vỏ",
+   "section": "Hạch nền (basal ganglia) và nhân accumbens",
+   "sources": [
+    "S1",
+    "S13"
+   ],
+   "layout": "connection-diagram",
+   "tone": "light",
+   "bullets": [
+    "Vỏ não: ra tín hiệu",
+    "Thể vân: đầu vào, dùng GABA",
+    "Nhân đầu ra: kìm đồi thị",
+    "Đồi thị: gửi lên vỏ"
+   ],
+   "notes": "Sơ đồ vòng mà giáo trình mô tả. Đi theo mũi tên: vỏ não gửi tín hiệu vào thể vân, là nhân đầu vào; thể vân tác động lên các nhân đầu ra, gồm phần trong của cầu nhạt và phần lưới của liềm đen; đầu ra kìm đồi thị; đồi thị gửi lên vỏ, khép vòng. Theo Lanciego, đường trực tiếp làm giảm hoạt động ức chế thường trực của các nhân đầu ra; đường gián tiếp đi qua phần ngoài cầu nhạt rồi gỡ ức chế nhân dưới đồi thị. Ý \"nhả phanh, đạp phanh\" là diễn giải của người viết theo mô hình.",
+   "chapter": "ĐỒI THỊ, VÙNG DƯỚI ĐỒI VÀ HẠCH NỀN"
+  },
+  {
+   "title": "Tìm phần đỏ: hạch nền nhìn từ bên cạnh",
+   "section": "Hạch nền (basal ganglia) và nhân accumbens",
+   "sources": [
+    "S1"
+   ],
+   "layout": "figure",
+   "tone": "dark",
+   "bullets": [
+    "Nhân đuôi, cầu nhạt, bèo sẫm",
+    "Đồi thị",
+    "Liềm đen",
+    "Nhân accumbens cũng tô đỏ"
+   ],
+   "images": [
+    {
+     "file": "images/hach-nen.png",
+     "alt": "Hạch nền và các cấu trúc liên quan nhìn từ bên cạnh",
+     "credit": "Wikimedia, giấy phép theo sách CC BY-NC-SA; Hove & Martinez, Hình 21 (chương 2.6)",
+     "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-brain/"
+    }
+   ],
+   "notes": "Hình của giáo trình tô hạch nền màu đỏ và các cấu trúc liên quan màu xanh. Chỉ cho người học: nhân đuôi cong ở phía trên; bèo sẫm và cầu nhạt ở giữa; nhân accumbens ở phía trước, thấp; liềm đen ở não giữa, bên dưới. Hình còn hai nhãn không nói trong bài là củ khứu và cầu nhạt bụng. Chỗ đáng chú ý: hình tô nhân accumbens màu đỏ như hạch nền, trong khi định nghĩa truyền thống của giáo trình chỉ kể nhân đuôi, bèo sẫm, cầu nhạt; đây là thêm một ví dụ cho chuyện danh sách tùy tài liệu.",
+   "chapter": "ĐỒI THỊ, VÙNG DƯỚI ĐỒI VÀ HẠCH NỀN"
+  },
+  {
+   "title": "Nhân accumbens sáng khi chờ thưởng",
+   "section": "Hạch nền (basal ganglia) và nhân accumbens",
+   "sources": [
+    "S14"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Chờ tiền thưởng: hoạt động ưu tiên",
+    "Chờ khoản lỗ: không thấy như vậy"
+   ],
+   "notes": "Nhân accumbens là lý do hạch nền có mặt trong các bài về động lực. Haber và Knutson mô tả nó là một phần nhỏ phía trước, bụng - giữa của thể vân, thuộc thể vân bụng; thể vân bụng nhận tín hiệu từ vỏ trước trán bụng - giữa, vỏ ổ mắt và phần lưng vỏ vòng đai trước, và chỉ thể vân bụng nhận tín hiệu dày đặc từ hạnh nhân và hải mã. Ở người, nhân accumbens hoạt động ưu tiên khi chờ tiền thưởng, không khi chờ khoản lỗ. Chỗ dễ nhầm: điều này không biến nó thành \"trung tâm khoái lạc\". Mạch phần thưởng và \"muốn khác thích\" ở L05.",
+   "chapter": "ĐỒI THỊ, VÙNG DƯỚI ĐỒI VÀ HẠCH NỀN"
+  },
+  {
+   "title": "Thùy đảo nghe tin từ bên trong cơ thể",
+   "section": "Thùy đảo (insula)",
+   "sources": [
+    "S1",
+    "S15"
+   ],
+   "layout": "connection-diagram",
+   "tone": "dark",
+   "bullets": [
+    "Tin từ cơ thể: đói, đau, hưng phấn, vị giác",
+    "Một trạm trung chuyển",
+    "Giả thuyết của Craig: có thể là nền cho cảm nhận chủ quan",
+    "Không phải \"vùng ghê tởm\""
+   ],
+   "notes": "Giáo trình liệt kê một danh sách chức năng rất dài cho thùy đảo; ý chung là nó nối các hệ thống lớn của não. Craig gom một phần danh sách vào khái niệm cảm nhận nội tạng: cảm nhận trạng thái sinh lý của cơ thể. Hai nguồn độc lập đi cùng hướng: Lindquist và cộng sự thấy hoạt động thùy đảo đi kèm cảm nhận nội tạng. Mức chắc chắn: danh sách chức năng là giáo khoa; ý thùy đảo là nền cho cảm nhận chủ quan là giả thuyết của Craig, chữ \"có thể\" là của chính ông. Danh sách ấy gồm vị giác, cảm nhận đói, đau, hưng phấn, biểu diễn cảm xúc, tự nhận thức, đồng cảm, dự đoán rủi ro và ý thức.",
+   "chapter": "THÙY ĐẢO VÀ HỒI ĐAI"
+  },
+  {
+   "title": "Tấm bản đồ còn nhiều ô trắng",
+   "section": "Thùy đảo (insula)",
+   "sources": [
+    "S1",
+    "S17"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Ở đâu: gấp sâu trong rãnh bên, dưới vùng nắp",
+    "Gồm những phần nào: nguồn đã đọc không chia tiểu vùng",
+    "Kết nối: rộng khắp, như một trạm trung chuyển",
+    "Chất dẫn truyền: nguồn đã đọc không nêu riêng",
+    "Khi trục trặc: được cho là liên quan tới lo âu, trầm cảm, tự kỷ, nghiện",
+    "Nối cụ thể với đâu: chưa có danh sách chi tiết"
+   ],
+   "notes": "Tấm bản đồ này có nhiều ô trắng hơn các trang khác, và giáo trình cũng nhận như vậy: thùy đảo là một trong những cấu trúc vỏ não ít được hiểu nhất. Các nguồn đã đọc toàn văn không chia tiểu vùng; Lindquist chỉ phân tích riêng phần trước. Ô \"Khi trục trặc\" dùng chữ \"được cho là liên quan\", đúng như giáo trình: lo âu, trầm cảm, khó điều hòa cảm xúc, tự kỷ, nghiện. Đó là mức liên quan, chưa phải cơ chế.",
+   "chapter": "THÙY ĐẢO VÀ HỒI ĐAI"
+  },
+  {
+   "title": "Gỡ tấm biển \"vùng ghê tởm\" xuống",
+   "section": "Thùy đảo (insula)",
+   "sources": [
+    "S17"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Hoạt động ở thùy đảo trước không đặc hiệu cho ghê tởm; hợp hơn với cách hiểu là đi kèm cảm nhận về cơ thể"
+   ],
+   "notes": "Câu này dành cho một hiểu lầm cụ thể: \"thùy đảo là vùng ghê tởm\". Lindquist và cộng sự tổng hợp các nghiên cứu ảnh chụp não và thấy hoạt động ở thùy đảo trước không đặc hiệu cho ghê tởm; kết quả phù hợp hơn với ý thùy đảo đi kèm cảm nhận nội tạng. Giáo trình cũng tự nhận thùy đảo là một trong những cấu trúc vỏ não ít được hiểu nhất, nên cần thận trọng với mọi nhãn ngắn gọn gán cho nó. Mức chắc chắn: kết quả phân tích gộp; tranh luận rộng hơn về cảm xúc và vùng não ở L09.",
+   "chapter": "THÙY ĐẢO VÀ HỒI ĐAI"
+  },
+  {
+   "title": "Mở nắp ra mới thấy hòn đảo",
+   "section": "Thùy đảo (insula)",
+   "sources": [
+    "S1"
+   ],
+   "layout": "figure",
+   "tone": "light",
+   "bullets": [
+    "Thùy đảo",
+    "Vùng nắp (operculum): vỏ trán, đỉnh, thái dương",
+    "Đậy nắp, rồi mở nắp"
+   ],
+   "images": [
+    {
+     "file": "images/thuy-dao.png",
+     "alt": "Thùy đảo phải lộ ra sau khi bỏ vùng nắp, atlas Sobotta 1908",
+     "credit": "Atlas Sobotta (1908) qua Wikipedia, giấy phép theo sách CC BY-SA; Hove & Martinez, Hình 18 (chương 2.6)",
+     "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-brain/"
+    }
+   ],
+   "notes": "Hai hình nhỏ bên trái là sơ đồ của bản slide, hình lớn từ atlas giải phẫu Sobotta năm 1908, giáo trình dùng để chỉ thùy đảo bên phải. Người vẽ đã bỏ phần vỏ trán, đỉnh và thái dương phủ lên trên, gọi là vùng nắp, nên thấy được các nếp của thùy đảo nằm bên trong. Chỗ dễ nhầm: nhìn não từ bên ngoài, bạn không thấy thùy đảo. Thùy đảo đôi khi được gọi là thùy thứ năm của vỏ não. Hình cũ nhưng dùng tốt để chỉ vị trí.",
+   "chapter": "THÙY ĐẢO VÀ HỒI ĐAI"
+  },
+  {
+   "title": "Từ \"vùng cảm xúc\" tới \"chuông báo sai\"",
+   "section": "Hồi đai và vỏ vòng đai trước",
+   "sources": [
+    "S1",
+    "S16"
+   ],
+   "layout": "timeline",
+   "tone": "dark",
+   "bullets": [
+    "Ban đầu: gắn với cảm xúc",
+    "Từ cuối thập niên 1980: có cả nhận thức",
+    "Ghi điện não (EEG): sóng điện âm ngay sau khi làm sai"
+   ],
+   "notes": "Trước hết gỡ chuyện tên: hồi đai là tên của nếp gấp, vỏ vòng đai là lớp vỏ của chính nếp ấy; hai tên chỉ cùng một vùng. Bush, Luu và Posner kể lịch sử vùng này: ban đầu nghiên cứu tổn thương gắn nó với cảm xúc; từ cuối thập niên 1980 ảnh chụp não thấy nó hoạt động trong nhiều nhiệm vụ nhận thức; rồi EEG thấy một sóng điện âm (âm ở đây là điện tích, không phải âm thanh) ngay sau khi làm sai, dẫn đến ý tưởng vùng này có thể là bộ phát hiện và sửa lỗi. Mức chắc chắn: phần lịch sử là mô tả; \"phát hiện lỗi\" và \"mạch chú ý\" là ý tưởng, giả thuyết của các tác giả. Vỏ vòng đai nói chung tham gia cảm xúc, động lực, học tập và trí nhớ.",
+   "chapter": "THÙY ĐẢO VÀ HỒI ĐAI"
+  },
+  {
+   "title": "Chiếc đai có ba túi, một nhãn phải gỡ",
+   "section": "Hồi đai và vỏ vòng đai trước",
+   "sources": [
+    "S14",
+    "S16",
+    "S17"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Chú ý: mạch điều hòa cả nhận thức lẫn cảm xúc (giả thuyết)",
+    "Báo lỗi: có thể phát hiện lỗi (ý tưởng)",
+    "Phần thưởng: một cấu trúc then chốt của mạch (tổng hợp giải phẫu)",
+    "Nhãn \"vùng buồn\" gỡ xuống"
+   ],
+   "notes": "Sau phần lịch sử, gom các nguồn thành ba vai trò, đều ở mức đề xuất hoặc tổng hợp. Một, điều hòa cả nhận thức lẫn cảm xúc qua một mạch chú ý, theo đề xuất của Bush, Luu và Posner. Hai, ý tưởng phát hiện lỗi từ sóng điện âm trên EEG ngay sau khi làm sai; các tác giả ghi sóng này chịu ảnh hưởng của cảm xúc và động lực. Ba, Haber và Knutson xếp nó vào các cấu trúc then chốt của mạch phần thưởng. Tấm nhãn gỡ xuống là phần phản bác: Lindquist và cộng sự không thấy các tiểu vùng hoạt động nhất quán hơn với nỗi buồn.",
+   "chapter": "THÙY ĐẢO VÀ HỒI ĐAI"
+  },
+  {
+   "title": "Cùng một chiếc đai, ba khúc phía trước",
+   "section": "Hồi đai và vỏ vòng đai trước",
+   "sources": [
+    "S1",
+    "S5",
+    "S14",
+    "S16",
+    "S17"
+   ],
+   "layout": "layers",
+   "tone": "dark",
+   "bullets": [
+    "Vỏ vòng đai giữa phía trước",
+    "Trước gối (pregenual)",
+    "Dưới gối (subgenual)",
+    "Gửi tin tới thể vân bụng",
+    "Chất dẫn truyền, hậu quả tổn thương: chưa rõ"
+   ],
+   "notes": "Trang này dựa nhiều vào nguồn độc lập vì giáo trình chỉ định nghĩa ngắn. Vỏ vòng đai trước là tên chung cho nhiều tiểu vùng; Lindquist và cộng sự phân tích riêng phần dưới gối, trước gối và vỏ vòng đai giữa phía trước. Phần lưng của nó gửi tín hiệu tới thể vân bụng, và Haber và Knutson xếp nó vào các cấu trúc then chốt của mạch phần thưởng (chi tiết mạch ở L05). Hậu quả tổn thương chưa rõ vì nguồn đã đọc không mô tả hậu quả tổn thương cụ thể; giáo trình chỉ xếp nó trong nhóm vùng thường liên hệ với PTSD.",
+   "chapter": "THÙY ĐẢO VÀ HỒI ĐAI"
+  },
+  {
+   "title": "Khúc vàng nằm sát vùng trước trán",
+   "section": "Hồi đai và vỏ vòng đai trước",
+   "sources": [
+    "S5"
+   ],
+   "layout": "figure",
+   "tone": "light",
+   "bullets": [
+    "Vỏ vòng đai trước (vàng)",
+    "Vỏ trước trán giữa (tím)",
+    "Hạnh nhân, hải mã",
+    "PTSD: \"liên hệ\" không có nghĩa là gây ra"
+   ],
+   "images": [
+    {
+     "file": "images/vung-ptsd.png",
+     "alt": "Vỏ trước trán, vỏ vòng đai trước, hạnh nhân và hải mã trên mặt cắt giữa",
+     "credit": "Wikipedia, giấy phép theo sách CC BY; Hove & Martinez, Hình 9 (chương 12.6)",
+     "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/post-traumatic-stress-disorder/"
+    }
+   ],
+   "notes": "Hình lấy từ chương PTSD của giáo trình, giấy phép CC BY. Nó hữu ích ở đây vì đặt vỏ vòng đai trước (vàng) cạnh vỏ trước trán giữa (tím), hạnh nhân (đỏ) và hải mã (xanh lá) trên cùng một mặt cắt giữa. Chỗ dễ nhầm: hình chỉ các vùng \"thường được liên hệ\" với PTSD, tức có liên quan trong nghiên cứu, chứ không nói chúng gây ra PTSD. PTSD là rối loạn căng thẳng sau sang chấn. Ba vùng trên hình, trừ vỏ trước trán giữa, sẽ gặp lại trong tình huống tiếng chó sủa.",
+   "chapter": "THÙY ĐẢO VÀ HỒI ĐAI"
+  },
+  {
+   "title": "Một tiếng chó sủa chạy qua bảy chặng",
+   "section": "Các cấu trúc làm việc cùng nhau",
+   "sources": [
+    "S1",
+    "S2",
+    "S6",
+    "S16"
+   ],
+   "layout": "sequence-diagram",
+   "tone": "dark",
+   "bullets": [
+    "Đồi thị: 1. tiếng sủa vào, lên vỏ thính giác",
+    "Hạnh nhân: 2. \"đáng chú ý!\"",
+    "Vùng dưới đồi: 3. hormone, đứng sững, hệ giao cảm",
+    "Thùy đảo: 4. thấy mình căng",
+    "Hải mã: 5. \"chó quen mà\"",
+    "Vòng đai trước, hạch nền: 6. chọn đi tiếp; 7. nhớ lâu"
+   ],
+   "notes": "Ví dụ của người viết: đi bộ về tối, một con chó sủa to ngay sau hàng rào. Bài chia bảy bước, slide vẽ đủ bảy chặng. Cách chia bước là suy luận của người viết; vai trò gán cho mỗi cấu trúc thì có nguồn. Âm thanh qua thể gối trong của đồi thị lên vỏ thính giác. Hạnh nhân nhận tín hiệu và kích hoạt phản ứng qua vùng dưới đồi và thân não. Thùy đảo tham gia cảm nhận trạng thái cơ thể. Hải mã đặt sự việc vào bối cảnh. Vỏ vòng đai trước và hạch nền tham gia chọn hành động, và noradrenaline ở hạnh nhân giúp nhớ góc đường ấy. Chỗ dễ nhầm: các bước chồng lên nhau, không chạy lần lượt.",
+   "chapter": "LÀM VIỆC CÙNG NHAU"
+  },
+  {
+   "title": "Từ trán tới thân não, nhiều ga cùng góp phần",
+   "section": "Các cấu trúc làm việc cùng nhau",
+   "sources": [
+    "S3"
+   ],
+   "layout": "figure",
+   "tone": "light",
+   "bullets": [
+    "Vỏ ổ mắt trán, nhân accumbens",
+    "Hạnh nhân, đồi thị",
+    "Chất xám quanh cống não (thân não)"
+   ],
+   "images": [
+    {
+     "file": "images/cau-truc-cam-xuc.png",
+     "alt": "Một số cấu trúc tham gia xử lý cảm xúc trên mặt cắt giữa",
+     "credit": "Noba, giấy phép theo sách CC BY-NC-SA; Hove & Martinez, Hình 2 (chương 10.1)",
+     "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/affective-neuroscience-what-is-it/"
+    }
+   ],
+   "notes": "Hình của chương 10.1, chú thích của giáo trình ghi \"một số\" cấu trúc tham gia xử lý cảm xúc. Các cấu trúc nằm rải từ vỏ ổ mắt trán ở phía trước tới chất xám quanh cống não ở thân não. Điểm cần nói: giáo trình viết rằng cảm xúc cụ thể không nằm ở một cấu trúc duy nhất mà là hoạt động của mạng lưới. Chất xám quanh cống não và các cấu trúc khác trên hình chưa được bàn trong bài này; L09 sẽ nói khi ghép các cấu trúc thành mạch của từng cảm xúc.",
+   "chapter": "LÀM VIỆC CÙNG NHAU"
+  },
+  {
+   "title": "Một ga nhiều việc, một việc nhiều ga",
+   "section": "Các cấu trúc làm việc cùng nhau",
+   "sources": [
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Một ga, nhiều việc: hạnh nhân là phức hợp nhiều nhóm nhân",
+    "Một việc, nhiều ga: cảm xúc là hoạt động của mạng lưới; ký ức như tranh khảm"
+   ],
+   "notes": "Quy tắc này ở mức cấu trúc, lấy từ chương 10.4. Nhiều cấu trúc như hạnh nhân và nhân accumbens là phức hợp nhiều nhân làm việc khác nhau, như nhân trung tâm và nhân đáy của hạnh nhân. Giới hạn kỹ thuật: ảnh chụp não ở người chưa xem được từng nhân như kỹ thuật xâm lấn ở động vật, nên khi đọc tin \"vùng X sáng lên\", hãy nhớ X là cả một phức hợp. Chiều ngược lại, một chức năng cần nhiều cấu trúc, với cảm xúc và với trí nhớ. Vì sao không ghép một - một cảm xúc với vùng não, và các quan điểm tranh luận: xem L09. Ký ức có thể được lưu ở nhiều vùng, như một bức tranh khảm.",
+   "chapter": "LÀM VIỆC CÙNG NHAU"
+  },
+  {
+   "title": "Sáu biển báo sai, và chỉ dẫn đúng",
+   "section": "Những hiểu lầm thường gặp",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S9",
+    "S10",
+    "S13",
+    "S17"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Hạnh nhân là trung tâm sợ hãi: còn hoạt động khi không chắc chắn, với cảm xúc tích cực",
+    "Hải mã là kho chứa mọi ký ức: ký ức lâu năm dần dựa vào vỏ não",
+    "Đồi thị chỉ là trạm chuyển tiếp: có vòng hai chiều với vỏ não",
+    "Hệ viền tách khỏi vỏ não lý trí: hệ viền có cả vỏ vòng đai",
+    "Hạch nền chỉ lo vận động: còn hành vi có động lực, thói quen",
+    "Đảo ghê tởm, vòng đai buồn: phân tích gộp không thấy đặc hiệu"
+   ],
+   "notes": "Sáu hiểu lầm, mỗi cái đã nói ở trang của bộ phận tương ứng, gom lại kèm nguồn phản bác. Hạnh nhân: còn hoạt động khi không chắc chắn và với cảm xúc tích cực, và không đặc hiệu cho nỗi sợ trong ảnh chụp não. Hải mã: ký ức lâu năm dần dựa vào vỏ não. Đồi thị: có vòng hai chiều với vỏ, và Sherman đề xuất phần lớn đồi thị chuyển tin giữa các vùng vỏ. Hệ viền: có cả vỏ não, và mạch cảm xúc gồm gần như cả não. Hạch nền: còn hành vi có động lực và mạch cảm xúc. Thùy đảo và vỏ vòng đai trước: không đặc hiệu cho ghê tởm hay nỗi buồn.",
+   "chapter": "LÀM VIỆC CÙNG NHAU"
+  },
+  {
+   "title": "Bỏ nhãn sai, đừng bỏ cả phần đúng",
+   "section": "Những hiểu lầm thường gặp",
+   "sources": [
+    "S2",
+    "S7",
+    "S14"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Hạnh nhân: tổn thương hai bên đi kèm thiếu trạng thái sợ (SM)",
+    "Hải mã: cần cho việc tạo trí nhớ tường thuật mới (H.M.)",
+    "Nhân accumbens: hoạt động khi chờ tiền thưởng"
+   ],
+   "notes": "Phản bác một hiểu lầm không có nghĩa là bỏ hết điều nó nói. Ba phần đúng cần giữ. Một, tổn thương hạnh nhân hai bên đi kèm thiếu trạng thái sợ ở bệnh nhân SM, nên hạnh nhân vẫn quan trọng cho nỗi sợ. Hai, hải mã vẫn cần cho tạo trí nhớ tường thuật mới, như ca H.M. cho thấy. Ba, nhân accumbens vẫn hoạt động khi người ta chờ tiền thưởng. Cách nói đúng mức: những cấu trúc này quan trọng cho các việc ấy, nhưng không phải nơi duy nhất làm việc ấy, và còn làm những việc khác.",
+   "chapter": "LÀM VIỆC CÙNG NHAU"
+  },
+  {
+   "title": "Đổi một câu, hiểu đúng cả bộ não",
+   "section": "Những hiểu lầm thường gặp",
+   "sources": [
+    "S4",
+    "S7"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Vùng X tham gia vào Y, cùng nhiều vùng khác",
+    "Câu cũ: vùng X là trung tâm của Y"
+   ],
+   "notes": "Câu thay thế để người học mang về. Thay vì \"vùng X là trung tâm của Y\", hãy nói \"vùng X tham gia vào Y, cùng nhiều vùng khác\". Câu thay thế là cách diễn đạt của người viết, dựa trên chương 10.4 của giáo trình: các cấu trúc là phức hợp nhiều nhân, làm nhiều việc. Lần tới đọc tin \"nhà khoa học tìm ra vùng não của Y\", hãy tự hỏi vùng đó còn làm gì khác, và Y còn cần những vùng nào nữa. Phần đúng vẫn giữ: ca SM cho thấy hạnh nhân quan trọng cho nỗi sợ. Tranh luận khoa học về cảm xúc và vùng não để dành cho L09.",
+   "chapter": "LÀM VIỆC CÙNG NHAU"
+  },
+  {
+   "title": "Tự kiểm tra: nhìn hình, kể lại bảy ga",
+   "section": "Điều cần nhớ",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S7",
+    "S9",
+    "S11",
+    "S13",
+    "S16"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Hệ viền là một quy ước; danh sách tùy tài liệu",
+    "Hạnh nhân: học sợ, ký ức cảm xúc. Hải mã: trí nhớ tường thuật mới",
+    "Đồi thị: vòng hai chiều. Vùng dưới đồi: điều khiển tuyến yên",
+    "Hạch nền: chọn hành động, học thói quen; thiếu dopamine: Parkinson",
+    "Thùy đảo: trạng thái cơ thể. Vỏ vòng đai trước: cảm xúc và chú ý",
+    "Một ga làm nhiều việc; một việc cần nhiều ga"
+   ],
+   "notes": "Bài có tám điều cần nhớ; slide gộp vào bảy ga, ô hệ viền và dòng cuối. Dùng như một bài tự kiểm tra: che phần chữ, xem có nhớ được không. Hệ viền là quy ước. Hạnh nhân quan trọng cho học sợ, nhưng không chỉ lo nỗi sợ; hải mã cần cho tạo trí nhớ tường thuật mới, ký ức lâu năm dần về vỏ não. Đồi thị có vòng hai chiều; vùng dưới đồi điều khiển tuyến yên. Hạch nền chọn hành động; thùy đảo và vỏ vòng đai trước nối cơ thể, cảm xúc và chú ý. Một cấu trúc nhiều chức năng. Nối bài sau: L03 lập hồ sơ các chất dẫn truyền vừa nhắc; L09 ghép các cấu trúc thành mạch.",
+   "chapter": "LÀM VIỆC CÙNG NHAU"
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18"
+   ],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: Hove & Martinez, Biological Psychology, mục 2.6 The Brain",
+    "S2: Hove & Martinez, mục 8.3 Brain Structures in Memory",
+    "S3: Hove & Martinez, mục 10.1 Affective Neuroscience",
+    "S4: Hove & Martinez, mục 10.4 Brain Structures have Multiple Functions",
+    "S5: Hove & Martinez, mục 12.6 Post-Traumatic Stress Disorder",
+    "S6: LeDoux, Emotion circuits in the brain, Annu Rev Neurosci, 2000",
+    "S7: Feinstein và cộng sự, Current Biology, 2011",
+    "S8: Bechara và cộng sự, Science, 1995",
+    "S9: Frankland & Bontempi, Nat Rev Neurosci, 2005",
+    "S10: Sherman, The thalamus is more than just a relay, 2007",
+    "S11: Betts và cộng sự, Anatomy and Physiology 2e, mục 17.3, OpenStax",
+    "S12: Swanson, Brain Research, 2000",
+    "S13: Lanciego, Luquin, Obeso, Cold Spring Harb Perspect Med, 2012",
+    "S14: Haber & Knutson, Neuropsychopharmacology, 2010",
+    "S15: Craig, How do you feel? Interoception, Nat Rev Neurosci, 2002",
+    "S16: Bush, Luu, Posner, Trends Cogn Sci, 2000",
+    "S17: Lindquist và cộng sự, Behavioral and Brain Sciences, 2012",
+    "S18: NINDS, Brain Basics: Know Your Brain, 2025"
+   ],
+   "notes": "Mỗi tên trên trang là một liên kết bấm được. Đường dẫn đầy đủ của 18 nguồn cũng ở mục Nguồn tham khảo của lesson.md. Năm nguồn đầu là giáo trình Hove và Martinez; mười ba nguồn còn lại là nguồn độc lập.",
+   "chapter": "Nguồn tham khảo"
+  }
+ ]
 }

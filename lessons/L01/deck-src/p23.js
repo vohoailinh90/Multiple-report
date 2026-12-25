@@ -1,0 +1,12 @@
+S('PAGE',23,KEM,C3,X3,'Cầu não (pons): cây cầu có ba trụ riêng','Nằm giữa hành não và não giữa. Trao đổi tin giữa não và tủy sống.','Nguồn: [S1][S4][S13][S14][S15]');
+R(96,500,250,440,CG[6]);T(110,520,222,130,'Bờ\nVỎ NÃO',36,W,{b:1,c:1});R(1574,500,250,440,CG[4]);T(1588,520,222,130,'Bờ\nTIỂU NÃO',36,W,{b:1,c:1});
+R(346,890,1228,50,'#BFE0EE',{r:0,s:0});
+const p=[['Nhân cầu não','Nhận tin vỏ não, gửi sang tiểu não'],['Hệ lưới cầu não','Mạng nơron. Cử động mắt nhanh khi ngủ REM'],['Vùng raphe','Chứa nơron serotonin']];
+p.forEach(([a,b],i)=>{const x=400+i*390;R(x,560,340,360,CG[2]);T(x+16,576,308,60,a,34,I,{b:1,c:1});R(x+20,644,300,190,W,{w:4,r:10});T(x+34,650,272,178,b,30,I,{c:1})});
+R(300,490,1320,64,CG[2],{r:0});T(560,494,800,56,'CẦU NÃO',38,I,{b:1,c:1});
+tau(470,440,190,'#FFD84D');L(600,440,760,440,I,10,{a:1,z:34});T(790,400,500,80,'qua cuống tiểu não giữa',32,I,{b:1});
+R(96,226,560,130,W,{sh:8});T(118,234,516,114,'Chuyển tiếp tin cảm giác, vận động; ảnh hưởng thở và tư thế',31,I,{b:1});
+R(690,226,540,130,W,{sh:8});E(708,246,86,86,HC[0]);T(708,246,86,86,'S',40,I,{b:1,c:1});E(804,246,86,86,HC[3]);T(804,246,86,86,'A',40,I,{b:1,c:1});T(904,234,316,114,'Serotonin và acetylcholine',31,I,{b:1});
+R(1264,226,560,130,W,{d:1,s:X3});T(1286,234,516,114,'Tổn thương riêng ở cầu não: chưa có nguồn trong bài mô tả',30,I);
+T(1350,372,474,110,'REM: giai đoạn ngủ có cử động mắt nhanh',28,'#3E565A',{b:1});
+day(0,2);

@@ -1,0 +1,17 @@
+S('PAGE',9,KEM,C3,X3,'Dopamine giảm: vẫn thích ăn, nhưng ngại bỏ công','Salamone và Correa tổng hợp các nghiên cứu về dopamine ở nhân accumbens.','Nguồn: [S3]. Hình vẽ tượng trưng');
+R(96,230,1060,710,W,{sh:8});
+T(126,244,1000,56,'Động vật thí nghiệm, khi dopamine ở vùng này giảm',34,I,{b:1});
+const bo=(x,y,n)=>{for(let i=0;i<n;i++)E(x+14+(i%4)*30+(i>3?15:0),y-22-(i>3?24:0),34,34,'#B98A4E',{w:4});R(x,y,150,52,'#E4E0D5',{r:14})};
+L(126,722,1126,722,I,8);
+bo(150,668,4);
+for(let i=0;i<4;i++)R(700+i*105,722-(i+1)*62,i<3?108:105,(i+1)*62,V3,{r:0,s:I,w:4});
+bo(988,418,7);
+PL([596,650,650,640,668,600],I,7);E(420,590,190,120,'#C9CFD1');E(362,606,110,86,'#C9CFD1');E(424,576,48,48,'#C9CFD1');E(388,634,13,13,I,{s:0});E(354,644,18,14,I,{s:0});L(460,706,460,720,I,9);L(560,704,560,720,I,9);
+L(400,540,270,610,I,14,{a:1,z:40});L(560,545,690,440,'#7A868A',9,{a:1,d:1,z:30});
+T(150,440,330,90,'Vẫn ăn phần\ncó sẵn',34,I,{b:1,c:1});T(560,316,410,90,'Ít chịu làm việc vất vả để lấy phần ngon hơn',32,I,{b:1,c:1});
+B(126,752,1000,164,'#DCE9F6','Không mất khả năng thích thức ăn.\nChúng mất ý chí bỏ công.',38,I,{s:V3});
+R(1184,230,640,710,I);
+T(1210,244,588,100,'Khi ta thấy "không có\nđộng lực", thường là:',36,W,{b:1,c:1});
+L(1234,655,1774,565,W,14);GG(1434,618,140,120,3,G1,{s:0});
+B(1214,430,226,206,V3,'Công sức ta cảm nhận',34,W,{s:W});B(1614,466,170,112,V2,'Giá trị\nkỳ vọng',30,W,{s:W});
+T(1210,760,588,164,'Công nặng hơn giá trị,\nkhông phải vì ta không thích mục tiêu',34,W,{c:1});

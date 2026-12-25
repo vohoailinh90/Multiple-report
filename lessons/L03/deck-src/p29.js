@@ -1,0 +1,11 @@
+Z(29,3,TI[5],'Acetylcholine: lệnh co cơ, và cả trí nhớ','Chất dẫn truyền được phát hiện đầu tiên. Otto Loewi gọi nó là "chất của dây phế vị".','Nguồn: [S9]. Sơ đồ não minh họa, vị trí gần đúng');
+const q=nao(96,236,800,W),c='#0E7FA3';
+[[14,28],[34,12],[48,12]].forEach(([a,b])=>na(q,31,47,a,b,c,14));na(q,40,40,54,33,c,12);na(q,55,62,46,55,c,12);
+no(q,31,47,58,CC[5]);no(q,40,40,48,CC[5]);no(q,55,62,54,CC[5]);
+[[33,46,'1'],[42,39,'2'],[57,61,'3']];[[31,47],[40,40],[55,62]].forEach(([a,b],i)=>{const [x,y]=q(a,b);T(x-25,y-25,50,50,''+(i+1),30,I,{b:1,c:1})});
+T(...q(63,24),220,60,'vỏ não',34,I,{b:1});
+R(930,236,894,310,W,{sh:8});T(954,246,850,54,'Trong não: ba đường dài',36,I,{b:1});
+['Nhân nền Meynert → vỏ não, cấu trúc viền','Vách giữa, dải chéo → cấu trúc viền','Cầu não, não giữa → vùng dưới vỏ'].forEach((t,i)=>{E(954,312+i*74,56,56,CC[5]);T(954,312+i*74,56,56,''+(i+1),30,I,{b:1,c:1});T(1026,308+i*74,790,64,t,32)});
+R(930,580,894,170,I);T(954,590,350,150,'Ngoài não:\nở cơ',36,W,{b:1});B(1270,614,170,100,CC[5],'nơron',32);for(let i=0;i<3;i++)E(1456,622+i*32,22,22,CC[5],{s:0});B(1494,600,300,130,'#F2C9BF','cơ co lại',34);
+Q(930,784,894,146,'"Ăn choline cho trí nhớ"?','Bổ sung choline không làm tăng dẫn truyền ACh.',GR,I,32);
+T(96,870,330,60,'ACh = acetylcholine',30,I,{b:1});

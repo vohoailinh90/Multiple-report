@@ -1,0 +1,11 @@
+S('PAGE',7,I,C2,X2,'Dopamine không báo "có thưởng", mà báo "khác dự đoán"','Tên gọi: tín hiệu sai số dự đoán phần thưởng (reward prediction error).','Nguồn: [S1]. Độ cao cột chỉ là tượng trưng',{k:1});
+const ly=(x,h,t)=>{R(x,250,150,190,'#1B4A50',{s:W,r:14});R(x+10,430-h,130,h,JU,{s:0,r:8});T(x-70,452,290,48,t,34,W,{b:1,c:1})};
+ly(250,155,'Nhận được');T(470,270,120,140,'−',110,W,{b:1,c:1});ly(660,75,'Dự đoán');T(880,270,120,140,'=',110,W,{b:1,c:1});
+dh(1170,366,128,.8);T(1330,250,494,190,'Tốt hơn: kim sang phải\nĐúng dự đoán: kim ở giữa\nTệ hơn: kim sang trái',36,W,{b:1});
+R(96,524,1728,416,KEM,{r:20});
+L(130,850,1420,850,I,6);
+[180,130,90,60,38,24].forEach((h,i)=>{const x=150+i*140;R(x,850-h,90,h,DO,{r:6});gi(x+45,890,34,'#6B8E23')});
+R(1100,600,150,250,DO,{r:8});T(1100,600,150,250,'!',110,I,{f:1,c:1});R(1130,864,90,56,V1,{r:6});L(1175,864,1175,920,I,6);L(1130,884,1220,884,I,6);
+T(360,540,620,110,'Cùng một phần thưởng, lặp đều:\ntín hiệu yếu dần, dù thưởng lớn',36,I,{b:1});
+T(1010,540,400,54,'Mới, bất ngờ, tốt hơn',34,I,{b:1,c:1});
+B(1460,570,330,330,X2,'Cũng là nguyên lý của học tăng cường (reinforcement learning) trong AI',32,W);

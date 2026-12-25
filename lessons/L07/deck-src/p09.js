@@ -1,0 +1,10 @@
+S('PAGE',9,D7[0],CH[0],c1,'Bên trong hạt hạnh có nhiều phòng','Hạnh nhân là một phức hợp: nhiều nhân, mỗi nhân là một cụm thân tế bào thần kinh.','Nguồn: [S1][S2][S4]. 13 nhân và vùng vỏ: ở linh trưởng không phải người',{k:1});
+E(560,232,800,590,M7[0],{s:W,w:8});
+[[700,320,240,130,'Nhân bên'],[980,320,240,130,'Nhân trung tâm'],[620,500,310,150,'Vùng đáy bên'],[980,500,270,150,'Nhân đáy']].forEach(([x,y,w,h,t])=>B(x,y,w,h,W,t,32,I,{r:46}));
+T(700,672,520,110,'Linh trưởng không phải người:\n13 nhân và vùng vỏ',30,W,{b:1,c:1});
+Q(96,240,420,190,W,'Ở đâu?','Cạnh hải mã, dưới vỏ não. Mỗi bên não một khối.',I,30);
+Q(96,470,420,236,W,'Noradrenaline','Một chất dẫn truyền. Ở chuột: vào vùng đáy bên, giúp củng cố ký ức cảm xúc.',I,30);L(524,575,614,575,W,9,{a:1});
+Q(1404,240,420,210,W,'Tới thân não','Biểu hiện cảm xúc, phản ứng sinh lý.',I,30);L(1226,385,1390,345,W,9,{a:1});
+Q(1404,490,420,220,W,'Tới thể vân','Một phần hạch nền. Hành động như chạy tới chỗ an toàn.',I,30);L(1256,575,1390,590,W,9,{a:1});
+R(96,720,420,130,W,{d:1});T(118,728,380,114,'Tổn thương: cảm xúc có thể phẳng, khó học nỗi sợ.',28,I,{b:1});
+nham(560,860,1264,'Không chỉ sợ: còn hoạt động khi không chắc chắn và khi có cảm xúc tích cực.');

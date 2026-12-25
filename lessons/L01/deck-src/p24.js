@@ -1,0 +1,10 @@
+S('PAGE',24,D3,C3,X3,'Não giữa: một ga, bốn cửa ra','Dopamine đi hai tuyến; tin nhìn, tin nghe và đồng tử đi cửa khác.','Nguồn: [S1][S4][S8][S13]',{k:1});
+const e=[[300,'Chất đen','substantia nigra',HC[2],'Thể vân','tham gia điều hòa vận động'],[470,'VTA','vùng mái bụng',HC[2],'Nhân accumbens','đường trung não-viền'],[640,'Gò trên, gò dưới','colliculi','#C5D0D6','Tin nhìn, tin nghe','xử lý và chuyển tiếp'],[810,'Edinger-Westphal','nhân đối giao cảm','#C5D0D6','Đồng tử','co giãn theo ánh sáng']];
+R(96,230,720,710,CG[3],{r:60,s:W,w:8});T(130,280,110,210,'N\nÃ\nO',50,I,{b:1,c:1});T(130,550,110,280,'G\nI\nỮ\nA',50,I,{b:1,c:1});
+e.forEach(([y,a,b,c,d,f],i)=>{R(270,y-54,500,124,W);T(290,y-48,460,112,a+'\n'+b,32,I,{b:1,c:1});const v=y+8;L(822,v,1280,v,c,30);L(1262,v,1318,v,c,30,{a:1,z:70});
+R(1330,v-66,494,132,i<2?CG[5]:'#33424C',{s:W});T(1350,v-60,454,120,d+'\n'+f,32,W,{b:1,c:1});
+if(i<2){E(990,v-44,88,88,c);T(990,v-44,88,88,'D',42,I,{b:1,c:1})}});
+E(985,600,100,64,W);E(1020,617,30,30,I,{s:0});AA(1110,632,26,-70,70,W,8);AA(1110,632,44,-60,60,W,8);
+E(985,786,100,64,W);E(1012,795,46,46,I,{s:0});
+T(850,374,400,56,'D = dopamine',32,HC[2],{b:1,c:1});
+day(1,3);

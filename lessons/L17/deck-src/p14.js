@@ -1,0 +1,17 @@
+Z('PAGE',14,3,'Bốn chỗ can thiệp trên ống xả để ít cặn hơn','Suy luận của bài từ biểu đồ và hóa học, không phải thông số hiệu chỉnh của một hãng nào.','Nguồn: [S1] biểu đồ; [S5] giọt chạm thành; hình vẽ minh họa, không theo tỷ lệ',1);
+R(96,470,1728,250,DN,{s:0,r:0});R(96,440,1728,34,ST,{r:0,s:W});R(96,716,1728,34,ST,{r:0,s:W});
+L(120,595,300,595,FL,16,{a:1,z:38});T(110,622,230,46,'khí xả nóng',30,W,{b:1});
+const n=(i,x,y)=>{E(x,y,60,60,YE,{s:0});T(x,y,60,60,''+i,36,I,{b:1,c:1})};
+const c=(i,x,y,w,a,b)=>{n(i,x,y);T(x+76,y+4,w-76,52,a,36,YE,{b:1});T(x+76,y+56,w-76,112,b,30,W,{t:1})};
+c(1,96,226,640,'Ngưỡng phun','Chỉ phun khi thành ống và mixer đã ra khỏi vùng 190–325°C');
+R(620,326,30,130,W,{r:15});E(608,430,54,54,FL,{s:W});
+c(2,800,226,640,'Cách phun','Giọt nhỏ, lượng vừa đủ, tránh bắn vào thành lạnh');
+GG(820,396,80,70,3,YE,{a:180,s:W});[[700,510],[660,556],[720,566],[780,540],[830,590],[770,620],[850,650]].forEach(q=>drop(q[0]+150,q[1],34,WA,W));
+[0,1,2].forEach(i=>{L(1110+i*66,500,1160+i*66,690,LC,16)});
+c(3,800,768,560,'Mixer (bộ trộn)','Giúp giọt bay hơi nhanh, ít góc chết để giọt không đọng');
+L(1226,764,1226,696,YE,8);
+R(1440,484,270,222,'#5A7F84',{r:6,s:W});for(let i=1;i<5;i++)L(1440+i*54,484,1440+i*54,706,W,4);B(1465,566,220,56,I,'xúc tác',30,W,{r:10,s:0});
+c(4,96,768,620,'Làm sạch bằng nhiệt','Đưa thành ống lên khoảng 400°C trở lên, giữ đủ lâu');
+lua(690,816,62);
+B(1440,768,384,150,'#1D454B','Hệ DNOx:\nbộ phun, mixer\nvà chất xúc tác',30,W,{s:'#B9D3D1',w:4});
+T(370,384,226,46,'đo thành ống',30,YE,{b:1,r:1});

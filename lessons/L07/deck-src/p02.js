@@ -1,0 +1,5 @@
+S('PAGE',2,KEM,'MỤC LỤC',I,'Mục lục','Ba tuyến tàu, rồi cả mạng chạy cùng nhau. Mạng tàu điện ngầm là hình so sánh.','');
+const r=[[c1,300,'Hệ viền, hạnh nhân và hải mã','Hệ viền chỉ là một quy ước. Rồi tới nỗi sợ và trí nhớ.',[0,1]],[c2,510,'Đồi thị, vùng dưới đồi và hạch nền','Nút trung chuyển, hormone, và cách chọn hành động.',[2,3,4]],[c3,720,'Thùy đảo và hồi đai','Cảm nhận cơ thể, cảm xúc và chú ý.',[5,6]]];
+r.forEach(([c,y,a,b,s],i)=>{L(200,y,1290,y,c,24);L(1290,y,1450,y+(510-y)*.62,c,24);E(130,y-60,120,120,c,{w:6});T(130,y-60,120,120,''+(i+1),66,W,{f:1,c:1});T(270,y-74,680,50,a.toUpperCase(),29,c,{b:1});T(270,y+16,680,84,b,28,I,{t:1});s.forEach((k,j)=>ga(k,1290-(s.length-1-j)*132,y,116))});
+R(1440,300,384,420,c4,{sh:8,r:40});E(1572,326,120,120,W,{w:6});T(1572,326,120,120,'4',66,c4,{f:1,c:1});T(1462,456,340,90,'LÀM VIỆC\nCÙNG NHAU',34,W,{b:1,c:1});T(1462,550,340,150,'Các ga phối hợp, sáu hiểu lầm, điều cần nhớ',29,W,{c:1,t:1});
+nham(270,850,1130,'Màu số ở đây là màu nhãn chương ở đầu mỗi trang.',76,'i');

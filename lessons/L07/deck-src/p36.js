@@ -1,0 +1,5 @@
+S('PAGE',36,L7[6],CH[2],c3,'Chiếc đai có ba túi, một nhãn phải gỡ','Ba vai trò dưới đây được đề xuất từ những nguồn khác nhau, không phải kết luận cuối.','Nguồn: [S14][S16][S17]. Chiếc đai là mẹo nhớ theo tên');
+R(0,330,1920,130,M7[6],{r:0});[0,1,2,3,4,5,6,7,8,9,10,11].forEach(i=>L(20+i*166,395,90+i*166,395,'#B58A00',7));
+[['🎯','Chú ý','Mạch chú ý giúp điều hòa cả nhận thức lẫn cảm xúc','GIẢ THUYẾT',216],['🔔','Báo lỗi','Có thể phát hiện lỗi, từ sóng điện não khi làm sai','Ý TƯỞNG',190],['🎁','Phần thưởng','Một cấu trúc then chốt của mạch phần thưởng','TỔNG HỢP GIẢI PHẪU',360]].forEach(([e,a,b,v,w],i)=>{const x=96+i*460;R(x,270,420,540,W,{sh:8,r:44});R(x,270,420,150,'#FFE89A',{r:44});T(x,276,420,140,e,80,I,{c:1});T(x+20,434,380,60,a,40,I,{f:1,c:1});T(x+24,500,372,200,b,32,I,{c:1});ve(x+210-w/2,730,v,w)});
+R(1500,440,324,280,'#D5DEDC',{a:7,d:1});T(1516,460,292,150,'VÙNG\nBUỒN',46,'#3E565A',{f:1,c:1});E(1732,400,92,92,M7[0]);X(1778,446,20,W,13);T(1496,740,328,80,'nhãn này gỡ xuống',30,I,{b:1,c:1});
+nham(96,862,1540,'Phân tích gộp không thấy nó hoạt động nhất quán hơn khi người ta buồn.',74);

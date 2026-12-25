@@ -1,0 +1,6 @@
+S('PAGE',16,D2,C2,X2,'Hai đoàn tàu chụp não: một chở hình dạng, một chở hoạt động','Mỗi toa cho biết một điều và bỏ sót điều khác.','Nguồn: [S1][S11]',{k:1});
+const g=(y,n,f,a,h)=>{L(96,y+h+34,1824,y+h+34,'#E3C3D6',8);const w=(1728-(n-1)*24)/n;a.forEach(([t,s,b],i)=>{const x=96+i*(w+24);if(i)L(x-24,y+h-50,x,y+h-50,W,14);E(x+44,y+h-22,50,50,I,{s:W});E(x+w-94,y+h-22,50,50,I,{s:W});R(x,y,w,h,f,{s:W});T(x+20,y+8,w-40,54,t,38,I,{b:1});R(x+16,y+64,w-32,h-94,W,{w:4,r:12});T(x+30,y+68,w-60,h-102,s+'\n'+b,28)})};
+T(96,212,1728,50,'TÀU HÌNH DẠNG: không cho biết vùng đang làm gì',32,'#FFD84D',{b:1});
+g(266,3,'#F5C3DB',[['CT','Tia X, có từ những năm 1970','Có bức xạ, độ phân giải thấp'],['MRI cấu trúc','Cộng hưởng từ','Chi tiết cỡ milimét'],['DTI','Nước đi dọc sợi trục','Vẽ các bó chất trắng']],204);
+T(96,524,1728,50,'TÀU HOẠT ĐỘNG: mạnh yếu khác nhau về "ở đâu" và "khi nào"',32,'#FFD84D',{b:1});
+g(578,4,'#BFE0EE',[['PET','Dò chất phóng xạ tiêm vào máu','Thấy phân bố chất dẫn truyền, thụ thể'],['fMRI','Đo tín hiệu BOLD (oxy trong máu)','Rõ vài milimét, chậm 2–3 giây'],['EEG','Điện não đồ, chính xác mili giây','Khó chỉ ra ở đâu'],['MEG','Ghi từ trường rất yếu, nhanh như EEG','Định vị tốt hơn, nhưng đắt']],310);

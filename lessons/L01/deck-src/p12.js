@@ -1,0 +1,10 @@
+S('PAGE',12,D1,C1,X1,'Hai hệ đi hai đường tới cùng các cơ quan','Trái: đối giao cảm. Phải: giao cảm. Đọc theo thứ tự nhãn từ trên xuống trong hình.','Nguồn: [S7][S8]',{k:1});
+R(623,226,674,690,W,{w:4});M(646,245,628,652,'file_3WEEWANB7J8M5T67W75QDX9SSR',{fit:'contain',s:W,w:1});
+T(560,918,800,34,'Hình: OpenStax, CC BY-NC-SA; Hove & Martinez, Hình 4 (chương 2.4)',23,'#B9D3D1',{c:1});
+const c=(x,f,q,h,t,i)=>{R(x,226,480,430,f,{s:W});T(x+20,234,440,48,h,32,q,{b:1,c:1});T(x+24,288,440,360,t,i,q)};
+c(96,'#DCE9F7',I,'ĐỐI GIAO CẢM','Co đồng tử\nKích thích nước bọt\nLàm tim chậm\nCo phế quản\nKích thích tiêu hóa\nKích thích tiết mật\nLàm bàng quang co',34);
+c(1344,'#05181D',W,'GIAO CẢM','Giãn đồng tử\nKìm nước bọt\nTăng nhịp tim\nGiãn phế quản\nKìm tiêu hóa\nPhân giải glycogen\nTiết adrenaline, noradrenaline\nKìm co bàng quang',29);
+R(96,680,480,262,'#14505A',{s:'#5FA39E'});T(120,690,436,44,'Ga xuất phát đối giao cảm',30,'#FFD84D',{b:1});
+[3,2,1,0].forEach((a,i)=>{ga(150,764+i*50,40,a);T(186,742+i*50,380,44,['Não giữa: đồng tử','Cầu não: nước bọt','Hành não: nước bọt, tim','Đoạn cùng tủy sống'][i],28,W)});
+R(1344,680,480,262,'#14505A',{s:'#5FA39E'});T(1368,690,436,44,'Chỉ nhận sợi giao cảm',30,'#FFD84D',{b:1});
+T(1368,740,436,190,'Tuyến mồ hôi, tủy thượng thận, cơ dựng lông, phần lớn động mạch',30,W,{t:1});

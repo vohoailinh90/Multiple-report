@@ -5,11 +5,11 @@
     {
       "title": "Mục lục",
       "bullets": [
-        "Tóm tắt và khái niệm: dopamine là gì và vì sao nó gắn với động lực",
-        "Tín hiệu và cảm giác: tín hiệu sai số dự đoán phần thưởng; muốn và thích là hai việc khác nhau",
-        "Nỗ lực, áp dụng và lưu ý: dopamine và nỗ lực, áp dụng vào cuộc sống và những lưu ý"
+        "Tóm tắt và khái niệm: dopamine là gì, vì sao gắn với động lực",
+        "Tín hiệu và cảm giác: sai số dự đoán phần thưởng; muốn khác với thích",
+        "Nỗ lực, áp dụng và lưu ý: bỏ công, bốn gợi ý, khi nào gặp bác sĩ"
       ],
-      "notes": "Trang này là bản đồ của cả bài, để bạn biết trước các chương lớn trước khi đi vào chi tiết. Bài chia thành 3 chương. Chương 1, Tóm tắt và khái niệm: dopamine là gì và vì sao nó gắn với động lực. Chương 2, Tín hiệu và cảm giác: tín hiệu sai số dự đoán phần thưởng; muốn và thích là hai việc khác nhau. Chương 3, Nỗ lực, áp dụng và lưu ý: dopamine và nỗ lực, áp dụng vào cuộc sống và những lưu ý. Mỗi trang sau có nhãn chương ở đầu trang, cùng màu với số chương ở đây. Muốn tìm lại một ý, nhìn nhãn chương rồi lần theo mục lục này.",
+      "notes": "Trang này là bản đồ của cả bài. Ba chương nằm trên ba vạch màu của một chiếc đồng hồ kim, và chiếc đồng hồ này theo bạn suốt deck. Chương 1 trả lời dopamine là gì và vì sao nó gắn với động lực. Chương 2 nói về tín hiệu sai số dự đoán phần thưởng, rồi tách hai việc hay bị nhập làm một: muốn và thích. Chương 3 nói về nỗ lực, bốn gợi ý để áp dụng và những lưu ý. Mỗi trang sau có nhãn chương ở đầu trang, cùng màu với số chương ở đây. Đồng hồ chỉ là hình so sánh, không phải bộ phận có thật trong não.",
       "section": "Tóm tắt",
       "sources": [],
       "layout": "contents",
@@ -25,109 +25,111 @@
         "S3"
       ],
       "bullets": [
-        "Báo kết quả tốt hơn hay tệ hơn dự đoán",
-        "Làm mục tiêu trở nên đáng theo đuổi",
-        "Giúp ta sẵn sàng bỏ công sức"
+        "BÁO: tốt hơn hay tệ hơn dự đoán",
+        "MUỐN: mục tiêu trở nên đáng theo đuổi",
+        "BỎ CÔNG: sẵn sàng bỏ công sức để đạt mục tiêu"
       ],
-      "notes": "Ba việc chính của dopamine theo nghiên cứu thần kinh học. Hiểu đúng giúp giải thích mất động lực, sức hút của mạng xã hội và cách đặt mục tiêu.",
+      "notes": "Cách gọi \"hormone hạnh phúc\" rất quen nhưng chưa đúng. Nghiên cứu thần kinh học cho thấy dopamine chủ yếu làm ba việc. Một, báo cho não biết kết quả tốt hơn hay tệ hơn dự đoán: đó là chiếc đồng hồ kim. Hai, làm cho một mục tiêu trở nên đáng theo đuổi: đó là nam châm. Ba, giúp ta sẵn sàng bỏ công sức để đạt mục tiêu: đó là những bậc thang. Hiểu đúng ba việc này giúp giải thích vì sao ta mất động lực, vì sao mạng xã hội cuốn hút, và cách đặt mục tiêu để giữ động lực lâu dài. Đồng hồ, nam châm và bậc thang là hình so sánh để dễ nhớ.",
       "layout": "card-grid",
       "tone": "light",
       "chapter": "Tóm tắt và khái niệm"
     },
     {
-      "title": "Dopamine là gì",
+      "title": "Dopamine là tin nhắn giữa hai tế bào não",
       "section": "Dopamine là gì",
       "sources": [],
       "bullets": [
-        "Chất dẫn truyền thần kinh (neurotransmitter)",
-        "Sản xuất ở VTA và chất đen (não giữa)",
-        "Đi theo ba đường dẫn chính"
+        "Chất dẫn truyền thần kinh (neurotransmitter): tế bào gửi → tế bào nhận",
+        "VTA: vùng mái bụng (ventral tegmental area)",
+        "Chất đen: tên khoa học substantia nigra",
+        "Phần lớn tế bào làm ra dopamine nằm ở hai vùng nhỏ của não giữa (trung não)"
       ],
-      "notes": "Phân tử mà tế bào thần kinh dùng để truyền tín hiệu. Phần lớn tế bào dopamine nằm ở vùng mái bụng (VTA) và chất đen (substantia nigra).",
+      "notes": "Dopamine là một chất dẫn truyền thần kinh (neurotransmitter): một phân tử mà tế bào thần kinh dùng để truyền tín hiệu cho nhau. Trong hình, các chấm cam là dopamine đi từ tế bào gửi sang tế bào nhận; gọi nó là tin nhắn chỉ là cách so sánh. Phần lớn tế bào sản xuất dopamine nằm ở hai vùng nhỏ của não giữa: vùng mái bụng, viết tắt là VTA, và chất đen (substantia nigra). Nhớ hai tên này, vì trang sau cho thấy dopamine đi từ đó tới đâu. Bài viết không ghi nguồn riêng cho phần này.",
       "layout": "connection-diagram",
       "tone": "dark",
       "chapter": "Tóm tắt và khái niệm"
     },
     {
-      "title": "Ba đường dẫn dopamine",
+      "title": "Ba đường dopamine, ba việc khác nhau",
       "section": "Dopamine là gì",
       "sources": [],
       "bullets": [
-        "Mesolimbic: VTA → nhân accumbens: phần thưởng, động lực",
-        "Mesocortical: VTA → vỏ não trước trán: chú ý, kế hoạch",
-        "Nigrostriatal: chất đen → thể vân: vận động (Parkinson)"
+        "VTA → nhân accumbens (mesolimbic): phần thưởng, động lực. Đường của bài này",
+        "VTA → vỏ não trước trán (mesocortical): chú ý, lập kế hoạch",
+        "Chất đen → thể vân (nigrostriatal): điều khiển vận động. Parkinson: tế bào ở chất đen mất dần, gây run, cử động chậm"
       ],
-      "notes": "Bệnh Parkinson xảy ra khi tế bào dopamine ở chất đen mất dần, gây run và cử động chậm. Bài này tập trung vào đường mesolimbic.",
+      "notes": "Từ hai vùng ở não giữa, dopamine đi theo vài đường chính, hình vẽ ba đường. Đường trung não – hệ viền đi từ VTA tới nhân accumbens, gắn với phần thưởng và động lực. Đường trung não – vỏ não đi từ VTA tới vỏ não trước trán, gắn với chú ý và lập kế hoạch. Đường chất đen – thể vân đi từ chất đen tới thể vân, điều khiển vận động. Đường này giải thích vì sao bệnh Parkinson, khi các tế bào dopamine ở chất đen bị mất dần, gây run và cử động chậm. Bài tập trung vào đường thứ nhất. Bản đồ não ở đây là hình tượng trưng, vị trí và kích thước không đúng tỷ lệ.",
       "layout": "lookup-table",
       "tone": "light",
       "chapter": "Tóm tắt và khái niệm"
     },
     {
-      "title": "Thí nghiệm của Schultz",
+      "title": "Học rồi, tín hiệu nhảy từ phần thưởng sang chiếc đèn",
       "section": "Tín hiệu sai số dự đoán phần thưởng",
       "sources": [
         "S1"
       ],
       "bullets": [
-        "Phần thưởng bất ngờ: tín hiệu mạnh",
-        "Đã học tín hiệu đèn: dopamine phát lúc đèn sáng",
-        "Đèn sáng mà không có thưởng: hoạt động giảm dưới mức nền"
+        "1. Nước đến bất ngờ: phát tín hiệu mạnh",
+        "2. Đã học, đèn báo nước: phát lúc đèn sáng, không còn phát lúc nhận nước",
+        "3. Đèn sáng, nước không đến: tụt dưới mức nền đúng lúc lẽ ra có nước"
       ],
-      "notes": "Ghi hoạt động tế bào dopamine ở khỉ nhận nước trái cây. Ba kết quả cho thấy dopamine theo dõi dự đoán chứ không theo dõi bản thân phần thưởng.",
+      "notes": "Schultz và cộng sự ghi lại hoạt động của tế bào dopamine ở khỉ. Đọc hình từ trái sang phải theo thời gian. Hàng 1: khỉ bất ngờ được một giọt nước trái cây, tế bào phát tín hiệu mạnh. Hàng 2: khỉ đã học rằng đèn báo trước phần thưởng; tín hiệu chuyển sang lúc đèn sáng, còn lúc nhận nước thì không phát nữa. Hàng 3: đèn sáng mà nước không đến; hoạt động giảm xuống dưới mức nền đúng vào lúc phần thưởng lẽ ra phải đến. Mức nền là hoạt động bình thường khi không có gì đặc biệt. Các đường cong là hình tượng trưng, không phải số đo từ thí nghiệm.",
       "layout": "timeline",
       "tone": "dark",
       "chapter": "Tín hiệu và cảm giác"
     },
     {
-      "title": "Sai số dự đoán phần thưởng",
+      "title": "Dopamine không báo \"có thưởng\", mà báo \"khác dự đoán\"",
       "section": "Tín hiệu sai số dự đoán phần thưởng",
       "sources": [
         "S1"
       ],
       "bullets": [
-        "Dopamine báo \"khác với dự đoán\", không báo \"có thưởng\"",
-        "Cùng nguyên lý với học tăng cường trong AI",
-        "Thưởng đều đặn dần mất tác dụng; điều bất ngờ mới tạo tín hiệu"
+        "Nhận được − Dự đoán = tín hiệu. Tốt hơn: kim sang phải. Đúng dự đoán: kim giữa. Tệ hơn: kim sang trái",
+        "Cùng một phần thưởng, lặp đều: tín hiệu yếu dần, dù thưởng lớn",
+        "Mới, bất ngờ, tốt hơn: tín hiệu mạnh",
+        "Cũng là nguyên lý của học tăng cường (reinforcement learning) trong AI"
       ],
-      "notes": "Reward prediction error: chênh lệch giữa kết quả thực và kết quả dự đoán. Đây là cơ sở của reinforcement learning.",
+      "notes": "Từ thí nghiệm ở trang trước rút ra một ý: dopamine không báo \"có phần thưởng\" mà báo \"kết quả khác với dự đoán\". Tên gọi là tín hiệu sai số dự đoán phần thưởng (reward prediction error). Đây cũng là nguyên lý của học tăng cường (reinforcement learning) trong trí tuệ nhân tạo. Hệ quả thực tế: một phần thưởng lặp lại đều đặn, dù lớn, dần dần không còn tạo ra tín hiệu mạnh. Điều mới, bất ngờ hoặc tốt hơn mong đợi mới tạo ra tín hiệu. Chỗ dễ nhầm: tín hiệu yếu đi vì phần thưởng đã được đoán trước, không phải vì phần thưởng nhỏ. Độ cao các cột chỉ là tượng trưng.",
       "layout": "one-highlighted-sentence",
       "tone": "dark",
       "chapter": "Tín hiệu và cảm giác"
     },
     {
-      "title": "Muốn khác với thích",
+      "title": "Muốn và thích có hai chiếc kim riêng",
       "section": "Muốn và thích là hai việc khác nhau",
       "sources": [
         "S2"
       ],
       "bullets": [
-        "Dopamine gắn với \"muốn\" (wanting) hơn \"thích\" (liking)",
-        "Muốn: sự nổi bật của động cơ (incentive salience)",
-        "Có thể rất muốn lướt điện thoại mà lướt xong không vui"
+        "MUỐN (wanting): sức hút khiến ta tìm đến một thứ, sự nổi bật của động cơ (incentive salience)",
+        "THÍCH (liking): khoái cảm khi thật sự nhận được, do những hệ khác trong não đảm nhận nhiều hơn",
+        "Rất muốn lướt điện thoại… lướt xong lại không vui"
       ],
-      "notes": "Berridge và Robinson: khoái cảm khi nhận được do các hệ khác trong não đảm nhận nhiều hơn. Gọi dopamine là hormone hạnh phúc vì vậy dễ gây hiểu lầm.",
+      "notes": "Kent Berridge và Terry Robinson chỉ ra rằng dopamine gắn với cảm giác muốn (wanting) nhiều hơn với cảm giác thích (liking). Muốn là sức hút khiến ta tìm đến một thứ, họ gọi là sự nổi bật của động cơ (incentive salience). Thích là khoái cảm khi thật sự nhận được nó, do những hệ khác trong não đảm nhận nhiều hơn. Hai việc này có thể tách rời: ta có thể rất muốn lướt điện thoại mà lướt xong lại không thấy vui. Đó là lý do cách gọi \"hormone hạnh phúc\" dễ gây hiểu lầm: dopamine làm ta muốn theo đuổi, không bảo đảm ta sẽ hài lòng. Hai đồng hồ ở đây đo muốn và thích, là hình so sánh.",
       "layout": "two-column-comparison",
       "tone": "light",
       "chapter": "Tín hiệu và cảm giác"
     },
     {
-      "title": "Dopamine và nỗ lực",
+      "title": "Dopamine giảm: vẫn thích ăn, nhưng ngại bỏ công",
       "section": "Dopamine và nỗ lực",
       "sources": [
         "S3"
       ],
       "bullets": [
-        "Dopamine ở nhân accumbens gắn với sẵn sàng bỏ công",
-        "Giảm dopamine: vẫn ăn đồ có sẵn, ít làm việc để lấy đồ ngon hơn",
-        "Mất động lực thường là chi phí cảm nhận lớn hơn giá trị kỳ vọng"
+        "Động vật thí nghiệm khi dopamine giảm: vẫn ăn phần có sẵn, ít chịu làm việc vất vả để lấy phần ngon hơn",
+        "Không mất khả năng thích thức ăn. Chúng mất ý chí bỏ công",
+        "Khi ta thấy \"không có động lực\", thường là công sức cảm nhận nặng hơn giá trị kỳ vọng"
       ],
-      "notes": "Salamone và Correa: động vật không mất khả năng thích thức ăn, mà mất ý chí bỏ công sức để có nó.",
+      "notes": "John Salamone và Mercè Correa tổng hợp các nghiên cứu cho thấy dopamine ở nhân accumbens liên quan chặt chẽ đến việc sẵn sàng bỏ công sức. Nhân accumbens là điểm đến của đường số 1 ở trang 5. Khi dopamine ở vùng này bị giảm, động vật thí nghiệm vẫn ăn thức ăn có sẵn, nhưng ít chịu làm việc vất vả để lấy phần ngon hơn. Chúng không mất khả năng thích thức ăn; chúng mất ý chí bỏ công. Với chúng ta, bài rút ra: khi thấy không có động lực, vấn đề thường không phải là không thích mục tiêu, mà là chi phí công sức ta cảm nhận đang lớn hơn giá trị ta kỳ vọng. Con vật và bậc thang là hình tượng trưng, không phải mô tả một thí nghiệm cụ thể.",
       "layout": "flow",
       "tone": "light",
       "chapter": "Nỗ lực, áp dụng và lưu ý"
     },
     {
-      "title": "Áp dụng vào cuộc sống",
+      "title": "Bốn gợi ý: chia nhỏ, khởi động nhẹ, hỏi lại, tạm ngừng",
       "section": "Áp dụng vào cuộc sống",
       "sources": [
         "S1",
@@ -136,25 +138,27 @@
         "S4"
       ],
       "bullets": [
-        "Chia mục tiêu lớn thành mốc nhỏ",
-        "Giảm chi phí khởi động: bước đầu thật nhỏ",
-        "Tự hỏi: mình muốn nó hay sẽ thích nó?",
-        "Tạm ngừng một thói quen khoảng 30 ngày (Lembke)"
+        "Chia mục tiêu lớn thành mốc nhỏ: mỗi mốc hoàn thành có thể tốt hơn dự đoán [S1]",
+        "Giảm chi phí khởi động: chuẩn bị sẵn dụng cụ, làm bước đầu tiên thật nhỏ [S3]",
+        "Hỏi trước khi mở mạng xã hội: mình muốn nó, hay sẽ thích nó? [S2] Thông báo, lượt thích khó đoán [S1]",
+        "Tạm ngừng một hành vi khoảng 30 ngày: đề xuất của Anna Lembke cho hành vi gây nghiện nhẹ [S4]",
+        "Gợi ý suy ra từ cơ chế, không phải phác đồ đã được kiểm chứng"
       ],
-      "notes": "Đây là gợi ý suy ra từ các cơ chế, không phải phác đồ đã được kiểm chứng. Ứng dụng có phần thưởng khó đoán kích thích cảm giác muốn rất mạnh.",
+      "notes": "Bốn gợi ý này suy ra từ các cơ chế ở những trang trước; chúng là cách nghĩ hữu ích, không phải phác đồ đã được kiểm chứng. Một, chia mục tiêu lớn thành mốc nhỏ để duy trì tín hiệu học tập, thay vì chờ một phần thưởng ở rất xa. Hai, giảm chi phí khởi động, vì động lực phụ thuộc vào công sức ta cảm nhận. Ba, phân biệt muốn với thích: sức hút của một thứ không bảo đảm ta sẽ hài lòng khi có nó; thông báo và lượt thích khó đoán đúng là loại kết quả khác với dự đoán mà tín hiệu dopamine phản ứng. Bốn, bác sĩ tâm thần Anna Lembke đề xuất tạm ngừng hẳn một hành vi gây nghiện nhẹ trong khoảng 30 ngày để cảm giác thèm muốn giảm xuống.",
       "layout": "numbered-rows",
       "tone": "dark",
       "chapter": "Nỗ lực, áp dụng và lưu ý"
     },
     {
-      "title": "Lưu ý",
+      "title": "Khi nào nên tìm người giúp?",
       "section": "Lưu ý",
       "sources": [],
       "bullets": [
-        "Bài học về cơ chế, không phải lời khuyên y tế",
-        "Mất động lực kéo dài hoặc khó kiểm soát hành vi: gặp bác sĩ hoặc chuyên gia tâm lý"
+        "Mất động lực kéo dài, mất hứng thú với mọi việc hoặc khó kiểm soát một hành vi",
+        "Có thể là dấu hiệu của trầm cảm hay nghiện: gặp bác sĩ hoặc chuyên gia tâm lý",
+        "Bài này để hiểu cơ chế, không phải lời khuyên y tế"
       ],
-      "notes": "Có thể là dấu hiệu của trầm cảm hoặc nghiện.",
+      "notes": "Bài này nhằm hiểu cơ chế, không phải lời khuyên y tế. Ba điều ở bên trái là mất động lực kéo dài, mất hứng thú với mọi việc, và khó kiểm soát một hành vi. Chúng có thể là dấu hiệu của trầm cảm hay nghiện. Chữ \"có thể\" quan trọng: hình này không đủ để kết luận ai đó mắc bệnh. Khi gặp một trong ba điều đó, nên gặp bác sĩ hoặc chuyên gia tâm lý, thay vì chỉ dựa vào bốn gợi ý ở trang trước, vì những gợi ý ấy không phải phác đồ đã được kiểm chứng.",
       "layout": "one-highlighted-sentence",
       "tone": "light",
       "chapter": "Nỗ lực, áp dụng và lưu ý"
@@ -169,12 +173,13 @@
         "S4"
       ],
       "bullets": [
-        "Schultz, Dayan, Montague, Science, 1997",
-        "Berridge, Robinson, Brain Research Reviews, 1998",
-        "Salamone, Correa, Neuron, 2012",
-        "Lembke, Dopamine Nation, 2021"
+        "[S1] Schultz, Dayan, Montague, Science, 1997",
+        "[S2] Berridge, Robinson, Brain Research Reviews, 1998",
+        "[S3] Salamone, Correa, Neuron, 2012",
+        "[S4] Lembke, Dopamine Nation, Dutton, 2021 (sách, bài không kèm link)",
+        "Tự nhớ lại: Kim nhảy sang phải khi nào? Muốn có nghĩa là sẽ thích không? Vì sao thích mà vẫn ngại làm?"
       ],
-      "notes": "Đường dẫn đầy đủ ở mục Nguồn tham khảo của lesson.md.",
+      "notes": "Bấm vào tên tác giả để mở bài báo gốc của S1, S2 và S3. S4 là sách; mục nguồn của bài viết không kèm liên kết nên ở đây chỉ ghi tên. Bên phải là phần tự kiểm tra: che chữ, nhìn hình và nói thành tiếng. Đồng hồ: kim nhảy sang phải khi kết quả tốt hơn dự đoán, không phải cứ có thưởng là nhảy (trang 6 và 7). Nam châm: muốn không bảo đảm sẽ thích, vì hai việc này có thể tách rời (trang 8). Bậc thang: ta có thể vẫn thích mục tiêu mà ngại làm, khi công sức cảm nhận lớn hơn giá trị kỳ vọng (trang 9).",
       "layout": "lookup-table",
       "tone": "dark",
       "chapter": "Nguồn tham khảo"

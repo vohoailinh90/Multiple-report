@@ -1,0 +1,13 @@
+S('PAGE',21,KEM,C3,X3,'Hành não (medulla): phòng điều khiển sống còn','Ga thấp nhất của thân não, nối liền tủy sống. Còn gọi là hành tủy.','Nguồn: [S1][S4][S8][S10][S13]');
+tu([960,936,960,226],'#FFD84D',34);
+E(740,340,440,440,W,{w:8});E(772,372,376,376,CG[1],{s:0});T(810,440,300,240,'HÀNH NÃO\nNhân dây sọ, mạng nơron điều khiển',34,W,{b:1,c:1});
+bi(1050,226,300,64,2,'lên cầu não',30);bi(1050,876,300,64,0,'xuống tủy sống',30);
+const d=[[-150,'Thở'],[-115,'Tim mạch'],[-65,'Tiêu hóa'],[-30,'Nuốt'],[0,'Hắt hơi']];
+d.forEach(([a,t],i)=>{const x=[640,630,1290,1320,1290][i],y=[430,600,390,555,720][i];E(x-80,y-66,160,132,'#F6C6C2',{s:CG[1],w:7});T(x-78,y-60,156,120,t,31,I,{b:1,c:1})});
+PP([820,690,640,830,420,830],CG[7],22);PP([820,690,640,830,420,830],'#5F7B84',6);
+T(430,850,420,80,'Dây phế vị (vagus)',32,'#3E565A',{b:1});
+['Tim','Phổi','Ruột'].forEach((t,i)=>{R(96+i*108,790,98,80,CG[7]);T(98+i*108,794,94,72,t,28,I,{b:1,c:1})});
+R(96,226,440,250,W,{sh:8});T(118,236,396,230,'Bằng chứng: chủ yếu lâm sàng.\n\nTổn thương thân não nặng đe dọa tính mạng.',32,I,{b:1});
+R(1440,226,384,330,W,{d:1,s:X3});T(1462,236,340,310,'Chất dẫn truyền: chưa có nguồn trong bài nêu chất chính.\n\nCó hai nhóm nơron chứa adrenaline, chức năng chưa rõ.',30,I);
+R(1440,590,384,220,W,{d:1,s:X3});T(1462,600,340,200,'Tổn thương riêng ở hành não: chưa có nguồn trong bài mô tả.',30,I);
+map(260,745,44,1);T(296,671,240,60,'← đang ở đây',28,CG[1],{b:1});

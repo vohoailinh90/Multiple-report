@@ -1,0 +1,11 @@
+S('PAGE',6,D1,C1,X1,'Trung ương là nội thành, ngoại biên là đường ra ngoại ô','Ranh giới: mọi dây thần kinh nằm ngoài não và tủy sống thuộc hệ ngoại biên.','Nguồn: [S5][S10]. Nội thành, ngoại ô: phép so sánh',{k:1});
+[[96,262,'Giác quan'],[96,824,'Da'],[1624,262,'Cơ'],[1624,824,'Nội tạng']].forEach(([x,y,t],i)=>{const l=x<500;PP([l?296:1624,y+45,l?380:1540,y+45,l?480:1440,i%2?720:440],CG[7],20);bi(x,y,200,90,7,t,32)});
+R(300,372,1320,440,'#14505A',{s:W,w:7,d:1,r:60});
+T(340,392,1240,56,'HỆ THẦN KINH TRUNG ƯƠNG = NÃO + TỦY SỐNG',36,W,{b:1,c:1});
+const n=[[0,'Tủy sống'],[1,'Hành não'],[2,'Cầu não'],[3,'Não giữa'],[5,'Gian não'],[6,'Hai bán cầu đại não']];
+PP([420,570,1500,570],'#FFD84D',30);PP([852,570,960,480],'#FFD84D',24);
+n.forEach(([c,t],i)=>{const x=420+i*216;ga(x,570,92,c);T(x-104,624,208,76,t,30,W,{b:1,c:1,t:1})});
+ga(960,480,70,4);T(1004,454,180,50,'Tiểu não',30,W,{b:1});
+PP([560,692,560,716,1144,716,1144,692],W,6);T(560,724,584,56,'Ba ga này gộp lại là THÂN NÃO',32,'#FFD84D',{b:1,c:1});
+T(400,226,1120,80,'NGOẠI BIÊN: các dây thần kinh nối ra cơ thể',36,W,{b:1,c:1});
+T(500,836,920,90,'Purves chia hệ trung ương thành bảy phần. Sách khác chia khác: thường là chuyện quy ước.',30,'#DCEBE9',{c:1});

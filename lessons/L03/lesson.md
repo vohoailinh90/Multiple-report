@@ -269,20 +269,20 @@ Bài này nhằm hiểu cơ chế, không phải lời khuyên y tế. Bài khô
 
 ## Nguồn tham khảo
 
-- [S1] Hove & Martinez, Biological Psychology, mục 5.5 "How Drugs Affect Neurotransmitters", 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/how-drugs-affect-neurotransmitters/
-- [S2] Hove & Martinez, Biological Psychology, mục 12.3 "Mood Disorders: Depression and Bipolar Disorder", 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/mood-disorders-depression-and-bipolar-disorder/
-- [S3] Hove & Martinez, Biological Psychology, mục 3.4 "Communication Within and Between Neurons", 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/communication-within-and-between-neurons/
-- [S4] Hove & Martinez, Biological Psychology, mục 3.2 "The Structure of the Neuron", Hình 3, 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-structure-of-the-neuron/
-- [S5] Hove & Martinez, Biological Psychology, mục 6.4 "Hormones and Behavior: Aggression and Parental Behaviors", 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/parental-behaviors/
-- [S6] Hove & Martinez, Biological Psychology, mục 10.2 "Basic Emotions", 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/basic-emotions/
-- [S7] Hove & Martinez, Biological Psychology, mục 12.4 "Anxiety", 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/anxiety/
-- [S8] Purves D. và cộng sự (chủ biên), Neuroscience, 2nd edition, 2001, Chương 6 "Neurotransmitters" (chỉ trích câu về glutamate; trang NCBI không đọc được toàn văn khi viết lại bài) https://www.ncbi.nlm.nih.gov/books/NBK10795/
-- [S9] Waymire J. C., "Acetylcholine Neurotransmission", Chương 11, trong Byrne J. H. (chủ biên), Neuroscience Online, UTHealth Houston https://nba.uth.tmc.edu/neuroscience/m/s1/chapter11.html
-- [S10] Waymire J. C., "Biogenic Amine Neurotransmitters", Chương 12, trong Byrne J. H. (chủ biên), Neuroscience Online, UTHealth Houston https://nba.uth.tmc.edu/neuroscience/m/s1/chapter12.html
-- [S11] Waxham M. N., "Amino Acid Neurotransmitters", Chương 13, trong Byrne J. H. (chủ biên), Neuroscience Online, UTHealth Houston https://nba.uth.tmc.edu/neuroscience/m/s1/chapter13.html
-- [S12] Waxham M. N., "Neuropeptides and Nitric Oxide", Chương 14, trong Byrne J. H. (chủ biên), Neuroscience Online, UTHealth Houston https://nba.uth.tmc.edu/neuroscience/m/s1/chapter14.html
-- [S13] Moncrieff J., Cooper R. E., Stockmann T., Amendola S., Hengartner M. P., Horowitz M. A., The serotonin theory of depression: a systematic umbrella review of the evidence, Molecular Psychiatry 28: 3243–3256, bản trực tuyến 2022 (in 2023) https://doi.org/10.1038/s41380-022-01661-0
-- [S14] Jauhar S. và cộng sự, A leaky umbrella has little value: evidence clearly indicates the serotonin system is implicated in depression, Molecular Psychiatry 28: 3149–3152, 2023 https://doi.org/10.1038/s41380-023-02095-y
-- [S15] Berridge K. C. & Kringelbach M. L., Pleasure systems in the brain, Neuron 86(3): 646–664, 2015 https://doi.org/10.1016/j.neuron.2015.02.018
-- [S16] Schultz W., Dayan P. & Montague P. R., A neural substrate of prediction and reward, Science 275(5306): 1593–1599, 1997 https://doi.org/10.1126/science.275.5306.1593
-- [S17] Froemke R. C. & Young L. J., Oxytocin, neural plasticity, and social behavior, Annual Review of Neuroscience 44: 359–381, 2021 https://doi.org/10.1146/annurev-neuro-102320-102847
+- [S1] [Hove & Martinez, Biological Psychology, mục 5.5 "How Drugs Affect Neurotransmitters", 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/how-drugs-affect-neurotransmitters/)
+- [S2] [Hove & Martinez, Biological Psychology, mục 12.3 "Mood Disorders: Depression and Bipolar Disorder", 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/mood-disorders-depression-and-bipolar-disorder/)
+- [S3] [Hove & Martinez, Biological Psychology, mục 3.4 "Communication Within and Between Neurons", 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/communication-within-and-between-neurons/)
+- [S4] [Hove & Martinez, Biological Psychology, mục 3.2 "The Structure of the Neuron", Hình 3, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-structure-of-the-neuron/)
+- [S5] [Hove & Martinez, Biological Psychology, mục 6.4 "Hormones and Behavior: Aggression and Parental Behaviors", 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/parental-behaviors/)
+- [S6] [Hove & Martinez, Biological Psychology, mục 10.2 "Basic Emotions", 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/basic-emotions/)
+- [S7] [Hove & Martinez, Biological Psychology, mục 12.4 "Anxiety", 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/anxiety/)
+- [S8] [Purves D. và cộng sự (chủ biên), Neuroscience, 2nd edition, 2001, Chương 6 "Neurotransmitters" (chỉ trích câu về glutamate; trang NCBI không đọc được toàn văn khi viết lại bài)](https://www.ncbi.nlm.nih.gov/books/NBK10795/)
+- [S9] [Waymire J. C., "Acetylcholine Neurotransmission", Chương 11, trong Byrne J. H. (chủ biên), Neuroscience Online, UTHealth Houston](https://nba.uth.tmc.edu/neuroscience/m/s1/chapter11.html)
+- [S10] [Waymire J. C., "Biogenic Amine Neurotransmitters", Chương 12, trong Byrne J. H. (chủ biên), Neuroscience Online, UTHealth Houston](https://nba.uth.tmc.edu/neuroscience/m/s1/chapter12.html)
+- [S11] [Waxham M. N., "Amino Acid Neurotransmitters", Chương 13, trong Byrne J. H. (chủ biên), Neuroscience Online, UTHealth Houston](https://nba.uth.tmc.edu/neuroscience/m/s1/chapter13.html)
+- [S12] [Waxham M. N., "Neuropeptides and Nitric Oxide", Chương 14, trong Byrne J. H. (chủ biên), Neuroscience Online, UTHealth Houston](https://nba.uth.tmc.edu/neuroscience/m/s1/chapter14.html)
+- [S13] [Moncrieff J., Cooper R. E., Stockmann T., Amendola S., Hengartner M. P., Horowitz M. A., The serotonin theory of depression: a systematic umbrella review of the evidence, Molecular Psychiatry 28: 3243–3256, bản trực tuyến 2022 (in 2023)](https://doi.org/10.1038/s41380-022-01661-0)
+- [S14] [Jauhar S. và cộng sự, A leaky umbrella has little value: evidence clearly indicates the serotonin system is implicated in depression, Molecular Psychiatry 28: 3149–3152, 2023](https://doi.org/10.1038/s41380-023-02095-y)
+- [S15] [Berridge K. C. & Kringelbach M. L., Pleasure systems in the brain, Neuron 86(3): 646–664, 2015](https://doi.org/10.1016/j.neuron.2015.02.018)
+- [S16] [Schultz W., Dayan P. & Montague P. R., A neural substrate of prediction and reward, Science 275(5306): 1593–1599, 1997](https://doi.org/10.1126/science.275.5306.1593)
+- [S17] [Froemke R. C. & Young L. J., Oxytocin, neural plasticity, and social behavior, Annual Review of Neuroscience 44: 359–381, 2021](https://doi.org/10.1146/annurev-neuro-102320-102847)

@@ -1,0 +1,11 @@
+S('PAGE',4,I,C1,X1,'Dopamine là tin nhắn giữa hai tế bào não','Tên gọi: chất dẫn truyền thần kinh (neurotransmitter).','Bài viết không ghi nguồn riêng cho phần này',{k:1});
+const n=(x,y,f,s)=>{for(const a of [60,108,156,204,252,300]){const t=(a+(s>0?0:180))*Math.PI/180;L(x,y,x+165*Math.cos(t),y+165*Math.sin(t),f,16)}E(x-95,y-95,190,190,f,{s:W})};
+n(270,420,X1,1);L(360,420,690,420,X1,30);E(660,320,120,200,X1,{s:W});
+n(1640,420,'#5B7C80',-1);L(1545,420,1210,420,'#5B7C80',30);E(1130,320,120,200,'#5B7C80',{s:W});
+[[812,350],[850,420],[816,480],[900,360],[916,440],[880,500],[970,390],[985,470],[1040,350],[1050,430],[1090,480]].forEach(([x,y])=>E(x-15,y-15,30,30,DO,{s:0}));
+L(820,556,1090,556,DO,10,{a:1,z:30});T(780,240,350,50,'dopamine',40,DO,{b:1,c:1});
+T(400,456,240,50,'tế bào gửi',32,W,{b:1,c:1});T(1270,456,250,50,'tế bào nhận',32,W,{b:1,c:1});
+R(96,650,1728,290,'#1B4A50',{s:G1});
+T(130,670,520,250,'Phần lớn tế bào làm ra dopamine nằm ở hai vùng nhỏ của não giữa (trung não)',38,W,{b:1});
+const k=(x,a,b)=>{for(let i=0;i<3;i++)E(x+20+i*34,694+(i%2)*30,44,44,DO,{w:4});T(x+150,682,420,76,a,42,DO,{b:1});T(x+20,776,520,140,b,32,W,{t:1})};
+k(690,'VTA','Vùng mái bụng\n(ventral tegmental area)');k(1260,'Chất đen','Tên khoa học:\nsubstantia nigra');L(1225,680,1225,910,G1,5,{d:1});

@@ -1,0 +1,10 @@
+S('PAGE',26,L7[4],CH[1],c2,'Hạch nền chọn hành động, như bẻ ghi tàu','Hạch nền (basal ganglia): nhóm nhân dưới vỏ, quây quanh đồi thị.','Nguồn: [S1][S2][S13]. Bẻ ghi, phanh: hình so sánh');
+R(96,232,820,600,W,{sh:8});T(124,242,764,50,'Mê cung chữ T: nghe âm thanh, chọn ngả',33,I,{b:1});
+R(186,320,640,120,M7[4],{r:10});R(446,400,120,280,M7[4],{r:10});R(451,396,110,60,M7[4],{s:0,r:0});
+T(196,326,110,108,'🧀',62,I,{c:1});L(506,520,506,380,I,12);L(506,380,340,380,I,12,{a:1,z:34});L(520,380,680,380,'#8A6A44',10,{d:1});chuot(440,570,130);
+R(630,560,40,70,I,{s:0,r:6});AA(676,595,26,-50,50,I,7);AA(676,595,50,-50,50,I,7);
+T(124,694,764,126,'Chuột bị tổn thương thể vân làm kém việc này. Thể vân (striatum): nhân đuôi và bèo sẫm, quan trọng cho thói quen.',30,I,{b:1});
+R(968,232,856,600,W,{sh:8});T(996,242,800,50,'Mô hình hai đường',33,I,{b:1});ve(1330,244,'DIỄN GIẢI CỦA NGƯỜI VIẾT',460);
+[['Đường trực tiếp','như NHẢ phanh:\ngiúp cử động',0],['Đường gián tiếp','như ĐẠP phanh',1]].forEach(([a,b,k],i)=>{const x=996+i*410;R(x,320,390,370,k?'#D5DEDC':'#FCE0C0');L(x+195,340,x+195,k?450:390,I,16);R(x+110,k?440:380,170,k?66:96,k?I:M7[4],{r:14});for(let j=0;j<3;j++)L(x+140,(k?456:402)+j*(k?17:26),x+250,(k?456:402)+j*(k?17:26),k?W:I,5);T(x+10,520,370,50,a,34,I,{b:1,c:1});T(x+10,574,370,100,b,31,I,{c:1})});
+T(996,706,800,110,'Mô hình cổ điển, đã được sửa và mở rộng nhiều lần.',30,I,{b:1});
+nham(96,862,1500,'Không chỉ lo vận động: còn thói quen và hành vi có động lực.',74);

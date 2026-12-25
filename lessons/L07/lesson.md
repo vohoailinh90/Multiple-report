@@ -371,25 +371,25 @@ Mỗi hiểu lầm đã được nói ở thẻ của bộ phận tương ứng;
 5. Vùng dưới đồi điều khiển tuyến yên, nối nhu cầu cơ thể với hormone [S11].
 6. Hạch nền chọn hành động và học thói quen; thể vân thiếu dopamine gây các đặc điểm chính của Parkinson [S1] [S13].
 7. Thùy đảo tham gia cảm nhận trạng thái cơ thể; vỏ vòng đai trước tham gia cả cảm xúc lẫn chú ý [S1] [S16].
-8. Một cấu trúc gồm nhiều nhân, làm nhiều việc; một chức năng cần nhiều cấu trúc [S3] [S4].
+8. Một cấu trúc làm nhiều việc; một chức năng cần nhiều cấu trúc [S3] [S4].
 
 ## Nguồn tham khảo
 
-- [S1] Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), mục 2.6 "The Brain" (Insula, Limbic System, Basal Ganglia, Thalamus, Hypothalamus), ROTEL Pressbooks, 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-brain/
-- [S2] Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), mục 8.3 "Brain Structures in Memory", ROTEL Pressbooks, 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-3-brain-structures-in-memory/
-- [S3] Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), mục 10.1 "Affective Neuroscience: What is it?", ROTEL Pressbooks, 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/affective-neuroscience-what-is-it/
-- [S4] Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), mục 10.4 "Brain Structures have Multiple Functions", ROTEL Pressbooks, 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/brain-structures-have-multiple-functions/
-- [S5] Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), mục 12.6 "Post-Traumatic Stress Disorder", ROTEL Pressbooks, 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/post-traumatic-stress-disorder/
-- [S6] LeDoux J. E., Emotion circuits in the brain, Annual Review of Neuroscience 23:155-184, 2000 https://doi.org/10.1146/annurev.neuro.23.1.155
-- [S7] Feinstein J. S., Adolphs R., Damasio A., Tranel D., The human amygdala and the induction and experience of fear, Current Biology 21(1):34-38, 2011 https://doi.org/10.1016/j.cub.2010.11.042
-- [S8] Bechara A., Tranel D., Damasio H., Adolphs R., Rockland C., Damasio A. R., Double dissociation of conditioning and declarative knowledge relative to the amygdala and hippocampus in humans, Science 269:1115-1118, 1995 https://doi.org/10.1126/science.7652558
-- [S9] Frankland P. W. & Bontempi B., The organization of recent and remote memories, Nature Reviews Neuroscience 6:119-130, 2005 https://doi.org/10.1038/nrn1607
-- [S10] Sherman S. M., The thalamus is more than just a relay, Current Opinion in Neurobiology 17(4):417-422, 2007 https://doi.org/10.1016/j.conb.2007.07.003
-- [S11] Betts J. G. và cộng sự, Anatomy and Physiology 2e, mục 17.3 "The Pituitary Gland and Hypothalamus", OpenStax, 2022 https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus
-- [S12] Swanson L. W., Cerebral hemisphere regulation of motivated behavior, Brain Research 886:113-164, 2000 https://doi.org/10.1016/s0006-8993(00)02905-x
-- [S13] Lanciego J. L., Luquin N., Obeso J. A., Functional neuroanatomy of the basal ganglia, Cold Spring Harbor Perspectives in Medicine 2(12):a009621, 2012 https://doi.org/10.1101/cshperspect.a009621
-- [S14] Haber S. N. & Knutson B., The reward circuit: linking primate anatomy and human imaging, Neuropsychopharmacology 35:4-26, 2010 https://doi.org/10.1038/npp.2009.129
-- [S15] Craig A. D., How do you feel? Interoception: the sense of the physiological condition of the body, Nature Reviews Neuroscience 3:655-666, 2002 https://doi.org/10.1038/nrn894
-- [S16] Bush G., Luu P., Posner M. I., Cognitive and emotional influences in anterior cingulate cortex, Trends in Cognitive Sciences 4(6):215-222, 2000 https://doi.org/10.1016/s1364-6613(00)01483-2
-- [S17] Lindquist K. A., Wager T. D., Kober H., Bliss-Moreau E., Barrett L. F., The brain basis of emotion: a meta-analytic review, Behavioral and Brain Sciences 35(3):121-143, 2012 https://doi.org/10.1017/s0140525x11000446
-- [S18] National Institute of Neurological Disorders and Stroke (NINDS), Brain Basics: Know Your Brain, NIH, cập nhật 2025 https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain
+- [S1] [Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), mục 2.6 "The Brain" (Insula, Limbic System, Basal Ganglia, Thalamus, Hypothalamus), ROTEL Pressbooks, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-brain/)
+- [S2] [Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), mục 8.3 "Brain Structures in Memory", ROTEL Pressbooks, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-3-brain-structures-in-memory/)
+- [S3] [Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), mục 10.1 "Affective Neuroscience: What is it?", ROTEL Pressbooks, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/affective-neuroscience-what-is-it/)
+- [S4] [Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), mục 10.4 "Brain Structures have Multiple Functions", ROTEL Pressbooks, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/brain-structures-have-multiple-functions/)
+- [S5] [Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), mục 12.6 "Post-Traumatic Stress Disorder", ROTEL Pressbooks, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/post-traumatic-stress-disorder/)
+- [S6] [LeDoux J. E., Emotion circuits in the brain, Annual Review of Neuroscience 23:155-184, 2000](https://doi.org/10.1146/annurev.neuro.23.1.155)
+- [S7] [Feinstein J. S., Adolphs R., Damasio A., Tranel D., The human amygdala and the induction and experience of fear, Current Biology 21(1):34-38, 2011](https://doi.org/10.1016/j.cub.2010.11.042)
+- [S8] [Bechara A., Tranel D., Damasio H., Adolphs R., Rockland C., Damasio A. R., Double dissociation of conditioning and declarative knowledge relative to the amygdala and hippocampus in humans, Science 269:1115-1118, 1995](https://doi.org/10.1126/science.7652558)
+- [S9] [Frankland P. W. & Bontempi B., The organization of recent and remote memories, Nature Reviews Neuroscience 6:119-130, 2005](https://doi.org/10.1038/nrn1607)
+- [S10] [Sherman S. M., The thalamus is more than just a relay, Current Opinion in Neurobiology 17(4):417-422, 2007](https://doi.org/10.1016/j.conb.2007.07.003)
+- [S11] [Betts J. G. và cộng sự, Anatomy and Physiology 2e, mục 17.3 "The Pituitary Gland and Hypothalamus", OpenStax, 2022](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus)
+- [S12] [Swanson L. W., Cerebral hemisphere regulation of motivated behavior, Brain Research 886:113-164, 2000](https://doi.org/10.1016/s0006-8993(00)02905-x)
+- [S13] [Lanciego J. L., Luquin N., Obeso J. A., Functional neuroanatomy of the basal ganglia, Cold Spring Harbor Perspectives in Medicine 2(12):a009621, 2012](https://doi.org/10.1101/cshperspect.a009621)
+- [S14] [Haber S. N. & Knutson B., The reward circuit: linking primate anatomy and human imaging, Neuropsychopharmacology 35:4-26, 2010](https://doi.org/10.1038/npp.2009.129)
+- [S15] [Craig A. D., How do you feel? Interoception: the sense of the physiological condition of the body, Nature Reviews Neuroscience 3:655-666, 2002](https://doi.org/10.1038/nrn894)
+- [S16] [Bush G., Luu P., Posner M. I., Cognitive and emotional influences in anterior cingulate cortex, Trends in Cognitive Sciences 4(6):215-222, 2000](https://doi.org/10.1016/s1364-6613(00)01483-2)
+- [S17] [Lindquist K. A., Wager T. D., Kober H., Bliss-Moreau E., Barrett L. F., The brain basis of emotion: a meta-analytic review, Behavioral and Brain Sciences 35(3):121-143, 2012](https://doi.org/10.1017/s0140525x11000446)
+- [S18] [National Institute of Neurological Disorders and Stroke (NINDS), Brain Basics: Know Your Brain, NIH, cập nhật 2025](https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain)

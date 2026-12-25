@@ -1,0 +1,11 @@
+S('PAGE',40,D4,C4,X4,'Vỏ não: tấm mỏng gấp nếp, bốn thùy và thùy đảo','Ga trên cùng của tuyến. Thùy là cách chia theo các rãnh lớn.','Nguồn: [S1][S2][S3]',{k:1});
+R(560,226,756,590,W,{r:16});M(560,226,756,590,'file_6EQDR0NSG18X6T5CP1J2H2ND5J',{fit:'contain',s:W,w:6});
+T(560,824,820,118,'Hình: OpenStax A&P 2e, theo sách CC BY-NC-SA; Hove & Martinez, Hình 12 (2.6)\ncentral, lateral sulcus: rãnh trung tâm, rãnh bên\npre-, postcentral gyrus: hồi trước, sau trung tâm\nparieto-occipital sulcus: rãnh đỉnh – chẩm',22,'#DAD9B4');
+R(96,226,420,340,W);T(116,234,380,44,'Dày 2–4 mm, 6 lớp*',34,CG[6],{b:1});
+for(let i=0;i<6;i++){R(126,290+i*36,270,30,['#EBDDF3','#D9BFE8','#C59FDB','#B07FCC','#9A5FBC','#7B3FA8'][i],{r:6,w:3})}T(410,290,90,210,'6\nlớp',40,I,{b:1,c:1});T(116,512,380,46,'* phần lớn vỏ não',28);
+R(96,590,420,150,CG[6],{s:W});T(116,598,380,134,'Rộng khoảng 1.800 cm², gấp nếp để vừa hộp sọ',33,W,{b:1});
+R(96,764,420,176,'#3D3D1A',{s:'#DAD9B4'});T(116,772,380,160,'Vỏ đại não chiếm 82% khối lượng não',34,W,{b:1});
+const c=(y,h,a,b,f,q,u,v)=>{R(1400,y,424,h,f,{s:W});T(1416,y+6,392,h-12,a+'\n'+b,31,q,{b:1,c:1});if(u)L(1394,y+h/2,u,v,'#A3541A',8,{a:1})};
+c(226,100,'Thùy đỉnh (L08)','parietal lobe','#A5A2B4',I,1201,327);c(346,100,'Thùy chẩm (L08)','occipital lobe','#B7C2AE',I,1297,497);c(466,100,'Thùy thái dương (L08)','temporal lobe','#4F5290',W,1302,589);c(586,100,'Thùy trán (L04)','frontal lobe','#D58A8C',I);
+R(1400,706,424,234,'#3D3D1A',{s:'#DAD9B4',d:1});T(1420,714,384,218,'Thùy đảo (insula, L07) nằm sâu trong rãnh bên, không thấy ở hình này. Đôi khi được coi là thùy thứ năm.',31,W,{b:1});
+day(1,6);

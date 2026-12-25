@@ -1,0 +1,11 @@
+Z(4,1,DA,'Ba ý đi suốt bài','Gặp lại cả ba trong mọi thẻ hồ sơ phía sau.','Nguồn: glutamate, GABA [S11]; thụ thể [S10]; mạch sợ [S6]; ACTH [S12]');
+const t=(x,n,a)=>{E(x,232,68,68,W);T(x,232,68,68,n,38,I,{b:1,c:1});T(x+84,226,470,80,a,34,W,{b:1})};
+t(96,'1','Hai chất làm phần lớn việc');t(716,'2','Thụ thể quyết định');t(1290,'3','Một cảm xúc, nhiều chất');
+B(96,330,540,260,CC[0],'GLUTAMATE\nkích thích',44,W,{s:W});B(96,610,540,260,CC[1],'GABA\nức chế',44,W,{s:W});
+L(676,240,676,920,'#5C8A95',5,{d:1});L(1250,240,1250,920,'#5C8A95',5,{d:1});
+E(888,330,190,130,CC[2],{s:W});T(888,330,190,130,'cùng\nmột chất',30,I,{b:1,c:1});
+L(930,470,850,580,W,9,{a:1,z:34});L(1036,470,1116,580,W,9,{a:1,z:34});
+[[720,'thụ thể A','dễ kích\nthích hơn',0],[994,'thụ thể B','khó kích\nthích hơn',180]].forEach(([x,a,b,r])=>{R(x,610,236,260,W);T(x,620,236,46,a,30,I,{b:1,c:1});GG(x+88,676,60,56,I,{a:r,s:0});T(x,744,236,110,b,30,I,{b:1,c:1})});
+[['glutamate',CC[0],W],['CRF',GR,I],['ACTH',GR,I],['neuropeptide',GR,I]].forEach(([a,f,c],i)=>{const y=330+i*100;B(1290,y,270,76,f,a,30,c,{s:W});L(1566,y+38,1640,470+i*14,W,7,{a:1,z:24})});
+mat(1660,410,160,0,'#FFF3CF');T(1650,580,180,50,'mạch sợ',32,W,{b:1,c:1});
+T(1290,750,534,130,'CRF: yếu tố giải phóng corticotropin. ACTH: một hormone của phản ứng căng thẳng.',28,'#DCEAEA',{t:1});

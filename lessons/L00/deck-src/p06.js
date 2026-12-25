@@ -1,0 +1,11 @@
+S('PAGE',6,I,C2,X2,'Học rồi, tín hiệu nhảy từ phần thưởng sang chiếc đèn','Schultz và cộng sự ghi hoạt động của tế bào dopamine ở khỉ được uống nước trái cây.','Nguồn: [S1]. Đường vẽ tượng trưng, không phải số đo',{k:1});
+const X=860,Y=1270;
+E(X-150,222,44,44,V1,{s:0});R(X-138,262,20,14,G1,{s:0,r:3});T(X-90,222,220,54,'Đèn sáng',32,W,{b:1});
+gi(Y-130,246,40,JU);T(Y-95,222,320,54,'Giờ nhận nước',32,W,{b:1});T(1507,222,340,54,'Kim ở giờ nhận nước',28,W,{b:1,c:1});
+L(X,286,X,940,G1,4,{d:1});L(Y,286,Y,940,G1,4,{d:1});
+const u=(x,h)=>[x-34,0,x-8,-h,x+8,-h,x+34,0];
+[['1','Nước đến bất ngờ','Phát tín hiệu mạnh',u(Y,92),.85],['2','Đã học: đèn báo nước','Phát lúc đèn sáng, không còn phát lúc nhận nước',u(X,92),0],['3','Đèn sáng, nước không đến','Tụt dưới mức nền\nđúng lúc lẽ ra có nước',[...u(X,92),Y-48,0,Y-22,54,Y+22,54,Y+48,0],-.85]].forEach(([n,a,b,p,v],i)=>{const y=290+i*220,m=y+130;
+R(96,y,540,200,'#1B4A50',{s:0});E(116,y+20,60,60,X2,{s:W,w:4});T(116,y+20,60,60,n,34,W,{b:1,c:1});T(192,y+12,436,76,a,32,W,{b:1});T(120,y+96,500,94,b,30,W,{t:1});
+L(660,m,1480,m,G1,4,{d:1});PJ([660,m,...p.map((q,j)=>j%2?m+q:q),1480,m],DO,11);
+dh(1677,y+100,94,v)});
+T(660,430,190,36,'mức nền',26,G1);

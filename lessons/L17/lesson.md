@@ -79,10 +79,10 @@ Số liệu trong bài đọc từ hình "Source number 3" [S1], sai số khoả
 ## Nguồn tham khảo
 
 - [S1] Biểu đồ "Source number 3": gia nhiệt urea, % khối lượng theo nhiệt độ; do chủ repo cung cấp 2026-10-27, tác giả và năm chưa rõ, không có URL
-- [S2] Koebel M., Strutz E.O., 2003, Thermal and Hydrolytic Decomposition of Urea for Automotive Selective Catalytic Reduction Systems, Ind. Eng. Chem. Res. 42(10), 2093–2100, https://doi.org/10.1021/ie020950o
-- [S3] Schaber P.M. và cs., 2004, Thermal decomposition (pyrolysis) of urea in an open reaction vessel, Thermochimica Acta 424, 131–142, https://doi.org/10.1016/j.tca.2004.05.018
-- [S4] Kuntz C. và cs., 2021, Kinetic modeling and simulation of high-temperature by-product formation from urea decomposition, Chem. Eng. Sci. 246, 116876, https://doi.org/10.1016/j.ces.2021.116876
-- [S5] Li M. và cs., 2021, Numerical Investigation on the Urea Deposit Formation Process in a Selective Catalytic Reduction System of a Diesel Engine, ACS Omega 6(8), 5921–5932, https://doi.org/10.1021/acsomega.1c00021
-- [S6] Eakle S. và cs., 2016, Investigation of Urea Derived Deposits Composition in SCR Systems, SAE Technical Paper 2016-01-2327, https://saemobilus.sae.org/content/2016-01-2327
-- [S7] Vauxhall, What is SCR technology? (AdBlue, dung dịch urea 32,5%), https://vauxhall.co.uk/help-centre/owners/what-is-scr-technology.html
-- [S8] Wikimedia Commons: cấu trúc urea, biuret (Odysseus1479), ammelide (Tsiaojian lee), cyanuric acid (Leyo), đều public domain; ảnh Hino SCR Unit (z22, CC BY-SA 3.0), https://commons.wikimedia.org/wiki/File:Hino_Standardized_SCR_Unit.jpg
+- [S2] [Koebel M., Strutz E.O., 2003, Thermal and Hydrolytic Decomposition of Urea for Automotive Selective Catalytic Reduction Systems, Ind. Eng. Chem. Res. 42(10), 2093–2100](https://doi.org/10.1021/ie020950o)
+- [S3] [Schaber P.M. và cs., 2004, Thermal decomposition (pyrolysis) of urea in an open reaction vessel, Thermochimica Acta 424, 131–142](https://doi.org/10.1016/j.tca.2004.05.018)
+- [S4] [Kuntz C. và cs., 2021, Kinetic modeling and simulation of high-temperature by-product formation from urea decomposition, Chem. Eng. Sci. 246, 116876](https://doi.org/10.1016/j.ces.2021.116876)
+- [S5] [Li M. và cs., 2021, Numerical Investigation on the Urea Deposit Formation Process in a Selective Catalytic Reduction System of a Diesel Engine, ACS Omega 6(8), 5921–5932](https://doi.org/10.1021/acsomega.1c00021)
+- [S6] [Eakle S. và cs., 2016, Investigation of Urea Derived Deposits Composition in SCR Systems, SAE Technical Paper 2016-01-2327](https://saemobilus.sae.org/content/2016-01-2327)
+- [S7] [Vauxhall, What is SCR technology? (AdBlue, dung dịch urea 32,5%)](https://vauxhall.co.uk/help-centre/owners/what-is-scr-technology.html)
+- [S8] [Wikimedia Commons: cấu trúc urea, biuret (Odysseus1479), ammelide (Tsiaojian lee), cyanuric acid (Leyo), đều public domain; ảnh Hino SCR Unit (z22, CC BY-SA 3.0)](https://commons.wikimedia.org/wiki/File:Hino_Standardized_SCR_Unit.jpg)

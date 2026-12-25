@@ -1,0 +1,11 @@
+P='PAGE';Q=W;update(P,{background:I});
+T(96,64,900,44,'Bài L13 · Sức khỏe',28,TK,{b:1});
+T(96,116,1200,220,'Thuốc và chất tác động\nlên chất dẫn truyền',84,W,{f:1});
+T(96,350,1060,96,'Chất dẫn truyền là chất hóa học hai nơron dùng để nói chuyện. Cùng một synapse, vì sao rượu làm buồn ngủ, cà phê làm tỉnh?',32,'#DCECEA');
+R(1480,0,150,150,DK,{s:W,r:0});R(1330,110,450,230,DK,{s:W,r:90});T(1330,130,450,50,'Nơron gửi tin',28,W,{b:1,c:1});
+for(let i=0;i<5;i++)ball(1420+i*68,i%2?245:215,40,TK);
+for(let i=0;i<4;i++)ball(1440+i*82,i%2?400:440,40,TK);
+[0,1,2,3].forEach(i=>key(300+i*440,570+(i%2)*26,120,i));
+R(0,830,1920,250,DK,{s:0,r:0});L(0,830,1920,830,W,6);
+[['RƯỢU','GABA và NMDA'],['CAFFEINE','adenosine'],['CẦN SA','CB1'],['OPIOID','mu, delta, kappa']].forEach((a,i)=>{const x=300+i*440;lock(x,735,300,190,q[i],a[0],38,W,1);T(x-140,870,280,44,a[1],28,W,{c:1})});
+T(96,960,1500,48,'Mỗi chất một chìa, mỗi thụ thể một ổ khóa. Bài nói về cơ chế, không phải lời khuyên y tế.',30,'#DCECEA');

@@ -1,0 +1,20 @@
+Q=W;S('PAGE',45,I,'NGUỒN THAM KHẢO',TE,'Nguồn tham khảo','Bấm vào tên nguồn để mở trang gốc và tự đối chiếu.','',{k:1});
+const D='https://doi.org/',Bk='https://rotel.pressbooks.pub/biologicalpsychology/chapter/',N1='https://nida.nih.gov/';
+[["Hove & Martinez, Biological Psychology, mục 5.5, 2024",Bk+"how-drugs-affect-neurotransmitters/"],
+["Hove & Martinez, mục 5.2 Pharmacokinetics, 2024",Bk+"pharmacokinetics-what-is-it-and-why-is-it-important/"],
+["Abrahao và cộng sự, Alcohol and the Brain, 2017",D+"10.1016/j.neuron.2017.10.032"],
+["Hermann và cộng sự, glutamate khi cai rượu, 2012",D+"10.1016/j.biopsych.2011.07.034"],
+["Solinas và cộng sự, caffeine, dopamine ở chuột, 2002",D+"10.1523/JNEUROSCI.22-15-06321.2002"],
+["Volkow và cộng sự, caffeine, D2/D3 ở người, 2015",D+"10.1038/tp.2015.46"],
+["Devane và cộng sự, anandamide, Science, 1992",D+"10.1126/science.1470919"],
+["Mechoulam & Parker, hệ endocannabinoid, 2013",D+"10.1146/annurev-psych-113011-143739"],
+["Yoshida và cộng sự, CB1 và tín hiệu ngược, J Neurosci, 2002",D+"10.1523/JNEUROSCI.22-05-01690.2002"],
+["Ogunbiyi và cộng sự, THC và lưu lượng máu não, 2020",D+"10.1016/j.pnpbp.2020.109900"],
+["NIDA, Cannabis (Marijuana), truy cập 2026-10-21",N1+"research-topics/cannabis-marijuana"],
+["NIDA, Opioids, truy cập 2026-10-21",N1+"research-topics/opioids"],
+["NIDA, Drug Misuse and Addiction, 2020",N1+"publications/drugs-brains-behavior-science-addiction/drug-misuse-addiction"],
+["NIAAA, Understanding Alcohol Use Disorder, 2025","https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-alcohol-use-disorder"],
+["Di Chiara & Imperato, PNAS, 1988",D+"10.1073/pnas.85.14.5274"],
+["Johnson & North, J Neurosci, 1992",D+"10.1523/JNEUROSCI.12-02-00483.1992"],
+["Koob & Volkow, Neurocircuitry of addiction, 2010",D+"10.1038/npp.2009.110"],
+["Kalivas & Volkow, Neural basis of addiction, 2005",D+"10.1176/appi.ajp.162.8.1403"]].forEach((a,i)=>{const x=i>8?972:96,y=222+(i%9)*81;R(x,y,852,70,DK,{s:i<2?YL:'#4E7F86',w:3,r:14});key(x+36,y+35,34,-1,1,i<2?YL:TK);T(x+96,y,70,70,'S'+(i+1),27,W,{b:1});H(x+162,y+3,680,64,`<a href="${a[1]}" style="color:#9FE3D8">${a[0].replace(/&/g,'&amp;')}</a>`,24,'#9FE3D8')});

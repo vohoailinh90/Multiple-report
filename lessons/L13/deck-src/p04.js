@@ -1,0 +1,10 @@
+Q=I;S('PAGE',4,'#F7F4EC','CHƯƠNG 1 · Chất đến synapse thế nào',TE,'Bốn chất, bốn ổ khóa khác nhau','Ổ khóa là thụ thể: chỗ trên nơron để một chất gắn vào.','Nguồn: [S1][S12]. Ổ và chìa là cách so sánh');
+R(96,640,1728,300,'#CFE7E2',{r:30});
+const a=[['Rượu',380,'gắn vào hai ổ'],['Caffeine',850,'chắn ổ, không mở'],['Cần sa',1200,'chìa tên là THC'],['Opioid',1590,'nhóm thuốc phiện']];
+a.forEach((b,i)=>{T(b[1]-(i?170:220),222,i?340:440,50,b[0],38,q[i],{b:1,c:1});T(b[1]-170,270,340,42,b[2],28,I,{c:1})});
+key(290,420,110,0);key(470,420,110,0);key(850,420,110,1);key(1200,420,110,2);[1480,1590,1700].forEach(x=>key(x,440,84,3));
+[[290,160,BL,'GABA'],[470,160,OR,'NMDA'],[850,240,W,'adenosine'],[1200,200,W,'CB1'],[1480,98,W,'mu'],[1590,98,W,'delta'],[1700,98,W,'kappa']].forEach(b=>lock(b[0],565,b[1],150,b[2],b[3],b[1]<100?26:32,I,1));
+T(120,730,520,190,'GABA làm nơron khó phát xung. NMDA là ổ của glutamate, chất kích thích.',28,I,{c:1});
+T(700,730,300,190,'Adenosine: chất làm hoạt động thần kinh chậm lại',28,I,{c:1});
+T(1040,730,320,190,'CB1: vốn dành cho chất cơ thể tự làm',28,I,{c:1});
+T(1430,730,330,190,'Ba ổ vốn dành cho opioid cơ thể tự làm',28,I,{c:1});

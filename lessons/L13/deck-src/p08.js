@@ -1,0 +1,10 @@
+Q=I;S('PAGE',8,'#F7F4EC','CHƯƠNG 1 · Chất đến synapse thế nào',TE,'ADME: cơ thể làm bốn việc với một chất','Bốn việc này gọi chung là dược động học (pharmacokinetics).','Nguồn: [S2]. Mức bằng chứng: giáo khoa');
+[['A','Hấp thu','Absorption','chất đi vào máu'],['D','Phân bố','Distribution','chất đến cơ quan đích, ở đây là não'],['M','Chuyển hóa','Metabolism','gan phân giải; nhiều chất dùng chung một họ enzyme, cytochrome P450'],['E','Đào thải','Excretion','chất rời khỏi cơ thể']].forEach((a,i)=>{const y=222+i*136;R(96,y,1728,122,i==2?'#FFF3C9':W,{r:18});B(96,y,130,122,TE,a[0],70,W,{r:18});T(256,y+14,300,50,a[1],36,I,{b:1});T(256,y+64,300,42,a[2],28,'#3E565A');T(1010,y+8,790,106,a[3],32)});
+const k=(x,y)=>key(x,y,56,-1,1,TK);
+k(610,283);L(720,283,790,283,I,7,{a:1});R(830,238,90,90,'#A9DDD3',{r:45});
+k(610,419);[-34,0,34].forEach(d=>L(725,419+d*.3,870,419+d,I,6,{a:1}));
+k(610,555);L(720,555,775,555,I,7,{a:1});[[815,530],[850,570],[885,532],[915,566]].forEach((b,i)=>R(b[0],b[1],26,18,TK,{w:3,r:3,a:i*30}));
+R(600,650,130,84,'#A9DDD3',{r:16});L(690,691,870,691,I,7,{a:1});ball(925,691,32,TK);
+R(96,776,1728,164,I);T(130,790,760,136,'Dung nạp chuyển hóa: rượu làm gan tạo thêm enzyme, nên lần sau chất bị phân giải nhanh hơn.',32,W,{b:1});
+Q=W;const e=(x,n)=>{for(let i=0;i<n;i++)G(x+i*58,835,48,48,8,TK,{s:W,w:3})};
+e(960,2);L(1105,859,1180,859,W,8,{a:1});e(1220,6);T(940,788,220,38,'enzyme',26,W);T(1220,788,560,38,'nhiều enzyme hơn (minh hoạ)',26,W);

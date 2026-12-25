@@ -1,0 +1,5 @@
+Q=W;S('PAGE',25,I,'CHƯƠNG 3 · Cần sa và opioid','#A23E94','THC đi năm bậc thang xuống, tín hiệu nhỏ dần','cAMP: chất truyền tin trong tế bào. Protein kinase A: một enzyme cAMP điều khiển.','Nguồn: [S1][S7][S8]. Năm bậc theo mô tả của giáo trình [S1]',{k:1});
+['THC gắn vào CB1','cAMP giảm','protein kinase A giảm','kênh kali và canxi bị ảnh hưởng','thả ít chất dẫn truyền hơn'].forEach((t,i)=>{const x=96+i*346,y=370+i*82;R(x,y,344,800-y,['#2F7D3B','#2B7038','#266334','#215630','#1C4A2C'][i],{s:W,r:0});T(x+14,y+6,316,Math.min(100,790-y),(i+1)+'. '+t,30,W,{b:1,c:1});if(i<4)L(x+300,y-14,x+372,y+60,YL,9,{a:1,z:28})});
+key(150,296,80,2,1);T(290,258,190,76,'THC',44,W,{b:1});
+R(900,222,924,250,DK,{s:TK});T(924,230,876,60,'Hệ endocannabinoid liên quan đến [S8]',32,TK,{b:1});['lo âu','trầm cảm','thưởng','nhận thức','học tập','trí nhớ'].forEach((t,i)=>tag(924+(i%3)*294,296+(i>2?58:0),280,t,W,I,{z:28}));T(924,414,876,50,'Tác dụng đôi khi hai pha, ngược chiều nhau.',30,W);
+B(96,828,850,110,'#CDEBD3','Giáo khoa: cơ thể có CB1 và anandamide [S7][S8]',32,I,{s:W});B(974,828,702,110,YL,'Chỉ giáo trình nêu: THC gắn CB1 và cả năm bậc [S1]',32,I,{s:W,d:1});

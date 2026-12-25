@@ -1,0 +1,10 @@
+S('PAGE',36,D,C3,BL,'Người lớn có sinh nơron mới không? Còn tranh luận','Sinh nơron ở người lớn (adult neurogenesis): tạo tế bào thần kinh mới khi đã trưởng thành.','Nguồn: [S1]. Giáo trình ghi năm 1997; bài dùng 1998 theo bản ghi Crossref',{k:1});tag('ĐANG TRANH LUẬN',3);
+L(110,486,1080,486,W,14);L(1080,486,1190,340,W,14,{a:1,z:34});L(1080,486,1190,632,W,14,{a:1,z:34});
+[[260,GY],[700,Y],[1080,W]].forEach(([x,c])=>E(x-24,462,48,48,c,{s:W}));
+R(96,236,400,186,W,{});T(112,246,368,166,'Trước đây: tin rằng sau khi chào đời là hết',33,I,{b:1,c:1});L(260,424,260,462,W,6);
+R(540,236,400,186,Y,{});T(556,246,372,166,'Eriksson 1998: hải mã có thể sinh nơron suốt tuổi trưởng thành',33,I,{b:1,c:1});L(700,424,700,462,W,6);
+R(1212,236,612,210,W,{});T(1236,242,564,92,'khoảng 700 nơron mới\nmỗi ngày ở hải mã',34,BL,{b:1,c:1});[0,1,2,3,4,5].forEach(i=>nr(1318+i*80,374,24));
+R(1212,528,612,210,DP,{s:W,d:1});T(1236,538,564,110,'không phát hiện được, hoặc có thể không tồn tại',34,W,{b:1,c:1});[0,1,2,3,4,5].forEach(i=>E(1294+i*80,668,48,48,DP,{s:GY,d:1,w:4}));
+R(96,552,920,378,DP,{s:W});crown(330,740,400,'#7FB0F2');E(300,700,56,56,Y,{});E(360,770,56,56,Y,{});
+T(580,564,420,56,'Hai nơi giáo trình nêu',32,Y,{b:1});T(620,640,390,90,'vùng dưới thất của\nnão thất bên',30,W,{b:1});T(620,762,390,130,'vùng dưới hạt của hồi\nrăng cưa, trong hải mã',30,W,{b:1});T(120,884,440,40,'vị trí vẽ ước lệ',24,W);L(610,690,364,726,Y,6,{a:1,z:18});L(610,816,424,800,Y,6,{a:1,z:18});
+T(1212,760,560,170,'Nhiều nơron mới không sống sót hoặc không hòa vào mạch.',34,W,{b:1});

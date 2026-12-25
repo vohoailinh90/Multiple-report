@@ -1,0 +1,7 @@
+P2(4,1,'Cặn sinh ra ở thành ống, không ở giữa dòng khí','DNOx là hệ xử lý NOx, chất ô nhiễm trong khí xả động cơ diesel.','Nguồn: [S12] màng; [S4] phần dư 700°C; [S13] ngưỡng phun, biện pháp',1);
+pipe(96,240,1728,290);T(130,284,430,60,'Khí xả nóng',32,I,{b:1});L(130,360,520,360,'#F5873B',12,{a:1,z:30});
+drop(700,370,80,WA,1);L(740,410,860,466,I,7,{a:1});R(880,480,420,24,WA,{r:10,s:0});for(let i=0;i<4;i++)mol(i<2?'B':'C',1330+i*66,474,56);
+T(860,290,560,80,'Giọt dính thành màng lỏng,\nmép màng đóng cặn',32,I,{b:1});T(1470,290,340,120,'Có thể tới nhiệt độ\nLeidenfrost\n(khi giọt nảy lên)',28,I);
+T(96,556,520,50,'Nóng trên 400°C?',38,W,{f:1});R(96,626,500,70,CA,{s:W});T(96,626,500,70,'cặn ban đầu',28,W,{b:1,c:1});R(96,716,110,70,AM,{s:W});T(230,716,370,70,'cặn giảm mạnh nhưng còn',28,W);T(96,800,500,120,'Phần dư chịu nhiệt bền tới 700°C. Hình minh họa, không theo tỷ lệ.',28,W,{t:1});
+T(690,556,520,50,'Khi nào được phun?',38,W,{f:1});R(690,640,130,64,GS,{r:0,s:W});R(820,640,130,64,'#FFE57A',{r:0,s:W});R(950,640,240,64,'#8FE3B0',{r:0,s:W});T(820,640,130,64,'hệ tốt',26,I,{b:1,c:1});T(690,640,130,64,'chờ',28,W,{b:1,c:1});T(950,640,240,64,'phun',30,I,{b:1,c:1});T(750,716,130,44,'~180°C',28,W,{c:1});T(890,716,200,44,'200–250°C',28,W,{c:1});T(690,776,510,150,'Hệ tốt phun từ ~180°C, thường là 200–250°C. Kèm giọt nhỏ, mixer (bộ trộn), sưởi, và xả hết khi tắt máy.',28,W,{t:1});
+T(1290,556,520,50,'Bài chưa có số',38,W,{f:1});['Nhiệt độ Leidenfrost','NH3 oxy hóa trên 450°C','Thời gian rã đông'].forEach((t,i)=>uk(1290,626+i*100,534,84,t,30,1));

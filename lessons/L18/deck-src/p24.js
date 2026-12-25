@@ -1,0 +1,6 @@
+P2(24,3,'Khí chỉ ~150°C: cặn gần như toàn urea','Điểm thử nghiệm có cặn nhiều nhất về thể tích và khối lượng trong báo cáo FVV.','Nguồn: [S4]. Thành phần đo bằng HPLC (tách và đo từng chất)',1);nac('DE',1);
+R(96,240,1669,330,U,{r:0,s:W});R(1765,240,59,330,GS,{r:0,s:W});T(130,236,900,240,'96,6%',190,W,{f:1});T(136,470,900,70,'khối lượng cặn này là urea',38,W,{b:1});mol('U',1200,410,200,1,W);mol('U',1440,410,200,1,W);T(1080,586,744,44,'rất ít biuret và triuret; phần còn lại vẽ đúng tỷ lệ',28,'#B9D3D1',{r:1});
+const X=t=>160+(t-100)*7.6;R(X(100),730,X(180)-X(100),60,'#FFB59A',{r:0,s:W});R(X(180),730,X(200)-X(180)+240,60,'#8FE3B0',{r:0,s:W});T(X(100),730,X(180)-X(100),60,'thường không phun AdBlue',30,I,{b:1,c:1});T(X(180),730,392,60,'bắt đầu phun được',30,I,{b:1,c:1});
+L(X(150),650,X(150),722,W,9,{a:1,z:26});T(X(150)-330,630,310,50,'điểm thử ~150°C',30,W,{b:1,r:1});T(X(180)-80,796,160,44,'180°C',30,W,{b:1,c:1});T(X(150)-80,796,160,44,'150°C',30,W,{b:1,c:1});
+R(1240,650,584,250,W,{s:W});T(1268,664,528,56,'Vậy sao phải lo?',38,I,{f:1});T(1268,726,528,160,'Lúc khởi động và tắt máy ống xả còn nguội: vẫn có rủi ro cặn nặng.',32,I,{b:1,t:1});
+T(96,860,1100,70,'Cặn hình cánh cung, ở mép màng lỏng phía hạ lưu, nơi bay hơi mạnh nhất.',28,W);

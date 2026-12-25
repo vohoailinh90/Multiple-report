@@ -1,0 +1,10 @@
+S('PAGE',29,LO,C2,OR,'Phía kia: đừng rút gọn thành “vỏ trán chưa chín”','Hai nhóm tác giả cho rằng bằng chứng không ủng hộ cách giải thích quá đơn giản.','Nguồn: [S10] [S11]');tag('ĐANG TRANH LUẬN',1);
+T(96,232,560,56,'Theo họ: quá đơn giản',38,I,{b:1,c:1});
+R(96,300,560,360,GY,{d:1});B(146,330,460,100,W,'“vỏ trán chưa chín”',34);L(376,440,376,508,I,11,{a:1,z:28});B(146,530,460,100,W,'hành vi mạo hiểm',34);
+E(590,250,96,96,HL,{w:6});L(620,280,656,316,W,12);L(656,280,620,316,W,12);
+T(720,232,1104,56,'Cần nhìn cả mạng lưới',38,OR,{b:1,c:1});R(720,300,1104,360,W,{sh:8});
+const p=[[900,390,'cấu trúc não'],[1270,360,'chức năng'],[1640,390,'hành vi'],[900,580,'xã hội,\ncảm xúc'],[1270,600,'động cơ,\nmục tiêu'],[1640,580,'thời gian']];
+[[0,1],[1,2],[0,3],[1,3],[1,4],[2,4],[2,5],[3,4],[4,5],[0,4]].forEach(([a,b])=>L(p[a][0],p[a][1],p[b][0],p[b][1],'#F4A071',8));
+p.forEach(([x,y,t],i)=>B(x-130,y-46,260,92,i%2?ol:Y,t,29,I,{r:46,x:{}}));
+R(96,704,848,226,W,{sh:8});T(124,714,792,58,'Pfeifer và Allen, 2012',36,OR,{b:1});T(124,774,792,146,'Hệ kép trực quan và lan rộng, nhưng bằng chứng gần đây không khớp. Cần mô hình mạng lưới.',32,I,{b:1});
+R(976,704,848,226,W,{sh:8});T(1004,714,792,58,'Crone và Dahl, 2012',36,OR,{b:1});T(1004,774,792,146,'Xử lý xã hội–cảm xúc đổi từ dậy thì, và có thể có lợi: linh hoạt hơn khi chọn mục tiêu.',32,I,{b:1});

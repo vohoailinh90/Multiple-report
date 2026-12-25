@@ -1,0 +1,11 @@
+S('PAGE',3,B1,H1,OR,'RAM là mặt bàn, SSD là tủ, HDD là nhà kho','CPU là người làm việc. Tắt điện, mặt bàn trống trơn; tủ và kho thì còn nguyên.','Nguồn: [S4]. Bàn, tủ, kho là ví dụ của người viết',{cx:I});
+R(96,240,740,600,'#CDEBE4',{sh:8});R(872,240,952,600,W,{sh:8});
+T(120,254,690,52,'BỘ NHỚ (memory): tắt điện là mất',32,TE,{b:1,c:1});
+T(896,254,904,52,'LƯU TRỮ (storage): tắt điện vẫn còn',32,I,{b:1,c:1});
+T(120,300,690,40,'bay hơi (volatile)',28,'#3E565A',{c:1});T(896,300,904,40,'không bay hơi (non-volatile)',28,'#3E565A',{c:1});
+desk(140,570,650,130);cpu(190,382,180);
+fol(450,440,150,'#CDEBE4',{d:1});T(450,476,150,50,'trống',28,I,{c:1,b:1});
+cab(930,380,230,320,4);fol(985,352,120);
+wh(1320,350,440,350);for(let r=0;r<2;r++)for(let i=0;i<4;i++)fol(1350+i*98,494+r*98,82);
+[[120,690,'RAM, HBM','rất nhanh, nhưng nhỏ',TE,W],[896,300,'SSD','nhanh vừa',BL,W],[1310,460,'HDD, băng từ','chậm, rẻ, chứa rất nhiều',OR,I]].forEach(q=>{pl(q[0],720,q[1],54,q[4],q[2],32,q[5]);T(q[0],780,q[1],46,q[3],28,I,{c:1})});
+B(96,872,1728,68,I,'RAM và HBM không phải ổ đĩa. Tắt máy là trống.',34,Y);

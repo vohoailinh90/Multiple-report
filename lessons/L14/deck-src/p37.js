@@ -1,0 +1,10 @@
+S('PAGE',37,LB,C3,BL,'Cùng năm 2018, hai bài kết luận ngược nhau','Tìm nơron non trong hồi răng cưa (một phần của hải mã), trên mô người.','Nguồn: [S14] [S15]. Trục tuổi đúng tỷ lệ; số chấm là minh hoạ');tag('ĐANG TRANH LUẬN',1);
+const X=a=>420+a*17;
+[[236,'Sorrells','không phát hiện\nở người lớn'],[500,'Boldrini','vẫn còn\nở tuổi già']].forEach(([y,t,s],i)=>{R(96,y,1728,240,W,{sh:8});R(96,y,290,240,i?BL:TL,{});T(106,y+20,270,70,t,42,W,{b:1,c:1});T(106,y+92,270,130,s,31,W,{b:1,c:1});R(X(0),y+178,X(80)-X(0),14,BR,{r:4,w:3})});
+const d=(x,y)=>{E(x-11,y-11,22,22,Y,{w:4})};
+for(let i=0;i<18;i++)d(X(0)+4+(i%3)*22,276+Math.floor(i/3)*24);d(X(7),392);d(X(7)+26,392);d(X(13),392);
+T(X(0)+76,264,215,80,'năm đầu:\ngiảm mạnh',28,I,{b:1});T(X(0)+76,432,400,40,'7 và 13 tuổi: lẻ tẻ',28,I,{b:1});
+R(X(18),272,X(77)-X(18),130,W,{d:1,w:5});T(X(18),282,X(77)-X(18),110,'18–77 tuổi: không phát hiện nơron non',36,I,{b:1,c:1});
+R(X(14),536,X(79)-X(14),130,bl,{w:5});for(let i=0;i<33;i++)d(X(14)+34+i*32,i%2?562:640);T(X(14)+20,576,X(79)-X(14)-40,50,'14–79 tuổi: hàng nghìn nơron non',34,I,{b:1,c:1});
+[0,20,40,60,80].forEach(a=>T(X(a)-50,694,100,40,''+a,28,I,{b:1,c:1}));
+R(96,780,1728,150,I,{});T(126,790,1668,130,'Bài chưa đọc phần phương pháp của cả hai, nên không nói\nvì sao khác nhau và không chọn bên nào.',36,W,{b:1,c:1});

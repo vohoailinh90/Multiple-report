@@ -1,0 +1,6 @@
+S('PAGE',27,I,H3,PU,'Hai thứ đã lùi vào quá khứ: đĩa mềm và Optane','Một thứ hết thời, một thứ hãng ngừng kinh doanh.','Nguồn: [S20][S21]. Đĩa mềm: kiến thức nền của người viết',{k:1});
+R(0,860,1920,84,'#24505A',{s:0,r:0});
+[[96,560,'Đĩa mềm','(floppy)','file_2PKRK1H9GF8QQBKZ057ABP1Y6P',274],[716,560,'Optane','(3D XPoint)','file_3P3VN7C9JZ8JET9XH9PYJGTBNA',210]].forEach((q,i)=>{const x=q[0];R(x,226,560,560,'#9FB0B3',{r:200,s:W});R(x,500,560,370,'#9FB0B3',{r:0,s:W});R(x+4,480,552,60,'#9FB0B3',{s:0,r:0});R(x-24,846,608,40,'#7F9397',{r:6,s:W});T(x+40,250,480,70,q[2],54,I,{f:1,c:1});T(x+40,316,480,44,q[3],30,I,{c:1});M(x+36,376,488,q[5],q[4],{r:10});
+T(x+36,i?604:662,488,i?230:176,i?'Bộ nhớ không bay hơi của Intel và Micron: đọc ghi theo byte, độ trễ ghi thấp':'Đĩa từ tháo rời, chứa chỉ vài MB. Nay chỉ còn ý nghĩa lịch sử',32,I,{b:1,c:1})});
+R(1330,250,494,420,W);T(1354,262,446,50,'Intel ngừng Optane',34,I,{b:1,c:1});T(1354,306,446,134,'559',106,RD,{f:1,c:1});T(1354,446,446,80,'triệu USD ghi giảm\ngiá trị tồn kho',31,I,{b:1,c:1});T(1354,536,446,120,'CEO Intel: xu hướng chuyển sang kiến trúc dựa trên CXL (xem trang 37)',30,I,{c:1});
+T(1330,690,494,150,'Ảnh đĩa mềm: George Chernilevsky, phạm vi công cộng. Ảnh Optane: Jacek Halicki, CC BY-SA 4.0. Đều từ Wikimedia Commons',22,'#B9D3D1');

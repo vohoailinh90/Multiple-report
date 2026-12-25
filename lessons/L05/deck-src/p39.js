@@ -1,0 +1,5 @@
+Z(39,3,0,'Cảm xúc là một mạng, không phải một điểm','Vài cấu trúc tham gia xử lý cảm xúc; thật ra gần như khắp não.','[S5] hình, mạng cảm xúc; [S18] hạnh nhân (chủ yếu từ động vật)');
+R(400,226,860,646,W);M(400,226,860,646,'file_3JGKQ248X799TBKXMA0T5PV3BT',{fit:'contain'});T(400,880,860,60,'Hình: Noba, CC BY-NC-SA theo sách; Hove & Martinez, Hình 2 (chương 10).',24,'#3E565A',{c:1});
+const k=1.075;[['Vỏ trán\nổ mắt',480,377,40,V,I],['Nhân\naccumbens',620,417,106,V,I],['Hạnh nhân',760,550,272,HN,I]].forEach(([t,y,v,u,f,c])=>{B(96,y,250,110,f,t,34,c);mt(352,y+55,400+u*k-14,226+v*k)});
+R(1300,226,524,310,DL,{sh:8});T(1320,236,484,290,'Đừng gọi hạnh nhân là "trung tâm sợ hãi". Nó là một thành phần quan trọng của một hệ thống [S18].',36,I,{b:1});
+const p=[[1380,620],[1540,590],[1720,630],[1440,760],[1620,730],[1760,800],[1520,860]];for(const [a,b] of [[0,1],[1,2],[0,3],[1,4],[2,4],[3,4],[4,5],[3,6],[4,6],[2,5]])L(...p[a],...p[b],I,7);p.forEach(([x,y],i)=>E(x-32,y-32,64,64,i==4?HN:i<2?V:GR));T(1590,860,234,60,'một mạng',34,I,{b:1,c:1});

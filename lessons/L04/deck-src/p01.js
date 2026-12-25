@@ -1,0 +1,17 @@
+P='PAGE';update(P,{background:SAN});
+T(96,52,800,44,'Não bộ · Bài L04',30,'#B9D3D1',{b:1});
+T(96,104,1000,220,'Thùy trán, não trái\nvà não phải',86,W,{f:1});
+T(96,346,700,120,'"Mình não trái nên giỏi toán."\n"Mình não phải nên vẽ đẹp."\nCâu nào đúng?',32,W,{b:1});
+san(900,320,924,500);
+E(1282,490,160,160,'#F3F7F4',{s:W,w:6});R(1334,370,56,400,CC,{r:16,w:6});
+ct(1080,350,150,BR);T(970,506,220,40,'tạo lời nói',28,I,{b:1,c:1});
+ct(1180,590,150,MO);T(1060,746,240,40,'cử động',28,I,{b:1,c:1});
+ct(1560,590,150,MO);T(1440,746,240,40,'cử động',28,I,{b:1,c:1});
+ct(1615,350,150,W);T(1465,506,300,40,'chú ý bên ngoài',28,I,{b:1,c:1});
+L(1200,440,1500,440,I,9,{a:1,z:30});ball(1362,440,62);
+hlv(240,500,320);
+R(410,520,400,120,W,{r:30});GG(372,556,40,44,3,W,{a:-90,s:0});T(430,530,360,100,'Ai làm gì,\nlúc nào?',36,I,{b:1,c:1});
+R(410,680,400,140,TN);T(430,690,360,120,'Đứng ngoài sân, không tự đá',32,I,{b:1,c:1});
+const k=(i,f,t,c)=>B(96+i*437,858,417,96,f,t,29,c,{r:18});
+k(0,TR,'Huấn luyện viên:\nvỏ não trước trán');k(1,W,'Cầu thủ:\ncác vùng chuyên biệt');k(2,CC,'Đường chuyền:\nthể chai');k(3,IN,'Tiếng còi dừng:\nức chế',W);
+T(96,976,1540,60,'Đội bóng là phép so sánh để dễ nhớ, không phải giải phẫu. Bài giáo dục, không phải lời khuyên y tế.',26,'#B9D3D1');

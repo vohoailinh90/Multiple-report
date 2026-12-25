@@ -1,0 +1,10 @@
+S('PAGE',22,D,CC[3],c3,'Khe hẹp ở giữa là chỗ hóa chất đi qua','Sáu nhãn tiếng Anh trên hình và nghĩa tiếng Việt.','Nguồn: [S1]',{k:1});
+R(476,232,968,660,W,{sh:8,r:10});M(494,250,932,622,'file_4SPE5A2CJJ8NNRVQTSAGWMJXWS',{fit:'contain',s:W,w:1,r:0});
+const u=2.118,b=(l,v,y,h,a,t,f=W)=>{const x=l?96:1484;R(x,y,340,h,f);T(x+16,y+10,308,48,a,32,I,{b:1,c:1});T(x+14,y+58,312,h-66,t,28,I,{c:1});const Yy=252+v[1]*u,X0=494+v[0]*u;L(l?440:1480,y+h/2,l?X0-10:X0+10,Yy,l?'#C2410C':'#C2410C',8,{a:1})};
+b(1,[81,24],240,150,'Túi synapse','đóng gói chất dẫn truyền');
+b(1,[14,152],466,180,'Khe synapse','rộng khoảng 5 nanomet (nm)','#BFE3F2');
+b(1,[43,264],722,150,'Thụ thể','đón chất dẫn truyền');
+b(0,[336,62],240,150,'Nút tận cùng','của nơron trước');
+b(0,[423,182],466,180,'Chất dẫn truyền','các chấm nhỏ trong khe',HC);
+b(0,[357,264],722,150,'Gai sợi nhánh','của nơron sau');
+T(476,902,968,42,'Hình: Noba, CC BY-NC-SA (theo sách); Hove & Martinez, Hình 3, chương 3',24,W,{c:1});

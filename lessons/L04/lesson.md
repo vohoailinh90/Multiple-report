@@ -187,13 +187,13 @@ Nối với bài trước và sau: L03 nói các chất hóa học điều chỉ
 
 ## Nguồn tham khảo
 
-- [S1] Hove & Martinez, Biological Psychology (Revised Edition), mục 2.6 The Brain, ROTEL Pressbooks, 2024, https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-brain/ (mục lục sách: https://rotel.pressbooks.pub/biologicalpsychology/)
-- [S2] Hove & Martinez, Biological Psychology (Revised Edition), mục 4.2 Historical Methods – Studies of Brain Damage in Humans, ROTEL Pressbooks, 2024, https://rotel.pressbooks.pub/biologicalpsychology/chapter/historical-methods-studies-of-brain-damage-in-humans/
-- [S3] Macmillan M., Phineas Gage – Unravelling the myth, The Psychologist, 2008 (tác giả cũng viết cuốn An Odd Kind of Fame, MIT Press, 2000), https://bps.org.uk/psychologist/phineas-gage-unravelling-myth
-- [S4] Miller E. K., Cohen J. D., An integrative theory of prefrontal cortex function, Annual Review of Neuroscience, 2001 (chỉ đọc tóm tắt), https://doi.org/10.1146/annurev.neuro.24.1.167
-- [S5] Diamond A., Executive functions, Annual Review of Psychology, 2013 (chỉ đọc tóm tắt), https://doi.org/10.1146/annurev-psych-113011-143750
-- [S6] Miyake A. và cộng sự, The unity and diversity of executive functions and their contributions to complex "frontal lobe" tasks: a latent variable analysis, Cognitive Psychology, 2000 (chỉ đọc tóm tắt), https://doi.org/10.1006/cogp.1999.0734
-- [S7] Aron A. R., Robbins T. W., Poldrack R. A., Inhibition and the right inferior frontal cortex, Trends in Cognitive Sciences, 2004 (chỉ đọc tóm tắt), https://doi.org/10.1016/j.tics.2004.02.010
-- [S8] Arnsten A. F. T., Stress signalling pathways that impair prefrontal cortex structure and function, Nature Reviews Neuroscience, 2009 (chỉ đọc tóm tắt), https://doi.org/10.1038/nrn2648
-- [S9] Gazzaniga M. S., Forty-five years of split-brain research and still going strong, Nature Reviews Neuroscience, 2005 (chỉ đọc tóm tắt), https://doi.org/10.1038/nrn1723
-- [S10] Nielsen J. A. và cộng sự, An evaluation of the left-brain vs. right-brain hypothesis with resting state functional connectivity magnetic resonance imaging, PLOS ONE, 2013 (đọc tóm tắt, mở đầu và thảo luận), https://doi.org/10.1371/journal.pone.0071275
+- [S1] [Hove & Martinez, Biological Psychology (Revised Edition), mục 2.6 The Brain, ROTEL Pressbooks, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-brain/); [mục lục sách](https://rotel.pressbooks.pub/biologicalpsychology/)
+- [S2] [Hove & Martinez, Biological Psychology (Revised Edition), mục 4.2 Historical Methods – Studies of Brain Damage in Humans, ROTEL Pressbooks, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/historical-methods-studies-of-brain-damage-in-humans/)
+- [S3] [Macmillan M., Phineas Gage – Unravelling the myth, The Psychologist, 2008 (tác giả cũng viết cuốn An Odd Kind of Fame, MIT Press, 2000)](https://bps.org.uk/psychologist/phineas-gage-unravelling-myth)
+- [S4] [Miller E. K., Cohen J. D., An integrative theory of prefrontal cortex function, Annual Review of Neuroscience, 2001 (chỉ đọc tóm tắt)](https://doi.org/10.1146/annurev.neuro.24.1.167)
+- [S5] [Diamond A., Executive functions, Annual Review of Psychology, 2013 (chỉ đọc tóm tắt)](https://doi.org/10.1146/annurev-psych-113011-143750)
+- [S6] [Miyake A. và cộng sự, The unity and diversity of executive functions and their contributions to complex "frontal lobe" tasks: a latent variable analysis, Cognitive Psychology, 2000 (chỉ đọc tóm tắt)](https://doi.org/10.1006/cogp.1999.0734)
+- [S7] [Aron A. R., Robbins T. W., Poldrack R. A., Inhibition and the right inferior frontal cortex, Trends in Cognitive Sciences, 2004 (chỉ đọc tóm tắt)](https://doi.org/10.1016/j.tics.2004.02.010)
+- [S8] [Arnsten A. F. T., Stress signalling pathways that impair prefrontal cortex structure and function, Nature Reviews Neuroscience, 2009 (chỉ đọc tóm tắt)](https://doi.org/10.1038/nrn2648)
+- [S9] [Gazzaniga M. S., Forty-five years of split-brain research and still going strong, Nature Reviews Neuroscience, 2005 (chỉ đọc tóm tắt)](https://doi.org/10.1038/nrn1723)
+- [S10] [Nielsen J. A. và cộng sự, An evaluation of the left-brain vs. right-brain hypothesis with resting state functional connectivity magnetic resonance imaging, PLOS ONE, 2013 (đọc tóm tắt, mở đầu và thảo luận)](https://doi.org/10.1371/journal.pone.0071275)

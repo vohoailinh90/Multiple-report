@@ -110,7 +110,7 @@ Hệ quả cho nghiên cứu mạng xã hội là một chuỗi, và mỗi mắt
 3. **Suy luận của người viết**: từ "vùng này sáng" sang "người ấy thấy được thưởng" là một bước suy diễn ngược, vì một vùng não thường tham gia nhiều việc. Trong ghi chú của bài, các tác giả cho biết các vùng sáng giống bản đồ của từ "reward" trong một cơ sở dữ liệu mà bài tự mô tả là phân tích suy luận ngược (reverse inference) tổng hợp [S2]; tức là diễn giải cũng dựa một phần vào kiểu suy diễn này.
 4. **Không được suy ra**: "dopamine tăng". fMRI đo tín hiệu oxy trong máu, không đo chất dẫn truyền [S8]. Bài này không viết "dopamine tăng khi được thích", vì không nguồn nào ở đây đo dopamine trên người xem mạng xã hội. Chuyện dopamine thật sự làm gì trong hệ thưởng đã có ở L00 và L05.
 
-Mức bằng chứng: bước 1 là kết quả thực nghiệm (nhưng chỉ là tương quan giữa điều kiện và tín hiệu não); bước 2 là diễn giải của tác giả; bước 3 và 4 là giới hạn người viết đặt ra.
+Mức bằng chứng: bước 1 là kết quả thực nghiệm (số lượt thích do nhóm nghiên cứu ấn định, nhưng tín hiệu não chỉ là dấu hiệu gián tiếp, không cho biết người ấy cảm thấy gì); bước 2 là diễn giải của tác giả; bước 3 và 4 là giới hạn người viết đặt ra.
 
 ### Đừng hiểu nhầm
 
@@ -154,7 +154,7 @@ Phân tích riêng vùng nhân accumbens (xác định từ trước, dựa trê
 
 Bài báo có hai phép so sánh khác nhau, và hai kết luận khác nhau:
 
-- **Nhiều lượt thích so với ít lượt thích** (cùng ảnh): đo ảnh hưởng của số lượt thích [S2].
+- **Nhiều lượt thích so với ít lượt thích** (cùng ảnh, trừ ảnh của chính em): đo ảnh hưởng của số lượt thích [S2].
 - **Ảnh nguy cơ so với ảnh trung tính**: đo ảnh hưởng của nội dung ảnh. Khi xem ảnh nguy cơ, một mạng vùng gắn với kiểm soát nhận thức và ức chế phản ứng (vỏ đai trước lưng, vỏ trước trán hai bên, vỏ đỉnh bên) ít hoạt động hơn so với khi xem ảnh trung tính [S2]. Các tác giả suy đoán rằng việc thấy bạn bè làm điều nguy cơ có thể "nới" kiểm soát nhận thức, nhưng cũng nhấn mạnh rằng chỉ xem ảnh trên mạng tự nó không phải là một nguy cơ [S2].
 
 Gộp hai kết quả này thành "lượt thích làm giảm kiểm soát" là sai: phép so sánh về kiểm soát nhận thức không phụ thuộc số lượt thích.
@@ -309,11 +309,11 @@ Nếu việc dùng mạng xã hội làm bạn mất ngủ, lo âu, buồn bã k
 
 ## Nguồn tham khảo
 
-- [S1] Meshi D., Tamir D. I., Heekeren H. R., The emerging neuroscience of social media, Trends in Cognitive Sciences, 2015 https://doi.org/10.1016/j.tics.2015.09.004
-- [S2] Sherman L. E., Payton A. A., Hernandez L. M., Greenfield P. M., Dapretto M., The power of the Like in adolescence: effects of peer influence on neural and behavioral responses to social media, Psychological Science, 2016 https://doi.org/10.1177/0956797616645673
-- [S3] Orben A., Przybylski A. K., The association between adolescent well-being and digital technology use, Nature Human Behaviour, 2019 https://doi.org/10.1038/s41562-018-0506-1
-- [S4] Brady W. J., Wills J. A., Jost J. T., Tucker J. A., Van Bavel J. J., Emotion shapes the diffusion of moralized content in social networks, PNAS, 2017 https://doi.org/10.1073/pnas.1618923114
-- [S5] Schultz W., Dayan P., Montague P. R., A neural substrate of prediction and reward, Science, 1997 https://doi.org/10.1126/science.275.5306.1593
-- [S6] Corbetta M., Shulman G. L., Control of goal-directed and stimulus-driven attention in the brain, Nature Reviews Neuroscience, 2002 https://doi.org/10.1038/nrn755
-- [S7] Berridge K. C., Robinson T. E., What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?, Brain Research Reviews, 1998 https://doi.org/10.1016/S0165-0173(98)00019-8
-- [S8] Hove & Martinez, Biological Psychology (Revised Edition), Chương 4 "Research Methods in Biological Psychology", mục 4.5, Hình 9 và 11 (hình minh họa), ROTEL Pressbooks https://rotel.pressbooks.pub/biologicalpsychology/ ; chương 4: https://rotel.pressbooks.pub/biologicalpsychology/chapter/tools-of-cognitive-neuroscience-brain-imaging-pet-and-mri/
+- [S1] [Meshi D., Tamir D. I., Heekeren H. R., The emerging neuroscience of social media, Trends in Cognitive Sciences, 2015](https://doi.org/10.1016/j.tics.2015.09.004)
+- [S2] [Sherman L. E., Payton A. A., Hernandez L. M., Greenfield P. M., Dapretto M., The power of the Like in adolescence: effects of peer influence on neural and behavioral responses to social media, Psychological Science, 2016](https://doi.org/10.1177/0956797616645673)
+- [S3] [Orben A., Przybylski A. K., The association between adolescent well-being and digital technology use, Nature Human Behaviour, 2019](https://doi.org/10.1038/s41562-018-0506-1)
+- [S4] [Brady W. J., Wills J. A., Jost J. T., Tucker J. A., Van Bavel J. J., Emotion shapes the diffusion of moralized content in social networks, PNAS, 2017](https://doi.org/10.1073/pnas.1618923114)
+- [S5] [Schultz W., Dayan P., Montague P. R., A neural substrate of prediction and reward, Science, 1997](https://doi.org/10.1126/science.275.5306.1593)
+- [S6] [Corbetta M., Shulman G. L., Control of goal-directed and stimulus-driven attention in the brain, Nature Reviews Neuroscience, 2002](https://doi.org/10.1038/nrn755)
+- [S7] [Berridge K. C., Robinson T. E., What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?, Brain Research Reviews, 1998](https://doi.org/10.1016/S0165-0173%2898%2900019-8)
+- [S8] [Hove & Martinez, Biological Psychology (Revised Edition), ROTEL Pressbooks](https://rotel.pressbooks.pub/biologicalpsychology/) ; [Chương 4 "Research Methods in Biological Psychology", mục 4.5, Hình 9 và 11 (hình minh họa)](https://rotel.pressbooks.pub/biologicalpsychology/chapter/tools-of-cognitive-neuroscience-brain-imaging-pet-and-mri/)

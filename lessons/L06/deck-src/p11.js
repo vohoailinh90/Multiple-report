@@ -1,0 +1,11 @@
+Z(11,1,0,'fMRI đo oxy trong máu, không đo dopamine','Từ dấu vết ở máu, nhà nghiên cứu suy ra hoạt động của nơron (tế bào thần kinh).','[S8]. Sơ đồ minh hoạ');
+const q=nao(136,250,430);E(...q(40,14),130,112,D,{w:4});E(...q(48,22),56,56,QS,{w:4});
+T(96,618,520,60,'vùng hoạt động mạnh hơn',36,I,{b:1,c:1});
+Y(630,420,700,420,I,12,{z:36});
+B(716,250,330,340,HG,'dùng nhiều oxy hơn; máu giàu oxy chảy tới trong vài giây',38);
+Y(1056,420,1126,420,I,12,{z:36});
+R(1142,250,682,340,X,{sh:8});T(1166,262,634,316,'fMRI đo thay đổi của hemoglobin mang oxy (chất chở oxy trong máu): tín hiệu BOLD, tức “phụ thuộc mức oxy trong máu”',39,W,{b:1});
+PL([1480,606,1480,646,680,646],I,8,{d:1});Y(680,646,630,646,I,8);R(900,616,330,60,W,{d:1});T(900,616,330,60,'suy ra, không đo',32,I,{b:1,c:1});
+R(96,706,560,220,W);T(120,716,510,60,'NÉT VỀ KHÔNG GIAN',34,X,{b:1});for(let i=0;i<5;i++)R(120+i*44,790,40,40,XN,{r:4,w:4});T(120,846,510,64,'khối ảnh vài milimét',36,I);
+R(680,706,560,220,W);T(704,716,510,60,'CHẬM VỀ THỜI GIAN',34,X,{b:1});for(let i=0;i<2;i++)R(704+i*214,790,206,40,XN,{r:4,w:4});T(704,846,510,64,'mỗi ảnh khoảng 2 đến 3 giây',36,I);
+R(1264,706,560,220,W);T(1288,716,510,200,'Là dữ liệu tương quan: cần thêm bằng chứng khác, ví dụ thí nghiệm trên động vật',36,I,{b:1});

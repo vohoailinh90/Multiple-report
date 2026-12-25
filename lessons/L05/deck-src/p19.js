@@ -1,0 +1,5 @@
+Z(19,1,1,'"Muốn" có thể tăng khi "thích" đã giảm','Giả thuyết nhạy cảm hóa động cơ (incentive-sensitization), Robinson và Berridge, 1993.','[S11] giả thuyết, theo lời Berridge và Kringelbach; [S1] người nghiện. Hình minh hoạ');
+R(96,226,880,560,W);L(170,720,930,720,I,8,{a:1,z:28});L(170,720,170,270,I,8,{a:1,z:28});T(300,726,640,50,'số lần dùng lặp lại',30,I,{b:1,c:1});
+L(180,560,830,320,V,26,{a:1,z:70});L(180,480,830,650,HG,26,{a:1,z:70});T(440,290,240,60,'"MUỐN"',40,I,{b:1});T(500,470,440,100,'dễ chịu\n("THÍCH")',38,I,{b:1,r:1});
+[[1,V,'Người nghiện thường vẫn thèm, dù biết liều có sẵn không đem lại khoái cảm [S1].'],[2,HG,'Ở một số người, dùng lặp lại có thể làm hệ dopamine nhạy hơn, phóng đại "muốn" khi gặp dấu hiệu gợi nhớ [S11].'],[3,GR,'"Muốn" ở đây là quá trình đo được, không đồng nghĩa mong muốn có ý thức [S11].']].forEach(([n,f,t],i)=>{const y=226+i*190;E(1010,y+50,80,80,f,{s:W});T(1010,y+50,80,80,''+n,40,I,{b:1,c:1});T(1114,y,710,180,t,33,W)});
+R(96,812,1728,118,BI,{d:1,s:W});T(122,820,1680,102,'Đây là giả thuyết, không phải kết luận đã đóng.\nVí dụ đời thường, như mở ứng dụng mà không vui hơn, có ở bài L00.',34,W,{b:1});

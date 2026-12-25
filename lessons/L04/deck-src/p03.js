@@ -1,0 +1,10 @@
+S('PAGE',3,KEM,C1,X1,'"Não trái logic, não phải sáng tạo": đúng hay sai?','Hai người bạn cãi nhau. Bài này đi qua thùy trán và hai bán cầu rồi mới trả lời.','Nguồn: [S10] cho cách nói phổ biến; hai câu cãi nhau là ví dụ mở bài');
+R(96,250,560,170,LE,{r:36,w:6});T(126,262,500,146,'"Mình thiên về não trái nên giỏi toán."',36,W,{b:1,c:1});GG(330,418,60,44,3,LE,{a:180,s:0});
+R(1264,250,560,170,RI,{r:36,w:6});T(1294,262,500,146,'"Mình thiên về não phải nên vẽ đẹp."',36,I,{b:1,c:1});GG(1530,418,60,44,3,RI,{a:180,s:0});
+ct(360,480,270,W);ct(1560,480,270,W);
+E(830,330,260,260,X1,{w:8});ball(1090,560,110);T(830,330,260,260,'?',190,W,{f:1,c:1});
+T(660,650,600,50,'Đường đi của bài',30,I,{b:1,c:1});
+const s=(x,t,f)=>B(x,704,x>800&&x<900?290:200,80,f,t,28,I,{r:18,w:4});s(585,'Thùy trán',TN);s(835,'Vỏ não trước trán',TR);s(1175,'Hai bán cầu',W);
+L(785,744,828,744,I,7,{a:1});L(1125,744,1168,744,I,7,{a:1});
+T(96,808,1728,44,'Mỗi ý trong bài mang một nhãn mức tin:',30,I,{b:1,c:1});
+B(96,860,480,80,W,'Giáo khoa',30);B(600,860,690,80,W,'Giả thuyết hoặc đang tranh luận',30);B(1314,860,510,80,W,'Suy luận của người viết',30);

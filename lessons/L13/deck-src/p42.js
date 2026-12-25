@@ -1,0 +1,5 @@
+S('PAGE',42,'#F7F4EC','CHƯƠNG 4 · Điểm chung và lưu ý','#5A6B7D','Hai câu trong giáo trình cần đọc chậm lại','Giáo trình vẫn là nguồn chính; hai câu này bài đem đi kiểm thêm.','Nguồn: [S1][S5][S6][S10][S11]');
+R(84,236,1752,664,'#5A6B7D',{sh:8});R(110,222,842,650,W,{r:12});R(968,222,842,650,W,{r:12});R(946,222,28,650,GY,{r:0});
+[[134,1,'Caffeine, "như hầu hết thuốc", làm tăng dopamine','ĐANG TRANH LUẬN',YL,'Chuột: dopamine tăng [S5].\nNgười: các tác giả kết luận không tăng ở thể vân [S6].'],[998,2,'Mất CB1 ở động mạch não làm giảm lưu lượng máu, gây kém chú ý, mất trí nhớ','CHƯA KIỂM ĐƯỢC',OR,'Lưu lượng máu giảm: có tổng quan ủng hộ [S10].\nQua CB1 ở động mạch: chưa kiểm được.\nTrí nhớ kém hơn: chỉ là liên quan [S11].']].forEach(a=>{const x=a[0];T(x,236,500,44,'Giáo trình viết [S1]:',29,'#3E565A');key(x+50,330,80,a[1]);T(x+130,290,640,190,a[2],38,I,{b:1});
+R(x+130,506,560,86,a[4],{w:7,r:10});R(x+140,516,540,66,a[4],{s:I,w:3,r:6});T(x+146,516,528,66,a[3],38,I,{b:1,c:1});
+T(x+4,612,150,44,'Bài thấy:',29,'#3E565A');T(x+4,658,770,200,a[5],32,I,{t:1})});

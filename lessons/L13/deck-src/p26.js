@@ -1,0 +1,6 @@
+S('PAGE',26,'#E2F2E3','CHƯƠNG 3 · Cần sa và opioid','#A23E94','Chuỗi "cần sa, máu não, trí nhớ" có mắt xích hở','Giáo trình nối ba điều này thành nhân quả. Bài kiểm từng mắt.','Nguồn: mắt 1 [S1], mắt 2 [S10], mắt 3 [S11]');
+const bg='#E2F2E3',f=[['Mất thụ thể CB1 ở động mạch não','#8A9799',1],['Lưu lượng máu não giảm khi dùng mạn tính (lâu dài)',q[2],0],['Kém chú ý, mất trí nhớ, học kém','#C46A1B',1]];
+f.forEach((a,i)=>{const x=108+i*544;R(x,240,616,250,bg,{s:I,w:34,r:125});R(x,240,616,250,bg,{s:a[1],w:22,r:125,d:a[2]});});
+f.forEach((a,i)=>{const x=108+i*544;T(x+110,260,396,210,(i+1)+'. '+a[0],33,I,{b:1,c:1})});
+[['Chưa kiểm được','Giáo trình nêu. Bài không tìm được nguồn đọc được để xác nhận.',GY],['Có tổng quan ủng hộ','34 nghiên cứu, 1.259 người và 28 động vật: nhìn chung giảm, nhất là ở vỏ trước trán; có thể đảo ngược khi kiêng lâu.','#CDEBD3'],['Chỉ là liên quan','Dùng nặng ở tuổi vị thành niên đi kèm trí nhớ và học tập kém hơn. Chưa chứng minh nguyên nhân.','#FBD9B5']].forEach((a,i)=>{const x=96+i*592;L(x+272,512,x+272,556,I,8);R(x,560,544,262,W,{sh:8,d:0});R(x,560,544,66,a[2],{r:16});T(x+16,560,512,66,a[0],33,I,{b:1,c:1});T(x+24,634,496,180,a[1],30,I)});
+R(96,850,1728,90,I);T(120,854,1680,82,'Bài chỉ giữ điều kiểm được: có liên quan, chưa rõ cái nào gây ra cái nào.',34,W,{b:1,c:1});

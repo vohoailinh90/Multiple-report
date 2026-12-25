@@ -1,0 +1,10 @@
+S('PAGE',14,'#FDE7EA','CHƯƠNG 2 · Rượu và caffeine','#2B6CB0','Rượu kéo ba cần gạt cùng lúc','So sánh của người viết: GABA là nút giảm âm lượng, NMDA là nút tăng.','Nguồn: [S1][S3]. Mức kéo chỉ minh hoạ, không theo tỷ lệ');
+[['GABA','chất ức chế',BL,1,'kênh có lẽ mở lâu hơn','giả thuyết ở chi tiết'],['NMDA','thụ thể kích thích',OR,-1,'glutamate bớt tác dụng','giáo khoa'],['Dopamine','ở mạch thưởng',YL,1,'có vẻ qua enzyme phân giải dopamine','cơ chế chưa rõ']].forEach((a,i)=>{const x=96+i*420,m=x+110;R(x,222,390,500,W,{sh:8});
+T(x+206,236,180,50,a[0],i>1?32:38,I,{b:1});T(x+206,286,180,76,a[1],28,'#3E565A',{t:1});
+R(m-10,250,20,340,I,{s:0,r:10});for(let k=0;k<7;k++)L(m-50,268+k*50,m-24,268+k*50,I,4);
+R(m-54,396,108,48,W,{d:1,w:4,r:12});const y=a[3]>0?270:520;R(m-60,y,120,56,a[2],{r:12});L(m+78,420,m+78,a[3]>0?310:530,I,9,{a:1,z:30});
+T(x+206,390,176,190,a[4],28,I,{b:1});tag(x+20,654,350,a[5],i==1?'#CDEBD3':'#FFF3C9',I,{d:i!=1,z:28})});
+T(96,740,1200,50,'Ô nét đứt là mức khi không có rượu.',28,'#3E565A');
+R(1356,222,468,500,I,{r:20});T(1380,240,420,90,'Nút giảm mạnh lên,\nnút tăng yếu đi',34,W,{b:1,c:1});
+[200,120,60].forEach((h,i)=>R(1430+i*115,560-h,86,h,W,{s:0,r:10}));T(1380,580,420,120,'hệ thần kinh "nhỏ tiếng lại": tác dụng an thần',32,W,{c:1});
+B(96,810,560,126,OR,'Lúc đầu: kích thích hành vi',34,I,{});L(664,873,730,873,I,10,{a:1,z:34});B(760,810,560,126,BL,'Rồi: ức chế',34);T(1350,810,320,126,'theo một tổng quan về rượu và não [S3]',28);

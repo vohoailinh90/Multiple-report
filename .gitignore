@@ -5,3 +5,6 @@ __pycache__/
 lessons/**/*.png
 # ...except figures embedded in lessons (lessons/<id>/images/)
 !lessons/*/images/*.png
+
+# Ảnh xem trước của mã vẽ deck (scripts/deckgen/blocks/preview.js)
+lessons/*/deck-src/img/

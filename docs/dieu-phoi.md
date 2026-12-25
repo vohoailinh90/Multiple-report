@@ -4,7 +4,7 @@ Nhiều phiên Claude cùng làm trong repo này, mỗi phiên trong một conta
 Tài liệu này là luật và bảng giữ bài; công cụ là `scripts/claims.py`. Nghiên cứu nguồn gốc (cách tool-marketing-studio làm) nằm ở
 `docs/dieu-phoi-nhieu-phien.md`.
 
-**Quyết định của chủ repo: tối đa 3 phiên viết chạy cùng lúc** (2026-10-24; trước đó là 2, quyết định 2026-10-21). Phiên phản biện (chỉ đọc) không tính. Deck chỉ phiên điều phối dựng.
+**Quyết định của chủ repo: tối đa 3 phiên viết chạy cùng lúc** (2026-10-24; trước đó là 2, quyết định 2026-10-21). Phiên phản biện (chỉ đọc) không tính. Deck do phiên điều phối dựng, trừ khi điều phối giao phiên viết dựng lại deck của bài nó giữ (luật 8).
 
 **Mã bài** (2026-10-24): `L<nn>` là series chung; `F<nn>` (Freud), `A<nn>` (Adler), `J<nn>` (Jung) là giáo trình Freud–Adler–Jung. Cùng một luật và cùng một công cụ cho cả bốn tiền tố. `claims.py next` và `claim --new` chỉ cấp số `L`; mã `F`, `A`, `J` do điều phối chọn theo giáo trình, tạo `lessons/<id>.spec.md` và `expected.json` trước khi giao.
 
@@ -25,8 +25,11 @@ Tài liệu này là luật và bảng giữ bài; công cụ là `scripts/claim
    `claims.py check --merge-ready` chặn (CI chạy lệnh này).
 7. **Bài đã viết xong muốn viết lại hoặc sửa** cần cờ `--rewrite` (điều phối bảo thì mới dùng). Bài đang có việc dở trên nhánh khác bị từ chối trừ khi
    điều phối bảo dùng `--ignore-drafts`.
-8. **Moda chỉ trong phiên điều phối, tuần tự.** Trước khi dựng hay dựng lại, `canvas_search` theo id bài; thấy `canvas_not_found` (canvas của tài khoản Moda
-   khác) thì hỏi chủ repo, không dựng canvas thứ hai.
+8. **Moda: mỗi deck một phiên, mỗi phiên một deck một lúc.** Mặc định phiên điều phối dựng, tuần tự. Phiên viết được điều phối giao "dựng lại deck" thì tự
+   dựng trên Moda, nhưng chỉ bài mình đang giữ khoá, chỉ canvas do chính mình tạo, và chỉ trong phiên chính, không qua subagent (chủ repo, 2026-12-25).
+   Không sửa, xoá hay chia sẻ canvas khác. Trước khi dựng, `canvas_search` theo id bài. Dựng lại theo phong cách sơ đồ khối thì tạo canvas mới tên
+   `Multiple-report · <id> · <tên> (sơ đồ khối)` và để nguyên canvas cũ, kể cả khi canvas cũ báo `canvas_not_found`. Ngoài đợt dựng lại đó, thấy
+   `canvas_not_found` (canvas của tài khoản Moda khác) thì hỏi chủ repo, không dựng canvas thứ hai.
 9. **Gộp xong thì xoá nhánh.** Điều phối xoá nhánh đã gộp để danh sách nhánh chỉ còn việc đang chạy.
 
 ## Bảng giữ bài
@@ -42,9 +45,14 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | L12 | sửa | `claude/lesson-L12` | session_01APRS… | xong | 2026-10-22 |
 | L13 | sửa | `claude/lesson-L13` | session_013hwz… | xong | 2026-10-22 |
 | L14 | sửa | `claude/lesson-L14` | session_012AtG… | xong | 2026-10-22 |
+| L18 | sửa | `claude/lesson-L18` | session_01CcCX9rDr… | giao | 2026-12-25 |
+| L14 | sửa | `claude/lesson-L14` | session_01CcCX9qwz… | giao | 2026-12-25 |
 
 Ghi chú: L11–L14 do phiên điều phối giao viết và phản biện (hai phiên phản biện chỉ đọc mỗi bài, không cần khoá); chưa có file khoá vì chúng viết trước khi có công cụ này.
 Mỗi bài đi qua một PR riêng, lần lượt L11 → L14; sau khi gộp mới dựng deck.
+
+Đợt dựng lại deck bằng sơ đồ khối (2026-12-25): một phiên làm L18 → L16 → L15, một phiên làm L14 → L13 → L10, phiên điều phối làm L19, L20, L21. Bảng chỉ ghi
+bài đang làm; bài sau thêm vào khi tới lượt. Phiên viết đẩy nhánh `claude/lesson-<id>`, phiên điều phối mở PR và gộp lần lượt.
 
 ### Nhánh tồn đọng (chủ repo để xoá sau, 2026-10-21: chưa xoá nhánh nào)
 

@@ -27,7 +27,7 @@ Tối đa **3 phiên viết** chạy cùng lúc (chủ repo, 2026-10-24; trướ
 - Chỉ phiên điều phối cấp số hiệu (`python3 scripts/claims.py next`) và tạo `lessons/<id>.spec.md` + `expected.json` trước khi giao bài.
 - Phiên viết: nhánh `claude/lesson-<id>`, `python3 scripts/claims.py claim <id> --publish` trước khi viết (bị từ chối thì dừng và báo, không lách),
   `touch --publish` mỗi vài giờ, `scope <id>` rồi `finish <id> --publish` khi xong. Chỉ ghi trong `lessons/<id>/`.
-- Phiên phản biện chỉ đọc (nhánh `claude/review-<id>-a|b`), không cần khoá. Moda chỉ phiên điều phối dùng, tuần tự.
+- Phiên phản biện chỉ đọc (nhánh `claude/review-<id>-a|b`), không cần khoá. Moda: phiên điều phối dùng tuần tự; phiên viết được điều phối giao dựng lại deck thì tự dựng deck của bài mình giữ (chủ repo, 2026-12-25; luật 8).
 
 ## Cấu trúc một bài
 
@@ -82,6 +82,7 @@ Slide giải thích dùng `body`; slide sơ đồ (`flow`, `card-grid`, `layers`
 **Deck mới và deck dựng lại theo phong cách sơ đồ khối** (chủ repo, 2026-12-25): đọc **`docs/deck-so-do-khoi.md`** trước và làm đủ sáu bước ở đó.
 Tóm tắt: agent `ppt-design` viết bản thiết kế, phiên chính dựng trên Moda, `python3 scripts/finish_deck.py <id>` hoàn thiện PPTX và xuất ảnh,
 `ppt-design` soi ảnh, `document-expert` chấm, phiên chính sửa rồi giao. Deck mẫu: L22.
+Dựng lại deck cũ mà giữ nguyên số slide: theo **`docs/deck-ma-ve.md`** (mã vẽ từng trang trong `lessons/<id>/deck-src/`, xem trước tại chỗ, gửi lên Moda bằng `canvas_edit`).
 
 Luật chung và phong cách cũ: **`docs/deck-style.md`** (font, màu, footer, cách vẽ 17 kiểu layout, màu của từng khái niệm),
 lấy từ deck System Design của tool-marketing-studio. `scripts/deckgen/gen.py` chỉ sinh được markup của phong cách cũ.

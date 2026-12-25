@@ -1,0 +1,14 @@
+const I='#0C2B30',W='#FFFFFF';let P;
+const C=(t,x,y,w,h,o)=>create(t,Object.assign({pageId:P,x,y,width:w,height:h},o));
+const K=(f,o,r)=>{const s=o.s===undefined?I:o.s,k={fill:f};if(s){k.stroke=s;k.strokeWidth=o.w||5}if(r!==undefined)k.cornerRadius=r;if(o.sh)k.shadow=`${o.sh},${o.sh},0,${o.sc||I}`;if(o.d)k.strokeDasharray='18 12';if(o.a)k.rotation=o.a;if(o.op)k.opacity=o.op;return k};
+const R=(x,y,w,h,f,o={})=>C('rectangle',x,y,w,h,K(f,o,o.r===undefined?20:o.r));
+const E=(x,y,w,h,f,o={})=>C('ellipse',x,y,w,h,K(f,o));
+const G=(x,y,w,h,n,f,o={})=>C('polygon',x,y,w,h,Object.assign(K(f,o),{sides:n}));
+const T=(x,y,w,h,t,z,c=I,o={})=>C('richtext',x,y,w,h,{text:t,fontSize:z,color:c,fontFamily:o.f?'Bricolage Grotesque':'Inter',fontWeight:o.f?800:o.b?700:400,textAlign:o.c?'center':o.r?'right':'left',verticalAlign:o.t?'top':'middle'});
+const H=(x,y,w,h,t,z,c=I)=>C('richtext',x,y,w,h,{htmlContent:`<p style="font-size:${z}px;font-family:Inter;color:${c}">${t}</p>`,verticalAlign:'middle'});
+const B=(x,y,w,h,f,t,z=30,c=I,o={})=>{R(x,y,w,h,f,o);T(x+18,y+10,w-36,h-20,t,z,c,Object.assign({b:1,c:1},o.x))};
+const L=(x1,y1,x2,y2,c=I,w=7,o={})=>{const k={pageId:P,points:[x1,y1,x2,y2],stroke:c,strokeWidth:w};if(o.a){k.endArrowShape='triangle';k.pointerLength=k.pointerWidth=o.z||22}if(o.b){k.startArrowShape='triangle';k.pointerLength=k.pointerWidth=o.z||22}if(o.d)k.strokeDasharray='18 12';return create('line',k)};
+const PL=(p,c,w,o={})=>{for(let i=0;i+3<p.length;i+=2)L(p[i],p[i+1],p[i+2],p[i+3],c,w,{a:o.a&&i+4>=p.length,d:o.d,z:o.z})};
+const A=(x,y,r,a,b,c,w,o={})=>{const n=Math.max(2,Math.ceil(Math.abs(b-a)/12)),p=[];for(let i=0;i<=n;i++){const t=(a+(b-a)*i/n)*Math.PI/180;p.push(x+r*Math.cos(t),y+r*Math.sin(t))}PL(p,c,w,o)};
+const M=(x,y,w,h,f,o={})=>C('rectangle',x,y,w,h,{src:f,fit:o.fit||'cover',cornerRadius:o.r===undefined?16:o.r,stroke:o.s||I,strokeWidth:o.w||5});
+const S=(p,n,bg,ch,cc,t,s,f,o={})=>{P=p;update(p,{background:bg});const k=o.k,q=k?W:I,g=k?'#B9D3D1':'#3E565A',z=t.length<41?68:t.length<53?54:46;const w=Math.round(ch.length*17+44);R(96,26,w,42,cc,{s:0,r:21});T(96,26,w,42,ch,23,o.cx||W,{b:1,c:1});T(96,72,1728,86,t,z,q,{f:1});if(s)T(96,156,1728,46,s,30,g);L(96,1012,516,1012,g,5);tok(116+380*(n-1)/(N-1),990,k);T(548,980,1110,44,`${ID} · ${n<10?'0':''}${n}/${N}`+(f?' · '+f:''),23,g)};

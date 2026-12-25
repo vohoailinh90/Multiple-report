@@ -1,0 +1,11 @@
+S('PAGE',29,'#F1E8F6',C3,X3,'Hai cây cầu gãy ở hai chỗ khác nhau','Adler rời đi vì xã hội và cảm giác yếu kém. Jung rời đi vì libido và thần thoại.','Nguồn: [S1][S3][S5][S35]');
+R(0,650,1920,130,'#BFD6E8',{r:0,s:0});for(let i=0;i<8;i++)A(120+i*240,740,40,200,340,W,6);
+R(96,560,300,240,D,{r:0});R(1524,560,300,240,J,{r:0});R(720,480,480,320,F,{r:0});
+mat(2,246,480,170);mat(1,1674,480,170);mat(0,960,400,190);T(730,510,460,130,'Phân tâm học của Freud: tính dục là cốt lõi',36,W,{b:1,c:1});
+R(396,570,120,30,'#A9714B',{r:4});R(505,585,60,26,'#A9714B',{r:4,a:38});R(600,570,120,30,'#A9714B',{r:4});R(556,600,60,26,'#A9714B',{r:4,a:-35});
+R(1200,570,120,30,'#A9714B',{r:4});R(1308,585,60,26,'#A9714B',{r:4,a:38});R(1404,570,120,30,'#A9714B',{r:4});R(1360,600,60,26,'#A9714B',{r:4,a:-35});
+T(440,480,240,70,'1911',52,I,{b:1,c:1});T(1220,480,284,70,'1911–14',52,I,{b:1,c:1});
+Q(96,232,560,160,'#FFF1CB','Adler nói','Trẻ lớn lên bằng cách vượt cảm giác yếu kém, và nhờ quan hệ xã hội',I,29,{sh:0});
+Q(1264,232,560,160,'#DFE9FC','Jung nói','Libido là năng lượng sống chung; thần thoại, tôn giáo cũng quan trọng',I,29,{sh:0});
+Q(96,810,750,134,'#FCE4DC','Freud đáp','Adler bỏ mất cốt lõi. Ông lo Jung nghiêng về thần bí.',I,30,{sh:0});
+Q(876,810,740,134,W,'Diễn giải của học giả','Xung đột vị thế cá nhân cũng góp phần.',I,30,{sh:0,d:1});

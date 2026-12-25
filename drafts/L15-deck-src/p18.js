@@ -1,0 +1,12 @@
+S('PAGE',18,DK[1],C2,X2,'Nửa đầu leo ra ngoài, nửa sau đi vào trong','Jung chia đời người thành hai nửa, với hai nhiệm vụ khác nhau.','Nguồn: [S17][S18]. Đường cung là hình vẽ của bài',{k:1});
+A(960,860,540,186,268,'#9DB9F2',26);A(960,860,540,272,354,J,26);L(96,870,1824,870,'#5C74A8',8);
+E(870,226,180,180,'#FFF7D6',{w:7});T(870,226,180,180,'Giữa\nđời',42,I,{b:1,c:1});
+const n=(a,t)=>{const x=960+540*Math.cos(a*Math.PI/180),y=860+540*Math.sin(a*Math.PI/180);E(x-38,y-38,76,76,W,{w:6});T(x-38,y-38,76,76,t,38,J,{b:1,c:1})};
+n(200,'1');n(303,'3');n(323,'4');n(343,'5');
+Q(96,430,370,190,W,'1. Nửa đầu','Xây cái tôi và persona: học nghề, lập gia đình',I,30,{sh:0});
+Q(500,500,400,170,'#FFF7D6','2. Câu hỏi','"Thành tựu này nghĩa là gì?"',I,32,{sh:0});L(840,496,900,400,W,7,{a:1});
+B(1340,306,484,106,W,'3. Quay vào trong,\ngặp bóng tối',30);
+B(1460,450,364,130,W,'4. Hòa giải\ncác mặt đối lập',30);
+B(1530,620,294,190,W,'5. Trọn vẹn,\nkhông phải\ncô lập',32);
+T(560,700,800,60,'Cá thể hóa (individuation)',42,W,{b:1,c:1});T(560,760,800,92,'Trở nên trọn vẹn. Khác chủ nghĩa cá nhân: thường gắn bó với người khác sâu hơn.',30,'#DFE9FC',{c:1,t:1});
+T(96,882,1560,60,'Khoảng một phần ba ca của ông khổ vì đời vô nghĩa: nhận xét lâm sàng của riêng ông, không có đối chứng.',28,'#DFE9FC');

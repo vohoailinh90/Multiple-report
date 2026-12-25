@@ -1,0 +1,10 @@
+S('PAGE',21,TI[2],C2,X2,'Adler: một vòng chạy từ Vienna tới Aberdeen','Đi theo chiều kim đồng hồ, bắt đầu từ góc trên bên trái.','Nguồn: [S1][S21][S50]. Năm có thể lệch theo nguồn');
+R(96,232,1728,610,D,{r:300,w:7});for(const k of [32,64])R(96+k,232+k,1728-2*k,610-2*k,D,{r:300-k,s:W,w:4});
+R(196,332,1528,410,KEM,{r:205,w:7});
+const m=(x,y,a,b,w=360)=>{const u=y<500;E(x-26,y-26,52,52,I,{s:W});T(x-w/2,u?y+58:y-198,w,46,a,38,I,{b:1,c:1});T(x-w/2,u?y+104:y-152,w,74,b,28,I,{c:1,t:1})};
+m(470,282,'1870','Sinh ở Rudolfsheim, ngoại ô Vienna');m(960,282,'1895','Tốt nghiệp y; 1897 kết hôn');m(1430,282,'Khoảng 1902','Vào nhóm quanh Freud');
+m(1430,792,'1907','Viết về cơ quan khiếm khuyết và bù trừ',400);m(960,792,'1911','Rời hội, lập nhóm riêng');m(470,792,'1937','Mất ở Aberdeen, giữa chuyến diễn thuyết',380);
+G(280,250,60,64,3,I,{a:90,s:0});G(690,762,60,64,3,I,{a:-90,s:0});
+mat(2,1772,537,150);cu(2,1650,560,110);
+T(500,494,920,56,'Ông coi mình là đồng nghiệp, không phải học trò của Freud',30,I,{b:1,c:1});
+B(96,862,1500,80,W,'Từ khoảng 1919–1922: mở phòng tư vấn nuôi dạy trẻ ở Vienna; bị đóng năm 1934.',32);

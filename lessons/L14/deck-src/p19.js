@@ -1,0 +1,10 @@
+S('PAGE',19,LO,C2,OR,'Điểm thấp dần theo nhóm tuổi bắt đầu học','Điểm ngữ pháp tiếng Anh, tính theo nhóm. Đây là tương quan với tuổi.','Nguồn: [S3]');tag('TƯƠNG QUAN');
+M(96,236,740,640,'file_1J0YNQE12D9JRVFF07M0QH4772',{r:12,fit:'contain'});
+E(204,714,66,66,'#00000000',{s:HL,w:8});
+T(96,886,940,62,'Hình: National Library of Medicine, CC BY-NC-SA theo giáo trình;\nHove & Martinez, Hình 5 (chương 7.5)',22,'#3E565A');
+const c=(y,h,t,s,f)=>{R(1000,y,824,h,f||W,{sh:8});T(1030,y+12,770,54,t,36,OR,{b:1});T(1030,y+66,770,h-78,s,32,I,{b:1})};
+c(236,190,'Đọc chữ trong hình','Native: bản ngữ. Age of Exposure:\ntuổi bắt đầu tiếp xúc tiếng Anh');
+c(456,150,'Nhóm 3–7 tuổi','Điểm giữ cao, ngang nhóm bản ngữ');
+c(636,120,'Từ 8 tuổi trở đi','Mỗi nhóm bắt đầu muộn hơn lại thấp hơn');
+R(1000,786,824,140,YL,{s:HL,w:6});T(1110,794,700,124,'Coi chừng: trục điểm bị cắt, không\nbắt đầu từ 0, nên dốc trông gắt hơn.',32,I,{b:1});
+PL([992,530,900,530,900,282,440,282],OR,7,{a:1});E(1030,826,60,60,W,{s:HL,w:8});L(1050,862,1062,842,I,5);L(1060,866,1072,846,I,5);

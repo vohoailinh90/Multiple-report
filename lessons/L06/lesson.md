@@ -309,11 +309,11 @@ Nếu việc dùng mạng xã hội làm bạn mất ngủ, lo âu, buồn bã k
 
 ## Nguồn tham khảo
 
-- [S1] Meshi D., Tamir D. I., Heekeren H. R., The emerging neuroscience of social media, Trends in Cognitive Sciences, 2015 https://doi.org/10.1016/j.tics.2015.09.004
-- [S2] Sherman L. E., Payton A. A., Hernandez L. M., Greenfield P. M., Dapretto M., The power of the Like in adolescence: effects of peer influence on neural and behavioral responses to social media, Psychological Science, 2016 https://doi.org/10.1177/0956797616645673
-- [S3] Orben A., Przybylski A. K., The association between adolescent well-being and digital technology use, Nature Human Behaviour, 2019 https://doi.org/10.1038/s41562-018-0506-1
-- [S4] Brady W. J., Wills J. A., Jost J. T., Tucker J. A., Van Bavel J. J., Emotion shapes the diffusion of moralized content in social networks, PNAS, 2017 https://doi.org/10.1073/pnas.1618923114
-- [S5] Schultz W., Dayan P., Montague P. R., A neural substrate of prediction and reward, Science, 1997 https://doi.org/10.1126/science.275.5306.1593
-- [S6] Corbetta M., Shulman G. L., Control of goal-directed and stimulus-driven attention in the brain, Nature Reviews Neuroscience, 2002 https://doi.org/10.1038/nrn755
-- [S7] Berridge K. C., Robinson T. E., What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?, Brain Research Reviews, 1998 https://doi.org/10.1016/S0165-0173(98)00019-8
-- [S8] Hove & Martinez, Biological Psychology (Revised Edition), Chương 4 "Research Methods in Biological Psychology", mục 4.5, Hình 9 và 11 (hình minh họa), ROTEL Pressbooks https://rotel.pressbooks.pub/biologicalpsychology/ ; chương 4: https://rotel.pressbooks.pub/biologicalpsychology/chapter/tools-of-cognitive-neuroscience-brain-imaging-pet-and-mri/
+- [S1] [Meshi D., Tamir D. I., Heekeren H. R., The emerging neuroscience of social media, Trends in Cognitive Sciences, 2015](https://doi.org/10.1016/j.tics.2015.09.004)
+- [S2] [Sherman L. E., Payton A. A., Hernandez L. M., Greenfield P. M., Dapretto M., The power of the Like in adolescence: effects of peer influence on neural and behavioral responses to social media, Psychological Science, 2016](https://doi.org/10.1177/0956797616645673)
+- [S3] [Orben A., Przybylski A. K., The association between adolescent well-being and digital technology use, Nature Human Behaviour, 2019](https://doi.org/10.1038/s41562-018-0506-1)
+- [S4] [Brady W. J., Wills J. A., Jost J. T., Tucker J. A., Van Bavel J. J., Emotion shapes the diffusion of moralized content in social networks, PNAS, 2017](https://doi.org/10.1073/pnas.1618923114)
+- [S5] [Schultz W., Dayan P., Montague P. R., A neural substrate of prediction and reward, Science, 1997](https://doi.org/10.1126/science.275.5306.1593)
+- [S6] [Corbetta M., Shulman G. L., Control of goal-directed and stimulus-driven attention in the brain, Nature Reviews Neuroscience, 2002](https://doi.org/10.1038/nrn755)
+- [S7] [Berridge K. C., Robinson T. E., What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?, Brain Research Reviews, 1998](https://doi.org/10.1016/S0165-0173%2898%2900019-8)
+- [S8] [Hove & Martinez, Biological Psychology (Revised Edition), Chương 4 "Research Methods in Biological Psychology", mục 4.5, Hình 9 và 11 (hình minh họa), ROTEL Pressbooks (chương 4)](https://rotel.pressbooks.pub/biologicalpsychology/chapter/tools-of-cognitive-neuroscience-brain-imaging-pet-and-mri/)

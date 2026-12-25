@@ -1,0 +1,12 @@
+S('PAGE',33,b3,CC[3],c3,'Không có cách tắt thì đèn cứ sáng mãi','Bến kẹt khách bên trái, bến thoáng khách bên phải (phép so sánh).','Nguồn: [S1][S3]');
+R(96,232,700,470,NU,{r:0});R(96,520,700,182,DA,{r:0});
+for(let i=0;i<4;i++)R(130+i*165,480,130,70,W,{r:10});
+for(let i=0;i<14;i++)kh(150+(i%7)*98,(i<7?400:480)+(i%2)*16,74);
+E(560,246,120,120,Y,{w:6});T(560,246,120,120,'!',64,I,{b:1,c:1});T(120,246,420,84,'Nếu chất ở lại mãi',36,I,{b:1});
+T(116,566,660,130,'Suy luận của người viết: thụ thể bị kích hoạt liên tục, nơron sau khó nhận ra tín hiệu mới.',30,I,{b:1});
+L(812,460,890,460,I,14,{a:1,z:38});
+R(910,232,914,470,W,{sh:8});T(940,244,860,56,'Có ba lối ra khỏi khe',36,c3,{b:1});
+const l=(y,a,b)=>{kh(975,y+50,74);L(1022,y+50,1096,y+50,I,9,{a:1,z:26});T(1116,y,690,48,a,32,I,{b:1});T(1116,y+48,690,72,b,28,I,{t:1})};
+l(310,'Phân hủy','enzyme (chất xúc tác sinh học) hoặc tế bào đệm làm bất hoạt [S1]');l(438,'Thu hồi (reuptake)','đưa ngược vào nút tận cùng của nơron trước [S1]');l(566,'Khuếch tán','mô tả ở synapse thần kinh-cơ, với acetylcholine [S3]');
+R(96,736,1728,204,c3,{sh:8});
+R(130,768,90,140,W,{r:14});R(150,786,50,54,Y,{r:8});T(250,746,1548,184,'Ví dụ của người viết: bật công tắc thì cũng phải có cách tắt,\nnếu không đèn cứ sáng mãi.',38,W,{b:1});

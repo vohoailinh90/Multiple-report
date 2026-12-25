@@ -1,0 +1,10 @@
+S('PAGE',23,b3,CC[3],c3,'Canxi là hiệu lệnh cho đò xuất bến','Xung điện tới, canxi vào, túi thả chất dẫn truyền.','Nguồn: [S1][S3]. Hiệu lệnh, đò: phép so sánh');
+const st=(x,y,h,n,a,b,f)=>{R(x,y,330,h,f,{r:0,w:6});so(x+16,y+16,n,c3);T(x+84,y+12,238,64,a,32,I,{b:1});T(x+18,y+82,300,h-90,b,28,I,{t:1})};
+tia(200,330,170);st(96,440,340,1,'Xung tới','đến nút tận cùng của nơron trước [S1]',Y);
+io(580,440,130,CA,'Ca²⁺');L(290,360,496,420,I,9,{a:1,z:28});st(426,530,250,2,'Canxi vào','tương tác với protein gắn với túi [S3]',CA);
+E(820,470,140,140,W);kh(862,520,40);kh(916,530,40);kh(888,572,40);L(660,470,806,520,I,9,{a:1,z:28});st(756,630,150,3,'Túi thả chất','đò sang bờ bên kia',HC);
+L(96,783,1824,783,I,8);
+R(1210,236,614,390,W,{sh:8});T(1234,246,566,50,'Khe synapse hẹp cỡ nào?',34,c3,{b:1});
+E(1240,320,250,250,KA,{w:7});T(1240,390,250,110,'10 xu\nMỹ',38,I,{b:1,c:1});T(1510,310,300,140,'Đồng xu dày 1,35 mm, tức 1.350.000 nm',30,I,{b:1});L(1540,470,1540,560,HC,4);T(1560,460,250,110,'Khe: khoảng\n5 nm [S1]',32,c3,{b:1});
+R(1210,656,614,100,c3);T(1226,662,582,88,'Từ khe, chất dẫn truyền tới gắn vào thụ thể. [S1]',30,W,{b:1});
+R(96,814,1728,126,W,{sh:8});T(120,820,1678,114,'Giới hạn: Bernard Katz và đồng nghiệp khảo sát vai trò canxi ở synapse giữa dây thần kinh và cơ vân, không phải synapse trong não. [S3]',30,I,{b:1});

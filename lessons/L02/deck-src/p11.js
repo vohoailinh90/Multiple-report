@@ -1,0 +1,10 @@
+S('PAGE',11,b1,CC[1],c1,'Ai quấn cách điện, ai dọn và nuôi?','Các loại tế bào đệm mà giáo trình nêu tên.','Nguồn: [S1][S3][S4]');
+const O=(x,y)=>{R(x,y-13,330,26,W,{r:0,w:4})},m=(x,y)=>R(x,y-28,96,56,KA,{r:22});
+R(96,228,850,330,W,{sh:8});for(const y of [280,350,420,500]){O(560,y);L(420,390,680,y,GL,14);m(680,y)}kh(380,390,130,GL);
+T(120,240,300,80,'Tế bào ít nhánh (oligodendrocyte)',30,c1,{b:1});T(120,460,420,90,'1 tế bào quấn nhiều sợi trục, ở hệ thần kinh trung ương [S1]',28,I);
+R(974,228,850,330,W,{sh:8});O(1440,390);R(1530,340,120,100,GL,{r:40});kh(1590,390,84,GL);
+T(998,240,420,80,'Tế bào Schwann\n(Schwann cell)',30,c1,{b:1});T(998,460,800,90,'1 tế bào quấn 1 sợi trục, ở hệ thần kinh ngoại biên (ngoài não và tủy sống) [S1]',28,I);
+R(96,590,1100,350,'#FFE9C9',{sh:8});kh(210,700,120,GL);T(290,602,890,90,'Vi bào đệm (microglia) và tế bào hình sao (astrocyte)',32,c1,{b:1});
+for(let i=0;i<6;i++){const a=i*Math.PI/3;L(210+44*Math.cos(a),850+44*Math.sin(a),210+82*Math.cos(a),850+82*Math.sin(a),GL,16)}kh(210,850,100,GL);
+T(320,700,850,220,'• tiêu hóa mảnh vỡ của nơron chết\n• mang chất dinh dưỡng từ mạch máu đến nơron\n• giúp điều hòa ion của dịch ngoại bào (dịch bên ngoài tế bào) [S1]',31,I);
+R(1228,590,596,350,c1,{sh:8});T(1254,604,546,60,'Đừng so hai số này',36,W,{f:1});T(1254,670,546,260,'Não: khoảng 84,6 tỷ tế bào không phải nơron [S4].\nCả hệ thần kinh: khoảng 360 tỷ tế bào đệm [S3].',30,W,{b:1});

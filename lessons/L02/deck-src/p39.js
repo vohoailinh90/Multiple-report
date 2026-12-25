@@ -1,0 +1,10 @@
+S('PAGE',39,b3,CC[3],c3,'Thuốc có tác dụng chưa chỉ ra nguyên nhân bệnh','Suy luận của người viết. Tranh luận về nguyên nhân nằm ở bài L03.','Suy luận của người viết, không dẫn nguồn. Không phải lời khuyên y tế');
+R(96,520,620,240,DA,{r:0});R(1204,520,620,240,DA,{r:0});R(716,640,488,120,NU,{r:0});
+R(716,506,120,34,GO,{r:4});R(1084,506,120,34,GO,{r:4});R(850,560,90,30,GO,{r:4,a:32});R(980,580,90,30,GO,{r:4,a:-40});
+R(130,250,560,170,W,{sh:8});T(150,258,520,154,'Thuốc tác động vào một chất dẫn truyền, triệu chứng thay đổi',31,I,{b:1,c:1});
+R(1230,250,560,170,W,{sh:8});T(1250,258,520,154,'Bệnh là do thiếu chất đó',38,I,{b:1,c:1});
+L(410,428,410,506,I,8);L(1510,428,1510,506,I,8);
+T(724,236,472,116,'chưa chứng minh được',40,'#B3261E',{b:1,c:1});X(960,420,46,'#B3261E',18);
+tia(668,478,88);
+T(120,550,570,190,'Điều quan sát được',38,I,{b:1,c:1});T(1230,550,570,190,'Kết luận còn thiếu bằng chứng',38,I,{b:1,c:1});
+R(96,800,1728,140,c3,{sh:8});T(130,806,1662,128,'Có tác dụng là một chuyện, biết nguyên nhân là chuyện khác.',40,W,{b:1,c:1});

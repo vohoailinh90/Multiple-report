@@ -194,9 +194,9 @@ Về mức đọc nguồn: nội dung cơ chế lấy từ giáo trình [S1] và
 
 ## Nguồn tham khảo
 
-- [S1] Hove M. J., Martinez S. A., Biological Psychology (Revised Edition), chương 3 (mục 3.2, 3.3, 3.4), 5 (mục 5.1, 5.5) và 7 (mục 7.4), ROTEL Pressbooks, 2024, https://rotel.pressbooks.pub/biologicalpsychology/
-- [S2] Hodgkin A. L., Huxley A. F., A quantitative description of membrane current and its application to conduction and excitation in nerve, Journal of Physiology 117(4):500-544, 1952, https://doi.org/10.1113/jphysiol.1952.sp004764
-- [S3] Byrne J. H. (chủ biên), Neuroscience Online: An Open-Access Neuroscience Electronic Textbook, Section 1 (chương 1, 3, 4, 5, 6, 7, 8), UTHealth Houston, https://nba.uth.tmc.edu/neuroscience/m/s1/index.htm
-- [S4] Azevedo F. A. C. và cộng sự, Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain, Journal of Comparative Neurology 513(5):532-541, 2009, https://doi.org/10.1002/cne.21974
-- [S5] Bliss T. V. P., Lømo T., Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path, Journal of Physiology 232(2):331-356, 1973, https://doi.org/10.1113/jphysiol.1973.sp010273
-- [S6] Bliss T. V. P., Collingridge G. L., A synaptic model of memory: long-term potentiation in the hippocampus, Nature 361:31-39, 1993, https://doi.org/10.1038/361031a0
+- [S1] [Hove M. J., Martinez S. A., Biological Psychology (Revised Edition), chương 3 (mục 3.2, 3.3, 3.4), 5 (mục 5.1, 5.5) và 7 (mục 7.4), ROTEL Pressbooks, 2024,](https://rotel.pressbooks.pub/biologicalpsychology/)
+- [S2] [Hodgkin A. L., Huxley A. F., A quantitative description of membrane current and its application to conduction and excitation in nerve, Journal of Physiology 117(4):500-544, 1952,](https://doi.org/10.1113/jphysiol.1952.sp004764)
+- [S3] [Byrne J. H. (chủ biên), Neuroscience Online: An Open-Access Neuroscience Electronic Textbook, Section 1 (chương 1, 3, 4, 5, 6, 7, 8), UTHealth Houston,](https://nba.uth.tmc.edu/neuroscience/m/s1/index.htm)
+- [S4] [Azevedo F. A. C. và cộng sự, Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain, Journal of Comparative Neurology 513(5):532-541, 2009,](https://doi.org/10.1002/cne.21974)
+- [S5] [Bliss T. V. P., Lømo T., Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path, Journal of Physiology 232(2):331-356, 1973,](https://doi.org/10.1113/jphysiol.1973.sp010273)
+- [S6] [Bliss T. V. P., Collingridge G. L., A synaptic model of memory: long-term potentiation in the hippocampus, Nature 361:31-39, 1993,](https://doi.org/10.1038/361031a0)

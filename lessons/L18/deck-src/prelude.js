@@ -1,0 +1,16 @@
+const ID='L18',N=59,U='#D016B2',BI='#177A17',CA='#7B1FA2',AM='#E60000',WA='#1F6FE0',IC='#BDE8F8',GS='#6B727B',DK='#0C2B30',ST='#C3CCCE',PA='#F6F3EA';
+const CH=['','#24407A','#0B6E77','#FFC83D','#F5873B','#7C4E24','#4A5B5E'],BG=['','#E6ECF9','#DDF3F2','#FFF4D2','#FFE8D8','#F4EADD','#ECEFEC'],NM=['','BẢN ĐỒ','TRONG BÌNH','BIẾN CHẤT','CẶN BỀN','GIỌT PHUN','GHI NHỚ'];
+const ZC={A:'#BFE6F7',B:'#8CCBEB',C:'#86D3C4',D:'#DCE58A',E:'#FFE57A',F:'#FFC83D',G:'#FFA94A',H:'#F5873B',I:'#F06A3A'};
+const drop=(x,y,s,f,t,q=I)=>{const d=(z,c)=>{G(x-.287*z,y-.5*z,.574*z,.52*z,3,c,{s:0});E(x-.33*z,y-.16*z,.66*z,.66*z,c,{s:0})};d(s+Math.min(16,s*.2),q);d(s,f);if(t===1)eye(x,y+.17*s,s*.75)};
+const eye=(x,y,s)=>{for(const d of [-.17,.17]){E(x+(d-.11)*s,y-.11*s,.22*s,.22*s,W,{w:3});E(x+(d-.02)*s,y-.04*s,.1*s,.1*s,I,{s:0})}};
+const mol=(k,x,y,s,t,q=I)=>{const o={s:q,w:5},e=(a,b,z,f)=>E(a-z/2,b-z/2,z,z,f,o);if(k=='U')e(x,y,s,U);if(k=='B'){e(x-.32*s,y,.8*s,BI);e(x+.32*s,y,.8*s,BI)}if(k=='A')e(x,y-.56*s,.34*s,AM);if(k=='C'||k=='A')G(x-.46*s,y-s/2,.92*s,s,6,k=='C'?CA:AM,o);if(k=='N')e(x,y,s,GS);if(t===1)eye(x,y,s);else if(t)T(x-s,y-s*.3,2*s,s*.6,t,Math.max(22,s*.26),W,{b:1,c:1})};
+const tok=(x,y)=>{const n=Math.round((x-116)/380*58)+1;drop(x,y,44,CH[n<13?1:n<22?2:n<31?3:n<40?4:n<51?5:6],0,W)};
+const P2=(n,k,t,s,f,d)=>S('PAGE',n,d?DK:BG[k],`CHƯƠNG ${k} · ${NM[k]}`,CH[k],t,s,f,{k:d?1:0,cx:k==3||k==4?I:W});
+const nac=(z,d)=>{T(1330,30,220,40,'VÙNG '+(z.length>1?z[0]+'–'+z[z.length-1]:z),26,d?W:I,{b:1,r:1});[...'ABCDEFGHI'].forEach((c,i)=>{const h=16+i*3.8,a=z.includes(c);R(1566+i*28,70-h,24,h,a?ZC[c]:d?'#38575C':'#C2CCCB',{r:3,s:a?(d?W:I):0,w:3})})};
+const Q=(x,y,w,h,f,a,b,c=I,o={})=>{const g=o.H||46;R(x,y,w,h,f,{sh:8,...o.o});T(x+24,y+16,w-48,g,a,o.hz||32,c,{b:1,t:1,c:o.c});T(x+24,y+20+g,w-48,h-g-32,b,o.z||28,c,{t:1,c:o.c})};
+const uk=(x,y,w,h,t,z=28,d)=>{R(x,y,w,h,d?'#1D454B':'#E3E7E3',{d:1,s:d?'#B9D3D1':GS,w:4});T(x+18,y+8,w-36,h-16,t,z,d?W:I,{c:1})};
+const no=(x,y,s,c=AM)=>{L(x-s,y-s,x+s,y+s,c,12);L(x-s,y+s,x+s,y-s,c,12)};
+const ok=(x,y,s,c=BI)=>PL([x-s,y,x-s*.3,y+s*.7,x+s,y-s*.7],c,12);
+const tank=(x,y,w,h,k,f,o={})=>{R(x+w*.35,y-34,w*.3,44,CH[1],{r:10});R(x,y,w,h,W,{r:28,sh:8,...o});R(x+10,y+10+(h-20)*(1-k),w-20,(h-20)*k,f,{s:0,r:20})};
+const sun=(x,y,s)=>{for(let i=0;i<8;i++){const a=i*Math.PI/4;L(x+s*.62*Math.cos(a),y+s*.62*Math.sin(a),x+s*.9*Math.cos(a),y+s*.9*Math.sin(a),'#F5A300',9)}E(x-s/2,y-s/2,s,s,'#FFC83D')};
+const pipe=(x,y,w,h,f='#EEF2F2')=>{R(x,y,w,h,ST,{r:14});R(x,y+26,w,h-52,f,{r:0})};

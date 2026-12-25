@@ -1,0 +1,6 @@
+P2(57,6,'Bốn cách một chất đổi hình','Nhiệt phân và thủy phân đổi chất; cộng tinh và thăng hoa đổi thể.','Nguồn: ví dụ từ các chương trước. Tiếng Nhật: bảng tra của người viết, chưa kiểm tra [S17]');
+[['Nhiệt phân','thermolysis · 熱分解','nóng thì tách đôi'],['Thủy phân','hydrolysis · 加水分解','gặp nước thì tách tiếp'],['Cộng tinh','eutectic · 共晶','trộn đúng tỷ lệ, đông ở một nhiệt độ'],['Thăng hoa','sublimation · 昇華','rắn thành khí luôn']].forEach((q,i)=>{const x=96+i%2*880,y=226+(i>1?366:0),m=y+92;R(x,y,848,346,W,{sh:8,r:24});T(x+30,y+186,480,60,q[0],44,I,{f:1});T(x+30,y+244,800,44,q[1],30,CH[6],{b:1});T(x+30,y+288,800,46,q[2],30,I);
+if(i==0){mol('U',x+120,m,110,'urea');L(x+200,m,x+330,m,AM,11,{a:1,z:28});mol('N',x+430,m,110,'NH3');mol('N',x+570,m,110,'HNCO')}
+if(i==1){mol('N',x+90,m,104,'HNCO');T(x+146,m-30,50,60,'+',44,I,{b:1,c:1});drop(x+240,m-6,100,WA,1);L(x+306,m,x+400,m,I,11,{a:1,z:28});mol('N',x+490,m,110,'NH3');mol('N',x+630,m,110,'CO2')}
+if(i==2){drop(x+90,m-6,110,WA,1);mol('U',x+190,m+12,70,1);L(x+270,m,x+400,m,WA,11,{a:1,z:28});R(x+440,m-62,270,130,IC,{r:14});eye(x+575,m,90);[[470,-30],[680,-34],[476,40],[676,40]].forEach(p=>mol('U',x+p[0],m+p[1],36))}
+if(i==3){mol('C',x+110,m,120,1);L(x+200,m,x+330,m,AM,11,{a:1,z:28});[[420,20],[540,-24],[660,18]].forEach(p=>mol('N',x+p[0],m+p[1],92,'HNCO'))}});

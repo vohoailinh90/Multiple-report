@@ -1,0 +1,4 @@
+P2(55,6,'Dùng bài này để hiểu, đừng dùng để sửa xe','Bài tổng hợp từ nguồn công khai, không thay được thử nghiệm trên hệ thống thật.','Nguồn: [S6] phiếu an toàn; [S4][S16] tài liệu tham khảo của bài');
+G(96,250,620,540,3,'#FFC83D',{sh:8,w:10});R(384,440,44,170,I,{r:20,s:0});E(381,640,50,50,I,{s:0});T(96,810,620,110,'NH3 và sản phẩm phân hủy của urea có thể gây kích ứng',32,I,{b:1,c:1});
+T(800,236,500,54,'Bài này KHÔNG phải',38,AM,{f:1});['tài liệu sửa chữa','bản thiết kế','hướng dẫn an toàn cho một xe'].forEach((t,i)=>{R(800,304+i*92,1024,76,'#FFE1DA',{});no(850,342+i*92,16);T(900,304+i*92,900,76,t,34,I,{b:1})});
+T(800,604,500,54,'Việc nên làm',38,BI,{f:1});['Luôn theo tài liệu của nhà sản xuất','Xử lý NH3 theo phiếu an toàn của nhà cung cấp','SUY LUẬN, CHƯA XÁC NHẬN: chưa nguồn nào xác nhận'].forEach((t,i)=>{R(800,672+i*92,1024,76,'#D8F0D3',{});ok(850,710+i*92,18);T(900,672+i*92,900,76,t,32,I,{b:1})});

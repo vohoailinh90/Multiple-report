@@ -1,0 +1,6 @@
+P2(6,1,'Chín vùng gom lại sáu hàng','Đây là cách chia của bài, không phải chuẩn của nhà sản xuất.','Nguồn: [S6] A, B, C; [S11] D; [S3] E–F; [S4] G–I',1);
+const r=[['A','dưới -5°C','Lỏng đến khoảng -11,5°C, lạnh hơn thì đóng băng và nở ra','hại'],['B','-5 đến 30°C','Dung dịch ổn định: nơi để bảo quản','lợi'],['C','30 đến 70°C','Thủy phân (nước cắt urea) chậm, sinh NH3','hại nhẹ'],['D','70 đến 130°C','Nước bay hơi, urea kết tinh','hại trên thành'],['EF','130 đến 250°C','Urea phân hủy, thành biuret rồi thành cặn','vừa lợi vừa hại'],['GHI','trên 250°C','Cặn bền, rồi phân hủy chậm','còn cặn']];
+r.forEach((q,i)=>{const y=232+i*118,n=q[0].length,m=y+48;[...q[0]].forEach((c,j)=>{const w=150/n;R(96+j*w,y,w,96,ZC[c],{r:n>1?0:14,s:W});T(96+j*w,y,w,96,c,n>2?40:48,I,{f:1,c:1})});
+T(276,y,260,96,q[1],34,W,{b:1});R(690,y,790,96,'#1D454B',{s:0});T(716,y,744,96,q[2],30,W);
+const c=q[3]=='lợi'?'#8FE3B0':i==2||i==4?'#FFE57A':'#FFB59A';R(1504,y+10,320,76,c,{r:38,s:0});T(1504,y+10,320,76,q[3],30,I,{b:1,c:1});
+if(i==0){R(584,y+10,76,76,IC,{r:12,s:W});eye(622,m,72)}if(i==1||i==2)drop(622,m-4,78,WA,1,W);if(i==3){drop(600,m-4,60,WA,0,W);mol('U',642,m+8,46,0,W)}if(i==4){mol('U',586,m,50,0,W);mol('B',642,m,58,0,W)}if(i==5){mol('C',590,m,60,0,W);mol('A',650,m+6,54,0,W)}});

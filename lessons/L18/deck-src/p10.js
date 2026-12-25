@@ -1,0 +1,4 @@
+P2(10,1,'Đếm vòng và nhánh để nhận mặt bốn chất','Trong deck: tròn là urea, hai tròn dính là biuret, sáu cạnh là cặn vòng.','Nguồn: [S3][S4][S8][S18]. Cục pin, bột nhào, vữa: ví dụ của người viết',1);
+R(470,232,980,592,W,{r:20,s:W});M(480,242,960,572,'file_3C26SDVXE482FV3GB9YG9RPQQP',{fit:'contain',s:W,w:1});
+T(470,836,980,100,'Hình: Wikimedia Commons, public domain: Urea-2D, Biuret_struct\n(Odysseus1479), Ammelide (Tsiaojian lee), Cyanuric_acid (Leyo) [S18]',24,'#B9D3D1',{c:1,t:1});
+[['U','Urea','Nguyên liệu, như cục pin chứa NH3',96,240],['A','Ammelide','Cặn bền hơn, hình thành chậm',96,560],['B','Biuret','Trung gian, như bột nhào chưa thành bánh',1480,240],['C','Cyanuric acid','Cặn chính, như vữa khô bám thành',1480,560]].forEach(q=>{const x=q[3],y=q[4];mol(q[0],x+172,y+66,106,1,W);T(x,y+126,344,50,q[1],36,W,{f:1,c:1});T(x,y+178,344,110,q[2],30,W,{c:1,t:1})});

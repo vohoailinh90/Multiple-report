@@ -1,0 +1,1229 @@
+{
+ "title": "AdBlue từ lạnh đến nóng: các pha và biến đổi từ -5°C đến 450°C",
+ "subtitle": "Chín vùng nhiệt độ, từ -5°C đến trên 450°C: trạng thái, chất, phản ứng và ý nghĩa với DNOx",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "bullets": [
+    "BẢN ĐỒ: tóm tắt, chín vùng nhiệt, các chất",
+    "TRONG BÌNH: vùng A–C, dưới 70°C: đóng băng, bảo quản, nóng nhẹ",
+    "BIẾN CHẤT: vùng D–F, 70–250°C: nước bay, urea chảy rồi phân hủy",
+    "CẶN BỀN: vùng G–I, trên 250°C: cặn bền, phân hủy chậm",
+    "GIỌT PHUN: Leidenfrost, so sánh nguồn, ứng dụng DNOx",
+    "GHI NHỚ: hạn chế, điều cần nhớ, thuật ngữ"
+   ],
+   "notes": "Trang này là bản đồ của cả bài, vẽ thành sáu bậc thang. Hình xuyên suốt của deck là một giọt AdBlue leo bậc thang nhiệt: càng lên cao càng nóng, và ở mỗi bậc giọt biến thành một nhân vật khác. Chương 1, Bản đồ: tóm tắt điều hành, bản đồ chín vùng nhiệt độ và các chất. Chương 2, Trong bình: vùng A đến C, dưới 70°C. Chương 3, Biến chất: vùng D đến F, từ 70 đến 250°C. Chương 4, Cặn bền: vùng G đến I, trên 250°C. Chương 5, Giọt phun: giọt chạm thành ống, so sánh các nguồn và ứng dụng cho DNOx. Chương 6, Ghi nhớ: điểm chưa chắc chắn, điều cần nhớ, lưu ý và thuật ngữ Việt, Anh, Nhật. Mỗi trang sau có nhãn chương cùng màu với bậc ở đây; các trang của vùng A đến I còn có thang nhỏ ở góc phải trên cho biết đang đứng ở vùng nào.",
+   "section": "Tóm tắt điều hành",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "chapter": "Mục lục"
+  },
+  {
+   "title": "Từ lạnh đến nóng: bốn ý đầu tiên",
+   "section": "Tóm tắt điều hành",
+   "sources": [
+    "S3",
+    "S4",
+    "S6",
+    "S7",
+    "S11"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "32,5% urea: phần còn lại là nước; kết tinh từ khoảng -11,5°C, nở khoảng 7% [S6][S7]",
+    "-5 đến 25°C: khoảng giữ bình lâu dài; hạn dùng tối thiểu 36/18/12/6 tháng, càng nóng càng ngắn [S6]",
+    "20–100°C: nước bay trước; urea nóng chảy 132–133°C, phân hủy 120–230°C [S3][S11]",
+    "Từ ~133°C: urea thành NH3, HNCO và biuret; 190–360°C: cyanuric acid, ammelide [S3][S4]"
+   ],
+   "notes": "Bốn ý đầu đi theo trục nhiệt độ từ lạnh đến nóng. Một: AdBlue là hỗn hợp eutectic, nên có một điểm kết tinh khá rõ quanh âm mười một độ rưỡi, và đá chiếm thể tích hơn lỏng khoảng bảy phần trăm. Hai: bảo quản có hai giới hạn, trên hai mươi lăm độ và dưới âm năm độ. Ba: khi nóng, nước bay trước rồi urea nóng chảy và phân hủy; các con số lấy từ phân tích nhiệt và nghiên cứu trong bài. Bốn: từ khoảng một trăm ba mươi ba độ urea tách NH3 và HNCO, đồng thời sinh biuret, sau đó thành cyanuric acid và ammelide. Mỗi ý có nhãn nguồn trong bài học.",
+   "chapter": "BẢN ĐỒ"
+  },
+  {
+   "title": "Cặn sinh ra ở thành ống, không ở giữa dòng khí",
+   "section": "Tóm tắt điều hành",
+   "sources": [
+    "S4",
+    "S12",
+    "S13"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Cặn: giọt dính thành màng lỏng, mép màng đóng cặn; có thể tới nhiệt độ Leidenfrost [S12]",
+    "Nóng trên 400°C: cặn giảm mạnh nhưng còn; phần dư chịu nhiệt bền tới 700°C [S4]",
+    "Khi nào phun: hệ tốt từ ~180°C, thường 200–250°C; giọt nhỏ, mixer, sưởi, xả [S13]",
+    "Bài chưa có số: nhiệt độ Leidenfrost, NH3 oxy hóa trên 450°C, thời gian rã đông"
+   ],
+   "notes": "Ba ý còn lại nối hóa học với việc thiết kế hệ thống. Cặn không hình thành trong dòng khí mà trên thành, khi giọt tạo thành màng lỏng. Nghiên cứu quang học cho thấy cặn có thể hình thành tới nhiệt độ Leidenfrost. Biểu đồ cho thấy trên bốn trăm độ gần như hết cặn, nhưng báo cáo FVV tìm thấy phần dư chịu nhiệt tới bảy trăm độ, nên đừng coi bốn trăm độ là xóa cặn. Với DNOx, ngưỡng cắt phun thường hai trăm đến hai trăm năm mươi độ, hệ thiết kế tốt có thể phun từ khoảng một trăm tám mươi độ. Cuối cùng là hạn chế: bài ghi rõ chỗ nào chưa xác nhận được.",
+   "chapter": "BẢN ĐỒ"
+  },
+  {
+   "title": "Bản đồ chín bậc: mỗi bậc một gương mặt",
+   "section": "Bản đồ nhiệt độ từ -5°C đến 450°C",
+   "sources": [
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S11"
+   ],
+   "layout": "figure",
+   "tone": "light",
+   "bullets": [
+    "Vùng A–D: đóng băng, bảo quản yên ổn, thủy phân chậm, nước bay và urea kết tinh",
+    "Vùng E–G: urea chảy và tách ra, biuret thành cặn, cặn bền nhất",
+    "Vùng H–I: cặn tan rất chậm, rồi gần như hết cặn",
+    "Lợi hay hại ghi ở chân từng bậc; ranh giới vùng là quy ước của bài"
+   ],
+   "notes": "Đây là bản đồ của cả bài, nóng ở trên, lạnh ở dưới. Màu nhất quán: nước xanh dương, băng xanh nhạt, urea hồng, biuret xanh lá, cyanuric acid tím, ammelide đỏ, khí xám. Vùng A đến D là chuyện của dung dịch lỏng và nước: đóng băng, bảo quản, hơi nóng, nước bay. Vùng E đến G là chuyện hóa học của urea khi nóng: tách NH3, tạo biuret, rồi cyanuric acid và ammelide. Vùng H và I là phần cặn bị phân hủy dần. Ranh giới vùng là quy ước của bài; các nguồn đặt mốc hơi khác nhau và bài sẽ nêu từng chỗ lệch. Dấu hoa thị ở vùng D nghĩa là chỉ hại nếu xảy ra trên thành ống.",
+   "images": [
+    {
+     "file": "images/ban-do-nhiet-do.png",
+     "alt": "Bản đồ nhiệt độ chín vùng A đến I",
+     "credit": "Tự vẽ từ các nguồn của bài [S3][S4][S5][S6][S11]",
+     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L18/images"
+    }
+   ],
+   "chapter": "BẢN ĐỒ"
+  },
+  {
+   "title": "Chín vùng gom lại sáu hàng",
+   "section": "Bản đồ nhiệt độ từ -5°C đến 450°C",
+   "sources": [
+    "S3",
+    "S4",
+    "S6",
+    "S11"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "A, dưới -5°C: lỏng đến khoảng -11,5°C, lạnh hơn thì đóng băng và nở ra; hại [S6]",
+    "B, -5 đến 30°C: dung dịch ổn định, nơi để bảo quản; lợi [S6]",
+    "C, 30 đến 70°C: thủy phân chậm, sinh NH3; hại nhẹ [S6]",
+    "D, 70 đến 130°C: nước bay hơi, urea kết tinh; hại trên thành [S11]",
+    "E–F, 130 đến 250°C: urea phân hủy, thành biuret rồi thành cặn; vừa lợi vừa hại [S3]",
+    "G–I, trên 250°C: cặn bền, rồi phân hủy chậm; còn cặn [S4]"
+   ],
+   "notes": "Bảng này gom chín vùng thành sáu hàng để dễ nhớ. Các cột cho thấy trạng thái và ý nghĩa với DNOx. Vùng A hại vì đóng băng và giãn nở, vùng B là vùng bình yên, vùng C hại nhẹ vì thủy phân chậm làm hạn dùng ngắn đi. Vùng D bắt đầu thành vấn đề nếu nước bay hơi trên thành ống và urea kết tinh. Vùng E và F là nơi hóa học diễn ra mạnh. Vùng G đến I là nơi cặn bền nhất nằm và rồi dần biến mất. Hãy nhớ đây là cách chia của bài, không phải chuẩn của nhà sản xuất.",
+   "chapter": "BẢN ĐỒ"
+  },
+  {
+   "title": "Sáu cột mốc trên đường nóng lên",
+   "section": "Bản đồ nhiệt độ từ -5°C đến 450°C",
+   "sources": [
+    "S3",
+    "S4",
+    "S6",
+    "S11"
+   ],
+   "layout": "timeline",
+   "tone": "light",
+   "bullets": [
+    "-11,5°C: urea bắt đầu kết tinh [S6]",
+    "25°C: giới hạn khi bảo quản kéo dài [S6]",
+    "132–133°C: urea nóng chảy [S3]",
+    "190–193°C: biuret chảy rồi đông, lúc này nhiều biuret nhất [S3]",
+    "250°C: cyanuric acid bắt đầu phân hủy [S4]",
+    "360°C: ammelide bắt đầu phân hủy [S4]"
+   ],
+   "notes": "Sáu mốc này là khung xương của bài. Âm mười một độ rưỡi là điểm kết tinh theo Cefic. Hai mươi lăm độ là giới hạn bảo quản kéo dài. Một trăm ba mươi hai đến ba mươi ba độ là điểm nóng chảy của urea, cũng là điểm khởi đầu biểu đồ của L17. Một trăm chín mươi đến một trăm chín mươi ba độ là nơi biuret có vẻ chảy rồi đông lại, thực ra là hỗn hợp eutectic với urea. Hai trăm năm mươi độ là lúc cyanuric acid bắt đầu phân hủy theo báo cáo FVV, và ba trăm sáu mươi độ là lúc ammelide bắt đầu phân hủy. Mọi mốc đều có nguồn và điều kiện thí nghiệm riêng.",
+   "chapter": "BẢN ĐỒ"
+  },
+  {
+   "title": "Urea không tự khử NOx, nó chỉ là kho chứa NH3",
+   "section": "Nền tảng: AdBlue và các chất",
+   "sources": [
+    "S5",
+    "S6",
+    "S7"
+   ],
+   "layout": "connection-diagram",
+   "tone": "dark",
+   "bullets": [
+    "AdBlue: nước và 32,5% urea, phun vào ống xả nóng [S6][S7]",
+    "Nhiệt phân: nhiệt bẻ đôi urea thành NH3 và HNCO [S5]",
+    "Thủy phân: HNCO gặp nước thành NH3 và CO2 [S5]",
+    "NH3 khử NOx trong bộ SCR; HNCO không kịp gặp nước là nguyên liệu của cặn"
+   ],
+   "notes": "AdBlue là nước có 32,5% urea, theo chuẩn ISO 22241, và nhãn hiệu AdBlue thuộc hiệp hội ô tô Đức VDA. Điều kỹ sư hay nghĩ sai là urea tự khử NOx. Thật ra urea chỉ là kho chứa NH3. Nhiệt của ống xả bẻ urea thành NH3 và HNCO, rồi HNCO gặp nước thành thêm NH3 và CO2. Ở dạng khí tinh khiết bước đầu thu nhiệt, nhưng trong SCR các chất rất loãng nên cân bằng nghiêng về sản phẩm, theo luận án Bernhard. Chỗ dễ nhầm: urea không biến hết thành NH3. Phần HNCO không kịp gặp nước sẽ ghép thành chất rắn, và đó là chuyện của cả bài.",
+   "chapter": "BẢN ĐỒ"
+  },
+  {
+   "title": "Hóa học của cả bài nằm trong cụm này",
+   "section": "Nền tảng: AdBlue và các chất",
+   "sources": [
+    "S6",
+    "S18"
+   ],
+   "layout": "annotated-figure",
+   "tone": "light",
+   "bullets": [
+    "Cụm SCR sau tấm che",
+    "Bình DEF, tên khác của AdBlue",
+    "Giọt chạm thành có thể để lại cặn"
+   ],
+   "notes": "Đây là ảnh một cụm SCR thật của xe Hino, lấy từ Wikimedia Commons theo giấy phép CC BY-SA 3.0. Hình giúp hình dung nơi mọi chuyện xảy ra: AdBlue được phun vào ống xả nóng trước chất xúc tác, bay hơi, phân hủy thành NH3 rồi NH3 gặp NOx trên xúc tác. Mọi hóa học trong bài diễn ra trong đoạn ống từ vòi phun đến xúc tác. Hãy để ý có bao nhiêu bề mặt kim loại giọt phun có thể chạm tới: đó là chỗ cặn có thể hình thành. Ảnh chỉ minh họa, không phải thiết kế của hãng được bài khuyến nghị.",
+   "images": [
+    {
+     "file": "images/bo-scr-hino.jpg",
+     "alt": "Bộ SCR của xe Hino",
+     "credit": "z22, CC BY-SA 3.0, Wikimedia Commons (Hino Standardized SCR Unit) [S18]",
+     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L18/images"
+    }
+   ],
+   "chapter": "BẢN ĐỒ",
+   "body": "Một cụm **SCR** thật trên xe Hino. Đi theo một giọt: AdBlue được phun vào ống xả nóng, nước bay hơi, **urea** phân hủy thành NH3, rồi NH3 gặp NOx trên chất xúc tác [S6]. Giọt chạm mixer hay thành ống dọc đường thì có thể để lại **cặn**."
+  },
+  {
+   "title": "Đếm vòng và nhánh để nhận mặt bốn chất",
+   "section": "Nền tảng: AdBlue và các chất",
+   "sources": [
+    "S3",
+    "S4",
+    "S8",
+    "S18"
+   ],
+   "layout": "figure",
+   "tone": "dark",
+   "bullets": [
+    "Urea: nguyên liệu, như cục pin chứa NH3",
+    "Biuret: trung gian, như bột nhào chưa thành bánh",
+    "Cyanuric acid: cặn chính, như vữa khô bám thành",
+    "Ammelide: cặn bền hơn, hình thành chậm"
+   ],
+   "notes": "Bốn cấu trúc phân tử giúp nhận ra mặt chữ. Urea là chất mình muốn có vì nó cho NH3. Biuret hình thành khi hai phân tử urea ghép nhau và nhả một NH3, giống bột nhào chưa thành bánh. Cyanuric acid là vòng sáu cạnh ba carbon ba nitơ, chất rắn bền, giống vữa khô bám thành ống. Ammelide cũng là vòng nhưng có thêm nhóm amino và bền hơn. Ammeline và melamine là hai thành viên nữa của dãy, nhưng chỉ xuất hiện ít trong thí nghiệm. Ví dụ đời thường là ví dụ của người viết, không thay số liệu.",
+   "images": [
+    {
+     "file": "images/cau-truc-bon-chat.png",
+     "alt": "Cấu trúc phân tử urea, biuret, ammelide, cyanuric acid",
+     "credit": "Wikimedia Commons, public domain: Urea-2D.png; Biuret_struct.svg (Odysseus1479); Ammelide.png (Tsiaojian lee); Cyanuric_acid.svg (Leyo) [S18]",
+     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L18/images"
+    }
+   ],
+   "chapter": "BẢN ĐỒ"
+  },
+  {
+   "title": "Đo “chiều cao” chịu nhiệt của bốn nhân vật",
+   "section": "Nền tảng: AdBlue và các chất",
+   "sources": [
+    "S3",
+    "S4",
+    "S8"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Urea: nóng chảy ~133°C; nhả NH3 và HNCO [S3]",
+    "Biuret: chảy rồi đông từ ~193°C; 2 urea → biuret + NH3 [S3]",
+    "Cyanuric acid: phân hủy ~250°C, thăng hoa trên 300°C; cặn chính [S3][S4]",
+    "Ammelide: bắt đầu phân hủy ~360°C; cặn bền nhất trong bốn chất [S4]"
+   ],
+   "notes": "Hình này đo “chiều cao” chịu nhiệt của bốn nhân vật: chân cột ở 50°C, đỉnh cột là mốc chất đó bắt đầu biến đổi trong thí nghiệm gia nhiệt. Urea hồng là nguyên liệu, nóng chảy ở khoảng 133°C và nhả NH3 cùng HNCO. Biuret xanh lá là trạm trung gian, sinh ra khi hai urea ghép nhau; điểm chảy biểu kiến của nó ở khoảng 193°C thật ra là hỗn hợp eutectic với urea, chương 3 sẽ nói kỹ. Cyanuric acid tím là cặn chính, bắt đầu phân hủy khoảng 250°C và thăng hoa trên 300°C, tùy điều kiện. Ammelide đỏ bền nhất trong bốn chất, bắt đầu phân hủy ở khoảng 360°C. Bốn màu này giữ cố định trong cả deck, nên từ đây chỉ cần nhìn màu và hình là biết đang nói chất nào. Các mốc có thể lệch trong thí nghiệm khác, như phần so sánh nguồn sẽ cho thấy.",
+   "chapter": "BẢN ĐỒ"
+  },
+  {
+   "title": "Ngã ba của HNCO: gặp nước thì tốt, dính nhau thì thành cặn",
+   "section": "Nền tảng: AdBlue và các chất",
+   "sources": [
+    "S3",
+    "S5",
+    "S8"
+   ],
+   "layout": "figure",
+   "tone": "dark",
+   "bullets": [
+    "Từ ~133°C urea cho NH3 và HNCO, hoặc 2 urea ghép thành biuret",
+    "Đường tốt, có nước: HNCO + H2O → NH3 + CO2",
+    "Đường xấu: biuret + HNCO → cyanuric acid; thêm HNCO → ammelide (+ CO2)",
+    "Cyanuric acid nóng ~250–300°C lại thành HNCO"
+   ],
+   "notes": "Sơ đồ này ghép các bước theo ba nguồn. Từ urea đi hai hướng: tách ra NH3 và HNCO, hoặc hai urea ghép thành biuret. HNCO có hai số phận: gặp nước thì thành NH3 và CO2, đó là đường mong muốn; không gặp nước thì ghép thành biuret, cyanuric acid, ammelide. Biuret cộng urea cho triuret. Biuret cộng HNCO cho cyanuric acid, và cyanuric acid cộng HNCO cho ammelide, ra thêm CO2. Cyanuric acid cuối cùng thăng hoa hoặc phân hủy trở lại HNCO. Nhớ rằng nước làm giảm sản phẩm phụ vì thủy phân HNCO.",
+   "images": [
+    {
+     "file": "images/chuoi-phan-ung.png",
+     "alt": "Chuỗi phản ứng của urea",
+     "credit": "Tự vẽ từ Tischer 2019, Bernhard 2012, Zhu 2023 [S3][S5][S8]",
+     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L18/images"
+    }
+   ],
+   "chapter": "BẢN ĐỒ"
+  },
+  {
+   "title": "Vùng A: đông đá thì phình ra và hệ không phun được",
+   "section": "Vùng A: dưới -5°C, đóng băng và rã đông",
+   "sources": [
+    "S6",
+    "S7",
+    "S13",
+    "S15"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Đến khoảng -11,5°C: vẫn lỏng, có nước và urea [S6]",
+    "Lạnh hơn: đá và tinh thể urea, thể tích lớn hơn ~7% [S6]",
+    "Không có AdBlue lỏng thì không có NH3, NOx không được xử lý [S13]",
+    "Đá nở có thể phá bình, đường ống, bộ lọc [S13]",
+    "Tan một phần thì nồng độ có thể bị lệch"
+   ],
+   "notes": "Vùng A là vùng lạnh nơi AdBlue có thể đóng băng. Từ -5°C đến khoảng -11,5°C dung dịch vẫn lỏng, dưới đó urea bắt đầu kết tinh và hỗn hợp đông đặc. Nguồn cho hai con số gần nhau: -11,5°C (Cefic, Bosch) và -11°C (DieselNet, Daimler); đặc tả của một nhà cung cấp ghi hẳn khoảng -11°C đến -15°C. Thể tích tăng khoảng 7% khi đông, nhưng chính tài liệu Cefic cũng ghi hệ số 1,05 ở bảng đặc tính, và bài không dung hòa được hai con số. Eutectic là kiến thức nhiệt động chung của người viết, không phải điều tôi xác nhận từ giản đồ pha.",
+   "chapter": "TRONG BÌNH"
+  },
+  {
+   "title": "Mỗi nguồn ghi một mốc đông hơi khác nhau",
+   "section": "Vùng A: dưới -5°C, đóng băng và rã đông",
+   "sources": [
+    "S6",
+    "S7",
+    "S13",
+    "S15"
+   ],
+   "layout": "figure",
+   "tone": "dark",
+   "bullets": [
+    "Giữ trên -5°C: Cefic khuyên, để tránh kết tinh [S6]",
+    "-11,5°C: urea bắt đầu kết tinh, mốc chính của bài; nở ~7% [S6]",
+    "-11°C: DieselNet ghi vậy [S13]; AdBlue là eutectic, đông ở một nhiệt độ khá rõ [S15]",
+    "-11 đến -15°C: OCI ghi cả khoảng, không nói vì sao [S7]"
+   ],
+   "notes": "Thang này đặt các mốc lạnh của từng nguồn lên cùng một nhiệt kế, vẽ đúng tỷ lệ từ 0 đến âm mười sáu độ. Cefic khuyên giữ trên âm năm độ để tránh kết tinh, còn kết tinh bắt đầu quanh âm mười một độ rưỡi. DieselNet ghi âm mười một độ. Một nhà cung cấp, OCI, ghi khoảng âm mười một đến âm mười lăm độ mà không giải thích; có thể hiểu đó là dải dung sai theo nồng độ, nhưng đây là suy luận của người viết. Eutectic, tức cộng tinh, là hỗn hợp đúng tỷ lệ nên đông ở một nhiệt độ khá rõ; bài chưa mở được giản đồ pha urea–nước để xác nhận nhiệt độ eutectic chính xác. Thể tích sau khi đông lớn hơn lỏng khoảng bảy phần trăm theo đoạn khuyến cáo của Cefic, nên bình và ống cần thiết kế chịu băng.",
+   "images": [
+    {
+     "file": "images/thang-dong-bang.png",
+     "alt": "Thang đóng băng của AdBlue",
+     "credit": "Tự vẽ từ Cefic, OCI, DieselNet [S6][S7][S13]",
+     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L18/images"
+    }
+   ],
+   "chapter": "TRONG BÌNH"
+  },
+  {
+   "title": "Rã đông: phần nổi đã có nguồn, phần chìm chưa có số",
+   "section": "Vùng A: dưới -5°C, đóng băng và rã đông",
+   "sources": [
+    "S6",
+    "S13",
+    "S15",
+    "S16"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Có nguồn: bình, ống, bơm cần sưởi; khi tắt máy xả hết hoặc dùng thiết kế chịu băng [S13]",
+    "Có nguồn: cuộn sưởi chạm AdBlue, tránh quá nhiệt cục bộ [S6]; Bosch: bộ lọc chịu băng nhờ phần tử bù nén được [S16]",
+    "Chưa xác nhận: thời gian rã đông; EU buộc ước lượng, bài chưa có số phút [S15]",
+    "Chưa xác nhận: dung dịch cư xử ra sao khi lạnh sâu dưới -11,5°C; cần công suất sưởi bao nhiêu"
+   ],
+   "notes": "Vùng lạnh có hai loại thông tin. Loại có nguồn: DieselNet nói bình, ống và bơm đều cần sưởi, và khi tắt máy phải xả dung dịch hoặc có thiết kế chịu băng. Cefic cảnh báo cuộn sưởi tiếp xúc trực tiếp có thể gây quá nhiệt cục bộ làm tăng sinh NH3 và CO2. Bosch ghi bộ lọc Denoxtronic chịu băng nhờ phần tử bù có thể nén. Loại chưa có số: thời gian rã đông, công suất sưởi, hành vi ở âm hai mươi hay âm ba mươi độ. Daimler Trucks mô phỏng rã đông bằng CFD nhưng trang tóm tắt không có số phút. Bài ghi đúng như vậy, không điền số.",
+   "chapter": "TRONG BÌNH"
+  },
+  {
+   "title": "Vùng B: giữ giọt trong bóng râm, từ -5 đến 25°C",
+   "section": "Vùng B: -5°C đến 30°C, bảo quản",
+   "sources": [
+    "S6",
+    "S7"
+   ],
+   "layout": "connection-diagram",
+   "tone": "dark",
+   "bullets": [
+    "Vùng B kéo tới 30°C, nhưng Cefic khuyên không để lâu trên 25°C, giữ trên -5°C [S6]",
+    "Dung dịch lỏng, trong suốt, không màu, độ nhớt ~1,4 mPa·s ở 25°C [S6]",
+    "Chạm trực tiếp, tránh: thép carbon, đồng, nhôm, kẽm; dùng được: thép không gỉ, nhựa không phụ gia [S6]",
+    "Bình yên nhưng không vĩnh viễn: không phản ứng đáng kể, vẫn có hạn dùng [S6]"
+   ],
+   "notes": "Đây là vùng bảo quản bình thường. Dung dịch lỏng, trong suốt, không màu, tan trong nước không giới hạn, mùi không hoặc nhẹ như amoniac. Độ nhớt khoảng 1,4 mPa·s và nhiệt dung riêng khoảng 3,40 kJ/(kg·K) ở 25°C. Cefic khuyên tránh bảo quản kéo dài trên 25°C và dưới -5°C. Thép carbon, đồng, nhôm, kẽm không dùng được khi tiếp xúc trực tiếp vì phản ứng với NH3. Bình ngoài trời cần cách nhiệt và tránh nắng trực tiếp. Vùng B là vùng lợi: giữ hệ trong đó khi có thể.",
+   "chapter": "TRONG BÌNH"
+  },
+  {
+   "title": "Mỗi ô là một tháng: bình càng nóng, ô càng ít",
+   "section": "Vùng B: -5°C đến 30°C, bảo quản",
+   "sources": [
+    "S6",
+    "S7"
+   ],
+   "layout": "figure",
+   "tone": "light",
+   "bullets": [
+    "≤10°C: 36 tháng [S6]",
+    "≤25°C: 18 tháng [S6]",
+    "≤30°C: 12 tháng [S6]",
+    "≤35°C: 6 tháng; hết hạn thì thử nghiệm lô hàng trước khi dùng tiếp [S6]"
+   ],
+   "notes": "Bảng hạn dùng của Cefic cho thấy nhiệt độ trung bình quan trọng thế nào: 36 tháng ở dưới mười độ, 18 tháng ở dưới hai mươi lăm độ, 12 tháng ở dưới ba mươi độ và 6 tháng ở dưới ba mươi lăm độ. Đặc tả của OCI chỉ ghi ba cột đầu. Các yếu tố chính ảnh hưởng là nhiệt độ trung bình, độ kiềm ban đầu và bay hơi giữa thùng có và không có lỗ thông. Hết hạn thì phải thử nghiệm lô hàng trước khi dùng tiếp; tiếp xúc nóng tạm thời không làm hỏng chất lượng. Cột Cefic là hướng dẫn ngành năm 2011 dựa trên ISO 22241.",
+   "images": [
+    {
+     "file": "images/han-dung-theo-nhiet-do.png",
+     "alt": "Hạn dùng theo nhiệt độ",
+     "credit": "Tự vẽ từ Cefic và OCI [S6][S7]",
+     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L18/images"
+    }
+   ],
+   "chapter": "TRONG BÌNH"
+  },
+  {
+   "title": "Phiếu kiểm: urea nằm trong khe rất hẹp, tạp chất có trần",
+   "section": "Vùng B: -5°C đến 30°C, bảo quản",
+   "sources": [
+    "S7"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Urea: 31,8 đến 33,2% khối lượng [S7]",
+    "Biuret: tối đa 0,3% [S7]",
+    "Độ kiềm tính theo NH3: tối đa 0,2% [S7]",
+    "Aldehyde: tối đa 5 mg/kg [S7]",
+    "Chất không tan: tối đa 20 mg/kg [S7]",
+    "Đừng tin mốc 100°C: đặc tả ghi nhiệt độ phân hủy nhưng không nói đo cách nào [S7]"
+   ],
+   "notes": "Đây là các giới hạn chính theo đặc tả OCI năm 2024, dựa trên ISO 22241-2:2019. Dải urea hẹp từ 31,8 đến 33,2 phần trăm là cách giữ dung dịch gần thành phần eutectic. Biuret có mặt trong danh sách vì nó là sản phẩm phụ của urea nóng, tối đa 0,3 phần trăm. Độ kiềm tính theo NH3 tối đa 0,2 phần trăm. Đặc tả còn ghi nhiệt độ phân hủy 100 độ, thấp hơn nhiều so với các phép đo khác trong bài, và không nói phương pháp, nên bài ghi chưa xác nhận. Đừng dùng con số này như một mốc hóa học.",
+   "chapter": "TRONG BÌNH"
+  },
+  {
+   "title": "Vùng C: thùng kín thì căng, thùng thoáng thì cô đặc",
+   "section": "Vùng C: 30°C đến 70°C, nóng nhẹ",
+   "sources": [
+    "S6",
+    "S7"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Thùng kín: NH3 và CO2 ở lại, tăng áp [S6]",
+    "Thùng có lỗ thông: khí thoát, nước cũng bay, nồng độ tăng [S6]",
+    "Rất chậm: trung bình 30–35°C vẫn dùng được 6–12 tháng [S6]",
+    "Cuộn sưởi chạm trực tiếp có thể quá nhiệt cục bộ, sinh thêm NH3 [S6]"
+   ],
+   "notes": "Vùng C là vùng nóng nhẹ, nơi vấn đề không phải phản ứng ở ống xả mà là tuổi thọ bảo quản. Khi bình ở trên hai mươi lăm độ kéo dài, urea thủy phân chậm thành NH3 và CO2, làm tăng áp trong thùng kín và rút ngắn hạn dùng. Phản ứng rất chậm: ở trung bình ba mươi đến ba mươi lăm độ dung dịch vẫn dùng được sáu đến mười hai tháng. Thùng có lỗ thông cho khí thoát nhưng cũng cho nước bay, làm nồng độ tăng. Chỗ dễ nhầm: chậm không có nghĩa là bằng không. Cuộn sưởi tiếp xúc trực tiếp có thể quá nhiệt cục bộ và làm tăng sinh NH3.",
+   "chapter": "TRONG BÌNH"
+  },
+  {
+   "title": "Bốn bước từ bình nóng đến thùng căng phồng",
+   "section": "Vùng C: 30°C đến 70°C, nóng nhẹ",
+   "sources": [
+    "S6"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Để lâu trên 25°C",
+    "Urea thủy phân chậm",
+    "Sinh NH3 và CO2",
+    "Thùng kín tăng áp, hạn dùng ngắn đi"
+   ],
+   "notes": "Chuỗi bốn bước này mô tả điều gì xảy ra khi bình bị nóng kéo dài. Bước một là nhiệt độ trung bình trên hai mươi lăm độ. Bước hai là urea thủy phân chậm. Bước ba là sinh NH3 và CO2, hai chất khí. Bước bốn là thùng kín bị tăng áp và hạn dùng ngắn đi. Thùng có lỗ thông thì khí thoát ra được, nhưng nước cũng bay hơi nên nồng độ tăng. Cefic khuyên cách nhiệt, tránh nắng trực tiếp và tránh quá nhiệt cục bộ ở cuộn sưởi. Đây là chuyện quản lý bảo quản, không phải chuyện phản ứng ở ống xả.",
+   "chapter": "TRONG BÌNH"
+  },
+  {
+   "title": "Trên xe, ba chỗ dễ rơi vào vùng C",
+   "section": "Vùng C: 30°C đến 70°C, nóng nhẹ",
+   "sources": [
+    "S6"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Bình: xe đậu nắng, bình gần nguồn nóng (suy luận)",
+    "Ống sưởi: nóng cục bộ khi đang sưởi (suy luận)",
+    "Cuộn sưởi: Cefic cảnh báo, tránh quá nhiệt cục bộ [S6]",
+    "Việc nên làm: bóng râm, cách nhiệt, sưởi có kiểm soát chỗ nóng cục bộ"
+   ],
+   "notes": "Ba nơi này là nơi kỹ sư có thể gặp vùng C. Bình trong xe đậu nắng hoặc đặt gần nguồn nóng, đó là suy luận của người viết. Ống sưởi và cuộn sưởi là nơi nhiệt độ cục bộ có thể cao hơn nhiệt độ bình; riêng chuyện cuộn sưởi quá nhiệt cục bộ thì Cefic đã cảnh báo. Mốc 70 độ tạo biuret chỉ thấy trong một số tài liệu nhà cung cấp mà bài chưa xác nhận được, nên không dùng. Việc nên làm: bóng râm, cách nhiệt, vật liệu phù hợp và sưởi có kiểm soát nhiệt độ cục bộ.",
+   "chapter": "TRONG BÌNH"
+  },
+  {
+   "title": "Vùng D: nước bỏ đi, urea ở lại thành tinh thể",
+   "section": "Vùng D: 70°C đến 130°C, nước bay hơi và urea nóng chảy",
+   "sources": [
+    "S3",
+    "S4",
+    "S5",
+    "S11"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Dung dịch: nước và urea hòa tan",
+    "Nước bay hơi: 20–100°C trong phép đo TGA [S11]",
+    "Urea kết tinh: khi dung dịch đặc quá mức bão hòa [S11]",
+    "Urea nóng chảy: 132–133°C [S3][S5]; phân hủy trong khoảng 120–230°C [S11]",
+    "Hại nếu xảy ra trên thành ống: khí ~150°C để lại cặn urea [S4]"
+   ],
+   "notes": "Vùng D là nơi nước rời dung dịch. Phân tích nhiệt cho nước bay hơi trong khoảng 20 đến 100 độ và urea phân hủy trong khoảng 120 đến 230 độ. Khi nước đi, nồng độ urea tăng, đạt quá bão hòa và kết tinh; urea tinh thể nóng chảy ở khoảng 132 đến 133 độ. Dưới 400 độ, nước bay nhanh làm urea dồn vào lõi giọt tạo tinh thể rắn. Bernhard tính rằng khoảng 120 độ đã đủ để urea cần thiết thăng hoa hoàn toàn ở nồng độ NOx thường gặp, nhưng SCR ở 120 độ không khả thi vì động học quá chậm.",
+   "chapter": "BIẾN CHẤT"
+  },
+  {
+   "title": "Bốn việc chồng lên nhau quanh vùng D",
+   "section": "Vùng D: 70°C đến 130°C, nước bay hơi và urea nóng chảy",
+   "sources": [
+    "S3",
+    "S5",
+    "S11"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Nước bay hơi: 20–100°C, đo bằng TGA (nung rồi cân) [S11]",
+    "Urea kết tinh: dưới 400°C, urea dồn vào lõi giọt [S11]",
+    "Urea nóng chảy: 132°C (Tischer) hoặc 133°C (Bernhard, DSC) [S3][S5]",
+    "Hơi urea: ~120°C đủ thăng hoa lượng cần cho SCR, nhưng SCR ở 120°C không khả thi [S5]"
+   ],
+   "notes": "Bốn việc này diễn ra gần như cùng lúc nhưng có thứ tự. Nước bay hơi trước, trong phân tích nhiệt khoảng hai mươi đến một trăm độ. Urea cô đặc lại và kết tinh, nhất là dưới bốn trăm độ khi nước bay nhanh làm urea dồn vào lõi giọt. Urea tinh thể nóng chảy ở một trăm ba mươi hai hoặc ba mươi ba độ, tùy phép đo. Bernhard còn tính rằng khoảng một trăm hai mươi độ đã đủ để lượng urea cần thiết thăng hoa nếu phân hủy và khử NOx hoàn toàn, nhưng động học không cho phép SCR chạy ở nhiệt độ đó, nên một phần urea có thể tới xúc tác dưới dạng hơi.",
+   "chapter": "BIẾN CHẤT"
+  },
+  {
+   "title": "Khí chỉ ~150°C: cặn gần như toàn urea",
+   "section": "Vùng D: 70°C đến 130°C, nước bay hơi và urea nóng chảy",
+   "sources": [
+    "S4"
+   ],
+   "layout": "one-big-number",
+   "tone": "dark",
+   "bullets": [
+    "96,6% khối lượng cặn này là urea; rất ít biuret và triuret [S4]",
+    "Khí thử ~150°C; dưới 180°C thường không phun AdBlue [S4]",
+    "Lúc khởi động và tắt máy vẫn có rủi ro cặn nặng [S4]"
+   ],
+   "notes": "Con số 96,6 phần trăm đến từ phân tích HPLC cặn ở điểm vận hành OP 0 của báo cáo FVV, nơi khí chỉ khoảng một trăm năm mươi độ. Đó là điểm có cặn nhiều nhất về thể tích và khối lượng, chủ yếu là tinh thể urea, với rất ít biuret và triuret. Báo cáo nói rõ một trăm năm mươi độ không thuộc vùng ứng dụng SCR vì AdBlue thường không được phun dưới một trăm tám mươi độ, nhưng nó cho thấy rủi ro cặn nặng ở khởi động và tắt máy. Cặn thường hình cánh cung ở mép màng lỏng phía hạ lưu, nơi bay hơi mạnh nhất.",
+   "chapter": "BIẾN CHẤT"
+  },
+  {
+   "title": "Vùng E: urea chảy ra rồi chia làm hai ngả",
+   "section": "Vùng E: 130°C đến 190°C, urea bắt đầu phân hủy",
+   "sources": [
+    "S1",
+    "S3",
+    "S6"
+   ],
+   "layout": "connection-diagram",
+   "tone": "light",
+   "bullets": [
+    "Vùng E, 130–190°C: urea bắt đầu phân hủy cùng lúc nóng chảy, ở 132°C [S3]",
+    "Ngả 1, thành khí: NH3 và HNCO; có nước và từ ~180°C, HNCO thủy phân thành thêm NH3 [S3][S6]",
+    "Ngả 2: hai urea ghép thành biuret, nhả một NH3 [S3]",
+    "Còn lại ở 190°C: urea ~46%, biuret ~28%, tổng rắn ~77% (đọc hình ±2%) [S1]"
+   ],
+   "notes": "Vùng E là nơi urea bắt đầu biến đổi. Tischer ghi phân hủy bắt đầu cùng lúc với nóng chảy ở khoảng một trăm ba mươi hai độ, và trong khoảng một trăm bốn mươi đến một trăm tám mươi độ tốc độ tăng gần như tuyến tính. Urea tách thành NH3 và HNCO, đồng thời hai urea ghép thành biuret. Cefic đặt ngưỡng thủy phân trong ống xả quanh một trăm tám mươi độ. Chỗ dễ nhầm: NH3 không phải là tất cả, phần HNCO không kịp gặp nước sẽ ghép thành biuret. Và phân hủy xảy ra ở mặt phân cách khí lỏng nên điều kiện thí nghiệm ảnh hưởng đến mốc. Chi tiết từng điểm đo của biểu đồ xem L17.",
+   "chapter": "BIẾN CHẤT"
+  },
+  {
+   "title": "Hồng xuống, xanh lên rồi mất, tím ở lại, đỏ lì nhất",
+   "section": "Vùng E: 130°C đến 190°C, urea bắt đầu phân hủy",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "figure",
+   "tone": "dark",
+   "bullets": [
+    "Tổng chất rắn ở 190°C: ~77%, tụt vì phần thiếu đã thành khí [S1]",
+    "Urea còn ~46%, biuret lên đỉnh ~28% ở 190°C [S1]",
+    "Cyanuric acid ~22–24% ở 225–275°C; ammelide ~5,5%, bền đến ~350°C [S1]",
+    "FVV cùng chiều: cặn dưới 200°C chủ yếu là urea [S4]"
+   ],
+   "notes": "Đây là biểu đồ của chủ repo vẽ lại từ số đọc bằng mắt, sai số khoảng hai phần trăm khối lượng. Ở một trăm chín mươi độ urea còn khoảng bốn mươi sáu phần trăm, biuret lên đỉnh khoảng hai mươi tám phần trăm, tổng thu hồi khoảng bảy mươi bảy phần trăm. Phần thiếu là khí NH3 và HNCO đã thoát ra. Đối chiếu: báo cáo FVV ghi cặn tạo dưới hai trăm độ chủ yếu là urea, và một mô phỏng ở một trăm tám mươi lăm độ thấy urea thành biuret rồi thành cyanuric acid. Hai kết quả cùng chiều với biểu đồ. Chi tiết từng điểm đo xem L17.",
+   "images": [
+    {
+     "file": "images/bieu-do-ve-lai.png",
+     "alt": "Biểu đồ gia nhiệt urea vẽ lại",
+     "credit": "Tự vẽ lại từ số đọc của biểu đồ S1 (±2%), xem L17 [S1]",
+     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L18/images"
+    }
+   ],
+   "chapter": "BIẾN CHẤT"
+  },
+  {
+   "title": "Vùng E không có vạch ranh giới sắc nét",
+   "section": "Vùng E: 130°C đến 190°C, urea bắt đầu phân hủy",
+   "sources": [
+    "S3",
+    "S4",
+    "S6"
+   ],
+   "layout": "timeline",
+   "tone": "light",
+   "bullets": [
+    "132–133°C: nóng chảy và bắt đầu phân hủy [S3]",
+    "140–180°C: tốc độ phân hủy tăng gần như tuyến tính [S3]",
+    "~180°C: ngưỡng thủy phân trong ống xả [S6]",
+    "185°C: urea thành biuret rồi cyanuric acid (mô phỏng) [S4]",
+    "Dưới 200°C: cặn chủ yếu vẫn là urea [S4]"
+   ],
+   "notes": "Năm mốc này cho thấy vùng E không có một ranh giới sắc nét. Nóng chảy và bắt đầu phân hủy cùng ở khoảng một trăm ba mươi hai độ. Từ một trăm bốn mươi đến một trăm tám mươi độ tốc độ tăng gần tuyến tính, và phân hủy xảy ra ở mặt phân cách khí lỏng nên kích thước chén thí nghiệm ảnh hưởng đến tốc độ. Cefic đặt ngưỡng thủy phân trong ống xả khoảng một trăm tám mươi độ. Mô phỏng của FVV thấy ở một trăm tám mươi lăm độ urea thành biuret rồi cyanuric acid. Và cặn lấy ở dưới hai trăm độ chủ yếu vẫn là urea.",
+   "chapter": "BIẾN CHẤT"
+  },
+  {
+   "title": "Vùng F: bột nhào biuret đông thành vữa",
+   "section": "Vùng F: 190°C đến 250°C, chuyển hóa mạnh",
+   "sources": [
+    "S3",
+    "S4",
+    "S8"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "192,5°C: chảy ra, biuret lỏng trộn với urea (eutectic) [S3]",
+    "225°C: mẫu đặc lại, thành chất rắn dính [S3]",
+    "~230°C: triuret phân hủy hoàn toàn [S3]",
+    "250°C: cyanuric acid là chính, kèm ít ammelide [S3]",
+    "HNCO dính thêm vào biuret thì ra cyanuric acid [S8]; biuret, triuret phân hủy cũng cho cyanuric acid và ammelide [S4]"
+   ],
+   "notes": "Vùng F là nơi biuret, chất trung gian, biến thành cặn thật. Điểm hay bị hiểu nhầm là biuret nóng chảy ở khoảng một trăm chín mươi ba độ. Tischer cho thấy đó là điểm hỗn hợp eutectic của biuret lỏng với urea, và mẫu chảy rồi đông lại trong khoảng một trăm chín mươi ba đến hai trăm ba mươi độ. Ở hai trăm hai mươi lăm độ mẫu của Schaber thành chất rắn dính; triuret phân hủy hoàn toàn quanh hai trăm ba mươi độ; ở hai trăm năm mươi độ cyanuric acid là thành phần chính. Cặn lấy từ thử nghiệm ở khoảng hai trăm độ còn chứa ammelide. Ví dụ của người viết: biuret như bột nhào đang đông thành vữa.",
+   "chapter": "BIẾN CHẤT"
+  },
+  {
+   "title": "Biuret “chảy ở 193°C”? Thật ra là chảy chung với urea",
+   "section": "Vùng F: 190°C đến 250°C, chuyển hóa mạnh",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Điều hay tưởng: 193°C là điểm nóng chảy của một chất tinh khiết",
+    "Điều nguồn nói: 192,5°C là eutectic với urea; chảy rồi đông lại trong 193–230°C [S3]",
+    "~170°C: phân hủy sớm nếu khí quét mạnh [S3]",
+    "Mốc xê dịch theo HNCO loãng hay đặc, hình dạng chén, tốc độ gia nhiệt [S3]"
+   ],
+   "notes": "Đây là chỗ dễ nhầm nhất ở vùng F. Nhiều tài liệu nói biuret nóng chảy ở khoảng một trăm chín mươi ba độ. Tischer cho thấy đó không phải điểm nóng chảy của chất tinh khiết, mà là điểm hỗn hợp eutectic của biuret lỏng và urea, kèm ít triuret và HNCO khí, trở nên thuận lợi về nhiệt động. Mẫu chảy rồi đông lại trong khoảng một trăm chín mươi ba đến hai trăm ba mươi độ. Và vì cân bằng phụ thuộc độ loãng HNCO, biuret có thể bắt đầu phân hủy sớm tới một trăm bảy mươi độ khi khí quét mạnh. Bài học: mốc nhiệt độ luôn đi kèm điều kiện thí nghiệm.",
+   "chapter": "BIẾN CHẤT"
+  },
+  {
+   "title": "Cặn thật đổi màu dần: hồng, rồi xanh, rồi tím",
+   "section": "Vùng F: 190°C đến 250°C, chuyển hóa mạnh",
+   "sources": [
+    "S4",
+    "S10"
+   ],
+   "layout": "figure",
+   "tone": "dark",
+   "bullets": [
+    "Dưới 200°C: urea [S4]",
+    "200–250°C: biuret, cyanuric acid, còn urea [S4][S10]",
+    "260°C trở lên: cyanuric acid trên 80%, thêm ammelide [S4]",
+    "335–425°C: chủ yếu cyanuric acid [S10]"
+   ],
+   "notes": "Hình này là cách vẽ định tính của các kết quả cặn lấy từ thử nghiệm, vì các nguồn không cho phần trăm cho những khoảng này. Báo cáo FVV tổng kết: cặn tạo dưới hai trăm độ chủ yếu là urea, trong khoảng hai trăm đến hai trăm năm mươi độ chủ yếu là biuret và cyanuric acid, và ở nhiệt độ cao hơn là cyanuric acid cùng ammelide. Nghiên cứu động cơ của Weeks thấy hai trăm đến hai trăm năm mươi độ ra urea chưa phản ứng, biuret và cyanuric acid với tỷ lệ thay đổi nhiều, và ba trăm ba mươi lăm đến bốn trăm hai mươi lăm độ ra chủ yếu cyanuric acid. Từ hai trăm sáu mươi độ trở lên, mẫu của FVV chứa hơn tám mươi phần trăm cyanuric acid. Độ cao khối chỉ minh họa thứ tự.",
+   "images": [
+    {
+     "file": "images/thanh-phan-cap-theo-nhiet-do.png",
+     "alt": "Thành phần cặn theo nhiệt độ",
+     "credit": "Tự vẽ định tính từ FVV và Weeks [S4][S10]",
+     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L18/images"
+    }
+   ],
+   "chapter": "BIẾN CHẤT"
+  },
+  {
+   "title": "Vùng G: ít cặn hơn, nhưng là loại lì nhất",
+   "section": "Vùng G: 250°C đến 350°C, cặn bền",
+   "sources": [
+    "S1",
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "layout": "layers",
+   "tone": "light",
+   "bullets": [
+    "Tổng chất rắn còn lại: ~30% ở 275°C, ~8% ở 350°C; cyanuric acid ~24% ở 275°C [S1]",
+    "Cyanuric acid: bắt đầu phân hủy ~250–260°C [S4]; trên 300°C thăng hoa thành 3 HNCO [S3]",
+    "Ammelide: bền, đến ~360°C mới phân hủy [S4]",
+    "Melamine: rất ít, hết trên 300°C [S4]",
+    "Chỉ thành cặn khi giọt tạo màng lỏng trên thành ống"
+   ],
+   "notes": "Vùng G là nơi chất rắn bền nhất nằm. Cyanuric acid bắt đầu phân hủy khoảng hai trăm năm mươi độ, và trong phân tích nhiệt của các mẫu cặn đợt mất khối lượng lớn bắt đầu quanh hai trăm sáu mươi độ. Nó thăng hoa trên ba trăm độ; Schaber xếp vùng hai trăm năm mươi đến ba trăm sáu mươi độ là vùng thăng hoa và phân hủy cyanuric acid. Melamine bắt đầu phân hủy khoảng hai trăm năm mươi độ và hết trên ba trăm độ. Ammelide chưa phân hủy đến ba trăm sáu mươi độ. Trên ba trăm độ khí quan sát được chủ yếu là HNCO từ cyanuric acid.",
+   "chapter": "CẶN BỀN"
+  },
+  {
+   "title": "Từ 275 đến 350°C: tím bay đi, đỏ đứng yên",
+   "section": "Vùng G: 250°C đến 350°C, cặn bền",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "275°C: cyanuric acid ~24%, ammelide ~5,5%, tổng ~30% [S1]",
+    "325°C: cyanuric acid ~15%, ammelide ~5,5%, tổng ~20% [S1]",
+    "350°C: cyanuric acid ~2%, ammelide ~5,5%, tổng ~8% [S1]",
+    "Sai số đọc hình khoảng ±2%; điều kiện khác hẳn ống xả thật [S1]"
+   ],
+   "notes": "Ba điểm đo này lấy từ biểu đồ của chủ repo. Ở hai trăm bảy mươi lăm độ cyanuric acid đạt đỉnh khoảng hai mươi bốn phần trăm, ammelide khoảng năm rưỡi phần trăm, tổng chất rắn khoảng ba mươi phần trăm. Ở ba trăm hai mươi lăm độ cyanuric acid còn khoảng mười lăm phần trăm. Ở ba trăm năm mươi độ gần như chỉ còn ammelide, khoảng năm rưỡi phần trăm, và tổng khoảng tám phần trăm. Đây là bình hở, gia nhiệt chậm. Chi tiết xem L17. Khi so với cặn trong động cơ, nhớ rằng điều kiện khác hẳn.",
+   "chapter": "CẶN BỀN"
+  },
+  {
+   "title": "Nhiệt độ cặn “bay đi” không phải hằng số",
+   "section": "Vùng G: 250°C đến 350°C, cặn bền",
+   "sources": [
+    "S1",
+    "S3",
+    "S10"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Chén phẳng: cyanuric acid thăng hoa sớm hơn khoảng 40 K so với chén hình trụ [S3]",
+    "Bình hở, gia nhiệt chậm: gần hết ở 350°C, ~2% còn lại [S1]",
+    "Trong động cơ: 335–425°C vẫn chủ yếu là cyanuric acid [S10]"
+   ],
+   "notes": "Câu trên tóm tắt một cảnh báo quan trọng. Tischer cho thấy mô hình thăng hoa phải dịch khoảng bốn mươi độ về nhiệt độ thấp hơn khi dùng chén phẳng thay cho chén hình trụ, và với lớp cặn mỏng tốc độ thăng hoa tỷ lệ với kích thước lớp cặn. Trong biểu đồ bình hở cyanuric acid gần hết ở ba trăm năm mươi độ, nhưng cặn lấy từ động cơ ở ba trăm ba mươi lăm đến bốn trăm hai mươi lăm độ vẫn chủ yếu là cyanuric acid. Nguyên nhân có thể là màng lỏng, dòng khí và thời gian lưu khác nhau. Đây là suy luận của người viết.",
+   "chapter": "CẶN BỀN"
+  },
+  {
+   "title": "“Trên 400°C là sạch”? Vẫn còn kẻ sống sót",
+   "section": "Vùng H: 350°C đến 450°C, cặn phân hủy chậm",
+   "sources": [
+    "S1",
+    "S3",
+    "S4",
+    "S9"
+   ],
+   "layout": "timeline",
+   "tone": "dark",
+   "bullets": [
+    "Ammelide: từ 360°C giảm dần, hết ở 600°C [S3][S4]",
+    "Ammeline: đi theo sau, hết ở 700°C [S3]",
+    "Phần dư chịu nhiệt: bền tới 700°C [S4]",
+    "Tấm nóng thêm ~140°C, phần còn lại: 64% ammelide, 30% ammeline [S4]",
+    "400°C là nhiệt độ làm giảm cặn, không phải nhiệt độ xóa cặn"
+   ],
+   "notes": "Biểu đồ của chủ repo gợi ý trên bốn trăm độ gần như hết cặn, và nhiều người hiểu rằng đưa ống xả lên bốn trăm độ là sạch. Các nguồn mới cho thấy câu đó chỉ đúng một phần. Schaber cho ammelide, ammeline và melamine phân hủy dần trên ba trăm sáu mươi độ, ammelide hết ở sáu trăm độ. Báo cáo FVV tìm thấy phần dư chịu nhiệt tới bảy trăm độ, và trong một thí nghiệm tăng nhiệt thêm một trăm bốn mươi độ vẫn còn sáu mươi bốn phần trăm ammelide và ba mươi phần trăm ammeline. Kết luận của bài: bốn trăm độ giảm cặn, không xóa cặn. Suy luận này của người viết dựa trên số liệu FVV.",
+   "chapter": "CẶN BỀN"
+  },
+  {
+   "title": "Còn lại bao nhiêu ở 400°C? Bốn phép đo, bốn đáp án",
+   "section": "Vùng H: 350°C đến 450°C, cặn phân hủy chậm",
+   "sources": [
+    "S1",
+    "S4",
+    "S8",
+    "S11"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Dung dịch urea–nước: 1,67% (Mazari, TGA, mất 98,33%) [S11]",
+    "Urea, đọc từ biểu đồ: tổng ~2,5%, sai số ±2% [S1]",
+    "Urea, nhiệt phân: 9,2% (Dong, dẫn qua Zhu 2023) [S8]",
+    "Cặn lấy từ thử nghiệm: tới 10% phần chịu nhiệt (FVV) [S4]"
+   ],
+   "notes": "Bốn nguồn cho bốn con số khác nhau cho phần khối lượng còn lại gần bốn trăm độ: khoảng hai phẩy năm phần trăm theo biểu đồ, một phẩy sáu bảy theo phân tích nhiệt dung dịch của Mazari, chín phẩy hai theo Dong qua Zhu, và tới mười phần trăm thành phần chịu nhiệt theo FVV. Chúng khác nhau vì chất liệu là urea nguyên chất, dung dịch hay cặn đã tạo trong thiết bị, vì tốc độ gia nhiệt, khối lượng mẫu và hình học chén. Đây không phải mâu thuẫn mà là minh họa cho việc mọi con số cần đi kèm điều kiện.",
+   "chapter": "CẶN BỀN"
+  },
+  {
+   "title": "Đốt thêm ~140°C, kẻ ở lại là ammelide và ammeline",
+   "section": "Vùng H: 350°C đến 450°C, cặn phân hủy chậm",
+   "sources": [
+    "S4"
+   ],
+   "layout": "one-big-number",
+   "tone": "dark",
+   "bullets": [
+    "64% ammelide và 30% ammeline trong phần cặn còn lại [S4]",
+    "Khí xả mạnh, tấm nóng thêm ~140°C, cặn phân hủy nhanh [S4]",
+    "Rủi ro tích lũy: loại cặn này không tái sinh được; phòng tốt hơn chữa [S4]"
+   ],
+   "notes": "Đây là kết quả của một thí nghiệm trong báo cáo FVV. Sau khi ngừng phun AdBlue và tăng mạnh lưu lượng khí xả, nhiệt độ tấm tăng thêm khoảng một trăm bốn mươi độ. Cặn phân hủy nhanh, nhưng phân tích HPLC cho thấy phần còn lại gồm sáu mươi bốn phần trăm ammelide và ba mươi phần trăm ammeline; sáu phần trăm còn lại nguồn không nêu trong đoạn bài trích, nên ba ô vẽ nét đứt. Đống cặn bên trái chỉ là hình minh họa, không phải thành phần đo được. Báo cáo kết luận trái với tài liệu cho rằng vận hành nhiệt độ cao ít nguy hiểm: các thành phần này là rủi ro tích lũy cặn không thể tái sinh. Tái sinh ở đây nghĩa là làm sạch bằng nhiệt. Vì vậy phòng ngừa tốt hơn chữa.",
+   "chapter": "CẶN BỀN"
+  },
+  {
+   "title": "Vùng I: “gần như hết cặn” không phải “không còn gì”",
+   "section": "Vùng I: trên 450°C",
+   "sources": [
+    "S1",
+    "S3",
+    "S4",
+    "S14"
+   ],
+   "layout": "connection-diagram",
+   "tone": "light",
+   "bullets": [
+    "Biểu đồ gia nhiệt urea: còn ~1% ở 450°C [S1]",
+    "Ammelide hết ở 600°C, ammeline hết ở 700°C [S3]; phần dư vẫn bền tới 700°C [S4]",
+    "4 NH3 + 5 O2 → 4 NO + 6 H2O: chất khử NOx lại biến thành NO [S14]",
+    "Oxy hóa mạnh lên từ bao nhiêu độ: CHƯA XÁC NHẬN"
+   ],
+   "notes": "Trên bốn trăm năm mươi độ biểu đồ cho tổng thu hồi khoảng một phần trăm, nên người ta hay nói gần như không còn cặn urea. Câu này đúng cho khối lượng chính. Nhưng Schaber ghi ammelide hết ở sáu trăm độ và ammeline ở bảy trăm độ, Eichelbaum ghi phân hủy hoàn toàn trên sáu trăm hai mươi lăm độ, và FVV ghi phần dư chịu nhiệt tới bảy trăm độ. Ngoài cặn, ở nhiệt độ cao còn chuyện NH3 có thể bị oxy hóa thành NO thay vì khử NOx; DieselNet nêu phản ứng nhưng không cho nhiệt độ, và bài ghi chưa xác nhận thay vì điền số. Vùng làm việc của từng xúc tác cũng chưa có số.",
+   "chapter": "CẶN BỀN"
+  },
+  {
+   "title": "Lạnh quá thì muối đọng, nóng quá thì NH3 cháy hụt",
+   "section": "Vùng I: trên 450°C",
+   "sources": [
+    "S14"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Amoni nitrat: hình thành ở nhiệt độ thấp, dưới khoảng 100–200°C [S14]",
+    "Amoni sunfat: có thể làm xúc tác mất hoạt tính, khi khí xả nói chung dưới 250°C [S14]",
+    "NH3 bị oxy hóa: 4 NH3 + 5 O2 → 4 NO + 6 H2O; nhiệt độ bắt đầu CHƯA XÁC NHẬN [S14]",
+    "ASC, chặn NH3 dư sau SCR: NH3 thoát 10 ppm cho một số ứng dụng [S14]"
+   ],
+   "notes": "Ba ô này nhắc rằng ngoài cặn urea còn có chuyện khác ở hai đầu nhiệt độ. Ở đầu nóng, NH3 có thể bị oxy hóa thành NO thay vì khử NOx; DieselNet nêu phản ứng nhưng không cho nhiệt độ, và bài không điền số. Ở đầu lạnh, amoni nitrat hình thành dưới khoảng một trăm đến hai trăm độ và amoni sunfat có thể làm xúc tác mất hoạt tính dưới khoảng hai trăm năm mươi độ. ASC là bộ xúc tác chặn NH3 dư đặt sau SCR; DieselNet nêu giới hạn mười ppm NH3 thoát cho một số ứng dụng di động. Vùng làm việc của từng loại xúc tác chưa có số trong nguồn tôi đọc.",
+   "chapter": "CẶN BỀN"
+  },
+  {
+   "title": "Trên 450°C: đi được ba bậc sáng, phía sau là sương mù",
+   "section": "Vùng I: trên 450°C",
+   "sources": [
+    "S1",
+    "S3",
+    "S4",
+    "S14"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Đã biết, 450°C: cặn chính gần hết, còn ~1% [S1]",
+    "Đã biết, 600°C: ammelide hết [S3]",
+    "Đã biết, 700°C: ammeline hết [S3], phần dư chịu nhiệt bền tới đây [S4]",
+    "Chưa biết: NH3 oxy hóa mạnh từ mấy độ; xúc tác làm việc tốt nhất ở khoảng nào; hiệu suất thật bị ảnh hưởng ra sao"
+   ],
+   "notes": "Slide này tách rõ phần đã biết và chưa biết. Đã biết: tổng thu hồi còn khoảng một phần trăm ở bốn trăm năm mươi độ theo biểu đồ, ammelide hết ở sáu trăm độ và ammeline ở bảy trăm độ theo Schaber, phần dư chịu nhiệt tới bảy trăm độ theo FVV. Chưa biết: nhiệt độ bắt đầu oxy hóa NH3 mạnh, vùng làm việc của từng xúc tác, tác động thật đến hiệu suất. Bài không điền số cho những chỗ này. Việc nên làm là lấy số từ tài liệu của chính xúc tác và ASC đang dùng.",
+   "chapter": "CẶN BỀN"
+  },
+  {
+   "title": "Cặn không sinh ra giữa dòng khí, mà ở chỗ giọt chạm thành",
+   "section": "Giọt phun, bám tường và Leidenfrost",
+   "sources": [
+    "S4",
+    "S5",
+    "S11",
+    "S12",
+    "S13"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Nước bay trước, urea dồn vào lõi giọt [S5][S11]",
+    "Giọt dính, lan thành màng [S12]",
+    "Kết tinh ở mép màng, nơi bay hơi mạnh nhất [S4]",
+    "Bộ phun hiện nay: giọt khoảng 100 đến 30 µm; có thể cần dưới 10 µm để giảm cặn [S13]"
+   ],
+   "notes": "Phần này giải thích vì sao cặn hình thành trên thành ống chứ không trong dòng khí. Nước bay hơi trước, và dưới bốn trăm độ nước bay nhanh làm urea dồn vào lõi giọt, tạo tinh thể rắn. Nghiên cứu quang học cho thấy cặn có thể hình thành tới nhiệt độ Leidenfrost, và tăng lượng phun chỉ làm dịch chỗ cặn. DieselNet nêu giọt dưới mười micromet có thể cần để giảm cặn, trong khi bộ phun hiện nay tạo giọt khoảng một trăm đến ba mươi micromet. Báo cáo FVV cho thấy cặn kết tinh ở mép màng lỏng, nơi bay hơi mạnh nhất. Chỗ dễ nhầm: thành rất nóng không phải lúc nào cũng nguy hiểm hơn thành hơi ấm, vì trên nhiệt độ Leidenfrost giọt nảy lên và ít thành màng; đây là suy luận của người viết.",
+   "chapter": "GIỌT PHUN"
+  },
+  {
+   "title": "Chảo ấm thì dính, chảo rất nóng thì nảy",
+   "section": "Giọt phun, bám tường và Leidenfrost",
+   "sources": [
+    "S4",
+    "S12"
+   ],
+   "layout": "figure",
+   "tone": "light",
+   "bullets": [
+    "Thành dưới Leidenfrost: giọt dính, lan thành màng, nước bay đi",
+    "Mép màng: cặn kết tinh [S4]",
+    "Thành trên Leidenfrost: giọt nảy trên lớp hơi, ít dính hơn",
+    "Mốc Leidenfrost của dung dịch urea: CHƯA XÁC NHẬN; cặn có thể hình thành tới tận nhiệt độ đó [S12]"
+   ],
+   "notes": "Ví dụ của người viết: giọt nước muối rơi lên chảo. Chảo ấm thì giọt dính, lan, nước bay, muối còn lại. Chảo rất nóng thì giọt nảy trên lớp hơi. Đó là hiệu ứng Leidenfrost. Nghiên cứu quang học cho thấy cặn có thể hình thành tới nhiệt độ Leidenfrost, và số Weber của giọt cùng tải diện tích phun ảnh hưởng mạnh đến nhiệt độ thành tới hạn để tạo màng. Nhiệt độ Leidenfrost của dung dịch urea phụ thuộc điều kiện phun và bài không có nguồn đọc được cho một con số, nên ghi chưa xác nhận. Hình là sơ đồ khái niệm, không theo tỉ lệ.",
+   "images": [
+    {
+     "file": "images/giot-phun-bam-tuong.png",
+     "alt": "Hai chế độ giọt chạm thành ống",
+     "credit": "Tự vẽ, ý từ Smith 2014 và FVV [S12][S4]",
+     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L18/images"
+    }
+   ],
+   "chapter": "GIỌT PHUN"
+  },
+  {
+   "title": "Tấm ~360°C: 120 giây có màng, 190 giây có cặn",
+   "section": "Giọt phun, bám tường và Leidenfrost",
+   "sources": [
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Tấm ~360°C: 120 giây có màng lỏng đầu tiên, 190 giây có cặn đầu tiên [S4]",
+    "Cặn mọc ở mép hạ lưu, nơi bay hơi mạnh nhất; không ngay dưới tia phun [S4]",
+    "Mô phỏng: chủ yếu biuret; cặn thật: chủ yếu cyanuric acid [S4]",
+    "Khoảng thử 200–350°C: từ ngưỡng phun của xe chạy thật đến chế độ Leidenfrost [S4]"
+   ],
+   "notes": "Bốn số liệu của báo cáo FVV làm rõ cơ chế. Một: cặn kết tinh ở mép phía hạ lưu của màng lỏng, nơi bay hơi mạnh nhất, và không có cặn rắn ngay vùng tia phun trong lúc phun. Hai: với tấm ban đầu khoảng ba trăm sáu mươi độ, cần tốc độ phun cao để làm tấm nguội xuống dưới nhiệt độ thành tới hạn; màng đầu tiên xuất hiện sau một trăm hai mươi giây và cặn đầu tiên sau một trăm chín mươi giây. Ba: các điểm vận hành của thử nghiệm động cơ phủ từ hai trăm đến ba trăm năm mươi độ. Bốn: mô phỏng và thực tế khác nhau, có thể do mô hình động học và thời gian mô phỏng chỉ hai trăm mười sáu giây.",
+   "chapter": "GIỌT PHUN"
+  },
+  {
+   "title": "Đặt mọi mốc lên một trục: chúng chồng lên nhau",
+   "section": "So sánh các nguồn",
+   "sources": [
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S10",
+    "S11",
+    "S13"
+   ],
+   "layout": "figure",
+   "tone": "light",
+   "bullets": [
+    "Thanh là khoảng nhiệt độ",
+    "Kim cương là mốc đơn",
+    "Mười hai mốc từ đóng băng đến ammeline chồng lên nhau, nên ranh giới vùng chỉ là quy ước"
+   ],
+   "notes": "Hình này đặt các mốc của nhiều nguồn trên cùng một trục. Cột đóng băng có thanh từ âm mười lăm đến âm mười một độ của OCI và mốc âm mười một độ rưỡi của Cefic. Cột nước bay hơi lấy từ phân tích nhiệt của Mazari. Các mốc urea nóng chảy, phân hủy, biuret chảy và đông, cyanuric acid phân hủy và thăng hoa, melamine, ammelide và ammeline xếp thành một bậc thang nhiệt độ. Ngưỡng cắt phun của DieselNet nằm giữa một trăm tám mươi và hai trăm năm mươi độ. Đọc hình để thấy các mốc chồng nhau nhiều: đó là lý do ranh giới vùng là quy ước.",
+   "images": [
+    {
+     "file": "images/so-sanh-nguon.png",
+     "alt": "Các mốc nhiệt độ theo nguồn",
+     "credit": "Tự vẽ từ [S3][S4][S5][S6][S10][S11][S13]",
+     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L18/images"
+    }
+   ],
+   "chapter": "GIỌT PHUN"
+  },
+  {
+   "title": "Mỗi con số đi kèm người đo và cách đo",
+   "section": "So sánh các nguồn",
+   "sources": [
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S11"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Đóng băng: -11,5°C (Cefic) [S6]; -11 đến -15°C (OCI) [S7]",
+    "Nước bay 20–100°C, urea phân hủy 120–230°C: Mazari, TGA, dung dịch urea–nước [S11]",
+    "Urea nóng chảy: 132°C (Tischer, TG) [S3]; 133°C (Bernhard, DSC) [S5]",
+    "Biuret chảy, đông: 192,5°C; 193–230°C, eutectic với urea (Tischer) [S3]",
+    "Cyanuric acid: phân hủy ~250–260°C, đo trên cặn [S4]; thăng hoa trên 300°C [S3]",
+    "Ammelide: bắt đầu ~360°C [S4]; hết ở 600°C (Schaber, bình hở) [S3]"
+   ],
+   "notes": "Bảng này gom các mốc chính với nguồn và điều kiện. Đóng băng: Cefic và Bosch ghi âm mười một độ rưỡi, DieselNet ghi âm mười một độ, OCI ghi khoảng âm mười một đến âm mười lăm độ. Nóng chảy urea: một trăm ba mươi hai độ theo phân tích nhiệt của Tischer, một trăm ba mươi ba độ theo DSC trong luận án Bernhard. Biuret: một trăm chín mươi hai độ rưỡi là điểm eutectic. Cyanuric acid: phân hủy bắt đầu hai trăm năm mươi đến sáu mươi độ theo FVV, thăng hoa trên ba trăm độ theo Tischer. Ammelide: ba trăm sáu mươi độ bắt đầu, sáu trăm độ hết. Điều kiện thí nghiệm khác nhau nên không so trực tiếp.",
+   "chapter": "GIỌT PHUN"
+  },
+  {
+   "title": "Bốn núm vặn làm cùng một mốc chạy đi chỗ khác",
+   "section": "So sánh các nguồn",
+   "sources": [
+    "S3",
+    "S4",
+    "S5",
+    "S10",
+    "S11"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Tốc độ nung, khối lượng mẫu: đổi là mốc phân hủy đổi theo [S3]",
+    "Hình chén, HNCO loãng hay đặc: cân bằng biuret và cyanuric acid phụ thuộc điều này [S3]",
+    "Có hay không có nước: nước thủy phân HNCO, bớt sản phẩm phụ [S3][S5]",
+    "Chất đem đo: urea nguyên chất, dung dịch, hay cặn; động cơ còn có màng lỏng [S4][S10][S11]"
+   ],
+   "notes": "Bốn nhóm lý do này do chính các nguồn nêu. Một: tốc độ gia nhiệt và khối lượng mẫu. Hai: hình học chén và độ loãng của HNCO trong khí, vì cân bằng của biuret và cyanuric acid phụ thuộc vào đó; ví dụ sự thăng hoa của cyanuric acid lệch khoảng bốn mươi độ giữa chén phẳng và chén trụ. Ba: có hay không có nước, vì nước thủy phân HNCO nên giảm sản phẩm phụ. Bốn: chất đầu vào khác nhau, urea nguyên chất, dung dịch AdBlue hay cặn đã tạo, và thử nghiệm trên động cơ có màng lỏng, dòng khí và thời gian lưu riêng. Vì vậy hãy đọc mốc cùng điều kiện.",
+   "chapter": "GIỌT PHUN"
+  },
+  {
+   "title": "Đi dọc hệ DNOx: mỗi bộ phận sống ở một vùng nhiệt",
+   "section": "Ứng dụng vào thiết kế và vận hành DNOx",
+   "sources": [
+    "S4",
+    "S6",
+    "S13",
+    "S14",
+    "S16"
+   ],
+   "layout": "figure",
+   "tone": "dark",
+   "bullets": [
+    "Bình, ống, bơm, vùng A–C: giữ -5 đến 25°C, tránh quá nhiệt cục bộ [S6]; cần sưởi, xả hoặc chịu băng [S13]",
+    "Ống xả, mixer, vùng D–H: cắt phun 200–250°C [S13], thử 200–350°C, nơi cặn sinh [S4]",
+    "SCR và ASC: amoni nitrat dưới ~100–200°C, amoni sunfat dưới ~250°C, NH3 thoát 10 ppm [S14]",
+    "Chưa có số: ngưỡng nhiệt mô-đun phun (hãng không công bố) [S16], vùng làm việc của xúc tác"
+   ],
+   "notes": "Bản đồ này chỉ ghi những con số có nguồn. Bình và đường sưởi nằm ở vùng A đến C: giữ từ âm năm đến hai mươi lăm độ, tránh quá nhiệt cục bộ. Ống và bơm cần sưởi, xả hoặc chịu băng khi tắt máy. Mô-đun phun nằm sát ống xả và nhiệt độ ngưỡng của hãng không công bố; bài không suy đoán thông số nội bộ của Bosch. Ống xả và mixer là nơi cặn hình thành, với các điểm vận hành thử từ hai trăm đến ba trăm năm mươi độ. SCR và ASC có giới hạn amoni nitrat, amoni sunfat và NH3 thoát, còn vùng làm việc xúc tác là chưa xác nhận.",
+   "images": [
+    {
+     "file": "images/ban-do-he-thong.png",
+     "alt": "Bản đồ nhiệt độ từng bộ phận của hệ DNOx",
+     "credit": "Tự vẽ từ [S4][S6][S13][S14][S16]",
+     "url": "https://github.com/vohoailinh90/Multiple-report/tree/main/lessons/L18/images"
+    }
+   ],
+   "chapter": "GIỌT PHUN"
+  },
+  {
+   "title": "Khởi động lạnh: sưởi trước, chờ nóng, rồi mới phun",
+   "section": "Ứng dụng vào thiết kế và vận hành DNOx",
+   "sources": [
+    "S4",
+    "S6",
+    "S13"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Bình có thể còn đông: sưởi",
+    "Khí xả thấp: chưa phun, NOx chưa được xử lý",
+    "Qua ngưỡng ~180–250°C: bắt đầu phun [S13]",
+    "Tắt máy: xả hoặc chống băng [S13]"
+   ],
+   "notes": "Bốn bước của một chu kỳ khởi động lạnh. Bước một: bình có thể còn đông hoặc chưa đủ lỏng nên cần sưởi. Bước hai: khi khí xả còn thấp, hệ chưa phun vì dưới ngưỡng, nên NOx chưa được xử lý bằng AdBlue. Bước ba: vượt ngưỡng, thường hai trăm đến hai trăm năm mươi độ, hệ tốt có thể từ khoảng một trăm tám mươi độ, hệ bắt đầu phun. Bước bốn: khi tắt máy, DieselNet nói phải xả dung dịch hoặc có thiết kế chịu băng. FVV nhấn mạnh khởi động và tắt máy là lúc rủi ro cặn nặng. Các giải pháp như nâng nhiệt khí xả thuộc kỹ thuật riêng của từng hãng và bài không mô tả. Đường cong trên trang chỉ minh họa, không theo số đo nào.",
+   "chapter": "GIỌT PHUN"
+  },
+  {
+   "title": "Phun cho đúng: qua bốn lớp lọc",
+   "section": "Ứng dụng vào thiết kế và vận hành DNOx",
+   "sources": [
+    "S4",
+    "S12",
+    "S13"
+   ],
+   "layout": "layers",
+   "tone": "dark",
+   "bullets": [
+    "Nhiệt độ: thường chỉ phun khi trên 200–250°C, hệ tốt từ ~180°C [S13]",
+    "Giọt: nhỏ, có thể cần dưới 10 µm; tránh bắn vào thành lạnh [S13]",
+    "Màng và mixer: không để màng lỏng đứng yên (suy luận từ hai nguồn) [S4][S12]",
+    "Làm sạch nhiệt: đốt làm giảm cặn, không xóa hết [S4]"
+   ],
+   "notes": "Bốn lớp lọc này đi từ điều kiện phun đến việc dọn cặn đã bám. Lớp nhiệt độ: cắt phun thường hai trăm đến hai trăm năm mươi độ, hệ thiết kế tốt có thể phun từ khoảng một trăm tám mươi độ, và FVV nói AdBlue thường không phun dưới một trăm tám mươi độ. Lớp giọt: giọt dưới mười micromet có thể cần để giảm cặn. Lớp màng và mixer: cặn kết tinh ở mép màng, nên mixer cần giúp giọt bay hơi nhanh; đây là suy luận của người viết từ hai nguồn. Lớp làm sạch nhiệt: tăng lưu lượng khí xả làm cặn phân hủy nhanh nhưng còn ammelide và ammeline, nên tái sinh chỉ giảm cặn.",
+   "chapter": "GIỌT PHUN"
+  },
+  {
+   "title": "Sách chung ai cũng đọc được, két của hãng thì khóa",
+   "section": "Ứng dụng vào thiết kế và vận hành DNOx",
+   "sources": [
+    "S4",
+    "S13",
+    "S16"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Kiến thức chung: cắt phun 200–250°C, hệ tốt từ ~180°C; bình, ống, bơm cần sưởi; tắt máy xả hoặc chịu băng [S13]",
+    "Kiến thức chung: cặn mọc ở mép màng, tới mức Leidenfrost [S4]",
+    "Đặc thù từng hãng, không công bố: ngưỡng nhiệt chính xác, chiến lược nâng nhiệt khí xả, hiệu chỉnh vòi phun",
+    "Brochure Bosch chỉ nêu cấu hình sưởi và làm mát, không có ngưỡng nhiệt [S16]"
+   ],
+   "notes": "Phần này tách hai loại thông tin theo yêu cầu của chủ repo. Kiến thức chung của ngành: ngưỡng cắt phun, nhu cầu sưởi và xả hay chống băng, cơ chế cặn ở mép màng và dưới Leidenfrost. Đặc thù từng hãng: ngưỡng nhiệt chính xác, chiến lược nâng nhiệt khí xả, hiệu chỉnh vòi phun, thời gian rã đông. Những thứ này không công bố; brochure Bosch tôi đọc là tài liệu hậu mãi, chỉ có cấu hình sưởi và làm mát, không có ngưỡng. Vì vậy bài không suy đoán thông số nội bộ của Bosch hay của hãng nào. Muốn số thật, hãy dùng tài liệu kỹ thuật của chính hệ thống.",
+   "chapter": "GIỌT PHUN"
+  },
+  {
+   "title": "Bốn chướng ngại trên đường từ bình đến đuôi xe",
+   "section": "Ứng dụng vào thiết kế và vận hành DNOx",
+   "sources": [
+    "S4",
+    "S6",
+    "S13",
+    "S14"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Đóng băng, vùng A: không phun được; hỏng phần cứng nếu không chống băng [S13][S6]",
+    "Bình quá nóng, vùng C: NH3 và áp suất tăng, hạn dùng ngắn đi [S6]",
+    "Cặn và tắc, vùng D–H: trên mixer, thành ống, vòi; tạo ở nhiệt cao thì khó tái sinh [S4]",
+    "NH3 thoát, sau SCR: giới hạn 10 ppm cho một số ứng dụng; tỷ lệ NH3/NOx tốt khoảng 0,9–1 [S14]"
+   ],
+   "notes": "Bốn lỗi hay gặp, mỗi lỗi gắn với một vùng nhiệt độ. Đóng băng thuộc vùng A: không phun được và có thể hỏng phần cứng. Cặn và tắc thuộc vùng D đến H: cặn tạo ở nhiệt độ cao khó tái sinh. NH3 thoát liên quan đến vùng làm việc của xúc tác: DieselNet nêu giới hạn mười ppm cho một số ứng dụng di động, tỷ lệ NH3 trên NOx tốt từ không phẩy chín đến một, và dùng ASC khi cần từ một trở lên. Bình quá nóng thuộc vùng C: tăng áp và hạn dùng ngắn đi. Các lỗi này là danh sách chung, không phải chẩn đoán cho một xe cụ thể.",
+   "chapter": "GIỌT PHUN"
+  },
+  {
+   "title": "Tám mảnh còn thiếu trong bức tranh này",
+   "section": "Điểm chưa chắc chắn và hạn chế của dữ liệu",
+   "sources": [
+    "S1",
+    "S3",
+    "S4",
+    "S6",
+    "S7"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Tiêu chuẩn: ISO 22241, DIN 70070 trả phí; bài dùng Cefic 2011, đã cũ hơn [S6][S7]",
+    "Biểu đồ S1: chưa rõ tác giả, năm; số đọc ±2%; nguồn Schaber chưa xác nhận [S1][S3]",
+    "Nguồn: sáu nguồn chỉ đọc tóm tắt, DieselNet bản xem trước; chủ yếu tiếng Anh, luận án tiếng Đức chưa đọc",
+    "Cách đo khác nhau (bình hở, TGA, DSC, băng thử, động cơ): không so trực tiếp [S3][S4]",
+    "Chưa có số: Leidenfrost, NH3 oxy hóa mạnh, rã đông, mốc 70°C, giản đồ pha",
+    "Cefic nói hai số khi đông: ~7% và hệ số 1,05 [S6]; xếp loại tốt hay xấu, bản đồ rủi ro là suy luận của bài"
+   ],
+   "notes": "Tám mảnh ghép này là tám điểm chưa chắc chắn của bài. Một: ISO 22241 và DIN 70070 là tài liệu trả phí, nên bài dùng hướng dẫn Cefic năm 2011, cũ hơn đặc tả ISO 22241-2 năm 2019 của OCI. Hai: biểu đồ S1 do chủ repo cung cấp chưa rõ tác giả và năm; bốn vùng khớp mô tả của Schaber nhưng chưa xác nhận. Ba: nhiều nguồn chỉ đọc trang tóm tắt, trang sau liệt kê. Bốn: gia nhiệt trong bình hở, TGA, DSC, băng thử, động cơ và mô phỏng không so trực tiếp được. Năm, mảnh nét đứt: một loạt mốc chưa có nguồn đọc được, bài ghi chưa xác nhận thay vì điền số. Sáu: Cefic ghi hai con số cho giãn nở. Bảy: nguồn chủ yếu tiếng Anh, có một báo cáo Đức–Anh và một bài Nhật chỉ đọc tóm tắt; ba luận án tiếng Đức chưa mở đọc nên chưa dùng. Tám: xếp loại tốt xấu và bản đồ rủi ro là suy luận.",
+   "chapter": "GHI NHỚ"
+  },
+  {
+   "title": "Tám nguồn bài mới chỉ đọc một phần",
+   "section": "Điểm chưa chắc chắn và hạn chế của dữ liệu",
+   "sources": [
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S17"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Kuntz 2021, Weeks 2015: chỉ đọc trang tóm tắt [S9][S10]",
+    "Mazari 2025, Smith 2014: chỉ đọc trang tóm tắt [S11][S12]",
+    "Govindarajan 2024, Obuchi 2021: chỉ đọc trang tóm tắt [S15][S17]",
+    "DieselNet, Urea Dosing và SCR: chỉ đọc phần xem trước [S13][S14]"
+   ],
+   "notes": "Bảng này liệt kê nguồn nào bài chỉ đọc một phần, để người đọc biết mức tin cậy. Kuntz, Weeks, Mazari, Smith, Govindarajan và Obuchi chỉ có trang tóm tắt; DieselNet chỉ có phần xem trước công khai. Con số lấy từ những phần đó đúng với những gì trang hiển thị, nhưng điều kiện thí nghiệm chi tiết thì không có. Nguồn đọc kỹ hơn là Tischer 2019, báo cáo FVV, luận án Bernhard, hướng dẫn Cefic, đặc tả OCI, Zhu 2023 và brochure Bosch. Ba luận án tiếng Đức xuất hiện trong tìm kiếm nhưng chưa mở đọc nên chưa dùng.",
+   "chapter": "GHI NHỚ"
+  },
+  {
+   "title": "Thà để ô trống có nhãn còn hơn điền một số đoán",
+   "section": "Điểm chưa chắc chắn và hạn chế của dữ liệu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "NH3 oxy hóa mạnh từ mấy độ? CHƯA XÁC NHẬN, không điền “chắc khoảng … °C”",
+    "Ba con dấu: SỐ LIỆU TỪ NGUỒN, SUY LUẬN, CHƯA XÁC NHẬN",
+    "Hãy tự tra số của chính hệ thống bạn"
+   ],
+   "notes": "Đây là nguyên tắc làm việc của cả bài. Có ba nhãn: số liệu từ nguồn, suy luận của người viết và chưa xác nhận. Khi không đọc được nguồn cho một con số, ví dụ nhiệt độ Leidenfrost của dung dịch urea, nhiệt độ NH3 bị oxy hóa mạnh trên bốn trăm năm mươi độ hay thời gian rã đông, bài không điền số. Lý do là một con số sai nhưng nghe có vẻ chắc dễ gây hại hơn là một ô trống ghi rõ. Người dùng bài cần tự tra số của chính hệ thống mình đang thiết kế hoặc vận hành.",
+   "chapter": "GHI NHỚ"
+  },
+  {
+   "title": "Nhìn sáu hình, bạn nhớ lại được sáu ý?",
+   "section": "Điều cần nhớ",
+   "sources": [
+    "S3",
+    "S4",
+    "S6",
+    "S11",
+    "S12",
+    "S13"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Bình nên giữ ở đâu? -5 đến 25°C; AdBlue là eutectic 32,5%, kết tinh từ -11,5°C, nở ~7% [S6]",
+    "Nóng thì hạn còn mấy tháng? 36/18/12/6 tháng ở ≤10/25/30/35°C [S6]",
+    "Ai đi trước, ai ở lại? Nước bay 20–100°C; urea chảy 132–133°C, phân hủy 120–230°C [S3][S11]",
+    "Xanh, tím, đỏ khi nào? Biuret đỉnh ~190°C, cyanuric acid trội 225–325°C, ammelide bền tới ~360°C [S3][S4]",
+    "Cặn mọc ở đâu? Ở màng lỏng trên thành, tới mức Leidenfrost; phần dư còn tới 700°C [S12][S4]",
+    "Từ mấy độ thì phun? Ngưỡng cắt phun 200–250°C, hệ tốt từ ~180°C [S13]"
+   ],
+   "notes": "Sáu điều cần nhớ gom cả bài. Một: AdBlue là eutectic, kết tinh từ âm mười một độ rưỡi, nở khoảng bảy phần trăm, nên giữ từ âm năm đến hai mươi lăm độ. Hai: hạn dùng ba mươi sáu, mười tám, mười hai, sáu tháng theo nhiệt độ. Ba: nước bay, urea nóng chảy và phân hủy ở các mốc đã nêu. Bốn: biuret đỉnh quanh một trăm chín mươi độ, cyanuric acid trội từ hai trăm hai mươi lăm đến ba trăm hai mươi lăm độ, ammelide bền đến khoảng ba trăm sáu mươi độ. Năm: cặn là chuyện của màng lỏng trên thành, và bốn trăm độ không xóa hết cặn. Sáu: ngưỡng cắt phun hai trăm đến hai trăm năm mươi độ. Đây cũng là trang tự kiểm tra: che phần chữ trắng, nhìn hình và trả lời trước, rồi mới mở ra so.",
+   "chapter": "GHI NHỚ"
+  },
+  {
+   "title": "Dùng bài này để hiểu, đừng dùng để sửa xe",
+   "section": "Lưu ý",
+   "sources": [
+    "S4",
+    "S6",
+    "S16"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Bài này không phải tài liệu sửa chữa, bản thiết kế hay hướng dẫn an toàn cho một xe",
+    "Luôn theo tài liệu của nhà sản xuất; xử lý NH3 theo phiếu an toàn của nhà cung cấp [S6]",
+    "NH3 và sản phẩm phân hủy của urea có thể gây kích ứng",
+    "SUY LUẬN, CHƯA XÁC NHẬN: chưa nguồn nào xác nhận"
+   ],
+   "notes": "Bài này tổng hợp từ nguồn công khai và có mục đích giáo dục kỹ thuật. Nó không phải hướng dẫn sửa chữa, thiết kế hay an toàn cho một hãng xe cụ thể; luôn theo tài liệu của nhà sản xuất. Con số lấy từ các thí nghiệm khác nhau, không thay được thử nghiệm trên hệ thống thật. NH3 và các sản phẩm phân hủy của urea có thể gây kích ứng, nên xử lý theo phiếu an toàn của nhà cung cấp. Và những phần ghi suy luận hoặc chưa xác nhận chưa được nguồn nào xác nhận; người đọc không nên dùng chúng như số liệu thiết kế.",
+   "chapter": "GHI NHỚ"
+  },
+  {
+   "title": "Sáu chất, ba thứ tiếng",
+   "section": "Thuật ngữ Việt-Anh-Nhật",
+   "sources": [
+    "S17"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "ure: urea; 尿素",
+    "biuret: biuret; ビウレット [S17]",
+    "axit cyanuric: cyanuric acid; シアヌル酸 [S17]",
+    "ammelide: ammelide; アンメリド",
+    "ammeline: ammeline; アンメリン",
+    "melamin: melamine; メラミン"
+   ],
+   "notes": "Bảng thuật ngữ tra Việt, Anh, Nhật cho các chất. Chỉ ba thuật ngữ tiếng Nhật xuất hiện trong trang tóm tắt của bài JSAE là シアヌル酸, ビウレット và 高沸点副生物. Các từ còn lại là bảng tra của người viết và chưa được người bản ngữ kiểm tra, nên ghi chưa xác nhận. Cách đọc: ure là tên Việt của urea, axit cyanuric là tên Việt của cyanuric acid. Giữ tên tiếng Anh khi đọc tài liệu, vì phần lớn nguồn viết bằng tiếng Anh. Bài giữ màu nhất quán: urea hồng, biuret xanh lá, ammelide đỏ, cyanuric acid tím.",
+   "chapter": "GHI NHỚ"
+  },
+  {
+   "title": "Bốn cách một chất đổi hình",
+   "section": "Thuật ngữ Việt-Anh-Nhật",
+   "sources": [
+    "S17"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "nhiệt phân: thermolysis; 熱分解",
+    "thủy phân: hydrolysis; 加水分解",
+    "cộng tinh: eutectic; 共晶",
+    "thăng hoa: sublimation; 昇華"
+   ],
+   "notes": "Bốn thuật ngữ về phản ứng và hiện tượng. Nhiệt phân là thermolysis, urea tách thành NH3 và HNCO khi nóng. Thủy phân là hydrolysis, HNCO gặp nước thành NH3 và CO2. Cộng tinh là eutectic, hỗn hợp đông đặc ở một nhiệt độ rõ, như AdBlue và hỗn hợp biuret với urea. Thăng hoa là sublimation, chất rắn chuyển thẳng thành khí, như cyanuric acid trên ba trăm độ. Các thuật ngữ tiếng Nhật là bảng tra của người viết, chưa được người bản ngữ kiểm tra. Tên tiếng Anh vẫn là cách an toàn nhất khi tra cứu tài liệu.",
+   "chapter": "GHI NHỚ"
+  },
+  {
+   "title": "Sáu từ của hệ thống, gặp theo đường đi của giọt",
+   "section": "Thuật ngữ Việt-Anh-Nhật",
+   "sources": [
+    "S17"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "dung dịch urea: urea water solution (UWS), DEF; 尿素水",
+    "hiệu ứng Leidenfrost: Leidenfrost effect; ライデンフロスト効果",
+    "cặn: deposit; 堆積物",
+    "axit isocyanic: isocyanic acid (HNCO); イソシアン酸",
+    "amoniac: ammonia (NH3); アンモニア",
+    "khử xúc tác chọn lọc: selective catalytic reduction (SCR); 選択的触媒還元"
+   ],
+   "notes": "Sáu thuật ngữ cuối là về hệ thống và cặn. Dung dịch urea có nhiều tên: UWS, DEF, AdBlue, AUS 32. SCR là khử xúc tác chọn lọc. Amoniac, NH3, là chất khử. Axit isocyanic, HNCO, là chất trung gian rất hoạt động, nguồn gốc của hầu hết cặn. Cặn trong tài liệu kỹ thuật Anh là deposit. Hiệu ứng Leidenfrost là hiện tượng giọt nảy trên lớp hơi khi thành rất nóng. Các từ tiếng Nhật chưa được người bản ngữ kiểm tra. Bài JSAE dùng cụm 高沸点副生物 cho các sản phẩm phụ có nhiệt độ sôi cao như cyanuric acid và biuret.",
+   "chapter": "GHI NHỚ"
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: Biểu đồ \"Source number 3\": gia nhiệt urea, do chủ repo cung cấp (tác giả, năm chưa rõ)",
+    "S2: Schaber và cs., 2004, Thermochimica Acta 424, 131–142, doi 10.1016/j.tca.2004.05.018",
+    "S3: Tischer, Börnhorst, Amsler, Schoch, Deutschmann, 2019, PCCP, doi 10.1039/C9CP01529A",
+    "S4: Báo cáo FVV/KIT/TU Wien, 2019, AdBlue Deposits (Nr. 1262, IGF 177 EN)",
+    "S5: Bernhard, 2012, luận án ETH Zürich Nr. 20813 (Paul Scherrer Institut)",
+    "S6: Cefic AGU, 2011, AUS 32 Quality Assurance Guidance Document v3.0",
+    "S7: OCI Nitrogen, 2024, Product Specification Urea Solution 32,5%",
+    "S8: Zhu, Hong, Qian, Xu, 2023, Molecules 28(5), 2340, doi 10.3390/molecules28052340",
+    "S9: Kuntz và cs., 2021, Chem. Eng. Sci. 246, 116876, doi 10.1016/j.ces.2021.116876",
+    "S10: Weeks và cs., 2015, SAE Int. J. Engines 8(3), doi 10.4271/2015-01-1037",
+    "S11: Mazari, Ganippa, Megaritis, 2025, Fuel 402, 135987, doi 10.1016/j.fuel.2025.135987",
+    "S12: Smith, Lauer, Mayer, Pierson, 2014, SAE Int. J. Fuels Lubr. 7(2), doi 10.4271/2014-01-1563",
+    "S13: Majewski, Urea Dosing and Injection Systems, DieselNet, bản 2025.07",
+    "S14: Majewski, Selective Catalytic Reduction, DieselNet, bản 2026.05",
+    "S15: Govindarajan và cs., 2024, SAE Technical Paper 2024-26-0263",
+    "S16: Bosch, Denoxtronic brochure hậu mãi (không ghi năm)",
+    "S17: Obuchi, Uchisawa, Suzuki, 2021, JSAE paper 122-21 (AIST)",
+    "S18: Wikimedia Commons: cấu trúc bốn chất (public domain); ảnh Hino SCR Unit (CC BY-SA 3.0)"
+   ],
+   "notes": "Các nguồn của bài. S1 là biểu đồ do chủ repo cung cấp. S2 Schaber 2004 chưa đọc bản gốc, trích qua tóm tắt của Tischer. S3 đến S8 là nguồn đọc kỹ nhất: Tischer, báo cáo FVV, luận án Bernhard, hướng dẫn Cefic, đặc tả OCI và Zhu. S9 đến S12, S15 và S17 chỉ đọc trang tóm tắt. S13 và S14 là DieselNet, chỉ đọc phần xem trước công khai. S16 là brochure hậu mãi của Bosch, không có ngưỡng nhiệt. S18 là Wikimedia Commons với giấy phép ghi trên hình. ISO 22241 và DIN 70070 là tài liệu trả phí và chưa đọc bản gốc.",
+   "chapter": "Nguồn tham khảo"
+  }
+ ]
+}

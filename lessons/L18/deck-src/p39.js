@@ -1,0 +1,4 @@
+P2(39,4,'Trên 450°C: đi được ba bậc sáng, phía sau là sương mù','Tra số của chính xúc tác và ASC đang dùng, không dùng số chung.','Nguồn: [S1] 450°C; [S3] ammelide, ammeline; [S4] phần dư; [S14] NH3, xúc tác');nac('I');
+T(96,232,860,56,'Đã biết',44,I,{f:1});T(1000,232,824,56,'Chưa biết',44,GS,{f:1});
+[['450°C','cặn chính gần hết, còn ~1%'],['600°C','ammelide hết'],['700°C','ammeline hết, phần dư chịu nhiệt bền tới đây']].forEach((q,i)=>{const h=250+i*110,x=96+i*290;R(x,900-h,290,h,['#FFC83D','#F5873B','#F06A3A'][i],{r:0});T(x+20,900-h+16,250,60,q[0],46,I,{f:1});T(x+20,900-h+84,254,170,q[1],32,I,{b:1,t:1})});mol('A',240,574,110,1);
+['NH3 oxy hóa mạnh từ mấy độ?','Xúc tác làm việc tốt nhất ở khoảng nào?','Hiệu suất thật bị ảnh hưởng ra sao?'].forEach((t,i)=>{const h=580-i*110,x=1000+i*276;R(x,900-h,260,h,'#EADFD6',{r:0,d:1,s:GS});T(x+10,900-h+16,240,110,'?',84,GS,{f:1,c:1});T(x+10,900-h+130,240,190,t,32,I,{b:1,c:1,t:1})});

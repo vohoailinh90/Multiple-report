@@ -1,4 +1,4 @@
-S('PAGE',2,CO,'MỤC LỤC',I,'Mục lục','Ba chặng của bài: theo đường bóng từ trái sang phải.','');
+S('PAGE',2,CO,'MỤC LỤC',I,'Mục lục','Ba chương của bài: theo đường bóng từ trái sang phải.','');
 R(96,226,1728,718,'#4FA36B',{r:16});for(const x of [672,1248])L(x,230,x,940,W,6);
 R(100,330,60,480,'#4FA36B',{r:0,s:W,w:6});R(1760,330,60,480,'#4FA36B',{r:0,s:W,w:6});
 const k=(i,c,a,b)=>{const x=128+i*576;R(x,560,512,350,W,{sh:8});so(x+22,584,i+1,c,W,72);T(x+112,574,384,92,a,33,I,{b:1});T(x+24,690,464,200,b,32,I,{t:1})};

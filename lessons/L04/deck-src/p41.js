@@ -1,4 +1,4 @@
-S('PAGE',41,KEM,C3,X3,'Hai nhóm nút, hai mạng nghiêng về hai phía','Nút (hub): vùng có nhiều kết nối nghiêng mạnh. Đây là ví dụ, chưa đủ 20 nút.','Nguồn: [S10]. Vị trí trên hình là tượng trưng');
+S('PAGE',41,KEM,C3,X3,'Hai nhóm nút: nhóm nghiêng trái, nhóm nghiêng phải','Nút (hub): vùng có nhiều kết nối nghiêng mạnh. Ví dụ, chưa đủ 20 nút; tên vùng để tra cứu, không cần nhớ.','Nguồn: [S10]. Vị trí và đường nối trên hình là tượng trưng');
 R(96,226,840,590,LN,{r:0,w:7});R(984,226,840,590,RN,{r:0,w:7});
 T(120,236,792,56,'NGHIÊNG TRÁI',40,LE,{f:1,c:1});T(1008,236,792,56,'NGHIÊNG PHẢI',40,'#0B5F58',{f:1,c:1});
 const n=(x,y,w,t,f,c)=>{R(x,y,w,88,f,{r:40});T(x+6,y,w-12,88,t,29,c,{b:1,c:1})};

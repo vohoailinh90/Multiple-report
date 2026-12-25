@@ -5,4 +5,4 @@ k(1,W,'Không đo logic hay sáng tạo','Cái thấy nghiêng là ngôn ngữ, 
 k(2,CC,'Hai bán cầu phối hợp','Chức năng chồng lấn; thể chai nối và tích hợp thông tin [S1] [S9]');
 san(1340,560,390,250);L(1430,685,1640,685,I,8,{a:1,b:1,z:26});ball(1535,685,56);T(1284,830,500,90,'Cả đội cùng đá (so sánh)',32,I,{b:1,c:1});
 T(710,760,480,150,'Không có ô "logic", không có ô "sáng tạo" trong phép đo',32,IN,{b:1,c:1});
-ct(330,330,220,W);ball(470,520,64);
+ct(330,330,220,W,'',W,'#B9D3D1');ball(470,520,64);

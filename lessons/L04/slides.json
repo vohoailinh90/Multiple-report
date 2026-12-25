@@ -33,7 +33,7 @@
       "chapter": "Thùy trán và vỏ não trước trán"
     },
     {
-      "title": "Bài đi qua bốn chặng, như bóng chuyền chân",
+      "title": "Bốn phần trong ba chương, nối nhau như chuyền bóng",
       "section": "Tóm tắt",
       "sources": [
         "S1",
@@ -49,7 +49,7 @@
         "Phineas Gage: phần đã kiểm và phần đời sau thêm vào",
         "Hai bán cầu: khác nhau ở từng chức năng, không ở từng người"
       ],
-      "notes": "Bài đi theo bốn chặng. Chặng một là thùy trán: từ vỏ vận động gửi lệnh xuống tủy sống, qua vùng Broca với lời nói, đến vỏ não trước trán. Chặng hai là chức năng điều hành, tức ức chế, bộ nhớ làm việc và linh hoạt nhận thức, cùng câu hỏi vùng nào làm việc nào. Chặng ba là Phineas Gage, nơi tôi tách điều đã kiểm khỏi điều hậu thế thêm vào, và kiểm soát bản thân. Chặng bốn là hai bán cầu: thể chai, nghiên cứu não bị tách, rồi nghiên cứu 1.011 người về chuyện não trái, não phải. Hãy thử đoán câu trả lời của chặng bốn trước khi đọc tới. Chỗ dễ nhầm là nghĩ bài chỉ nói về thùy trán, trong khi nửa sau là về hai bán cầu.",
+      "notes": "Bài đi theo bốn phần. Phần một là thùy trán: từ vỏ vận động gửi lệnh xuống tủy sống, qua vùng Broca với lời nói, đến vỏ não trước trán. Phần hai là chức năng điều hành, tức ức chế, bộ nhớ làm việc và linh hoạt nhận thức, cùng câu hỏi vùng nào làm việc nào. Phần ba là Phineas Gage, nơi tôi tách điều đã kiểm khỏi điều hậu thế thêm vào, và kiểm soát bản thân. Phần bốn là hai bán cầu: thể chai, nghiên cứu não bị tách, rồi nghiên cứu 1.011 người về chuyện não trái, não phải. Hãy thử đoán câu trả lời của phần bốn trước khi đọc tới. Chỗ dễ nhầm là nghĩ bài chỉ nói về thùy trán, trong khi phần cuối là về hai bán cầu.",
       "chapter": "Thùy trán và vỏ não trước trán"
     },
     {
@@ -210,7 +210,7 @@
         "Bệnh nhân \"Tan\": chỉ nói được một âm tiết, lặp đi lặp lại",
         "Sau khi ông mất: Broca thấy một tổn thương lớn ở thùy trán trái",
         "Một bệnh nhân khác: cũng không nói trôi chảy, tổn thương cùng phần thùy trán trái",
-        "Năm 1861: Broca SUY RA việc tạo lời nói khu trú ở vùng này",
+        "Kết luận: Broca SUY RA việc tạo lời nói khu trú ở vùng này",
         "Tên gọi thường dùng: mất ngôn ngữ biểu đạt (expressive aphasia)"
       ],
       "notes": "Ba ô bên trái là điều quan sát được, ô tím bên phải là điều Broca suy ra. Bệnh nhân Tan nói được đúng một âm tiết, và khi ông mất, Broca tìm thấy tổn thương lớn ở thùy trán trái. Một bệnh nhân khác cũng không nói trôi chảy và bị tổn thương cùng phần thùy trán trái. Từ đó Broca suy ra lời nói khu trú ở đó; chữ suy ra quan trọng, vì đó là bước nhảy từ quan sát sang kết luận. Thuật ngữ thường dùng cho kiểu mất lời nói này là mất ngôn ngữ biểu đạt, giáo trình chỉ mô tả bệnh nhân không nói trôi chảy. Chỗ dễ nhầm: hiểu lời nói không thuộc vùng Broca mà thuộc vùng Wernicke ở thùy thái dương, thuộc L08.",
@@ -246,7 +246,8 @@
       "section": "Vỏ não vận động và vùng Broca",
       "sources": [
         "S1",
-        "S2"
+        "S2",
+        "S10"
       ],
       "layout": "annotated-figure",
       "tone": "dark",
@@ -279,10 +280,10 @@
       "bullets": [
         "Sách nói: ở các bệnh nhân của Broca, tổn thương phần dưới thùy trán trái đi cùng việc hỏng lời nói [S2]",
         "Khoảng hở: mỗi tổn thương là riêng; hiếm khi chỉ ở một vùng [S2]",
-        "Suy ra: \"Lời nói khu trú ở vùng này.\"",
+        "Broca suy ra: \"Lời nói khu trú ở vùng này.\"",
         "Nghiên cứu sau này: vùng Broca và Wernicke là một mạng phân tán, chủ yếu nghiêng trái [S10]"
       ],
-      "notes": "Bên trái là nền chắc, bên phải là nền nét đứt, ở giữa là khoảng hở mà quả bóng phải nhảy qua. Bên trái là điều sách nói: ở các bệnh nhân của Broca, tổn thương vùng dưới thùy trán trái đi cùng việc mất lời nói trôi chảy. Bên phải là chỗ suy luận: kết luận rằng lời nói khu trú ở vùng này là bước Broca suy ra. Giáo trình tự nêu giới hạn của loại bằng chứng này: tổn thương của mỗi người là riêng nên khó khái quát, và hiếm khi chỉ ở một vùng nên khó tách vai trò từng cấu trúc. Nielsen và cộng sự bổ sung bức tranh hiện đại: vùng Broca và Wernicke là một mạng phân tán chủ yếu nghiêng trái.",
+      "notes": "Bên trái là nền chắc, bên phải phía trên là nền nét đứt, ở giữa là khoảng hở mà quả bóng phải nhảy qua. Bên trái là điều sách nói: ở các bệnh nhân của Broca, tổn thương vùng dưới thùy trán trái đi cùng việc mất lời nói trôi chảy. Bên phải là chỗ suy luận: kết luận rằng lời nói khu trú ở vùng này là bước Broca suy ra. Giáo trình tự nêu giới hạn của loại bằng chứng này: tổn thương của mỗi người là riêng nên khó khái quát, và hiếm khi chỉ ở một vùng nên khó tách vai trò từng cấu trúc. Nielsen và cộng sự bổ sung bức tranh hiện đại: vùng Broca và Wernicke là một mạng phân tán chủ yếu nghiêng trái.",
       "chapter": "Thùy trán và vỏ não trước trán"
     },
     {
@@ -413,9 +414,9 @@
       "layout": "connection-diagram",
       "tone": "light",
       "bullets": [
-        "Wisconsin Card Sorting Test: liên hệ mạnh nhất với chuyển đổi tập",
+        "Wisconsin Card Sorting Test: liên hệ mạnh nhất với chuyển đổi tập (shifting)",
         "Tower of Hanoi: ức chế",
-        "Operation span (trí nhớ vận hành): cập nhật thông tin",
+        "Operation span (trí nhớ vận hành): cập nhật thông tin (updating)",
         "Tương quan vừa phải; nghiên cứu hành vi trên sinh viên, không đo não"
       ],
       "notes": "Ba vòng tròn chồng lên nhau một phần: có chỗ chung, có chỗ riêng. Miyake và cộng sự (2000) cho 137 sinh viên làm các bài tập đơn giản, mỗi bài chủ yếu đo một chức năng, rồi cho làm các bài phức hợp quen thuộc như Wisconsin Card Sorting Test và Tower of Hanoi. Phân tích thống kê cho thấy ba chức năng tương quan vừa phải nhưng tách biệt rõ, nên tên bài báo nói đến tính thống nhất và tính đa dạng. Suy luận của người viết: cập nhật của Miyake gần với bộ nhớ làm việc của Diamond, nhưng hai bài dùng thuật ngữ riêng. Chỗ dễ nhầm: nghiên cứu hành vi không nói vùng não nào làm việc nào; và mẫu là sinh viên đại học, nên khái quát cho người khác cần nghiên cứu khác.",
@@ -449,7 +450,7 @@
       "bullets": [
         "13/9/1848: tai nạn, thanh sắt xuyên qua đầu, ông sống sót",
         "1848 đến 1850: Harlow và Bigelow không nêu thay đổi tâm lý cụ thể; Jackson (1849) ghi một số suy giảm trí nhớ",
-        "1851: tạp chí cốt tướng học (phrenology) nêu chi tiết đầu tiên",
+        "1851: tạp chí cốt tướng học (phrenology) nêu chi tiết đầu tiên về thay đổi tâm lý",
         "21/5/1860: mất sau các cơn co giật",
         "Cuối 1867 đến đầu 1868: khai quật; chiếc sọ đến tay Harlow",
         "1868: báo cáo của Harlow, dưới 200 chữ, mô tả rõ thay đổi tâm lý"
@@ -461,7 +462,8 @@
       "title": "Đường đi của thanh sắt: hình dựng, không phải ảnh chụp",
       "section": "Phineas Gage: chuyện nổi tiếng và phần còn tranh cãi",
       "sources": [
-        "S2"
+        "S2",
+        "S3"
       ],
       "layout": "figure",
       "tone": "dark",
@@ -529,7 +531,7 @@
       "bullets": [
         "Còn: chiếc sọ. Không có: bộ não, khám nghiệm tử thi, ảnh chụp não",
         "Dựng lại bằng chụp cắt lớp (CT), từ năm 1982: ba cách, kết quả hơi khác nhau",
-        "Damasio (1994): thiên về phía trước, lệch phải hơn. Ratiu (2004): thùy trán trái, gần như đúng lời Harlow",
+        "Hai ví dụ: Damasio (1994): thiên về phía trước, lệch phải hơn. Ratiu (2004): thùy trán trái, gần như đúng lời Harlow",
         "Mô hỏng cả ngoài đường thanh sắt: chấn động, mảnh xương, chảy máu, nhiễm trùng"
       ],
       "notes": "Bên trái là thứ còn và thứ không có, bên phải là các cách dựng lại. Đây là lý do ta không thể nói chắc mức tổn thương não của Gage. Không có khám nghiệm tử thi; thi thể được khai quật khoảng cuối năm 1867 và chiếc sọ đến tay Harlow đầu năm 1868, nhưng não không còn gì. Ngay cả khi biết chính xác đường đi của thanh sắt, chấn động, mảnh xương, chảy máu và nhiễm trùng vẫn phá hủy thêm mô. Từ năm 1982 có ba cách dựng lại bằng chụp cắt lớp, cho kết quả hơi khác nhau. Damasio và cộng sự mô hình hóa tổn thương thiên về phía trước và lệch phải hơn; Ratiu và cộng sự dựng từ chính chiếc sọ và thấy tổn thương ở thùy trán trái, gần như Harlow đã nói. Giáo trình ghi ông mất một phần thùy trán trái.",
@@ -581,8 +583,8 @@
       "bullets": [
         "Vỏ não trước trán: trong đó vỏ não dưới trán phải là nơi được đề xuất",
         "Ức chế: tác động lên các vùng dưới vỏ và vỏ não phía sau",
-        "Vì sao có đề xuất này: bản đồ tổn thương ở người ủng hộ một nơi; ảnh chụp lại thấy nhiều điểm",
-        "Còn phải kiểm: có đúng với các loại nhiệm vụ khác không? Giả thuyết, đang tranh luận"
+        "Vì sao có đề xuất này: bản đồ tổn thương ở người ủng hộ việc ức chế nằm ở một nơi",
+        "Còn phải kiểm: ảnh chụp não cho thấy nhiều điểm; có đúng với các loại nhiệm vụ khác không? Giả thuyết, đang tranh luận"
       ],
       "notes": "Chữ phanh là cách ví von của bài này để nói về ức chế. Aron, Robbins và Poldrack dùng chữ ức chế (inhibition) và viết rằng nó được đề xuất là một cơ chế qua đó vỏ não trước trán tác động lên các vùng dưới vỏ và vỏ não phía sau để thực hiện kiểm soát điều hành. Họ thấy ảnh học thần kinh chỉ ra nhiều điểm trước trán, còn bản đồ tổn thương ở người ủng hộ khu trú ức chế ở vỏ não dưới trán phải. Họ cũng nói cần kiểm chứng thêm xem chức năng này có tổng quát cho các loại nhiệm vụ khác không. Nhãn: giả thuyết. Chỗ dễ nhầm: ô nét đứt là một đề xuất còn đang bàn, không phải vị trí đã được xác nhận.",
       "chapter": "Điều hành và kiểm soát bản thân"
@@ -674,6 +676,7 @@
       "title": "Nghiên cứu \"não bị tách\" hé lộ việc của thể chai",
       "section": "Hai bán cầu và thể chai",
       "sources": [
+        "S1",
         "S9"
       ],
       "layout": "flow",
@@ -682,9 +685,9 @@
         "45 năm trước bài báo 2005: bắt đầu loạt nghiên cứu \"não bị tách\" hiện đại",
         "Thể chai đặc hiệu theo vùng: không đồng nhất, vai trò gắn với từng vùng",
         "Thể chai có vai trò tích hợp trong nhận thức về nhân quả và cảm giác về một bản thân thống nhất",
-        "Tóm tắt này không nói gì về \"người não trái, người não phải\""
+        "Trong não bình thường, hai bán cầu được nối để thông tin đi lại [S1] [S9]"
       ],
-      "notes": "Gazzaniga mô tả nghiên cứu não bị tách, bắt đầu cách bài năm 2005 bốn mươi lăm năm, cùng Roger Sperry và Joseph Bogen. Theo tóm tắt, các nghiên cứu này mở ra hướng mới và tạo nên phần lớn hiểu biết về chuyên biệt hóa và tích hợp giữa hai bán cầu. Dùng riêng hoặc cùng ảnh học thần kinh, phương pháp này cho thấy thể chai có tính đặc hiệu theo vùng và có vai trò tích hợp trong nhận thức về nhân quả và cảm giác về một bản thân thống nhất. Tôi chỉ đọc tóm tắt nên không mô tả chi tiết thí nghiệm cụ thể; khe hở giữa hai khối trên hình chỉ là hình tượng trưng. Chỗ dễ nhầm: tóm tắt không bàn đến kiểu người não trái hay não phải; đừng gán điều đó cho Gazzaniga.",
+      "notes": "Gazzaniga mô tả nghiên cứu não bị tách, bắt đầu cách bài năm 2005 bốn mươi lăm năm, cùng Roger Sperry và Joseph Bogen. Theo tóm tắt, các nghiên cứu này mở ra hướng mới và tạo nên phần lớn hiểu biết về chuyên biệt hóa và tích hợp giữa hai bán cầu. Dùng riêng hoặc cùng ảnh học thần kinh, phương pháp này cho thấy thể chai có tính đặc hiệu theo vùng và có vai trò tích hợp trong nhận thức về nhân quả và cảm giác về một bản thân thống nhất. Tôi chỉ đọc tóm tắt nên không mô tả chi tiết thí nghiệm cụ thể; khe hở giữa hai khối trên hình chỉ là hình tượng trưng. Chỗ dễ nhầm: trang này chỉ nói về thể chai; chuyện \"người não trái, người não phải\" dựa vào nghiên cứu của Nielsen ở các trang sau, đừng gán cho Gazzaniga.",
       "chapter": "Não trái, não phải"
     },
     {
@@ -722,7 +725,7 @@
       "chapter": "Não trái, não phải"
     },
     {
-      "title": "Hai nhóm nút, hai mạng nghiêng về hai phía",
+      "title": "Hai nhóm nút: nhóm nghiêng trái, nhóm nghiêng phải",
       "section": "Chuyên biệt hóa có thật, nhưng ở từng chức năng",
       "sources": [
         "S10"
@@ -824,7 +827,7 @@
         "Có bằng chứng: ngôn ngữ nghiêng trái với đa số người [S1]; chú ý bên ngoài nghiêng phải [S10]",
         "Có bằng chứng: hai bên nối và phối hợp với nhau [S1] [S9]",
         "Chưa thấy: kiểu hình toàn não \"trái nhiều hơn\" hay \"phải nhiều hơn\" ở từng người [S10]",
-        "Một nghiên cứu lớn, chưa phải lời cuối. Bài này chưa đọc nghiên cứu nào trái chiều."
+        "Trả lời hai người bạn: dữ liệu này không ủng hộ \"kiểu người\". Một nghiên cứu lớn, chưa phải lời cuối; bài này chưa đọc nghiên cứu nào trái chiều."
       ],
       "notes": "Hình là bảng tỉ số: cột trái có dấu đúng, cột phải là kính lúp với dấu hỏi. Trang này đặt hai cột cạnh nhau để tránh hiểu sai theo hai chiều. Cột trái: chuyên biệt hóa là có thật; ngôn ngữ nghiêng trái với đa số người, chú ý bên ngoài nghiêng phải. Cột phải: điều chưa thấy là một kiểu hình toàn não, người trái nhiều hơn hoặc phải nhiều hơn, trong dữ liệu 1.011 người. Dòng cuối là sự thành thật về mức đọc: đây là một nghiên cứu lớn nhưng chỉ là một nghiên cứu, và tôi chưa đọc nghiên cứu trái chiều. Chỗ dễ nhầm: chưa thấy không có nghĩa là không bao giờ có; nó có nghĩa là với dữ liệu này và cách đo này, kiểu hình đó không xuất hiện.",
       "chapter": "Não trái, não phải"
@@ -864,12 +867,12 @@
       "bullets": [
         "Thùy trán gồm vỏ vận động, tiền vận động và vỏ não trước trán [S1]",
         "Vỏ vận động gửi lệnh xuống tủy sống; vùng Broca liên quan đến tạo lời nói [S1] [S2]",
-        "Ba chức năng: ức chế, nhớ làm việc, linh hoạt. Liên quan nhau; gán vùng còn tranh luận [S5] [S6] [S7]",
+        "Ba chức năng: ức chế, bộ nhớ làm việc, linh hoạt. Liên quan nhau; gán vùng còn tranh luận [S5] [S6] [S7]",
         "Gage: phần đã kiểm, phần đời sau thêm; mức tổn thương không biết chắc [S2] [S3]",
         "Phanh yếu đi khi căng thẳng, thiếu ngủ, cô đơn, thiếu vận động [S5] [S8]",
         "Chuyên biệt hóa có thật ở từng chức năng; \"kiểu người não trái, phải\" không khớp dữ liệu [S1] [S9] [S10]"
       ],
-      "notes": "Che phần chữ, nhìn sáu hình và kể lại từng ý, rồi mở ra so. Ý một và hai về thùy trán: vỏ vận động, tiền vận động, vỏ não trước trán, và vai trò của vùng Broca. Ý ba về chức năng điều hành và chuyện vùng nào làm việc nào còn tranh luận. Ý bốn về Gage: đã kiểm và hậu thế thêm vào. Ý năm về kiểm soát bản thân, chỉ ở mức tóm tắt của Diamond và Arnsten. Ý sáu về hai bán cầu. Chỗ dễ nhầm: sáu ý không ngang hàng về mức chắc chắn; ý một và hai là giáo khoa, ý ba và năm là tổng quan hoặc giả thuyết. Đây là bài giáo dục, không phải lời khuyên y tế.",
+      "notes": "Che phần chữ, nhìn sáu hình và kể lại từng ý, rồi mở ra so. Ý một và hai về thùy trán: vỏ vận động, tiền vận động, vỏ não trước trán, và vai trò của vùng Broca. Ý ba về chức năng điều hành và chuyện vùng nào làm việc nào còn tranh luận. Ý bốn về Gage: đã kiểm và hậu thế thêm vào. Ý năm về kiểm soát bản thân, chỉ ở mức tóm tắt của Diamond và Arnsten. Ý sáu về hai bán cầu. Chỗ dễ nhầm: sáu ý không ngang hàng về mức chắc chắn; ý một và hai là giáo khoa, ý ba và năm là tổng quan hoặc giả thuyết, ý bốn có phần chắc có phần không, ý sáu gồm phần giáo khoa và kết quả của một nghiên cứu. Đây là bài giáo dục, không phải lời khuyên y tế.",
       "chapter": "Não trái, não phải"
     },
     {
@@ -882,7 +885,7 @@
       "tone": "light",
       "bullets": [
         "L03: các chất hóa học điều chỉnh mạng lưới (bài trước)",
-        "L05: hệ thưởng, chú ý, căng thẳng. L07: hạnh nhân, hải mã, hạch nền, đồi thị",
+        "L05: hệ thưởng, chú ý, cảm xúc và căng thẳng. L07: hạnh nhân, hải mã, hạch nền, đồi thị",
         "L08: thùy thái dương, đỉnh, chẩm; vùng Wernicke",
         "L09: vỏ não trước trán điều chỉnh cảm xúc"
       ],

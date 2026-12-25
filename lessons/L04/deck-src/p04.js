@@ -1,4 +1,4 @@
-S('PAGE',4,SAN,C1,X1,'Bài đi qua bốn chặng, như bóng chuyền chân','Đi theo số từ 1 đến 4.','Nguồn: [S1][S3][S5][S10]',{k:1});
+S('PAGE',4,SAN,C1,X1,'Bốn phần trong ba chương, nối nhau như chuyền bóng','Đi theo số từ 1 đến 4.','Nguồn: [S1][S3][S5][S10]',{k:1});
 for(let i=0;i<4;i++)R(96,226+i*180,1728,180,i%2?S2:'#17503C',{r:0,s:0});
 PP([515,524,680,650],W,8,{a:1,z:32});PP([890,652,1100,526],W,8,{a:1,z:32});PP([1405,524,1560,650],W,8,{a:1,z:32});
 const k=(x,y,n,f,a,b)=>{R(x,y,410,260,W,{sh:8});R(x,y,410,84,f,{r:16});T(x+84,y+6,316,72,a,33,I,{b:1});so(x+16,y+14,n,I,W,56);T(x+24,y+94,362,156,b,30,I)};

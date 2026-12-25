@@ -12,7 +12,7 @@ const mat=(x,y,u)=>{E(x-19*u,y,38*u,40*u,DA,{w:Math.max(3,3*u)});E(x-10*u,y+17*u
 // huấn luyện viên: tâm x, đỉnh y, cao s
 const hlv=(x,y,s)=>{const u=s/100,w=Math.max(3,3*u);R(x-27*u,y+45*u,54*u,55*u,TR,{r:14*u,w});L(x-8*u,y+48*u,x,y+64*u,I,2*u);L(x+8*u,y+48*u,x,y+64*u,I,2*u);E(x-6*u,y+62*u,12*u,12*u,W,{w});mat(x,y+8*u,u);R(x-20*u,y+2*u,40*u,17*u,TR,{r:8*u,w});R(x-32*u,y+15*u,34*u,6*u,TR,{r:3*u,w})};
 // cầu thủ: tâm x, đỉnh y, cao s, màu áo f, chữ áo t
-const ct=(x,y,s,f,t,c=W)=>{const u=s/100,w=Math.max(3,3*u);L(x-10*u,y+74*u,x-10*u,y+97*u,I,7*u);L(x+10*u,y+74*u,x+10*u,y+97*u,I,7*u);R(x-32*u,y+42*u,64*u,15*u,f,{r:7*u,w});R(x-20*u,y+40*u,40*u,38*u,f,{r:7*u,w});if(t)T(x-24*u,y+42*u,48*u,34*u,t,24*u,c,{b:1,c:1});mat(x,y,u)};
+const ct=(x,y,s,f,t,c=W,g=I)=>{const u=s/100,w=Math.max(3,3*u);L(x-10*u,y+74*u,x-10*u,y+97*u,g,7*u);L(x+10*u,y+74*u,x+10*u,y+97*u,g,7*u);R(x-32*u,y+42*u,64*u,15*u,f,{r:7*u,w});R(x-20*u,y+40*u,40*u,38*u,f,{r:7*u,w});if(t)T(x-24*u,y+42*u,48*u,34*u,t,24*u,c,{b:1,c:1});mat(x,y,u)};
 // còi, biển dừng, dấu gạch, dấu đúng, số
 const coi=(x,y,s,f=IN)=>{const u=s/100;R(x-46*u,y-26*u,62*u,24*u,f,{r:4,w:4});E(x-14*u,y-26*u,58*u,58*u,f,{w:4});E(x+4*u,y-8*u,22*u,22*u,W,{w:4})};
 const bien=(x,y,s,t='DỪNG')=>{G(x-s/2,y-s/2,s,s,8,IN,{s:W,w:5,a:22.5});if(t)T(x-s/2,y-s/2,s,s,t,s*.22,W,{b:1,c:1})};

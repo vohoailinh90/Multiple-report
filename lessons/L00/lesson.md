@@ -85,7 +85,7 @@ kiểm soát một hành vi có thể là dấu hiệu của trầm cảm hay ng
 
 ## Nguồn tham khảo
 
-- [S1] Schultz W., Dayan P., Montague P. R., A neural substrate of prediction and reward, Science, 1997 https://doi.org/10.1126/science.275.5306.1593
-- [S2] Berridge K. C., Robinson T. E., What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?, Brain Research Reviews, 1998 https://doi.org/10.1016/S0165-0173(98)00019-8
-- [S3] Salamone J. D., Correa M., The mysterious motivational functions of mesolimbic dopamine, Neuron, 2012 https://doi.org/10.1016/j.neuron.2012.10.021
+- [S1] [Schultz W., Dayan P., Montague P. R., A neural substrate of prediction and reward, Science, 1997](https://doi.org/10.1126/science.275.5306.1593)
+- [S2] [Berridge K. C., Robinson T. E., What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?, Brain Research Reviews, 1998](https://doi.org/10.1016/S0165-0173(98)00019-8)
+- [S3] [Salamone J. D., Correa M., The mysterious motivational functions of mesolimbic dopamine, Neuron, 2012](https://doi.org/10.1016/j.neuron.2012.10.021)
 - [S4] Lembke A., Dopamine Nation: Finding Balance in the Age of Indulgence, Dutton, 2021

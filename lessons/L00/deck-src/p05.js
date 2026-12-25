@@ -1,0 +1,13 @@
+S('PAGE',5,KEM,C1,X1,'Ba đường dopamine, ba việc khác nhau','Bài này tập trung vào đường số 1. Bản đồ não vẽ tượng trưng, không đúng tỷ lệ.','Bài viết không ghi nguồn riêng cho phần này');
+const c=['#E8590C','#4A5560','#8A6A1F'],b=o=>{R(590,740,100,200,'#F4C9BE',Object.assign({r:24},o));E(690,640,230,190,'#F4C9BE',o);E(110,340,430,390,'#F4C9BE',o);E(200,235,720,520,'#F4C9BE',o)};b({w:12});b({s:0});
+PJ([566,712,440,725,310,692,222,590],c[1],12,{a:1,z:34});PJ([580,704,524,692,462,640],c[0],18,{a:1,z:42});PJ([668,682,690,580,640,500],c[2],12,{a:1,z:34});
+E(120,466,180,112,W);T(120,466,180,112,'Vỏ não\ntrước trán',26,I,{b:1,c:1});
+E(330,528,220,92,W);T(330,528,220,92,'Nhân\naccumbens',26,I,{b:1,c:1});
+E(530,400,180,80,W);T(530,400,180,80,'Thể vân',30,I,{b:1,c:1});
+E(540,680,100,64,DO);T(540,680,100,64,'VTA',28,I,{b:1,c:1});
+E(644,680,130,64,DO);T(644,680,130,64,'Chất đen',25,I,{b:1,c:1});
+T(96,880,440,60,'Mặt nhìn về bên trái',28,I);
+const r=(y,h,i,t,e,a,d)=>{R(980,y,844,h,i?W:'#FFE3D0',{w:i?4:7,sh:i?0:8});E(1004,y+22,64,64,c[i],{w:4});T(1004,y+22,64,64,''+(i+1),36,W,{b:1,c:1});T(1090,y+14,720,46,t,i?30:36,I,{b:1});T(1090,y+60,720,38,e,26,I);T(1090,y+100,720,h-108,d,i?30:36,I,{b:!i,t:1})};
+r(232,220,0,'VTA → nhân accumbens','Trung não – hệ viền (mesolimbic)','','Phần thưởng, động lực\nĐường của bài này');
+r(476,196,1,'VTA → vỏ não trước trán','Trung não – vỏ não (mesocortical)','','Chú ý, lập kế hoạch');
+r(696,244,2,'Chất đen → thể vân','Chất đen – thể vân (nigrostriatal)','','Điều khiển vận động. Parkinson: tế bào ở chất đen mất dần, gây run, cử động chậm');

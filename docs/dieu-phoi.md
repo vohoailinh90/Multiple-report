@@ -53,9 +53,10 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | L10 | sửa | `claude/lesson-L10` | session_01CcCX9qwz… | xong | 2026-12-25 |
 | L01 | sửa | `claude/lesson-L01` | session_01CcCX9q4K… | xong | 2026-12-25 |
 | L03 | sửa | `claude/lesson-L03` | session_01CcCX9qf9… | xong | 2026-12-25 |
-| L02 | sửa | `claude/lesson-L02` | session_01CcCX9q4K… | đang làm | 2026-12-25 |
+| L02 | sửa | `claude/lesson-L02` | session_01CcCX9q4K… | xong | 2026-12-25 |
+| L04 | sửa | `claude/lesson-L04` | session_01CcCX9q4K… | đang làm | 2026-12-26 |
 | L05 | sửa | `claude/lesson-L05` | session_01CcCX9qf9… | xong | 2026-12-25 |
-| L06 | sửa | `claude/lesson-L06` | session_01CcCX9qf9… | giao | 2026-12-26 |
+| L06 | sửa | `claude/lesson-L06` | session_01CcCX9qf9… | đang làm | 2026-12-26 |
 | L00 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
 | L17 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
 | L07 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |

@@ -181,7 +181,7 @@ Mức chắc chắn: LTP và LTD là hiện tượng đã đo được; việc c
 2. Nơron lúc nghỉ giữ điện thế khoảng −70 mV nhờ chênh lệch ion và bơm natri-kali tốn năng lượng [S1].
 3. Điện thế hoạt động là xung "có hoặc không": natri vào, kali ra, và cường độ được mã hóa chủ yếu bằng tần số; bao myelin giúp xung nhảy cóc nhanh hơn [S1] [S3].
 4. Ở synapse hóa học, xung tới nút tận cùng, canxi vào, chất dẫn truyền được giải phóng, gắn vào thụ thể và tạo EPSP hoặc IPSP; các tín hiệu này được cộng gộp để đạt hoặc không đạt ngưỡng [S1] [S3].
-5. Tín hiệu được chấm dứt bằng thu hồi, phân hủy hoặc khuếch tán; mỗi mắt xích là một điểm thuốc có thể can thiệp [S1] [S3].
+5. Tín hiệu được chấm dứt bằng thu hồi, phân hủy hoặc khuếch tán [S1] [S3]. Suy luận của người viết: mỗi mắt xích là một điểm thuốc có thể can thiệp.
 6. Synapse mạnh lên (LTP) hoặc yếu đi (LTD) theo hoạt động; đó là cơ sở được đề xuất của học và nhớ, với nhiều bằng chứng từ động vật [S1] [S5] [S6].
 
 Nối với bài trước: L01 vẽ các vùng của não; bài này cho thấy các vùng ấy nói chuyện bằng gì. Bài sau, L03, sẽ gặp từng chất dẫn truyền.

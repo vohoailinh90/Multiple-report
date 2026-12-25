@@ -1,5 +1,5 @@
 {
-  "slides_sha256": "c60d72c56fb70ae0974c19d37a86291ae78bf168d551306b163cfcb214b02db6",
+  "slides_sha256": "9dd6fa698ef0d17e43c2b00befd76a03742eb453ded25806ea45ba65e61f7170",
   "pptx_sha256": "13f330f073e0899d6776e1ed1addf596ab2f494579c2c5c67a15248132b60034",
   "canvas": "https://moda.app/canvas/5e392a4c-01b2-4a7b-a1ec-8963ac6fb86d",
   "built": "2026-12-25",
@@ -26,7 +26,7 @@
     "two-column-comparison",
     "connection-diagram",
     "lookup-table",
-    "flow",
+    "connection-diagram",
     "one-big-number",
     "lookup-table",
     "connection-diagram",

@@ -110,7 +110,7 @@ Hệ quả cho nghiên cứu mạng xã hội là một chuỗi, và mỗi mắt
 3. **Suy luận của người viết**: từ "vùng này sáng" sang "người ấy thấy được thưởng" là một bước suy diễn ngược, vì một vùng não thường tham gia nhiều việc. Trong ghi chú của bài, các tác giả cho biết các vùng sáng giống bản đồ của từ "reward" trong một cơ sở dữ liệu mà bài tự mô tả là phân tích suy luận ngược (reverse inference) tổng hợp [S2]; tức là diễn giải cũng dựa một phần vào kiểu suy diễn này.
 4. **Không được suy ra**: "dopamine tăng". fMRI đo tín hiệu oxy trong máu, không đo chất dẫn truyền [S8]. Bài này không viết "dopamine tăng khi được thích", vì không nguồn nào ở đây đo dopamine trên người xem mạng xã hội. Chuyện dopamine thật sự làm gì trong hệ thưởng đã có ở L00 và L05.
 
-Mức bằng chứng: bước 1 là kết quả thực nghiệm (nhưng chỉ là tương quan giữa điều kiện và tín hiệu não); bước 2 là diễn giải của tác giả; bước 3 và 4 là giới hạn người viết đặt ra.
+Mức bằng chứng: bước 1 là kết quả thực nghiệm (số lượt thích do nhóm nghiên cứu ấn định, nhưng tín hiệu não chỉ là dấu hiệu gián tiếp, không cho biết người ấy cảm thấy gì); bước 2 là diễn giải của tác giả; bước 3 và 4 là giới hạn người viết đặt ra.
 
 ### Đừng hiểu nhầm
 
@@ -154,7 +154,7 @@ Phân tích riêng vùng nhân accumbens (xác định từ trước, dựa trê
 
 Bài báo có hai phép so sánh khác nhau, và hai kết luận khác nhau:
 
-- **Nhiều lượt thích so với ít lượt thích** (cùng ảnh): đo ảnh hưởng của số lượt thích [S2].
+- **Nhiều lượt thích so với ít lượt thích** (cùng ảnh, trừ ảnh của chính em): đo ảnh hưởng của số lượt thích [S2].
 - **Ảnh nguy cơ so với ảnh trung tính**: đo ảnh hưởng của nội dung ảnh. Khi xem ảnh nguy cơ, một mạng vùng gắn với kiểm soát nhận thức và ức chế phản ứng (vỏ đai trước lưng, vỏ trước trán hai bên, vỏ đỉnh bên) ít hoạt động hơn so với khi xem ảnh trung tính [S2]. Các tác giả suy đoán rằng việc thấy bạn bè làm điều nguy cơ có thể "nới" kiểm soát nhận thức, nhưng cũng nhấn mạnh rằng chỉ xem ảnh trên mạng tự nó không phải là một nguy cơ [S2].
 
 Gộp hai kết quả này thành "lượt thích làm giảm kiểm soát" là sai: phép so sánh về kiểm soát nhận thức không phụ thuộc số lượt thích.

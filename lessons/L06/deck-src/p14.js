@@ -1,0 +1,10 @@
+Z(14,1,1,'Thí nghiệm Sherman: Instagram giả trong máy quét','Số lượt thích trên màn hình là do nhóm nghiên cứu đặt ra.','[S2]. Vì đổi điều kiện có kiểm soát nên là thực nghiệm');
+[[1,'34 thiếu niên, 13 đến 18 tuổi; phân tích fMRI dùng 32 em'],[2,'nộp ảnh từ Instagram của chính mình'],[3,'được báo: khoảng 50 bạn khác đã xem và bấm thích']].forEach(([n,t],i)=>{const y=226+i*166;R(130,y,520,146,GR);T(172,y+8,466,130,t,34,I,{b:1});N1(116,y+73,n);if(i<2)Y(390,y+146,390,y+166,W,8,{z:16})});
+Y(654,631,752,560,W,12,{z:36});
+F(760,226,400,650);R(800,320,320,240,XN,{r:10});G(860,370,200,210,3,DK);E(1010,340,60,60,QS);TI(860,610,70);T(910,576,200,70,'23–45',48,I,{b:1});B(800,670,150,76,XN,'Like',34);B(970,670,150,76,GR,'Next',34);N1(960,250,4,X);
+T(760,878,400,60,'148 ảnh, mỗi ảnh 3 giây',32,W,{b:1,c:1});
+Y(1164,560,1236,560,W,12,{z:36});
+R(1240,226,584,700,HG);N1(1284,274,5);T(1330,240,480,70,'SỐ DO NHÓM ẤN ĐỊNH',36,I,{b:1});
+[['nhiều','23–45',1270],['ít','0–22',1546]].forEach(([a,b,x])=>{R(x,320,248,190,W);TI(x+60,400,60);T(x+96,365,150,70,b,40,I,{b:1});T(x,440,248,60,a,38,I,{b:1,c:1})});
+T(1270,530,530,380,'Ảnh trung tính và ảnh nguy cơ (em nào cũng xem) có hai phiên bản: nửa số em thấy “nhiều”, nửa kia thấy “ít”.\nẢnh của chính em: chia ngẫu nhiên hai nửa, nên không so được cùng một ảnh.',33,I,{b:1});
+V(1,130,740,520,186,'THỰC NGHIỆM:\nsố lượt thích được đổi\ncó kiểm soát',36);

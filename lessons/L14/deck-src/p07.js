@@ -1,0 +1,11 @@
+S('PAGE',7,LG,C1,GR,'Nơron sinh ở bên trong rồi leo ra ngoài','Sinh nơron (neurogenesis) bắt đầu khoảng bốn tuần sau thụ thai.','Nguồn: [S1]. Hình minh hoạ, không theo tỷ lệ');tag('GIÁO KHOA');
+R(96,236,1060,694,W,{sh:8});
+R(96,236,1060,124,gl,{});R(96,776,1060,154,YL,{});
+T(126,244,360,108,'Bề mặt vỏ não',32,I,{b:1});T(126,790,370,126,'Vùng thất: nơi nơron được tạo',32,I,{b:1});
+[560,740,920,1100].forEach((x,i)=>{L(x,850,x,300,GR,10);E(x-34,816,68,68,'#6CC98C',{w:5})});
+[[560,700],[560,460],[740,560],[740,310],[920,650],[920,400],[1100,520],[1100,310]].forEach(([x,y])=>{E(x-30,y-22,60,44,Y,{w:5});E(x-7,y-7,14,14,I,{s:0})});
+L(230,750,230,400,I,16,{a:1,z:40});T(262,500,250,130,'Đi từ trong ra ngoài',34,I,{b:1});
+const c=(y,h,f)=>R(1204,y,620,h,f,{sh:8});
+c(236,214,W);L(1254,280,1254,406,GR,10);E(1228,326,52,52,'#6CC98C',{});T(1310,246,496,194,'Tế bào đệm hình tia: vừa sinh nơron, vừa là đường leo',33,I,{b:1});
+c(476,214,W);E(1232,556,60,46,Y,{});T(1310,486,496,194,'Khi đang đi: nơron còn non, chưa có sợi trục hay sợi nhánh',33,I,{b:1});
+c(716,214,GR);T(1234,726,564,194,'Phần lớn nơron của đoan não (vỏ não, hải mã, hạch nền) có trước khi sinh. Tiểu não còn tạo thêm sau đó.',31,W,{b:1});

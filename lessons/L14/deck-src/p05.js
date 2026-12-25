@@ -1,0 +1,12 @@
+S('PAGE',5,LG,C1,GR,'Ý chắc tới đâu? Nhìn nhãn ở góc phải trên','Ba nhãn chính cho biết nên tin tới mức nào. Vài trang ghi thêm loại dữ liệu, như “tương quan”, “dữ liệu nhóm”.','Quy ước ghi nhãn của người viết');
+R(96,622,1140,22,BR,{r:6});
+tree(276,624,360,GR);
+tree(666,624,360,'#FFF3C4',{d:1});
+crown(1056,372,288,'#E9EEEC');[[1050,520,40],[1040,574,26]].forEach(([x,y,r])=>E(x-r/2,y-r/2,r,r,'#E9EEEC',{w:4}));
+[['GIÁO KHOA','Các nguồn\nđồng thuận',0,96],['ĐANG TRANH LUẬN','Hoặc giả thuyết:\nnói rõ ai tranh luận',1,486],['SUY LUẬN','Của người viết:\nkhông gắn nguồn',2,876]].forEach(([t,s,k,x])=>{R(x,686,360,240,W,{sh:8});tag(t,k,x+180+(t.length*8+22),708);T(x+16,766,328,144,s,33,I,{b:1,c:1})});
+R(1284,240,540,686,W,{sh:8});
+E(1474,280,60,90,ul);E(1574,280,60,90,ul);E(1464,330,180,160,ul);E(1504,386,20,26,I,{s:0});E(1584,386,20,26,I,{s:0});E(1543,430,24,16,I,{s:0});
+T(1314,520,480,110,'Kết quả từ động vật luôn được ghi rõ',36,I,{b:1,c:1});
+L(1324,654,1784,654,GY,5);
+per(1424,790,100,Y);per(1504,790,100,Y);per(1584,790,100,Y);per(1684,790,100,W,{d:1});
+T(1314,804,480,110,'Dữ liệu của nhóm, không tiên đoán một đứa trẻ',31,I,{c:1,b:1});

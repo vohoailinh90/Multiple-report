@@ -1,0 +1,10 @@
+S('PAGE',26,D,C2,OR,'Vị thành niên nhạy cảm? Cây cầu còn thiếu nhịp','Dữ liệu hiện có hợp với ý này, nhưng bằng chứng cụ thể phần lớn còn thiếu.','Nguồn: [S3] [S12]. Cây cầu là hình so sánh',{k:1});tag('GIẢ THUYẾT',3);
+R(96,520,330,250,'#17503A',{s:W,w:5,r:10});R(1494,520,330,250,'#17503A',{s:W,w:5,r:10});
+T(106,540,310,210,'Giáo trình: “hiện được coi rộng rãi” là nhạy cảm',33,W,{b:1,c:1});T(1504,540,310,210,'Được chứng minh rõ ràng',36,W,{b:1,c:1});
+[['chuột',434],['ảnh não',614],['hành vi\nở người',794]].forEach(([t,x])=>{R(x,500,170,110,'#E0B487',{s:W,w:5,r:8});T(x,500,170,110,t,33,I,{b:1,c:1})});
+R(980,500,506,110,D,{s:Y,d:1,w:6,r:8});T(990,500,486,110,'nhịp còn thiếu',40,Y,{b:1,c:1});
+L(434,612,964,612,W,8);[520,700,880].forEach(x=>L(x,614,x,770,W,10));
+per(866,494,170,Y);tree(1660,516,270,'#6CC98C');T(1010,240,300,160,'?',120,Y,{f:1,c:1});
+T(96,262,740,180,'Ba lĩnh vực được xét:\ntrí nhớ, căng thẳng xã hội,\ndùng chất',36,W,{b:1});
+R(980,664,506,106,DP,{s:Y,w:4});T(990,668,486,98,'Cần thí nghiệm so sánh trẻ em, thiếu niên, người lớn',29,W,{b:1,c:1});L(1233,660,1233,622,Y,7,{a:1});
+R(96,812,1728,118,Y,{});T(126,818,1668,106,'“Được coi là” chưa bằng “đã chứng minh”. Fuhrmann 2015 thận trọng hơn giáo trình.',36,I,{b:1,c:1});

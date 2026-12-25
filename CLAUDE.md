@@ -16,6 +16,7 @@ thật sự thuộc về chủ repo (bài nói về điều gì), hoặc khi m�
 
 - Không giao việc Moda cho subagent: mỗi lệnh của subagent lại chờ chủ repo duyệt. Mọi lệnh Moda chạy trong
   phiên chính.
+- Ngoại lệ chủ repo đã cho phép (2026-12-25): mỗi deck gọi hai agent `ppt-design` và `document-expert` (thiết kế, soi ảnh, chấm; không gọi Moda).
 - Gộp lệnh: dựng mỗi deck bằng ít lệnh nhất có thể; không chụp màn hình sau mỗi lần sửa (tối đa một lần cuối).
 - Quyền tool đã có trong `.claude/settings.json`. Nếu vẫn bị hỏi duyệt, báo một lần tên tool cần thêm, rồi làm tiếp.
 
@@ -78,13 +79,17 @@ Slide giải thích dùng `body`; slide sơ đồ (`flow`, `card-grid`, `layers`
 
 ## Làm deck (PPTX) bằng Moda
 
-Phong cách và quy trình: **`docs/deck-style.md`** (font, màu, footer, cách vẽ 17 kiểu layout, màu của từng khái niệm),
-lấy từ deck System Design của tool-marketing-studio. Markup từng trang sinh bằng `scripts/deckgen/gen.py`.
+**Deck mới và deck dựng lại theo phong cách sơ đồ khối** (chủ repo, 2026-12-25): đọc **`docs/deck-so-do-khoi.md`** trước và làm đủ sáu bước ở đó.
+Tóm tắt: agent `ppt-design` viết bản thiết kế, phiên chính dựng trên Moda, `python3 scripts/finish_deck.py <id>` hoàn thiện PPTX và xuất ảnh,
+`ppt-design` soi ảnh, `document-expert` chấm, phiên chính sửa rồi giao. Deck mẫu: L22.
+
+Luật chung và phong cách cũ: **`docs/deck-style.md`** (font, màu, footer, cách vẽ 17 kiểu layout, màu của từng khái niệm),
+lấy từ deck System Design của tool-marketing-studio. `scripts/deckgen/gen.py` chỉ sinh được markup của phong cách cũ.
 
 1. `git pull`, rồi `python3 scripts/decks.py todo`: danh sách bài thiếu deck hoặc deck cũ. Làm tất cả.
 2. Mỗi bài: đọc `slides.json` (không thêm ý mới). Một canvas, bìa tối rồi mỗi phần tử một slide theo đúng `layout` và
    `tone` của nó; nguồn `[S1]` ở chân slide. Logo Moda trên slide là chấp nhận được. Slide nguồn: mỗi thẻ là liên kết bấm được tới URL của nguồn.
-3. Xem mọi slide (ba trang một lệnh chụp), sửa một lần. Xuất **PPTX** (không PNG), tải về `lessons/<id>/<id>.pptx`,
+3. Xuất **PPTX** (không PNG), tải về `lessons/<id>/<id>.pptx`, chạy `finish_deck.py`, xem ảnh mọi slide và sửa,
    rồi `python3 scripts/decks.py record <id> --canvas <URL>`.
 4. Hết bài: `python3 scripts/decks.py todo` không in gì; `python3 scripts/decks.py index`; commit
    (`decks: <ids>`) và push; báo link canvas của từng bài.

@@ -15,8 +15,11 @@ rồi Claude + Moda dựng deck. Team model miễn phí trên VPS (`team-lesson`
 mình hỏi Claude  →  Claude (kiến trúc sư) viết dàn ý, nguồn, slide plan
                  →  Claude viết lesson.md + slides.json, tự chạy gate cấu trúc (lesson_gates.py)
                  →  PR → Codex review → sửa đến khi sạch → merge
-                 →  Claude + Moda dựng lessons/<id>/<id>.pptx
+                 →  agent ppt-design thiết kế → Claude + Moda dựng → ppt-design soi, document-expert chấm
+                 →  lessons/<id>/<id>.pptx
 ```
+
+Quy trình deck: [`docs/deck-so-do-khoi.md`](docs/deck-so-do-khoi.md).
 
 Quy trình và quy tắc PR: [`docs/TEAM.md`](docs/TEAM.md).
 
@@ -39,7 +42,7 @@ cd ~/Multiple-report && git pull && claude      # dán: team-lesson prompt lesso
 ### Làm deck không bị hỏi duyệt từng bước
 
 `.claude/settings.json` đã cho phép mọi tool Moda trong Claude Code. Trên ứng dụng Claude / claude.ai: Settings →
-Connectors → Moda, đặt các tool thành luôn cho phép. `CLAUDE.md` dặn Claude tự làm đến hết, không dùng subagent.
+Connectors → Moda, đặt các tool thành luôn cho phép. `CLAUDE.md` dặn Claude tự làm đến hết, không giao việc Moda cho subagent.
 
 ## Cấu trúc
 

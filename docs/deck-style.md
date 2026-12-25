@@ -13,13 +13,9 @@ và deck [L22](https://moda.app/canvas/d7142979-4a3f-4121-9b6a-f4380c207ab4). Ph
 chỗ nào khác với phần dưới của tài liệu (bảng màu, cách vẽ từng layout) thì theo mục này. Luật nội dung, mục lục, nhãn chương, nguồn bấm được và
 quy trình xuất PPTX giữ nguyên.
 
-- Quy tắc thiết kế và thông số nằm ở một chỗ: `.claude/agents/ppt-design.md` (hình ảnh xuyên suốt, 3-5 khối màu làm khung nhớ, mỗi slide một sơ đồ
-  đúng hình dạng của ý, ít chữ, slide tự kiểm tra). Mỗi deck có hình ảnh và bảng màu riêng.
-- Thứ tự làm: agent `ppt-design` viết bản thiết kế, phiên chính dựng trên Moda và xuất PPTX, `ppt-design` soi ảnh, `document-expert` chấm bản cuối
-  bằng ảnh từng slide, phiên chính sửa rồi mới giao. Hai agent không gọi Moda.
-- `scripts/deckgen/gen.py` chưa vẽ được phong cách này: markup từng trang viết riêng cho từng deck. Gate `check_lesson.py` vẫn kiểm `slides.json`.
-- `slides.json` viết theo deck đã dựng: `layout` là kiểu gần nhất với sơ đồ, `tone` là nền thật. Nhịp sáng tối vẫn giữ: không quá ba slide liền nhau cùng
-  sáng hoặc tối, slide nguồn nền tối. Số slide ít thì hạ `slides.min` trong `expected.json` khi chủ repo đồng ý.
+Quy trình từng bước, vai của hai agent và mẹo Moda: **[`deck-so-do-khoi.md`](deck-so-do-khoi.md)**. Quy tắc thiết kế và thông số:
+`.claude/agents/ppt-design.md`. Mỗi deck có hình ảnh xuyên suốt và bảng màu riêng. Nhịp sáng tối vẫn giữ: không quá ba slide liền nhau cùng sáng hoặc tối,
+slide nguồn nền tối. Mục "Quy trình" bên dưới (dựng bằng `gen.py`) là của phong cách cũ.
 
 ## Cố định cho mọi deck
 

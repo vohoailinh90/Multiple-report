@@ -1,0 +1,14 @@
+S('PAGE',44,D,CC[4],c4,'Tự kiểm tra: che chữ, nhìn hình, kể lại','Sáu điều cần nhớ, theo đường đi của tín hiệu.','Nguồn: [S1][S3][S5][S6]',{k:1});
+const q=(i,t)=>{const x=96+(i%2)*876,y=228+(i/2|0)*240,w=852;R(x,y,w,222,W,{r:16});so(x+14,y+12,i+1,c4);T(x+370,y+8,w-386,206,t,28,I)};
+q(0,'Nhận ở sợi nhánh, cộng ở thân, gửi bằng sợi trục. Glia hỗ trợ, không phát xung. [S1]');
+q(1,'Nghỉ ở khoảng −70 mV: nhờ chênh lệch ion và bơm natri-kali tốn năng lượng. [S1]');
+q(2,'Xung có hoặc không: natri vào, kali ra. Cường độ chủ yếu ở tần số. Myelin giúp chạy nhanh hơn. [S1][S3]');
+q(3,'Canxi vào, chất qua khe, gắn thụ thể, tạo EPSP hoặc IPSP rồi cộng gộp. [S1][S3]');
+q(4,'Tắt bằng thu hồi, phân hủy, khuếch tán [S1][S3]. Suy luận: mắt xích nào thuốc cũng có thể can thiệp.');
+q(5,'Mạnh lên (LTP), yếu đi (LTD): cơ sở được đề xuất của học và nhớ, nhiều bằng chứng từ động vật. [S1][S5][S6]');
+for(const b of [280,340,400])L(270,340,140,b+(b==280?34:0),DA,12);E(190,295,90,90,DA);R(280,328,160,24,DA,{r:0,w:4});
+R(990,320,330,34,GO,{r:0,w:4});E(1110,280,110,110,Y);io(1270,276,60,NA,'Na⁺');io(1280,392,60,KA,'K⁺');
+PP([120,650,200,650,250,500,300,650,440,650],I,10);tia(390,560,110);
+dz(1130,610,190);R(1254,560,70,70,W,{r:8});E(1267,573,44,44,HC,{w:4});L(1010,650,1300,650,ND,14);
+AA(180,830,40,35,325,'#F6B9A8',28);kh(246,830,40);L(440,800,320,800,I,10,{a:1});kh(420,860,50);kh(360,870,36);
+L(1030,806,1300,806,c4,30);dut(1020,870,1300,870,c4,8,34);

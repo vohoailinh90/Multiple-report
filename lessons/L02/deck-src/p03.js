@@ -1,0 +1,12 @@
+S('PAGE',3,b1,CC[1],c1,'Điện chạy đường dài, hóa chất đưa tin qua khe','Não truyền tin bằng hai kiểu tín hiệu nối tiếp nhau.','Nguồn: [S1][S3][S4]. Dây điện, người đưa thư: ví dụ của người viết');
+R(96,520,860,170,DA,{r:0});R(956,560,520,130,NU,{r:0});R(1476,520,348,170,DA,{r:0});
+R(96,520,860,36,W,{r:0});R(1476,520,348,36,W,{r:0});
+L(150,470,500,470,Y,14);tia(600,440,170);L(690,470,880,470,I,9,{a:1,z:28});
+dz(1090,590,200);dz(1330,590,200);
+R(96,240,400,130,Y,{sh:8});T(116,250,360,110,'ĐIỆN\ntrong một nơron',34,I,{b:1,c:1});
+R(1010,240,410,130,HC,{sh:8});T(1030,250,370,110,'HÓA CHẤT\ngiữa hai nơron',34,I,{b:1,c:1});
+T(116,574,820,100,'Xung thần kinh (còn gọi là điện thế hoạt động) chạy dọc sợi trục, nhánh dài đưa tin đi. [S1][S3]',29,I);
+T(970,612,492,76,'Synapse (khớp thần kinh): chỗ hai nơron tiếp xúc',28,I,{b:1,c:1});
+T(1454,240,370,200,'Thường là chất dẫn truyền thần kinh, một chất hóa học, đưa tin qua đây. [S1][S3]',28,I);
+R(96,726,560,214,c1,{sh:8});T(120,734,512,90,'khoảng 86 tỷ',68,W,{f:1});T(120,826,512,104,'nơron (tế bào thần kinh) ở não người trưởng thành, theo một nghiên cứu đếm trực tiếp [S4]',28,W);
+R(700,726,1124,214,W,{sh:8});T(730,738,1070,50,'Ví dụ của người viết',30,c1,{b:1});T(730,788,1070,140,'Điện như đường dây chạy rất nhanh trong một ngôi nhà.\nHóa chất như người đưa thư đi sang nhà kế bên.',32,I);

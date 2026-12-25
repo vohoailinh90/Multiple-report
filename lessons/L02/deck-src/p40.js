@@ -1,0 +1,10 @@
+S('PAGE',40,D,CC[4],c4,'Cùng phát xung thì cùng nối dây','Tính dẻo (plasticity): mạch thần kinh có thể thay đổi, bền vững, theo hoạt động.','Nguồn: [S1][S3]. Lối mòn là ví dụ của người viết',{k:1});
+const n=(x,y,o)=>{E(x-60,y-60,120,120,DA,{w:6});o?tia(x,y,100):E(x-18,y-18,36,36,c4)};
+R(96,232,860,440,'#1F4E60',{s:'#5F8B99',w:4});T(120,242,810,54,'Quy tắc Hebb, nêu cách đây hơn 70 năm [S1]',33,W,{b:1});
+L(280,390,770,390,'#B9D3D1',5);n(230,390,0);n(820,390,0);T(320,400,410,50,'ít cùng hoạt động',29,W,{c:1});
+L(290,560,760,560,Y,46);n(230,560,1);n(820,560,1);T(285,594,480,60,'cùng phát xung: nối mạnh hơn',29,W,{c:1});
+R(996,232,828,440,'#CFE3C2');T(1020,242,780,54,'Ví dụ của người viết: lối qua bãi cỏ',33,I,{b:1});
+PP([1032,560,1200,500,1400,540,1600,460,1790,480],'#D9B98A',60);for(let i=0;i<9;i++)E(1050+i*82,540-i*9+(i%2)*22,34,18,c4,{s:0});T(1220,590,580,70,'nhiều người đi: thành đường mòn',29,I,{b:1,r:1});
+dut(1040,380,1780,330,'#8FA67F',8,40);T(1030,392,560,44,'ít người đi: cỏ mọc lại',29,I,{b:1});
+R(96,706,860,234,W,{sh:8});T(120,716,810,54,'Tăng cường dài hạn (LTP)',34,c4,{b:1});T(120,772,810,160,'Synapse được tăng cường bền vững. Hiện tượng này được phát hiện vào đầu thập niên 1970 [S1].',31,I,{t:1});
+R(996,706,828,234,c4,{sh:8});T(1020,714,780,218,'Thụ thể NMDA là then chốt cho một số dạng LTP, được mô tả ở hồi hải mã [S3].',33,W,{b:1});

@@ -1,0 +1,13 @@
+S('PAGE',16,D,CC[2],c2,'Chạm ngưỡng thì vọt lên, không chạm thì thôi','Đồ thị điện thế màng, trục dọc tính bằng mV. So số trên hình với bảng.','Nguồn: [S1]',{k:1});
+R(1064,226,760,684,W,{sh:8,r:10});M(1084,246,714,642,'file_2P7GD5V580943B3E29WF02ATRF',{fit:'contain',s:W,w:1,r:0});
+const u=1.75,z=(a,c,n,f=I,k=W)=>so(1094+a*u-26,246+c*u-26,n,f,k,52);
+z(160,312,1);z(150,50,2);z(244,20,3);z(294,104,4,EX);z(231,262,5,IN);
+const r=(i,h,x,a,b,f=I,k=W)=>{R(x,h,1010-x,108,W,{r:14});so(x+16,h+26,i,f,k);T(x+90,h+8,900-x,44,a,31,I,{b:1});T(x+90,h+54,904-x,44,b,28,I)};
+r(3,236,264,'Điện thế hoạt động (xung)','lên tới khoảng +40 mV rồi rơi xuống');
+r(2,372,232,'Ngưỡng kích thích','thường quanh −50 mV');
+r(4,508,200,'Tín hiệu kích thích','đẩy nhẹ về phía ngưỡng',EX);
+r(1,644,168,'Mức nghỉ','khoảng −70 mV');
+r(5,780,168,'Tín hiệu ức chế','kéo nhẹ ra xa ngưỡng',IN);
+L(120,880,120,250,Y,12,{a:1,z:34});
+T(168,900,670,44,'Số 4 và 5 đến từ synapse, chưa phải xung.',30,W,{b:1});
+T(850,914,974,34,'Hình: Noba, CC BY-NC-SA (theo sách); Hove & Martinez, Hình 8, chương 3',23,W,{r:1});

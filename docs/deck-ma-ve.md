@@ -42,9 +42,10 @@ Báo cáo ngắn: số trang, kết quả preview và cổng kiểm, điểm cò
 ## Gửi lên Moda (phiên chính, sau khi ảnh xem trước đã đạt)
 
 1. `canvas_create` đủ số trang (1920 × 1080, `skip_brand_kit`), rồi `node scripts/deckgen/blocks/bundle.js lessons/<id>/deck-src <thư mục tạm>`: gói bộ vẽ, prelude và các trang thành
-   `send-1.js`, `send-2.js`... dưới giới hạn 16.384 ký tự mỗi lệnh, thay `PAGE` bằng mã trang Moda.
+   `send-1.js`, `send-2.js`... dưới giới hạn 16.384 ký tự và 500 hình mỗi lệnh, thay `PAGE` bằng mã trang Moda.
 2. Gửi nguyên văn từng gói bằng `canvas_edit`. Trang gửi lại phải xoá phần tử cũ trước (`canvas_delete` theo id), nếu không hình sẽ chồng lên nhau.
-3. Ảnh chưa có trong `scripts/deckgen/file_ids.json`, hoặc mã `file_...` không mở được ở tài khoản Moda hiện tại: `upload` lại, ghi mã mới vào `prelude.js` của bài.
+3. Ảnh chưa có trong `scripts/deckgen/file_ids.json`, hoặc mã `file_...` không mở được ở tài khoản Moda hiện tại (lỗi `missing_assets`, không trang nào được ghi): `upload` theo tên tệp, PUT tệp lên
+   liên kết nó trả về, `upload` lại với `storage_key` để lấy mã mới, rồi thay mã trong các `pNN.js`.
 4. Xuất PPTX (`fresh`), `finish_deck.py`, soi ảnh, `document-expert` chấm, sửa, `decks.py record`: như `docs/deck-so-do-khoi.md`.
 
 Điều đã thử trên Moda: `path` không hiện hình; đường thẳng chỉ nhận hai điểm, toạ độ tuyệt đối; chữ Arial hiện thành Inter trên canvas (finish_deck đổi lại); chữ quá khung bị tự thu nhỏ kèm cảnh báo.

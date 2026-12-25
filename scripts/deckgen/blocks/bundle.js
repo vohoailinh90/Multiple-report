@@ -14,7 +14,7 @@ const head = read(path.join(__dirname, 'kit.js')) + '\n' + read(path.join(dir, '
 const parts = [[]]; let size = head.length, nodes = 0;
 for (const f of fs.readdirSync(dir).filter(f => /^p\d+\.js$/.test(f)).sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1)))) {
   const n = parseInt(f.slice(1)); if (want && !want.has(n)) continue;
-  const code = `{${read(path.join(dir, f)).split("'PAGE'").join(`'${pageId(n)}'`)}}\n`;
+  const code = `{${read(path.join(dir, f)).split("'PAGE'").join(`'${pageId(n)}'`)}\n}\n`; // the newline keeps a closing // comment from hiding the brace
   if (head.length + code.length > LIMIT) { console.error(`${f}: too long for one call`); process.exit(1); }
   const made = count(head + code);
   if (made > NODES) { console.error(`${f}: ${made} nodes, too many for one call`); process.exit(1); }

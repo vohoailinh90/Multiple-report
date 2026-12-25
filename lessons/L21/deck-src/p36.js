@@ -1,4 +1,4 @@
-S('PAGE',36,B3,H3,PU,'HBM4: làn rộng gấp đôi, tháp cao hơn','Mỗi số tính cho một tháp (stack).','Nguồn: [S28][S29][S30][S31]',{});
+S('PAGE',36,B3,H3,PU,'HBM4: số làn gấp đôi, tháp cao hơn','Mỗi số tính cho một tháp (stack).','Nguồn: [S28][S29][S30][S31]',{});
 tow(110,430,170,390,12,'#E0637F');tow(320,300,170,520,16);L(96,824,510,824,I,8);
 T(90,350,210,70,'12 lớp',36,I,{b:1,c:1});T(300,226,210,66,'đến 16 lớp',36,RD,{b:1,c:1});T(90,834,210,80,'HBM3E\n(Micron)',30,I,{b:1,c:1});T(300,834,210,80,'HBM4\n(JEDEC)',30,RD,{b:1,c:1});
 const v=[['Bề rộng bus','1024 bit','2048 bit',.5,1],['Băng thông','trên 1,2 TB/s','đến 2 TB/s',.6,1],['Dung lượng','36 GB','đến 64 GB',.5625,1],['Tốc độ mỗi chân','trên 9,2 Gb/s','đến 8 Gb/s',1,.87]];

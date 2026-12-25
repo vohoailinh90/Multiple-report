@@ -199,7 +199,7 @@
     "S4"
    ],
    "bullets": [
-    "SATA 2,5 inch: bằng ổ laptop [S4]",
+    "SATA 2,5 inch: cùng cỡ ổ laptop [S4]",
     "mSATA: thẻ nhỏ, đời cũ",
     "M.2: cắm thẳng vào bo mạch",
     "2280: 22 mm rộng, 80 mm dài"
@@ -220,7 +220,7 @@
      "url": "https://commons.wikimedia.org/wiki/File:M.2_and_mSATA_SSDs_comparison.jpg"
     }
    ],
-   "notes": "Ảnh thứ nhất đặt một ổ mSATA lên trên một ổ 2,5 inch SATA. Ổ SATA 2,5 inch cùng cỡ với ổ laptop. mSATA là thẻ nhỏ đời cũ. M.2 là thẻ dài cắm thẳng vào khe trên bo mạch. Con số 2280 là quy ước kích thước (kiến thức nền của người viết): rộng 22 mm và dài 80 mm. Hình vẽ thanh xanh giữ đúng tỷ lệ 22 so với 80, còn thanh M.2 trong ảnh là cỡ 2242, ngắn hơn. Chỗ dễ nhầm: M.2 là tên hình dáng, không phải tên một mức tốc độ. Ảnh thứ hai so sánh mSATA với M.2 cỡ 2242.",
+   "notes": "Ảnh thứ nhất đặt một ổ mSATA lên trên một ổ 2,5 inch. Ổ to trong ảnh là ổ HDD laptop, chỉ dùng để so cỡ; SSD SATA 2,5 inch có cùng cỡ đó. mSATA là thẻ nhỏ đời cũ. M.2 là thẻ dài cắm thẳng vào khe trên bo mạch. Con số 2280 là quy ước kích thước (kiến thức nền của người viết): rộng 22 mm và dài 80 mm. Hình vẽ thanh xanh giữ đúng tỷ lệ 22 so với 80, còn thanh M.2 trong ảnh là cỡ 2242, ngắn hơn. Chỗ dễ nhầm: M.2 là tên hình dáng, không phải tên một mức tốc độ. Ảnh thứ hai so sánh mSATA với M.2 cỡ 2242.",
    "chapter": "SSD"
   },
   {
@@ -237,7 +237,7 @@
    ],
    "layout": "annotated-figure",
    "tone": "dark",
-   "notes": "Ảnh thứ nhất là một ổ U.2, cỡ 2,5 inch, dày 15 mm. EDSFF (enterprise and data center standard form factor) gồm các cỡ như E1.S, E3.S và E3.L, cắm nóng được và tối ưu làm mát cho máy chủ; bài không có ảnh EDSFF nên slide vẽ các khe ổ. Hình máy chủ là hình vẽ minh họa, không phải một mẫu cụ thể. Chỗ dễ nhầm: M.2 không được thiết kế để cắm nóng; đó là mô tả chung của người viết, không kèm nguồn riêng. Máy chủ dùng những hình dáng khác máy cá nhân. Add-in card là thẻ cắm vào khe PCIe như card đồ họa, ảnh thứ hai là một ổ NVMe dạng này. Ổ 245 TB của Micron có hai dạng là U.2 15 mm và E3.L.",
+   "notes": "Máy chủ dùng những hình dáng khác máy cá nhân. Ảnh thứ nhất là một ổ U.2, cỡ 2,5 inch, dày 15 mm. EDSFF (enterprise and data center standard form factor) gồm các cỡ như E1.S, E3.S và E3.L, cắm nóng được và tối ưu làm mát cho máy chủ; bài không có ảnh EDSFF nên slide vẽ các khe ổ. Hình máy chủ là hình vẽ minh họa, không phải một mẫu cụ thể. Chỗ dễ nhầm: M.2 không được thiết kế để cắm nóng; đó là mô tả chung của người viết, không kèm nguồn riêng. Add-in card là thẻ cắm vào khe PCIe như card đồ họa, ảnh thứ hai là một ổ NVMe dạng này. Ổ 245 TB của Micron có hai dạng là U.2 15 mm và E3.L.",
    "images": [
     {
      "file": "images/ssd-u2.jpg",
@@ -370,7 +370,7 @@
    "chapter": "SSD"
   },
   {
-   "title": "Mỗi đời PCIe rộng gấp đôi đời trước",
+   "title": "Mỗi đời PCIe nhanh gấp đôi đời trước",
    "section": "SSD: giao tiếp, tốc độ và độ bền",
    "sources": [
     "S9",
@@ -543,7 +543,7 @@
    "body": "Tìm lung tung thì chậm, muốn tới giữa thì phải tua, nhưng rất hợp cất lâu dài và backup. Một hộp **LTO-9** chứa 18 TB gốc [S18]; **LTO-10** chứa 40 TB gốc, 100 TB khi nén. Fujifilm giao LTO-10 từ tháng 1/2026 [S19]."
   },
   {
-   "title": "Hai chương đã khép lại: đĩa mềm và Optane",
+   "title": "Hai thứ đã lùi vào quá khứ: đĩa mềm và Optane",
    "section": "Các loại lưu trữ khác",
    "sources": [
     "S20",
@@ -581,7 +581,7 @@
     "S23"
    ],
    "bullets": [
-    "SRAM (static RAM): 6 transistor giữ một bit, không cần nhắc lại [S22]",
+    "SRAM (static RAM): thường 6 transistor giữ một bit, không cần nhắc lại [S22]",
     "SRAM: nhanh, không cần làm tươi, tốn diện tích, đắt; làm cache trong CPU",
     "DRAM (dynamic RAM): 1 transistor + 1 tụ; điện tích rò dần nên phải nạp lại (refresh) [S23]",
     "DRAM: làm RAM chính"
@@ -592,7 +592,7 @@
    "chapter": "Lưu trữ khác, RAM, HBM và CXL"
   },
   {
-   "title": "Ba dáng thanh RAM: dài, ngắn và loại cho máy chủ",
+   "title": "Ba kiểu thanh RAM: dài, ngắn và loại cho máy chủ",
    "section": "RAM: SRAM, DRAM và các module",
    "sources": [
     "S25",
@@ -704,7 +704,7 @@
    ],
    "bullets": [
     "HBM: tòa tháp ngay sát GPU, lối đi ngắn, nhiều làn; nhiều die DRAM xếp chồng [S28]",
-    "RAM thường: như dãy nhà trệt trải xa",
+    "RAM thường: như dãy nhà trệt trải xa, ít làn hơn (suy luận)",
     "Die: một mảnh chip silicon",
     "Mỗi tháp 1024 làn; HBM4: 2048 làn (bit) [S28]"
    ],
@@ -763,7 +763,7 @@
    "chapter": "Lưu trữ khác, RAM, HBM và CXL"
   },
   {
-   "title": "HBM4: làn rộng gấp đôi, tháp cao hơn",
+   "title": "HBM4: số làn gấp đôi, tháp cao hơn",
    "section": "HBM và CXL",
    "sources": [
     "S28",
@@ -820,13 +820,13 @@
     "Cache SRAM: khoảng 1–10 ns; KB đến chục MB; rất đắt",
     "RAM DDR5: khoảng 50–100 ns; GB đến trăm GB; khoảng 13–19 USD/GB [S34]",
     "HBM: trên 1,2 TB/s mỗi tháp [S30]; 36–64 GB mỗi tháp [S29][S30]; không có nguồn giá",
-    "SSD NVMe: đọc đến 13,7 GB/s (PCIe 5.0) [S13], 28 GB/s (6.0) [S12]; đến 245 TB; khoảng 0,08–0,19 USD/GB [S36]",
+    "SSD NVMe: chờ khoảng 10–100 µs, đọc đến 13,7 GB/s (PCIe 5.0) [S13], 28 GB/s (6.0) [S12]; đến 245 TB; khoảng 0,08–0,19 USD/GB [S36]",
     "HDD: khoảng 5–15 ms; 36 TB [S4], 40 TB giao hạn chế [S3]; khoảng 0,02–0,04 USD/GB [S35]",
     "Băng LTO-10: chậm, tuần tự; 40 TB gốc [S19]; không có nguồn giá"
    ],
    "layout": "lookup-table",
    "tone": "dark",
-   "notes": "Bảng 1 gom tốc độ, dung lượng và giá của từng loại. Độ trễ của cache, RAM và HDD là bậc độ lớn thuộc kiến thức nền của người viết, không kèm nguồn. Giá RAM và HDD lấy từ hai trang theo dõi giá bán lẻ tháng 11/2026; giá SSD là phép tự tính từ một mẫu khoảng 130 ổ. HBM không có nguồn giá trong bài. Tốc độ SSD lấy từ số công bố của hãng: Micron 6600 ION đọc 13,7 GB mỗi giây trên PCIe 5.0, Micron 9650 đọc 28 GB mỗi giây trên PCIe 6.0. Băng LTO-10 40 TB gốc, truy cập tuần tự. Chỗ dễ nhầm: tốc độ công bố là mức tối đa trong điều kiện lý tưởng, và giá đang biến động mạnh nên hãy kiểm lại trước khi mua. Tháp là cách gọi một stack HBM.",
+   "notes": "Bảng này gom tốc độ, dung lượng và giá của từng loại. Độ trễ của cache, RAM, SSD và HDD là bậc độ lớn thuộc kiến thức nền của người viết, không kèm nguồn. Giá RAM và HDD lấy từ hai trang theo dõi giá bán lẻ tháng 11/2026; giá SSD là phép tự tính từ một mẫu khoảng 130 ổ. HBM không có nguồn giá trong bài. Tốc độ SSD lấy từ số công bố của hãng: Micron 6600 ION đọc 13,7 GB mỗi giây trên PCIe 5.0, Micron 9650 đọc 28 GB mỗi giây trên PCIe 6.0. Băng LTO-10 40 TB gốc, truy cập tuần tự. Chỗ dễ nhầm: tốc độ công bố là mức tối đa trong điều kiện lý tưởng, và giá đang biến động mạnh nên hãy kiểm lại trước khi mua. Tháp là cách gọi một stack HBM.",
    "chapter": "So sánh và ghi nhớ"
   },
   {
@@ -835,6 +835,7 @@
    "sources": [
     "S4",
     "S20",
+    "S21",
     "S22",
     "S23",
     "S28"
@@ -843,7 +844,7 @@
     "Quên sạch: Cache SRAM (nằm ngay trong CPU), RAM DRAM (gọn, rẻ hơn SRAM trên mỗi bit) [S22][S23]",
     "Quên sạch: HBM, nhanh vì sát GPU, bus rất rộng [S28]",
     "Vẫn nhớ: SSD (không có bộ phận chuyển động), HDD (rẻ và lớn, phải chờ đĩa quay), băng từ [S4]",
-    "Vẫn nhớ: Optane, Intel đã ngừng kinh doanh [S20]",
+    "Vẫn nhớ: Optane [S20], Intel đã ngừng kinh doanh [S21]",
     "Mẹo rẻ của SSD: nhét nhiều bit vào một ô (QLC); đổi lại ghi chậm hơn, mòn nhanh hơn"
    ],
    "layout": "two-column-comparison",
@@ -903,7 +904,7 @@
    ],
    "layout": "two-column-comparison",
    "tone": "light",
-   "notes": "Nhiều người nghe chữ bộ nhớ rồi tưởng RAM là ổ đĩa. Với ví dụ 600 TBW cho ổ 1 TB và giả định 5 năm, mức ghi cho phép là khoảng 330 GB mỗi ngày, thường lớn so với mức ghi thông thường của người dùng; đó là phép tự tính của người viết. Chỗ dễ nhầm: đây là hạn mức ghi của một ổ ví dụ, ổ khác có con số khác. Thực ra RAM chỉ giữ dữ liệu khi máy còn điện. Hiểu lầm thứ hai: SSD mòn theo số lần ghi nên có người tin nó nhanh hỏng hơn HDD. Độ bền ghi của SSD được công bố bằng TBW hoặc DWPD, nên có thể ước tính tuổi thọ.",
+   "notes": "Nhiều người nghe chữ bộ nhớ rồi tưởng RAM là ổ đĩa. Thực ra RAM chỉ giữ dữ liệu khi máy còn điện. Hiểu lầm thứ hai: SSD mòn theo số lần ghi nên có người tin nó nhanh hỏng hơn HDD. Độ bền ghi của SSD được công bố bằng TBW hoặc DWPD, nên có thể ước tính tuổi thọ. Với ví dụ 600 TBW cho ổ 1 TB và giả định 5 năm, mức ghi cho phép là khoảng 330 GB mỗi ngày, thường lớn so với mức ghi thông thường của người dùng; đó là phép tự tính của người viết. Chỗ dễ nhầm: đây là hạn mức ghi của một ổ ví dụ, ổ khác có con số khác.",
    "chapter": "So sánh và ghi nhớ"
   },
   {

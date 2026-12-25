@@ -1,4 +1,4 @@
-S('PAGE',29,I,H3,PU,'Ba dáng thanh RAM: dài, ngắn và loại cho máy chủ','DIMM (dual in-line memory module): thanh bo mạch mang chip DRAM, cắm vào khe.','Nguồn: [S25][S26]',{k:1});
+S('PAGE',29,I,H3,PU,'Ba kiểu thanh RAM: dài, ngắn và loại cho máy chủ','DIMM (dual in-line memory module): thanh bo mạch mang chip DRAM, cắm vào khe.','Nguồn: [S25][S26]. Ba ảnh khác tỷ lệ, đừng so cỡ',{k:1});
 M(96,236,820,480,'file_6GDDNH8Q1395TSDAYRB3TNE2X9',{s:LT});pl(120,256,220,64,TE,'DIMM',38);
 R(96,740,820,130,W);T(276,746,620,118,'Thanh dài cho máy bàn và máy chủ. Trong ảnh: DDR5',33,I,{b:1});R(140,752,76,106,SL,{r:8});R(152,768,52,12,Y,{s:0,r:4});
 M(964,236,420,290,'file_413NZ72EB08TQA2NRAF5WA88BN',{s:LT});pl(984,250,230,60,TE,'SO-DIMM',34);

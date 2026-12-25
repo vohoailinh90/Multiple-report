@@ -1,7 +1,8 @@
 {
   "claimed_at": "2026-12-25T16:39:58Z",
-  "heartbeat_at": "2026-12-25T16:39:58Z",
+  "done_at": "2026-12-25T16:57:48Z",
+  "heartbeat_at": "2026-12-25T16:57:48Z",
   "id": "L07",
   "owner": "claude/amazing-bell-xqp5tf",
-  "status": "doing"
+  "status": "done"
 }

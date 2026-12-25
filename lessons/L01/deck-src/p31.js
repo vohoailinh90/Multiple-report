@@ -1,0 +1,11 @@
+S('PAGE',31,KEM,C3,X3,'Giữ bạn thức không chỉ có thân não','Ít nhất ba nơi trên bản đồ cùng góp phần vào sự tỉnh táo.','Nguồn: [S1][S13][S15]');
+tu([230,850,230,560,760,560],'#FFD84D',28);tu([760,290,760,560],CG[5],28);tu([1290,560,760,560],CG[5],28);
+E(560,390,400,340,'#FFF0A8',{w:8,sh:8});T(590,420,340,280,'SỰ THỨC\ncần nhiều hệ cùng lúc',44,I,{b:1,c:1});
+R(96,226,400,250,W,{sh:8});T(118,236,356,230,'Không phải mọi hệ giữ thức đều ở thân não.',38,CG[1],{b:1});
+bi(96,790,560,150,2,'Thân não: acetylcholine, noradrenaline, serotonin',34,{sh:8});
+bi(540,226,600,110,5,'Vùng dưới đồi: histamine cũng góp phần',34,{sh:8});
+bi(1180,490,644,140,5,'Đồi thị (trạm trung chuyển giác quan): góp phần chuyển giữa ngủ và thức',32,{sh:8});
+R(860,720,964,220,W,{d:1,s:X3});T(884,730,640,200,'Thí nghiệm của Hess (ở động vật): kích thích đồi thị bằng xung tần số thấp, con vật đang thức chuyển sang ngủ sóng chậm.',32,I,{b:1});
+PP([1500,634,1500,680,1650,680,1650,740],I,8,{a:1,z:28,d:1});
+const p=[];for(let i=0;i<=30;i++)p.push(1550+i*8,840-50*Math.sin(i*.62));PP(p,CG[5],9);
+R(1200,226,624,200,'#DDE8FB',{s:CG[5]});T(1224,236,576,180,'Histamine: một chất khác. Nơron dùng nó nằm ở vùng dưới đồi, không ở thân não.',32,I,{b:1});

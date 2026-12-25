@@ -1,0 +1,11 @@
+S('PAGE',29,KEM,C3,X3,'Hệ lưới hoạt hóa: chạm điện, con mèo tỉnh dậy','Hệ lưới: mạng nơron trải dọc lõi thân não. Thí nghiệm của Magoun và Moruzzi, 1949.','Nguồn: [S4][S15]');
+const m=(x,y,o)=>{GG(x-92,y-120,70,90,3,'#E9A15B');GG(x+22,y-120,70,90,3,'#E9A15B');E(x-110,y-80,220,180,'#E9A15B',{w:7});for(const s of [-1,1]){o?(E(x+s*48-24,y-26,48,48,W),E(x+s*48-9,y-14,18,26,I,{s:0})):AA(x+s*48,y-12,22,20,160,I,8);L(x+s*40,y+48,x+s*120,y+42,I,5)}GG(x-14,y+30,28,20,3,I,{a:180,s:0})};
+['1. Mèo đang ngủ','2. Kích thích điện','3. Mèo thức dậy'].forEach((t,i)=>{const x=96+i*592;R(x,226,544,370,i==1?I:W,{sh:i==1?0:8});T(x+20,236,504,54,t,36,i==1?W:I,{b:1});if(i<2)L(x+550,410,x+584,410,I,10,{a:1,z:26})});
+m(368,450,0);T(490,300,130,80,'z z z',44,X3,{b:1});m(1552,450,1);
+L(960,310,960,570,'#FFD84D',24);ga(960,350,66,3);ga(960,520,66,2);E(916,391,88,88,HC[3],{s:W});T(916,391,88,88,'A',44,I,{b:1,c:1});
+G(780,380,110,110,3,'#FFD84D',{a:90});L(730,436,790,436,W,9);T(1016,390,200,90,'chỗ nối hai ga',30,W,{b:1});
+T(96,612,1728,48,'Bằng chứng ở động vật. Nhóm A (dùng acetylcholine): phóng nhanh khi thức và khi ngủ REM, gần im lặng khi ngủ không REM.',28,'#3E565A',{b:1});
+R(96,676,1728,264,W,{sh:8});
+['A','N','S'].forEach((t,i)=>{const c=[HC[3],HC[1],HC[0]][i],x=176+i*250;E(x,706,120,120,c,{w:7});T(x,706,120,120,t,60,I,{b:1,c:1});T(x-60,838,240,80,['Nhân cholinergic','Locus coeruleus','Nhân raphe'][i],28,I,{b:1,c:1});if(i<2)T(x+140,726,90,80,'+',64,I,{b:1,c:1})});
+L(826,766,910,766,I,12,{a:1,z:40});
+T(960,690,850,236,'Không có một công tắc thức duy nhất.\nNhiều hệ ở phần trên thân não cùng giữ bạn tỉnh.',42,CG[1],{b:1});

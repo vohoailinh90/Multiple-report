@@ -1,0 +1,11 @@
+S('PAGE',7,KEM,C1,X1,'Vàng là trung ương, xanh là ngoại biên','Nhìn cơ thể người: một trục chính, vô số đường nhánh.','Nguồn: [S5][S7]');
+M(640,222,640,682,'file_65N047XMYB8GGRV23ZK69PC7EJ',{fit:'contain'});
+T(560,908,800,36,'Hình: Wikipedia, CC0; Hove & Martinez, Hình 2 (chương 2.3)',23,'#3E565A',{c:1});
+const s=(x,y,w,h,f,a,b,c=I)=>{R(x,y,w,h,f,{sh:8});T(x+18,y+8,w-36,h-16,a+'\n'+b,30,c,{b:1})};
+s(96,236,430,104,'#FFE27A','Trung ương (CNS)','Màu vàng trong hình');
+s(96,370,430,104,CG[2],'Thân não','brainstem');s(96,504,430,104,CG[0],'Tủy sống','spinal cord',W);
+L(534,420,716,284,I,7,{a:1});L(534,550,722,306,I,7,{a:1});
+s(1394,236,430,104,CG[7],'Dây thần kinh sọ','cranial nerves');s(1394,370,430,104,'#A9DCF5','Ngoại biên','Màu xanh trong hình');
+L(1386,288,1186,262,I,7,{a:1});
+R(1394,520,430,380,W,{sh:8});T(1416,532,386,44,'Ngoại ô dễ tổn thương',32,X1,{b:1});T(1416,584,386,306,'Không có xương che chở.\n\nKhông có hàng rào máu não: lớp ngăn nhiều chất trong máu đi vào mô thần kinh.',30,I,{t:1});
+R(96,660,430,240,'#D5EBEA',{sh:8});T(118,670,386,220,'Không cần nhớ các tên nhỏ ở tay chân. Chỉ cần nhớ hai phần.',32,I,{b:1});

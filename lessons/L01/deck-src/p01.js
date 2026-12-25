@@ -1,0 +1,15 @@
+P='PAGE';update(P,{background:D1});
+T(96,52,900,44,'Não bộ · Bài L01',30,'#B9D3D1',{b:1});
+T(96,100,960,300,'Bản đồ não:\ncác bộ phận lớn\nlàm gì',76,W,{f:1});
+T(96,416,860,110,'Phần nào của não quyết định\nbạn làm gì ngay lúc này?',38,W);
+R(1080,56,744,884,KEM,{sh:12,sc:'#05191D'});
+const x=1330,y=[850,712,580,445,310,175];
+tu([x-190,918,x-60,918,x,850],CG[7],18);tu([x+190,918,x+60,918,x,850],CG[7],18);
+tu([x,850,x,175],'#FFD84D',34);tu([x,580,x+150,435],'#FFD84D',34);
+[0,1,2,3,5,6].forEach((a,j)=>{ga(x,y[j],86,a);bi(x-226,y[j]-32,164,64,a,a==5?'Nhân sâu':TEN[a],28,{r:12})});
+ga(x+150,435,86,4);bi(x+212,403,196,64,4,'Tiểu não',32,{r:12});
+tau(x+190,640,170,W);T(x+110,690,340,80,'Đi từ dưới lên,\ntừng ga một',28,I,{b:1});
+T(x+110,800,370,80,'Đường xám ra ngoại ô:\ntức là cơ thể',28,I,{t:1});
+R(96,560,900,250,'#14505A',{s:0});
+T(130,576,832,218,'Thành phố não là phép so sánh để nhớ.\nCác khu nói chuyện liên tục. Không khu nào tự làm xong một việc.',38,W,{b:1});
+T(96,840,900,90,'Màu mỗi ga giữ nguyên suốt bài.\nNhìn màu là biết đang ở đâu trong não.',30,'#DCEBE9');

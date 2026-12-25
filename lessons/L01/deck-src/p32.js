@@ -1,0 +1,10 @@
+S('PAGE',32,D3,C3,X3,'Tiểu não: cây sống giấu sau thân não','Tiểu não (cerebellum), tiếng Latin là "não nhỏ". Hình cắt đứng dọc giữa đầu.','Nguồn: [S1][S14]',{k:1});
+M(620,226,684,684,'file_0F7DZ5DG4591YBC8RGSQE52DTZ',{fit:'contain',s:W,w:6});
+bi(96,226,460,190,4,'Tiểu não\nkhối ở phía sau, bên dưới',36,{s:W});L(564,330,812,562,'#1F7A4A',12,{a:1,z:36});
+R(96,456,460,230,W);T(120,466,412,210,'Cây sống (arbor vitae)\nChất trắng phân nhánh như cành cây',36,I,{b:1});L(564,600,790,606,'#1F7A4A',12,{a:1,z:36});
+R(96,726,460,184,'#24404C',{s:'#C5D0D6'});T(120,736,412,164,'Mặt ngoài gấp nếp rất dày',36,W,{b:1});L(564,800,800,664,'#1F7A4A',12,{a:1,z:36});
+R(1350,226,474,684,'#24404C',{s:'#C5D0D6'});T(1374,240,426,90,'Ba cuống nối với thân não',34,'#FFD84D',{b:1});
+R(1390,360,110,440,CG[2],{s:W,r:50});for(const v of [440,570,700])L(1500,v,1600,570+(v-570)*.5,'#FFE2BF',30);E(1580,440,220,260,CG[4],{s:W,w:7});
+T(1376,810,200,80,'Thân não',30,W,{b:1});T(1590,720,210,80,'Tiểu não',30,W,{b:1,c:1});
+T(520,914,1100,34,'Hình: Wikipedia, CC BY-SA, khung tĩnh từ ảnh động; Hove & Martinez, Hình 23 (chương 2.6)',22,'#C5D0D6');
+day(1,4);

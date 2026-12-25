@@ -1,0 +1,10 @@
+S('PAGE',4,D1,C1,X1,'Bản đồ đi từ dưới lên','Bên trái là bộ phận thật. Bên phải là ví dụ của người viết: não giống một thành phố.','Nguồn: [S1][S3]. Phép so sánh thành phố: ví dụ của người viết',{k:1});
+const y=[890,765,640,515,390,265],x=800,g=[0,1,2,3,5,6],t=['Tủy sống và dây thần kinh','Hành não','Cầu não','Não giữa','Hệ viền, hạch nền, đồi thị','Vỏ não: bốn thùy và thùy đảo'];
+PP([x,890,x,265],'#FFD84D',34);PP([x,640,x+190,515],'#FFD84D',34);
+g.forEach((a,j)=>{const s=j>0&&j<4;bi(s?430:96,y[j]-44,s?290:624,88,a,t[j],32,{s:W});ga(x,y[j],90,a)});
+T(96,560,240,160,'THÂN NÃO\nThở, nhịp tim',32,W,{b:1,r:1});PP([410,478,370,478,370,804,410,804],W,7);
+ga(x+190,515,90,4);bi(1050,467,336,96,4,'Tiểu não\nsửa lỗi cử động',30,{s:W});
+const q=(y,h,a,b)=>{R(1430,y,394,h,'#14505A',{s:'#5FA39E',w:4,d:1});T(1450,y+4,354,h-8,a+'\n'+b,30,W,{c:1})};
+q(218,94,'Khu làm việc','rộng nhất');q(343,94,'Trạm','trung chuyển');q(468,94,'Điều phối','giao thông');q(600,120,'Hệ thống','điện nước');
+L(870,265,1420,265,'#5FA39E',5,{d:1});L(870,390,1420,390,'#5FA39E',5,{d:1});L(1386,515,1420,515,'#5FA39E',5);L(870,660,1420,660,'#5FA39E',5,{d:1});
+R(900,770,924,166,W,{s:0});T(930,778,864,150,'Phép so sánh chỉ để nhớ: trong não, các khu nói chuyện liên tục và không khu nào tự làm xong một việc.',34,I,{b:1});

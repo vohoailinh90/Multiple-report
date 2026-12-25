@@ -1,0 +1,14 @@
+S('PAGE',8,D1,C1,X1,'Tủy sống: không chỉ là đường ray đi qua','Bó mô thần kinh chạy từ thân não xuống dọc cột sống, có đốt sống và dịch não tủy bảo vệ.','Nguồn: [S6]',{k:1});
+bi(700,222,520,76,1,'THÂN NÃO và não',34,{s:W});bi(700,872,520,70,7,'DA, CƠ, NỘI TẠNG',32);
+for(let i=0;i<5;i++)for(const x of [690,1130])R(x,324+i*108,100,80,'#E9DCC4',{r:16});
+R(812,306,296,558,CG[0],{r:0,s:W});
+L(890,846,890,330,'#FFD84D',22,{a:1,z:54});L(1030,324,1030,838,'#8FD8FF',22,{a:1,z:54});
+T(96,236,560,130,'▲ Hướng tâm (afferent)\nTin từ da, cơ, nội tạng lên não',32,'#FFD84D',{b:1});
+T(1264,236,560,130,'▼ Ly tâm (efferent)\nLệnh từ não xuống, như co cơ',32,'#8FD8FF',{b:1});
+R(96,400,500,270,W,{sh:0});T(120,410,456,44,'Phản xạ: quay đầu tại ga',32,I,{b:1});T(120,460,456,210,'Rụt tay khỏi vật nóng, phản xạ đầu gối. Không vòng lên não nên tiết kiệm hàng trăm mili giây.',30,I,{t:1});
+PP([604,634,850,634,850,526,622,526],'#FF9D5C',18,{a:1,z:44});
+R(1264,400,560,240,W);T(1288,410,512,44,'Tự giữ nhịp bước (ở động vật)',32,I,{b:1});T(1288,458,512,172,'Mèo bị cắt ngang tủy sống vẫn đi tương đối bình thường trên máy chạy.',30,I,{t:1});
+R(96,716,500,226,'#4A1B1B',{s:'#FF9D9D',d:1});T(120,726,456,206,'Khi tổn thương: có thể liệt. Mức độ tùy vị trí và tủy đứt hoàn toàn hay không.',30,W,{b:1});
+R(1264,680,560,186,'#14505A',{s:'#5FA39E'});T(1288,690,512,166,'Hoa Kỳ: khoảng 10.000 ca tổn thương tủy sống mỗi năm, theo giáo trình.',30,W);
+L(604,742,804,742,'#FF9D9D',10,{a:1,z:30});
+day(1,0);

@@ -1,0 +1,10 @@
+S('PAGE',28,D3,C3,X3,'Locus coeruleus: một ga nhỏ phát sóng khắp thành phố','Một nhân ở thân não; hình 6.12 của Purves vẽ nó ở vùng cầu não.','Nguồn: [S13]. Vai trò của noradrenaline: xem L03',{k:1});
+const x=900,y=610;[380,300,220].forEach((r,i)=>AA(x,y,r,-160,-20,HC[1],5+i*2,{d:1}));
+L(x,y,x,334,HC[1],26,{a:1,z:70});L(x,y,540,426,HC[1],26,{a:1,z:70});L(x,y,1272,y,HC[1],26,{a:1,z:70});L(x,y,x,862,HC[1],26,{a:1,z:70});
+E(x-130,y-130,260,260,CG[2],{s:W,w:8});E(x-88,y-88,176,176,HC[1],{w:7});T(x-88,y-88,176,176,'N',96,I,{b:1,c:1});
+bi(x-240,226,480,96,6,'Vỏ não',40,{s:W});bi(170,356,350,130,5,'Nhiều đích ở não trước',36,{s:W});bi(1284,y-52,250,104,4,'Tiểu não',38,{s:W});bi(x-160,876,320,68,0,'Tủy sống',36,{s:W});
+R(96,560,540,290,W);T(120,572,492,50,'N = noradrenaline',36,I,{b:1});T(120,628,492,210,'Chất dẫn truyền của ga này. Hệ giao cảm cũng dùng chất này ở nhiều cơ quan (ghi chú của người viết, chưa đối chiếu lại với sách).',30,I,{t:1});
+T(1430,220,394,46,'Liên quan đến',34,'#FFD84D',{b:1});
+['Ngủ và thức','Chú ý','Hành vi ăn'].forEach((t,i)=>{R(1430,274+i*84,394,70,'#24404C',{s:HC[1]});T(1440,278+i*84,374,62,t,32,W,{b:1,c:1})});
+R(1100,730,724,210,'#4A2326',{s:'#FF9D9D',d:1});T(1126,740,672,190,'Liên quan đến chú ý không có nghĩa nó "là" sự chú ý. Nó là một trong nhiều hệ cùng điều chỉnh mạng lưới (L05).',34,W,{b:1});
+day(1,2);

@@ -501,7 +501,7 @@
       "bullets": [
         "Hành não không phải nơi duy nhất lo việc thở: cầu não cũng ảnh hưởng",
         "Cầu não không chỉ là đoạn dây nối: có nhân riêng cho giấc ngủ, sự tỉnh táo",
-        "Não giữa: tên đến từ ba túi não phôi thai; dopamine không phải \"chất hạnh phúc\""
+        "Dopamine của não giữa không phải \"chất hạnh phúc\" (xem L00 và L03)"
       ],
       "notes": "Ba chỗ hay hiểu nhầm, mỗi ga một chỗ. Thứ nhất, giáo trình gán thở cho hành não, còn Brain Facts mô tả cầu não cũng ảnh hưởng đến thở. Thứ hai, theo Purves, cầu não có các nhân cầu não chuyển tin từ vỏ não sang tiểu não và hệ lưới cầu não tham gia giấc ngủ REM. Thứ ba, tên não giữa đến từ ba túi não của phôi thai: não trước, não giữa, não sau. Dopamine liên quan đến vận động, động lực và học từ phần thưởng; L00 và L03 bàn kỹ vì sao gọi nó là chất hạnh phúc là sai. Hành não và hành tủy là hai tên của cùng một phần.",
       "chapter": "Thân não và tiểu não"
@@ -686,9 +686,9 @@
       "layout": "lookup-table",
       "tone": "dark",
       "bullets": [
-        "Tiền đình: khó đứng thẳng, khó giữ hướng nhìn, rung giật nhãn cầu",
-        "Tủy: dáng đi dạng rộng, bước nhỏ, với quá hoặc thiếu, run khi cử động",
-        "Đại não: khó làm chuỗi cử động khéo léo đã học, như chơi nhạc cụ",
+        "Tiểu não tiền đình: khó đứng thẳng, khó giữ hướng nhìn, rung giật nhãn cầu",
+        "Tiểu não tủy: dáng đi dạng rộng, bước nhỏ, với quá hoặc thiếu, run khi cử động",
+        "Tiểu não đại não: khó làm chuỗi cử động khéo léo đã học, như chơi nhạc cụ",
         "Lỗi ở cùng bên với tổn thương"
       ],
       "notes": "Purves và cộng sự mô tả: bệnh nhân tổn thương tiểu não, dù nguyên nhân hay vị trí nào, đều mắc lỗi cử động kéo dài, và lỗi luôn ở cùng bên cơ thể với tổn thương. Tiểu não khác thường ở chỗ biểu diễn cơ thể cùng bên chứ không đối bên. Một ví dụ lâm sàng: nghiện rượu lâu năm có thể làm thoái hóa phần trước vỏ tiểu não, gây dáng đi loạng choạng, trong khi tay ít bị ảnh hưởng. Brain Facts thêm rằng bệnh nhân có thể không chạm chính xác ngón tay lên mũi và có thể khó nói. Điểm chung của mọi dấu hiệu là mất khả năng làm cử động trơn tru, có hướng.",
@@ -794,7 +794,7 @@
       "layout": "connection-diagram",
       "tone": "light",
       "bullets": [
-        "Có thật (giáo khoa): Broca, Wernicke, hỏng chỗ nào mất việc đó",
+        "Có thật (giáo khoa): Broca, Wernicke, tổn thương chỗ cụ thể gắn với khó khăn cụ thể",
         "Nhưng tin chạy hai chiều: đồi thị và vỏ não gửi tin cho nhau",
         "Hai bán cầu thường có chức năng chồng lấn, dự phòng cho nhau",
         "Tổn thương hiếm khi gọn trong một vùng; vùng X không làm việc Y một mình"
@@ -848,6 +848,7 @@
         "S5",
         "S7",
         "S9",
+        "S10",
         "S11",
         "S13",
         "S15",

@@ -1,8 +1,8 @@
 S('PAGE',33,KEM,C3,X3,'Tiểu não không ra lệnh, nó sửa lệnh','Ba phần, chia theo nơi gửi tin đến. Làm cử động chính xác, đúng lúc; học vận động.','Nguồn: [S1][S4][S14]');
 E(560,222,660,586,CG[4],{w:9});
-const r=[[250,110,0,'Từ nhân tiền đình ở thân não','Tiền đình','Tư thế, thăng bằng'],[380,130,0,'Từ tủy sống','Tủy (có thùy giun ở giữa)','Cử động thân mình, chân tay'],[530,210,6,'Từ vỏ não, qua nhân cầu não','Đại não: phần lớn nhất ở người','Chuỗi cử động khéo léo, kể cả lời nói']];
-r.forEach(([y,h,c,a,b,d],i)=>{const m=y+h/2,f=[1,0,6][i];bi(96,m-50,390,100,f,a,31);L(486,m,640,m,CG[f],16,{a:1,z:46});
-R(670,y+6,440,h-12,'#CDEBD6',{r:16});T(684,y+10,412,h-20,b,[34,34,42][i],I,{b:1,c:1});L(1112,m,1300,m,CG[4],16,{a:1,z:46});R(1350,m-50,474,100,W,{sh:8});T(1368,m-46,438,92,d,32,I,{b:1})});
+const r=[[250,110,0,'Từ nhân tiền đình ở thân não','Tiểu não tiền đình','Tư thế, thăng bằng'],[380,130,0,'Từ tủy sống','Tiểu não tủy (có thùy giun ở giữa)','Cử động thân mình, chân tay'],[530,210,6,'Từ vỏ não, qua nhân cầu não','Tiểu não đại não: phần lớn nhất ở người','Chuỗi cử động khéo léo, kể cả lời nói']];
+r.forEach(([y,h,c,a,b,d],i)=>{const m=y+h/2,f=[7,0,6][i];bi(96,m-50,390,100,f,a,31);L(486,m,656,m,CG[f],16,{a:1,z:46});
+R(670,y+6,440,h-12,'#CDEBD6',{r:16});T(684,y+10,412,h-20,b,[32,30,36][i],I,{b:1,c:1});L(1112,m,1336,m,CG[4],16,{a:1,z:46});R(1350,m-50,474,100,W,{sh:8});T(1368,m-46,438,92,d,32,I,{b:1})});
 T(96,212,390,38,'TIN ĐẾN',28,'#3E565A',{b:1});T(1350,212,474,38,'VIỆC LO',28,'#3E565A',{b:1});
 R(96,816,1140,124,I);T(116,824,1100,108,'Đường ra: nhân sâu gửi tin tới nơron vận động trên (nơron phát lệnh xuống). Tế bào Purkinje ức chế nhân sâu; nhân sâu kích thích.',31,W,{b:1});
 R(1268,816,556,124,W,{d:1,s:X3});T(1288,824,516,108,'Tên chất dẫn truyền: chưa có nguồn trong bài nêu',30,I);

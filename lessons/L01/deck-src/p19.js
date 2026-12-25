@@ -1,12 +1,12 @@
-S('PAGE',19,KEM,C3,X3,'Thân não: ba ga giữ bạn sống','Thân não (brainstem) được sách ví như thân cây của não. Mức chắc chắn: giáo khoa.','Nguồn: [S1][S10]');
+S('PAGE',19,KEM,C3,X3,'Thân não: ba ga giữ bạn sống','Thân não (brainstem) được sách ví như thân cây của não. Mức chắc chắn: giáo khoa (các nguồn đồng thuận).','Nguồn: [S1][S10]');
 R(560,226,420,714,'#DDE5E8',{r:60,s:X3});
-L(650,926,650,262,'#FFD84D',20,{a:1,z:50});L(890,240,890,900,'#4FB3E8',20,{a:1,z:50});
+L(650,930,650,236,'#FFD84D',20,{a:1,z:50});L(890,236,890,930,'#4FB3E8',20,{a:1,z:50});
 [[3,280,'Não giữa','midbrain'],[2,500,'Cầu não','pons'],[1,720,'Hành não','medulla oblongata']].forEach(([i,y,a,b])=>{R(520,y,500,160,CG[i],{sh:8});T(540,y+14,460,70,a,48,TC[i],{b:1,c:1});T(540,y+86,460,50,b,32,TC[i],{c:1})});
-R(96,226,360,300,W,{sh:8});T(118,238,316,276,'1. Đường đi\n\nBó chất trắng mang tin cảm giác lên, mang lệnh vận động xuống',32,I,{b:1});L(464,376,550,376,I,8,{a:1});
+R(96,226,360,300,W,{sh:8});T(118,238,316,276,'1. Đường đi\n\nBó chất trắng mang tin cảm giác lên, mang lệnh vận động xuống',32,I,{b:1});L(464,252,554,252,I,8,{a:1});
 R(96,560,360,250,W,{sh:8});T(118,572,316,226,'2. Bến đỗ\n\nPhần lớn nhân của dây thần kinh sọ nằm ở đây',32,I,{b:1});L(464,680,550,680,I,8,{a:1});
 T(96,840,430,100,'▲ vàng: tin cảm giác\n▼ xanh: lệnh vận động',30,I,{b:1});
 T(1090,226,734,60,'3. Việc sống còn',40,I,{b:1});
-[['Thở','#D5EBEA'],['Nhịp tim','#F6C6C2'],['Tiêu hóa','#FFE9A8']].forEach(([t,c],i)=>{const x=1090+i*250;E(x,300,220,220,c,{w:7});T(x,300,220,220,t,38,I,{b:1,c:1})});L(1028,410,1080,410,I,8,{a:1});
+[['Thở','#D5EBEA'],['Nhịp tim','#F6C6C2'],['Tiêu hóa','#FFE9A8']].forEach(([t,c],i)=>{const x=1090+i*250;E(x,300,220,220,c,{w:7});T(x,300,220,220,t,38,I,{b:1,c:1})});L(988,470,1096,470,I,8,{a:1});
 R(1090,566,734,170,'#F6C6C2',{sh:8,s:CG[1]});T(1114,576,686,150,'Tổn thương thân não nặng: bệnh nhân thường phải dùng máy hỗ trợ sự sống.',36,I,{b:1});
 R(1090,776,734,164,W,{sh:8});T(1114,786,686,144,'Đừng hiểu nhầm: thân não không chỉ là đường dây đi qua. Mỗi ga có nhân riêng, việc riêng.',34,I,{b:1});
 day(0,1,2,3);

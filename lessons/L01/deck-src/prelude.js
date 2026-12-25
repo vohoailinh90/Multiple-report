@@ -22,4 +22,4 @@ const map=(x,y,g,i,k)=>{const m=k?W:I;L(x,y,x,y-5*g,m,10);PP([x,y-2*g,x+g*.9,y-2
 const Q=(x,y,w,h,f,a,b,c=I,z=28,o={})=>{R(x,y,w,h,f,Object.assign({sh:8},o));T(x+22,y+14,w-44,z+16,a,z+4,c,{b:1,c:o.c});T(x+22,y+z+34,w-44,h-z-46,b,z,c,{t:1,c:o.c})};
 const ng=(x,y,s,c,m=I)=>{const u=s/100;R(x-24*u,y-20*u,48*u,70*u,c,{r:20*u,s:m,w:4});E(x-18*u,y-58*u,36*u,36*u,'#F6D3B3',{s:m,w:4})};
 // não nhìn nghiêng, mặt quay sang trái; s chiều rộng
-const nao=(x,y,s,c,m=I)=>{const u=s/100;for(const [f,g] of [[m,2.2],[0,0]])for(const [a,b,w,h,q] of [[53,50,13,36,CG[2]],[64,44,30,24,CG[4]],[0,12,50,38,c],[14,0,56,46,c],[44,4,54,46,c],[20,34,44,24,c]])E(x+(a-g)*u,y+(b-g)*u,(w+2*g)*u,(h+2*g)*u,f||q,{s:0})};
+const nao=(x,y,s,c,m=I,q1)=>{const u=s/100;for(const [f,g] of [[m,2.2],[0,0]])for(const [a,b,w,h,q] of [[53,50,13,36,q1||CG[2]],[64,44,30,24,q1||CG[4]],[0,12,50,38,c],[14,0,56,46,c],[44,4,54,46,c],[20,34,44,24,c]])E(x+(a-g)*u,y+(b-g)*u,(w+2*g)*u,(h+2*g)*u,f||q,{s:0})};

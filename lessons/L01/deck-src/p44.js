@@ -1,4 +1,4 @@
-S('PAGE',44,D4,C4,X4,'Điều cần nhớ: che chữ, nhìn số, tự kể lại','Tự kiểm tra: mỗi số là một ý. Kể được sáu ý là bạn đã đi hết tuyến.','Nguồn: [S1][S5][S7][S9][S11][S13][S15][S16][S18]',{k:1});
+S('PAGE',44,D4,C4,X4,'Điều cần nhớ: che chữ, nhìn số, tự kể lại','Tự kiểm tra: mỗi số là một ý. Kể được sáu ý là bạn đã đi hết tuyến.','Nguồn: [S1][S5][S7][S9][S10][S11][S13][S15][S16][S18]',{k:1});
 PP([960,890,960,270],'#FFD84D',36);PP([960,642,1070,518],'#FFD84D',36);
 [0,1,2,3,5,6].forEach((a,j)=>ga(960,890-j*124,96,a));ga(1070,518,86,4);
 const q=(n,l,y,h,t,u,v)=>{const x=l?96:1204;L(l?716:1204,y+h/2,u,v,'#DAD9B4',6);R(x,y,620,h,W);E(x+18,y+h/2-36,72,72,X4);T(x+18,y+h/2-36,72,72,''+n,40,W,{b:1,c:1});T(x+108,y+8,500,h-16,t,31,I,{b:1})};

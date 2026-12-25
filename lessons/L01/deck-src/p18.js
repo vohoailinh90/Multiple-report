@@ -1,9 +1,9 @@
-S('PAGE',18,D2,C2,X2,'Ảnh màu không phải bằng chứng nhân quả','fMRI đo dấu vết của máu, rồi suy ngược ra hoạt động nơron.','Nguồn: [S11][S12]',{k:1});
-R(1220,226,604,400,'#05181D',{s:W,w:10,r:24});nao(1340,250,350,'#7E8C93',W);E(1392,310,90,70,'#FF7A3D',{s:0});E(1417,325,45,40,'#FFE27A',{s:0});E(1540,290,70,60,'#FF7A3D',{s:0});T(1240,558,564,60,'Cái ta thấy: hình fMRI',34,W,{b:1,c:1});
+S('PAGE',18,D2,C2,X2,'Ảnh màu không phải bằng chứng nhân quả','fMRI đo thay đổi oxy trong máu, rồi suy ra hoạt động nơron.','Nguồn: [S11][S12]',{k:1});
+R(1220,226,604,400,'#05181D',{s:W,w:10,r:24});nao(1340,250,350,'#7E8C93',W,'#5F6C73');E(1392,310,90,70,'#FF7A3D',{s:0});E(1417,325,45,40,'#FFE27A',{s:0});E(1540,290,70,60,'#FF7A3D',{s:0});T(1240,558,564,60,'Cái ta thấy: hình fMRI',34,W,{b:1,c:1});
 E(96,266,300,300,W);for(let i=0;i<8;i++){const a=i*Math.PI/4;L(246,416,246+110*Math.cos(a),416+110*Math.sin(a),CG[5],12)}E(196,366,100,100,CG[5]);
 T(76,576,340,60,'Cái ta muốn biết',34,W,{b:1,c:1});
 R(560,316,480,200,'#F6C6C2',{s:W});T(580,326,440,180,'Tín hiệu BOLD\nThay đổi nồng độ hemoglobin mang oxy',34,I,{b:1,c:1});
-L(406,416,548,416,W,12,{a:1,z:40,d:1});L(1050,416,1204,416,W,12,{a:1,z:40});
+for(const x of [406,436,466])L(x,416,x+8,416,W,12);L(494,416,552,416,W,12,{a:1,z:40});L(1050,416,1204,416,W,12,{a:1,z:40});
 T(420,536,760,70,'Nét đứt: chỉ suy ra, không đo trực tiếp',30,'#FFD84D',{b:1,c:1});
 R(96,680,1040,260,W);T(120,690,992,50,'Dữ liệu tương quan cần bằng chứng hội tụ',36,X2,{b:1});
 B(130,760,400,150,'#F6C6C2','fMRI\ntương quan',34);T(540,790,80,90,'+',72,I,{b:1,c:1});B(630,760,470,150,'#CDEBD6','Thí nghiệm nhân quả\ntrên động vật',34);

@@ -1,11 +1,11 @@
 S('PAGE',36,D3,C3,X3,'Hỏng phần nào, vụng về kiểu đó','Dấu hiệu tổn thương tiểu não theo từng vùng.','Nguồn: [S4][S14]',{k:1});
-const r=[['Tiền đình','Khó đứng thẳng, khó giữ hướng nhìn. Rung giật nhãn cầu (nystagmus)'],['Tủy','Dáng đi dạng rộng, bước nhỏ. Với quá hoặc thiếu. Run khi cử động'],['Đại não','Khó làm chuỗi cử động khéo léo đã học, như chơi nhạc cụ']];
-r.forEach(([a,b],i)=>{const y=226+i*240;bi(96,y,230,216,4,a,36,{s:W});R(350,y,330,216,W);R(704,y,640,216,'#24404C',{s:'#C5D0D6'});T(728,y+10,592,196,b,35,W,{b:1})});
+const r=[['Tiểu não\ntiền đình','Khó đứng thẳng, khó giữ hướng nhìn. Rung giật nhãn cầu (nystagmus)'],['Tiểu não\ntủy','Dáng đi dạng rộng, bước nhỏ. Với quá hoặc thiếu. Run khi cử động'],['Tiểu não\nđại não','Khó làm chuỗi cử động khéo léo đã học, như chơi nhạc cụ']];
+r.forEach(([a,b],i)=>{const y=226+i*240;bi(96,y,230,216,4,a,34,{s:W});R(350,y,330,216,W);R(704,y,640,216,'#24404C',{s:'#C5D0D6'});T(728,y+10,592,196,b,35,W,{b:1})});
 L(400,420,630,400,I,10);R(500,300,56,104,CG[7],{a:22,r:24});E(530,238,62,62,'#F6D3B3');AA(470,330,60,150,210,CG[1],8);AA(600,330,60,-30,30,CG[1],8);
 L(515,480,515,668,'#9DB5B8',6,{d:1});for(let i=0;i<5;i++)E(i%2?600:390,484+i*36,56,28,CG[0],{w:4});
 for(let i=0;i<6;i++)R(380+i*46,740+(i==3?24:0),46,140,i==3?CG[1]:W,{r:0,w:4});for(const i of [0,1,3,4])R(412+i*46,740,28,80,I,{r:0,s:0});
 R(1380,226,444,696,W);T(1404,238,396,96,'Lỗi ở cùng bên với tổn thương',36,CG[1],{b:1,c:1});
 E(1526,350,152,152,'#F6D3B3',{w:6});R(1536,520,132,220,CG[7],{r:40,w:6});E(1540,420,56,60,CG[1],{w:5});
 L(1530,560,1450,680,CG[1],30);L(1674,560,1754,680,CG[7],30);L(1575,740,1560,870,CG[1],34);L(1629,740,1644,870,CG[7],34);
-L(1560,482,1470,630,CG[1],7,{d:1,a:1});T(1400,876,404,44,'đỏ: bên bị ảnh hưởng',28,I,{b:1,c:1});
+L(1550,486,1532,540,I,7,{a:1});T(1390,356,132,90,'chỗ tổn thương',26,CG[1],{b:1,c:1});T(1400,876,404,44,'đỏ: bên bị ảnh hưởng',28,I,{b:1,c:1});
 day(1,4);

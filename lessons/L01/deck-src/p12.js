@@ -1,5 +1,5 @@
 S('PAGE',12,D1,C1,X1,'Hai hệ đi hai đường tới cùng các cơ quan','Trái: đối giao cảm. Phải: giao cảm. Đọc theo thứ tự nhãn từ trên xuống trong hình.','Nguồn: [S7][S8]',{k:1});
-R(623,226,674,690,W,{w:4});M(626,229,668,684,'file_3WEEWANB7J8M5T67W75QDX9SSR',{fit:'contain',s:W,w:1});
+R(623,226,674,690,W,{w:4});M(646,245,628,652,'file_3WEEWANB7J8M5T67W75QDX9SSR',{fit:'contain',s:W,w:1});
 T(560,918,800,34,'Hình: OpenStax, CC BY-NC-SA; Hove & Martinez, Hình 4 (chương 2.4)',23,'#B9D3D1',{c:1});
 const c=(x,f,q,h,t,i)=>{R(x,226,480,430,f,{s:W});T(x+20,234,440,48,h,32,q,{b:1,c:1});T(x+24,288,440,360,t,i,q)};
 c(96,'#DCE9F7',I,'ĐỐI GIAO CẢM','Co đồng tử\nKích thích nước bọt\nLàm tim chậm\nCo phế quản\nKích thích tiêu hóa\nKích thích tiết mật\nLàm bàng quang co',34);

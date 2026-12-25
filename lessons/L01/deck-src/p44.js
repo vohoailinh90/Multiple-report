@@ -1,0 +1,10 @@
+S('PAGE',44,D4,C4,X4,'Điều cần nhớ: che chữ, nhìn số, tự kể lại','Tự kiểm tra: mỗi số là một ý. Kể được sáu ý là bạn đã đi hết tuyến.','Nguồn: [S1][S5][S7][S9][S11][S13][S15][S16][S18]',{k:1});
+PP([960,890,960,270],'#FFD84D',36);PP([960,642,1070,518],'#FFD84D',36);
+[0,1,2,3,5,6].forEach((a,j)=>ga(960,890-j*124,96,a));ga(1070,518,86,4);
+const q=(n,l,y,h,t,u,v)=>{const x=l?96:1204;L(l?716:1204,y+h/2,u,v,'#DAD9B4',6);R(x,y,620,h,W);E(x+18,y+h/2-36,72,72,X4);T(x+18,y+h/2-36,72,72,''+n,40,W,{b:1,c:1});T(x+108,y+8,500,h-16,t,31,I,{b:1})};
+q(6,0,226,190,'Định vị chức năng có thật, nhưng não làm việc theo mạng',1012,280);
+q(5,0,446,200,'Tiểu não sửa lỗi và học vận động. Vai trò nhận thức có nhiều bằng chứng, chưa phải "trung tâm"',1118,522);
+q(3,0,676,264,'Thân não: hành não, cầu não, não giữa. Chức năng sống còn, nhân dây sọ, đường dẫn truyền',1012,760);
+q(2,1,226,190,'Mỗi cách chụp não cho biết một điều. fMRI là dữ liệu tương quan',906,280);
+q(4,1,446,200,'Các nhóm nhân ở thân não tỏa chất dẫn truyền lên khắp não trước, góp phần giữ ta thức',906,560);
+q(1,1,676,264,'Trung ương: não, tủy sống. Ngoại biên: thân thể, tự chủ. Ba mặt cắt và các cặp hướng để đọc hình',906,884);

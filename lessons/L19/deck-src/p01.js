@@ -1,0 +1,16 @@
+P='PAGE';update(P,{background:I});
+T(96,56,1500,44,'Bài L19 · Transistor cho người mới: hình dạng, ký hiệu và dòng điện',30,Y,{b:1});
+T(96,108,1200,262,'Transistor: cái van\ncủa dòng điện',104,W,{f:1});
+T(96,384,1010,150,'Linh kiện ba chân nhỏ bằng hạt đậu làm sao vừa khuếch đại tín hiệu, vừa đóng ngắt được dòng điện lớn?',38,'#B9D3D1');
+const x=1420,y=760;
+R(x-30,410,60,260,GY,{s:W,r:0});
+R(x-250,330,500,104,O,{s:W,r:52,w:6});T(x-230,336,460,92,'Base / Gate',50,I,{b:1,c:1});
+T(x-330,262,660,54,'Lực nhỏ điều khiển',34,Y,{b:1,c:1});
+R(0,y-90,1300,180,D,{s:W,r:0,w:6});R(1540,y-90,380,180,U,{s:W,r:0,w:6});
+for(const i of[1275,1525])R(i,y-118,40,236,GY,{s:W,r:8,w:6});
+E(x-135,y-135,270,270,W,{s:W});
+L(x-85,y,x+55,y,D,34,{a:1,z:76});
+T(96,y-80,600,70,'Collector / Drain',50,W,{b:1});T(96,y,600,60,'Dòng lớn đi vào',34,W);
+for(const i of[720,900,1080])L(i,y,i+90,y,W,14,{a:1,z:44});
+T(1590,y-80,320,70,'Emitter /',44,W,{b:1});T(1590,y-28,320,60,'Source',44,W,{b:1});T(1590,y+26,320,50,'Dòng đi ra',32,W);
+T(96,930,1570,50,'Ba màu đi suốt bài: cam điều khiển, xanh dương vào, xanh lục ra (loại P: dòng đi ngược). Chiều quy ước: + sang −.',26,'#B9D3D1');

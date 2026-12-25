@@ -1,0 +1,12 @@
+S('PAGE',8,'#EFE8FB','CHƯƠNG 2 · BJT',Q,'PNP là NPN soi gương: kéo Base xuống mới bật','Emitter nối nguồn dương, nằm trên. Dòng chính đi từ Emitter sang Collector, dòng Base chảy ra.','Nguồn: [S5][S12]. Soi gương từ trên xuống dưới: cách nhớ của bài');
+R(96,226,1090,470,W,{sh:8});L(641,250,641,672,Q,8,{d:1});
+SY('bn',330,440,128,24);SY('bp',880,440,128,24);T(120,246,160,60,'NPN',44,Q,{f:1});T(1040,246,130,60,'PNP',44,Q,{f:1});
+L(560,330,560,540,D,18,{a:1,z:42});L(1110,330,1110,540,D,18,{a:1,z:42});
+T(116,630,500,50,'mũi tên chỉ ra ngoài',30,I,{b:1,c:1});T(661,630,500,50,'mũi tên chỉ vào trong',30,I,{b:1,c:1});
+M(96,724,160,212,'file_3T1FFZVGED9BD97CDJVVW2QP5S');T(280,724,290,56,'2N3906, TO-92',30,I,{b:1});T(280,784,290,100,'Ảnh: Mister rf,\nCC BY-SA 3.0,\ncắt từ ảnh [S12]',22,'#3E565A',{t:1});
+B(590,724,596,96,Y,'BẬT: Base thấp hơn Emitter ~0,6 V',30);B(590,840,596,96,GY,'TẮT: Base ngang điện áp Emitter',30);
+R(1226,226,598,710,I);T(1256,244,540,56,'Ví dụ bẫy: không tắt được',38,Y,{b:1});
+L(1270,840,1780,840,W,6);R(1310,360,150,480,U,{s:W,r:0});R(1570,640,150,200,O,{s:W,r:0});
+T(1310,480,150,110,'12 V',46,W,{f:1,c:1});T(1570,690,150,80,'5 V',46,I,{f:1,c:1});
+T(1500,372,300,90,'12 − 5: thiếu 7 V,\nBase vẫn thấp',30,W,{b:1,c:1});L(1645,480,1645,620,Y,8,{a:1,b:1,z:28});
+T(1270,852,230,70,'Emitter:\nnguồn của tải',26,W,{c:1});T(1520,852,250,70,'Base: vi điều\nkhiển mức cao',26,W,{c:1});

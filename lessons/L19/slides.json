@@ -3,7 +3,23 @@
  "subtitle": "Kỹ thuật · Bài L19",
  "slides": [
   {
-   "title": "Transistor: tay van nhỏ điều khiển dòng điện lớn",
+   "title": "Mục lục",
+   "section": "Transistor là gì và để làm gì",
+   "sources": [],
+   "bullets": [
+    "LÀM QUEN: Cái van, hai họ, các kiểu vỏ",
+    "BJT: NPN và PNP: mở bằng dòng Base",
+    "FET: MOSFET, JFET: mở bằng điện áp Gate",
+    "SO SÁNH: BJT hay MOSFET, bốn ký hiệu cạnh nhau",
+    "THỰC HÀNH: Đo bằng đồng hồ, ứng dụng, tự kiểm tra"
+   ],
+   "layout": "contents",
+   "tone": "light",
+   "chapter": "Mục lục",
+   "notes": "Bài đi theo một hình ảnh duy nhất: cái van trên đường ống. Chương một làm quen với cái van, hai họ transistor và các kiểu vỏ ngoài đời. Chương hai là BJT, họ mở bằng dòng điện ở Base, gồm NPN và PNP. Chương ba là FET, họ mở bằng điện áp ở Gate, gồm MOSFET kênh N, kênh P và JFET. Chương bốn đặt hai họ cạnh nhau và gom bốn ký hiệu vào một bảng. Chương năm là thực hành: đo bằng đồng hồ vạn năng, xem ứng dụng và tự kiểm tra. Ba màu giữ nguyên trong cả bài: cam là chân điều khiển Base hoặc Gate, xanh dương là Collector hoặc Drain, xanh lục là Emitter hoặc Source."
+  },
+  {
+   "title": "Vặn nhẹ tay van, dòng điện lớn đổi theo",
    "section": "Transistor là gì và để làm gì",
    "sources": [
     "S1",
@@ -11,17 +27,19 @@
     "S4"
    ],
    "bullets": [
-    "Điều khiển: Base (BJT) hoặc Gate (FET), màu cam",
-    "Dòng vào: Collector hoặc Drain, màu xanh dương",
-    "Dòng ra: Emitter hoặc Source, màu xanh lục"
+    "Điều khiển: Base hoặc Gate, lực nhỏ",
+    "Vào: Collector hoặc Drain",
+    "Ra: Emitter hoặc Source",
+    "Khuếch đại: dòng lớn bám theo tín hiệu nhỏ",
+    "Đóng / ngắt: công tắc điện tử, chỉ bật hoặc tắt"
    ],
-   "notes": "Mở bài bằng hình ảnh quen thuộc: một cái van nước. Bạn xoay tay van bằng một lực rất nhỏ, còn dòng nước chảy trong ống thì lớn hơn nhiều. Transistor làm đúng việc đó với dòng điện: tín hiệu nhỏ ở một chân quyết định dòng lớn giữa hai chân còn lại. Từ đó có hai công dụng. Khuếch đại: dòng lớn bám theo tín hiệu nhỏ một cách liên tục. Đóng ngắt: tín hiệu nhỏ chỉ có hai trạng thái, bật hoặc tắt, và transistor đóng vai công tắc điện tử. Chỗ dễ nhầm: tên chân khác nhau giữa BJT và FET, nhưng vai trò giống nhau, nên deck dùng đúng một màu cho mỗi vai trò, cam cho chân điều khiển, xanh dương cho chân dòng vào, xanh lục cho chân dòng ra.",
-   "layout": "explainer",
+   "notes": "Hãy hình dung một cái van nước. Bạn xoay tay van bằng một lực rất nhỏ, còn dòng nước trong ống lớn hơn nhiều và đổi theo. Transistor làm đúng việc đó với dòng điện: tín hiệu nhỏ ở một chân quyết định dòng lớn giữa hai chân còn lại. Van nước chỉ là phép so sánh; trong bài, van mở nghĩa là transistor dẫn. Có hai công dụng. Khuếch đại: dòng lớn bám theo tín hiệu nhỏ một cách liên tục. Đóng ngắt: transistor đóng vai công tắc điện tử, chỉ bật hoặc tắt. Chỗ dễ nhầm: tên chân khác nhau giữa hai họ BJT và FET (trang sau), nhưng vai trò giống nhau, nên cả bài dùng một màu cho mỗi vai trò. Chiều dòng điện là chiều quy ước, từ cực dương sang cực âm.",
+   "layout": "flow",
    "tone": "light",
-   "body": "**Transistor** là linh kiện bán dẫn ba chân: tín hiệu nhỏ ở **cực điều khiển** quyết định dòng điện lớn giữa hai cực còn lại [S1]. Nó **khuếch đại** tín hiệu hoặc **đóng/ngắt** như công tắc điện tử [S1][S3]. Giống một **van nước**: xoay nhẹ tay van, dòng nước lớn đổi theo [S4]. Bài này đi qua NPN, PNP, MOSFET kênh N, kênh P và JFET."
+   "chapter": "LÀM QUEN"
   },
   {
-   "title": "Bản đồ phân loại: BJT, MOSFET và JFET",
+   "title": "Hai họ lớn: một họ mở bằng dòng, một họ bằng áp",
    "section": "Bản đồ phân loại",
    "sources": [
     "S1",
@@ -30,17 +48,18 @@
     "S4"
    ],
    "bullets": [
-    "Transistor: hai họ lớn, BJT và FET",
-    "BJT: NPN và PNP, điều khiển bằng dòng Base",
-    "MOSFET: kênh N và kênh P, điều khiển bằng điện áp Gate",
-    "JFET: kênh N và kênh P, thường dẫn khi VGS bằng 0"
+    "BJT: mở bằng DÒNG Base; NPN và PNP",
+    "FET: mở bằng ĐIỆN ÁP Gate",
+    "MOSFET: cổng cách điện bằng oxit; kênh N và kênh P",
+    "JFET: thường dẫn khi VGS = 0; kênh N và kênh P"
    ],
    "notes": "Đây là tấm bản đồ để bạn không lạc: transistor chia làm hai họ. Họ thứ nhất là BJT, transistor lưỡng cực, có hai loại NPN và PNP. Họ thứ hai là FET, transistor hiệu ứng trường, gồm MOSFET và JFET, mỗi loại lại có kênh N và kênh P. Bốn loại chính bài sẽ vẽ đi vẽ lại là NPN, PNP, MOSFET kênh N và MOSFET kênh P; JFET chỉ nói ngắn gọn. Chỗ dễ nhầm: MOSFET còn có loại suy giảm, nhưng loại hay gặp khi làm công tắc là loại tăng cường, mặc định tắt, nên bài chỉ vẽ loại đó. JFET thì ngược lại, thường dẫn sẵn khi điện áp Gate bằng không. Cách điều khiển là ranh giới dễ nhớ nhất giữa hai họ: BJT điều khiển bằng dòng, FET bằng điện áp.",
    "layout": "connection-diagram",
-   "tone": "light"
+   "tone": "dark",
+   "chapter": "LÀM QUEN"
   },
   {
-   "title": "Hình dạng thực tế: các kiểu vỏ hay gặp",
+   "title": "Nhìn vỏ chưa biết chân: phải đọc mã trên thân",
    "section": "Hình dạng thực tế và cách nhận biết chân",
    "sources": [
     "S1",
@@ -52,14 +71,15 @@
     "S18"
    ],
    "bullets": [
-    "TO-92: nhựa nhỏ, ba chân thẳng hàng, cho tín hiệu nhỏ",
-    "SOT-23: dán bề mặt (SMD), nhỏ nhất trong ảnh",
-    "TO-220 xuyên lỗ và D2PAK dán bề mặt: vỏ công suất",
-    "Thứ tự chân: mỗi loại một kiểu, xem datasheet"
+    "TO-92, SOT-23, TO-220 (tai bắt tản nhiệt), D2PAK dán (que diêm làm thước)",
+    "2N3906, vỏ TO-92: phát, gốc, thu (E, B, C)",
+    "IRLZ24N, vỏ TO-220: cổng, máng, nguồn (G, D, S)",
+    "Mỗi mã một kiểu xếp chân: luôn mở datasheet (tờ thông số) của đúng mã đó"
    ],
-   "notes": "Ngoài đời, transistor không mang nhãn BJT hay MOSFET mà mang một kiểu vỏ. TO-92 là viên nhựa nửa hình trụ với ba chân thẳng hàng, dùng cho tín hiệu nhỏ. SOT-23 là phiên bản dán bề mặt, nhỏ hơn nhiều, nhìn ảnh so sánh sẽ thấy. TO-220 là vỏ công suất xuyên lỗ có tai kim loại để bắt tản nhiệt; D2PAK là họ hàng dán bề mặt của nó, ảnh có que diêm làm thước đo. Chỗ dễ nhầm và cần nhớ nhất: thứ tự chân không chung cho mọi linh kiện cùng vỏ. Con 2N3906 trong ảnh in sẵn chữ EBC trên thân; linh kiện khác trong cùng vỏ TO-92 có thể xếp chân khác. Luôn đối chiếu mã ghi trên thân với datasheet.",
+   "notes": "Ngoài đời, transistor không mang nhãn BJT hay MOSFET mà mang một kiểu vỏ. TO-92 là viên nhựa nửa hình trụ với ba chân thẳng hàng, dùng cho tín hiệu nhỏ. SOT-23 là phiên bản dán bề mặt, nhỏ hơn nhiều, nhìn ảnh so sánh sẽ thấy; hai linh kiện lớn trong cùng ảnh là TO-126 và TO-3. TO-220 là vỏ công suất xuyên lỗ có tai kim loại để bắt tản nhiệt; D2PAK là họ hàng dán bề mặt của nó, ảnh có que diêm làm thước đo. Tấm kim loại thường nối điện với Drain hoặc Collector, nên đọc datasheet trước khi bắt chung lên tản nhiệt. Chỗ dễ nhầm và cần nhớ nhất: thứ tự chân không chung cho mọi linh kiện cùng vỏ. Con 2N3906 trong ảnh in sẵn chữ EBC trên thân; linh kiện khác trong cùng vỏ TO-92 có thể xếp chân khác. Luôn đối chiếu mã ghi trên thân với datasheet.",
    "layout": "figure",
    "tone": "light",
+   "chapter": "LÀM QUEN",
    "images": [
     {
      "file": "images/so-sanh-vo.jpg",
@@ -82,21 +102,22 @@
    ]
   },
   {
-   "title": "BJT NPN: dòng Base nhỏ mở dòng Collector lớn",
+   "title": "NPN: dòng nhỏ vào Base thì van mở",
    "section": "BJT NPN",
    "sources": [
     "S5",
     "S11"
    ],
    "bullets": [
-    "Base (B): cực điều khiển, màu cam",
-    "Collector (C): dòng chính vào, xanh dương",
-    "Emitter (E): dòng ra, mũi tên chỉ ra ngoài, xanh lục"
+    "Mũi tên Emitter chỉ RA ngoài: NPN = Not Pointing iN",
+    "VBE vượt ngưỡng ≈ 0,6 V: DẪN",
+    "Dưới ngưỡng: NGẮT"
    ],
-   "notes": "Ảnh thật là BC547, một NPN vỏ TO-92, đặt cạnh ký hiệu mạch. Ký hiệu có ba nét: Base ở bên trái, Collector ở trên, Emitter ở dưới với mũi tên chỉ ra ngoài. Mẹo nhớ: NPN là không chỉ vào trong. Cách điều khiển: đưa một dòng nhỏ vào Base. Khi điện áp Base so với Emitter vượt ngưỡng khoảng sáu phần mười vôn, mối nối Base–Emitter dẫn và dòng chính chảy từ Collector sang Emitter. Nhiều giáo trình làm tròn ngưỡng này thành 0,7 vôn; giá trị thật thay đổi theo linh kiện và nhiệt độ. Dưới ngưỡng, transistor ngắt. Chỗ dễ nhầm: điều khiển NPN bằng điện áp mà quên điện trở Base, dòng Base sẽ không được giới hạn.",
+   "notes": "Ảnh thật là BC547, một NPN vỏ TO-92, đặt cạnh ký hiệu mạch. Ký hiệu có ba nét: Base ở bên trái, Collector ở trên, Emitter ở dưới với mũi tên chỉ ra ngoài. Mẹo nhớ: NPN là không chỉ vào trong. Cách điều khiển: đưa một dòng nhỏ vào Base. Khi điện áp Base so với Emitter vượt ngưỡng khoảng sáu phần mười vôn, mối nối Base–Emitter dẫn và dòng chính chảy từ Collector sang Emitter. Nhiều giáo trình làm tròn ngưỡng này thành 0,7 vôn; giá trị thật thay đổi theo linh kiện và nhiệt độ. Dưới ngưỡng, transistor ngắt. Cột màu cam bên phải là điện áp Base–Emitter dâng lên: chưa tới vạch thì van đóng, vượt vạch thì van mở. Chỗ dễ nhầm: quên điện trở Base thì dòng Base không được giới hạn.",
    "layout": "annotated-figure",
    "tone": "dark",
-   "body": "NPN bật bằng **dòng** chảy vào **Base**. Khi **VBE** vượt khoảng **0,6 V** (nhiều giáo trình làm tròn 0,7 V) [S5], dòng chính chảy từ Collector sang Emitter; dưới ngưỡng thì ngắt. Mẹo nhớ: mũi tên NPN \"không chỉ vào trong\" [S5]. Ảnh: BC547, vỏ TO-92 [S11].",
+   "chapter": "BJT",
+   "body": "Base là cực gốc, Collector là cực thu, Emitter là cực phát. VBE: điện áp giữa Base và Emitter. Dòng nhỏ vào Base mở **dòng lớn** từ Collector sang Emitter [S5]. Nhiều giáo trình làm tròn 0,7 V; đổi theo linh kiện, nhiệt độ [S5]. Ảnh: BC547, vỏ TO-92 [S11].",
    "images": [
     {
      "file": "images/bc547.jpg",
@@ -107,39 +128,40 @@
    ]
   },
   {
-   "title": "NPN: IB nhỏ điều khiển IC lớn",
+   "title": "1 phần ở Base kéo theo 100 phần ở Collector",
    "section": "BJT NPN",
    "sources": [
     "S2",
     "S5"
    ],
    "bullets": [
-    "IB nhỏ chảy vào Base (mũi tên cam mảnh)",
-    "IC lớn chảy từ Collector sang Emitter (mũi tên xanh dương đậm)",
-    "IC ≈ β × IB trong vùng khuếch đại",
-    "IE = IC + IB: cả hai dòng ra khỏi Emitter",
-    "Ví dụ giả định: β = 100, IB = 1 mA cho IC = 100 mA"
+    "IB nhỏ = 1 mA vào Base, qua điện trở Base RB (bắt buộc có)",
+    "× β (100, giả định): IC = 100 mA qua tải LED (kèm điện trở) hoặc relay",
+    "Cùng ra Emitter: IE = IC + IB = 101 mA",
+    "IC ≈ β × IB. Làm công tắc thì cấp dư IB"
    ],
-   "notes": "Sơ đồ này là mạch ví dụ bật tắt LED hoặc relay. Tải nối giữa nguồn dương và Collector, Emitter nối đất, tín hiệu từ vi điều khiển đi qua điện trở Base vào Base. Dòng Base nhỏ, vẽ bằng mũi tên cam mảnh; dòng Collector lớn, vẽ bằng mũi tên xanh dương đậm; hai dòng gặp nhau và cùng ra khỏi Emitter, nên IE bằng IC cộng IB. Trong vùng khuếch đại, IC xấp xỉ beta nhân IB. Ví dụ với số giả định: beta một trăm và IB một miliampe cho IC một trăm miliampe. Chỗ dễ nhầm: beta không phải hằng số cố định, nên khi dùng làm công tắc người ta cấp dòng Base dư để transistor bão hòa. Với cuộn relay, thêm diode bảo vệ song song cuộn dây.",
+   "notes": "Bên trái là mạch bật tắt LED hoặc relay. Tải nối giữa nguồn dương và Collector, Emitter nối đất, nên gọi là công tắc phía thấp (low-side). Tín hiệu từ vi điều khiển đi qua điện trở Base rồi vào Base; điện trở này bắt buộc để giới hạn dòng. Bên phải là tỷ lệ hai dòng vẽ bằng diện tích: một ô cam so với một trăm ô xanh. Đây là ví dụ với số giả định: beta một trăm, IB một miliampe thì IC một trăm miliampe, và IE một trăm lẻ một miliampe. Chỗ dễ nhầm: beta không phải hằng số, nó đổi theo linh kiện và điều kiện làm việc. Vì vậy khi dùng làm công tắc người ta cấp dòng Base dư để transistor bão hòa. Với cuộn relay, nên thêm diode bảo vệ song song cuộn dây.",
    "layout": "flow",
-   "tone": "light"
+   "tone": "light",
+   "chapter": "BJT"
   },
   {
-   "title": "BJT PNP: ngược chiều NPN, kéo Base xuống để bật",
+   "title": "PNP là NPN soi gương: kéo Base xuống mới bật",
    "section": "BJT PNP",
    "sources": [
     "S5",
     "S12"
    ],
    "bullets": [
-    "Mũi tên ở Emitter chỉ vào trong",
-    "Dòng chính chảy từ Emitter sang Collector",
-    "Bật: kéo Base thấp hơn Emitter khoảng 0,6 V"
+    "BẬT: Base thấp hơn Emitter ~0,6 V",
+    "TẮT: Base ngang điện áp Emitter",
+    "Ví dụ bẫy: nguồn tải 12 V, Base chỉ lên 5 V: không tắt được"
    ],
-   "notes": "PNP là bản đảo cực của NPN, và chính vì vậy nó hay làm người mới rối. Mũi tên ở Emitter chỉ vào trong. Dòng chính chảy từ Emitter sang Collector, và dòng Base chảy ra khỏi Base thay vì chảy vào. Emitter nối nguồn dương, nên để bật phải kéo Base xuống thấp hơn Emitter khoảng sáu phần mười vôn; muốn tắt thì đưa Base về xấp xỉ điện áp Emitter. Tải thường nối giữa Collector và đất, nên PNP là công tắc phía cao. Chỗ dễ nhầm, tài liệu SparkFun nêu rõ: nếu nguồn của tải cao hơn mức cao của tín hiệu điều khiển, ví dụ vi điều khiển 5 V điều khiển tải 12 V, Base không bao giờ lên đủ cao để tắt PNP.",
+   "notes": "PNP là bản đảo cực của NPN, và chính vì vậy nó hay làm người mới rối. Mũi tên ở Emitter chỉ vào trong. Dòng chính chảy từ Emitter sang Collector, và dòng Base chảy ra khỏi Base thay vì chảy vào. Emitter nối nguồn dương, nên để bật phải kéo Base xuống thấp hơn Emitter khoảng sáu phần mười vôn; muốn tắt thì đưa Base về xấp xỉ điện áp Emitter. Tải thường nối giữa Collector và đất, nên PNP là công tắc phía cao. Chỗ dễ nhầm, tài liệu SparkFun nêu rõ: nếu nguồn của tải cao hơn mức cao của tín hiệu điều khiển, ví dụ vi điều khiển 5 V điều khiển tải 12 V, Base không bao giờ lên đủ cao để tắt PNP. Hai cột bên phải vẽ đúng tỷ lệ 12 và 5; con số thiếu 7 V do người viết tự trừ.",
    "layout": "annotated-figure",
    "tone": "light",
-   "body": "**PNP** là bản đảo cực của NPN [S5]. **Emitter** nối nguồn dương, dòng chính chảy từ Emitter sang **Collector**, dòng Base chảy **ra khỏi** Base. Kéo Base thấp hơn Emitter khoảng 0,6 V thì bật; đưa Base về điện áp Emitter thì tắt [S5]. Ảnh: 2N3906, vỏ TO-92 [S12].",
+   "chapter": "BJT",
+   "body": "Emitter nối nguồn dương, nằm trên. Dòng chính đi từ Emitter sang Collector, dòng Base chảy ra [S5]. NPN: mũi tên chỉ ra ngoài. PNP: **mũi tên chỉ vào trong** [S5]. Soi gương từ trên xuống dưới là cách nhớ của bài. Ảnh: 2N3906, TO-92 [S12].",
    "images": [
     {
      "file": "images/pnp-2n3906.jpg",
@@ -150,21 +172,22 @@
    ]
   },
   {
-   "title": "MOSFET kênh N: điều khiển bằng điện áp, gần như không tốn dòng Gate",
+   "title": "MOSFET kênh N: mở bằng điện áp, gần như không tốn dòng",
    "section": "MOSFET kênh N",
    "sources": [
     "S3",
     "S15"
    ],
    "bullets": [
-    "Gate (G): cổng cách điện, màu cam",
-    "Drain (D): dòng vào, xanh dương. Source (S): dòng ra, xanh lục",
-    "Bật khi VGS > Vth (Gate dương hơn Source)",
-    "Ở DC gần như không có dòng Gate; cổng vẫn có điện dung"
+    "Khe này là lớp oxit cách điện. DC: gần như không có dòng Gate",
+    "VGS = 0: TẮT, chưa có kênh. VGS vượt Vth: mới BẮT ĐẦU dẫn",
+    "VGS đủ mức ghi ở datasheet: BẬT HẲN, RDS(on) nhỏ",
+    "Đừng chọn chỉ theo Vth: hãy xem RDS(on), điện trở khi bật, ở mức VGS bạn có"
    ],
    "notes": "Ảnh thật là IRFIBC30, một MOSFET kênh N công suất trong vỏ TO-220 fullpak, thân nhựa bọc kín. MOSFET có ba chân Gate, Drain và Source. Điểm khác BJT: cổng được cách điện bằng lớp oxit, nên chỉ điện áp giữa Gate và Source quyết định độ dẫn điện. Khi VGS vượt ngưỡng Vth, một lớp đảo hình thành và kênh dẫn nối Drain với Source. Vì cổng cách điện nên ở trạng thái tĩnh gần như không có dòng Gate; tuy vậy cổng có điện dung, nên khi đóng ngắt nhanh vẫn cần dòng nạp xả ngắn. Chỗ dễ nhầm: Vth chỉ là ngưỡng bắt đầu dẫn. Để bật hẳn, datasheet ghi điện trở RDS(on) ở một mức VGS cụ thể, nên đừng chọn linh kiện chỉ theo Vth.",
    "layout": "figure",
    "tone": "light",
+   "chapter": "FET",
    "images": [
     {
      "file": "images/irfibc30.jpg",
@@ -175,39 +198,41 @@
    ]
   },
   {
-   "title": "N-MOSFET làm công tắc phía thấp (low-side)",
+   "title": "N-MOSFET canh ở phía thấp, sát đất (low-side)",
    "section": "MOSFET kênh N",
    "sources": [
     "S3",
     "S10"
    ],
    "bullets": [
-    "Source nối đất; tải nối giữa nguồn dương và Drain",
-    "VGS > Vth: kênh hình thành, dòng ID chảy từ Drain sang Source",
-    "Gate điều khiển bằng điện áp, qua một điện trở nhỏ",
-    "Điện trở kéo xuống giữa Gate và Source giữ MOSFET tắt khi để hở",
-    "Chọn loại logic-level nếu điều khiển bằng 3,3 V hoặc 5 V"
+    "TẮT: VGS thấp, chưa có kênh, đèn tối",
+    "BẬT: VGS đủ cao, trên Vth, đèn sáng, ID chảy từ Drain sang Source",
+    "Điện trở nhỏ ở Gate: hạn chế dòng nạp cổng",
+    "Điện trở kéo xuống: chân điều khiển để hở thì vẫn tắt",
+    "Vi điều khiển 3,3 V hoặc 5 V: chọn loại logic-level (bật hẳn ở VGS thấp)"
    ],
-   "notes": "Đây là mạch ví dụ chuẩn của MOSFET kênh N: công tắc phía thấp. Source nối đất, tải nối giữa nguồn dương và Drain, tín hiệu điều khiển đi vào Gate. Khi VGS vượt ngưỡng đủ lớn, kênh hình thành và dòng ID chảy từ Drain sang Source, vẽ bằng mũi tên xanh dương đậm; đường điều khiển ở Gate vẽ màu cam và gần như không mang dòng ở trạng thái tĩnh. Ở trạng thái bật, giữa Drain và Source MOSFET xử sự như một điện trở nhỏ RDS(on). Thực hành thiết kế thông dụng: một điện trở nhỏ nối tiếp Gate để hạn chế dòng nạp cổng, và một điện trở kéo xuống giữa Gate và Source để giữ MOSFET tắt khi chân điều khiển để hở. Với vi điều khiển 3,3 V hoặc 5 V, chọn loại logic-level.",
+   "notes": "Hai hình là cùng một mạch ở hai trạng thái tắt và bật. Đây là mạch ví dụ của MOSFET kênh N: công tắc phía thấp. Source nối đất, tải nối giữa nguồn dương và Drain, tín hiệu điều khiển đi vào Gate. Khi VGS vượt ngưỡng đủ lớn, kênh hình thành và dòng ID chảy từ Drain sang Source, vẽ bằng mũi tên xanh dương đậm; đường điều khiển ở Gate vẽ màu cam và gần như không mang dòng ở trạng thái tĩnh. Ở trạng thái bật, giữa Drain và Source MOSFET xử sự như một điện trở nhỏ RDS(on). Thực hành thiết kế thông dụng: một điện trở nhỏ nối tiếp Gate để hạn chế dòng nạp cổng, và một điện trở kéo xuống giữa Gate và Source để giữ MOSFET tắt khi chân điều khiển để hở. Với vi điều khiển 3,3 V hoặc 5 V, chọn loại logic-level.",
    "layout": "flow",
-   "tone": "dark"
+   "tone": "dark",
+   "chapter": "FET"
   },
   {
-   "title": "MOSFET kênh P: bật khi VGS âm, hợp làm công tắc phía cao",
+   "title": "MOSFET kênh P: ở phía cao, kéo Gate xuống để bật",
    "section": "MOSFET kênh P",
    "sources": [
     "S3",
     "S14"
    ],
    "bullets": [
-    "Mũi tên trên đường Source chỉ ra ngoài",
-    "Dòng ID chảy từ Source sang Drain",
-    "Bật khi Gate thấp hơn Source quá |Vth|"
+    "Mũi tên chỉ RA ngoài kênh",
+    "Gate ngang Source, VGS ≈ 0: TẮT",
+    "Gate thấp hẳn, VGS âm: BẬT; tải vẫn nối đất",
+    "Nguồn cao: kiểm tra VGS tối đa trong datasheet"
    ],
-   "notes": "MOSFET kênh P là bản đảo cực của kênh N, giống như PNP so với NPN. Mũi tên chỉ ra ngoài. Source nối nguồn dương, Drain nối tải, tải nối đất: đó là công tắc phía cao, tiện vì tải vẫn nối đất. Kéo Gate xuống thấp hơn Source quá ngưỡng thì bật, nghĩa là VGS âm; đưa Gate về bằng điện áp Source thì VGS bằng không và MOSFET tắt. Ảnh thật là IRFI9540, kênh P trong vỏ TO-220 fullpak, nhìn ngoài rất giống IRFIBC30 của kênh N: chỉ mã ghi trên thân phân biệt được. Chỗ dễ nhầm: khi nguồn cao, hãy kiểm tra điện áp VGS tối đa cho phép trong datasheet trước khi kéo Gate xuống đất.",
-   "layout": "annotated-figure",
+   "notes": "MOSFET kênh P là bản đảo cực của kênh N, giống như PNP so với NPN. Mũi tên chỉ ra ngoài kênh. Source nối nguồn dương, Drain nối tải, tải nối đất: đó là công tắc phía cao (high-side), tiện vì tải vẫn nối đất. Hình bên phải là thang điện áp: khi Gate ngang mức Source thì VGS xấp xỉ không và MOSFET tắt; kéo Gate xuống thấp hơn Source quá ngưỡng thì VGS âm và MOSFET bật. Ảnh thật là IRFI9540, kênh P trong vỏ TO-220 fullpak, thân nhựa bọc kín. So hai ảnh trong bài, nó rất giống IRFIBC30 của kênh N, nên phải đọc mã trên thân. Chỗ dễ nhầm: khi nguồn cao, hãy kiểm tra điện áp VGS tối đa cho phép trong datasheet trước khi kéo Gate xuống đất.",
+   "layout": "figure",
    "tone": "light",
-   "body": "**MOSFET kênh P** là bản đảo cực của kênh N [S3]. **Source** nối nguồn dương, **Drain** nối tải. Kéo Gate thấp hơn Source quá ngưỡng thì bật (**VGS âm**); đưa Gate về điện áp Source thì tắt. Ảnh: IRFI9540, vỏ TO-220 fullpak [S14].",
+   "chapter": "FET",
    "images": [
     {
      "file": "images/irfi9540.jpg",
@@ -218,37 +243,39 @@
    ]
   },
   {
-   "title": "Cấu trúc bán dẫn: kênh N dẫn bằng electron, kênh P dẫn bằng lỗ trống",
+   "title": "Bổ đôi MOSFET: Gate kéo hạt lên, xây cây cầu",
    "section": "MOSFET kênh P",
    "sources": [
     "S3"
    ],
    "bullets": [
-    "Kênh N: đế loại P, hai vùng N+; Gate dương kéo electron lên mặt thành kênh N",
-    "Kênh P: đế loại N, hai vùng P+; Gate âm kéo lỗ trống (hole) lên mặt thành kênh P",
-    "Kênh N dẫn bằng electron",
-    "Kênh P dẫn bằng lỗ trống"
+    "Kênh N: Gate DƯƠNG kéo electron lên sát lớp oxit",
+    "Kênh N: đế loại P, hai vùng N; dòng chảy nhờ electron",
+    "Kênh P: Gate ÂM kéo lỗ trống lên sát lớp oxit",
+    "Kênh P: đế loại N, hai vùng P; dòng chảy nhờ lỗ trống"
    ],
-   "notes": "Hình này nhìn vào bên trong lát cắt của hai MOSFET. Kênh N xây trên đế loại P, có hai vùng N cộng ở Source và Drain. Đặt điện áp dương lên Gate, các electron bị kéo lên sát lớp oxit và tạo thành kênh loại N nối hai vùng N: dòng chảy nhờ electron. Kênh P xây ngược lại: đế loại N, hai vùng P cộng, điện áp Gate âm kéo lỗ trống lên bề mặt tạo kênh loại P. Lỗ trống không phải hạt vật chất đi chuyển, mà là chỗ thiếu electron, nhưng để học thì cứ coi như hạt mang điện dương. Chỗ dễ nhầm: hình vẽ chỉ là sơ đồ giản lược dựng từ mô tả của Wikipedia; không đại diện cho cấu trúc thật của mọi linh kiện.",
+   "notes": "Hình này nhìn vào bên trong lát cắt của hai MOSFET. Kênh N xây trên đế loại P, có hai vùng N ở Source và Drain. Đặt điện áp dương lên Gate, các electron bị kéo lên sát lớp oxit và tạo thành kênh loại N nối hai vùng N: dòng chảy nhờ electron. Kênh P xây ngược lại: đế loại N, hai vùng P, điện áp Gate âm kéo lỗ trống lên bề mặt tạo kênh loại P. Lỗ trống là chỗ thiếu electron; để học, có thể coi nó như hạt mang điện dương. Cây cầu là cách ví của bài cho kênh dẫn. Chỗ dễ nhầm: hình vẽ chỉ là sơ đồ giản lược dựng từ mô tả của Wikipedia; không đại diện cho cấu trúc thật của mọi linh kiện.",
    "layout": "two-column-comparison",
-   "tone": "light"
+   "tone": "dark",
+   "chapter": "FET"
   },
   {
-   "title": "JFET: thường dẫn, bóp kênh bằng điện áp Gate",
+   "title": "JFET mở sẵn: muốn bớt dòng thì bóp ống",
    "section": "JFET",
    "sources": [
     "S4",
     "S16"
    ],
    "bullets": [
-    "Điều khiển bằng điện áp, không cần dòng phân cực",
-    "Thường dẫn khi VGS bằng 0",
-    "Gate phân cực ngược làm kênh bị bóp; đến pinch-off thì ngừng dẫn",
-    "Kênh N: mũi tên ở Gate chỉ vào kênh; trở kháng vào lớn"
+    "VGS = 0: DẪN sẵn, ống mở rộng",
+    "Gate phân cực ngược: kênh hẹp lại, dòng GIẢM",
+    "Đến điện áp thắt kênh (pinch-off): dòng NGỪNG",
+    "Không cần dòng phân cực. Trở kháng vào lớn, có tài liệu nêu cỡ 10¹⁰ Ω"
    ],
-   "notes": "JFET là một trong những FET đơn giản nhất. Nó là một kênh bán dẫn dài với hai tiếp xúc ở hai đầu, Source và Drain, và một mối nối p–n làm Gate. Hình ảnh quen thuộc là cái vòi: bóp ống thì nước chảy ít đi. Với JFET, đặt điện áp ngược lên Gate thì lớp nghèo mở rộng và bóp kênh; đến điện áp pinch-off thì dòng Drain–Source ngừng. Khác MOSFET tăng cường, JFET thường dẫn sẵn khi VGS bằng không. Với kênh N, Gate âm hơn Source làm dòng giảm. Trở kháng vào lớn. Ảnh thật là một JFET vỏ TO-92, thân ghi K170. Chỗ dễ nhầm: đừng phân cực thuận mối nối Gate, vì lúc đó nó hoạt động như một diode.",
+   "notes": "JFET là một trong những FET đơn giản nhất. Nó là một kênh bán dẫn dài với hai tiếp xúc ở hai đầu, Source và Drain, và một mối nối p–n làm Gate. Hình ảnh quen thuộc là cái vòi: bóp ống thì nước chảy ít đi. Với JFET, đặt điện áp ngược lên Gate thì lớp nghèo mở rộng và bóp kênh; đến điện áp pinch-off thì dòng Drain–Source ngừng. Khác MOSFET tăng cường, JFET thường dẫn sẵn khi VGS bằng không. Với kênh N, Gate âm hơn Source làm dòng giảm. Trở kháng vào lớn, có tài liệu nêu cỡ 10^10 ôm. Ảnh thật là một JFET vỏ TO-92, thân ghi K170. Chỗ dễ nhầm: với MOSFET tăng cường, tăng điện áp Gate để mở; với JFET, đặt điện áp ngược để đóng bớt. JFET dùng làm công tắc, điện trở điều khiển bằng điện áp hoặc trong mạch khuếch đại.",
    "layout": "figure",
    "tone": "light",
+   "chapter": "FET",
    "images": [
     {
      "file": "images/jfet-k170.jpg",
@@ -259,7 +286,7 @@
    ]
   },
   {
-   "title": "BJT và MOSFET: năm tiêu chí so sánh",
+   "title": "BJT hay MOSFET? So năm điểm rồi chọn van",
    "section": "So sánh BJT và MOSFET",
    "sources": [
     "S2",
@@ -269,51 +296,56 @@
     "S10"
    ],
    "bullets": [
-    "Điều khiển bằng: dòng Base (BJT) · điện áp Gate (MOSFET)",
-    "Trở kháng vào: thấp hơn, cần dòng Base (BJT) · rất cao ở DC (MOSFET)",
-    "Tốc độ chuyển mạch: chậm hơn (BJT) · nhanh, đơn cực (MOSFET công suất)",
-    "Tổn hao: sụt áp VCE(sat) (BJT) · điện trở RDS(on) (MOSFET)",
-    "Ứng dụng: khuếch đại tín hiệu nhỏ (BJT) · công tắc công suất, động cơ, CMOS (MOSFET)"
+    "Điều khiển: DÒNG vào Base (BJT) · ĐIỆN ÁP ở Gate (MOSFET)",
+    "Trở kháng vào: thấp hơn, phải cấp dòng Base (BJT) · rất cao ở DC, cổng có điện dung (MOSFET)",
+    "Đóng ngắt: chậm hơn, chờ xả điện tích đọng (BJT) · loại công suất rất nhanh (MOSFET)",
+    "Tổn hao: sụt áp VCE(sat) (BJT) · RDS(on): dòng² × điện trở (MOSFET)",
+    "Hợp với: khuếch đại nhỏ, công tắc tải nhỏ (BJT) · công tắc công suất, động cơ, CMOS (MOSFET)"
    ],
    "notes": "Bảng này so sánh hai họ theo năm tiêu chí. Điều khiển: BJT cần dòng Base, MOSFET chỉ cần điện áp Gate. Trở kháng vào: MOSFET rất cao ở DC vì cổng cách điện, còn BJT phải được cấp dòng nên thấp hơn; nhưng cổng MOSFET có điện dung nên đóng ngắt vẫn cần một dòng nạp xả ngắn. Tốc độ: MOSFET công suất là linh kiện đơn cực nên đóng ngắt rất nhanh, không phải chờ xả hạt tải thiểu số như BJT; con số cụ thể tùy từng linh kiện. Tổn hao: BJT bão hòa có sụt áp VCE(sat); MOSFET bật có điện trở RDS(on), tổn hao dẫn bằng dòng bình phương nhân điện trở, nên với dòng lớn MOSFET có RDS(on) nhỏ thường ít nóng hơn. Ứng dụng: BJT cho khuếch đại tín hiệu nhỏ, MOSFET cho công tắc công suất và CMOS.",
    "layout": "lookup-table",
-   "tone": "dark"
+   "tone": "dark",
+   "chapter": "SO SÁNH"
   },
   {
-   "title": "Bảng ký hiệu bốn loại chính: chiều mũi tên và chiều dòng điện",
+   "title": "Bốn ký hiệu, một quy tắc: N đẩy lên, P kéo xuống",
    "section": "Bảng tổng hợp ký hiệu",
    "sources": [
     "S3",
     "S5"
    ],
    "bullets": [
-    "NPN: mũi tên ở Emitter chỉ ra ngoài; dòng C → E",
-    "PNP: mũi tên ở Emitter chỉ vào trong; dòng E → C",
-    "N-MOS: mũi tên chỉ vào kênh; dòng D → S, VGS dương",
-    "P-MOS: mũi tên chỉ ra khỏi kênh; dòng S → D, VGS âm"
+    "NPN: mũi tên ra khỏi Emitter; Collector → Emitter; Base cao hơn E ~0,6 V",
+    "PNP: mũi tên vào trong; Emitter → Collector; Base thấp hơn E ~0,6 V",
+    "Kênh N: mũi tên vào kênh; Drain → Source; VGS > Vth, dương",
+    "Kênh P: mũi tên ra khỏi kênh; Source → Drain; VGS < −|Vth|, âm"
    ],
    "notes": "Đây là trang để bạn chụp màn hình giữ lại. Bốn ký hiệu đặt cạnh nhau, cùng bảng màu: cam là cực điều khiển, xanh dương là dòng chính vào, xanh lục là dòng chính ra. Với BJT, mũi tên nằm ở Emitter: NPN chỉ ra ngoài, PNP chỉ vào trong. Với MOSFET ba cực, mũi tên chỉ vào kênh là kênh N, chỉ ra ngoài là kênh P. Mọi chiều dòng điện đều là chiều quy ước, từ cực dương sang cực âm: NPN và kênh N có dòng từ cực vào, Collector hoặc Drain, sang cực ra; PNP và kênh P có dòng ngược lại, từ Emitter hoặc Source sang Collector hoặc Drain. Chỗ dễ nhầm: điện áp điều khiển của kênh N dương, của kênh P âm, so với Source.",
    "layout": "card-grid",
-   "tone": "light"
+   "tone": "light",
+   "chapter": "SO SÁNH"
   },
   {
-   "title": "Đo transistor bằng đồng hồ vạn năng (thang diode)",
+   "title": "Đo thử: transistor hiện ra như hai diode",
    "section": "Đo kiểm bằng đồng hồ vạn năng",
    "sources": [
     "S5"
    ],
    "bullets": [
-    "NPN: que đỏ vào Base, que đen vào Collector rồi Emitter: hiện sụt áp thuận",
-    "Đảo que, và giữa Collector với Emitter ở cả hai chiều: báo hở (OL)",
-    "PNP: kết quả đảo lại, que đen vào Base thì hai mối nối dẫn",
-    "MOSFET: Gate báo OL; Drain–Source đọc như diode thân; xả tĩnh điện trước khi đo"
+    "NPN: que đỏ ở B, que đen ở C, E: hiện sụt áp (vài trăm mV đến ~0,7 V)",
+    "NPN: que đen ở B, que đỏ ở C, E: OL (hở); C với E cũng OL",
+    "PNP: que đen ở B, que đỏ ở C, E: hiện sụt áp",
+    "MOSFET: Gate OL. Drain–Source như diode thân (body diode): kênh N đo đỏ ở S, đen ở D thì dẫn",
+    "MOSFET sợ tĩnh điện: nối tắt Gate–Source để xả trước khi đo",
+    "Đo ngay trên bo dễ sai, cần chắc thì tháo ra"
    ],
    "notes": "Cách kiểm tra nhanh dựa trên mô hình hai diode nối lưng nhau: một diode Base–Emitter và một diode Base–Collector. Tài liệu nhắc rằng mô hình này chỉ để kiểm tra, không dùng để hiểu hoạt động của transistor. Đặt đồng hồ số ở thang diode, que đỏ là cực dương. Với NPN: que đỏ vào Base, que đen lần lượt vào Collector rồi Emitter, đồng hồ hiện sụt áp thuận cỡ vài trăm milivôn đến khoảng 0,7 vôn; đảo que thì báo hở; giữa Collector và Emitter luôn báo hở. PNP thì đảo lại. Với MOSFET, Gate cách điện nên báo hở với cả hai chân kia; giữa Drain và Source có diode thân. Cổng MOSFET sợ tĩnh điện, nên xả bằng cách nối tắt Gate với Source trước khi đo. Đo ngay trên bo cho kết quả sai vì linh kiện khác mắc song song.",
    "layout": "numbered-rows",
-   "tone": "light"
+   "tone": "light",
+   "chapter": "THỰC HÀNH"
   },
   {
-   "title": "Ứng dụng: từ công tắc nhỏ đến bộ điều khiển ô tô (ECU)",
+   "title": "Từ một bóng LED đến bộ điều khiển ô tô",
    "section": "Ứng dụng thực tế",
    "sources": [
     "S5",
@@ -322,14 +354,15 @@
     "S17"
    ],
    "bullets": [
-    "Công tắc: LED, relay, van; khuếch đại tín hiệu",
-    "CMOS = NMOS + PMOS; cầu H cho động cơ",
-    "ECU: mạch điều khiển kim phun, relay, van"
+    "1 van: công tắc (LED, relay, van điện), khuếch đại",
+    "2 van: cổng đảo CMOS, một PMOS và một NMOS",
+    "4 van: cầu H, động cơ quay được cả hai chiều",
+    "ECU: mạch điều khiển cơ cấu chấp hành cho kim phun, relay, van điện"
    ],
-   "notes": "Bốn họ ứng dụng. Công tắc: bật tắt LED, relay, van bằng tín hiệu nhỏ, bằng mạch phía thấp hoặc phía cao như các trang trước. Khuếch đại: mạch bám Emitter làm bộ khuếch đại dòng và bộ đệm; cặp Darlington nhân độ lợi dòng của hai transistor. Vi mạch số: CMOS ghép cặp đối xứng MOSFET loại P và loại N thành cổng logic, cổng đảo gồm một PMOS và một NMOS; vi xử lý và bộ nhớ đều dựa trên CMOS. Điều khiển động cơ: cầu H bốn transistor cho động cơ quay hai chiều. Ô tô: ECU có mạch điều khiển cơ cấu chấp hành cho kim phun, relay và van; ảnh bo Renault cho thấy một transistor NPN BCP56-16 vỏ SOT-223. Thiết kế của từng hãng nằm ngoài nguồn của bài.",
-   "layout": "annotated-figure",
+   "notes": "Số van trong hình là số transistor của mạch ví dụ. Công tắc: bật tắt LED, relay, van bằng tín hiệu nhỏ, bằng mạch phía thấp hoặc phía cao như các trang trước. Khuếch đại: mạch bám Emitter làm bộ khuếch đại dòng và bộ đệm; cặp Darlington nhân độ lợi dòng của hai transistor. Vi mạch số: CMOS ghép cặp đối xứng MOSFET loại P và loại N thành cổng logic, cổng đảo gồm một PMOS và một NMOS; vi xử lý và bộ nhớ đều dựa trên CMOS. Điều khiển động cơ: cầu H bốn transistor cho động cơ quay hai chiều. Ô tô: ECU có mạch điều khiển cơ cấu chấp hành cho kim phun, relay và van; ảnh bo Renault cho thấy một transistor NPN BCP56-16 vỏ SOT-223. Tải ở phía thấp thường dùng NPN hoặc MOSFET kênh N. Trong cầu H, hai van chéo nhau cùng dẫn thì dòng đi qua động cơ một chiều; đổi sang cặp chéo kia thì động cơ quay ngược. Thiết kế của từng hãng nằm ngoài nguồn của bài.",
+   "layout": "figure",
    "tone": "light",
-   "body": "Transistor là **công tắc** cho LED, relay, van và là **bộ khuếch đại** [S5]. **CMOS** ghép PMOS với NMOS thành cổng logic [S6]; **cầu H** cho động cơ quay hai chiều [S5]. **ECU** có mạch điều khiển kim phun, relay, van [S7]; bo Renault trong ảnh có NPN BCP56-16 vỏ SOT-223 [S17].",
+   "chapter": "THỰC HÀNH",
    "images": [
     {
      "file": "images/renault-sot223.jpg",
@@ -340,7 +373,7 @@
    ]
   },
   {
-   "title": "Cheat sheet và năm câu hỏi tự kiểm tra",
+   "title": "Che nửa trái, bạn trả lời được mấy câu?",
    "section": "Cheat sheet và câu hỏi tự kiểm tra",
    "sources": [
     "S2",
@@ -349,18 +382,19 @@
     "S5"
    ],
    "bullets": [
-    "Điều kiện giữa Base và Emitter để NPN silicon bắt đầu dẫn là gì?",
+    "NPN silicon bắt đầu dẫn khi giữa Base và Emitter có gì?",
     "NPN có β = 200, IB = 0,5 mA: IC và IE bằng bao nhiêu?",
-    "N-MOSFET làm công tắc low-side: tải nối ở đâu, Gate cần điều kiện gì?",
-    "Muốn bật P-MOSFET làm công tắc high-side, Gate phải ở mức nào so với Source?",
-    "Vì sao khi VGS = 0, JFET dẫn còn MOSFET tăng cường thì không?"
+    "N-MOSFET low-side: tải nối ở đâu, Gate cần gì?",
+    "Bật P-MOSFET high-side: Gate ở mức nào so với Source?",
+    "VGS = 0: vì sao JFET dẫn, MOSFET tăng cường thì không?"
    ],
-   "notes": "Trang cuối của phần nội dung gồm hai nửa. Nửa trái là cheat sheet một trang: ba cực với ba màu; NPN mũi tên ra ngoài, dòng Base vào, VBE khoảng 0,6 đến 0,7 vôn, IC xấp xỉ beta nhân IB, dòng C đến E, công tắc phía thấp; PNP mũi tên vào trong, dòng Base ra, Base thấp hơn Emitter, dòng E đến C, công tắc phía cao; MOSFET kênh N bật khi VGS vượt Vth, dòng D đến S; MOSFET kênh P bật khi VGS âm, dòng S đến D; JFET thường dẫn khi VGS bằng 0. Nửa phải là năm câu hỏi. Đáp án: một, VBE khoảng 0,6 đến 0,7 vôn và có dòng vào Base; hai, IC bằng 100 mA và IE bằng 100,5 mA; ba, tải giữa nguồn dương và Drain, Source nối đất, VGS lớn hơn Vth; bốn, Gate thấp hơn Source quá |Vth|; năm, JFET có kênh dẫn sẵn, MOSFET tăng cường cần Gate vượt Vth.",
+   "notes": "Che nửa trái, tự trả lời, rồi lật lại đúng trang ghi bên phải. Nửa trái là cheat sheet một trang: ba cực với ba màu; NPN mũi tên ra ngoài, dòng Base vào, VBE khoảng 0,6 đến 0,7 vôn, IC xấp xỉ beta nhân IB, dòng C đến E, công tắc phía thấp; PNP mũi tên vào trong, dòng Base ra, Base thấp hơn Emitter, dòng E đến C, công tắc phía cao; MOSFET kênh N bật khi VGS vượt Vth, dòng D đến S; MOSFET kênh P bật khi VGS âm, dòng S đến D; JFET thường dẫn khi VGS bằng 0. Nửa phải là năm câu hỏi. Đáp án: một, VBE khoảng 0,6 đến 0,7 vôn và có dòng vào Base; hai, IC bằng 100 mA và IE bằng 100,5 mA; ba, tải giữa nguồn dương và Drain, Source nối đất, VGS lớn hơn Vth; bốn, Gate thấp hơn Source quá |Vth|; năm, JFET có kênh dẫn sẵn, MOSFET tăng cường cần Gate vượt Vth.",
    "layout": "numbered-rows",
-   "tone": "dark"
+   "tone": "dark",
+   "chapter": "THỰC HÀNH"
   },
   {
-   "title": "Nguồn tham khảo",
+   "title": "Nguồn: mười trang để đọc, tám ảnh để đối chiếu",
    "section": "Nguồn tham khảo",
    "sources": [
     "S1",
@@ -393,18 +427,19 @@
     "S8: Wikipedia, Small-outline transistor",
     "S9: Wikipedia, TO-220",
     "S10: Wikipedia, Power MOSFET",
-    "S11: Suyash Dwivedi, ảnh BC547, CC BY-SA 4.0",
-    "S12: Mister rf, ảnh 4 transistor, CC BY-SA 3.0",
-    "S13: CyrilB, ảnh D2PAK, GFDL và CC BY-SA 3.0",
+    "S11: Suyash Dwivedi, BC547, CC BY-SA 4.0",
+    "S12: Mister rf, bốn vỏ và 2N3906, CC BY-SA 3.0",
+    "S13: CyrilB, D2PAK, CC BY-SA 3.0 hoặc GFDL",
     "S14: Retired electrician, IRFI9540, CC0",
     "S15: Retired electrician, IRFIBC30, CC0",
-    "S16: Euler666, ảnh JFET, CC BY-SA 3.0",
+    "S16: Euler666, JFET K170, CC BY-SA 3.0",
     "S17: Raimond Spekking, bo Renault, CC BY-SA 4.0",
-    "S18: Axel Richter, ảnh MOSFET TO-220, Unsplash License"
+    "S18: Axel Richter, FQP30N06L, Unsplash License"
    ],
-   "notes": "Nguồn hình và nguồn kiến thức nằm trong lesson.md, mỗi nguồn một dòng với địa chỉ đầy đủ.",
+   "notes": "Mỗi dòng là một liên kết bấm được, mở thẳng trang gốc. Mười nguồn đầu là nguồn kiến thức, tám nguồn sau là ảnh thật dùng trong bài kèm giấy phép. Danh sách đầy đủ nằm trong lesson.md.",
    "layout": "references",
-   "tone": "dark"
+   "tone": "dark",
+   "chapter": "Nguồn tham khảo"
   }
  ]
 }

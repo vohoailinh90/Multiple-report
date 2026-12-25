@@ -47,6 +47,10 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | L14 | sửa | `claude/lesson-L14` | session_012AtG… | xong | 2026-10-22 |
 | L18 | sửa | `claude/lesson-L18` | session_01CcCX9rDr… | xong | 2026-12-25 |
 | L14 | sửa | `claude/lesson-L14` | session_01CcCX9qwz… | xong | 2026-12-25 |
+| L16 | sửa | `claude/lesson-L16` | session_01CcCX9rDr… | xong | 2026-12-25 |
+| L13 | sửa | `claude/lesson-L13` | session_01CcCX9qwz… | xong | 2026-12-25 |
+| L15 | sửa | `claude/lesson-L15` | session_01CcCX9rDr… | giao | 2026-12-25 |
+| L10 | sửa | `claude/lesson-L10` | session_01CcCX9qwz… | giao | 2026-12-25 |
 
 Ghi chú: L11–L14 do phiên điều phối giao viết và phản biện (hai phiên phản biện chỉ đọc mỗi bài, không cần khoá); chưa có file khoá vì chúng viết trước khi có công cụ này.
 Mỗi bài đi qua một PR riêng, lần lượt L11 → L14; sau khi gộp mới dựng deck.

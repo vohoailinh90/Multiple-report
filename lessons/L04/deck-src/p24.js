@@ -1,0 +1,10 @@
+S('PAGE',24,SAN,C2,X2,'"Ức chế nằm ở đâu?" Hai câu trả lời, chưa ngã ngũ','Aron, Robbins và Poldrack (2004) bàn chuyện gán một chức năng cho một vùng trước trán.','Nguồn: [S7], chỉ đọc tóm tắt. Vị trí còi trên hình chỉ là tượng trưng',{k:1});
+R(96,226,840,480,S2,{s:W});R(984,226,840,480,S2,{s:W});
+T(120,238,792,56,'Truyền thống khu trú',36,W,{b:1,c:1});T(1008,238,792,56,'Đề xuất của Aron và cộng sự',36,W,{b:1,c:1});
+B(130,320,240,90,TR,'Lưng bên',32);B(396,320,240,90,TR,'Dưới trán',32);B(662,320,240,90,TR,'Ổ mắt',32);
+coi(250,470,130);coi(516,470,130);coi(782,470,130);L(320,470,430,470,W,8,{a:1,z:28});L(586,470,696,470,W,8,{a:1,z:28});
+T(130,560,772,130,'Ức chế lần lượt được gắn với ba nơi khác nhau',33,W,{b:1,c:1});
+B(1184,320,440,90,TR,'Vỏ não dưới trán phải',34);coi(1400,470,170);
+T(1018,560,772,130,'Bản đồ tổn thương ở người ủng hộ một nơi duy nhất; cần nghiên cứu thêm',33,W,{b:1,c:1});
+R(96,740,1728,104,W,{r:16});T(130,748,1660,88,'Trong khi đó, ảnh học thần kinh cho thấy nhiều điểm trước trán cùng tham gia.',34,I,{b:1,c:1});
+B(560,864,800,76,NO,'Nhãn: giả thuyết, đang tranh luận',34);

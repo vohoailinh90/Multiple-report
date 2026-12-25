@@ -1,0 +1,12 @@
+S('PAGE',41,KEM,C3,X3,'Hai nhóm nút, hai mạng nghiêng về hai phía','Nút (hub): vùng có nhiều kết nối nghiêng mạnh. Đây là ví dụ, chưa đủ 20 nút.','Nguồn: [S10]. Vị trí trên hình là tượng trưng');
+R(96,226,840,590,LN,{r:0,w:7});R(984,226,840,590,RN,{r:0,w:7});
+T(120,236,792,56,'NGHIÊNG TRÁI',40,LE,{f:1,c:1});T(1008,236,792,56,'NGHIÊNG PHẢI',40,'#0B5F58',{f:1,c:1});
+const n=(x,y,w,t,f,c)=>{R(x,y,w,88,f,{r:40});T(x+6,y,w-12,88,t,29,c,{b:1,c:1})};
+L(320,350,320,480,LE,9);L(660,360,660,540,LE,9);L(660,540,660,650,LE,9);
+n(130,310,340,'Vùng Broca',BR,W);n(130,470,340,'Vùng Wernicke',LE,W);
+n(510,310,390,'Vỏ trước trán giữa',LE,W);n(510,440,390,'Vỏ cingulate sau',LE,W);n(510,570,390,'Chỗ nối thái dương đỉnh',LE,W);
+B(130,690,340,100,W,'Mạng ngôn ngữ',32);B(510,690,390,100,W,'Mạng chế độ mặc định: mạnh hơn lúc nghỉ',28);
+PL([1190,350,1610,350,1610,480,1190,480,1190,610],RI,9);
+n(1016,310,370,'Rãnh nội đỉnh bên',RI,I);n(1424,310,370,'Đảo trước',RI,I);n(1424,440,370,'Vùng nhìn trán',RI,I);n(1016,440,370,'Vùng MT',RI,I);n(1016,570,370,'Vỏ lưng bên trước trán',RI,I);
+B(1016,690,778,100,W,'Mạng chú ý: mạnh hơn khi cần để ý kích thích bên ngoài',32);
+B(96,846,1728,92,NO,'Các vùng cùng nghiêng một phía nối thành mạng. Đó là mạng, chưa phải kiểu người.',34);

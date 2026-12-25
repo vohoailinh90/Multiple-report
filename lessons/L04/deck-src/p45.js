@@ -1,0 +1,10 @@
+S('PAGE',45,KEM,C3,X3,'Từ câu nói phổ biến đến điều dữ liệu gợi ý','Cùng một nhóm tác giả: họ kể cách nói quen, rồi đề nghị cách nói sát dữ liệu hơn.','Nguồn: [S10]');
+T(96,226,300,60,'Người ta hay nói',34,I,{b:1});
+const b=(x,y,w,f,c,t,d)=>{R(x,y,w,150,f,{r:40,w:6,d});T(x+20,y+8,w-40,134,t,35,c,{b:1,c:1})};
+b(420,226,680,LN,I,'"Não trái": logic, tuần tự',1);b(1144,226,680,RN,I,'"Não phải": sáng tạo, trôi chảy, trực giác',1);
+L(760,386,760,456,I,12,{a:1,z:36});L(1484,386,1484,456,I,12,{a:1,z:36});
+T(96,470,300,90,'Dữ liệu gợi ý',34,I,{b:1});
+b(420,466,680,LE,W,'Kết nối nghiêng trái: ngôn ngữ, nhận biết kích thích bên trong');b(1144,466,680,RI,I,'Kết nối nghiêng phải: chú ý kích thích bên ngoài');
+PP([760,626,760,666,1484,666,1484,626],I,12);L(1122,666,1122,708,I,12,{a:1,z:32});
+T(96,730,300,90,'Kết luận của họ',34,I,{b:1});
+R(420,716,1404,220,W,{sh:8,w:7});san(450,746,280,160);T(760,726,1040,200,'Một bộ não cụ thể không "não trái" hay "não phải" như một đặc tính toàn bộ',42,I,{b:1});

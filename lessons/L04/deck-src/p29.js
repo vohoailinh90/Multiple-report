@@ -1,0 +1,10 @@
+S('PAGE',29,KEM,C2,X2,'Tổn thương ở đâu? Không ai biết chắc','Chỉ còn chiếc sọ để suy ngược lại.','Nguồn: [S2][S3]. Giáo trình [S2] ghi ông mất một phần thùy trán trái');
+R(96,250,440,250,W,{sh:8,w:8});ok(120,280,60,'#2E7D32');T(200,262,320,96,'CÒN: chiếc sọ',36,I,{b:1});T(120,364,396,120,'Đến tay Harlow đầu năm 1868',31,I,{t:1});
+R(96,560,440,380,KEM,{d:1,w:6});xx(124,592,50);T(200,570,320,96,'KHÔNG CÓ',36,IN,{b:1});T(120,672,396,250,'Bộ não\nKhám nghiệm tử thi\nẢnh chụp não',36,I,{b:1,t:1});
+L(546,375,690,375,I,12,{a:1,z:36});
+R(700,250,460,250,NO);T(720,262,420,226,'Dựng lại bằng chụp cắt lớp (CT), từ năm 1982: ba cách, kết quả hơi khác nhau',33,I,{b:1,c:1});
+L(1170,330,1284,300,I,10,{a:1,z:32});L(1170,420,1284,520,I,10,{a:1,z:32});
+Q(1294,226,530,190,W,'Nhóm Damasio (1994)','Thiên về phía trước, lệch phải hơn đề xuất trước đó',I,30);
+Q(1294,446,530,190,W,'Nhóm Ratiu (2004)','Ở thùy trán trái, gần như đúng lời Harlow',I,30);
+R(620,680,1204,260,I,{r:18});T(650,692,1144,60,'Thứ làm hình mờ thêm: mô hỏng cả ngoài đường thanh sắt',33,W,{b:1});
+['Chấn động','Mảnh xương','Chảy máu','Nhiễm trùng'].forEach((t,i)=>B(650+i*290,776,274,130,NO,t,33));

@@ -625,63 +625,63 @@ Bài này nhằm hiểu lịch sử và ý tưởng, không phải lời khuyên
 
 ## Nguồn tham khảo
 
-- [S1] Ellenberger H. F., The Discovery of the Unconscious: The History and Evolution of Dynamic Psychiatry, Basic Books, 1970
-- [S2] Freud S., Die Traumdeutung (The Interpretation of Dreams), 1900 (ra cuối 1899); lần xuất bản thứ hai in 1909, lời tựa đề 1908
-- [S3] Jung C. G., Erinnerungen, Träume, Gedanken (Rascher, Zürich, 1962); bản Anh Memories, Dreams, Reflections (Pantheon, New York, 1963, Richard và Clara Winston dịch); ghi lại cùng Aniela Jaffé
-- [S4] Adler A., Menschenkenntnis (Understanding Human Nature), 1927
-- [S5] McGuire W. (biên tập), The Freud/Jung Letters, Princeton University Press, 1974
-- [S6] Popper K., Conjectures and Refutations (chương "Science: Conjectures and Refutations"), Routledge & Kegan Paul, 1963
-- [S7] Shedler J., The efficacy of psychodynamic psychotherapy, American Psychologist, 2010 https://doi.org/10.1037/a0018378
-- [S8] Rohrer J. M., Egloff B., Schmukle S. C., Examining the effects of birth order on personality, PNAS, 2015 https://doi.org/10.1073/pnas.1506451112
-- [S9] Breuer J., Freud S., Studien über Hysterie (Studies on Hysteria), 1895
-- [S10] Freud S., Drei Abhandlungen zur Sexualtheorie (Three Essays on the Theory of Sexuality), 1905 (bổ sung các lần tái bản sau)
-- [S11] Freud S., Eine Schwierigkeit der Psychoanalyse (A Difficulty in the Path of Psycho-Analysis), 1917
-- [S12] Freud S., Jenseits des Lustprinzips (Beyond the Pleasure Principle), 1920
-- [S13] Freud S., Das Ich und das Es (The Ego and the Id), 1923
-- [S14] Freud S., Die Zukunft einer Illusion (The Future of an Illusion), 1927
-- [S15] Freud A., Das Ich und die Abwehrmechanismen (The Ego and the Mechanisms of Defence), 1936
-- [S16] Jung C. G., Psychologische Typen (Psychological Types), 1921
-- [S17] Jung C. G., Modern Man in Search of a Soul (tuyển tập tiểu luận, W. S. Dell và C. F. Baynes dịch từ Seelenprobleme der Gegenwart; Harcourt, Brace, New York, và Kegan Paul, London, 1933; gồm "Problems of Modern Psychotherapy", "The Stages of Life", "Psychotherapists or the Clergy", "The Aims of Psychotherapy")
-- [S18] Jung C. G., The Archetypes and the Collective Unconscious (Collected Works, vol. 9 part 1), Bollingen Series XX và Routledge & Kegan Paul, 1959; bản in lần hai Princeton University Press, 1968/1969
-- [S19] Jung C. G., Psychology and Alchemy, 1944
-- [S20] Jung C. G., The Red Book: Liber Novus (Shamdasani S. biên tập), W. W. Norton, 2009
-- [S21] Adler A., Studie über Minderwertigkeit von Organen (Study of Organ Inferiority and Its Psychical Compensation), 1907
-- [S22] Adler A., Über den nervösen Charakter (The Neurotic Constitution, 1917; The Neurotic Character), 1912
-- [S23] Adler A., What Life Should Mean to You, Little, Brown, Boston, 1931
-- [S24] Ansbacher H. L., Ansbacher R. R. (biên tập), The Individual Psychology of Alfred Adler, Basic Books, 1956
-- [S25] Vaihinger H., Die Philosophie des Als Ob (The Philosophy of "As If"), 1911
-- [S26] Grünbaum A., The Foundations of Psychoanalysis: A Philosophical Critique, University of California Press, 1984
-- [S27] Kihlstrom J. F., The cognitive unconscious, Science, 1987
-- [S28] Adlerpedia (không rõ tác giả), "As If" (Fictions), https://www.adlerpedia.org/concepts/83 (truy cập 2026-10)
-- [S29] Adlerpedia (không rõ tác giả), Fictional Goal / Guiding Fiction / Fictional Finalism, https://www.adlerpedia.org/concepts/45 (truy cập 2026-10)
-- [S30] Adlerpedia (không rõ tác giả), Lifetasks / Tasks of Life, https://www.adlerpedia.org/concepts/57 (truy cập 2026-10)
-- [S31] Freud S., Neue Folge der Vorlesungen zur Einführung in die Psychoanalyse (New Introductory Lectures on Psycho-Analysis), 1933
-- [S32] Jung C. G., Nietzsche's Zarathustra: Notes of the Seminar Given in 1934–1939 (Jarrett J. L. biên tập), Princeton University Press, 1988
-- [S33] Wilhelm R., Jung C. G., Das Geheimnis der Goldenen Blüte (The Secret of the Golden Flower), 1929
-- [S34] Jung C. G., Psychology and Religion (Terry Lectures, Yale), 1938
-- [S35] Jung C. G., Wandlungen und Symbole der Libido, 1911–1912 (Jahrbuch III–IV); bản sửa đổi năm 1952 là Symbols of Transformation (Collected Works vol. 5)
-- [S36] Dreikurs R., Soltz V., Children: The Challenge, 1964
-- [S37] Freud S., Ratschläge für den Arzt bei der psychoanalytischen Behandlung (1912); Zur Dynamik der Übertragung (1912); Zur Einleitung der Behandlung (1913); Erinnern, Wiederholen und Durcharbeiten (1914)
-- [S38] Freud S., Das Unbehagen in der Kultur (Civilization and Its Discontents), 1930
-- [S39] Cocks G., Psychotherapy in the Third Reich: The Göring Institute, Oxford University Press, 1985
-- [S40] Adlerpedia (không rõ tác giả), "Alexandra Adler", https://www.adlerpedia.org/people/130 (truy cập 2026-10; trang nêu Alfred và hai con gái Valentine, Alexandra được rửa tội ngày 17/10/1904 ở nhà thờ Tin Lành Dorotheergasse, ý nghĩa của việc cải đạo không rõ)
-- [S41] Masson J. M., The Assault on Truth: Freud's Suppression of the Seduction Theory, Farrar, Straus & Giroux, 1984
-- [S42] Esterson A., Seductive Mirage: An Exploration of the Work of Sigmund Freud, Open Court, 1993
-- [S43] Masson J. M. (biên tập), The Complete Letters of Sigmund Freud to Wilhelm Fliess 1887–1904, Harvard University Press, 1985
-- [S44] Freud S., Zur Psychopathologie des Alltagslebens (The Psychopathology of Everyday Life), 1901 (tạp chí), 1904 (sách; sau này được bổ sung nhiều lần)
-- [S45] Freud S., Die infantile Genitalorganisation (The Infantile Genital Organization), 1923
-- [S46] Freud S., Selbstdarstellung (An Autobiographical Study), 1925
-- [S47] Jones E., The Life and Work of Sigmund Freud, Basic Books, 1953–1957
-- [S48] Jung C. G., Collected Works vol. 8, The Structure and Dynamics of the Psyche (gồm "General Aspects of Dream Psychology", "On the Nature of Dreams" và "Synchronicity: An Acausal Connecting Principle", 1952), Bollingen Series XX, Princeton University Press, 1960 (in lần hai 1969)
-- [S49] Jung C. G., Zur gegenwärtigen Lage der Psychotherapie, Zentralblatt für Psychotherapie 7, Leipzig, 1934; bản Anh The State of Psychotherapy Today, Collected Works vol. 10 (bản in lại có thể đã sửa)
-- [S50] Hoffman E., The Drive for Self: Alfred Adler and the Founding of Individual Psychology, Addison-Wesley, 1994
-- [S51] Maidenbaum A., Martin S. A. (biên tập), Lingering Shadows: Jungians, Freudians, and Anti-Semitism, Shambhala, 1991
-- [S52] Myers I. B., Gifts Differing: Understanding Personality Type, Consulting Psychologists Press, 1980 (các bản sau ghi thêm "with Peter B. Myers")
-- [S53] Lehrer R., Nietzsche's Presence in Freud's Life and Thought, State University of New York Press, 1995
-- [S54] Freud S., Analyse der Phobie eines fünfjährigen Knaben (Analysis of a Phobia in a Five-Year-Old Boy, "Hans bé"), 1909 (chú thích thêm 1923)
-- [S55] Freud S., Triebe und Triebschicksale (Instincts and Their Vicissitudes), 1915
-- [S56] Moll A., Untersuchungen über die Libido sexualis, 1898
-- [S57] Jung C. G., Zur Frage der psychologischen Typen (bài thuyết trình tại Đại hội Phân tâm quốc tế lần 4, Munich, 9/1913; in lại trong Collected Works vol. 6, phụ lục)
-- [S58] Jaques E., Death and the mid-life crisis, International Journal of Psycho-Analysis 46, 1965
-- [S59] Bowlby J., Attachment and Loss, vol. 1: Attachment, Basic Books, 1969
-- [S60] Freud S., Psychoanalyse und Libidotheorie (1923; in Two Encyclopaedia Articles, Standard Edition vol. 18)
+- [S1] [Ellenberger H. F., The Discovery of the Unconscious: The History and Evolution of Dynamic Psychiatry, Basic Books, 1970 (bản ghi thư viện)](https://search.worldcat.org/oclc/68543)
+- [S2] [Freud S., Die Traumdeutung (The Interpretation of Dreams), 1900 (ra cuối 1899); lần xuất bản thứ hai in 1909, lời tựa đề 1908 (toàn văn tiếng Đức, bản in lần 4)](https://www.gutenberg.org/ebooks/40739)
+- [S3] [Jung C. G., Erinnerungen, Träume, Gedanken (Rascher, Zürich, 1962); bản Anh Memories, Dreams, Reflections (Pantheon, New York, 1963, Richard và Clara Winston dịch); ghi lại cùng Aniela Jaffé (trang giới thiệu sách)](https://en.wikipedia.org/wiki/Memories,_Dreams,_Reflections)
+- [S4] [Adler A., Menschenkenntnis (Understanding Human Nature), 1927 (bản tiếng Anh)](https://archive.org/details/understandinghum00adlerich)
+- [S5] [McGuire W. (biên tập), The Freud/Jung Letters, Princeton University Press, 1974 (trả phí)](https://press.princeton.edu/isbn/9780691098906)
+- [S6] [Popper K., Conjectures and Refutations (chương "Science: Conjectures and Refutations"), Routledge & Kegan Paul, 1963 (trả phí)](https://www.routledge.com/Conjectures-and-Refutations-The-Growth-of-Scientific-Knowledge/Popper/p/book/9780415285940)
+- [S7] [Shedler J., The efficacy of psychodynamic psychotherapy, American Psychologist, 2010](https://doi.org/10.1037/a0018378)
+- [S8] [Rohrer J. M., Egloff B., Schmukle S. C., Examining the effects of birth order on personality, PNAS, 2015](https://doi.org/10.1073/pnas.1506451112)
+- [S9] [Breuer J., Freud S., Studien über Hysterie (Studies on Hysteria), 1895 (bản ghi thư viện)](https://phaidra.univie.ac.at/detail/o:350215)
+- [S10] [Freud S., Drei Abhandlungen zur Sexualtheorie (Three Essays on the Theory of Sexuality), 1905 (bổ sung các lần tái bản sau) (toàn văn tiếng Đức, bản in lần 5)](https://www.gutenberg.org/ebooks/39938)
+- [S11] [Freud S., Eine Schwierigkeit der Psychoanalyse (A Difficulty in the Path of Psycho-Analysis), 1917 (toàn văn tiếng Đức)](https://www.gutenberg.org/ebooks/29097)
+- [S12] [Freud S., Jenseits des Lustprinzips (Beyond the Pleasure Principle), 1920 (toàn văn tiếng Đức, bản in lần 2)](https://www.gutenberg.org/ebooks/28220)
+- [S13] [Freud S., Das Ich und das Es (The Ego and the Id), 1923 (bản tiếng Anh)](https://www.gutenberg.org/ebooks/79682)
+- [S14] [Freud S., Die Zukunft einer Illusion (The Future of an Illusion), 1927 (toàn văn tiếng Đức)](https://www.projekt-gutenberg.org/freud/illusion/illusion.html)
+- [S15] [Freud A., Das Ich und die Abwehrmechanismen (The Ego and the Mechanisms of Defence), 1936 (mục từ về sách)](https://encyclopedia.com/psychology/dictionaries-thesauruses-pictures-and-press-releases/ego-and-mechanisms-defence)
+- [S16] [Jung C. G., Psychologische Typen (Psychological Types), 1921 (toàn văn tiếng Đức)](https://www.gutenberg.org/ebooks/61543)
+- [S17] [Jung C. G., Modern Man in Search of a Soul (tuyển tập tiểu luận, W. S. Dell và C. F. Baynes dịch từ Seelenprobleme der Gegenwart; Harcourt, Brace, New York, và Kegan Paul, London, 1933; gồm "Problems of Modern Psychotherapy", "The Stages of Life", "Psychotherapists or the Clergy", "The Aims of Psychotherapy") (bản ghi thư viện)](https://catalog.hathitrust.org/Record/000660479)
+- [S18] [Jung C. G., The Archetypes and the Collective Unconscious (Collected Works, vol. 9 part 1), Bollingen Series XX và Routledge & Kegan Paul, 1959; bản in lần hai Princeton University Press, 1968/1969 (trả phí)](https://press.princeton.edu/books/ebook/9781400850969/the-collected-works-of-c-g-jung-volume-9-part-1)
+- [S19] [Jung C. G., Psychology and Alchemy, 1944 (trả phí)](https://press.princeton.edu/node/52565)
+- [S20] [Jung C. G., The Red Book: Liber Novus (Shamdasani S. biên tập), W. W. Norton, 2009 (trả phí)](https://wwnorton.co.uk/books/9780393065671-the-red-book)
+- [S21] [Adler A., Studie über Minderwertigkeit von Organen (Study of Organ Inferiority and Its Psychical Compensation), 1907 (bản ghi thư mục)](https://www.historyofmedicine.com/id/6407)
+- [S22] [Adler A., Über den nervösen Charakter (The Neurotic Constitution, 1917; The Neurotic Character), 1912 (toàn văn tiếng Đức)](https://de.wikisource.org/wiki/%C3%9Cber_den_nerv%C3%B6sen_Charakter)
+- [S23] [Adler A., What Life Should Mean to You, Little, Brown, Boston, 1931 (bản ghi thư viện)](https://findit.library.nd.edu/Record/000070192)
+- [S24] [Ansbacher H. L., Ansbacher R. R. (biên tập), The Individual Psychology of Alfred Adler, Basic Books, 1956 (bản ghi thư viện)](https://libcat.library.tamu.edu/Record/in00000446606)
+- [S25] [Vaihinger H., Die Philosophie des Als Ob (The Philosophy of "As If"), 1911 (danh mục các bản số hoá)](https://onlinebooks.library.upenn.edu/webbin/who/Vaihinger%2c%20Hans%2c%201852%2d1933)
+- [S26] [Grünbaum A., The Foundations of Psychoanalysis: A Philosophical Critique, University of California Press, 1984 (trả phí)](https://www.degruyterbrill.com/document/doi/10.1525/9780520907324/html)
+- [S27] [Kihlstrom J. F., The cognitive unconscious, Science, 1987 (trang của tác giả)](https://ocf.berkeley.edu/~jfkihlstrom/Science1987.htm)
+- [S28] [Adlerpedia (không rõ tác giả), "As If" (Fictions) (truy cập 2026-10)](https://www.adlerpedia.org/concepts/83)
+- [S29] [Adlerpedia (không rõ tác giả), Fictional Goal / Guiding Fiction / Fictional Finalism (truy cập 2026-10)](https://www.adlerpedia.org/concepts/45)
+- [S30] [Adlerpedia (không rõ tác giả), Lifetasks / Tasks of Life (truy cập 2026-10)](https://www.adlerpedia.org/concepts/57)
+- [S31] [Freud S., Neue Folge der Vorlesungen zur Einführung in die Psychoanalyse (New Introductory Lectures on Psycho-Analysis), 1933 (toàn văn tiếng Đức)](https://projekt-gutenberg.org/authors/sigmund-freud/books/sigmund-freud-neue-folge-der-vorlesungen-zur-einfuehrung-in-die-psychoanalyse)
+- [S32] [Jung C. G., Nietzsche's Zarathustra: Notes of the Seminar Given in 1934–1939 (Jarrett J. L. biên tập), Princeton University Press, 1988 (trả phí)](https://press.princeton.edu/isbn/9780691099538)
+- [S33] [Wilhelm R., Jung C. G., Das Geheimnis der Goldenen Blüte (The Secret of the Golden Flower), 1929 (bản ghi thư mục)](https://e-aoi.uzh.ch/apps/china-west/documents/1597)
+- [S34] [Jung C. G., Psychology and Religion (Terry Lectures, Yale), 1938 (bản ghi thư viện)](https://openlibrary.org/books/OL28414065M)
+- [S35] [Jung C. G., Wandlungen und Symbole der Libido, 1911–1912 (Jahrbuch III–IV); bản sửa đổi năm 1952 là Symbols of Transformation (Collected Works vol. 5) (bản tiếng Anh, Psychology of the Unconscious)](https://www.gutenberg.org/ebooks/65903)
+- [S36] [Dreikurs R., Soltz V., Children: The Challenge, 1964 (trả phí)](https://www.penguinrandomhouse.com/books/327398/children-the-challenge-by-rudolf-dreikurs)
+- [S37] [Freud S., Ratschläge für den Arzt bei der psychoanalytischen Behandlung (1912); Zur Dynamik der Übertragung (1912); Zur Einleitung der Behandlung (1913); Erinnern, Wiederholen und Durcharbeiten (1914) (bản tiếng Anh, trong Collected Papers II)](https://www.gutenberg.org/ebooks/79872)
+- [S38] [Freud S., Das Unbehagen in der Kultur (Civilization and Its Discontents), 1930 (bản tiếng Anh)](https://www.gutenberg.org/ebooks/78221)
+- [S39] [Cocks G., Psychotherapy in the Third Reich: The Göring Institute, Oxford University Press, 1985 (trang bài điểm sách)](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/psychotherapy-in-the-third-reich-the-goring-institute-by-geoffrey-cocks-new-york-oxford-university-press-1985-pp-326-2750/50B3A1652CB68CE53499B34784DA82E0)
+- [S40] [Adlerpedia (không rõ tác giả), "Alexandra Adler" (truy cập 2026-10; trang nêu Alfred và hai con gái Valentine, Alexandra được rửa tội ngày 17/10/1904 ở nhà thờ Tin Lành Dorotheergasse, ý nghĩa của việc cải đạo không rõ)](https://www.adlerpedia.org/people/130)
+- [S41] [Masson J. M., The Assault on Truth: Freud's Suppression of the Seduction Theory, Farrar, Straus & Giroux, 1984 (trang giới thiệu sách)](https://en.wikipedia.org/wiki/The_Assault_on_Truth)
+- [S42] [Esterson A., Seductive Mirage: An Exploration of the Work of Sigmund Freud, Open Court, 1993 (bản ghi thư viện)](https://openlibrary.org/works/OL3900441W)
+- [S43] [Masson J. M. (biên tập), The Complete Letters of Sigmund Freud to Wilhelm Fliess 1887–1904, Harvard University Press, 1985 (bản ghi sách)](https://books.google.com/books/about/The_Complete_Letters_of_Sigmund_Freud_to.html?id=Tzo_PgAACAAJ)
+- [S44] [Freud S., Zur Psychopathologie des Alltagslebens (The Psychopathology of Everyday Life), 1901 (tạp chí), 1904 (sách; sau này được bổ sung nhiều lần) (toàn văn tiếng Đức)](https://www.gutenberg.org/ebooks/24429)
+- [S45] [Freud S., Die infantile Genitalorganisation (The Infantile Genital Organization), 1923 (bản tiếng Anh, trong Collected Papers II)](https://www.gutenberg.org/ebooks/79872)
+- [S46] [Freud S., Selbstdarstellung (An Autobiographical Study), 1925 (bản ghi thư mục)](https://opus4.kobv.de/opus4-Fromm/frontdoor/index/index/year/2012/docId/9573)
+- [S47] [Jones E., The Life and Work of Sigmund Freud, Basic Books, 1953–1957 (bản ghi thư viện)](https://lib.ecu.edu/catalog-preview/catalog/30469)
+- [S48] [Jung C. G., Collected Works vol. 8, The Structure and Dynamics of the Psyche (gồm "General Aspects of Dream Psychology", "On the Nature of Dreams" và "Synchronicity: An Acausal Connecting Principle", 1952), Bollingen Series XX, Princeton University Press, 1960 (in lần hai 1969) (trả phí)](https://press.princeton.edu/isbn/9780691259451)
+- [S49] [Jung C. G., Zur gegenwärtigen Lage der Psychotherapie, Zentralblatt für Psychotherapie 7, Leipzig, 1934; bản Anh The State of Psychotherapy Today, Collected Works vol. 10 (bản in lại có thể đã sửa) (trả phí)](https://www.degruyterbrill.com/document/doi/10.1515/9781400850976/html)
+- [S50] [Hoffman E., The Drive for Self: Alfred Adler and the Founding of Individual Psychology, Addison-Wesley, 1994 (bản ghi thư viện)](https://openlibrary.org/books/OL1081608M)
+- [S51] [Maidenbaum A., Martin S. A. (biên tập), Lingering Shadows: Jungians, Freudians, and Anti-Semitism, Shambhala, 1991 (bản ghi thư viện)](https://wellcomecollection.org/works/qzp4h525)
+- [S52] [Myers I. B., Gifts Differing: Understanding Personality Type, Consulting Psychologists Press, 1980 (các bản sau ghi thêm "with Peter B. Myers") (bản ghi thư viện)](https://openlibrary.org/books/OL1272847M/Gifts_Differing)
+- [S53] [Lehrer R., Nietzsche's Presence in Freud's Life and Thought, State University of New York Press, 1995 (trả phí)](https://sunypress.edu/Books/N/Nietzsche-s-Presence-in-Freud-s-Life-and-Thought)
+- [S54] [Freud S., Analyse der Phobie eines fünfjährigen Knaben (Analysis of a Phobia in a Five-Year-Old Boy, "Hans bé"), 1909 (chú thích thêm 1923) (toàn văn tiếng Đức)](https://www.projekt-gutenberg.org/freud/5jaehrig/chap001.html)
+- [S55] [Freud S., Triebe und Triebschicksale (Instincts and Their Vicissitudes), 1915 (trả phí)](https://www.pep-web.org/search/document/IZPA.003.0084A)
+- [S56] [Moll A., Untersuchungen über die Libido sexualis, 1898 (bản quét)](https://wellcomecollection.org/works/dg3fnrh6)
+- [S57] [Jung C. G., Zur Frage der psychologischen Typen (bài thuyết trình tại Đại hội Phân tâm quốc tế lần 4, Munich, 9/1913; in lại trong Collected Works vol. 6, phụ lục) (tóm tắt tập 6)](https://iaap.org/resources/academic-resources/collected-works-abstracts/volume-6-psychological-types/)
+- [S58] [Jaques E., Death and the mid-life crisis, International Journal of Psycho-Analysis 46, 1965 (trả phí)](https://pep-web.org/search/document/IJP.046.0502A)
+- [S59] [Bowlby J., Attachment and Loss, vol. 1: Attachment, Basic Books, 1969 (trả phí)](https://www.hachettebookgroup.com/titles/john-bowlby/attachment-and-loss-vol-1/9780465005437/)
+- [S60] [Freud S., Psychoanalyse und Libidotheorie (1923; in Two Encyclopaedia Articles, Standard Edition vol. 18) (bản ghi thư mục)](https://opus4.kobv.de/opus4-Fromm/frontdoor/index/index/year/2012/docId/9561)

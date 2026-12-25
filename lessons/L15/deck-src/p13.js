@@ -1,0 +1,10 @@
+S('PAGE',13,TI[1],C2,X2,'Jung: con đường có một khúc rừng tối','Sau khi chia tay Freud, ông đi vào khủng hoảng nội tâm, rồi quay ra với hệ thống riêng.','Nguồn: [S1][S3][S5][S16][S20]. Khủng hoảng 1913–17: theo tự truyện');
+R(1110,226,714,330,'#16305F',{r:40});
+[1118,1184,1650,1726].forEach((x,i)=>GG(x,246+i%2*16,90,130,3,'#2F7F78',{w:4}));
+PL([126,430,1580,430,1700,470,1720,600,1640,690,300,690,200,730,196,860,300,900],'#C9B48F',54);PL([126,430,1580,430,1700,470,1720,600,1640,690,300,690,200,730,196,860,300,900],W,5,{d:1});
+const m=(x,y,a,b,up,w=330,c=I)=>{E(x-22,y-22,44,44,J);T(x-w/2,up?y-168:y+34,w,46,a,36,c,{b:1,c:1});T(x-w/2,up?y-122:y+80,w,86,b,28,c,{c:1,t:1})};
+m(250,430,'1875','Sinh ở Kesswil, cha là mục sư',1);m(600,430,'1900','Vào Burghölzli, dưới quyền Bleuler',1);m(950,430,'1906–07','Viết thư rồi gặp Freud',1,300);
+m(1450,430,'1913–17','Chia tay Freud, khủng hoảng nội tâm',1,360,W);cu(1,1240,470,130,W);
+m(1400,690,'1921','Các kiểu tâm lý',0);m(1000,690,'Đến khoảng 1930','Chép và vẽ Sách đỏ, rồi để dở',0);m(600,690,'1961','Qua đời',0,240);
+B(330,850,560,92,W,'2009: Sách đỏ mới được xuất bản',30,I,{d:1});
+mat(1,310,560,150);T(405,500,680,124,'Tự truyện kể hai "nhân cách": cậu học trò bình thường, và thế giới nội tâm đầy giấc mơ.',30,I);

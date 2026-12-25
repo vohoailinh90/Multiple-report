@@ -1,4 +1,4 @@
-S('PAGE',28,D,CC[3],c3,'Điện, hóa chất, điện: vòng cứ thế quay','Che phần tiếng Việt, nhìn hình và thử tự kể lại cả vòng.','Nguồn: [S1]',{k:1});
+S('PAGE',28,D,CC[3],c3,'Điện, hóa chất, điện: vòng cứ thế quay','EPSP, IPSP: điện thế sau synapse, loại kích thích và loại ức chế.','Nguồn: [S1]',{k:1});
 R(560,226,800,680,W,{sh:8,r:10});M(580,244,760,644,'file_0PVGKVGRHV888S4VTYK2RZ1GZW',{fit:'contain',s:W,w:1,r:0});
 const q=(x,y,w,h,n,f,a,b,c=I)=>{R(x,y,w,h,f,{sh:8});so(x+18,y+18,n,c==W?W:I,c==W?I:W);T(x+86,y+12,w-100,70,a,32,c,{b:1});T(x+20,y+88,w-40,h-96,b,29,c,{t:1})},V='#C2410C';
 q(96,250,400,260,1,Y,'Xung điện','Kiểu có hoặc không, chạy trong một nơron (action potential)');L(504,380,606,400,V,9,{a:1});

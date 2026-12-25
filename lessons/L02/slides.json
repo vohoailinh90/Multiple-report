@@ -149,7 +149,7 @@
       "chapter": "Tế bào của não"
     },
     {
-      "title": "Tế bào đệm không nhiều gấp mười lần nơron",
+      "title": "Số đếm không khớp chuyện \"gấp mười lần\"",
       "section": "Tế bào thần kinh đệm (glia)",
       "sources": [
         "S3",
@@ -195,7 +195,7 @@
         "Màng tế bào: lớp kép lipid; kênh ion là các cổng cho từng loại ion đi qua",
         "Trong, dịch nội bào: kali và anion (ion âm) tập trung nhiều"
       ],
-      "notes": "Hình cho thấy mặt cắt qua màng sợi trục: phía trên là dịch ngoại bào, phía dưới là dịch nội bào, giữa là lớp màng lipid có các kênh ion xuyên qua. Các vòng tròn là ion: kali nhiều bên trong, natri và clorua nhiều bên ngoài, anion lớn ở bên trong. Dấu cộng và trừ dọc hai mặt màng cho thấy bên trong âm hơn bên ngoài. Hãy tìm mũi tên của kali đi qua kênh. Chỗ dễ nhầm: vòng tròn to hay nhỏ cho biết ion đó tập trung bên nào nhiều hơn, không phải kích thước thật của ion. Màu của bốn nhóm ion ở đây sẽ được giữ trong các trang sau.",
+      "notes": "Hình cho thấy mặt cắt qua màng sợi trục: dải giữa là bên trong sợi trục (dịch nội bào), phía trên và phía dưới đều là bên ngoài (dịch ngoại bào), ngăn cách bởi hai lớp màng lipid có các kênh ion xuyên qua. Các vòng tròn là ion: kali nhiều bên trong, natri và clorua nhiều bên ngoài, anion lớn ở bên trong. Dấu cộng và trừ dọc hai mặt màng cho thấy bên trong âm hơn bên ngoài. Hãy tìm mũi tên của kali đi qua kênh. Chỗ dễ nhầm: vòng tròn to hay nhỏ cho biết ion đó tập trung bên nào nhiều hơn, không phải kích thước thật của ion. Màu của bốn nhóm ion ở đây sẽ được giữ trong các trang sau.",
       "layout": "figure",
       "tone": "dark",
       "images": [
@@ -228,7 +228,7 @@
       "chapter": "Xung điện trong nơron"
     },
     {
-      "title": "Natri bị ép vào từ hai phía nhưng cổng đóng",
+      "title": "Hai lực cùng ép natri vào nhưng cổng đóng",
       "section": "Điện thế nghỉ",
       "sources": [
         "S1"
@@ -461,7 +461,7 @@
       "bullets": [
         "Cổng đóng",
         "Chất gắn vào",
-        "Cổng mở, ion đi qua",
+        "Cổng mở, ion đi vào hoặc ra",
         "Mở kênh natri hoặc canxi: điện thế kích thích",
         "Mở kênh clorua hoặc kali: điện thế ức chế"
       ],
@@ -741,7 +741,7 @@
       "chapter": "Thay đổi theo kinh nghiệm và ghi nhớ"
     },
     {
-      "title": "Học là thêm bến ở đây, bớt bến ở kia",
+      "title": "Mạnh lên thì thêm bến, yếu đi thì bớt bến",
       "section": "Synapse thay đổi theo kinh nghiệm",
       "sources": [
         "S1"
@@ -768,7 +768,7 @@
       "bullets": [
         "Đã đo: thỏ gây mê, 15 trong 18 con có đáp ứng tăng, từ 30 phút đến 10 giờ; kết quả từ động vật [S5]",
         "Đề xuất hai cơ chế độc lập [S5]; cơ chế phân tử chưa hiểu đầy đủ [S1]",
-        "Mô hình được ủng hộ rộng rãi: LTP ở hồi hải mã là mô hình thí nghiệm chính về cơ sở synapse của học và nhớ [S6]",
+        "Mô hình được ủng hộ rộng rãi: LTP ở hồi hải mã là mô hình thí nghiệm chính về cơ sở synapse của học và nhớ ở động vật có xương sống [S6]",
         "Chưa hoàn tất: mô tả cách người nhớ một việc cụ thể (suy luận của người viết)"
       ],
       "notes": "Trang này xếp các mức bằng chứng. Dưới cùng là thí nghiệm của Bliss và Lømo năm 1973 trên thỏ được gây mê: 15 trong 18 con có đáp ứng được tăng cường, từ 30 phút đến 10 giờ sau các chuỗi kích thích. Các tác giả đề xuất hai cơ chế độc lập: tăng hiệu quả truyền synapse và tăng tính dễ hưng phấn của quần thể tế bào hạt. Bài tổng quan của Bliss và Collingridge năm 1993 gọi LTP ở hồi hải mã là mô hình thí nghiệm chính ở động vật có xương sống. Giáo trình ghi thêm rằng một số chất gây nghiện lợi dụng đường LTP. Tầng trên cùng là suy luận của người viết. Chỗ dễ nhầm: 'đo được' và 'giải thích hoàn toàn' là hai điều khác nhau.",
@@ -790,7 +790,7 @@
         "Nghỉ ở khoảng −70 mV: nhờ chênh lệch ion và bơm natri-kali tốn năng lượng. [S1]",
         "Xung có hoặc không: natri vào, kali ra. Cường độ chủ yếu ở tần số. Myelin giúp chạy nhanh hơn. [S1][S3]",
         "Canxi vào, chất qua khe, gắn thụ thể, tạo EPSP hoặc IPSP rồi cộng gộp. [S1][S3]",
-        "Tắt bằng thu hồi, phân hủy, khuếch tán. Mắt xích nào thuốc cũng có thể can thiệp. [S1][S3]",
+        "Tắt bằng thu hồi, phân hủy, khuếch tán [S1][S3]. Suy luận: mắt xích nào thuốc cũng có thể can thiệp.",
         "Mạnh lên (LTP), yếu đi (LTD): cơ sở được đề xuất của học và nhớ, nhiều bằng chứng từ động vật. [S1][S5][S6]"
       ],
       "notes": "Hãy che phần chữ, chỉ nhìn sáu hình và thử kể lại bằng lời mình, theo thứ tự: nơron nhận và gửi thế nào; trạng thái nghỉ; xung có hoặc không; synapse hóa học; chấm dứt tín hiệu; tính dẻo. Nếu kể được liền mạch từ sợi nhánh đến LTP thì bạn đã nắm trục chính của bài. Nối với bài trước: L01 vẽ các vùng của não, bài này cho thấy các vùng ấy nói chuyện bằng gì. Bài sau, L03, sẽ gặp từng chất dẫn truyền. Chỗ dễ nhầm: sáu câu này là bản tóm tắt; phần giới hạn của từng ý, như kết quả từ mực và thỏ hay số liệu ở synapse thần kinh-cơ, nằm ở các trang trước.",

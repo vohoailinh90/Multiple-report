@@ -1,4 +1,4 @@
-S('PAGE',10,D,CC[1],c1,'Tế bào đệm không nhiều gấp mười lần nơron','Ba thanh dưới vẽ đúng tỷ lệ số tế bào.','Nguồn: [S3][S4]. 1.000 tỷ = 100 tỷ × 10, bài tự nhân',{k:1});
+S('PAGE',10,D,CC[1],c1,'Số đếm không khớp chuyện "gấp mười lần"','Nơron và tế bào đệm: ba thanh dưới vẽ đúng tỷ lệ số tế bào.','Nguồn: [S3][S4]. 1.000 tỷ = 100 tỷ × 10, bài tự nhân',{k:1});
 T(96,214,640,168,'≈ 86 tỷ',130,Y,{f:1});
 T(760,226,1064,140,'nơron ở não nam giới trưởng thành (trung bình 86,1 ± 8,1 tỷ, đếm trực tiếp [S4]). Khoảng 19% số đó nằm ở vỏ não.',32,W);
 const h=(y,w,f,t)=>{T(96,y,1700,44,t,30,W,{b:1});R(96,y+48,w,66,f,{r:6})};

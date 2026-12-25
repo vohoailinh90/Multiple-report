@@ -1,4 +1,4 @@
-S('PAGE',25,b3,CC[3],c3,'Đúng hình thì khớp, đúng chìa thì mở','Thụ thể chỉ hợp với chất dẫn truyền có hình dạng phù hợp.','Nguồn: [S1]. Chìa và ổ khóa: cách nói của giáo trình; bến đò: so sánh');
+S('PAGE',25,b3,CC[3],c3,'Đúng hình thì khớp, đúng chìa thì mở','Thụ thể chỉ hợp với chất dẫn truyền có hình dạng phù hợp.','Nguồn: [S1]. Chìa và ổ khóa: cách nói của giáo trình; người nhắn: so sánh');
 R(96,232,820,470,NU,{r:0});R(600,232,316,470,DA,{r:0});
 const y=[310,460,610];
 E(330,y[0]-50,100,100,HC);R(330,y[1]-45,90,90,W,{r:6});GG(330,y[2]-45,100,90,3,W);

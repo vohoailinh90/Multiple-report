@@ -1,4 +1,4 @@
-S('PAGE',23,b3,CC[3],c3,'Canxi là hiệu lệnh cho đò xuất bến','Xung điện tới, canxi vào, túi thả chất dẫn truyền.','Nguồn: [S1][S3]. Hiệu lệnh, đò: phép so sánh');
+S('PAGE',23,b3,CC[3],c3,'Canxi là hiệu lệnh cho đò xuất bến','Xung điện tới, canxi vào, túi thả chất dẫn truyền.','Nguồn: [S1][S3]. Hiệu lệnh, đò: phép so sánh. Đồng xu không vẽ theo tỷ lệ với khe');
 const st=(x,y,h,n,a,b,f)=>{R(x,y,330,h,f,{r:0,w:6});so(x+16,y+16,n,c3);T(x+84,y+12,238,64,a,32,I,{b:1});T(x+18,y+82,300,h-90,b,28,I,{t:1})};
 tia(200,330,170);st(96,440,340,1,'Xung tới','đến nút tận cùng của nơron trước [S1]',Y);
 io(580,440,130,CA,'Ca²⁺');L(290,360,496,420,I,9,{a:1,z:28});st(426,530,250,2,'Canxi vào','tương tác với protein gắn với túi [S3]',CA);

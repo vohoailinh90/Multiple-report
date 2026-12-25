@@ -1,4 +1,4 @@
-S('PAGE',42,D,CC[4],c4,'Học là thêm bến ở đây, bớt bến ở kia','LTP làm synapse mạnh lên bền vững, LTD làm synapse yếu đi bền vững.','Nguồn: [S1]. Bến là phép so sánh: mỗi bến một thụ thể AMPA',{k:1});
+S('PAGE',42,D,CC[4],c4,'Mạnh lên thì thêm bến, yếu đi thì bớt bến','LTP làm synapse mạnh lên bền vững, LTD làm synapse yếu đi bền vững.','Nguồn: [S1]. Bến là phép so sánh: mỗi bến một thụ thể AMPA',{k:1});
 const s=(x,f,a,n,m,t,u)=>{T(x,232,840,60,a,38,W,{f:1});R(x,450,840,70,ND,{r:0});R(x,520,840,150,DA,{r:0});for(let i=0;i<7;i++){const v=x+30+i*114;i<n?(R(v,474,90,100,HC,{r:8}),i<m||L(v+45,664,v+45,590,I,10,{a:1,z:28})):(dutR(v))}
 T(x,300,680,130,t,31,W);L(x+760,u?430:310,x+760,u?310:430,f,40,{a:1,z:84})};
 const dutR=v=>{R(v,580,90,76,'#D9BE8E',{r:8,w:3});L(v+45,484,v+45,560,I,10,{a:1,z:28})};

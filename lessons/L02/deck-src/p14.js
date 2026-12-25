@@ -1,4 +1,4 @@
-S('PAGE',14,D,CC[2],c2,'Natri bị ép vào từ hai phía nhưng cổng đóng','Màng như con đê (phép so sánh). Bốn nhóm ion lúc nghỉ, mỗi nhóm một cảnh.','Nguồn: [S1]',{k:1});
+S('PAGE',14,D,CC[2],c2,'Hai lực cùng ép natri vào nhưng cổng đóng','Màng như con đê (phép so sánh). Bốn nhóm ion lúc nghỉ, mỗi nhóm một cảnh.','Nguồn: [S1]',{k:1});
 R(96,226,1728,214,NU,{r:0});R(96,570,1728,220,'#F6E7CB',{r:0});
 T(112,234,220,90,'NGOÀI\ntế bào',30,I,{b:1});T(112,690,220,90,'TRONG\ntế bào',30,I,{b:1});
 const V='#A33A00',c=i=>500+i*380;

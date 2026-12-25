@@ -4,7 +4,7 @@ q(0,'Nhận ở sợi nhánh, cộng ở thân, gửi bằng sợi trục. Glia 
 q(1,'Nghỉ ở khoảng −70 mV: nhờ chênh lệch ion và bơm natri-kali tốn năng lượng. [S1]');
 q(2,'Xung có hoặc không: natri vào, kali ra. Cường độ chủ yếu ở tần số. Myelin giúp chạy nhanh hơn. [S1][S3]');
 q(3,'Canxi vào, chất qua khe, gắn thụ thể, tạo EPSP hoặc IPSP rồi cộng gộp. [S1][S3]');
-q(4,'Tắt bằng thu hồi, phân hủy, khuếch tán. Mắt xích nào thuốc cũng có thể can thiệp. [S1][S3]');
+q(4,'Tắt bằng thu hồi, phân hủy, khuếch tán [S1][S3]. Suy luận: mắt xích nào thuốc cũng có thể can thiệp.');
 q(5,'Mạnh lên (LTP), yếu đi (LTD): cơ sở được đề xuất của học và nhớ, nhiều bằng chứng từ động vật. [S1][S5][S6]');
 for(const b of [280,340,400])L(270,340,140,b+(b==280?34:0),DA,12);E(190,295,90,90,DA);R(280,328,160,24,DA,{r:0,w:4});
 R(990,320,330,34,GO,{r:0,w:4});E(1110,280,110,110,Y);io(1270,276,60,NA,'Na⁺');io(1280,392,60,KA,'K⁺');

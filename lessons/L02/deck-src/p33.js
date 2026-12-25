@@ -1,4 +1,4 @@
-S('PAGE',33,b3,CC[3],c3,'Không có cách tắt thì đèn cứ sáng mãi','Bến kẹt khách bên trái, bến thoáng khách bên phải (phép so sánh).','Nguồn: [S1][S3]');
+S('PAGE',33,b3,CC[3],c3,'Không có cách tắt thì đèn cứ sáng mãi','Bên trái: bến kẹt khách (phép so sánh). Bên phải: ba cách dọn khe.','Nguồn: [S1][S3]');
 R(96,232,700,470,NU,{r:0});R(96,520,700,182,DA,{r:0});
 for(let i=0;i<4;i++)R(130+i*165,480,130,70,W,{r:10});
 for(let i=0;i<14;i++)kh(150+(i%7)*98,(i<7?400:480)+(i%2)*16,74);

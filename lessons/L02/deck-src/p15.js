@@ -1,4 +1,4 @@
-S('PAGE',15,b2,CC[2],c2,'Nghỉ không phải là tắt: bơm vẫn chạy','Bơm natri-kali đẩy ra lượng natri nhỏ lọt vào tế bào.','Nguồn: [S1]. Người gác cổng là phép so sánh; ý "không phải tắt" là suy luận của bài');
+S('PAGE',15,b2,CC[2],c2,'Nghỉ không phải là tắt: bơm vẫn chạy','Bơm natri-kali đẩy ra lượng natri nhỏ lọt vào tế bào.','Nguồn: [S1]. Mặt người trên bơm chỉ là minh họa; ý "không phải tắt" là suy luận của bài');
 R(96,232,1728,270,NU,{r:0});R(96,610,1728,180,'#F6E7CB',{r:0});R(96,502,1728,108,GO,{r:0});
 T(116,240,300,50,'NGOÀI tế bào',32,I,{b:1});T(116,734,300,50,'TRONG tế bào',32,I,{b:1});
 R(570,462,780,190,Y,{w:8,r:80});kh(960,528,110,W);T(830,588,260,56,'BƠM',38,I,{b:1,c:1});

@@ -1,7 +1,7 @@
 S('PAGE',19,b2,CC[2],c2,'Có bao myelin, xung nhảy cóc về trước','Bao myelin bọc từng đoạn; khoảng hở giữa hai đoạn gọi là eo Ranvier.','Nguồn: [S1][S3]. Mái che, đường trần là phép so sánh');
 const g=i=>150+i*330;
 R(96,232,1728,350,W,{sh:8});T(120,242,1100,48,'Đường có mái: nhanh hơn, đỡ tốn năng lượng',34,c2,{b:1});
-R(110,486,1700,46,'#FFF1C4',{r:0});for(let i=0;i<4;i++)R(g(i)+36,458,258,102,KA,{r:40});
+R(110,486,1700,46,'#FFF1C4',{r:0});for(let i=0;i<5;i++)R(g(i)+36,458,258,102,KA,{r:40});
 for(let i=0;i<3;i++)PP([g(i),440,g(i)+80,372,g(i)+165,350].concat(i>1?[g(i)+230,364]:[g(i)+250,372,g(i)+322,436]),Y,12);
 tia(g(3),404,150);T(230,480,170,58,'myelin',30,I,{b:1,c:1});
 T(1340,242,470,100,'Eo Ranvier: chỗ trần, xung mới bùng lên ở đây [S1]',29,I,{b:1});L(1486,344,g(4)-6,470,I,6,{a:1});

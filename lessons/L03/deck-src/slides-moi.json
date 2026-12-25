@@ -372,7 +372,7 @@
       "layout": "lookup-table",
       "tone": "light",
       "bullets": [
-        "Họ D1 tăng cAMP: dễ kích thích hơn; họ D2 giảm cAMP: khó hơn",
+        "Họ D1: tế bào đích dễ kích thích hơn; họ D2: khó kích thích hơn",
         "Hệ ham muốn: hào hứng, mong chờ; nơron báo sai số dự đoán phần thưởng",
         "Đang tranh luận: tăng \"muốn\", không tạo ra \"thích\"",
         "Cocaine chặn thu hồi; nhóm đối kháng dùng chống loạn thần",
@@ -431,8 +431,8 @@
         "Động vật: giảm serotonin đi kèm tăng hung hăng; ở người là tương quan",
         "Trầm cảm: đang tranh luận",
         "Hầu hết thụ thể kết cặp protein G; chỉ 5-HT3 là kênh ion",
-        "SSRI và nhóm ba vòng chặn thu hồi; MAOI chặn enzyme phân hủy",
-        "Ám ảnh cưỡng chế: dùng thuốc chặn thu hồi; lo âu: hướng dẫn đề xuất SSRI hoặc SNRI"
+        "SSRI (ức chế thu hồi serotonin chọn lọc), nhóm ba vòng: chặn thu hồi; MAOI (ức chế monoamine oxidase): chặn enzyme phân hủy",
+        "Ám ảnh cưỡng chế: dùng thuốc chặn thu hồi; lo âu: đề xuất SSRI hoặc SNRI (ức chế thu hồi serotonin–noradrenaline)"
       ],
       "notes": "Ý về cảm xúc có hai mức. Thứ nhất, ở động vật, dùng thuốc làm giảm serotonin ở synapse liên tục đi kèm tăng hung hăng; đó là bằng chứng động vật, và ở người chỉ là tương quan. Thứ hai, quan hệ với trầm cảm là chủ đề tranh luận, mục Serotonin và trầm cảm trình bày cả hai phía. Về thuốc, bài chỉ nêu nhóm và cơ chế: nhóm ức chế thu hồi serotonin chọn lọc chặn bước thu hồi, nhóm ba vòng chặn thu hồi cả serotonin và noradrenaline, nhóm ức chế monoamine oxidase chặn enzyme phân hủy. Rối loạn ám ảnh cưỡng chế được điều trị bằng thuốc chặn thu hồi serotonin; hướng dẫn điều trị lo âu được giáo trình 12.4 dẫn đề xuất nhóm SSRI hoặc SNRI.",
       "chapter": "Bốn chất dẫn truyền"
@@ -562,7 +562,7 @@
       "chapter": "Bốn chất dẫn truyền"
     },
     {
-      "title": "Endorphin chỉ là một họ trong hệ opioid",
+      "title": "Endorphin chỉ là một phần của hệ opioid",
       "section": "Endorphin và hệ opioid",
       "sources": [
         "S1",
@@ -755,7 +755,7 @@
       "chapter": "Bản đồ và thuốc"
     },
     {
-      "title": "Bốn động từ để đọc mọi cơ chế thuốc",
+      "title": "Bốn động từ để đọc cơ chế thuốc",
       "section": "Thuốc và các chất tác động lên chất dẫn truyền",
       "sources": [
         "S1",
@@ -940,7 +940,7 @@
       "tone": "light",
       "bullets": [
         "17 nghiên cứu, 12 là tổng quan hệ thống và phân tích gộp",
-        "Serotonin huyết tương, chất 5-HIAA: không liên quan đến trầm cảm",
+        "Serotonin huyết tương và 5-HIAA (chất chuyển hóa serotonin): không liên quan đến trầm cảm",
         "Thụ thể 5-HT1A, chất vận chuyển: bằng chứng yếu, không nhất quán",
         "Làm giảm tryptophan: không ảnh hưởng ở phần lớn người khỏe",
         "Gen của chất vận chuyển: hai nghiên cứu lớn nhất (115.257 và 43.165 người) không thấy liên quan"

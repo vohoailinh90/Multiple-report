@@ -2,4 +2,4 @@ Z(50,6,DA,'Thuyết serotonin khởi đầu từ bệnh nhân lao','Giáo trình
 R(96,540,1728,22,W,{s:0,r:11});
 [['Thập niên 1950','Thuốc ức chế MAO dùng cho bệnh nhân lao; tâm trạng trầm cảm của họ cũng cải thiện.','#FFE08A',I,0],['Từ đó','Serotonin và noradrenaline thấp được gắn với trầm cảm.',CC[3],W,1],['2022','Moncrieff và cộng sự: tổng quan ô dù, không ủng hộ thuyết serotonin thấp.',W,I,0],['2023','Jauhar và cộng sự phản biện trên cùng tạp chí.',W,I,1]].forEach(([a,b,f,c,d],i)=>{const x=96+i*442,y=d?640:236;R(x,y,402,240,'#24505C',{s:W});T(x+20,y+6,362,60,a,38,f==W?W:'#FFE08A',{b:1});T(x+20,y+68,362,164,b,31,W,{t:1});L(x+200,d?640:476,x+200,551,W,6);E(x+168,519,64,64,f,{s:W,w:7});T(x+168,519,64,64,''+(i+1),34,c,{b:1,c:1})});
 T(96,640,402,280,'Nhớ: thuốc có tác dụng chưa chứng minh được nguyên nhân bệnh.',32,'#FFE08A',{b:1,t:1});
-B(980,640,402,240,'#1F4853','Tranh luận\nđang diễn ra,\nchưa có phán quyết',34,W,{d:1,s:W});
+B(1422,236,402,240,'#1F4853','Tranh luận\nđang diễn ra,\nchưa có phán quyết',34,W,{d:1,s:W});

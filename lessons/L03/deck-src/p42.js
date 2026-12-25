@@ -1,4 +1,4 @@
-Z(42,5,DA,'Bốn động từ để đọc mọi cơ chế thuốc','Ba cách tác động lên cánh cửa (thụ thể), một cách giữ chất ở lại khe synapse.','Nguồn: chủ vận [S7]; đối kháng [S1]; điều biến [S11]; ức chế thu hồi, enzyme [S2]');
+Z(42,5,DA,'Bốn động từ để đọc cơ chế thuốc','Ba cách tác động lên cánh cửa (thụ thể), một cách giữ chất ở lại khe synapse.','Nguồn: chủ vận [S7]; đối kháng [S1]; điều biến [S11]; ức chế thu hồi, enzyme [S2]');
 const d=(x,o)=>{R(x,300,300,300,'#24505C',{s:W,r:8});o?R(x+20,320,90,260,W,{r:4}):R(x+20,320,260,260,W,{r:4});if(o)L(x+140,450,x+280,450,'#FFE08A',14,{a:1,z:40})};
 const X4=i=>130+i*442;[1,0,1,1].forEach((o,i)=>d(X4(i),o));
 E(X4(0)-30,410,80,80,CC[1],{s:W});

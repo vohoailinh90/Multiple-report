@@ -2,7 +2,7 @@ Z(12,1,DA,'Nơron sau cộng dồn, đủ ngưỡng mới phát xung','Không ch
 R(330,250,520,450,W,{s:0});M(330,250,520,450,'file_0PVGKVGRHV888S4VTYK2RZ1GZW',{fit:'contain',s:W});T(96,708,1000,40,'Hình: Noba, CC BY-NC-SA theo sách; Hove & Martinez, Hình 9 (chương 3)',22,'#DCEAEA');
 Q(96,250,214,170,'1. Xung','có hoặc\nkhông');mt(312,360,372,368);
 Q(872,250,232,170,'2. Thả chất','qua khe synapse');mt(870,360,820,362);
-Q(96,520,214,180,'3. EPSP','và IPSP cộng dồn');mt(312,590,484,574);
+Q(96,520,214,180,'3. EPSP','và IPSP cộng dồn');mt(312,630,478,630);
 R(1140,240,684,690,W);T(1160,250,400,54,'Ví dụ cộng dồn',34,I,{b:1});
 L(1170,400,1800,400,I,6,{d:1});T(1166,344,300,50,'ngưỡng phát xung',28,I,{b:1});
 let y=820;L(1170,830,1800,830,I,5);[70,80,-60,90,-50,110,110,90].forEach((d,i)=>{const x=1176+i*77;R(x,Math.min(y,y-d),66,Math.abs(d),d>0?CC[0]:CC[1],{r:4,w:4});y-=d});

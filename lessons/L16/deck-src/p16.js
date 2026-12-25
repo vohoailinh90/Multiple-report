@@ -1,5 +1,5 @@
 Q(16,2,0,'Connector: ổ cắm nối Bot vào công cụ của bạn','Cắm càng nhiều, Bot cầm càng nhiều quyền. Hãy cắm đúng thứ cần.','Nguồn: [S2][S13][S14]. Ổ cắm là cách so sánh; lời nhắc về quyền: người viết');
-bt(110,330,260);T(96,600,290,60,'Grok Bot',40,W,{b:1,c:1});
+cl(88,330,330,270);bt(120,336,250);T(96,600,290,60,'Grok Bot',40,W,{b:1,c:1});
 PL([344,440,470,440,470,410,560,410],Y,14);
 R(560,250,1264,360,CR,{s:C2,w:10,r:40});
 [['Microsoft Teams','Tìm, đọc, gửi tin nhắn',C2],['Salesforce','Có sẵn',C2],['SharePoint','Có sẵn',C2],['Bên thứ ba','Danh mục và chợ connector',C2]].forEach(([a,b,c],i)=>{const x=600+i*302;

@@ -24,7 +24,7 @@
         "Việc gì nên giao? Việc lặp lại theo lịch",
         "Rủi ro ở đâu? Các Bot của bạn dùng chung một máy",
         "Có đáng tiền không? Tùy việc bạn giao. Giá và gói còn đổi nhanh",
-        "Nhãn mức chắc chắn: nguồn chính thức, nguồn thứ ba, mâu thuẫn, suy luận của người viết"
+        "Bài dựa trên bốn loại căn cứ: nguồn chính thức, nguồn thứ ba, mâu thuẫn, suy luận của người viết"
       ],
       "notes": "Bài mở bằng câu hỏi thay vì định nghĩa: Grok Bot có đáng tiền không, rủi ro ở đâu, và việc gì nên giao cho nó? Câu trả lời ngắn của người viết, tổng hợp từ các nguồn: giá trị lớn nhất nằm ở việc lặp lại theo lịch; nhược điểm lớn nhất là các Bot của cùng một người dùng chung một máy; còn giá, gói truy cập và nền tảng đổi nhanh. Mỗi khẳng định trong bài được gắn một trong bốn mức chắc chắn: nguồn chính thức là tài liệu của xAI hoặc Cursor, nguồn thứ ba là blog, báo và bài so sánh, mâu thuẫn là khi các nguồn nói khác nhau, và suy luận của người viết. Sản phẩm còn beta nên nhiều con số có thể đã đổi khi bạn xem deck này.",
       "section": "Tóm tắt",
@@ -160,7 +160,7 @@
     {
       "title": "Ba phòng riêng hay một phòng chung?",
       "bullets": [
-        "Các bài viết kể: Gigazine, mỗi agent điều khiển một PC đám mây riêng; Mem0, mỗi Bot có trình duyệt, file, terminal",
+        "Các bài viết kể: Gigazine, mỗi agent điều khiển một PC đám mây riêng; Mem0, mỗi Bot có trình duyệt, file, terminal của nó",
         "Tài liệu bảo mật ghi: mọi Bot của một người dùng chung một máy; màn hình riêng không phải ranh giới bảo mật",
         "Lệch nhau thì theo tài liệu bảo mật của Cursor, và coi máy là dùng chung"
       ],
@@ -261,7 +261,7 @@
         "Bạn quyết: Allow once, lần này; Deny, từ chối; Always allow, luôn cho",
         "Khe hở: Auto Review không xem mọi tác dụng phụ, như ghi bộ nhớ và phần lớn thay đổi cài đặt; nội dung độc hại vẫn là rủi ro"
       ],
-      "notes": "Ba lớp chặn và một khe hở. Allow once cho đúng một lần, Deny từ chối, Always allow mở cho cả loại hành động nên dùng thận trọng. Auto Review là một mô hình độc lập kiểm tra trước các hành động rủi ro và có thể cho chạy, đòi duyệt hoặc chặn. Ask first là luật luôn dừng các hành động khớp. Khe hở là điều dễ bỏ qua: Auto Review không xem xét mọi tác dụng phụ, ví dụ ghi bộ nhớ và phần lớn thay đổi cài đặt, và các biện pháp này giảm chứ không loại bỏ rủi ro từ nội dung độc hại. Việc Bot có dừng hỏi hay không phụ thuộc công cụ, mức rủi ro và cấu hình. Vì vậy, trước khi cấp quyền ghi, đặt Ask first cho gửi, xóa, mua.",
+      "notes": "Ba lớp chặn và một khe hở. Allow once cho đúng một lần, Deny từ chối, Always allow mở cho cả loại hành động. Auto Review là một mô hình độc lập kiểm tra trước các hành động rủi ro và có thể cho chạy, đòi duyệt hoặc chặn. Ask first là luật luôn dừng các hành động khớp. Khe hở là điều dễ bỏ qua: Auto Review không xem xét mọi tác dụng phụ, ví dụ ghi bộ nhớ và phần lớn thay đổi cài đặt, và các biện pháp này giảm chứ không loại bỏ rủi ro từ nội dung độc hại. Việc Bot có dừng hỏi hay không phụ thuộc công cụ, mức rủi ro và cấu hình. Vì vậy, trước khi cấp quyền ghi, đặt Ask first cho gửi, xóa, mua.",
       "section": "Giao việc cho Bot: chat, nhóm, routine và kết nối",
       "sources": [
         "S1",
@@ -315,14 +315,15 @@
       "bullets": [
         "The X Subscription: Premium, Super, Ultra; Plus và Free không có. Chỗ nhóm $30, $100, $200",
         "Gói Cursor cũ: Pro, Pro+, Ultra, hoặc chỗ Teams tự phục vụ. Pro khoảng $20, theo một bài so sánh",
-        "Liên kết tài khoản: SuperGrok, Plus, Heavy hoặc X Premium+, nối với tài khoản Cursor cũ. Bài cũ ghi khoảng $30, $100, $300",
-        "Chỗ Grok Business: chỗ được gán trong gói; chỉ một nguồn nêu. Giá không nêu",
+        "Liên kết tài khoản: SuperGrok, SuperGrok Plus, Heavy hoặc X Premium+, nối với tài khoản Cursor cũ. Bài cũ ghi khoảng $30, $100, $300",
+        "Chỗ Grok Business: chỗ được gán trong gói; chỉ một nguồn nêu, không ghi giá; bài chụp trang giá 10/09 ghi chưa có Grok Bot",
         "Có hai cửa: không cộng dồn, Bot dùng cửa cho nhiều lượng dùng hằng tuần hơn",
         "Giá chỉ để so sánh thô: trước khi mua, mở trang giá chính thức đúng ngày đó"
       ],
-      "notes": "Bốn cánh cửa là bốn đường truy cập hiện hành theo trang gói và thanh toán của Cursor. Một: The X Subscription, các bậc Premium, Super, Ultra có Grok Bot, còn Plus và Free thì không. Hai: gói Cursor cũ gồm Pro, Pro+, Ultra và chỗ Teams tự phục vụ. Ba: liên kết tài khoản SuperGrok, Plus, Heavy hoặc X Premium+ với tài khoản Cursor cũ để cấp lượng dùng. Bốn: chỗ Grok Business được gán, chỉ một nguồn nêu. Các đường không cộng dồn: Bot dùng đường nào cấp nhiều lượng dùng hằng tuần hơn. Giá chỗ nhóm theo tóm tắt tài liệu, trong khi các bài tháng tám và chín ghi theo tên gói trước đó như SuperGrok khoảng ba mươi, một trăm và ba trăm đô, nên chỉ dùng để so sánh thô.",
+      "notes": "Bốn cánh cửa là bốn đường truy cập hiện hành theo trang gói và thanh toán của Cursor. Một: The X Subscription, các bậc Premium, Super, Ultra có Grok Bot, còn Plus và Free thì không. Hai: gói Cursor cũ gồm Pro, Pro+, Ultra và chỗ Teams tự phục vụ. Ba: liên kết tài khoản SuperGrok, SuperGrok Plus, Heavy hoặc X Premium+ với tài khoản Cursor cũ để cấp lượng dùng. Bốn: chỗ Grok Business được gán, chỉ một nguồn nêu. Các đường không cộng dồn: Bot dùng đường nào cấp nhiều lượng dùng hằng tuần hơn. Giá chỗ nhóm theo tóm tắt tài liệu, trong khi các bài tháng tám và chín ghi theo tên gói trước đó như SuperGrok khoảng ba mươi, một trăm và ba trăm đô, nên chỉ dùng để so sánh thô.",
       "section": "Chi phí và gói truy cập",
       "sources": [
+        "S9",
         "S11",
         "S12",
         "S17"
@@ -336,7 +337,7 @@
       "bullets": [
         "Lúc ra mắt: một bài ghi yêu cầu Heavy lúc đầu nay không còn đúng",
         "Hai tuần đầu: gói được dùng đã đổi",
-        "Bài tháng 8 và 9: SuperGrok, Plus, Heavy, Cursor Pro",
+        "Bài tháng 8 và 9: SuperGrok, SuperGrok Plus, Heavy, Cursor Pro",
         "Trang Cursor mới hơn: The X Subscription, gói Cursor cũ, liên kết tài khoản, chỗ Grok Business",
         "FAQ của xAI hẹp hơn, từ Cursor Pro+ (theo một bài); trang gói của Cursor rộng hơn",
         "Theo trang ghi ngày mới hơn, mở lại đúng ngày mua"
@@ -361,7 +362,7 @@
         "Dùng thử, MindStudio: 7 ngày, phải nhập thẻ trước [S10]; AI Builder Club: 14 ngày [S11]",
         "Chi tiêu: không có trần riêng cho Grok Bot, đặt ở cấp tài khoản; Bot đang chạy có thể vượt trần một chút",
         "Gói Cursor cũ: Settings > Usage & Billing, On-demand monthly limit",
-        "The X Subscription: ở grok.com, đặt giới hạn Auto Top-up hoặc tắt nó"
+        "The X Subscription: ở grok.com, bật Auto Top-up (tự nạp thêm) rồi đặt giới hạn tháng, hoặc tắt"
       ],
       "notes": "Hai cột. Cột trái là dùng thử: một nguồn nói bảy ngày kèm thẻ, một nguồn nói mười bốn ngày, còn Cursor mô tả là một khoản tín dụng sử dụng trong cửa sổ bảy ngày, đã dùng thì không hoàn lại, và một tác vụ lớn có thể dùng hết. Cột phải là chi tiêu: hạn mức hằng tuần có nhưng mức không công bố, và không có trần chi riêng cho Grok Bot theo xAI. Điều làm được là đặt giới hạn cấp tài khoản: On-demand monthly limit trong Settings, Usage và Billing với gói Cursor cũ, hoặc giới hạn dùng thêm và tắt Auto Top-up với gói The X Subscription. Dòng dưới là cảnh báo của Cursor: đây không phải ngưỡng cứng, một Bot đang chạy có thể vượt một chút. Nên đặt giới hạn trước khi chạy nhiều Bot liên tục.",
       "section": "Chi phí và gói truy cập",
@@ -445,7 +446,7 @@
         "Thiếu quản trị: khóa Auto Review chỉ ở Enterprise; chưa có dữ liệu EDR",
         "Đổi liên tục: giá đổi; các nguồn lệch nhau về hệ điều hành hỗ trợ",
         "Vấp trang đăng nhập: Mem0 thử, chụp trang có thể đòi đăng nhập thêm",
-        "Khó đoán chi phí: hạn mức không công bố; mô hình AI cũng do dịch vụ tự chọn"
+        "Khó đoán, khó chọn: hạn mức không công bố; mô hình AI do dịch vụ tự chọn, dữ liệu có thể qua mô hình bên thứ ba"
       ],
       "notes": "Sáu giọt mưa là các điểm yếu khác ngoài máy dùng chung. Phiên đăng nhập có thể rơi khi máy được tạo lại. Chỉ chạy trên hạ tầng Cursor, chưa có on-premises. Thiếu công cụ quản trị: Team Setup chỉ ở Enterprise, chưa có nguồn dữ liệu EDR, và một hướng dẫn nói thiếu màn hình kiểm toán đầy đủ. Còn beta nên giá và nền tảng đổi liên tục, thậm chí các nguồn không khớp về nền tảng hỗ trợ. Mem0 thử thấy trang cần đăng nhập có thể đòi đăng nhập thêm. Cuối cùng là khó ước chi phí và không chọn được mô hình.",
       "section": "Nhược điểm và rủi ro bảo mật",
@@ -468,11 +469,11 @@
       "bullets": [
         "Quyền tối thiểu: chỉ cấp đăng nhập thật sự cần",
         "Tự tay giao: bạn nhập đăng nhập thủ công",
-        "Luật Ask first: cho hành động ra ngoài, ít dùng Always allow",
+        "Luật Ask first: cho hành động ra ngoài như gửi thư, mua hàng, xóa",
         "Đọc bản ghi: sau vài lần chạy, xem Bot đã làm gì",
         "Thu chìa: thu hồi quyền ở phía nguồn"
       ],
-      "notes": "Năm bước giảm rủi ro, xếp theo ba lúc của một chiếc chìa khóa. Trước khi giao: chỉ cấp đăng nhập thật sự cần, và bạn tự tay giao thông tin đăng nhập. Khi Bot chạy: đặt luật Ask first cho hành động ra ngoài như gửi thư, mua hàng, xóa, và hạn chế Always allow; sau vài lần chạy thì đọc bản ghi để biết Bot thật sự đã làm gì. Khi ngừng dùng: thu hồi quyền ở phía nguồn, tức là tại dịch vụ đã cấp quyền. Bốn khuyến nghị lấy từ tài liệu bảo mật và một hướng dẫn; bước đọc bản ghi là gợi ý của người viết. Các bước này giảm chứ không loại bỏ rủi ro, nhất là rủi ro từ nội dung độc hại trên trang web.",
+      "notes": "Năm bước giảm rủi ro, xếp theo ba lúc của một chiếc chìa khóa. Trước khi giao: chỉ cấp đăng nhập thật sự cần, và bạn tự tay giao thông tin đăng nhập. Khi Bot chạy: đặt luật Ask first cho hành động ra ngoài như gửi thư, mua hàng, xóa; sau vài lần chạy thì đọc bản ghi để biết Bot thật sự đã làm gì. Khi ngừng dùng: thu hồi quyền ở phía nguồn, tức là tại dịch vụ đã cấp quyền. Bốn khuyến nghị lấy từ tài liệu bảo mật và một hướng dẫn; bước đọc bản ghi là gợi ý của người viết. Các bước này giảm chứ không loại bỏ rủi ro, nhất là rủi ro từ nội dung độc hại trên trang web.",
       "section": "Nhược điểm và rủi ro bảo mật",
       "sources": [
         "S5",
@@ -484,7 +485,7 @@
       "chapter": "Ưu điểm, nhược điểm, rủi ro"
     },
     {
-      "title": "Bốn bên cùng dựng nên Grok Bot",
+      "title": "Bốn mảng ghép quanh Grok Bot",
       "bullets": [
         "xAI: làm sản phẩm; mô hình AI có thể của xAI hoặc bên thứ ba",
         "Cursor: lưu trữ máy đám mây, có tài liệu riêng",
@@ -495,6 +496,7 @@
       "section": "Hệ sinh thái",
       "sources": [
         "S1",
+        "S2",
         "S4",
         "S5",
         "S7",
@@ -518,9 +520,12 @@
       "notes": "Bảng phân vai, đọc để biết cần hỏi gì thì mở tài liệu của ai. xAI chịu trách nhiệm sản phẩm và dòng mô hình Grok, có tài liệu FAQ, chat và cộng tác, bảo mật. Cursor lưu trữ máy đám mây và có ba nhóm tài liệu: bắt đầu, bảo mật và trợ giúp. Các đường vào gồm The X Subscription, gói Cursor cũ và liên kết tài khoản SuperGrok; muốn xem quyền dùng thì mở trang gói và thanh toán của Cursor. Cuối cùng là lớp đánh giá bên thứ ba như Mem0, Vellum và Toolradar. Lớp này hữu ích để biết trải nghiệm thực tế nhưng không phải tài liệu chính thức, nên khi một chi tiết quan trọng thì đối chiếu lại với xAI hoặc Cursor.",
       "section": "Hệ sinh thái",
       "sources": [
+        "S1",
         "S2",
+        "S3",
         "S4",
         "S5",
+        "S6",
         "S8",
         "S12",
         "S16",
@@ -604,11 +609,11 @@
       "title": "Cân sự tiện với quyền kiểm soát",
       "bullets": [
         "Sự tiện: quản lý trả phí, Grok Bot",
-        "Có người lo máy chủ, từ khoảng $20 mỗi tháng",
+        "Có người lo máy chủ, từ khoảng $20 mỗi tháng (theo Toolradar)",
         "Quyền kiểm soát: tự dựng, OpenClaw",
         "Phần mềm miễn phí. Bạn tự lo máy chủ, trả tiền mô hình, sửa được bộ nhớ"
       ],
-      "notes": "Một hình để chọn đúng hướng. Quản lý trả phí như Grok Bot đổi tiền lấy sự tiện: nhà cung cấp lo máy chủ, theo Toolradar là từ khoảng $20 mỗi tháng. Tự dựng như OpenClaw đổi công sức lấy quyền kiểm soát: phần mềm mã nguồn mở, bản thân nó miễn phí, bạn tự cấp máy chủ, trả tiền mô hình, và bộ nhớ là file văn bản có thể sửa. Người viết suy luận thêm: cái giá của tự dựng là tự lo bảo mật, kể cả cẩn thận với kỹ năng tải từ chợ; cái giá của quản lý là phụ thuộc nhà cung cấp về giá, gói và nền tảng. Cán cân vẽ thăng bằng vì không có lựa chọn đúng cho mọi người.",
+      "notes": "Một hình để chọn đúng hướng. Quản lý trả phí như Grok Bot đổi tiền lấy sự tiện: nhà cung cấp lo máy chủ, theo Toolradar là từ khoảng $20 mỗi tháng (theo Toolradar). Tự dựng như OpenClaw đổi công sức lấy quyền kiểm soát: phần mềm mã nguồn mở, bản thân nó miễn phí, bạn tự cấp máy chủ, trả tiền mô hình, và bộ nhớ là file văn bản có thể sửa. Người viết suy luận thêm: cái giá của tự dựng là tự lo bảo mật, kể cả cẩn thận với kỹ năng tải từ chợ; cái giá của quản lý là phụ thuộc nhà cung cấp về giá, gói và nền tảng. Cán cân vẽ thăng bằng vì không có lựa chọn đúng cho mọi người.",
       "section": "So sánh với agent tự dựng",
       "sources": [
         "S12"
@@ -692,8 +697,14 @@
       "section": "Lưu ý",
       "sources": [
         "S1",
+        "S2",
+        "S3",
         "S4",
-        "S9"
+        "S5",
+        "S6",
+        "S15",
+        "S17",
+        "S18"
       ],
       "layout": "flow",
       "tone": "dark",

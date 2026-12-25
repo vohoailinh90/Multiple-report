@@ -1,4 +1,4 @@
-Q(4,1,0,'Bốn mảnh ghép của bài, một Bot ở giữa','Đi theo số. Giá tiền là mảnh dễ rối nhất, nên để sau khi đã hiểu Bot làm gì.','Nguồn: [S1][S2][S5][S11]');
+Q(4,1,0,'Bốn mảnh ghép của bài, một Bot ở giữa','Bốn câu hỏi của bài, không phải số chương. Giá dễ rối nhất nên để sau.','Nguồn: [S1][S2][S5][S11]');
 [[96,'Là gì?','Agent AI chạy nền\ntrên máy tính đám mây',C1,1],[974,'Dùng thế nào?','Chat, nhóm Bot, routine (việc theo lịch), connector (cầu nối)','#FFB37A',2],[96,'Tốn bao nhiêu?','Nằm trong gói đăng ký, giá còn đổi',Y,0],[974,'Rủi ro, việc hợp?','Máy dùng chung; hợp với việc lặp lại',C3,3]].forEach(([x,a,b,c,k],i)=>{
 const y=i<2?226:590,r=x>900,w=850,k2=i%3?I:W,tx=r?x+250:x+40;R(x,y,w,340,c,{r:28});
 nm(r?x+w-90:x+30,y+26,60,i+1,W,I);T(r?x+250:x+110,y+26,480,60,a,42,k2,{b:1});

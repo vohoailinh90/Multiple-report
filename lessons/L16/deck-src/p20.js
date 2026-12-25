@@ -1,5 +1,5 @@
 Q(20,2,0,'Dùng thử có hạn, trần chi không cứng','Hai thứ cần xem trước khi chạy nhiều Bot liên tục.','Nguồn: [S1][S6][S10][S11][S17]');
-T(96,226,800,56,'Dùng thử: ba nguồn, không khớp nhau',38,Y,{b:1});
+T(96,226,800,56,'Dùng thử: hai nguồn ghi 7 ngày, một ghi 14',38,Y,{b:1});
 [['Cursor','7 ngày, là khoản tín dụng, không hoàn phần đã dùng',7],['MindStudio','7 ngày, phải nhập thẻ trước',7],['AI Builder Club','14 ngày',14]].forEach(([a,b,n],i)=>{const y=300+i*186;
 T(96,y,800,46,a+': '+b,29,W);for(let j=0;j<n;j++)R(96+j*57,y+56,48,70,j<7?C2:'#FFC999',{s:W,w:3,r:8})});
 T(96,850,800,80,'Mỗi ô là một ngày. Theo Cursor, một tác vụ lớn có thể dùng hết khoản tín dụng dùng thử',29,LT);
@@ -7,4 +7,4 @@ L(944,240,944,920,LT,4,{d:1});
 T(1000,226,824,56,'Chi tiêu: vạch bạn tự đặt',38,Y,{b:1});
 R(1000,420,824,110,DK,{s:LT});R(1000,420,700,110,C4,{s:W});R(1640,420,80,110,C3,{s:W});L(1640,340,1640,560,Y,9);T(1330,320,300,60,'Trần bạn đặt',33,Y,{b:1,r:1});T(1660,300,170,106,'Vượt trần một chút',29,W,{b:1});T(1020,420,600,110,'Bot đang chạy',36,W,{b:1});
 T(1000,570,824,50,'Không có trần riêng cho Grok Bot. Đặt ở cấp tài khoản:',29,W);
-[['Gói Cursor cũ','Settings > Usage & Billing: On-demand monthly limit'],['The X Subscription','grok.com: đặt giới hạn Auto Top-up, hoặc tắt nó']].forEach(([a,b],i)=>{const y=636+i*150;R(1000,y,824,134,W,{s:C2});T(1024,y+8,780,50,a,33,I,{b:1});T(1024,y+58,780,68,b,29,I)});
+[['Gói Cursor cũ','Settings > Usage & Billing: On-demand monthly limit'],['The X Subscription','grok.com: bật Auto Top-up (tự nạp) rồi đặt giới hạn, hoặc tắt']].forEach(([a,b],i)=>{const y=636+i*150;R(1000,y,824,134,W,{s:C2});T(1024,y+8,780,50,a,33,I,{b:1});T(1024,y+58,780,68,b,29,I)});

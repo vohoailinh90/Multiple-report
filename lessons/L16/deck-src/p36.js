@@ -1,4 +1,4 @@
-Q(36,5,0,'Bài này nhìn qua kính mờ ở đâu?','Biết chỗ mờ để tự kiểm trước khi trả tiền hay cấp quyền.','Nguồn: [S1][S4][S9]. Nội dung phản ánh tình hình đến 21/10/2026');
+Q(36,5,0,'Bài này nhìn qua kính mờ ở đâu?','Biết chỗ mờ để tự kiểm trước khi trả tiền hay cấp quyền.','Tài liệu nói tới: [S1] đến [S6], [S15], [S17], [S18]. Nội dung phản ánh tình hình đến 21/10/2026');
 dc(110,300,190,240,C1);dc(150,330,190,240,C1);T(96,590,300,100,'Tài liệu\nxAI và Cursor',36,W,{b:1,c:1});
 L(380,440,470,440,LT,9,{a:1,d:1});
 E(500,270,340,340,'#9FB8B6',{s:W,w:16});L(796,566,880,670,W,30);T(530,350,280,180,'Bản tóm tắt\ncủa công cụ\ntìm kiếm',36,I,{b:1,c:1});

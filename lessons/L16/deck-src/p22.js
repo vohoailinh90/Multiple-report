@@ -1,4 +1,4 @@
-Q(22,3,0,'Bạn ngủ, việc theo lịch vẫn chạy','Giá trị lớn nhất của Bot, theo người đã dùng thử: kết quả chờ sẵn để bạn kiểm tra.','Nguồn: [S8][S9]');
+Q(22,3,0,'Bạn ngủ, việc theo lịch vẫn chạy','Điểm khác biệt nhất của Bot: máy bạn tắt, kết quả vẫn chờ sẵn để bạn kiểm tra.','Nguồn: [S8][S9]');
 A(960,960,700,-160,-20,LT,7,{d:1});
 E(120,650,150,150,'#FF9A5B',{s:W});E(1650,650,150,150,Y,{s:W});
 E(895,226,120,120,W,{s:0});E(930,208,108,108,D,{s:0});

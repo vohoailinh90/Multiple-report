@@ -38,7 +38,7 @@ function page(code){
       html+=svg((sh?g(+sh[0],`fill="${sh[3]}"`):'')+g(0,at(o.fill)));
     }else if(t==='polygon'){
       const n=o.sides,q=[];for(let j=0;j<n;j++){const r=-Math.PI/2+2*Math.PI*j/n;q.push([Math.cos(r),Math.sin(r)])}
-      const xs=q.map(p=>p[0]),ys=q.map(p=>p[1]),x0=Math.min(...xs),y0=Math.min(...ys),wx=Math.max(...xs)-x0,wy=Math.max(...ys)-y0;
+      const x0=-1,y0=-1,wx=2,wy=2; // Moda inscribes the shape in the box's ellipse: a triangle fills 75% of the height, 86.6% of the width
       html+=svg(`<polygon points="${q.map(p=>[(p[0]-x0)/wx*o.width,(p[1]-y0)/wy*o.height].join(',')).join(' ')}" ${at(o.fill)} stroke-linejoin="round"/>`);
     }
   });

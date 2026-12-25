@@ -1,7 +1,7 @@
 // node scripts/deckgen/blocks/bundle.js <dir> <out-dir> [pages 1-5,9]
 // Packs kit.js + prelude.js + pNN.js into send-1.js, send-2.js ... (each under the canvas_edit limits: 16,384 characters and
 // 500 created nodes per call).
-// 'PAGE' becomes the page id canvas_create gives, in order: p_a .. p_z, p_aa .. p_az, p_ba ..
+// 'PAGE' (in a page or in a prelude helper) becomes the page id canvas_create gives, in order: p_a .. p_z, p_aa .. p_az, p_ba ..
 const fs = require('fs'), path = require('path');
 const [dir, out, spec] = process.argv.slice(2);
 if (!dir || !out) { console.error('usage: bundle.js <dir> <out-dir> [pages]'); process.exit(2); }
@@ -10,11 +10,11 @@ const count = code => { let n = 0; new Function('create', 'update', code)(() => 
 const pageId = n => { let s = ''; while (n > 0) { n--; s = String.fromCharCode(97 + n % 26) + s; n = Math.floor(n / 26); } return 'p_' + s; };
 const want = spec && new Set(spec.split(',').flatMap(r => { const [a, b = a] = r.split('-').map(Number); return Array.from({ length: b - a + 1 }, (_, i) => a + i); }));
 const read = f => fs.readFileSync(f, 'utf8').trim();
-const head = read(path.join(__dirname, 'kit.js')) + '\n' + read(path.join(dir, 'prelude.js')) + '\n';
+const head = 'let $PAGE;\n' + read(path.join(__dirname, 'kit.js')) + '\n' + read(path.join(dir, 'prelude.js')).split("'PAGE'").join('$PAGE') + '\n';
 const parts = [[]]; let size = head.length, nodes = 0;
 for (const f of fs.readdirSync(dir).filter(f => /^p\d+\.js$/.test(f)).sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1)))) {
   const n = parseInt(f.slice(1)); if (want && !want.has(n)) continue;
-  const code = `{${read(path.join(dir, f)).split("'PAGE'").join(`'${pageId(n)}'`)}\n}\n`; // the newline keeps a closing // comment from hiding the brace
+  const code = `{$PAGE='${pageId(n)}';${read(path.join(dir, f)).split("'PAGE'").join(`'${pageId(n)}'`)}\n}\n`; // the newline keeps a closing // comment from hiding the brace
   if (head.length + code.length > LIMIT) { console.error(`${f}: too long for one call`); process.exit(1); }
   const made = count(head + code);
   if (made > NODES) { console.error(`${f}: ${made} nodes, too many for one call`); process.exit(1); }

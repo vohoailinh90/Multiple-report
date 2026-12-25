@@ -6,8 +6,8 @@ T(116,640,480,60,'Hơn người, xếp hạng',34,W,{b:1,c:1});
 L(640,470,740,470,W,14,{a:1,z:44});
 // vòng tròn
 for(let i=0;i<10;i++){const a=i*Math.PI/5-Math.PI/2,x=1060+205*Math.cos(a),y=470+205*Math.sin(a);E(x-34,y-34,68,68,['#F6D3B3','#D9A77F','#A9714B'][i%3])}
-A(1060,470,168,0,360,D,16);T(920,390,280,160,'Hợp tác thay cho cạnh tranh',38,W,{b:1,c:1});
+AA(1060,470,168,0,360,D,16);T(920,390,280,160,'Hợp tác thay cho cạnh tranh',38,W,{b:1,c:1});
 const t=[['Giá trị ở đóng góp','"Mình đang giúp ích thế nào?"'],['Bình đẳng giá trị','Trẻ em và người lớn, nam và nữ'],['Quá khứ không phải bản án','Lối sống có thể đổi']];
-t.forEach(([a,b],i)=>Q(1330,232+i*164,494,146,D,a,b,I,30,{sh:0}));
+t.forEach(([a,b],i)=>Q(1330,232+i*164,494,146,D,a,b,I,28,{sh:0}));
 mat(2,190,834,190);
 R(316,744,1300,190,W);T(344,750,1240,50,'Bị phê bình',34,I,{b:1});T(344,802,1240,136,'Khái niệm rộng, khó đo. Thứ tự sinh không được nghiên cứu lớn ủng hộ. Một số học giả: "phản kháng nam tính" (cố giành vị thế như nam giới) mang định kiến thời đại. Dễ trách cá nhân quá nhiều.',31,I,{t:1});

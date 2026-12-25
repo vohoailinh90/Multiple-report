@@ -5,7 +5,8 @@ const drop=(x,y,s,f,t,q=I)=>{const d=(z,c)=>{G(x-.287*z,y-.5*z,.574*z,.52*z,3,c,
 const eye=(x,y,s)=>{for(const d of [-.17,.17]){E(x+(d-.11)*s,y-.11*s,.22*s,.22*s,W,{w:3});E(x+(d-.02)*s,y-.04*s,.1*s,.1*s,I,{s:0})}};
 const mol=(k,x,y,s,t,q=I)=>{const o={s:q,w:5},e=(a,b,z,f)=>E(a-z/2,b-z/2,z,z,f,o);if(k=='U')e(x,y,s,U);if(k=='B'){e(x-.32*s,y,.8*s,BI);e(x+.32*s,y,.8*s,BI)}if(k=='A')e(x,y-.56*s,.34*s,AM);if(k=='C'||k=='A')G(x-.46*s,y-s/2,.92*s,s,6,k=='C'?CA:AM,o);if(k=='N')e(x,y,s,GS);if(t===1)eye(x,y,s);else if(t)T(x-s,y-s*.3,2*s,s*.6,t,Math.max(22,s*.26),W,{b:1,c:1})};
 const tok=(x,y)=>{const n=Math.round((x-116)/380*58)+1;drop(x,y,44,CH[n<13?1:n<22?2:n<31?3:n<40?4:n<51?5:6],0,W)};
-const P2=(n,k,t,s,f,d)=>S('PAGE',n,d?DK:BG[k],`CHƯƠNG ${k} · ${NM[k]}`,CH[k],t,s,f,{k:d?1:0,cx:k==3||k==4?I:W});
+const pid=n=>'p_'+(n>26?String.fromCharCode(96+Math.floor((n-1)/26)):'')+String.fromCharCode(97+(n-1)%26);
+const P2=(n,k,t,s,f,d)=>S(pid(n),n,d?DK:BG[k],`CHƯƠNG ${k} · ${NM[k]}`,CH[k],t,s,f,{k:d?1:0,cx:k==3||k==4?I:W});
 const nac=(z,d)=>{T(1330,30,220,40,'VÙNG '+(z.length>1?z[0]+'–'+z[z.length-1]:z),26,d?W:I,{b:1,r:1});[...'ABCDEFGHI'].forEach((c,i)=>{const h=16+i*3.8,a=z.includes(c);R(1566+i*28,70-h,24,h,a?ZC[c]:d?'#38575C':'#C2CCCB',{r:3,s:a?(d?W:I):0,w:3})})};
 const Q=(x,y,w,h,f,a,b,c=I,o={})=>{const g=o.H||46;R(x,y,w,h,f,{sh:8,...o.o});T(x+24,y+16,w-48,g,a,o.hz||32,c,{b:1,t:1,c:o.c});T(x+24,y+20+g,w-48,h-g-32,b,o.z||28,c,{t:1,c:o.c})};
 const uk=(x,y,w,h,t,z=28,d)=>{R(x,y,w,h,d?'#1D454B':'#E3E7E3',{d:1,s:d?'#B9D3D1':GS,w:4});T(x+18,y+8,w-36,h-16,t,z,d?W:I,{c:1})};

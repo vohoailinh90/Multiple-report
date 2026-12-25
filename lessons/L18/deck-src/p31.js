@@ -1,4 +1,4 @@
-P2(31,4,'Vùng G: ít cặn hơn, nhưng là loại lì nhất','Đáng ngại vì độ bền, không vì khối lượng. Chỉ thành cặn khi giọt tạo màng lỏng trên thành ống.','Nguồn: [S1] ~30%, ~24%, ~8%; [S4] ~250–260°C; [S3] thăng hoa; [S5] khí HNCO');nac('G');
+P2(31,4,'Vùng G: ít cặn hơn, nhưng khó phá hơn','Đáng ngại vì độ bền, không vì khối lượng. Chỉ thành cặn khi giọt tạo màng lỏng trên thành ống.','Nguồn: [S1] ~30%, ~24%, ~8%; [S4] ~250–260°C; [S3] thăng hoa; [S5] khí HNCO');nac('G');
 R(96,858,1060,84,ST,{r:10});T(96,858,1060,84,'thành ống',30,I,{b:1,c:1});
 for(let r=0;r<3;r++)for(let i=0;i<7-r;i++)mol(r==0&&i==5||r==1&&i==1?'A':'C',180+i*140+r*70,790-r*118,140,r==1&&i>1&&i<5||r==0&&i==5?1:0);
 [430,620,810].forEach((x,i)=>{L(x,460-i%2*10,x,360,GS,10,{a:1,z:28});mol('N',x,300,96,'HNCO')});T(110,250,250,150,'Trên 300°C: thăng hoa (rắn thành khí)',30,I,{b:1});T(900,330,270,130,'1 cyanuric acid ⇌ 3 HNCO',30,I,{b:1});

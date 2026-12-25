@@ -1,4 +1,4 @@
-P2(19,2,'Vùng C: thùng kín thì căng, thùng thoáng thì cô đặc','Để lâu trên 25°C, urea thủy phân (tách ra nhờ nước) rất chậm. Chậm không có nghĩa là bằng 0.','Nguồn: [S6]; đặc tả [S7]');nac('C');
+P2(19,2,'Vùng C: thùng kín thì căng, thùng thoáng thì cô đặc','Để lâu trên 25°C, urea thủy phân (tách ra nhờ nước) rất chậm. Chậm không có nghĩa là bằng 0.','Nguồn: [S6]');nac('C');
 sun(960,330,120);T(820,444,280,90,'nóng kéo dài\ntrên 25°C',30,I,{b:1,c:1});L(835,330,740,330,'#F5873B',11,{a:1,z:30});L(1085,330,1180,330,'#F5873B',11,{a:1,z:30});
 tank(250,330,420,400,.6,WA);mol('N',350,410,84,'NH3');mol('N',460,390,84,'CO2');mol('N',570,415,84,'NH3');drop(460,610,140,WA,1,W);
 L(236,540,150,540,AM,12,{a:1,z:30});L(692,540,776,540,AM,12,{a:1,z:30});T(96,480,130,44,'áp suất',28,AM,{b:1});

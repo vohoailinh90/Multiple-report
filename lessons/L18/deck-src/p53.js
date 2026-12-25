@@ -1,4 +1,4 @@
-P2(53,6,'Thà để ô trống có nhãn còn hơn điền một số đoán','Số sai mà nghe chắc chắn dễ gây hại hơn một ô trống ghi rõ. Hãy tự tra số của chính hệ thống bạn.','Nguồn: [S1]; ba nhãn là quy ước của bài');
+P2(53,6,'Thà để ô trống có nhãn còn hơn điền một số đoán','Số sai mà nghe chắc chắn dễ gây hại hơn một ô trống ghi rõ. Hãy tự tra số của chính hệ thống bạn.','Ba nhãn là quy ước của bài');
 R(96,240,800,330,W,{sh:8});T(120,254,752,50,'NH3 oxy hóa mạnh từ mấy độ?',36,I,{f:1,c:1});uk(196,330,600,130,'CHƯA XÁC NHẬN',46);ok(496,515,30);
 R(1024,240,800,330,W,{sh:8});T(1048,254,752,50,'NH3 oxy hóa mạnh từ mấy độ?',36,I,{f:1,c:1});R(1124,330,600,130,'#FFD0C4');T(1124,330,600,130,'“chắc khoảng … °C”',46,I,{b:1,c:1});no(1424,515,26);
 T(96,610,1600,50,'Ba con dấu trên mọi con số quan trọng của bài',36,I,{f:1});

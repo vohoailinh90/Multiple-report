@@ -1,4 +1,4 @@
-P2(28,3,'Vùng F: bột nhào biuret đông thành vữa','“Bột nhào” và “vữa” là ví dụ của người viết. Biuret không nóng chảy thật, nó tạo eutectic với urea.','Nguồn: [S3] bốn mốc; [S4] biuret, triuret; [S8] biuret + HNCO',1);nac('F',1);
+P2(28,3,'Vùng F: bột nhào biuret đông thành vữa','“Bột nhào” và “vữa” là ví dụ của người viết. Ở 192,5°C là hỗn hợp biuret và urea chảy ra.','Nguồn: [S3] bốn mốc; [S4] biuret, triuret; [S8] biuret + HNCO',1);nac('F',1);
 const X=[96,540,984,1428],h=[250,290,330,370];
 [['192,5°C','Chảy ra: biuret lỏng trộn với urea (eutectic)','#8FD08A'],['225°C','Mẫu đặc lại, thành chất rắn dính','#5E9A6A'],['~230°C','Triuret phân hủy hoàn toàn','#6A6AA8'],['250°C','Cyanuric acid là chính, kèm ít ammelide',CA]].forEach((q,i)=>{const x=X[i],y=520;
 R(x,940-h[i],396,h[i],ZC.F,{r:0,s:W});T(x+20,940-h[i]+14,356,64,q[0],44,I,{f:1});T(x+20,940-h[i]+82,356,150,q[1],32,I,{b:1,t:1});

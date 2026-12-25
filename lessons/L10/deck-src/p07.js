@@ -1,0 +1,14 @@
+S('PAGE',7,b1,CH[0],c1,'Hormone đổi hành vi, và hành vi đổi hormone','Thấy một hormone đi cùng một cảm xúc: chưa biết cái nào gây ra cái nào.','Nguồn: [S1]. Cổ động viên World Cup 1994: một nghiên cứu nhỏ');
+A(960,580,250,200,336,c1,20,{a:1,z:56});A(960,580,250,20,156,c2,20,{a:1,z:56});
+env(590,500,240,TE,'Hormone',34,W,{sh:8});B(1090,500,240,149,W,'Hành vi',36,I,{sh:8});
+T(840,500,240,150,'Ai\ntrước?',44,I,{b:1,c:1});
+R(96,226,450,320,W,{sh:8});T(120,240,402,46,'Hormone → hành vi',32,c1,{b:1});
+E(230,310,110,80,SE);E(300,290,64,60,SE);tri(360,308,30,24,c4,{a:90,w:3});E(334,308,10,10,I,{s:0});T(400,290,110,80,'♪ ♫',44);
+T(120,404,402,130,'Chim sẻ vằn đực bị cắt tinh hoàn ít hót; có testosterone hay estradiol thì hót lại.',28);
+R(96,590,450,340,W,{sh:8});T(120,604,402,46,'Hành vi → hormone',32,c2,{b:1});
+mouse(150,664,130,GR);ar(330,664,60,80,0,c2);
+T(120,760,402,160,'Chuột, khỉ đực thua trận: testosterone giảm nhiều ngày đến nhiều tuần. Người chơi cờ vua: thắng tăng, thua giảm.',28);
+R(1374,226,450,704,W,{sh:8});T(1396,238,406,84,'Testosterone của cổ động viên sau trận chung kết',30,I,{b:1});
+const m=(n,u,y,f)=>{for(let i=0;i<n;i++)man(1400+i%6*68,y+(i/6|0)*92,80,i<u?f:W)};
+m(12,11,336,c1);T(1396,530,406,80,'Đội thắng (Brazil):\n11 trên 12 người tăng',30,c1,{b:1});
+m(9,9,646,c2);T(1396,840,406,80,'Đội thua (Ý):\n9 trên 9 người giảm',30,c2,{b:1});

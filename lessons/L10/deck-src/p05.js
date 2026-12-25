@@ -1,0 +1,15 @@
+S('PAGE',5,b1,CH[0],c1,'Đưa tận tay hay gửi theo dòng sông?','Nơron: tế bào thần kinh. Chất dẫn truyền trao thư qua khe hẹp, hormone thả thư theo dòng máu.','Nguồn: [S1]. Trục thời gian: minh hoạ, không theo tỷ lệ');
+R(96,226,820,370,W,{sh:8});R(1004,226,820,370,W,{sh:8});
+T(120,238,770,50,'Chất dẫn truyền: qua synapse (khe nối)',34,c1,{b:1});
+R(120,310,290,130,SE,{r:60});R(600,310,290,130,SE,{r:60});T(130,310,260,130,'nơron gửi',30,I,{b:1,c:1});T(620,310,260,130,'nơron nhận',30,I,{b:1,c:1});
+env(456,340,100,Y);L(420,455,590,455,I,5,{a:1,b:1,z:16});
+T(120,470,770,110,'Khe khoảng 20 nanomét.\nLo việc nhanh như cử động, làm theo ý muốn được.',30);
+T(1028,238,770,50,'Hormone: theo máu',34,c2,{b:1});
+R(1028,320,770,110,'#D9415D',{r:55});[1070,1290,1510].forEach(x=>env(x,344,100,Y));L(1640,375,1740,375,W,9,{a:1});
+T(1028,470,770,110,'Đi tới hàng mét. Lo việc dài: lớn lên, sinh sản, chuyển hoá. Gần như không "muốn" mà đổi được.',30);
+L(120,890,1780,890,I,7,{a:1});
+[[120,300,'mili giây'],[520,300,'giây'],[960,300,'phút'],[1400,300,'giờ']].forEach(([x,w,t])=>{L(x+90,878,x+90,902,I,5);T(x-10,902,200,38,t,28,I,{b:1,c:1})});
+B(130,640,230,64,SE,'Thần kinh',28,I,{w:4,r:14});
+B(390,720,710,64,Y,'Điều biến: nhiều nơron cùng lúc',28,I,{w:4,r:14});
+B(580,800,1000,64,'#D9415D','Hormone',30,W,{w:4,r:14});
+T(1140,630,684,150,'Oxytocin và vasopressin làm cả hai vai: hormone trong máu, và hormone thần kinh tạo trong não.',30,I,{b:1});

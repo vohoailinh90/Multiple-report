@@ -1,0 +1,14 @@
+S('PAGE',19,b2,CH[1],c2,'Cùng một cortisol: cả căng thẳng lẫn quan tâm','Nhãn "hormone căng thẳng" chỉ kể một nửa câu chuyện.','Nguồn: [S2]; bạn thân [S10]. Chiều cao cột: minh hoạ, không theo tỷ lệ');
+R(96,230,840,600,W,{sh:8});R(984,230,840,600,W,{sh:8});
+T(120,244,792,50,'Đi cùng sự quan tâm của mẹ',36,c2,{b:1,c:1});
+man(210,330,250,OX);man(400,430,150,Y);T(330,322,120,80,'♥',66,c2,{c:1});
+env(610,390,270,c2,'cortisol cao hơn',27,W);L(500,470,590,470,I,8,{a:1,b:1,d:1});
+T(130,600,780,140,'Cortisol cao đi cùng âu yếm, trò chuyện với con nhiều hơn. Có lẽ gián tiếp: mẹ tỉnh táo, nhạy với con hơn.',30);
+tag(130,744,560,'N','Tương quan, chưa phải nhân quả',28,70);
+T(1008,244,792,50,'Có bạn thân thì cortisol thấp hơn',36,c2,{b:1,c:1});
+L(1000,650,1800,650,I,7);R(1140,350,190,297,c2,{r:8});R(1440,480,190,167,OX,{r:8});
+man(1010,540,110,GR);man(1640,540,110,GR);man(1715,540,110,Y);
+T(1090,656,290,46,'một mình',30,I,{b:1,c:1});T(1380,656,310,46,'có bạn hỗ trợ',30,I,{b:1,c:1});
+T(1350,350,440,110,'cortisol trong nước bọt, khi chuẩn bị bài kiểm tra gây căng thẳng',27);
+tag(1020,744,460,'N','Thí nghiệm ở người',28,70);
+B(96,860,1728,76,c2,'Ngắn hạn, hormone căng thẳng bảo vệ cơ thể và giúp thích nghi [S14]',33,W);

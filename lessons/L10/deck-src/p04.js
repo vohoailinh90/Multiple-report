@@ -1,0 +1,13 @@
+S('PAGE',4,D,CH[0],c1,'Hormone đi theo máu, ai có khe nhận mới đọc','Khe nhận là thụ thể (receptor). Tế bào có thụ thể cho hormone đó gọi là tế bào đích.','Nguồn: [S1]',{k:1});
+const r='#D9415D';
+R(420,420,1010,150,r,{s:W,r:75});T(470,424,300,40,'DÒNG MÁU',26,W,{b:1});
+[560,800,1040].forEach(x=>env(x,466,130,Y));L(1210,508,1330,508,W,9,{a:1});
+R(96,300,340,600,c1,{s:W,r:60});T(116,340,300,60,'Tuyến nội tiết',36,W,{b:1,c:1});
+T(116,420,300,440,'tuyến yên\n\ntuyến tùng\n\ntuyến giáp\n\ntuyến thượng thận\n\nvùng dưới đồi\n\ntuyến sinh dục',31,W,{c:1});
+L(1430,460,1520,370,Y,9,{a:1});L(1430,530,1530,690,'#8FA9A9',9,{d:1,a:1});
+E(1520,226,304,290,W);R(1506,330,72,80,Y,{r:8});L(1524,370,1560,370,I,10);T(1580,270,220,200,'Có khe\nnhận:\nthư mở',34,I,{b:1,c:1});
+E(1520,610,304,290,'#6F8B8C',{d:1,s:W});T(1550,640,244,230,'Không khe:\nthư đi qua',34,'#061B1F',{b:1,c:1});
+T(470,250,960,130,'Vì vậy: đo một hormone trong máu chưa cho biết nó đang làm gì trong não.',36,Y,{b:1,c:1});
+R(470,670,440,230,W);T(490,690,400,50,'Hormone steroid',32,I,{b:1,c:1});T(490,750,400,120,'thường từ cholesterol:\ncortisol, testosterone',30,I,{c:1});
+R(950,670,440,230,W);T(970,690,400,50,'Hormone peptide',32,I,{b:1,c:1});T(970,750,400,120,'chuỗi amino acid:\noxytocin, vasopressin',30,I,{c:1});
+T(470,600,920,56,'Hai nhóm thư lớn',30,'#D6E8E5',{b:1,c:1});

@@ -1,0 +1,12 @@
+S('PAGE',32,D,CH[2],c3,'Bớt hay thêm dopamine, "thích" vẫn thế','Bằng chứng từ hai phía, do Berridge và Kringelbach (2015) tập hợp.','Nguồn: [S13]. Cột 100% và 1% vẽ đúng tỷ lệ; mũi tên là minh hoạ',{k:1});
+const h=(y,f,t)=>{R(96,y,1728,316,W);R(96,y,250,316,f);T(106,y+20,230,276,t,38,W,{b:1,c:1})};
+h(226,c2,'GIẢM\ndopamine');h(566,c3,'TĂNG\ndopamine');
+L(390,500,620,500,I,5);R(410,260,80,240,GR,{r:0,w:3});R(530,497.6,80,2.4,c3,{s:c3,w:1,r:0});T(390,502,120,36,'100%',26,I,{b:1,c:1});T(510,502,120,36,'~1%',26,I,{b:1,c:1});
+ev(660,250,'D',96);T(774,244,430,110,'Chuột còn khoảng 1% dopamine',31,I,{b:1});
+ev(660,390,'N',96);T(774,384,430,120,'Bệnh nhân Parkinson, thiếu dopamine nhiều',31,I,{b:1});
+L(1216,384,1300,384,I,9,{a:1});face(1330,284,180,OP,1);T(1530,250,280,270,'"Thích" vị ngọt: nguyên vẹn, bình thường',35,I,{b:1});
+ar(420,610,150,220,1,c3);
+ev(660,590,'D',96);T(774,584,430,110,'Trong nhân accumbens: "muốn" có đường tăng',30,I,{b:1});
+ev(660,730,'N',96);T(774,724,430,130,'Bằng thuốc tiền chất: điểm khoái cảm tự chấm không tăng',30,I,{b:1});
+L(1216,724,1300,724,I,9,{a:1});face(1330,624,180,OP,0);T(1530,590,280,270,'"Thích": không tăng',35,I,{b:1});
+T(96,890,1560,50,'Dopamine lo "muốn", không lo "thích".',36,Y,{b:1});

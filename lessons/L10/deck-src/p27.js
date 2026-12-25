@@ -1,0 +1,12 @@
+S('PAGE',27,b2,CH[1],c2,'Ba lần quan sát, một lần ra tay','Ở con đực của nhiều loài, testosterone làm trung gian cho gây hấn: bằng chứng rất mạnh.','Nguồn: [S2]. Chiều cao cột và đường: minh hoạ, không theo tỷ lệ');
+T(96,222,800,50,'Quan sát: đi cùng nhau',36,c2,{b:1});T(960,222,864,50,'Can thiệp: đổi thử rồi xem',36,c1,{b:1});
+const r=(y,a,b)=>{R(96,y,800,200,W,{sh:8});T(480,y+14,396,56,a,34,I,{b:1});T(480,y+70,396,120,b,29,I,{t:1})};
+r(280,'Theo mùa','Hươu đực hung hăng nhất vào mùa thu, khi testosterone cao');r(500,'Theo tuổi','Tăng ở tuổi dậy thì; hươu non không đánh nhau');r(720,'Theo giới','Con đực nhìn chung hung hăng hơn con cái');
+['xuân','hạ','thu','đông'].forEach((t,i)=>{const h=[40,46,104,50][i];R(124+i*84,430-h,66,h,i==2?c2:GR,{r:6,w:4});T(114+i*84,434,86,38,t,25,I,{c:1})});
+L(124,670,450,670,I,5);PL([130,650,260,644,320,580,440,560],c2,12);L(280,540,280,670,I,4,{d:1});T(150,520,120,50,'non',26);T(296,520,170,34,'dậy thì',26);
+R(150,772,110,120,c2,{r:6});T(150,772,110,120,'♂',64,W,{b:1,c:1});R(310,832,110,60,GR,{r:6});T(310,826,110,66,'♀',50,I,{b:1,c:1});
+R(960,280,864,640,W,{sh:8});L(1010,730,1774,730,I,7);
+[['Bình thường',330,c2],['Cắt tinh hoàn',110,GR],['Bổ sung testosterone',330,c2]].forEach(([t,h,f],i)=>{const x=1030+i*262;R(x,727-h,190,h,f,{r:8});T(x-24,742,238,84,t,30,I,{b:1,c:1})});
+L(1230,570,1266,590,I,8,{a:1,z:18});L(1494,590,1530,570,I,8,{a:1,z:18});env(1580,300,140,TE,'Tes',30,W);
+T(1000,296,560,60,'Mức gây hấn',30,I,{b:1});
+tag(1010,838,760,'D','Mất đi thì giảm, trả lại thì tăng lại',31,68);

@@ -1,0 +1,12 @@
+S('PAGE',29,b2,CH[1],c2,'Ở người, ba giả thuyết chồng lên nhau','Nam giới nhìn chung gây hấn thể chất nhiều hơn nữ giới. Vì sao? Còn tranh luận gay gắt.','Nguồn: [S2]; liên hệ yếu [S12]');
+E(120,240,480,480,c2,{op:.85});E(480,240,480,480,SE,{op:.8});E(300,470,480,470,Y,{op:.8});
+T(150,350,300,170,'Hormone:\nandrogen thúc đẩy gây hấn',33,W,{b:1,c:1});
+T(640,340,300,190,'Trước sinh:\nnão tiếp xúc androgen, "nối dây" khác',31,I,{b:1,c:1});
+T(390,730,300,190,'Xã hội:\nkhuyến khích con trai, ngăn con gái',31,I,{b:1,c:1});
+E(480,520,120,120,W);T(480,520,120,120,'?',72,I,{b:1,c:1});
+R(1030,240,794,200,W,{sh:8});T(1056,250,742,180,'Ba giả thuyết không loại trừ nhau: có thể cùng đúng.',38,I,{b:1});
+R(1030,476,794,210,W,{sh:8});T(1056,484,742,50,'Nữ giới thì sao?',34,c2,{b:1});T(1056,534,742,140,'Thể hiện nhiều hơn gây hấn quan hệ: làm hại người khác qua các mối quan hệ xã hội.',32);
+T(1030,700,794,44,'Cũng tham gia gây hấn:',30,I,{b:1});
+[['Cortisol',c2,W],['Corticosterone',GR,I],['Vasopressin',VA,I]].forEach(([t,f,c],i)=>B(1030+i*270,746,254,54,f,t,28,c,{r:14}));
+tag(1030,848,740,'T','Testosterone: đang tranh luận, liên hệ yếu',28,70);
+T(1300,802,524,40,'chất chính ở loài gặm nhấm',26,I,{});

@@ -5,12 +5,12 @@
     {
       "title": "Mục lục",
       "bullets": [
-        "Hai hệ truyền tin và bảng ghép: chất dẫn truyền và hormone; bảng ghép cảm xúc, mạch, chất và hormone; mức bằng chứng",
-        "Cortisol, oxytocin, testosterone: căng thẳng, gắn bó và tin tưởng, gây hấn",
-        "Dopamine, opioid, serotonin, noradrenaline: muốn và thích; tâm trạng và lo âu",
-        "Không có \"hormone hạnh phúc\": vì sao hiểu lầm này sai, điều cần nhớ và lưu ý"
+        "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP: thư qua synapse, thư qua máu; con dấu bằng chứng",
+        "CORTISOL, OXYTOCIN, TESTOSTERONE: căng thẳng, gắn bó, tin tưởng, gây hấn",
+        "DOPAMINE, OPIOID, SEROTONIN, NORADRENALINE: muốn và thích; tâm trạng và lo âu",
+        "KHÔNG CÓ \"HORMONE HẠNH PHÚC\": vì sao nhãn này sai, điều cần nhớ, lưu ý"
       ],
-      "notes": "Trang này là bản đồ của cả bài, để bạn biết trước các chương lớn trước khi đi vào chi tiết. Bài chia thành 4 chương. Chương 1, Hai hệ truyền tin và bảng ghép: chất dẫn truyền và hormone; bảng ghép cảm xúc, mạch, chất và hormone; mức bằng chứng. Chương 2, Cortisol, oxytocin, testosterone: căng thẳng, gắn bó và tin tưởng, gây hấn. Chương 3, Dopamine, opioid, serotonin, noradrenaline: muốn và thích; tâm trạng và lo âu. Chương 4, Không có \"hormone hạnh phúc\": vì sao hiểu lầm này sai, điều cần nhớ và lưu ý. Mỗi trang sau có nhãn chương ở đầu trang, cùng màu với số chương ở đây. Muốn tìm lại một ý, nhìn nhãn chương rồi lần theo mục lục này.",
+      "notes": "Trang này là bản đồ của cả bài. Hình xuyên suốt là lá thư: mỗi chất hóa học là một lá thư, còn con dấu trên thư cho biết bằng chứng mạnh đến đâu. Bốn con số 2, 3, 4, 0 là mẹo nhớ của bản slide, không phải số chương. Chương 1: hai hệ truyền tin, bảng ghép cảm xúc với mạch, chất và hormone, cùng mức bằng chứng. Chương 2: ba hormone nổi tiếng là cortisol, oxytocin, testosterone, thêm vasopressin là chất gần với oxytocin. Chương 3: bốn nhóm chất là dopamine, opioid, serotonin, noradrenaline. Chương 4: không có hormone hạnh phúc nào, cùng điều cần nhớ và lưu ý. Mỗi trang sau có nhãn chương ở đầu trang, cùng màu với chương ở đây.",
       "section": "Tóm tắt",
       "sources": [],
       "layout": "contents",
@@ -18,40 +18,42 @@
       "chapter": "Mục lục"
     },
     {
-      "title": "Có thật có \"hormone hạnh phúc\"?",
+      "title": "Có thật có \"hormone hạnh phúc\"? Không.",
       "section": "Tóm tắt",
       "sources": [
-        "S1",
-        "S9",
-        "S12"
+        "S2",
+        "S3",
+        "S6",
+        "S11"
       ],
       "layout": "one-highlighted-sentence",
       "tone": "light",
       "bullets": [
-        "Trả lời ngắn: không. Mỗi cảm xúc dùng nhiều chất, mỗi chất tham gia nhiều cảm xúc: câu hỏi đúng là bằng chứng mạnh đến đâu."
+        "Ta hay tưởng: một nút bấm. Thật ra: một mạng thư",
+        "Nhiều chất cho một cảm xúc, nhiều cảm xúc cho một chất. Hãy hỏi: bằng chứng mạnh đến đâu?"
       ],
-      "notes": "Mở bài bằng câu hỏi ai cũng từng nghe: có thật có hormone hạnh phúc, hormone tình yêu, hormone căng thẳng không. Bài không trả lời bằng một chữ có hay không mà bằng một bảng: mỗi cảm xúc của L09 đặt cạnh mạch, chất dẫn truyền, hormone và mức bằng chứng, kèm năm thẻ hồ sơ. Điểm cần mang theo ngay từ đầu: chất nào cũng liên quan đến nhiều hành vi, cảm xúc nào cũng dùng nhiều chất, và vài kết luận nổi tiếng yếu hơn tiếng tăm của chúng. Mục cuối giải thích vì sao nhãn hormone hạnh phúc sai ở cả tên gọi lẫn nội dung. Chỗ dễ nhầm: bài không phủ nhận các chất này liên quan đến cảm xúc, chỉ đòi hỏi nói rõ bằng chứng mạnh đến đâu.",
-      "chapter": "Hai hệ truyền tin và bảng ghép"
+      "notes": "Sơ đồ bên phải lấy ba hàng của bảng ghép: muốn nối với dopamine, gắn đôi với dopamine và oxytocin, chăm con với oxytocin và opioid nội sinh. Mở bài bằng câu hỏi ai cũng từng nghe: có thật có hormone hạnh phúc, hormone tình yêu, hormone căng thẳng không. Câu trả lời ngắn là không. Câu trả lời đầy đủ là một bảng: mỗi cảm xúc của L09 đặt cạnh mạch, chất dẫn truyền, hormone và mức bằng chứng, kèm năm thẻ hồ sơ. Điểm cần mang theo ngay từ đầu: chất nào cũng liên quan đến nhiều hành vi, cảm xúc nào cũng dùng nhiều chất, và vài kết luận nổi tiếng yếu hơn tiếng tăm của chúng. Mục cuối giải thích vì sao nhãn hormone hạnh phúc sai ở cả tên gọi lẫn nội dung. Chỗ dễ nhầm: bài không phủ nhận các chất này liên quan đến cảm xúc, chỉ đòi hỏi nói rõ bằng chứng mạnh đến đâu.",
+      "chapter": "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP"
     },
     {
-      "title": "Hormone: chất truyền tin đi theo máu",
+      "title": "Hormone đi theo máu, ai có khe nhận mới đọc",
       "section": "Hai hệ truyền tin: chất dẫn truyền và hormone",
       "sources": [
         "S1"
       ],
-      "layout": "explainer",
+      "layout": "flow",
       "tone": "dark",
       "bullets": [
-        "Từ đâu: tuyến yên, giáp, thượng thận, sinh dục",
-        "Đi đâu: theo máu tới tế bào đích có thụ thể",
-        "Đừng hiểu nhầm: không phải tế bào nào cũng nghe hormone"
+        "Tuyến nội tiết: yên, tùng, giáp, thượng thận, vùng dưới đồi, tuyến sinh dục",
+        "Dòng máu: hormone steroid (cortisol, testosterone) và hormone peptide (oxytocin, vasopressin)",
+        "Có khe nhận (thụ thể): thư mở. Không khe: thư đi qua",
+        "Đo một hormone trong máu chưa cho biết nó đang làm gì trong não"
       ],
-      "body": "**Hormone** là chất truyền tin hóa học do các tuyến nội tiết sản xuất, đi vào máu và tác động lên cấu trúc đích ở xa [S1]. Có hai nhóm lớn: hormone steroid, thường tổng hợp từ cholesterol, như **cortisol** và **testosterone**, và hormone peptide, là chuỗi amino acid, như **oxytocin** và **vasopressin** [S1]. Hormone chỉ tác động trực tiếp lên tế bào đích có thụ thể dành cho nó [S1]. Vì vậy đo một hormone trong máu chưa cho biết nó đang làm gì trong não.",
       "notes": "Định nghĩa trong giáo trình: hormone do tuyến nội tiết sản xuất, đi vào máu và tác động lên cấu trúc đích ở xa. Hãy kể tên các tuyến: tuyến yên, tuyến tùng, tuyến giáp, tuyến thượng thận, vùng dưới đồi và tuyến sinh dục. Hai nhóm lớn: steroid, thường tổng hợp từ cholesterol, như cortisol và testosterone; peptide, là chuỗi amino acid, như oxytocin và vasopressin. Hormone chỉ tác động lên tế bào có thụ thể phù hợp, gọi là tế bào đích. Ví dụ của giáo trình: người có testosterone bình thường hoặc cao mà ham muốn thấp có thể thiếu thụ thể, nên bổ sung hormone không hiệu quả. Chỗ dễ nhầm: đo nồng độ hormone trong máu chưa cho biết nó đang làm gì trong não.",
-      "chapter": "Hai hệ truyền tin và bảng ghép"
+      "chapter": "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP"
     },
     {
-      "title": "Synapse và máu: hai cách gửi tin",
+      "title": "Đưa tận tay hay gửi theo dòng sông?",
       "section": "Hai hệ truyền tin: chất dẫn truyền và hormone",
       "sources": [
         "S1"
@@ -59,12 +61,13 @@
       "layout": "two-column-comparison",
       "tone": "light",
       "bullets": [
-        "Chất dẫn truyền: vượt khe synapse khoảng 20 nanomét, bật tắt trong mili giây, lo thay đổi nhanh như cử động [S1]",
-        "Hormone: theo máu tới hàng mét, tác động vài giây đến vài giờ, lo lớn lên, sinh sản, chuyển hóa [S1]",
-        "Oxytocin và vasopressin làm cả hai vai: hormone và hormone thần kinh tạo trong não [S1]"
+        "Chất dẫn truyền: qua synapse, khe khoảng 20 nanomét; việc nhanh như cử động; tính bằng mili giây",
+        "Hormone: theo máu, tới hàng mét; việc dài như lớn lên, sinh sản, chuyển hoá; vài giây đến vài giờ",
+        "Điều biến: nhiều nơron cùng lúc, hàng trăm mili giây đến vài phút",
+        "Oxytocin và vasopressin làm cả hai vai"
       ],
-      "notes": "Slide đặt hai hệ cạnh nhau theo các tiêu chí của giáo trình 6.1. Chất dẫn truyền chỉ vượt khe synapse khoảng 20 nanomét và điện thế hoạt động bật tắt trong mili giây; hormone theo máu tới hàng mét, tác động trong vài giây đến vài giờ. Tín hiệu thần kinh lo thay đổi nhanh như cử động, hormone lo quá trình dài như lớn lên, sinh sản, chuyển hóa. Ví dụ của giáo trình: ta giơ tay theo ý muốn dễ dàng nhưng gần như không thể muốn để đổi lượng hormone tuyến giáp. Giữa hai cực là điều biến thần kinh: dopamine, serotonin, oxytocin, vasopressin có thể tác động lên nhiều nơron cùng lúc, kéo dài đến vài phút. Synapse và thụ thể ở L02, hồ sơ từng chất ở L03.",
-      "chapter": "Hai hệ truyền tin và bảng ghép"
+      "notes": "Slide đặt hai hệ cạnh nhau theo các tiêu chí của giáo trình 6.1. Chất dẫn truyền chỉ vượt khe synapse khoảng 20 nanomét và điện thế hoạt động bật tắt trong mili giây; hormone theo máu tới hàng mét, tác động trong vài giây đến vài giờ. Tín hiệu thần kinh lo thay đổi nhanh như cử động, hormone lo quá trình dài như lớn lên, sinh sản, chuyển hóa. Ví dụ của giáo trình: ta giơ tay theo ý muốn dễ dàng nhưng gần như không thể muốn để đổi lượng hormone tuyến giáp. Giữa hai cực là điều biến thần kinh: dopamine, serotonin, oxytocin, vasopressin có thể tác động lên nhiều nơron cùng lúc, kéo dài đến vài phút. Synapse và thụ thể ở L02, hồ sơ từng chất ở L03. Trục thời gian vẽ để minh họa thứ tự, không theo tỷ lệ.",
+      "chapter": "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP"
     },
     {
       "title": "Cortisol và testosterone là họ hàng",
@@ -72,14 +75,13 @@
       "sources": [
         "S1"
       ],
-      "layout": "annotated-figure",
+      "layout": "figure",
       "tone": "dark",
       "bullets": [
-        "Cholesterol: chất gốc",
-        "Aromatase enzyme: đổi testosterone thành estradiol",
-        "Cortisol: một nhánh glucocorticoid"
+        "Cholesterol, pregnenolone, progesterone, rồi cortisol",
+        "Testosterone đổi thành DHT, hoặc estradiol nhờ enzyme aromatase",
+        "Nhãn \"hormone nam\", \"hormone nữ\" là nói đơn giản hoá"
       ],
-      "body": "Các hormone **steroid** thường đi ra từ cholesterol: từ đó cơ thể tạo progesterone, **cortisol** và **testosterone** [S1]. Testosterone lại có thể đổi thành estradiol nhờ enzyme aromatase, nên nhiều hành vi kiểu \"đực\" thật ra gắn với estrogen [S1].",
       "images": [
         {
           "file": "images/tong-hop-hormone-steroid.png",
@@ -88,45 +90,45 @@
           "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/introduction-5/"
         }
       ],
-      "notes": "Hình của Noba trong giáo trình 6.1 cho thấy con đường tổng hợp hormone steroid. Tất cả đi ra từ cholesterol, qua pregnenolone, rồi tách nhánh thành progesterone, cortisol, testosterone. Testosterone có thể đổi tiếp thành DHT, một androgen khác, hoặc thành estradiol nhờ enzyme aromatase. Hình này dùng để làm gì: nó phá nhãn hormone nam và hormone nữ, vì nhiều hành vi kiểu đực thật ra gắn với estrogen, và cho thấy cortisol, chất bị gọi là hormone căng thẳng, là họ hàng hóa học của testosterone. Chỗ dễ nhầm: không cần nhớ hết các mũi tên, chỉ cần nhớ ý chung là các hormone steroid thường có chung gốc cholesterol.",
-      "chapter": "Hai hệ truyền tin và bảng ghép"
+      "notes": "Sơ đồ vẽ lại từ hình của Noba trong giáo trình 6.1, lược bớt vài chất trung gian; nó cho thấy con đường tổng hợp hormone steroid. Tất cả đi ra từ cholesterol, qua pregnenolone, rồi tách nhánh thành progesterone, cortisol, testosterone. Testosterone có thể đổi tiếp thành DHT, một androgen khác, hoặc thành estradiol nhờ enzyme aromatase. Hình này dùng để làm gì: nó phá nhãn hormone nam và hormone nữ, vì nhiều hành vi kiểu đực thật ra gắn với estrogen, và cho thấy cortisol, chất bị gọi là hormone căng thẳng, là họ hàng hóa học của testosterone. Chỗ dễ nhầm: không cần nhớ hết các mũi tên, chỉ cần nhớ ý chung là các hormone steroid thường có chung gốc cholesterol.",
+      "chapter": "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP"
     },
     {
-      "title": "Hai chiều: hormone và hành vi tác động qua lại",
+      "title": "Hormone đổi hành vi, và hành vi đổi hormone",
       "section": "Hai hệ truyền tin: chất dẫn truyền và hormone",
       "sources": [
         "S1"
       ],
-      "layout": "card-grid",
+      "layout": "connection-diagram",
       "tone": "light",
       "bullets": [
-        "Hormone đổi hành vi: chim sẻ vằn đực bị cắt tinh hoàn ít hót, có testosterone thì hót lại",
-        "Hành vi đổi hormone: thua trận, testosterone của chuột và khỉ giảm nhiều ngày",
-        "Ở người: testosterone tăng ở người thắng, giảm ở người thua cờ vua",
-        "Hệ quả: hormone đi cùng cảm xúc chưa nói cái nào là nguyên nhân"
+        "Hormone đổi hành vi: chim sẻ vằn đực bị cắt tinh hoàn ít hót; có testosterone hay estradiol thì hót lại",
+        "Hành vi đổi hormone: chuột, khỉ đực thua trận thì testosterone giảm nhiều ngày đến nhiều tuần",
+        "Người chơi cờ vua: thắng tăng, thua giảm",
+        "Cổ động viên 1994 (nghiên cứu nhỏ): 11 trên 12 người Brazil tăng, 9 trên 9 người Ý giảm"
       ],
       "notes": "Giáo trình 6.1 nhấn mạnh quan hệ hai chiều. Chiều thứ nhất: chim sẻ vằn đực bị cắt tinh hoàn thì ít hót, và hót lại khi được cho testosterone hoặc estradiol. Chiều thứ hai: chuột và khỉ đực thua trận thì testosterone giảm nhiều ngày đến nhiều tuần; ở người, testosterone tăng ở người thắng và giảm ở người thua trong các giải cờ vua khu vực. Một nghiên cứu nhỏ trên cổ động viên World Cup 1994: 11 trên 12 cổ động viên Brazil tăng testosterone, 9 trên 9 cổ động viên Ý giảm. Ngay việc chờ đợi một hoạt động cũng đổi hormone. Hệ quả cho cả bài: thấy một hormone đi cùng một cảm xúc, chưa biết cái nào gây ra cái nào.",
-      "chapter": "Hai hệ truyền tin và bảng ghép"
+      "chapter": "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP"
     },
     {
-      "title": "Bốn mức độ chắc chắn",
+      "title": "Bốn con dấu: tin được đến mức nào?",
       "section": "Bảng ghép cảm xúc, mạch, chất và hormone",
-      "sources": [
-        "S3"
-      ],
+      "sources": [],
       "layout": "numbered-rows",
       "tone": "dark",
       "bullets": [
         "Giáo khoa: nguồn đồng thuận",
-        "Có bằng chứng ở người: từ nghiên cứu trên người",
-        "Chủ yếu từ động vật: chưa chắc đúng ở người",
-        "Đang tranh luận: có nguồn, nói rõ ai tranh luận"
+        "Người: có bằng chứng ở người",
+        "Động vật: chủ yếu từ động vật; ở người chưa biết đủ, không phải là sai",
+        "Tranh luận: các nguồn chưa thống nhất, ghi rõ ai tranh luận",
+        "Chưa rõ: ô mà nguồn không nói",
+        "Ví dụ, suy luận của người viết: không phải của nguồn"
       ],
-      "notes": "Trước khi đọc bảng cần biết hai loại nhãn. Loại thứ nhất là mức bằng chứng ở cột cuối, với bốn nhãn: giáo khoa, có bằng chứng ở người, chủ yếu từ động vật, đang tranh luận. Ô nào nguồn không nói thì ghi chưa rõ. Loại thứ hai không nói về độ mạnh mà nói về người nói: Ví dụ của người viết và Suy luận của người viết đánh dấu câu không phải của nguồn, nên không gắn nhãn nguồn. Chỗ dễ nhầm: hai hệ nhãn này không thay cho nhau; một ô có thể là chủ yếu từ động vật và vẫn được nguồn nói rõ, còn suy luận của người viết thì không phải bằng chứng. Bảng mỗi hàng một cảm xúc của L09; mạch chi tiết ở L09, cấu trúc vùng ở L07.",
-      "chapter": "Hai hệ truyền tin và bảng ghép"
+      "notes": "Bốn con dấu này theo người đọc đến hết bài. Trước khi đọc bảng cần biết hai loại nhãn. Loại thứ nhất là mức bằng chứng ở cột cuối, với bốn nhãn: giáo khoa, có bằng chứng ở người, chủ yếu từ động vật, đang tranh luận. Ô nào nguồn không nói thì ghi chưa rõ. Loại thứ hai không nói về độ mạnh mà nói về người nói: Ví dụ của người viết và Suy luận của người viết đánh dấu câu không phải của nguồn, nên không gắn nhãn nguồn. Chỗ dễ nhầm: hai hệ nhãn này không thay cho nhau; một ô có thể là chủ yếu từ động vật và vẫn được nguồn nói rõ, còn suy luận của người viết thì không phải bằng chứng. Bảng mỗi hàng một cảm xúc của L09; mạch chi tiết ở L09, cấu trúc vùng ở L07.",
+      "chapter": "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP"
     },
     {
-      "title": "Cảm xúc: mạch · chất · hormone · mức bằng chứng (muốn, thích, sợ)",
+      "title": "Bảng ghép 1: muốn, thích, sợ",
       "section": "Bảng ghép cảm xúc, mạch, chất và hormone",
       "sources": [
         "S3",
@@ -135,33 +137,32 @@
       "layout": "lookup-table",
       "tone": "light",
       "bullets": [
-        "Muốn: Nơi xử lý: accumbens, vỏ trán. Chất: dopamine. Hormone: chưa rõ. Bằng chứng: chủ yếu động vật [S3] [S13]",
-        "Thích: Nơi xử lý: điểm nhỏ trong accumbens, pallidum bụng. Chất: opioid, endocannabinoid. Hormone: chưa rõ. Bằng chứng: chủ yếu động vật [S3] [S13]",
-        "Sợ: Nơi xử lý: hạnh nhân trung tâm, chất xám quanh cống não. Chất: glutamate. Hormone: CRF, ACTH. Bằng chứng: hạnh nhân giáo khoa [S3]"
+        "Muốn: dopamine; hormone chưa rõ; chủ yếu động vật, \"muốn\" khác \"thích\" có ở người [S3] [S13]",
+        "Thích: opioid, endocannabinoid; hormone chưa rõ; chủ yếu động vật [S3] [S13]",
+        "Sợ: glutamate, neuropeptide; CRF, ACTH; hạnh nhân giáo khoa, mạch đến chất xám chủ yếu động vật [S3]"
       ],
-      "notes": "Ba hàng đầu của bảng, mỗi hàng viết theo thứ tự mạch, chất dẫn truyền, hormone, mức bằng chứng. Ham muốn dùng dopamine của mạch trung não–viền và trung não–vỏ, hormone chưa rõ, bằng chứng chủ yếu từ kích thích điện ở động vật. Thích dùng các vùng nhỏ trong nhân accumbens và nửa sau pallidum bụng, với opioid nội sinh và endocannabinoid; hormone chưa rõ. Sợ dùng mạch từ hạnh nhân trung tâm tới chất xám quanh cống não, với glutamate và neuropeptide, cùng CRF và ACTH, hai mắt xích đầu của trục căng thẳng, trục đầy đủ ở L05. Chỗ dễ nhầm: vai trò hạnh nhân là giáo khoa, nhưng mạch tới chất xám quanh cống não chủ yếu dựa trên kích thích ở động vật.",
-      "chapter": "Hai hệ truyền tin và bảng ghép"
+      "notes": "Ba hàng đầu của bảng, mỗi hàng viết theo thứ tự mạch, chất dẫn truyền, hormone, mức bằng chứng. Ham muốn dùng dopamine của mạch trung não–viền và trung não–vỏ, hormone chưa rõ, bằng chứng chủ yếu từ kích thích điện ở động vật. Thích dùng các vùng nhỏ trong nhân accumbens và nửa sau pallidum bụng, với opioid nội sinh và endocannabinoid; hormone chưa rõ. Sợ dùng mạch từ hạnh nhân trung tâm tới chất xám quanh cống não, với glutamate và neuropeptide, cùng CRF và ACTH, hai mắt xích đầu của trục căng thẳng, trục đầy đủ ở L05. Chỗ dễ nhầm: vai trò hạnh nhân là giáo khoa, nhưng mạch tới chất xám quanh cống não chủ yếu dựa trên kích thích ở động vật. Endocannabinoid và neuropeptide chỉ nêu tên; hồ sơ chất ở L03, tên vùng não ở L07.",
+      "chapter": "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP"
     },
     {
-      "title": "Muốn và thích: hai hàng đọc cùng nhau",
+      "title": "Muốn nhiều hơn không có nghĩa là thích hơn",
       "section": "Bảng ghép cảm xúc, mạch, chất và hormone",
       "sources": [
         "S3",
         "S13"
       ],
-      "layout": "explainer",
+      "layout": "two-column-comparison",
       "tone": "dark",
       "bullets": [
-        "Muốn: sẵn sàng làm việc vất vả",
-        "Thích: nét mặt vui, liếm nhanh",
-        "Lưu ý: muốn và thích là hai việc khác nhau"
+        "Muốn: tăng khi kích thích các vùng khác của hệ thưởng",
+        "Thích: không tăng, có khi giảm",
+        "Người nghiện thường vẫn thèm dù biết chất đó không còn đem lại khoái cảm"
       ],
-      "body": "Mức **ham muốn** với một phần thưởng không nhất thiết khớp với mức **thích** nó, và hai việc dùng cấu trúc khác nhau [S3]. Kích thích các vùng khác của hệ thưởng làm tăng \"muốn\" mà không tăng \"thích\", có khi còn giảm \"thích\" [S3]. Người nghiện thường vẫn thèm chất ngay cả khi biết nó không còn đem lại khoái cảm [S3]. Theo Berridge và Kringelbach, \"thích\" do một tập nhỏ các điểm nóng trong hệ viền tạo ra [S13].",
       "notes": "Slide dạy cách đọc hai hàng đầu cùng nhau. Giáo trình nói lượng ham muốn với một phần thưởng không nhất thiết khớp với mức thích nó, và hai việc dùng cấu trúc khác nhau. Kích thích các vùng khác của hệ thưởng làm tăng muốn mà không tăng thích, có khi còn giảm thích. Berridge và Kringelbach nói muốn do một hệ lớn và phân tán tạo ra, còn thích do một tập nhỏ các điểm nóng trong hệ viền; chi tiết các điểm nóng ở L09. Chỗ dễ nhầm: người nghiện thường vẫn thèm chất ngay cả khi biết nó không còn đem lại khoái cảm; đó là muốn tách khỏi thích. Mục 8 xem bằng chứng cho phần dopamine.",
-      "chapter": "Hai hệ truyền tin và bảng ghép"
+      "chapter": "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP"
     },
     {
-      "title": "Cảm xúc: mạch · chất · hormone · mức bằng chứng (giận, chăm con, gắn đôi, đau buồn)",
+      "title": "Bảng ghép 2: giận, chăm con, gắn đôi, đau buồn",
       "section": "Bảng ghép cảm xúc, mạch, chất và hormone",
       "sources": [
         "S2",
@@ -171,16 +172,16 @@
       "layout": "lookup-table",
       "tone": "light",
       "bullets": [
-        "Giận: Nơi xử lý: hạnh nhân giữa. Chất: chưa rõ, chất P có thể. Hormone: testosterone, vasopressin có thể. Bằng chứng: chưa rõ [S3]",
-        "Chăm con: Nơi xử lý: vùng trước thị. Chất: opioid. Hormone: oxytocin, prolactin, estradiol. Bằng chứng: động vật; người tương quan [S2] [S3]",
-        "Gắn đôi: Nơi xử lý: hệ viền, hệ thưởng. Chất: dopamine. Hormone: oxytocin, vasopressin. Bằng chứng: động vật; người tương quan [S2] [S11]",
-        "Đau buồn: Nơi xử lý: chất xám quanh cống não. Chất: opioid. Hormone: oxytocin, prolactin. Bằng chứng: chủ yếu động vật [S3]"
+        "Giận: chất chưa rõ, có thể là chất P; testosterone, vasopressin có thể tham gia; bằng chứng chưa rõ [S3]",
+        "Chăm con: opioid; oxytocin, prolactin, estradiol; chuột cống, ở người chủ yếu tương quan [S2] [S3]",
+        "Gắn đôi: dopamine; oxytocin, vasopressin; chuột đồng, ở người chủ yếu tương quan [S2] [S11]",
+        "Đau buồn: opioid; oxytocin, prolactin, testosterone đều làm dịu; chủ yếu động vật [S3]"
       ],
       "notes": "Bốn hàng còn lại, cùng thứ tự cột. Giận: hạnh nhân giữa, vùng dưới đồi, chất xám quanh cống não; chất dẫn truyền chưa rõ, chất P có thể quan trọng; testosterone và vasopressin có thể tham gia; mức bằng chứng chưa rõ. Chăm con: vùng trước thị và nhân giường vân tận, opioid nội sinh, oxytocin, prolactin, estradiol; chủ yếu từ động vật, ở người chủ yếu tương quan. Gắn đôi: hệ viền và hệ thưởng, dopamine, oxytocin và vasopressin, chủ yếu từ chuột đồng. Đau buồn: chất xám quanh cống não, đồi thị, vách bụng, opioid nội sinh, oxytocin, prolactin. Chỗ dễ nhầm: giận ở đây là cảm xúc, còn gây hấn ở người là hành vi, xem mục 7.",
-      "chapter": "Hai hệ truyền tin và bảng ghép"
+      "chapter": "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP"
     },
     {
-      "title": "Một chất xuất hiện ở nhiều hàng",
+      "title": "Một chất ghé nhiều bến cảm xúc",
       "section": "Bảng ghép cảm xúc, mạch, chất và hormone",
       "sources": [
         "S2",
@@ -189,15 +190,16 @@
       "layout": "connection-diagram",
       "tone": "dark",
       "bullets": [
-        "Opioid nội sinh: thích, chăm con, đau buồn, ức chế giận [S3]",
-        "Testosterone: giận; làm giảm đau buồn chia ly [S3]",
-        "Vasopressin: giận và gắn đôi [S2] [S3]"
+        "Opioid nội sinh: thích, chăm con; làm dịu đau buồn; ức chế giận",
+        "Vasopressin: gắn đôi; có thể tham gia giận",
+        "Testosterone: có thể tham gia giận; làm giảm đau buồn chia ly",
+        "Không có quan hệ một đối một giữa hormone và hành vi"
       ],
       "notes": "Đọc bảng theo cột thay vì theo hàng. Opioid nội sinh có mặt ở hàng thích, chăm con, đau buồn, và giáo trình còn nói opioid ức chế mạch giận. Testosterone có ở hàng giận và đau buồn, nơi nó làm giảm nỗi đau chia ly. Vasopressin có ở giận và gắn đôi. Hàng gắn bó và đau buồn còn dùng chung một mạng lưới: mạng lưới gắn bó của con non nhạy với chia ly, và oxytocin, prolactin, opioid nội sinh ngăn được nỗi đau khi bị tách mẹ. Chữ panic trong tên hệ này là tên hệ chia ly theo Panksepp, không phải cơn hoảng sợ. Giáo trình kết luận không có quan hệ một đối một giữa hormone và hành vi. Chỗ dễ nhầm: chất ở nhiều hàng vẫn tác động khác nhau tùy thụ thể và vùng (L03).",
-      "chapter": "Hai hệ truyền tin và bảng ghép"
+      "chapter": "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP"
     },
     {
-      "title": "Bốn câu hỏi trước khi tin một ô",
+      "title": "Bốn trạm kiểm thư trước khi tin",
       "section": "Đọc bảng cho đúng: mức bằng chứng",
       "sources": [
         "S1",
@@ -207,38 +209,38 @@
         "S9",
         "S12"
       ],
-      "layout": "card-grid",
+      "layout": "flow",
       "tone": "light",
       "bullets": [
-        "Tương quan hay can thiệp: hành vi cũng đổi hormone [S1] [S12]",
-        "Người hay động vật: chuột đồng có can thiệp, người chủ yếu tương quan [S2]",
-        "Một nghiên cứu hay nhiều: oxytocin và lòng tin, 2005 so với 2015, 2020 [S7] [S8] [S9]",
-        "Đo ở đâu: oxytocin huyết tương có lỗi ở cách đo [S8]"
+        "Trạm 1: tương quan hay can thiệp? Thắng thua cũng đổi hormone",
+        "Trạm 2: người hay động vật? Chuột đồng có can thiệp, người chủ yếu tương quan",
+        "Trạm 3: một hay nhiều nghiên cứu? 2005 báo cáo có; 2015, 2020 không xác nhận",
+        "Trạm 4: đo ở máu hay ở não? Cách đo oxytocin huyết tương có lỗi"
       ],
       "notes": "Bốn phân biệt này là công cụ của cả bài, mỗi phân biệt có một ví dụ thật được kể đầy đủ ở mục của nó. Tương quan khác nhân quả: testosterone lúc nghỉ liên hệ rất yếu với gây hấn ở người, còn khi chủ động cho testosterone thì không có ý nghĩa thống kê (mục 7). Động vật khác người: chuột đồng có can thiệp, người chủ yếu tương quan (mục 6). Một nghiên cứu khác một tổng quan: oxytocin và lòng tin (mục 6). Máu khác não: đo oxytocin huyết tương có lỗi phương pháp. Suy luận của người viết: trước khi tin câu chất X gây cảm xúc Y, hãy hỏi cả bốn câu. Chỗ dễ nhầm: một ô chủ yếu từ động vật không có nghĩa là sai ở người, chỉ là chưa biết đủ.",
-      "chapter": "Hai hệ truyền tin và bảng ghép"
+      "chapter": "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP"
     },
     {
-      "title": "Động vật và người: hai loại bằng chứng",
+      "title": "Chuột thử được nhiều hơn, người thử được ít hơn",
       "section": "Đọc bảng cho đúng: mức bằng chứng",
       "sources": [
         "S2",
         "S7",
-        "S10"
+        "S10",
+        "S12"
       ],
-      "layout": "explainer",
+      "layout": "lookup-table",
       "tone": "dark",
       "bullets": [
-        "Động vật: can thiệp được",
-        "Người: chủ yếu quan sát",
-        "Đừng hiểu nhầm: chuột thế nào, người thế ấy"
+        "Chuột đồng, can thiệp: cho oxytocin gắn đôi tăng, chặn thụ thể gắn đôi giảm",
+        "Người, can thiệp: oxytocin hoặc giả dược, chỉ đo hành vi đơn giản trong phòng thí nghiệm",
+        "Người, tương quan: ảnh chụp não, phần lớn bằng chứng về gắn bó nằm ở đây"
       ],
-      "body": "Ở chuột đồng, cho **oxytocin** hoặc chặn thụ thể của nó làm gắn đôi tăng hoặc giảm: đó là **can thiệp** [S2]. Ở người, bằng chứng về gắn bó chủ yếu là ảnh chụp não, tức là **tương quan** [S2]. Ở người vẫn có thí nghiệm cho hormone [S7], có cả thiết kế với giả dược [S10], nhưng chúng đo những hành vi đơn giản trong phòng thí nghiệm, không đo được gắn bó lâu dài.",
       "notes": "Ví dụ chính là gắn bó. Ở chuột đồng, cho oxytocin hoặc chặn thụ thể làm gắn đôi tăng hoặc giảm: đó là can thiệp. Ở người, các nghiên cứu ảnh chụp não thấy vùng thưởng hoạt động mạnh hơn khi nhìn ảnh con hoặc bạn đời: đó là tương quan. Tuy vậy ở người vẫn có thí nghiệm cho hormone, như thí nghiệm của Kosfeld về lòng tin và thí nghiệm của Heinrichs có giả dược, nhưng chúng đo những hành vi đơn giản trong phòng thí nghiệm, không đo được gắn bó lâu dài. Chỗ dễ nhầm: không có thí nghiệm ở người không có nghĩa là không có bằng chứng ở người; nghĩa là bằng chứng thuộc loại khác.",
-      "chapter": "Hai hệ truyền tin và bảng ghép"
+      "chapter": "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP"
     },
     {
-      "title": "Oxytocin và lòng tin: một nghiên cứu, rồi nhiều nghiên cứu",
+      "title": "Một nghiên cứu nổi bật chưa phải kết luận",
       "section": "Đọc bảng cho đúng: mức bằng chứng",
       "sources": [
         "S7",
@@ -248,12 +250,12 @@
       "layout": "two-column-comparison",
       "tone": "light",
       "bullets": [
-        "Năm 2005: oxytocin xịt mũi làm tăng lòng tin, đăng trên Nature [S7]",
-        "Năm 2015 và 2020: tổng quan phê phán rồi nghiên cứu lặp lại lớn không xác nhận [S8] [S9]",
-        "Bài học: một nghiên cứu nổi bật là điểm bắt đầu để kiểm tra, chưa phải kết luận"
+        "2005: một thí nghiệm trên Nature: có, lòng tin tăng",
+        "2015: tổng quan cả lĩnh vực, không lặp lại tốt. 2020: lặp lại quy mô lớn, không thấy tác động",
+        "Kết quả nổi bật là điểm bắt đầu để kiểm tra"
       ],
-      "notes": "Đây là ví dụ rõ nhất cho phân biệt một nghiên cứu khác một tổng quan. Một bên là thí nghiệm năm 2005 báo cáo oxytocin xịt mũi làm tăng lòng tin. Bên kia là tổng quan phê phán năm 2015 kết luận phát hiện ấy không lặp lại tốt, và nghiên cứu lặp lại lớn năm 2020 không thấy tác động. Chi tiết từng nghiên cứu ở mục 6. Bài học: một nghiên cứu nổi bật là điểm bắt đầu để kiểm tra, chưa phải kết luận. Chỗ dễ nhầm: không lặp lại được không tự nó chứng minh bản gốc sai; nó nói rằng bằng chứng chưa đủ vững, và khoảng cách giữa các nghiên cứu cũng có thể đến từ điều kiện thí nghiệm khác nhau.",
-      "chapter": "Hai hệ truyền tin và bảng ghép"
+      "notes": "Đây là ví dụ rõ nhất cho phân biệt một nghiên cứu khác một tổng quan. Một bên là thí nghiệm năm 2005 báo cáo oxytocin xịt mũi làm tăng lòng tin. Bên kia là tổng quan phê phán năm 2015 kết luận phát hiện ấy không lặp lại tốt, và nghiên cứu lặp lại lớn năm 2020 không thấy tác động. Chi tiết từng nghiên cứu ở mục 6. Bài học: một nghiên cứu nổi bật là điểm bắt đầu để kiểm tra, chưa phải kết luận. Chỗ dễ nhầm: cái cân là hình so sánh, không phải phép tính. Declerck và cộng sự cũng chỉ ra các nghiên cứu sau khác bản gốc ở một điểm, là không có tiếp xúc xã hội tối thiểu giữa hai người chơi, nên họ lặp lại đúng điều kiện ấy và vẫn không thấy tác động.",
+      "chapter": "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP"
     },
     {
       "title": "Máu không phải là não",
@@ -264,13 +266,13 @@
       "layout": "one-highlighted-sentence",
       "tone": "dark",
       "bullets": [
-        "Một con số trong máu hay nước bọt không phải ảnh chụp những gì xảy ra ở synapse. [S8]"
+        "Đo trong máu, nước bọt khác điều xảy ra ở synapse. Riêng oxytocin huyết tương, chính cách đo cũng có lỗi. [S8]"
       ],
       "notes": "Phân biệt thứ tư: đo trong máu khác đo trong não. Nave và cộng sự chỉ ra rằng bằng chứng dựa trên oxytocin trong huyết tương có lỗi ở chính cách đo oxytocin trong dịch cơ thể ngoại biên. Ý rộng hơn là một con số trong máu hay nước bọt không phải ảnh chụp những gì xảy ra ở synapse; hormone trong máu và chất trong não có thể không đi cùng nhau. Mục 9 sẽ gặp một tranh luận tương tự về tryptophan huyết tương và serotonin trong não. Chỗ dễ nhầm: điều này không có nghĩa xét nghiệm máu vô ích với mọi việc; nó nói rằng không nên dùng một con số máu để kết luận về trạng thái cảm xúc, như phần Lưu ý nhắc.",
-      "chapter": "Hai hệ truyền tin và bảng ghép"
+      "chapter": "HAI HỆ TRUYỀN TIN VÀ BẢNG GHÉP"
     },
     {
-      "title": "Cortisol: thẻ hồ sơ",
+      "title": "Cortisol: thư báo căng thẳng, không phải chất xấu",
       "section": "Cortisol: khi căng thẳng gặp cảm xúc",
       "sources": [
         "S1",
@@ -278,119 +280,77 @@
         "S14",
         "S15"
       ],
-      "layout": "profile-card",
+      "layout": "connection-diagram",
       "tone": "light",
-      "bullets": [],
-      "facts": [
-        {
-          "label": "Loại",
-          "text": "Hormone steroid nhóm glucocorticoid, tạo ở tuyến thượng thận [S1]"
-        },
-        {
-          "label": "Làm gì",
-          "text": "Tăng chuyển hóa carbohydrate, làm trung gian phản ứng căng thẳng [S1]"
-        },
-        {
-          "label": "Cảm xúc liên quan",
-          "text": "Ký ức trải nghiệm gây xúc động [S15]; chăm sóc con ở người mẹ [S2]"
-        },
-        {
-          "label": "Mức bằng chứng",
-          "text": "Sinh lý: giáo khoa; ký ức: có tổng quan, người hay động vật chưa rõ [S15]"
-        },
-        {
-          "label": "Phần thuộc L05",
-          "text": "Trục HPA và tác động của căng thẳng lên cấu trúc não [S14]"
-        },
-        {
-          "label": "Đừng hiểu nhầm",
-          "text": "Không phải \"chất xấu\": ngắn hạn nó bảo vệ cơ thể, giúp thích nghi [S14]"
-        }
+      "bullets": [
+        "Trong cơ thể: tăng chuyển hoá carbohydrate; làm trung gian phản ứng căng thẳng [S1]",
+        "Ngắn hạn: bảo vệ cơ thể, giúp thích nghi [S14]",
+        "Ký ức xúc động: có tổng quan; người hay động vật chưa rõ [S15]",
+        "Người mẹ chăm con: tương quan; cũng tham gia gây hấn, bài không nêu mức bằng chứng [S2]"
       ],
-      "notes": "Thẻ hồ sơ theo khung cố định của bộ bài. Cortisol là hormone steroid nhóm glucocorticoid, tạo ở tuyến thượng thận. Vai trò sinh lý là giáo khoa: tăng chuyển hóa carbohydrate, làm trung gian cho phản ứng căng thẳng. Về cảm xúc, glucocorticoid điều biến ký ức của trải nghiệm gây xúc động; ở người mẹ, cortisol tương quan với chăm con. Mức bằng chứng cho ký ức cảm xúc: có tổng quan, nhưng tóm tắt không tách bằng chứng ở người và ở động vật, nên bài ghi chưa rõ. Trục HPA, tác động của căng thẳng lên cấu trúc não và cân bằng thích nghi thuộc L05. Chỗ dễ nhầm lớn nhất: cortisol không phải chất xấu; ngắn hạn nó bảo vệ cơ thể.",
-      "chapter": "Cortisol, oxytocin, testosterone"
+      "notes": "Thẻ hồ sơ theo khung cố định của bộ bài. Cortisol là hormone steroid nhóm glucocorticoid, tạo ở tuyến thượng thận. Vai trò sinh lý là giáo khoa: tăng chuyển hóa carbohydrate, làm trung gian cho phản ứng căng thẳng. Về cảm xúc, glucocorticoid điều biến ký ức của trải nghiệm gây xúc động; ở người mẹ, cortisol tương quan với chăm con. Mức bằng chứng cho ký ức cảm xúc: có tổng quan, nhưng tóm tắt không tách bằng chứng ở người và ở động vật, nên bài ghi chưa rõ. Trục HPA, tác động của căng thẳng lên cấu trúc não và cân bằng thích nghi thuộc L05. Chỗ dễ nhầm lớn nhất: cortisol không phải chất xấu; ngắn hạn nó bảo vệ cơ thể. Con dấu trên thẻ: vai trò trong cơ thể là giáo khoa, chăm con ở người mẹ là tương quan ở người.",
+      "chapter": "CORTISOL, OXYTOCIN, TESTOSTERONE"
     },
     {
-      "title": "Cortisol và ký ức cảm xúc",
+      "title": "Cortisol giúp ghi thư mới, khó mở thư cũ hơn",
       "section": "Cortisol: khi căng thẳng gặp cảm xúc",
       "sources": [
         "S1",
         "S15"
       ],
-      "layout": "explainer",
+      "layout": "flow",
       "tone": "dark",
       "bullets": [
-        "Ở đâu: tác động lên quá trình nhớ",
-        "Làm gì: tăng củng cố, giảm nhớ lại",
-        "Lưu ý: cortisol không chỉ làm hại trí nhớ"
+        "Củng cố ký ức mới: tăng",
+        "Nhớ lại điều đã lưu lâu: giảm",
+        "Tổng quan không tách người và động vật nên ghi: chưa rõ",
+        "Ví dụ của người viết: quên bữa trưa, nhớ lần suýt bị xe đâm"
       ],
-      "body": "**Cortisol** thuộc nhóm **glucocorticoid** [S1]. Hormone căng thẳng nhóm này tham gia then chốt vào việc điều biến trí nhớ về các trải nghiệm gây xúc động mạnh [S15]. Chúng tăng củng cố ký ức mới nhưng làm giảm khả năng nhớ lại thông tin đã lưu lâu [S15]. Vì ký ức sợ hãi mạnh nằm ở lõi của một số rối loạn liên quan đến sợ, tác động này được nghiên cứu nhiều [S15].",
-      "notes": "De Quervain, Schwabe và Roozendaal năm 2017 tổng quan vai trò của glucocorticoid, nhóm hormone mà cortisol thuộc về. Tóm tắt của tổng quan nói glucocorticoid tham gia then chốt vào việc điều biến trí nhớ về các trải nghiệm gây xúc động mạnh: chúng tăng củng cố ký ức mới nhưng làm giảm khả năng nhớ lại thông tin đã lưu lâu. Vì ký ức sợ hãi mạnh nằm ở lõi của một số rối loạn liên quan đến sợ, tác động này được nghiên cứu nhiều. Ví dụ của người viết: bạn có thể quên bữa trưa thứ Ba tuần trước nhưng nhớ rõ lần suýt bị xe đâm. Chỗ dễ nhầm: tóm tắt không tách người và động vật, nên đừng nói đây là bằng chứng ở người. Trí nhớ cảm xúc chi tiết thuộc một bài sau.",
-      "chapter": "Cortisol, oxytocin, testosterone"
+      "notes": "De Quervain, Schwabe và Roozendaal năm 2017 tổng quan vai trò của glucocorticoid, nhóm hormone mà cortisol thuộc về. Tóm tắt của tổng quan nói glucocorticoid tham gia then chốt vào việc điều biến trí nhớ về các trải nghiệm gây xúc động mạnh: chúng tăng củng cố ký ức mới nhưng làm giảm khả năng nhớ lại thông tin đã lưu lâu. Vì ký ức sợ hãi mạnh nằm ở lõi của một số rối loạn như rối loạn căng thẳng sau sang chấn và ám ảnh sợ, tác động này được nghiên cứu nhiều. Ví dụ của người viết: bạn có thể quên bữa trưa thứ Ba tuần trước nhưng nhớ rõ lần suýt bị xe đâm. Chỗ dễ nhầm: tóm tắt không tách người và động vật, nên đừng nói đây là bằng chứng ở người. Trí nhớ cảm xúc chi tiết thuộc một bài sau.",
+      "chapter": "CORTISOL, OXYTOCIN, TESTOSTERONE"
     },
     {
-      "title": "Cortisol đi cùng cả lo âu lẫn quan tâm",
+      "title": "Cùng một cortisol: cả căng thẳng lẫn quan tâm",
       "section": "Cortisol: khi căng thẳng gặp cảm xúc",
       "sources": [
         "S2",
         "S10",
         "S14"
       ],
-      "layout": "card-grid",
+      "layout": "two-column-comparison",
       "tone": "light",
       "bullets": [
-        "Người mẹ: cortisol tương quan với âu yếm, trò chuyện với con [S2]",
-        "Cơ chế có lẽ gián tiếp: mẹ tỉnh táo, nhạy với tín hiệu của con [S2]",
-        "Hỗ trợ xã hội: có bạn thân bên cạnh, cortisol nước bọt thấp hơn [S10]",
-        "Ngắn hạn: hormone căng thẳng bảo vệ cơ thể, giúp thích nghi [S14]"
+        "Người mẹ: cortisol cao đi cùng âu yếm, trò chuyện với con nhiều hơn; tương quan, chưa phải nhân quả [S2]",
+        "Có bạn thân hỗ trợ: cortisol trong nước bọt thấp hơn [S10]",
+        "Ngắn hạn, hormone căng thẳng bảo vệ cơ thể và giúp thích nghi [S14]"
       ],
       "notes": "Ba kết quả phá nhãn hormone căng thẳng. Thứ nhất, ở người mẹ, cortisol tương quan thuận với hành vi âu yếm và trò chuyện với con, nhất là ở người mẹ có thái độ tích cực trước khi sinh. Thứ hai, giáo trình giải thích cortisol có lẽ tăng chăm sóc gián tiếp, bằng cách làm người mẹ tỉnh táo và nhạy hơn với tín hiệu của con. Thứ ba, quan hệ xã hội làm giảm cortisol: người có bạn thân hỗ trợ lúc chuẩn bị một bài kiểm tra gây căng thẳng có cortisol nước bọt thấp hơn; thí nghiệm này kể đầy đủ ở mục 6. Cùng một chất đi cùng cả lo âu lẫn sự quan tâm. Chỗ dễ nhầm: kết quả ở người mẹ là tương quan, không phải cortisol gây ra chăm sóc.",
-      "chapter": "Cortisol, oxytocin, testosterone"
+      "chapter": "CORTISOL, OXYTOCIN, TESTOSTERONE"
     },
     {
-      "title": "Oxytocin và vasopressin: thẻ hồ sơ",
+      "title": "Oxytocin và vasopressin: hai lá thư sinh đôi",
       "section": "Oxytocin và vasopressin: gắn bó, tin tưởng và tranh cãi",
       "sources": [
         "S1",
         "S2",
         "S3",
         "S8",
+        "S9",
         "S11"
       ],
-      "layout": "profile-card",
+      "layout": "lookup-table",
       "tone": "dark",
-      "bullets": [],
-      "facts": [
-        {
-          "label": "Loại",
-          "text": "Hormone peptide; cũng là hormone thần kinh, hoạt động như chất điều biến [S1]"
-        },
-        {
-          "label": "Làm gì trong cơ thể",
-          "text": "Oxytocin: tiết sữa, co tử cung; vasopressin: thận tái hấp thu nước [S1]"
-        },
-        {
-          "label": "Cảm xúc liên quan",
-          "text": "Gắn đôi, chăm con [S2]; làm dịu đau chia ly; vasopressin có thể với giận [S3]"
-        },
-        {
-          "label": "Mức bằng chứng",
-          "text": "Gắn bó: động vật, có can thiệp; người: tương quan [S2]; lòng tin: tranh luận [S8]"
-        },
-        {
-          "label": "Đọc thêm",
-          "text": "Bài L03 (hồ sơ như một chất) và L09 (mạch của gắn bó)"
-        },
-        {
-          "label": "Đừng hiểu nhầm",
-          "text": "Oxytocin không phải \"hormone tình yêu\" duy nhất [S2] [S11]"
-        }
+      "bullets": [
+        "Oxytocin: tiết sữa, co tử cung khi sinh; gắn đôi, chăm con, làm dịu nỗi đau chia ly",
+        "Vasopressin: thận tái hấp thu nước nhiều hơn; gắn đôi, có thể liên quan đến giận",
+        "Con dấu: gắn bó có can thiệp ở động vật, ở người chủ yếu tương quan; lòng tin đang tranh luận",
+        "Không phải \"hormone tình yêu\" duy nhất: còn prolactin, estradiol, dopamine"
       ],
       "notes": "Hai neuropeptide có cấu trúc gần nhau, và là ví dụ rõ nhất của chất làm cả hai vai: hormone đi theo máu, và hormone thần kinh tạo trong não hoạt động như chất điều biến. Trong cơ thể, oxytocin kích thích tiết sữa và co tử cung, vasopressin giúp thận giữ nước. Về cảm xúc: gắn đôi, chăm con, làm dịu nỗi đau chia ly; vasopressin có thể liên quan đến giận. Hồ sơ oxytocin như một chất thuộc L03, mạch của gắn bó thuộc L09; mục này giữ mức bằng chứng. Chỗ dễ nhầm: nhãn hormone tình yêu bỏ qua việc chăm con cần cả prolactin và estradiol, gắn đôi cần cả dopamine, và tác động lên lòng tin ở người chưa được lặp lại.",
-      "chapter": "Cortisol, oxytocin, testosterone"
+      "chapter": "CORTISOL, OXYTOCIN, TESTOSTERONE"
     },
     {
-      "title": "Chuột đồng thảo nguyên: bằng chứng can thiệp",
+      "title": "Chuột đồng: vặn oxytocin thì gắn đôi đổi theo",
       "section": "Oxytocin và vasopressin: gắn bó, tin tưởng và tranh cãi",
       "sources": [
         "S2"
@@ -398,9 +358,10 @@
       "layout": "figure",
       "tone": "light",
       "bullets": [
-        "Prairie vole: chuột đồng thảo nguyên, gắn đôi sau giao phối",
-        "Cho oxytocin, vasopressin: gắn đôi tăng; chặn thụ thể: giảm",
-        "Mức bằng chứng: động vật, có can thiệp nhân quả"
+        "Cho thêm oxytocin: gắn đôi tăng",
+        "Chặn thụ thể: gắn đôi giảm",
+        "Ở con đực, vasopressin cho kết quả tương tự. Chuột đồng núi không gắn đôi",
+        "Con dấu: động vật, có can thiệp"
       ],
       "images": [
         {
@@ -411,10 +372,10 @@
         }
       ],
       "notes": "Chuột đồng thảo nguyên gắn đôi sau khi giao phối; họ hàng gần của nó, chuột đồng núi, không gắn đôi. Ở loài gắn đôi, cho oxytocin làm tăng gắn đôi và chặn thụ thể làm giảm; ở con đực, vasopressin cho kết quả tương tự. Khi con đực của một loài không chung thủy được biến đổi gen để có nhiều thụ thể vasopressin hơn, chúng gắn đôi và chăm con nhiều hơn. Ở chuột cống, quanh lúc sinh, progesterone giảm nhanh trong khi estradiol, prolactin và oxytocin cao; tổ hợp này lấn át phản ứng sợ để con mẹ chăm con ngay, và cho oxytocin làm tăng hành vi làm mẹ. Chỗ dễ nhầm: tất cả là bằng chứng can thiệp ở động vật; mạch chi tiết thuộc L09.",
-      "chapter": "Cortisol, oxytocin, testosterone"
+      "chapter": "CORTISOL, OXYTOCIN, TESTOSTERONE"
     },
     {
-      "title": "Gắn đôi cần hai hệ làm việc cùng lúc",
+      "title": "Gắn đôi cần hai lá thư đến cùng lúc",
       "section": "Oxytocin và vasopressin: gắn bó, tin tưởng và tranh cãi",
       "sources": [
         "S11"
@@ -422,16 +383,16 @@
       "layout": "flow",
       "tone": "dark",
       "bullets": [
-        "Oxytocin, vasopressin: xử lý tín hiệu xã hội, nhận ra cá thể kia [S11]",
-        "Dopamine: học phần thưởng [S11]",
-        "Cùng lúc khi giao phối: thụ thể hai hệ trong trung tâm thưởng [S11]",
-        "Kết quả: sở thích với bạn tình, quan sát được như gắn đôi [S11]"
+        "Oxytocin, vasopressin: nhận ra cá thể kia",
+        "Dopamine: học phần thưởng",
+        "Trung tâm thưởng: thụ thể của cả hai hệ bật cùng lúc, lúc giao phối",
+        "Gắn đôi. Con dấu: động vật"
       ],
-      "notes": "Young và Wang năm 2004 tóm mô hình gắn đôi ở loài gặm nhấm một vợ một chồng. Oxytocin và vasopressin giúp xử lý tín hiệu xã hội để nhận ra cá thể kia. Dopamine lo phần học phần thưởng. Khi thụ thể của cả hai hệ trong trung tâm thưởng được kích hoạt cùng lúc lúc giao phối, con vật hình thành sở thích với bạn tình, quan sát được như một sự gắn đôi. Sự khác biệt giữa các loài có thể do cách điều hòa số thụ thể. Chỗ dễ nhầm: đây là mô hình rút ra từ loài gặm nhấm; nó cho thấy gắn bó không do một chất, nhưng giáo trình không nói mô hình này đã được chứng minh ở người.",
-      "chapter": "Cortisol, oxytocin, testosterone"
+      "notes": "Mô hình của Young và Wang năm 2004: gắn đôi không do một chất. Oxytocin và vasopressin giúp nhận ra cá thể kia. Dopamine lo phần học phần thưởng. Gắn đôi hình thành khi thụ thể của cả hai hệ trong trung tâm thưởng được kích hoạt cùng lúc, lúc giao phối. Hãy nhìn hình như hai lá thư phải đến cùng một hộp thư: thiếu một lá thì sơ đồ không chạy tới trái tim; đây là cách so sánh cho dễ nhớ. Mức bằng chứng: chủ yếu từ động vật, có can thiệp. Chỗ dễ nhầm: mô hình cho thấy gắn bó không do một chất, nhưng ở người bằng chứng về gắn bó chủ yếu là tương quan.",
+      "chapter": "CORTISOL, OXYTOCIN, TESTOSTERONE"
     },
     {
-      "title": "Ở người: vùng thưởng sáng hơn khi nhìn ảnh con",
+      "title": "Ở người: thấy đi cùng, chưa thấy gây ra",
       "section": "Oxytocin và vasopressin: gắn bó, tin tưởng và tranh cãi",
       "sources": [
         "S2"
@@ -439,9 +400,9 @@
       "layout": "figure",
       "tone": "light",
       "bullets": [
-        "Mom and daughter: mẹ và con gái",
-        "Người: vùng thưởng sáng hơn khi nhìn ảnh con [S2]",
-        "Mức bằng chứng: chủ yếu tương quan"
+        "Vùng thưởng hoạt động mạnh hơn khi nhìn ảnh con hoặc bạn đời so với bạn bè",
+        "Các vùng này có thụ thể oxytocin và vasopressin",
+        "Con dấu: ở người, chủ yếu tương quan"
       ],
       "images": [
         {
@@ -451,28 +412,28 @@
           "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/parental-behaviors/"
         }
       ],
-      "notes": "Hình người mẹ ôm con gái trong giáo trình 6.4 có chú thích tinh tế: cortisol có thể không trực tiếp làm tăng hành vi làm mẹ, nhưng là một trong các hormone đi cùng cái ôm. Ở người, các vùng thưởng hoạt động mạnh hơn khi nhìn ảnh con hoặc bạn đời so với ảnh bạn bè; các vùng này có thụ thể oxytocin và vasopressin, và các hormone này được giải phóng khi cho con bú hay quan hệ tình dục. Đó là các quan sát đi cùng nhau, chưa phải can thiệp. Mức bằng chứng: ở người chủ yếu tương quan. Suy luận của người viết: từ ví dụ chuột cống, chăm con có vẻ là kết quả của một tổ hợp hormone, không phải của riêng oxytocin.",
-      "chapter": "Cortisol, oxytocin, testosterone"
+      "notes": "Hình người mẹ ôm con gái trong giáo trình 6.4 có chú thích tinh tế: cortisol có thể không trực tiếp làm tăng hành vi làm mẹ, nhưng là một trong các hormone đi cùng cái ôm. Ở người, các vùng thưởng hoạt động mạnh hơn khi nhìn ảnh con hoặc bạn đời so với ảnh bạn bè; các vùng này có thụ thể oxytocin và vasopressin, và các hormone này được giải phóng khi cho con bú hay quan hệ tình dục. Đó là các quan sát đi cùng nhau, chưa phải can thiệp. Mức bằng chứng: ở người chủ yếu tương quan. Hai cột trên slide chỉ minh họa mạnh hơn và yếu hơn, không phải số đo.",
+      "chapter": "CORTISOL, OXYTOCIN, TESTOSTERONE"
     },
     {
-      "title": "Oxytocin, bạn thân và cortisol",
+      "title": "Bạn thân cộng oxytocin: bình tĩnh nhất",
       "section": "Oxytocin và vasopressin: gắn bó, tin tưởng và tranh cãi",
       "sources": [
         "S10"
       ],
-      "layout": "explainer",
+      "layout": "card-grid",
       "tone": "dark",
       "bullets": [
-        "Thiết kế: mù đôi, có giả dược",
-        "Kết quả: bạn thân cộng oxytocin, cortisol thấp nhất",
-        "Giới hạn: mẫu nhỏ, chỉ nam giới"
+        "Giả dược, không có bạn thân: mốc để so sánh",
+        "Có bạn thân hỗ trợ: cortisol giảm",
+        "Oxytocin xịt mũi: lo âu giảm",
+        "Có cả hai: cortisol thấp nhất, bình tĩnh nhất"
       ],
-      "body": "Heinrichs và cộng sự (2003) cho 37 nam giới khỏe mạnh làm một bài kiểm tra gây căng thẳng xã hội, chia ngẫu nhiên nhận **oxytocin** xịt mũi hoặc giả dược, có hoặc không có bạn thân hỗ trợ [S10]. Hỗ trợ xã hội làm giảm **cortisol**; oxytocin làm giảm lo âu; nhóm có cả hai bình tĩnh nhất [S10]. Các tác giả kết luận oxytocin có vẻ làm tăng tác dụng đệm của hỗ trợ xã hội [S10].",
       "notes": "Heinrichs và cộng sự năm 2003 kết hợp hai yếu tố: có hay không có bạn thân hỗ trợ khi chuẩn bị một bài kiểm tra gây căng thẳng xã hội, và nhận oxytocin xịt mũi hay giả dược, chia ngẫu nhiên, mù đôi. Kết quả: hỗ trợ xã hội làm giảm cortisol nước bọt; oxytocin làm giảm lo âu; nhóm có cả hai có cortisol thấp nhất, bình tĩnh nhất, nên các tác giả kết luận oxytocin có vẻ làm tăng tác dụng đệm của hỗ trợ xã hội. Mức bằng chứng: có bằng chứng ở người, nhưng từ một thí nghiệm mẫu nhỏ, chỉ nam giới. Chỗ dễ nhầm: đây không phải lời khuyên dùng oxytocin; bài không nêu liều và thí nghiệm không chứng minh gắn bó lâu dài.",
-      "chapter": "Cortisol, oxytocin, testosterone"
+      "chapter": "CORTISOL, OXYTOCIN, TESTOSTERONE"
     },
     {
-      "title": "Oxytocin và lòng tin: ba mốc của một tranh cãi",
+      "title": "Lá thư \"oxytocin tăng lòng tin\" lung lay dần",
       "section": "Oxytocin và vasopressin: gắn bó, tin tưởng và tranh cãi",
       "sources": [
         "S7",
@@ -482,15 +443,15 @@
       "layout": "timeline",
       "tone": "light",
       "bullets": [
-        "2005: oxytocin xịt mũi làm tăng lòng tin giữa người với người, đăng trên Nature [S7]",
-        "2015: tổng quan phê phán: phát hiện này không lặp lại tốt [S8]",
-        "2020: lặp lại lớn, mù đôi, đăng ký trước: không thấy tác động [S9]"
+        "2005: Kosfeld, trên Nature: oxytocin xịt mũi làm tăng lòng tin, riêng với rủi ro xã hội [S7]",
+        "2015: Nave xem lại cả lĩnh vực: không lặp lại tốt; cách đo oxytocin huyết tương có lỗi [S8]",
+        "2020: Declerck lặp lại quy mô lớn: không thấy tác động khi có tiếp xúc xã hội tối thiểu [S9]"
       ],
-      "notes": "Ba mốc của tranh cãi. Năm 2005, Kosfeld và cộng sự báo cáo trên Nature rằng oxytocin xịt mũi làm tăng lòng tin giữa người với người, đo bằng số tiền nhà đầu tư chuyển cho người lạ trong trò chơi tin tưởng, và không phải do sẵn sàng chấp nhận rủi ro nói chung. Năm 2015, Nave, Camerer và McCullough xem lại cả lĩnh vực: phát hiện đơn giản nhất không lặp lại tốt, bằng chứng từ oxytocin huyết tương có lỗi ở cách đo. Năm 2020, Declerck và cộng sự, trong đó có Fehr của nghiên cứu gốc, làm một nghiên cứu lặp lại lớn, đăng ký trước, và không thấy tác động khi có tiếp xúc xã hội tối thiểu. Mức bằng chứng: đang tranh luận, và bằng chứng mới nhất không ủng hộ.",
-      "chapter": "Cortisol, oxytocin, testosterone"
+      "notes": "Ba mốc của tranh cãi. Năm 2005, Kosfeld và cộng sự báo cáo trên Nature rằng oxytocin xịt mũi làm tăng lòng tin giữa người với người, đo bằng số tiền nhà đầu tư chuyển cho người lạ trong trò chơi tin tưởng, và không phải do sẵn sàng chấp nhận rủi ro nói chung. Năm 2015, Nave, Camerer và McCullough xem lại cả lĩnh vực: phát hiện đơn giản nhất không lặp lại tốt, bằng chứng từ oxytocin huyết tương có lỗi ở cách đo. Năm 2020, Declerck và cộng sự, trong đó có Fehr của nghiên cứu gốc, làm một nghiên cứu lặp lại lớn, kế hoạch được duyệt trước, độ mạnh thống kê (khả năng phát hiện tác động nếu có) trên 95%, và không thấy tác động khi có tiếp xúc xã hội tối thiểu. Mức bằng chứng: đang tranh luận, và bằng chứng mới nhất không ủng hộ.",
+      "chapter": "CORTISOL, OXYTOCIN, TESTOSTERONE"
     },
     {
-      "title": "Testosterone: thẻ hồ sơ",
+      "title": "Testosterone: rõ ở động vật, mờ ở người",
       "section": "Testosterone và gây hấn",
       "sources": [
         "S1",
@@ -498,53 +459,36 @@
         "S3",
         "S12"
       ],
-      "layout": "profile-card",
+      "layout": "connection-diagram",
       "tone": "dark",
-      "bullets": [],
-      "facts": [
-        {
-          "label": "Loại",
-          "text": "Androgen phổ biến, hormone steroid; có thể đổi thành estradiol [S1]"
-        },
-        {
-          "label": "Làm gì trong cơ thể",
-          "text": "Sản xuất tinh trùng, đặc điểm sinh dục thứ phát; động cơ tình dục [S1]"
-        },
-        {
-          "label": "Cảm xúc liên quan",
-          "text": "Gây hấn [S2]; có thể tham gia giận; làm giảm đau chia ly [S3]"
-        },
-        {
-          "label": "Mức bằng chứng",
-          "text": "Động vật: can thiệp [S2]; người: liên hệ yếu, nhân quả chưa rõ [S12]"
-        },
-        {
-          "label": "Đừng hiểu nhầm",
-          "text": "Không quyết định một người hung hăng hay không; đổi theo thắng thua [S1]"
-        }
+      "bullets": [
+        "Trong cơ thể: sản xuất tinh trùng, đặc điểm sinh dục thứ phát ở nam, động cơ và hành vi tình dục",
+        "Trong cảm xúc: gây hấn; có thể tham gia giận; làm giảm nỗi đau chia ly",
+        "Động vật: can thiệp được. Người: liên hệ yếu, nhân quả chưa rõ",
+        "Nó không quyết định một người hung hăng hay không"
       ],
       "notes": "Testosterone là androgen phổ biến, hormone steroid, và như hình ở mục 2 cho thấy, có thể đổi thành estradiol. Vai trò sinh lý: sản xuất tinh trùng, đặc điểm sinh dục thứ phát ở nam, động cơ và hành vi tình dục. Về cảm xúc: gây hấn, có thể tham gia vào giận, và thú vị là làm giảm nỗi đau chia ly. Mức bằng chứng tách rất rõ: ở nhiều loài động vật có can thiệp từ thí nghiệm cắt tinh hoàn rồi bổ sung; ở người, liên hệ yếu và nhân quả chưa rõ. Chỗ dễ nhầm: testosterone không quyết định một người hung hăng hay không; nó cũng đổi theo thắng thua, nghĩa là theo chính hành vi.",
-      "chapter": "Cortisol, oxytocin, testosterone"
+      "chapter": "CORTISOL, OXYTOCIN, TESTOSTERONE"
     },
     {
-      "title": "Bốn quan sát ở động vật",
+      "title": "Ba lần quan sát, một lần ra tay",
       "section": "Testosterone và gây hấn",
       "sources": [
         "S2"
       ],
-      "layout": "card-grid",
+      "layout": "numbered-rows",
       "tone": "light",
       "bullets": [
-        "Theo mùa: hươu đực hung hăng nhất khi testosterone cao, vào mùa thu [S2]",
-        "Theo tuổi: gây hấn tăng ở tuổi dậy thì [S2]",
-        "Theo giới: con đực nhìn chung hung hăng hơn con cái [S2]",
-        "Can thiệp: cắt tinh hoàn giảm gây hấn, bổ sung testosterone đưa trở lại [S2]"
+        "Theo mùa: hươu đực hung hăng nhất vào mùa thu, khi testosterone cao",
+        "Theo tuổi: tăng ở tuổi dậy thì; hươu non không đánh nhau",
+        "Theo giới: con đực nhìn chung hung hăng hơn con cái",
+        "Can thiệp: cắt tinh hoàn thì giảm, bổ sung testosterone thì tăng lại"
       ],
       "notes": "Giáo trình 6.4 nói bằng chứng rất mạnh cho thấy testosterone làm trung gian cho gây hấn ở con đực của nhiều loài, dựa trên bốn quan sát, lấy hươu làm ví dụ. Theo mùa: hươu đực hung hăng nhất vào mùa thu khi testosterone cao. Theo tuổi: gây hấn tăng ở tuổi dậy thì; hươu non không tham gia đánh nhau trong mùa giao phối. Theo giới: con đực nhìn chung hung hăng hơn con cái. Can thiệp: cắt tinh hoàn giảm gây hấn, bổ sung testosterone đưa trở lại. Ở chuột nhắt, androgen vừa tổ chức não quanh lúc sinh vừa kích hoạt gây hấn khi trưởng thành. Chỗ dễ nhầm: ba quan sát đầu là tương quan; chỉ quan sát cuối là can thiệp.",
-      "chapter": "Cortisol, oxytocin, testosterone"
+      "chapter": "CORTISOL, OXYTOCIN, TESTOSTERONE"
     },
     {
-      "title": "r ≈ 0,05",
+      "title": "Ở người, con số chỉ là r ≈ 0,05",
       "section": "Testosterone và gây hấn",
       "sources": [
         "S12"
@@ -552,32 +496,33 @@
       "layout": "one-big-number",
       "tone": "dark",
       "bullets": [
-        "Testosterone lúc nghỉ và gây hấn ở người: liên hệ yếu (r ≈ 0,05; 0 là không liên hệ) [S12]",
-        "Khi chủ động cho testosterone: không có ý nghĩa thống kê [S12]"
+        "Testosterone lúc nghỉ và gây hấn: liên hệ có, nhưng yếu. Rõ hơn ở nam, không thấy ở nữ [S12]",
+        "0,11 khi testosterone đổi [S12]",
+        "Chủ động cho testosterone: khoảng 0,05 và không có ý nghĩa thống kê [S12]"
       ],
-      "notes": "Con số lớn là hệ số tương quan giữa testosterone lúc nghỉ và gây hấn ở người trong phân tích gộp của Geniole và cộng sự năm 2020. Hệ số tương quan chạy từ trừ một đến một, và không là không liên hệ; để hình dung, 0,05 rất gần không. Đây là giải thích của người viết. Liên hệ rõ hơn ở nam, không thấy ở nữ. Thay đổi testosterone liên hệ mạnh hơn một chút, khoảng 0,11, chủ yếu ở nam. Khi chủ động cho người tham gia dùng testosterone để kiểm tra nhân quả, tác động khoảng 0,05 và không có ý nghĩa thống kê. Các tác giả lưu ý testosterone dao động theo tín hiệu thách thức. Chỗ dễ nhầm: yếu không có nghĩa là không có.",
-      "chapter": "Cortisol, oxytocin, testosterone"
+      "notes": "Con số lớn là hệ số tương quan giữa testosterone lúc nghỉ và gây hấn ở người trong phân tích gộp của Geniole và cộng sự năm 2020. Hệ số tương quan chạy từ trừ một đến một, và không là không liên hệ; để hình dung, 0,05 rất gần không. Đây là giải thích của người viết. Liên hệ rõ hơn ở nam, không thấy ở nữ. Thay đổi testosterone liên hệ mạnh hơn, khoảng 0,11, chủ yếu ở nam. Khi chủ động cho người tham gia dùng testosterone để kiểm tra nhân quả, tác động khoảng 0,05 và không có ý nghĩa thống kê. Các tác giả lưu ý testosterone dao động theo tín hiệu thách thức. Chỗ dễ nhầm: yếu không có nghĩa là không có. Thước trên slide vẽ đúng tỷ lệ để thấy 0,05 và 0,11 nằm sát số 0.",
+      "chapter": "CORTISOL, OXYTOCIN, TESTOSTERONE"
     },
     {
-      "title": "Ở người: vì sao khó tách nguyên nhân",
+      "title": "Ở người, ba giả thuyết chồng lên nhau",
       "section": "Testosterone và gây hấn",
       "sources": [
         "S2",
         "S12"
       ],
-      "layout": "explainer",
+      "layout": "card-grid",
       "tone": "light",
       "bullets": [
         "Hormone: androgen thúc đẩy gây hấn",
-        "Phát triển: tiếp xúc androgen trước sinh",
-        "Xã hội: khuyến khích hay ngăn cản"
+        "Trước sinh: não tiếp xúc androgen, \"nối dây\" khác",
+        "Xã hội: khuyến khích con trai, ngăn con gái",
+        "Nữ giới: thể hiện nhiều hơn gây hấn quan hệ"
       ],
-      "body": "Ở người, nam giới nhìn chung **gây hấn** thể chất nhiều hơn nữ giới, nhưng nguyên nhân vẫn đang được tranh luận gay gắt [S2]. Giáo trình nêu ba giả thuyết không loại trừ nhau: androgen thúc đẩy gây hấn; não nam tiếp xúc androgen trước khi sinh nên được \"nối dây\" khác; xã hội khuyến khích con trai và ngăn con gái [S2]. Ngoài **testosterone**, cortisol, corticosterone và vasopressin cũng tham gia gây hấn [S2]. Mức bằng chứng: đang tranh luận, liên hệ có nhưng yếu [S12].",
-      "notes": "Ở người, nam giới nhìn chung gây hấn thể chất nhiều hơn nữ giới, nhưng nguyên nhân đang được tranh luận gay gắt. Giáo trình nêu ba giả thuyết không loại trừ nhau: androgen thúc đẩy gây hấn; não nam tiếp xúc androgen trước khi sinh nên được nối dây khác; và xã hội khuyến khích con trai, ngăn con gái gây hấn. Nữ giới thể hiện nhiều hơn gây hấn quan hệ, tức là làm hại người khác qua các mối quan hệ xã hội. Ngoài testosterone, cortisol, corticosterone và vasopressin cũng tham gia. Chỗ dễ nhầm: khác biệt giới không tự chứng minh nguyên nhân sinh học; ở người không thể làm thí nghiệm kiểm soát như ở chuột, nên giáo trình dựa nhiều vào mô hình động vật.",
-      "chapter": "Cortisol, oxytocin, testosterone"
+      "notes": "Ở người, nam giới nhìn chung gây hấn thể chất nhiều hơn nữ giới, nhưng nguyên nhân đang được tranh luận gay gắt. Giáo trình nêu ba giả thuyết không loại trừ nhau: androgen thúc đẩy gây hấn; não nam tiếp xúc androgen trước khi sinh nên được nối dây khác; và xã hội khuyến khích con trai, ngăn con gái gây hấn. Nữ giới thể hiện nhiều hơn gây hấn quan hệ, tức là làm hại người khác qua các mối quan hệ xã hội. Ngoài testosterone, cortisol, corticosterone và vasopressin cũng tham gia. Mức bằng chứng cho câu testosterone gây ra gây hấn ở người: đang tranh luận; liên hệ có nhưng yếu, theo phân tích gộp của Geniole và cộng sự năm 2020. Chỗ dễ nhầm: khác biệt giới không tự chứng minh nguyên nhân sinh học.",
+      "chapter": "CORTISOL, OXYTOCIN, TESTOSTERONE"
     },
     {
-      "title": "Dopamine và opioid: thẻ hồ sơ",
+      "title": "Dopamine và opioid: hai nửa của phần thưởng",
       "section": "Dopamine và opioid: muốn và thích",
       "sources": [
         "S1",
@@ -585,40 +530,19 @@
         "S6",
         "S13"
       ],
-      "layout": "profile-card",
+      "layout": "flow",
       "tone": "dark",
-      "bullets": [],
-      "facts": [
-        {
-          "label": "Loại",
-          "text": "Dopamine: chất dẫn truyền, điều biến [S1]; opioid nội sinh: endorphin, enkephalin, dynorphin [S6]"
-        },
-        {
-          "label": "Đường đi",
-          "text": "Dopamine: vùng mái bụng (VTA) đến accumbens, hạnh nhân, vỏ trước trán [S13]"
-        },
-        {
-          "label": "Thụ thể opioid",
-          "text": "Ba loại phân bố rộng trong não: mu, delta, kappa [S6]"
-        },
-        {
-          "label": "Cảm xúc liên quan",
-          "text": "Dopamine: \"muốn\" [S3] [S13]; opioid: \"thích\", chăm con, đau buồn [S3]"
-        },
-        {
-          "label": "Mức bằng chứng",
-          "text": "Chủ yếu từ động vật, có bằng chứng ở người ủng hộ [S13]"
-        },
-        {
-          "label": "Đừng hiểu nhầm",
-          "text": "Dopamine không phải \"chất khoái lạc\" [S13]"
-        }
+      "bullets": [
+        "Đường đi của dopamine: vùng mái bụng (VTA) đến nhân accumbens, hạnh nhân, vỏ não trước trán",
+        "Dopamine gắn với \"muốn\", không phải \"chất khoái lạc\"",
+        "Opioid nội sinh: endorphin, enkephalin, dynorphin; ba loại thụ thể mu, delta, kappa",
+        "Opioid gắn với \"thích\", chăm con và đau buồn"
       ],
       "notes": "Thẻ hồ sơ ghép hai nhóm chất vì chúng là hai nửa của phần thưởng. Dopamine là chất dẫn truyền thường xếp vào nhóm điều biến, đi từ vùng mái bụng ở não giữa lên nhân accumbens, hạnh nhân và vỏ não trước trán. Opioid nội sinh gồm endorphin, enkephalin, dynorphin, gắn vào ba loại thụ thể mu, delta, kappa. Dopamine gắn với muốn, opioid với thích. Bằng chứng phần lớn từ động vật, có các quan sát ở người ủng hộ. Hồ sơ gốc của dopamine ở L00, hệ thưởng ở L05, điểm nóng khoái cảm ở L09. Chỗ dễ nhầm: theo Berridge và Kringelbach, ngày nay ít nhà nghiên cứu dopamine trong phần thưởng còn công khai cho rằng dopamine gây ra khoái cảm.",
-      "chapter": "Dopamine, opioid, serotonin, noradrenaline"
+      "chapter": "DOPAMINE, OPIOID, SEROTONIN, NORADRENALINE"
     },
     {
-      "title": "Muốn và thích: hai thành phần của phần thưởng",
+      "title": "\"Muốn\" là cả tấm lưới, \"thích\" là vài đốm nhỏ",
       "section": "Dopamine và opioid: muốn và thích",
       "sources": [
         "S3",
@@ -627,49 +551,48 @@
       "layout": "two-column-comparison",
       "tone": "light",
       "bullets": [
-        "Muốn: sẵn sàng làm việc vất vả để có phần thưởng; một hệ lớn, phân tán, gắn với dopamine [S3] [S13]",
-        "Thích: liếm nhanh, thè lưỡi, nét mặt vui; một tập nhỏ điểm nóng, gắn với opioid [S3] [S13]",
-        "Người nghiện thường vẫn thèm chất ngay cả khi biết nó không còn đem lại khoái cảm [S3]"
+        "Muốn: sẵn sàng làm việc vất vả để có phần thưởng; dopamine",
+        "Thích: liếm nhanh, thè lưỡi, nét mặt vui khi nếm ngọt; opioid",
+        "Người nghiện thường vẫn muốn dù biết không còn thích"
       ],
       "notes": "So sánh hai thành phần. Thích đo được ở trẻ nhỏ và động vật qua tốc độ liếm, động tác thè lưỡi và nét mặt vui khi nếm nước ngọt. Muốn thể hiện qua mức sẵn sàng làm việc vất vả để có phần thưởng. Theo Berridge và Kringelbach năm 2015, muốn do một hệ lớn và phân tán tạo ra, còn thích do một tập nhỏ các điểm nóng khoái cảm trong hệ viền, nơi opioid làm tăng khoái cảm; chi tiết các điểm nóng thuộc L09. Chỗ dễ nhầm: người nghiện thường vẫn thèm chất ngay cả khi biết nó không còn đem lại khoái cảm; đó là muốn tách khỏi thích. Đây là bằng chứng chủ yếu từ động vật, có quan sát ở người ủng hộ.",
-      "chapter": "Dopamine, opioid, serotonin, noradrenaline"
+      "chapter": "DOPAMINE, OPIOID, SEROTONIN, NORADRENALINE"
     },
     {
-      "title": "Bằng chứng: dopamine lo \"muốn\", không lo \"thích\"",
+      "title": "Bớt hay thêm dopamine, \"thích\" vẫn thế",
       "section": "Dopamine và opioid: muốn và thích",
       "sources": [
-        "S3",
         "S13"
       ],
-      "layout": "explainer",
+      "layout": "lookup-table",
       "tone": "dark",
       "bullets": [
-        "Giảm dopamine: \"thích\" vẫn còn",
-        "Tăng dopamine: \"muốn\" tăng, \"thích\" không",
-        "Đừng hiểu nhầm: dopamine là khoái cảm"
+        "Giảm dopamine: chuột còn khoảng 1% và bệnh nhân Parkinson vẫn \"thích\" vị ngọt bình thường",
+        "Tăng dopamine: \"muốn\" có đường tăng, \"thích\" không tăng; ở người, điểm khoái cảm tự chấm không tăng",
+        "Dopamine lo \"muốn\", không lo \"thích\""
       ],
-      "body": "Berridge và Kringelbach (2015) tập hợp bằng chứng từ hai phía [S13]. Giảm **dopamine** tới khoảng 1% bình thường ở chuột vẫn để nguyên phản ứng **thích** vị ngọt; bệnh nhân Parkinson vẫn chấm điểm thích vị ngọt bình thường [S13]. Tăng dopamine làm tăng **muốn** có đường nhưng không tăng thích; ở người, tăng dopamine bằng thuốc không làm tăng điểm khoái cảm tự đánh giá [S13]. Giáo trình nói dopamine tạo hào hứng và mong đợi, tức là nói về \"muốn\" [S3].",
-      "notes": "Bằng chứng đến từ hai phía, và đó là điểm mạnh của lập luận. Phía giảm dopamine: chuột bị hủy nơron dopamine tới mức dopamine chỉ còn khoảng 1% bình thường vẫn có phản ứng thích vị ngọt nguyên vẹn; bệnh nhân Parkinson thiếu dopamine nhiều vẫn chấm điểm thích vị ngọt bình thường. Phía tăng dopamine: dopamine tăng trong nhân accumbens làm tăng muốn có đường nhưng không làm tăng thích; ở người, tăng dopamine bằng thuốc tiền chất không làm tăng điểm khoái cảm. Một số bệnh nhân Parkinson dùng liều cao thuốc kích thích thụ thể dopamine có thôi thúc cưỡng bức mà thường không thấy khoái cảm mạnh. Chỗ dễ nhầm: giáo trình 10.2 nói dopamine tạo hào hứng và mong đợi, tức là nói về muốn.",
-      "chapter": "Dopamine, opioid, serotonin, noradrenaline"
+      "notes": "Bằng chứng đến từ hai phía, và đó là điểm mạnh của lập luận. Phía giảm dopamine: chuột bị hủy nơron dopamine tới mức dopamine chỉ còn khoảng 1% bình thường vẫn có phản ứng thích vị ngọt nguyên vẹn; bệnh nhân Parkinson thiếu dopamine nhiều vẫn chấm điểm thích vị ngọt bình thường. Phía tăng dopamine: dopamine tăng trong nhân accumbens làm tăng muốn có đường nhưng không làm tăng thích; ở người, tăng dopamine bằng thuốc tiền chất không làm tăng điểm khoái cảm. Một số bệnh nhân Parkinson dùng liều cao thuốc kích thích thụ thể dopamine có thôi thúc cưỡng bức mà thường không thấy khoái cảm mạnh. Chỗ dễ nhầm: giáo trình 10.2 nói dopamine tạo hào hứng và mong đợi, tức là nói về muốn. Cột 100% và cột 1% vẽ đúng tỷ lệ.",
+      "chapter": "DOPAMINE, OPIOID, SEROTONIN, NORADRENALINE"
     },
     {
-      "title": "Opioid nhả phanh cho dopamine",
+      "title": "Opioid nhấc chân khỏi phanh của dopamine",
       "section": "Dopamine và opioid: muốn và thích",
       "sources": [
+        "S5",
         "S6"
       ],
       "layout": "flow",
       "tone": "light",
       "bullets": [
-        "Opioid gắn vào thụ thể mu của nơron GABA ở vùng mái bụng [S6]",
-        "Nơron GABA tiết ít GABA hơn [S6]",
-        "Bớt bị hãm, dopamine ở nhân accumbens tăng [S6]"
+        "Opioid gắn vào thụ thể mu của nơron GABA",
+        "Nơron GABA tiết ít GABA hơn",
+        "Phanh nhả: dopamine ở nhân accumbens tăng"
       ],
       "notes": "Sơ đồ này theo giáo trình 5.5 mô tả một cách opioid từ ngoài vào tác động. Ở vùng mái bụng, các nơron GABA ức chế bình thường hãm lượng dopamine giải phóng ở nhân accumbens. Opioid gắn vào thụ thể mu của các nơron GABA này, làm chúng tiết ít GABA hơn. Bỏ cái hãm đi thì dopamine ở nhân accumbens tăng, và giáo trình nói khoái cảm cảm nhận được cũng tăng. Suy luận của người viết: theo cách chia của Berridge và Kringelbach, phần tăng dopamine này gần với muốn hơn thích; giáo trình 5.5 không phân biệt hai thành phần. Chỗ dễ nhầm: đây là cơ chế của chất từ ngoài vào; bài không nói gì về liều hay cách dùng.",
-      "chapter": "Dopamine, opioid, serotonin, noradrenaline"
+      "chapter": "DOPAMINE, OPIOID, SEROTONIN, NORADRENALINE"
     },
     {
-      "title": "Khi muốn và thích tách xa nhau",
+      "title": "Dùng lặp lại: \"muốn\" có thể phình to, \"thích\" nhờn đi",
       "section": "Dopamine và opioid: muốn và thích",
       "sources": [
         "S3",
@@ -678,13 +601,14 @@
       "layout": "one-highlighted-sentence",
       "tone": "dark",
       "bullets": [
-        "Dùng chất lặp lại có thể khuếch đại \"muốn\" trong khi \"thích\" nhờn đi. [S13]"
+        "\"Muốn\": hệ dopamine nhạy hơn, ở người dễ bị tổn thương",
+        "\"Thích\": cơ chế khoái cảm opioid nhờn đi"
       ],
-      "notes": "Berridge và Kringelbach mô tả một khả năng trong nghiện: dùng chất lặp lại làm hệ dopamine nhạy cảm hơn ở người dễ bị tổn thương, khuếch đại muốn, trong khi cơ chế khoái cảm opioid nhờn đi, làm giảm thích. Giáo trình nói cùng ý: người ta vẫn theo đuổi chất gây nghiện, cờ bạc hay tình dục dù không còn thấy khoái cảm vì đã quen. Giáo trình 10.2 còn nối opioid với đời sống xã hội: opioid và nicotine tạo cảm giác dễ chịu giống cảm giác khi tương tác xã hội tích cực, điều có thể giải thích vì sao chúng gây nghiện; mức bằng chứng: giả thuyết của trường phái Panksepp. Ví dụ của người viết: lướt mạng xã hội đến nửa đêm dù không thấy vui hơn là trải nghiệm gần với muốn mà không thích; đó là phép so sánh, không phải chẩn đoán.",
-      "chapter": "Dopamine, opioid, serotonin, noradrenaline"
+      "notes": "Berridge và Kringelbach mô tả một khả năng trong nghiện: dùng chất lặp lại làm hệ dopamine nhạy cảm hơn ở người dễ bị tổn thương, khuếch đại muốn, trong khi cơ chế khoái cảm opioid nhờn đi. Giáo trình nói cùng ý: người nghiện thường vẫn thèm chất ngay cả khi biết nó không còn đem lại khoái cảm. Giáo trình 10.2 còn nối opioid với đời sống xã hội: opioid và nicotine tạo cảm giác dễ chịu giống cảm giác khi tương tác xã hội tích cực, điều có thể giải thích vì sao chúng gây nghiện; đây là giả thuyết của trường phái Panksepp, mức bằng chứng đang tranh luận. Hai đường cong chỉ minh họa hướng đi, không phải số đo. Chỗ dễ nhầm: đây là một khả năng ở người dễ bị tổn thương, không phải điều chắc chắn xảy ra với mọi người.",
+      "chapter": "DOPAMINE, OPIOID, SEROTONIN, NORADRENALINE"
     },
     {
-      "title": "Serotonin và noradrenaline: thẻ hồ sơ",
+      "title": "Serotonin và noradrenaline: vặn nhiều núm cùng lúc",
       "section": "Serotonin, noradrenaline và tâm trạng, lo âu",
       "sources": [
         "S1",
@@ -692,53 +616,36 @@
         "S16",
         "S17"
       ],
-      "layout": "profile-card",
+      "layout": "connection-diagram",
       "tone": "light",
-      "bullets": [],
-      "facts": [
-        {
-          "label": "Loại",
-          "text": "Chất dẫn truyền; serotonin xếp vào nhóm điều biến [S1]"
-        },
-        {
-          "label": "Làm gì",
-          "text": "Điều hòa ăn uống, tình dục, giấc ngủ, mức tỉnh, tâm trạng [S4]"
-        },
-        {
-          "label": "Nhóm thuốc tác động",
-          "text": "SSRI, ba vòng, MAOI [S4]; cơ chế ở L03"
-        },
-        {
-          "label": "Mức bằng chứng",
-          "text": "Có liên quan, cơ chế còn đang nghiên cứu [S4]; thuyết thiếu serotonin: tranh luận [S16] [S17]"
-        },
-        {
-          "label": "Đừng hiểu nhầm",
-          "text": "Thuốc tác động lên một chất không chứng minh bệnh do thiếu chất đó"
-        }
+      "bullets": [
+        "Điều hoà: ăn uống, ham muốn tình dục, giấc ngủ, mức tỉnh, tâm trạng [S4]",
+        "Nhóm thuốc: SSRI, ba vòng, MAOI [S4]",
+        "Thuốc tác động lên một chất không chứng minh bệnh do thiếu chất đó",
+        "Có liên quan. Riêng thuyết \"thiếu serotonin\": đang tranh luận [S16] [S17]"
       ],
-      "notes": "Thẻ hồ sơ này chỉ xem hai chất trong tâm trạng và lo âu; hồ sơ đầy đủ, các nhóm thuốc, cơ chế tại synapse và tổng quan Moncrieff cùng giới hạn của nó thuộc L03. Giáo trình 12.3 viết rối loạn khí sắc đi cùng mức bất thường của serotonin và noradrenaline, hai chất điều hòa ăn uống, ham muốn tình dục, giấc ngủ, mức tỉnh và tâm trạng. Các nhóm thuốc tác động gồm ức chế tái hấp thu serotonin chọn lọc, ba vòng và ức chế enzyme monoamine oxidase; bài chỉ nêu tên nhóm. Chính giáo trình cũng nói cơ chế chính xác còn đang được nghiên cứu. Chỗ dễ nhầm: thuốc tác động lên một chất không chứng minh bệnh do thiếu chất đó.",
-      "chapter": "Dopamine, opioid, serotonin, noradrenaline"
+      "notes": "Thẻ hồ sơ này chỉ xem hai chất trong tâm trạng và lo âu; hồ sơ đầy đủ, các nhóm thuốc, cơ chế tại synapse và tổng quan Moncrieff cùng giới hạn của nó thuộc L03. Theo giáo trình 12.3, hai chất điều hòa các chức năng hay bị rối loạn trong rối loạn khí sắc: ăn uống, ham muốn tình dục, giấc ngủ, mức tỉnh, tâm trạng. Các nhóm thuốc tác động gồm ức chế tái hấp thu serotonin chọn lọc, ba vòng và ức chế enzyme monoamine oxidase; bài chỉ nêu tên nhóm. Chính giáo trình cũng nói cơ chế chính xác còn đang được nghiên cứu. Chỗ dễ nhầm: thuốc tác động lên một chất không chứng minh bệnh do thiếu chất đó.",
+      "chapter": "DOPAMINE, OPIOID, SEROTONIN, NORADRENALINE"
     },
     {
-      "title": "Thuốc có tác dụng chậm hơn serotonin tăng",
+      "title": "Serotonin có thể tăng sớm, đỡ thường sau vài tuần",
       "section": "Serotonin, noradrenaline và tâm trạng, lo âu",
       "sources": [
         "S4"
       ],
-      "layout": "card-grid",
+      "layout": "timeline",
       "tone": "dark",
       "bullets": [
-        "Những năm 1950: thuốc dùng cho bệnh nhân lao tình cờ cải thiện tâm trạng [S4]",
-        "Serotonin tăng trong khoảng một giờ sau khi dùng SSRI [S4]",
-        "Triệu chứng thường vài tuần mới cải thiện, cơ chế chính xác chưa rõ [S4]",
-        "Suy luận của người viết: câu chuyện không chỉ là serotonin thấp"
+        "Thập niên 1950: thuốc nhóm MAOI dùng cho bệnh nhân lao cũng cải thiện tâm trạng",
+        "Trong vòng 1 giờ: serotonin có thể tăng",
+        "Khoảng trễ: cơ chế chính xác chưa rõ",
+        "Thường vài tuần: triệu chứng mới cải thiện"
       ],
       "notes": "Giáo trình 12.3 nêu hai chi tiết cạnh nhau. Một là lịch sử: mối liên hệ giữa serotonin, noradrenaline và trầm cảm được phát hiện tình cờ vào những năm 1950, khi thuốc nhóm ức chế monoamine oxidase dùng cho bệnh nhân lao cũng cải thiện tâm trạng của họ. Hai là khoảng trễ: serotonin có thể tăng trong vòng một giờ sau khi dùng nhóm SSRI, nhưng thường phải vài tuần triệu chứng mới cải thiện, và cơ chế chính xác chưa rõ. Suy luận của người viết: khoảng trễ ấy gợi ý thêm serotonin là hết buồn không phải câu chuyện đầy đủ. Chỗ dễ nhầm: đây không phải lời khuyên về thuốc; bài chỉ nói về cơ chế.",
-      "chapter": "Dopamine, opioid, serotonin, noradrenaline"
+      "chapter": "DOPAMINE, OPIOID, SEROTONIN, NORADRENALINE"
     },
     {
-      "title": "Thuyết serotonin: Moncrieff 2022 và phản bác của Jauhar 2023",
+      "title": "Trầm cảm do serotonin thấp? Hai bên còn tranh luận",
       "section": "Serotonin, noradrenaline và tâm trạng, lo âu",
       "sources": [
         "S16",
@@ -748,42 +655,44 @@
       "tone": "light",
       "bullets": [
         "Moncrieff 2022: không có bằng chứng nhất quán rằng trầm cảm do serotonin thấp [S16]",
-        "Jauhar 2023: phương pháp chọn lọc, bỏ sót dữ liệu tryptophan; serotonin có vai trò ở người dễ bị trầm cảm [S17]",
-        "Hai bên đều không nói trầm cảm đơn giản là thiếu serotonin"
+        "Jauhar 2023: serotonin có vai trò ở người dễ bị hoặc đang bị trầm cảm; phản bác phương pháp [S17]",
+        "Điểm chung: cả hai đều không nói \"trầm cảm đơn giản là thiếu serotonin\""
       ],
       "notes": "Tổng quan ô dù năm 2022 của Moncrieff và cộng sự kết luận không có bằng chứng nhất quán ủng hộ giả thuyết trầm cảm do serotonin thấp; bài L03 trình bày tổng quan này và giới hạn của nó. Năm 2023, một nhóm 35 nhà nghiên cứu do Jauhar đứng đầu phản bác trên cùng tạp chí: phương pháp không nhất quán với một tổng quan ô dù, chọn lọc dữ liệu, bỏ sót kết quả về làm cạn tryptophan, chất tiền thân của serotonin, và tryptophan huyết tương thấp ở người trầm cảm. Theo họ, tryptophan huyết tương liên quan đến chức năng serotonin trong não nhiều hơn hẳn serotonin đo trong dịch cơ thể. Hai bên đều không nói trầm cảm đơn giản là thiếu serotonin. Mức bằng chứng: đang tranh luận.",
-      "chapter": "Dopamine, opioid, serotonin, noradrenaline"
+      "chapter": "DOPAMINE, OPIOID, SEROTONIN, NORADRENALINE"
     },
     {
-      "title": "Lo âu: hạnh nhân, vỏ trước trán, GABA",
+      "title": "Lo âu: chuông báo quá to, tay chỉnh quá yếu",
       "section": "Serotonin, noradrenaline và tâm trạng, lo âu",
       "sources": [
         "S5"
       ],
-      "layout": "explainer",
+      "layout": "layers",
       "tone": "dark",
       "bullets": [
-        "Ở đâu: hạnh nhân và vỏ não trước trán",
-        "Nhóm thuốc: benzodiazepine, SSRI, SNRI",
-        "Đừng hiểu nhầm: chỉ một chất quyết định lo âu"
+        "Mạch lo âu: hạnh nhân báo động từ dưới lên, vỏ não trước trán kiểm soát từ trên xuống",
+        "Khi có rối loạn lo âu: hạnh nhân phản ứng quá mức, vỏ não trước trán hoạt động giảm",
+        "Chất trong mạch: GABA; cũng quan trọng: serotonin, oxytocin, endocannabinoid",
+        "Muốn hiểu lo âu, hãy nhìn cả mạch, đừng nhìn một chất"
       ],
-      "body": "Mạch **lo âu** gồm tín hiệu từ dưới lên của **hạnh nhân** báo có đe dọa và kiểm soát từ trên xuống của vỏ não trước trán [S5]. Người có rối loạn lo âu cho thấy hạnh nhân phản ứng quá mức và vỏ trước trán hoạt động giảm [S5]. Về chất, nghiên cứu tập trung vào **GABA**, nhưng serotonin, endocannabinoid và oxytocin cũng quan trọng [S5]. Thuốc, liệu pháp hay cả giả dược đều có thể giảm lo âu qua mạch; mạch mới là đơn vị [S5].",
-      "notes": "Giáo trình 12.4 mô tả mạch lo âu bằng hai hướng. Từ dưới lên, hạnh nhân báo có mối đe dọa; từ trên xuống, vỏ não trước trán điều hòa. Người có rối loạn lo âu cho thấy hạnh nhân phản ứng quá mức và vỏ trước trán hoạt động giảm. Nhân trung tâm của hạnh nhân nối với thân não, nơi điều khiển nhịp thở và nhịp tim; nghiên cứu ở động vật cho thấy kích thích nhân này gây ra các hành vi giống cơn hoảng sợ. Về chất, nghiên cứu tập trung vào GABA, chất ức chế chính, và serotonin, endocannabinoid, oxytocin cũng quan trọng. Thuốc, liệu pháp nhận thức hành vi hay giả dược đều có thể giảm lo âu qua mạch. Chỗ dễ nhầm: panic attack khác với hệ panic chia ly theo Panksepp.",
-      "chapter": "Dopamine, opioid, serotonin, noradrenaline"
+      "notes": "Giáo trình 12.4 mô tả mạch lo âu bằng hai hướng. Từ dưới lên, hạnh nhân báo có mối đe dọa; từ trên xuống, vỏ não trước trán điều hòa. Người có rối loạn lo âu cho thấy hạnh nhân phản ứng quá mức và vỏ trước trán hoạt động giảm. Nhân trung tâm của hạnh nhân nối với thân não, nơi điều khiển nhịp thở và nhịp tim; nghiên cứu ở động vật cho thấy kích thích nhân này gây ra các hành vi giống cơn hoảng sợ. Hai hình to nhỏ trên slide chỉ minh họa quá mức và giảm. Về chất, nghiên cứu tập trung vào GABA, chất ức chế chính, và serotonin, endocannabinoid, oxytocin cũng quan trọng. Thuốc, liệu pháp nhận thức hành vi hay giả dược đều có thể giảm lo âu qua mạch. Chỗ dễ nhầm: panic attack khác với hệ panic chia ly theo Panksepp.",
+      "chapter": "DOPAMINE, OPIOID, SEROTONIN, NORADRENALINE"
     },
     {
-      "title": "Lo âu có phần cơ thể",
+      "title": "Lo âu nói bằng cả cơ thể",
       "section": "Serotonin, noradrenaline và tâm trạng, lo âu",
       "sources": [
+        "S4",
         "S5",
         "S6"
       ],
       "layout": "figure",
       "tone": "light",
       "bullets": [
-        "Feeling dizzy: chóng mặt, choáng váng",
-        "Shortness of breath: khó thở",
-        "Chest pain, palpitations: đau ngực, hồi hộp, tim đập nhanh"
+        "Chóng mặt, khó thở, đau ngực, hồi hộp, tim nhanh, buồn nôn",
+        "Hạnh nhân nối với thân não: nhịp thở, nhịp tim",
+        "Adrenaline: hormone \"đánh hay chạy\". Noradrenaline: mức tỉnh, giấc ngủ, tâm trạng",
+        "Đau ngực, khó thở lần đầu: cần đi khám"
       ],
       "images": [
         {
@@ -793,34 +702,37 @@
           "url": "https://rotel.pressbooks.pub/biologicalpsychology/chapter/anxiety/"
         }
       ],
-      "notes": "Hình của OpenStax trong giáo trình 12.4 cho thấy các biểu hiện cơ thể thường gặp của cơn hoảng sợ: chóng mặt, khó thở, đau ngực hoặc tim đập nhanh, buồn nôn. Lo âu được định nghĩa là trạng thái tâm trạng tiêu cực kèm các triệu chứng cơ thể. Nhân trung tâm của hạnh nhân nối với thân não, nơi điều khiển nhịp thở và nhịp tim. Giáo trình 5.5 mô tả adrenaline, do tuyến thượng thận tiết, là hormone đánh hay chạy, làm tăng chú ý và cho cơ thể thêm năng lượng; noradrenaline gắn với mức tỉnh, giấc ngủ và tâm trạng. Vai trò của noradrenaline trong chú ý thuộc L03 và L05. Lời nhắc an toàn của người viết: triệu chứng như đau ngực hay khó thở có thể có nhiều nguyên nhân; gặp lần đầu thì cần đi khám.",
-      "chapter": "Dopamine, opioid, serotonin, noradrenaline"
+      "notes": "Hình của OpenStax trong giáo trình 12.4 cho thấy các biểu hiện cơ thể thường gặp của cơn hoảng sợ: chóng mặt, khó thở, đau ngực hoặc tim đập nhanh, buồn nôn. Lo âu được định nghĩa là trạng thái tâm trạng tiêu cực kèm các triệu chứng cơ thể. Nhân trung tâm của hạnh nhân nối với thân não, nơi điều khiển nhịp thở và nhịp tim. Giáo trình 5.5 mô tả adrenaline, do tuyến thượng thận tiết, là hormone đánh hay chạy, làm tăng chú ý và cho cơ thể thêm năng lượng; noradrenaline gắn với mức tỉnh, giấc ngủ và tâm trạng. Vai trò của noradrenaline trong chú ý thuộc L03 và L05. Lời nhắc an toàn của người viết: triệu chứng như đau ngực hay khó thở có thể có nhiều nguyên nhân; gặp lần đầu hoặc không rõ lý do thì cần đi khám.",
+      "chapter": "DOPAMINE, OPIOID, SEROTONIN, NORADRENALINE"
     },
     {
-      "title": "Ba chỗ sai của nhãn \"hormone hạnh phúc\"",
+      "title": "\"Hormone hạnh phúc\" sai ở cả ba mảnh",
       "section": "Vì sao không có \"hormone hạnh phúc\"",
       "sources": [
         "S1",
         "S2",
-        "S13"
+        "S3",
+        "S13",
+        "S15"
       ],
       "layout": "layers",
       "tone": "dark",
       "bullets": [
-        "Sai tên: dopamine, serotonin chủ yếu là chất dẫn truyền, chất điều biến trong não [S1]",
-        "Sai quan hệ một đối một: mỗi chất ở nhiều hàng của bảng, theo giáo trình [S2]",
-        "Sai nội dung: dopamine gắn với \"muốn\" nhiều hơn khoái cảm [S13]"
+        "Sai tên: dopamine, serotonin chủ yếu là chất dẫn truyền trong não, thuộc nhóm điều biến [S1]",
+        "Sai quan hệ: mỗi chất đi cùng nhiều cảm xúc, không có quan hệ một đối một [S2] [S3] [S15]",
+        "Sai nội dung: dopamine gắn với \"muốn\" nhiều hơn là với khoái cảm [S13]"
       ],
       "notes": "Bài không có nguồn về việc các nhãn hormone hạnh phúc, hormone tình yêu, hormone căng thẳng ra đời từ đâu hay thường gán cho chất nào, nên chỉ đối chiếu nội dung của chúng với bằng chứng. Có ba lớp sai. Sai tên: dopamine và serotonin chủ yếu làm việc như chất dẫn truyền thần kinh trong não, thuộc nhóm điều biến; gọi chúng là hormone che mất cách chúng làm việc ở synapse. Sai quan hệ một đối một: mỗi chất trong bảng xuất hiện ở nhiều hàng, và giáo trình nói thẳng không có quan hệ một đối một giữa hormone và hành vi. Sai nội dung: ví dụ dopamine gắn với muốn hơn khoái cảm. Chỗ dễ nhầm: nói nhãn sai không có nghĩa các chất này không liên quan đến cảm xúc.",
-      "chapter": "Không có \"hormone hạnh phúc\""
+      "chapter": "KHÔNG CÓ \"HORMONE HẠNH PHÚC\""
     },
     {
-      "title": "Nhãn phổ biến và điều bằng chứng nói",
+      "title": "Bóc nhãn cũ, dán nhãn đúng",
       "section": "Vì sao không có \"hormone hạnh phúc\"",
       "sources": [
         "S2",
         "S8",
         "S9",
+        "S11",
         "S13",
         "S14",
         "S16",
@@ -830,36 +742,36 @@
       "tone": "light",
       "bullets": [
         "Dopamine \"hạnh phúc\": gắn với \"muốn\" nhiều hơn khoái cảm [S13]",
-        "Oxytocin \"tình yêu\": cần nhiều chất; ở người tương quan; lòng tin chưa lặp lại [S2] [S8] [S9]",
-        "Cortisol \"căng thẳng\": bảo vệ ngắn hạn, đi cùng cả chăm sóc [S2] [S14]",
-        "Serotonin \"thiếu thì trầm cảm\": chưa chứng minh; hệ serotonin có thể liên quan [S16] [S17]"
+        "Oxytocin \"tình yêu\": không phải chất duy nhất của gắn bó; lòng tin chưa lặp lại được [S2] [S8] [S9] [S11]",
+        "Cortisol \"căng thẳng\": chỉ đúng một nửa; ngắn hạn bảo vệ cơ thể, ở người mẹ đi cùng chăm sóc (tương quan) [S2] [S14]",
+        "Serotonin \"thiếu thì trầm cảm\": chưa được chứng minh, dù hệ serotonin có thể liên quan [S16] [S17]"
       ],
       "notes": "Bảng đặt từng nhãn phổ biến cạnh điều bằng chứng thật sự nói, mỗi hàng viết theo thứ tự nhãn, rồi bằng chứng. Dopamine gọi là chất hạnh phúc, nhưng nó gắn với muốn hơn khoái cảm. Oxytocin gọi là hormone tình yêu, nhưng gắn bó cần nhiều chất, ở người chủ yếu là tương quan, và tác động lên lòng tin chưa được lặp lại. Cortisol gọi là hormone căng thẳng, nhưng nó bảo vệ cơ thể ngắn hạn và đi cùng chăm sóc. Serotonin chưa được chứng minh là thiếu thì trầm cảm, dù hệ serotonin có thể liên quan. Ví dụ của người viết: thay vì tôi thiếu hormone hạnh phúc, hãy hỏi điều gì trong giấc ngủ, quan hệ, công việc, sức khỏe đang thay đổi. Chỗ dễ nhầm: cả hai phía tranh luận về serotonin đều không nói thiếu serotonin là toàn bộ câu chuyện.",
-      "chapter": "Không có \"hormone hạnh phúc\""
+      "chapter": "KHÔNG CÓ \"HORMONE HẠNH PHÚC\""
     },
     {
-      "title": "Cảm xúc không phải một nút bấm",
+      "title": "Cảm xúc là bản hoà tấu, không phải nút bấm",
       "section": "Vì sao không có \"hormone hạnh phúc\"",
       "sources": [
         "S18"
       ],
-      "layout": "explainer",
+      "layout": "connection-diagram",
       "tone": "dark",
       "bullets": [
-        "Ở đâu: nhiều vùng tương tác",
-        "Tranh luận: chi tiết ở L09",
-        "Đừng hiểu nhầm: một vùng, một cảm xúc"
+        "Một nút bấm: không phải",
+        "Bản hoà tấu: nhiều chất cùng tham gia (suy luận và so sánh của người viết)",
+        "Rất ít bằng chứng rằng mỗi cảm xúc gắn riêng với một vùng não [S18]"
       ],
-      "body": "Lindquist và cộng sự (2012) gộp các nghiên cứu hình ảnh não về **cảm xúc** ở người và thấy rất ít bằng chứng rằng mỗi loại cảm xúc gắn nhất quán và riêng với một vùng não [S18]. Tranh luận giữa quan điểm định vị và **kiến tạo tâm lý** thuộc L09. Suy luận của người viết: cảm xúc giống một bản hòa tấu hơn là một nút bấm.",
-      "notes": "Slide này đưa ra một câu hỏi tương tự ở mức vùng não: Lindquist và cộng sự năm 2012 gộp các nghiên cứu hình ảnh não về cảm xúc ở người và thấy rất ít bằng chứng rằng mỗi loại cảm xúc gắn nhất quán và riêng với một vùng. Tranh luận giữa quan điểm định vị và quan điểm kiến tạo tâm lý thuộc L09; ở đây chỉ nhắc một câu. Suy luận của người viết: các nhãn hormone hạnh phúc hấp dẫn vì biến một hệ thống phức tạp thành một nút bấm; cảm xúc giống một bản hòa tấu nhiều nhạc cụ hơn là một nút bấm. Chỗ dễ nhầm: đây không phải kết luận rằng não không có cấu trúc chuyên biệt; nó nói rằng sự tương ứng một vùng một cảm xúc không nhất quán trong dữ liệu.",
-      "chapter": "Không có \"hormone hạnh phúc\""
+      "notes": "Dàn nhạc trên slide là so sánh của người viết: mỗi chất như một nhạc công. Slide này đưa ra một câu hỏi tương tự ở mức vùng não: Lindquist và cộng sự năm 2012 gộp các nghiên cứu hình ảnh não về cảm xúc ở người và thấy rất ít bằng chứng rằng mỗi loại cảm xúc gắn nhất quán và riêng với một vùng. Tranh luận giữa quan điểm định vị và quan điểm kiến tạo tâm lý thuộc L09; ở đây chỉ nhắc một câu. Suy luận của người viết: các nhãn hormone hạnh phúc hấp dẫn vì biến một hệ thống phức tạp thành một nút bấm; cảm xúc giống một bản hòa tấu nhiều nhạc cụ hơn là một nút bấm. Chỗ dễ nhầm: đây không phải kết luận rằng não không có cấu trúc chuyên biệt; nó nói rằng sự tương ứng một vùng một cảm xúc không nhất quán trong dữ liệu.",
+      "chapter": "KHÔNG CÓ \"HORMONE HẠNH PHÚC\""
     },
     {
-      "title": "Điều cần nhớ",
+      "title": "Điều cần nhớ: nhìn hình, thử kể lại",
       "section": "Điều cần nhớ",
       "sources": [
         "S1",
         "S2",
+        "S3",
         "S8",
         "S9",
         "S12",
@@ -870,30 +782,33 @@
       "layout": "numbered-rows",
       "tone": "light",
       "bullets": [
-        "Synapse nhanh và tại chỗ, hormone chậm và rộng; oxytocin làm cả hai vai [S1]",
-        "Không có quan hệ một đối một giữa chất và cảm xúc; luôn hỏi mức bằng chứng [S2]",
-        "Gắn bó: can thiệp ở động vật, tương quan ở người [S2]; oxytocin và lòng tin chưa lặp lại [S8] [S9]",
-        "Testosterone và gây hấn: can thiệp ở động vật, liên hệ yếu ở người [S2] [S12]",
+        "Synapse: nhanh, tại chỗ. Hormone: theo máu, chậm, rộng [S1]",
+        "Không một đối một. Luôn hỏi con dấu bằng chứng [S2] [S3]",
+        "Gắn bó: can thiệp ở động vật, chủ yếu tương quan ở người. Lòng tin: chưa lặp lại được [S2] [S8] [S9]",
+        "Testosterone và gây hấn: can thiệp rõ ở động vật; ở người liên hệ yếu, nhân quả chưa rõ [S2] [S12]",
         "Dopamine gắn với \"muốn\", opioid với \"thích\" [S13]",
-        "Thuyết \"trầm cảm do thiếu serotonin\" đang tranh luận [S16] [S17]"
+        "\"Trầm cảm do thiếu serotonin\": đang tranh luận [S16] [S17]"
       ],
-      "notes": "Sáu điều để mang theo sau bài. Một, hai hệ truyền tin khác nhau về khoảng cách và tốc độ, và oxytocin, vasopressin làm cả hai vai. Hai, không có quan hệ một đối một giữa chất và cảm xúc; luôn hỏi mức bằng chứng bằng bốn câu hỏi. Ba, gắn bó có can thiệp ở động vật nhưng chủ yếu tương quan ở người, và oxytocin tăng lòng tin chưa lặp lại được. Bốn, testosterone và gây hấn: can thiệp rõ ở nhiều loài động vật, liên hệ yếu ở người. Năm, dopamine gắn với muốn, opioid với thích. Sáu, thuyết trầm cảm do thiếu serotonin đang tranh luận. Nối bài: L09 cho mạch từng cảm xúc, L03 cho hồ sơ từng chất và nhóm thuốc, L05 cho hệ thưởng và trục HPA.",
-      "chapter": "Không có \"hormone hạnh phúc\""
+      "notes": "Slide này vừa tóm tắt vừa tự kiểm tra: che chữ, nhìn hình, tự kể lại rồi mới đọc. Một, hai hệ truyền tin khác nhau về khoảng cách và tốc độ, và oxytocin, vasopressin làm cả hai vai. Hai, không có quan hệ một đối một giữa chất và cảm xúc; luôn hỏi mức bằng chứng bằng bốn câu hỏi. Ba, gắn bó có can thiệp ở động vật nhưng chủ yếu tương quan ở người, và oxytocin tăng lòng tin chưa lặp lại được. Bốn, testosterone và gây hấn: can thiệp rõ ở nhiều loài động vật, liên hệ yếu ở người. Năm, dopamine gắn với muốn, opioid với thích. Sáu, thuyết trầm cảm do thiếu serotonin đang tranh luận. Nối bài: L09 cho mạch từng cảm xúc, L03 cho hồ sơ từng chất và nhóm thuốc, L05 cho hệ thưởng và trục HPA.",
+      "chapter": "KHÔNG CÓ \"HORMONE HẠNH PHÚC\""
     },
     {
-      "title": "Lưu ý",
+      "title": "Lưu ý: để hiểu cơ chế, không phải lời khuyên y tế",
       "section": "Lưu ý",
       "sources": [],
       "layout": "one-highlighted-sentence",
       "tone": "dark",
       "bullets": [
-        "Không phải lời khuyên y tế: không tự dùng, đổi liều hay ngừng thuốc, hormone; buồn hay lo kéo dài, hãy tìm bác sĩ, chuyên gia tâm lý"
+        "Không tự dùng, đổi liều hay ngừng thuốc; không tự dùng hormone để đổi cảm xúc",
+        "Không lấy xét nghiệm máu đoán cảm xúc",
+        "Đau ngực, khó thở lần đầu hoặc không rõ lý do: đi khám",
+        "Buồn bã kéo dài, lo âu ảnh hưởng sinh hoạt, cơn hoảng sợ, ý nghĩ tự làm hại mình: tìm trợ giúp ngay"
       ],
-      "notes": "Bài này nhằm hiểu cơ chế, không phải lời khuyên y tế. Bài chỉ nêu nhóm thuốc và cơ chế để giải thích khoa học, không nêu thuốc cụ thể, liều hay khuyến nghị điều trị. Không tự dùng, tự đổi liều hay tự ngừng bất kỳ thuốc nào, kể cả thuốc chống trầm cảm, thuốc giảm lo âu hay hormone; việc đó cần hướng dẫn của bác sĩ. Không tự dùng hormone hay các sản phẩm quảng cáo tăng hormone hạnh phúc để thay đổi cảm xúc. Xét nghiệm một hormone trong máu không chẩn đoán được một trạng thái cảm xúc. Triệu chứng cơ thể như đau ngực, khó thở có thể có nhiều nguyên nhân; gặp lần đầu thì cần đi khám. Nếu buồn bã kéo dài, lo âu ảnh hưởng sinh hoạt, có cơn hoảng sợ hay có ý nghĩ tự làm hại mình, hãy tìm trợ giúp từ bác sĩ, chuyên gia tâm lý hoặc đường dây khẩn cấp.",
-      "chapter": "Không có \"hormone hạnh phúc\""
+      "notes": "Bài này nhằm hiểu cơ chế, không phải lời khuyên y tế. Bài chỉ nêu nhóm thuốc và cơ chế để giải thích khoa học, không nêu thuốc cụ thể, liều hay khuyến nghị điều trị. Không tự dùng, tự đổi liều hay tự ngừng bất kỳ thuốc nào, kể cả thuốc chống trầm cảm, thuốc giảm lo âu hay hormone; việc đó cần hướng dẫn của bác sĩ. Không tự dùng hormone hay các sản phẩm quảng cáo tăng hormone hạnh phúc để thay đổi cảm xúc. Xét nghiệm một hormone trong máu không chẩn đoán được một trạng thái cảm xúc. Triệu chứng cơ thể như đau ngực, khó thở có thể có nhiều nguyên nhân; gặp lần đầu hoặc không rõ lý do thì cần đi khám. Nếu buồn bã kéo dài, lo âu ảnh hưởng sinh hoạt, có cơn hoảng sợ hay có ý nghĩ tự làm hại mình, hãy tìm trợ giúp ngay từ bác sĩ, chuyên gia tâm lý hoặc đường dây khẩn cấp.",
+      "chapter": "KHÔNG CÓ \"HORMONE HẠNH PHÚC\""
     },
     {
-      "title": "Nguồn tham khảo",
+      "title": "18 nguồn: 6 mục giáo trình, 12 bài báo",
       "section": "Nguồn tham khảo",
       "sources": [
         "S1",

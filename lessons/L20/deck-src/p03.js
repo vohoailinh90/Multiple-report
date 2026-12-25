@@ -1,0 +1,12 @@
+S('PAGE',3,BG[1],CH[1],CO[1],'Chiplet: khu phố thay vì tòa nhà chọc trời','Chiplet là mảnh chip nhỏ, mỗi mảnh một việc, ghép chung trong một vỏ thành bộ xử lý lớn.','Nguồn: [S2][S3][S5][S7][S8][S11][S12]. Khu phố: so sánh của người viết');
+R(136,236,250,494,GR,{r:10,sh:8});
+['Tính toán','Đồ họa','Nhớ','Vào ra'].forEach((t,i)=>{if(i)L(136,236+i*123,386,236+i*123,I,4);T(146,236+i*123,230,123,t,32,I,{b:1,c:1})});
+T(96,742,330,40,'Chip một khối',32,I,{b:1,c:1});
+L(430,500,540,500,I,12,{a:1,z:34});
+R(590,226,1234,504,W,{d:1,r:28});
+nh('c',640,420,240,210,'Tính toán');nh('v',950,470,240,160,'Vào ra');nh('g',1260,410,240,220,'Đồ họa');nh('m',1570,310,200,320,'Nhớ');
+sl(620,630,1174,66,'Tấm nối');
+T(590,742,1234,40,'Chip ghép từ chiplet: nhiều mảnh, một vỏ',32,I,{b:1,c:1});
+R(96,806,1728,132,I,{r:18});
+T(130,812,1660,58,'Vì sao? Máy chỉ in được khoảng 858 mm² mỗi lần · chip lớn dễ hỏng · mỗi phần một công nghệ',32,Y,{b:1});
+T(130,870,1660,54,'Đã có trong: AMD Ryzen, Intel Meteor Lake, Apple M1 Ultra, NVIDIA Blackwell',31,W);

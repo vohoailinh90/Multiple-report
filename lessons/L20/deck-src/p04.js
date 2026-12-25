@@ -1,0 +1,12 @@
+S('PAGE',4,DK,CH[1],CO[1],'Wafer: một tấm silicon, rất nhiều ô chip','Nhà máy in hàng loạt bản sao giống nhau, rồi cắt rời từng ô.','Nguồn: [S18][S11]',{k:1});
+M(96,226,1000,665,'file_65EJKA9M1Z9QCSCVGSCB1MWBH7',{s:W});
+T(96,898,1000,40,"Ảnh: Ploum's, phạm vi công cộng, Wikimedia Commons",24,'#B9D3D1');
+R(631,526,80,74,Y,{w:7,s:Y,r:2,op:.55});
+B(1180,226,644,150,W,'Wafer: tấm silicon tròn, phẳng, mỏng',36);
+L(1180,300,690,300,Y,7,{a:1});
+B(1180,420,644,150,Y,'Die: một ô, một mạch hoàn chỉnh',36);
+L(1180,560,716,560,Y,7,{a:1});
+L(1500,582,1500,640,W,8,{a:1});
+R(1420,672,160,160,'#7E8C8B',{s:Y,w:7,r:6});for(let i=0;i<5;i++)R(1440+(i%2)*64,690+(i/2|0)*46,i==4?122:56,34,GR,{s:0,r:3});
+T(1180,672,226,160,'Cắt rời\nthành die',34,W,{b:1,r:1});
+T(1180,846,644,92,'Wafer trong ảnh là vi xử lý SPARC cũ, dùng để minh họa khái niệm.',28,'#B9D3D1');

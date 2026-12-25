@@ -1,0 +1,12 @@
+S('PAGE',11,BG[2],CH[2],CO[2],'Chiplet là gì? Một mảnh, một nhóm việc','Nhiều chiplet ghép trên một tấm nối, trong cùng một gói, thành bộ xử lý.','Nguồn: [S2][S3][S5][S7]. Hình minh họa. Ryzen nối qua tấm nền, không dùng interposer');
+R(96,300,900,500,'#3F7F63',{sh:8,r:26});R(150,400,792,350,Y,{r:12});
+bl('c',190,450,230,250,'lõi',36);bl('c',450,450,230,250,'lõi',36);bl('v',710,450,190,250,'vào ra',34);
+T(560,312,400,76,'Package: vỏ chung',34,W,{b:1,r:1});
+T(96,216,520,56,'Chiplet: từng mảnh này',34,I,{b:1});L(300,272,300,440,I,8,{a:1});
+L(560,832,560,760,I,8,{a:1});T(96,836,900,100,'Tấm nối, ví dụ interposer (tấm trung gian):\nchứa dây nối các mảnh',32,I,{b:1,c:1});
+T(1060,226,764,56,'Mỗi hãng gọi một tên',38,I,{b:1});
+[['AMD','CCD (mảnh lõi)\nIOD (mảnh vào ra)'],['Intel','tile (ô)']].forEach((q,i)=>{R(1060,300+i*150,764,126,W,{sh:8});R(1060,300+i*150,190,126,CO[2]);T(1060,300+i*150,190,126,q[0],38,W,{b:1,c:1});T(1280,300+i*150,520,126,q[1],34,I,{b:1})});
+T(1060,610,764,56,'Có chạy riêng được không?',38,I,{b:1});
+R(1060,680,370,150,GR,{sh:8});no(1086,716,40);T(1146,690,270,130,'CCD của AMD: không',32,I,{b:1});
+R(1454,680,370,150,W,{sh:8});ok(1480,712,44,CO[2]);T(1544,690,270,130,'M1 Max của Apple: có',32,I,{b:1});
+T(1060,856,764,84,'Từ “chiplet”: John Wawrzynek,\nĐại học California, Berkeley, 2006',29);

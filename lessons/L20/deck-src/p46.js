@@ -1,0 +1,10 @@
+S('PAGE',46,DK,CH[5],CO[5],'Nhìn khu phố, tự kể lại sáu điều','Che cột phải, chỉ vào từng số và nói thành lời, rồi mở ra kiểm tra.','Nguồn: [S2][S12][S11][S3][S1][S6][S5][S7][S8][S9]',{k:1});
+R(96,226,800,700,'#24484D',{s:W,r:24});
+nh('c',130,560,170,170,'',0,{s:W,sh:0});nh('v',330,600,160,130,'',0,{s:W,sh:0});nh('g',520,560,160,170,'',0,{s:W,sh:0});nh('m',716,470,140,260,'',0,{s:W,sh:0});
+sl(116,730,760,70);R(116,812,760,40,'#3F7F63',{s:W,r:4});
+R(150,270,150,170,GR,{s:W,r:4});no(180,310,90,'#A3262F',12);
+R(440,300,150,90,Y,{s:W,r:12});[480,534].forEach(x=>E(x,330,26,26,I,{s:0}));
+R(650,290,140,90,W,{s:I,r:8});R(626,380,188,16,GR,{s:0,r:4});bl('c',690,304,60,60,'',0,{sh:0,w:3});
+[[320,258,2],[108,498,3],[810,737,4],[412,268,5],[806,262,6],[110,862,1]].forEach(q=>nu(q[0],q[1],q[2],W,I));
+T(176,862,680,56,'nhiều mảnh, chung một gói',30,W,{b:1});
+[['Chiplet','mảnh chip nhỏ, một nhóm việc, ghép chung\nmột gói'],['Vì sao','trần khoảng 858 mm², die lớn dễ hỏng,\nmỗi phần một công nghệ'],['Các mảnh','tính toán, vào ra, đồ họa, nhớ đệm,\nHBM, tấm nối'],['Cách ghép','2D cạnh nhau, 2.5D trên interposer,\n3D chồng tầng'],['UCIe','ổ cắm chung cho mảnh nhiều hãng,\nnay ở bản 3.0'],['Ngoài đời','AMD, Intel, Apple, NVIDIA đều dùng; giá là nhiệt, nối khác hãng, đóng gói phức tạp']].forEach((q,i)=>{const y=226+i*119;R(930,y,894,107,W,{s:0,r:14});nu(948,y+26,i+1,CO[5]);T(1020,y,190,107,q[0],33,I,{b:1});T(1212,y,600,107,q[1],29)});

@@ -1,0 +1,11 @@
+S('PAGE',43,BG[4],CH[4],CO[4],'Cây cầu sang khu phố nhiều hãng còn xây dở','Suy luận của người viết từ mục tiêu mà UCIe nêu ra.','Nguồn: [S1][S3][S5]. Chưa nguồn nào của bài xác nhận bước cuối đã phổ biến');
+R(96,620,560,260,'#9BAAA8',{r:0});R(1330,596,494,284,'#9BAAA8',{r:0,d:1});
+R(96,596,560,40,Y,{r:4});R(656,596,190,40,Y,{r:4});R(900,596,190,40,Y,{r:4});R(1140,596,190,40,'#F8EBDD',{d:1,r:4});
+[720,960].forEach(x=>R(x,636,50,244,GR,{r:0}));R(1200,636,50,244,'#F8EBDD',{r:0,d:1});R(656,850,674,30,'#8DB7E8',{s:0,r:0});
+nh('c',120,430,150,164,'',0,{sh:0});nh('v',300,470,150,124,'',0,{sh:0});nh('g',480,440,150,154,'',0,{sh:0});
+[1350,1510,1670].forEach((x,i)=>{R(x,440,136,154,W,{d:1,r:8});T(x,440,136,154,'hãng\n'+'ABC'[i],32,I,{b:1,c:1})});
+T(96,220,560,150,'Hôm nay\nmảnh do chính một hãng\nthiết kế và ráp',34,I,{b:1,c:1});
+R(700,240,560,140,CO[4],{sh:8});T(720,246,520,128,'Chuẩn UCIe: ngôn ngữ\nchung cho mảnh nhiều hãng',32,W,{b:1,c:1});L(980,392,980,580,CO[4],9,{a:1,z:28});
+T(1310,220,514,150,'Mục tiêu\nráp mảnh nhiều nhà\ncung cấp vào một chip',34,I,{b:1,c:1});
+T(120,690,510,120,'Ryzen, EPYC,\nMeteor Lake',36,I,{b:1,c:1});T(1350,690,460,120,'Mức phổ biến:\nchưa xác nhận',36,I,{b:1,c:1});
+T(96,888,1560,56,'Nếu xong cầu: nhà thiết kế nhỏ mua sẵn mảnh đã kiểm tra, như mua linh kiện lắp máy.',31);

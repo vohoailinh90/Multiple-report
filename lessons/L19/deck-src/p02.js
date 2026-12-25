@@ -1,0 +1,10 @@
+S('PAGE',2,'#FFF6D6','MỤC LỤC',I,'Mục lục','Năm van trên một đường ống. Mở lần lượt từ trên xuống.','');
+R(96,226,70,716,GY,{r:12});
+const a=[['LÀM QUEN','Cái van, hai họ, các kiểu vỏ',Y,I],['BJT','NPN và PNP: mở bằng dòng Base',Q,W],['FET','MOSFET, JFET: mở bằng điện áp Gate',F,W],['SO SÁNH','BJT hay MOSFET, bốn ký hiệu cạnh nhau',Z,W],['THỰC HÀNH','Đo bằng đồng hồ, ứng dụng, tự kiểm tra',X,W]];
+a.forEach(([n,d,f,c],i)=>{const y=290+i*146,x=300;R(166,y-20,1230,40,GY,{r:0});
+E(x-58,y-58,116,116,f,{sh:6});T(x-58,y-58,116,116,""+(i+1),56,c,{f:1,c:1});
+B(400,y-50,340,100,f,n,40,c,{sh:8});B(780,y-50,820,100,W,d,34,I,{sh:8,x:{c:0,b:0}});
+R(1600,y-30,40,60,GY,{r:6})});
+V(1742,290,26,{n:1.6,m:1.6,w:4});SY('bn',1735,436,46);SY('mn',1735,582,46);
+SY('bn',1700,728,34);SY('mn',1790,728,34);
+R(1690,814,100,120,X,{r:14});R(1704,828,72,34,W,{r:6,w:3});E(1720,876,40,40,Y,{w:4});

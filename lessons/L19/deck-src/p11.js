@@ -1,0 +1,14 @@
+S('PAGE',11,'#FCE4EE','CHƯƠNG 3 · FET',F,'MOSFET kênh P: ở phía cao, kéo Gate xuống để bật','Source nối nguồn dương, tải nối đất (high-side). Dòng ID chảy từ Source sang Drain.','Nguồn: [S3][S14]');
+M(96,226,500,334,'file_7HAMJW5RFY9GQ8NPMYQNGKR3NX');T(96,566,500,34,'Ảnh: Retired electrician, CC0 [S14]',22,'#3E565A');
+T(96,604,500,50,'IRFI9540, TO-220 fullpak',34,I,{b:1});
+B(96,672,500,120,F,'Mũi tên chỉ RA ngoài kênh',36,W,{sh:8});
+B(96,816,500,116,Y,'Nguồn cao: kiểm tra VGS tối đa trong datasheet',30,I,{sh:8});
+R(636,226,540,706,W,{sh:8});CK('mp',976,482,142,1);L(1018,566,1018,630,D,18,{a:1,z:44});T(922,572,60,54,'ID',34,I,{b:1,r:1});
+T(660,560,220,90,'Gate kéo\nvề đất',30,I,{b:1});T(660,770,300,90,'Tải vẫn\nnối đất',30,I,{b:1});
+R(1216,226,608,706,I,{sh:0});
+L(1250,340,1790,340,U,12);B(1240,250,350,66,U,'Source = +V',36,W,{s:W});
+L(1250,560,1790,560,Y,6,{d:1});T(1250,572,420,46,'Ngưỡng: cách Source |Vth|',28,Y,{b:1});
+const b=(x,y)=>{E(x-44,y-44,88,88,O,{s:W});T(x-44,y-44,88,88,'G',44,I,{b:1,c:1})};
+L(1720,400,1720,720,W,10,{a:1,z:36});b(1720,340);b(1720,800);
+T(1250,370,410,120,'Gate ngang Source,\nVGS ≈ 0: TẮT',34,W,{b:1});T(1250,740,410,120,'Gate thấp hẳn,\nVGS âm: BẬT',34,Y,{b:1});
+L(1250,900,1790,900,W,6);T(1250,850,200,44,'đất',28,W);

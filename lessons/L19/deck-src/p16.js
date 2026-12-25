@@ -1,0 +1,14 @@
+S('PAGE',16,'#F3EAE2','CHƯƠNG 5 · THỰC HÀNH',X,'Đo thử: transistor hiện ra như hai diode','Diode giống van một chiều. Vặn đồng hồ số sang thang diode; que đỏ là cực +, que đen là cực −.','Nguồn: [S5]. Mô hình hai diode chỉ để kiểm tra, không để hiểu hoạt động');
+const r='#D7263D',P1=(x,y,c,t)=>{R(x,y,54,54,c,{r:27,w:4});T(x,y,54,54,t,28,W,{b:1,c:1})};
+R(96,226,300,560,X,{r:36,sh:8});R(126,256,240,150,'#DDE8C9',{r:14});T(130,260,232,142,'vài trăm mV\nđến ~0,7 V',32,I,{b:1,c:1});
+E(156,436,180,180,W);L(190,526,300,526,I,6);G(222,502,48,48,3,I,{a:90,s:0});L(272,500,272,552,I,7);
+E(150,690,56,56,r);E(286,690,56,56,I);
+R(500,226,440,560,W,{sh:8});L(570,580,640,580,O,8);
+PL([178,718,178,850,470,850,470,580,500,580],r,9);PL([314,718,314,816,436,816,436,300,606,300],I,9);
+L(640,340,640,740,I,7);T(520,238,120,48,'NPN',36,Q,{f:1});BG(536,580,'B',34);BG(640,300,'C',34);BG(640,738,'E',34);
+G(608,420,64,60,3,D,{w:4});L(604,416,676,416,I,8);G(608,614,64,60,3,U,{w:4,a:180});L(604,678,676,678,I,8);
+T(700,410,230,80,'diode\nBase–Collector',28,I,{b:1});T(700,626,230,80,'diode\nBase–Emitter',28,I,{b:1});
+const q=[['NPN',r,'B',I,'C, E','hiện sụt áp',1],['NPN',I,'B',r,'C, E','OL (hở); C với E cũng OL',0],['PNP',I,'B',r,'C, E','hiện sụt áp',1],['MOS\nFET','','','','','Gate: OL. Drain–Source như diode thân: kênh N đo đỏ ở S, đen ở D thì dẫn',2]];
+q.forEach(([n,a,b,c,d,t,k],i)=>{const y=226+i*143;R(980,y,844,131,W);B(980,y,120,131,k>1?F:Q,n,k>1?30:34,W);
+if(b){T(1116,y,96,131,b,40,I,{b:1,c:1});P1(1190,y+38,a,a==r?'+':'−');T(1250,y,100,131,d,36,I,{b:1,c:1});P1(1346,y+38,c,c==r?'+':'−');B(1424,y+20,380,91,k?Y:GY,t,k?32:28)}else T(1124,y+8,680,115,t,32,I,{b:1})});
+B(500,836,1324,100,I,'MOSFET sợ tĩnh điện: nối tắt Gate–Source để xả trước khi đo.\nĐo ngay trên bo dễ sai, cần chắc thì tháo ra.',30,W);

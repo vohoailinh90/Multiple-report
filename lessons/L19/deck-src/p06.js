@@ -1,0 +1,12 @@
+S('PAGE',6,I,'CHƯƠNG 2 · BJT',Q,'NPN: dòng nhỏ vào Base thì van mở','Base là cực gốc, Collector là cực thu, Emitter là cực phát. VBE: điện áp giữa Base và Emitter.','Nguồn: [S5][S11]. Nhiều giáo trình làm tròn 0,7 V; đổi theo linh kiện, nhiệt độ',{k:1});
+M(96,226,380,600,'file_0WVT08HQSE8HYREY6YR0N5EXFW',{s:W});B(120,740,332,62,W,'BC547, vỏ TO-92',30);
+T(96,834,390,90,'Ảnh: Suyash Dwivedi,\nCC BY-SA 4.0 [S11]',22,'#B9D3D1',{t:1});
+R(516,226,600,700,W,{s:W});SY('bn',810,530,172,28);
+L(560,600,690,600,O,6,{a:1});T(546,612,190,46,'dòng nhỏ',28,I,{b:1});
+L(1040,436,1040,650,D,18,{a:1,z:44});T(970,378,142,46,'dòng lớn',28,I,{b:1});
+B(546,800,540,104,Q,'Mũi tên Emitter chỉ RA ngoài:\nNPN = Not Pointing iN',30,W);
+R(1156,226,668,340,Y,{s:W});R(1156,586,668,340,GY,{s:W});
+R(1200,266,44,620,W,{r:22});R(1206,470,32,410,O,{s:0,r:16});
+L(1176,576,1804,576,I,8,{d:1});B(1186,540,220,72,O,'≈ 0,6 V',40,I);
+T(1290,250,500,60,'VBE vượt ngưỡng: DẪN',34,I,{b:1});V(1590,450,52,{n:2.4,m:2.2});
+T(1290,630,500,60,'Dưới ngưỡng: NGẮT',34,I,{b:1});V(1590,836,52,{off:1,n:2.4,m:2.2});

@@ -1,0 +1,13 @@
+S('PAGE',9,'#FCE4EE','CHƯƠNG 3 · FET',F,'MOSFET kênh N: mở bằng điện áp, gần như không tốn dòng','Gate là cổng, Drain là máng, Source là nguồn. Vth: điện áp ngưỡng để kênh bắt đầu hình thành.','Nguồn: [S3][S15]. Hình ống chỉ minh hoạ, không theo tỷ lệ');
+const n=[['VGS = 0','TẮT: chưa có kênh',0],['VGS vượt Vth','Mới BẮT ĐẦU dẫn',22],['VGS đủ mức ghi ở datasheet','BẬT HẲN: RDS(on) nhỏ',84]];
+R(96,226,830,430,W,{sh:8});SY('mn',420,440,140,26);
+R(392,346,22,190,F,{s:0,r:4,op:.35});L(344,322,401,350,F,6,{a:1});
+T(126,246,250,80,'Khe này là lớp\noxit cách điện',30,F,{b:1});
+T(590,330,320,240,'Điện áp đứng yên (DC): gần như không có dòng Gate. Đóng ngắt nhanh cần dòng nạp xả.',27);
+M(966,226,300,430,'file_35H4ZBPXZD8JZBHVXJRMPJWGAG');
+T(1296,226,528,56,'IRFIBC30',42,I,{f:1});T(1296,286,528,80,'Kênh N công suất,\nvỏ TO-220 fullpak bọc nhựa',30);
+T(1296,376,528,60,'Ảnh: Retired electrician, CC0 [S15]',22,'#3E565A');
+B(1296,456,528,200,Y,'Đừng chọn chỉ theo Vth: hãy xem RDS(on), điện trở khi bật, ở mức VGS bạn có',31,I,{sh:8});
+n.forEach(([a,b,h],i)=>{const x=96+i*592,y=782;T(x,684,544,46,a,34,I,{b:1,c:1});R(x,y-46,150,92,D,{r:0});R(x+394,y-46,150,92,U,{r:0});
+if(h){R(x+150,y-h/2,244,h,'#BBD0FA',{r:0});L(x+180,y,x+340,y,D,i>1?26:8,{a:1,z:i>1?56:24})}else R(x+150,y-46,244,92,GY,{r:0,d:1});
+T(x,y-40,150,80,'Drain',32,W,{b:1,c:1});T(x+394,y-40,150,80,'Source',32,W,{b:1,c:1});B(x,850,544,72,i>1?Y:W,b,32)});

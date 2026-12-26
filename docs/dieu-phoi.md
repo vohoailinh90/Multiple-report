@@ -66,7 +66,7 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | L17 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
 | L07 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
 | F01 | viết | `claude/lesson-F01` | session_01CcCX9pmC… | xong | 2026-12-26 |
-| F02 | viết | `claude/lesson-F02` | session_01CcCX9pmC… | đang làm | 2026-12-26 |
+| F02 | viết | `claude/lesson-F02` | session_01CcCX9pmC… | xong | 2026-12-26 |
 | A01 | viết | `claude/lesson-A01` | session_01CcCX9rkQ… | xong | 2026-12-26 |
 | J01 | viết | `claude/lesson-J01` | session_01CcCX9rkQ… | đang làm | 2026-12-26 |
 

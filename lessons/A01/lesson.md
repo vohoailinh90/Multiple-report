@@ -23,6 +23,8 @@ Hãy hình dung một người đang leo dốc và vấp ngã. Người hỏi th
 
 Phần cuối bài nói về ý hay bị dùng sai của Adler: **thứ tự sinh** (birth order). Hai nghiên cứu lớn cho kết quả khác nhau, nhưng khi so những người từ gia đình có cùng số con, chênh lệch trung bình về tính cách là không thấy hoặc rất nhỏ [S6][S7].
 
+Một điều nên biết trước: nguồn được dùng nhiều nhất cho phần Adler, bài tổng quan của Mary McCluskey [S4], được viết để ủng hộ ông.
+
 Muốn đọc kỹ đời Freud, xem bài F01. Muốn so cả ba người Freud, Jung và Adler, xem bài L15.
 
 ## Từ bác sĩ ở Vienna đến một trường phái riêng
@@ -65,7 +67,7 @@ Adler mất ngày 28/5/1937 ở Aberdeen (Scotland), trong một chuyến đi di
 
 ### Ông có phải "học trò phản thầy" không?
 
-Ngay ở điểm này các nguồn đã khác nhau. Trang của Đại học Vienna viết rằng Adler làm quen với Freud sau khi đọc *Giải mã giấc mơ* và "trở thành học trò" của ông [S1]. McCluskey, dẫn ba nhà nghiên cứu, viết ngược lại: hai người cộng tác gần mười năm, nhưng Adler không phải học trò của Freud [S4]. Điều chắc hơn là: Adler là thành viên của nhóm quanh Freud, đã có nghề và ý tưởng riêng từ trước, và ra đi năm 1911.
+Giờ ta quay lại quãng trước năm 1911, lúc Adler còn trong nhóm của Freud. Ngay ở điểm này các nguồn đã khác nhau. Trang của Đại học Vienna viết rằng Adler làm quen với Freud sau khi đọc *Giải mã giấc mơ* và "trở thành học trò" của ông [S1]. McCluskey, dẫn ba nhà nghiên cứu, viết ngược lại: hai người cộng tác gần mười năm, nhưng Adler không phải học trò của Freud [S4]. Điều chắc hơn là: Adler là thành viên của nhóm quanh Freud, đã có nghề và ý tưởng riêng từ trước, và ra đi năm 1911.
 
 ### Chuyện xảy ra theo lời Freud
 
@@ -139,7 +141,7 @@ Việc tìm cách lấp chỗ thiếu gọi là **bù trừ** (compensation). Ch
 | Điều thường xảy ra | Tập, hỏi, đổi cách | Tránh, rút lui, hoặc tỏ ra hơn người |
 | Ai có | Mọi người, theo Adler | Một số người, trong một số hoàn cảnh |
 
-Đây là khái niệm của một học thuyết, không phải tên bệnh trong sổ tay chẩn đoán ngày nay. Các bài A03 và A04 trong `psychology-knowledge` nói sâu hơn.
+Đây là khái niệm của một học thuyết, không phải tên bệnh trong sổ tay chẩn đoán ngày nay. Kho bài có hai bài riêng nói sâu hơn: A03 về cảm giác thua kém và A04 về mặc cảm tự ti.
 
 ### Hai con đường lên dốc
 
@@ -160,7 +162,7 @@ Hai người cùng học tới khuya. Một người muốn đủ giỏi để g
 
 ### Một từ khó dịch
 
-**Cảm thức cộng đồng** dịch chữ Đức *Gemeinschaftsgefühl*. Tiếng Anh có hai cách gọi: *community feeling* và **social interest**. Một cách phân biệt, do McCluskey dẫn lại từ Sommers-Flanagan, là: community feeling là cảm giác gắn bó sâu, thấy mình là một phần của cộng đồng con người; social interest là cảm giác ấy **khi đã thành hành động** [S4].
+**Cảm thức cộng đồng** dịch chữ Đức *Gemeinschaftsgefühl*. Tiếng Anh có hai cách gọi: *community feeling* và **social interest** (quan tâm xã hội). Một cách phân biệt, do McCluskey dẫn lại từ Sommers-Flanagan, là: community feeling là cảm giác gắn bó sâu, thấy mình là một phần của cộng đồng con người; social interest là cảm giác ấy **khi đã thành hành động** [S4].
 
 Trên con dốc của bài, đây là sợi dây buộc những người cùng leo. Có dây, người vấp được đỡ, và người đỡ cũng có lúc cần được đỡ.
 
@@ -299,7 +301,7 @@ Tự tính: với *d* = 0,10, nếu lấy ngẫu nhiên một người từ mỗ
 | | Rohrer 2015 [S6] | Ashton & Lee 2025 [S7] |
 |---|---|---|
 | Ai tham gia | Khảo sát quốc gia ở Mỹ, Anh, Đức | Người tự vào một trang web làm bảng hỏi, đa số từ các nước nói tiếng Anh |
-| Đo tính cách bằng gì | Bảng Big Five ngắn | Bảng HEXACO 100 câu |
+| Đo tính cách bằng gì | Bảng Big Five (năm nét tính cách lớn), bản ngắn | Bảng HEXACO 100 câu |
 | So trong cùng một nhà? | Có, ở một phần mẫu | Không; so giữa người lạ có cùng số anh chị em |
 | Tính cách theo vị trí sinh | Không thấy khác, trừ phần trí tuệ | Có khác, nhỏ khi giữ nguyên số con |
 | Số con trong nhà | Không phải trọng tâm | Khác biệt rõ hơn |

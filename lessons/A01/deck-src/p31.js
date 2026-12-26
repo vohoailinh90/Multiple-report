@@ -1,4 +1,4 @@
-Z(31,'#ECE8FA',4,'Năm 2015: tính cách không khác, trí tuệ chênh rất nhỏ','Rohrer và cộng sự, ba khảo sát quốc gia lớn. Hai cột vẽ đúng tỷ lệ trên thang 0–100%.','Nguồn: [S6]. 52%: so người từ các gia đình hai con khác nhau');
+Z(31,'#ECE8FA',4,'Năm 2015: không thấy khác tính cách, trí tuệ chênh rất nhỏ','Rohrer và cộng sự, ba khảo sát quốc gia lớn. Hai cột vẽ đúng tỷ lệ trên thang 0–100%.','Nguồn: [S6]. 52%: so người từ các gia đình hai con khác nhau');
 const c=(x,v,k,t)=>{R(x,240,170,500,W,{r:4,d:1,w:4});R(x,740-v*5,170,v*5,k,{r:4});T(x,740-v*5+16,170,90,v+'%',60,v>51?W:I,{f:1,c:1});T(x-30,750,230,76,t,28,I,{b:1,c:1,t:1})};
 c(130,52,X[4],'Con đầu có IQ\ncao hơn con thứ');c(400,50,'#E9C46A','Đồng xu\nra mặt ngửa');L(96,490,640,490,'#D7263D',5,{d:1});
 E(610,560,130,130,'#E9C46A',{sh:6});T(610,560,130,130,'50/50',34,I,{b:1,c:1});

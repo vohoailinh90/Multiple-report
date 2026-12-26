@@ -1,0 +1,10 @@
+Z(33,'#2A1B3D',5,'Cả cây cầu trên một trang','Hai câu hỏi mở bài: họ chia tay thế nào, và ta biết điều đó từ đâu?','Nguồn: [S1][S2][S3][S4]. Trị liệu có ích và học thuyết đúng là hai câu hỏi khác nhau',1);
+R(0,600,1920,120,'#2F5878',{s:0,r:0});vet(800,330,440,9,14);
+[['Ý TƯỞNG',YT,560],['QUAN HỆ',QH,800],['TỔ CHỨC',TO,1040]].forEach(([t,c,x])=>{const y=x==800?500:420;R(x-32,y,64,690-y,c,{r:0,s:V});B(x-100,570,200,54,c,t,28,I,{s:V,r:10})});
+cau(396,1204,424,70,8,2,0);
+R(2,460,390,260,'#5A2440',{r:0,s:V});R(1208,460,710,260,'#26407A',{r:0,s:V});ng(200,460,.8,CHI,FR,'F');ng(1400,460,.8,DI,JU,'J');
+T(20,480,364,110,'VIENNA · Freud\ngặp nhau 3/1907 [S1]',30,W,{b:1,c:1});T(1230,476,670,60,'ZURICH · Jung có công trình riêng từ trước [S1]',28,W,{b:1});
+L(1470,380,1584,380,RI,10,{a:1});B(1594,240,230,210,RI,'Tâm lý học\nphân tích:\nhướng đi\nriêng',30,I,{r:8,s:V});
+B(1230,546,670,150,'#1B2340','Vô thức tập thể, nguyên mẫu:\nchưa được khoa học xác nhận.\nCá nhân hóa: đích đến.',32,YT,{r:10,s:YT,d:1});
+R(96,744,840,196,GI,{r:12});T(120,752,800,50,'CHIA TAY THẾ NÀO?',34,FR,{f:1});T(120,804,800,130,'Cuối 1912: cãi nhau trong thư [S3]\nĐầu 1913: Freud dừng quan hệ cá nhân [S4]\n1914: Jung rời phong trào [S2]',31,I,{b:1});
+R(980,744,680,196,GI,{r:12});T(1004,752,640,50,'BIẾT TỪ ĐÂU?',34,JU,{f:1});T(1004,804,640,130,'Từ hai lá thư, rồi mới tới lời kể sau.\nThư cho biết ai đã nói gì, chưa chắc\nđúng. Hỏi: khi nào, cho ai, qua tay ai?',31,I,{b:1});

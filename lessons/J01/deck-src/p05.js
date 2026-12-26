@@ -1,0 +1,10 @@
+Z(5,'#143238',1,'Hai cánh cửa khác nhau vào tâm trí','Trước khi gặp nhau, mỗi người đã có một nghề và một nơi làm việc riêng.','Nguồn: [S1][S2][S10]. Cánh cửa là hình so sánh của bài',1);
+R(96,300,520,520,'#5A2440',{r:0,s:V});R(170,400,190,420,GO,{r:0,s:V});E(320,600,20,20,YT,{s:0});
+R(400,400,170,110,W,{r:4,s:V});T(400,400,170,110,'PHÒNG\nKHÁM TƯ',28,FR,{b:1,c:1});ng(480,820,1.2,CHI,FR,'F');
+R(1180,300,644,520,'#26407A',{r:0,s:V});G(1160,216,684,112,3,'#4B69B0',{s:V});
+for(let i=0;i<10;i++)if(i%5!=2)R(1216+i%5*122,440+(i>4)*130,80,86,i%3?YT:'#8FB4EE',{r:4,s:V,w:4});
+R(1410,600,184,220,GO,{r:0,s:V});B(1200,352,604,62,W,'BỆNH VIỆN BURGHÖLZLI',30,JU,{r:4,s:V});ng(1340,820,1.2,CHI,JU,'J',-1);
+E(750,400,300,300,YT,{s:V});T(760,410,280,280,'TÂM\nTRÍ',58,I,{f:1,c:1});L(620,550,738,550,V,14,{a:1,z:34});L(1176,550,1062,550,V,14,{a:1,z:34});
+T(96,836,560,110,'Freud, Vienna: chủ yếu gặp\nbệnh nhân đến khám [S10]',30,W,{b:1});
+T(1010,836,814,110,'Jung, Zurich, từ cuối 1900: làm việc giữa những\nngười bệnh rất nặng [S1][S10]',30,W,{b:1,r:1});
+T(650,722,496,110,'Người đứng đầu Burghölzli:\nEugen Bleuler, tác giả chữ\n“tâm thần phân liệt” [S1]',28,W,{c:1});

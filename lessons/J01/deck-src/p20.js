@@ -1,0 +1,10 @@
+Z(20,'#FBEFD9',4,'Cuốn “tự truyện” có nhiều bàn tay','Memories, Dreams, Reflections (1963) thường được gọi là tự truyện của Jung.','Nguồn: [S6]. Bản các buổi phỏng vấn ra mắt cuối năm 2025');
+R(740,330,440,400,'#7A4B2B',{r:8,sh:10});R(762,346,396,360,GI,{r:4});T(772,360,376,200,'Memories,\nDreams,\nReflections',46,I,{f:1,c:1});T(772,580,376,100,'một câu chuyện theo\nthứ tự thời gian',30,I,{c:1});
+ng(240,730,1.6,CHI,JU,'J');ng(1640,560,1.2,CAM,'#8A3F7A','',-1,'#3A2A22');ng(1640,925,1.2,CHI,'#4E6B4A','',-1,'#2E2A2A');
+L(380,430,728,430,JU,12,{a:1,z:30});L(1540,410,1192,410,'#8A3F7A',12,{a:1,z:30});L(1530,690,1192,650,'#4E6B4A',12,{a:1,z:30});
+T(390,250,340,160,'JUNG\ntrò chuyện, và tự viết\nphần tuổi nhỏ',30,I,{b:1});
+T(1210,250,330,140,'ANIELA JAFFÉ\nghi và biên tập',32,I,{b:1,c:1});
+T(1200,730,350,150,'KURT WOLFF\nnhà xuất bản,\nkhởi xướng',32,I,{b:1,c:1});
+R(420,790,740,150,W,{r:10,d:1});thu(446,816,120,0,W);thu(480,846,120,0,'#E8E1D2');L(960,742,960,784,DO,10,{a:1});
+T(626,800,520,130,'Ngoài trang sách: nhiều chất liệu\nbị giữ lại, nhiều đoạn bị sửa',32,DO,{b:1});
+T(96,770,300,170,'Vẫn quý: cho biết\nJung hiểu đời mình\nra sao khi về già',30,I,{b:1});

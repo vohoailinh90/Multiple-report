@@ -141,7 +141,7 @@ Năm 1913 Jung trải qua một loạt hình ảnh dữ dội trong đầu, mang
 
 **Nguyên mẫu** (archetype): những khuôn chung nằm trong lớp ấy, như người anh hùng hay người mẹ. Jung nhấn mạnh rằng bản thân các hình ảnh *không* được di truyền; cái có sẵn chỉ là khả năng tạo ra chúng, một hình thức còn trống [S9].
 
-Hình dung khuôn làm bánh (so sánh của người viết): khuôn giống nhau, còn bột và nhân thì mỗi nền văn hóa một khác. Vì vậy câu "ta thừa kế ký ức của tổ tiên" là hiểu sai ngay cả điều Jung viết. Và khuôn ấy có thật hay không vẫn là câu hỏi mở; mục khoa học bên dưới sẽ quay lại. Các bài J05 và J06 trong `psychology-knowledge` đi sâu hơn vào hai khái niệm này.
+Hình dung khuôn làm bánh (so sánh của người viết): khuôn giống nhau, còn bột và nhân thì mỗi nền văn hóa một khác. Vì vậy câu "ta thừa kế ký ức của tổ tiên" là hiểu sai ngay cả điều Jung viết. Và khuôn ấy có thật hay không vẫn là câu hỏi mở; mục khoa học bên dưới sẽ quay lại. Kho bài có hai bài riêng đi sâu hơn: J05 về vô thức tập thể và J06 về nguyên mẫu.
 
 ### Trở thành chính mình
 

@@ -1,0 +1,11 @@
+Z(4,'#FFF3DC',1,'Bốn món đồ mang theo khi đọc Adler','Trường phái của ông tên là Tâm lý học cá nhân (Individual Psychology).','Nguồn: [S1][S4][S5]. Bốn món đồ là hình gợi nhớ của bài');
+E(660,280,600,600,'#FFDF9E',{s:0});R(560,872,800,24,'#7DB87A',{r:12});
+R(800,470,150,220,'#B5743C',{r:40});ng(930,872,2.2,LEO,AD,{m:'A'});gay(1112,560,1150,868,14);
+for(const [a,b,c,d] of [[600,330,470,330],[600,720,480,720],[1320,330,1440,330],[1320,720,1420,720]])L(a,b,c,d,'#D9A64A',7,{d:1});
+da(280,412,230,190);co(1600,412,170,150);gay(180,768,400,620,18);
+day([1450,720,1540,650,1660,660,1720,710,1660,760,1550,750,1520,700,1600,670,1700,690,1790,740],{w:16,m:2});
+const t=(x,y,a,b,c)=>{B(x+90,y,320,58,c,a,32,I,{r:14});T(x,y+66,500,84,b,30,I,{c:1,t:1})};
+t(30,424,'CHỈNH THỂ','Con người là một khối,\nkhông phải các mảnh rời',DA);
+t(1390,424,'HƯỚNG ĐÍCH','Hành vi xoay quanh mục tiêu\nđang mang trong đầu',CO);
+t(40,784,'VƯỢT KHÓ','Vươn lên, khác với\ntrèo lên người khác',GAY);
+t(1370,784,'CỘNG ĐỒNG','Thấy mình thuộc về\nvà góp phần',DAY);

@@ -1,0 +1,13 @@
+S('PAGE',36,'#FCEBD2',CG(5),X[5],'Nhìn hình, tự kể lại năm câu trả lời','Quên hình nào, quay lại trang ghi bên cạnh. Đáp án có trong ghi chú của trang này.','Ảnh: Pappenheim, 1909, Wikimedia Commons, phạm vi công cộng');
+const m=[842,600];
+[[790,490,560,510,340,500,220,420],[880,530,840,470,858,400],[960,490,1420,530,1690,420],[740,510,600,550,420,730,280,780],[960,550,1220,560,1420,700,1640,780]].forEach(a=>chi([...m,...a],{w:9,m:6}));
+divan(660,812,1);
+const q=[[190,340],[860,314],[1730,340],[190,780],[1730,780]];q.forEach(([x,y])=>E(x-94,y-94,188,188,W,{w:7}));
+M(142,281,96,118,FI.pappenheim,{r:6});xoan(860,314,62,1.5,9,16);mat(1730,340,.95);
+E(136,726,108,108,W,{s:TH,w:11});G(222,758,46,46,3,TH,{s:0,a:180});thuoc(1656,752,148,56,6);
+const t=(x,y,w,a,b,o)=>{T(x,y,w,112,a,30,I,{b:1,...o});T(x,y+114,w,40,b,28,X[5],{b:1,...o})};
+t(306,232,400,'1. Ai điều trị cho Anna O.? Vì sao quan trọng?','Trang 22, 24');
+t(976,232,300,'2. Vì sao Freud rời bỏ thôi miên?','Trang 15');
+t(1262,232,358,'3. "Im lặng" và "dồn nén": đâu là quan sát?','Trang 21',{r:1});
+t(306,790,368,'4. Đồng ý là đúng, phản đối là chống cự: sai ở đâu?','Trang 21');
+t(1240,790,380,'5. Trị liệu giảm trầm cảm: thuyết dồn nén đúng chưa?','Trang 32',{r:1});

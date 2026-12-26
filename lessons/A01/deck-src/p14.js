@@ -1,0 +1,5 @@
+Z(14,'#FFF0DC',2,'Lối sống: con đường mòn quen chân','Lối sống (style of life): kiểu ứng phó quen thuộc của một người, không phải gu ăn mặc.','Nguồn: [S4]. Đứa trẻ này là ví dụ của người viết');
+R(96,226,470,480,'#F9D8A8',{r:24});ng(230,690,1.35,DUNG,'#C75C5C',{h:'#3A2418',e:6});ng(390,690,1.35,DUNG,'#4B6FA8',{f:-1,e:6});E(276,520,70,50,W,{w:4});E(290,498,38,38,DD,{w:4});ng(510,700,.7,DUNG,'#E8B23A',{f:-1,b:-1,e:-4});
+const a=[['THẤY','Trẻ quan sát giỏi: “Cha mẹ bận chăm em”','#E9D9A9'],['KẾT LUẬN','Nhưng diễn giải kém: “Mình chỉ được để ý khi giỏi nhất”','#D9B878'],['LẶP LẠI','Thành kiểu ứng phó quen, gọi là lối sống','#B98A4B']];
+a.forEach(([h,b,c],i)=>{const y=226+i*166;R(610,y,1214,150,c,{r:14});for(let j=0;j<[2,5,9][i];j++)E(650+j*126,y+(j%2?116:98),44,18,'#6B4423',{s:0});so(654,y+48,i+1);T(700,y+16,230,64,h,34,I,{b:1});T(930,y+12,880,72,b,i==1?30:32,I)});
+B(96,740,1728,180,'#FFFFFF','',30);T(130,756,260,148,'4–5 tuổi?',50,'#8A2342',{f:1,c:1});T(420,756,1370,148,'Adler cho rằng lối sống thành hình khoảng bốn, năm tuổi.\nBài không có nguồn nào chứng minh tính cách được chốt lúc đó.',34,I,{b:1});

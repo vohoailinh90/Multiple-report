@@ -1,0 +1,10 @@
+Q(19,3,1,'Ngăn mà biết mình đang ngăn thì hết bí mật','Vì sao việc ngăn cũng phải diễn ra ngoài nhận biết? Đây là diễn giải của bài.','Nguồn: [S7] cho nhận xét của Boag. Người bịt mắt là hình gợi nhớ của bài');
+R(96,226,640,500,'#3D1D10',{r:16,s:W});
+ng(290,690,2.1,GI,{s:W});R(184,402,212,48,DO,{r:8,s:W});T(184,402,212,48,'KHÔNG BIẾT',28,W,{b:1,c:1});
+phim(420,320,240,150,5,{s:W});canh(452,352,176,86,3,1);L(360,610,430,470,W,54);L(360,610,430,470,GI,42);R(390,430,100,50,DA,{r:22});hop(450,540,240,160,{s:W});AR(570,480,570,516,VT,14);
+T(790,226,1034,50,'NẾU BIẾT RÕ VIỆC NGĂN',32,DN,{b:1});
+T(790,278,1034,150,'thì ta đã biết mình đang giấu điều gì.',56,W,{f:1,t:1});
+AR(830,376,830,480,YT,18);
+R(790,526,1034,200,YT,{r:16,s:W});T(822,536,970,180,'Vậy trong mô hình, việc ngăn cũng phải ở ngoài nhận biết.',50,I,{f:1});
+R(96,766,1728,172,'#3D1D10',{r:16,s:DN,d:1});T(126,778,1668,52,'RANH GIỚI EGO, ID CŨNG BỊ PHÊ BÌNH [S7]',32,DN,{b:1});
+T(126,830,1668,100,'Theo Boag, quá trình được coi là riêng của một hệ thống có thể gặp ở nhiều hệ thống. Hãy dùng hai mô hình như bản đồ để đọc Freud, đừng coi là bộ phận có thật.',30,W,{t:1});

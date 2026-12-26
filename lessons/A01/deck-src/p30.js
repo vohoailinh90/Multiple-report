@@ -1,0 +1,10 @@
+Z(30,'#1C1B45',4,'Adler đoán gì về con cả và các em?','Thứ tự sinh (birth order) là công cụ ông dùng để tìm hiểu vị trí của một người trong nhà.','Nguồn: [S4][S6][S8]. Lời đoán: theo phần tóm tắt của Rohrer và cộng sự [S6]',1);
+R(700,226,420,670,'#F3E7C9',{r:8,s:V});for(let i=0;i<12;i++)L(700,270+i*55,i%3?728:752,270+i*55,I,4);R(660,890,500,26,GO,{r:5});
+ng(860,890,1.95,DUNG,'#C75C5C');ng(1030,890,1.15,DUNG,'#4B6FA8',{f:-1,e:-4});L(752,376,1100,376,'#C75C5C',5,{d:1});L(752,582,1100,582,'#4B6FA8',5,{d:1});
+ng(170,916,1.35,DUNG,AD,{m:'A'});
+loa(96,240,480,140,'CON CẢ dễ lo âu hơn [S6]',34,220,560,'#BFE6E6');loa(290,430,350,170,'CÁC EM dễ thiếu\nđồng cảm xã hội\nhơn [S6]',32,246,628,'#BFE6E6');
+T(330,700,320,130,'Lời đoán\ncủa Adler',34,'#8ADBE0',{b:1,t:1});
+T(1190,226,634,100,'Vì sao ta dễ tin?\nCon cả luôn lớn tuổi hơn.',36,KE,{b:1});
+B(1190,370,560,120,'#C75C5C','Ta nhìn thấy TUỔI',40,W,{r:16,s:V});L(1470,496,1470,560,V,10,{a:1,z:34});
+B(1190,584,560,120,W,'rồi gọi nó là\nTHỨ TỰ SINH [S8]',38,I,{r:16,s:V,d:1});
+T(1190,740,634,130,'Chị chín chắn hơn em có thể chỉ vì chị lớn hơn em.',34,W,{t:1});

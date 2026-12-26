@@ -1,0 +1,11 @@
+Q(8,2,0,'Freud ví tâm trí với việc tráng ảnh','Bức nào cũng qua âm bản, nhưng chỉ âm bản được xét là đạt mới được in [S2].','Nguồn: [S2][S3]. Ảnh Freud: Max Halberstadt, khoảng 1921, Wikimedia Commons');
+R(96,232,330,420,W,{r:6,sh:8});M(112,248,298,340,FREUD,{r:4,w:4});T(100,592,322,56,'Sigmund Freud',30,I,{b:1,c:1});
+T(96,676,340,190,'Năm 1912, ông gọi đây là một phép so sánh thô nhưng không đến nỗi sai [S2].',30,I,{t:1});
+phim(500,262,340,236,7);canh(526,302,288,156,3,2);
+AR(850,380,912,380,X[2],14);rao(990,300,220,200);
+AR(1216,380,1392,380,X[2],14);anh(1440,232,384,300,1,2,{sh:8});
+T(1200,290,200,60,'ĐẠT',36,X[2],{f:1,c:1});
+[[500,340,'1. Âm bản','Theo Freud, mọi hoạt động tâm lý bắt đầu ở dạng vô thức [S2].'],[900,440,'2. Trạm kiểm tra','Freud gọi là sự kiểm duyệt (censorship): xét xem điều gì được đi tiếp [S3].'],[1440,384,'3. Ảnh in','Có cái đi tiếp và thành ý thức, có cái dừng lại [S2].']].forEach(([x,w,a,b])=>TX(x,540,w,a,b,I,{z:38,k:X[2],h:140}));
+R(500,722,1324,216,W,{r:16,d:1});T(526,730,600,44,'PHẦN GHÉP THÊM CỦA BÀI',28,DO,{b:1});
+anh(530,784,130,138,2,0);T(682,780,420,144,'Ảnh chưa in giống tiền ý thức: đã qua trạm chính, thường chỉ chờ tới lượt.',30,I);
+hop(1150,800,180,120,{u:.8});T(1354,780,450,144,'Phim bị loại giống phần bị dồn nén: không được đi tiếp.',30,I);

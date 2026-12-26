@@ -1,0 +1,25 @@
+const ID='F02',N=35;
+const YT='#FFD84D',TY='#8FDDE0',VT='#C3B1F7',DO='#D13212',DN='#FFA58F',GI='#FFFDF7',DE='#17181F',AB='#2F2559',GO='#C99A63',KL='#AEB6C4',DA='#F6D3B3',MO='#C9CFDB';
+const X=['','#24508F','#00695C','#8F3A0C','#456117','#8A2C6B','#4B5563'],BD=['','#0F1A30','#0A211E','#29130A','#17210C','#260F1E','#181B22'],BS=['','#E6EEF8','#DFF1EC','#FBEBDD','#EDF3DD','#F9E8F2','#EAECF0'],TC=['','Một từ, nhiều nghĩa','Ba miền, hai lý do','Trạm kiểm tra và hai bản đồ','Thử áp dụng','Khoa học hôm nay','Nhìn lại'];
+const Q=(n,c,k,t,s,f)=>S('PAGE',n,(k?BD:BS)[c],'CHƯƠNG '+c+' · '+TC[c],X[c],t,s,f,{k});
+const PP=(p,c,w,o={})=>{const n=p.length/2-1,q=i=>[p[2*i],p[2*i+1]],a=i=>Math.atan2(p[2*i+3]-p[2*i+1],p[2*i+2]-p[2*i]),x=i=>{if(i<1||i>=n)return 0;const t=Math.abs(a(i)-a(i-1))%(2*Math.PI);return w/2*Math.tan(Math.min(t,2*Math.PI-t,2)/2)};for(let i=0;i<n;i++){const [u,v]=q(i),[r,s]=q(i+1),d=a(i),e=x(i),f=x(i+1);L(u-e*Math.cos(d),v-e*Math.sin(d),r+f*Math.cos(d),s+f*Math.sin(d),c,w,{a:o.a&&i==n-1,z:o.z})}};
+const chi=(p,o={})=>{const n=p.length/2,m=o.m||4,g=(i,k)=>p[2*Math.max(0,Math.min(n-1,i))+k],q=[];for(let i=0;i<n-1;i++)for(let j=0;j<m;j++){const t=j/m;for(const k of [0,1]){const a=g(i-1,k),b=g(i,k),c=g(i+1,k),d=g(i+2,k);q.push(b+.5*t*(c-a+t*(2*a-5*b+4*c-d+t*(3*b-a-3*c+d))))}}q.push(g(n-1,0),g(n-1,1));PP(q,o.c||DO,o.w||11,o)};
+const TX=(x,y,w,a,b,c=I,o={})=>{T(x,y-4,w,56,a,o.z||34,o.k||c,{b:1,c:o.c,r:o.r});T(x,y+50,w,o.h||110,b,o.q||28,c,{t:1,c:o.c,r:o.r})};
+const SO=(x,y,n,f=YT,r=32,c=I)=>{E(x-r,y-r,2*r,2*r,f);T(x-r,y-r,2*r,2*r,''+n,Math.round(r*1.06),c,{b:1,c:1})};
+const X2=(x,y,s,c=DO,w=9)=>{L(x-s,y-s,x+s,y+s,c,w);L(x+s,y-s,x-s,y+s,c,w)};
+const OK=(x,y,s,c,w=9)=>{L(x-s,y,x-s*.25,y+s*.7,c,w);L(x-s*.25,y+s*.7,x+s,y-s*.7,c,w)};
+const mai=(x,y,w,h,f,o)=>G(x-.0774*w,y,w/.866,h/.75,3,f,o);
+const AR=(a,b,c,d,k=I,w=13)=>{const z=w*2.9,l=Math.hypot(c-a,d-b);L(a,b,c+(c-a)/l*z/2,d+(d-b)/l*z/2,k,w,{a:1,z})};
+const ng=(x,y,u,f,o={})=>{const s=o.s||I,w=5*u,e=(a,b,p,q,c,z=0)=>E(x+a*u,y+b*u,p*u,q*u,c,{s:z?s:0,w});if(o.h)e(-50,-178,100,112,o.h,1);R(x-60*u,y-90*u,120*u,90*u,f,{r:42*u,w,s});e(-40,-166,80,84,DA,1);if(o.h)e(-38,-172,76,34,o.h);if(o.n){e(-22,-124,16,4,I);e(8,-124,16,4,I)}else{e(-20,-132,10,12,I);e(10,-132,10,12,I)}e(-10,-106,20,o.m?14:5,'#7A2B2B')};
+// cảnh trong khung ảnh: m=1 ảnh sáng (ý thức), 2 ảnh chờ (tiền ý thức), 3 âm bản (vô thức); k=0 núi, 1 người, 2 nhà
+const canh=(x,y,w,h,m,k=0,o={})=>{const c=['',['#2F5D50','#FFFFFF'],['#2E7F88','#DDF6F6'],[VT,'#8C78D6']][m],z={s:0};R(x,y,w,h,['',YT,TY,AB][m],{r:4,w:4,s:o.s});if(k==1){E(x+w/2-h*.17,y+h*.18,h*.34,h*.36,c[0],z);R(x+w/2-h*.32,y+h*.58,h*.64,h*.42-3,c[0],{s:0,r:h*.16})}else if(k==2){mai(x+w*.22,y+h*.16,w*.56,h*.32,c[0],z);R(x+w*.29,y+h*.5,w*.42,h*.5-3,c[0],{s:0,r:0});R(x+w*.44,y+h*.66,w*.12,h*.34-3,c[1],{s:0,r:0})}else{E(x+w*.66,y+h*.14,h*.24,h*.24,c[1],z);mai(x+w*.08,y+h*.34,w*.56,h*.66-3,c[0],z);mai(x+w*.44,y+h*.55,w*.48,h*.45-3,c[0],z)}};
+const kep=(x,y)=>R(x-11,y,22,56,GO,{r:4,w:4});
+const anh=(x,y,w,h,m,k,o={})=>{R(x,y,w,h,GI,{r:6,sh:o.sh,s:o.s});canh(x+14,y+14,w-28,h-28-(o.c||0),m,k);if(o.k)kep(x+w/2,y-28);if(o.t)T(x+6,y+h-(o.c||0)-10,w-12,o.c||0,o.t,o.z||30,I,{b:1,c:1})};
+const phim=(x,y,w,h,n,o={})=>{R(x,y,w,h,DE,{r:6,s:o.s||I});const g=w/n;for(let i=0;i<n;i++)for(const v of [y+9,y+h-27])R(x+g*(i+.5)-11,v,22,18,GI,{s:0,r:4})};
+const den=(x,y,c,o={})=>{if(o.h)mai(x-(o.w||300)/2,y+40,o.w||300,o.h,c,{s:0,op:o.p||.25});L(x,o.t||0,x,y,KL,6);mai(x-62,y-10,124,72,KL,{s:o.s,w:4});R(x-68,y+54,136,24,c,{r:10,w:4,s:o.s})};
+const khoa=(x,y,u=1,b='#5A6172',s=I)=>{R(x-20*u,y-46*u,40*u,60*u,b,{r:20*u,w:10*u,s:KL});R(x-34*u,y-14*u,68*u,54*u,DO,{r:8*u,w:5*u,s});E(x-7*u,y+2*u,14*u,14*u,W,{s:0});R(x-3*u,y+12*u,6*u,14*u,W,{s:0,r:2})};
+const hop=(x,y,w,h,o={})=>{R(x,y,w,h,'#5A6172',{r:10,s:o.s,sh:o.sh});R(x-10,y-12,w+20,h*.24,'#434959',{r:10,s:o.s});khoa(x+w/2,y+h*.5,o.u||1.2,'#5A6172',o.s)};
+const rao=(x,y,w,h,o={})=>{R(x,y,34,h,KL,{r:4,s:o.s});R(x-30,y+22,w,32,W,{r:6,s:o.s});const n=Math.round(w/70);for(let i=0;i<n;i++)R(x-30+w/n*(i+.25),y+25,w/n*.5,26,DO,{s:0,r:0});E(x-4,y-36,42,42,DO,{s:o.s})};
+const bong=(x,y,w,h,t,z=30,o={})=>{const f=o.f||W,a=o.x||x+50;G(a-26,y+h-22,52,68,3,f,{a:180,s:o.s});R(x,y,w,h,f,{r:24,s:o.s});R(a-20,y+h-14,40,11,f,{s:0,r:0});T(x+16,y+8,w-32,h-16,t,z,I,{b:1,c:1})};
+const FREUD='file_5FBPJTFB3H9Z3R9ZV03NQP2SA2';
+const tok=(x,y,k)=>{R(x-26,y-20,52,40,DE,{r:5,w:3,s:k?W:I});R(x-15,y-9,30,18,YT,{r:2,s:0});for(const i of [-16,-3,10])for(const v of [-16,12])R(x+i,y+v,6,4,W,{s:0,r:1})};

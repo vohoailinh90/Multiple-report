@@ -1,0 +1,12 @@
+P='PAGE';update(P,{background:DEM});
+nang(1690,170,78);may(1560,300,150,MAY);may(1080,220,110,MAY);
+E(0,770,1920,180,SAN,{s:0});R(0,860,1920,220,SAN,{s:0,r:0});
+dai(1300,800,600,'#7FB0C4');
+T(96,60,900,44,'Sức khỏe · Bài L12',30,'#B9D3D1',{b:1});
+T(96,112,880,310,'Rối loạn tâm trạng,\nlo âu và PTSD\nở mức cơ chế',80,W,{f:1});
+T(96,440,800,150,'Khi nói não của người trầm cảm, lo âu\nhay sang chấn “khác”, người ta đo được gì,\nvà chưa đo được gì?',34,W);
+nv(1,620,800,170,{t:1,g:W});nv(2,860,800,170,{t:1,g:W});nv(0,1625,800,170,{t:1,g:W});
+B(500,824,280,72,HN,'HẠNH NHÂN',28,W,{s:W});B(800,824,300,72,VT,'VỎ TRƯỚC TRÁN',28,W,{s:W});B(1490,824,280,72,HM,'HẢI MÃ',28,I,{s:W});
+T(96,630,380,156,'Ba vùng não hay gặp\ntrong bài, vẽ thành\nba người trực đài.',30,'#DCEBE9');
+T(96,924,1480,44,'Đài quan sát thời tiết là phép so sánh để dễ nhớ, không ví bệnh với thời tiết.',29,W);
+T(96,972,1480,44,'PTSD: rối loạn căng thẳng sau sang chấn. Bài nói về cơ chế, không phải lời khuyên y tế. Cần trợ giúp: trang 45.',29,W);

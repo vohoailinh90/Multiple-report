@@ -1,0 +1,11 @@
+Z(19,2,0,'Thùy đỉnh: nửa trước cảm nhận, nửa sau định hướng','Mảnh chăn ngay sau rãnh trung tâm (parietal lobe).','[S1] [S3] [S4]. Sơ đồ minh hoạ');
+R(96,300,1728,636,DI);L(840,300,840,936,I,6,{d:1});
+L(96,236,96,936,RE,14);TL(120,232,800,60,'rãnh trung tâm: phía trước là thùy trán',32,RE);TL(1100,232,724,60,'phía sau não, tới thùy chẩm',32);Y(1590,262,1750,262,I,8);
+TB(126,316,690,100,'TRƯỚC: hồi sau trung tâm,\nnơi có vỏ thể cảm chính',38,I);
+[['chạm'],['áp lực'],['đau'],['ngứa'],['rung'],['tư thế']].forEach(([t],i)=>MA(136+i%3*226,440+(i>2)*140,206,120,W,t,36));
+TB(136,720,658,56,'và chuyển động',36,I);
+T(126,790,690,120,'Vỏ thể cảm: phần vỏ nhận cảm giác từ da\nvà cơ thể.',34,I,{c:1});
+TB(870,316,924,100,'SAU: vùng liên hợp, gom nhiều loại tín hiệu',38,I);
+[['xúc giác',880],['thị giác',1110],['thính giác',1340],['vận động',1570]].forEach(([t,x])=>{B(x,440,210,90,W,t,33);Y(x+105,530,1250+(x-880)*.2,640,I,8)});
+MA(1110,650,460,140,VO,'bản đồ không gian',40);
+T(880,806,914,116,'dẫn chú ý và cử động [S1]. NINDS thêm: thùy đỉnh còn hỗ trợ đọc và làm tính [S4].',34,I,{c:1});

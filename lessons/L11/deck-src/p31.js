@@ -1,0 +1,12 @@
+S('PAGE',31,KEM,C3,X3,'Mở ra xem, keo có thể mềm lại một lúc','Tái củng cố (reconsolidation): ký ức được kích hoạt lại tạm thời nhạy với sửa đổi.','Nguồn: [S4][S14]. Keo mềm là so sánh');
+R(96,226,560,716,'#E1E5E6',{r:14});T(120,238,512,60,'Quan niệm cũ',40,I,{b:1});
+kg(114,316,60,'apa/pyp/apa');L(350,430,404,430,I,10,{a:1,z:28});kg(410,316,60,'apa/pyp/apa',{});
+T(120,600,512,330,'Lưu trữ là một đường thẳng. Mỗi lần nhớ, dấu vết gốc được lấy ra nguyên vẹn.',39,I,{t:1});
+R(690,226,1134,716,W,{r:14});T(716,238,1080,60,'Cách nhìn gần đây: ký ức là sự dựng lại',40,X3,{b:1});
+AA(1010,600,200,-50,29,X3,16,{a:1,z:46});L(1072,754,984,754,X3,14,{a:1,z:36});AA(1010,600,200,147,232,X3,16,{a:1,z:46});
+const b=(x,y,w,t,f)=>{R(x,y,w,84,f);T(x+8,y+4,w-16,76,t,30,I,{b:1,c:1})};
+b(870,346,280,'Ký ức đã khô',VU);b(1080,712,300,'Kích hoạt lại',MK.a);b(716,712,260,'Tạm thời mềm',MK.y);
+kg(916,506,48,'apa/pyq/apa');
+T(1290,330,510,250,'Mỗi lần nhớ lại, ký ức có thể thay đổi một chút. Nó không phải bản ghi cố định.',36,I);
+R(1290,590,510,96,MK.y);T(1310,594,470,88,'“Có thể” khác “luôn luôn”',34,I,{b:1,c:1});
+dau(1410,740,3,'Ở NGƯỜI: TRANH LUẬN');T(716,830,1080,100,'Dễ sửa không có nghĩa là lần nhớ nào cũng viết lại.',38,I,{b:1,c:1});

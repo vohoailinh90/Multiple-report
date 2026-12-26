@@ -1,0 +1,12 @@
+P='PAGE';update(P,{background:DA});F=W;
+R(0,870,1920,210,SN,{s:0,r:0});
+T(130,40,1660,108,'Cảm xúc cơ bản và mạch thần kinh',84,W,{f:1,c:1});
+T(130,142,1660,60,'Khi bạn sợ, giận hay nhớ một người, trong não có gì đang chạy?',42,VA,{b:1,c:1});
+R(130,274,1660,14,X,{s:0,r:0});
+const x=i=>285+i*270,p=[420,720,1200,1500],a=[[0,1],[0,2,3],[2,3,5],[4,5]];
+a.forEach((l,j)=>l.forEach(i=>BM(x(i),322,p[j],800,230,CX[i],.45)));
+CX.forEach((c,i)=>{LP(x(i),322,c,72,1);TB(x(i)-120,210,240,54,TE[i],38,c)});
+['nhân\naccumbens','hạnh nhân','chất xám quanh\ncống não','nhân giường\ncủa dải tận'].forEach((t,j)=>{NG(p[j],690,190);TB(p[j]-150,892,300,76,t,31)});
+for(const b of [0,1800])for(const i of [0,1])R(b+i*60,0,60,952,i%2?'#7E1C35':RE,{s:0,r:0});
+T(150,976,1500,40,'Sân khấu là hình so sánh: đèn là cảm xúc, diễn viên là vài vùng não. Mỗi vùng đứng dưới nhiều đèn.',28,W,{b:1});
+T(150,1020,1500,40,'Bài L09 · Khoa học thần kinh. Không phải lời khuyên y tế.',26,W);

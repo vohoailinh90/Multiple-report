@@ -1,0 +1,10 @@
+Z(43,5,0,'Trong nhân accumbens có một “bàn phím cảm xúc”','Vỏ ngoài (shell) của nhân accumbens: xếp theo trục trước - sau, như phím đàn [S10].','[S3] [S10] [S14]. Bàn phím là hình so sánh; số phím không có nghĩa');
+const p=(i)=>i<4?HM:i>5?SO:W;
+R(96,310,1728,300,I,{r:24});for(let i=0;i<10;i++)R(122+i*168,334,160,252,p(i),{r:8});
+TB(96,240,500,60,'PHÍA TRƯỚC',38);TB(1324,240,500,60,'PHÍA SAU',38);
+B(190,474,530,84,W,'hướng tới, như ăn [S3]',42);B(1200,474,530,84,W,'phòng vệ do sợ [S3]',42);
+CU(400,440,150);R(520,400,70,40,VA,{r:10});CU(1480,440,150,W,-1);
+Y(130,650,1790,650,SO,16,{z:50});
+T(96,680,1728,90,'Ở chuột, làm gián đoạn tín hiệu glutamate (chất truyền tin) từng điểm nhỏ: phía trước gây thèm ăn, càng lùi về sau càng gây sợ [S14]',35,I,{b:1});
+B(96,790,852,146,W,'Ảnh não người cũng thấy sự phân chia trước, sau này [S3]',37);
+B(972,790,852,146,VA,'Kinh nghiệm có thể đổi phản ứng của một vùng não [S3]. Trang sau: ranh giới dời đi',35);

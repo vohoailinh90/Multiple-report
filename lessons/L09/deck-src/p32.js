@@ -1,0 +1,10 @@
+Z(32,4,0,'Chuột đồng thảo nguyên: sống đôi, cùng chăm con','Oxytocin và vasopressin: hormone, cũng là chất truyền tin trong não.','[S5] [S13]. Kết quả ở chuột không chuyển thẳng sang người');
+M(96,226,820,622,'file_1HAZ3138PY815TC9C0P6JG8Y99');
+T(96,900,820,44,'Hình: Todd Ahern, CC BY theo sách; Hove & Martinez, Hình 10 (chương 6)',24,I);
+B(650,244,246,70,W,'một đôi',34);B(116,244,210,70,W,'con non',34);
+const m=(a,b,c,d)=>{const e=Math.hypot(c-a,d-b);L(a,b,c-(c-a)*34/e,d-(d-b)*34/e,W,18);Y(a,b,c,d,I,8)};
+m(690,314,470,380);m(780,314,720,430);m(190,314,220,690);
+const r=(y,c,a,b,u)=>{R(956,y,868,150,W);B(956,y,250,150,c,a,33);T(1226,y+8,440,134,b,33,I,{b:1});Y(1750,u?y+128:y+22,1750,u?y+22:y+128,YE,26,{z:64})};
+TB(956,216,868,50,'Mức gắn bó thay đổi thế nào?',36);
+r(272,X,'Con cái [S5]','cho oxytocin',1);r(436,X,'Con cái [S5]','chặn thụ thể oxytocin (ổ nhận oxytocin)',0);r(600,X,'Con đực [S5]','vasopressin có tác dụng tương tự',1);
+r(764,VA,'Chuột đồng cỏ, không kết đôi','thêm thụ thể vasopressin: có hành vi kết đôi [S13]',1);

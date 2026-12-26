@@ -1,0 +1,10 @@
+S('PAGE',39,KEM,C3,X3,'Lòng tin không giảm theo, dù ký ức đã phai','Đường vẽ phác theo lời mô tả, không theo số đo. Trục ngang là thời gian.','Nguồn: [S16] hai ô trái; [S17] ô phải');
+const f=(x,t,s,a,c)=>{R(x,226,556,560,W,{sh:8});T(x+22,236,512,54,t,36,I,{b:1});T(x+22,290,512,44,s,28,'#3E565A');L(x+50,360,x+50,640,I,6);L(x+50,640,x+520,640,I,6,{a:1,z:20});a.forEach(p=>PL(p.map((v,i)=>i%2?v:v+x),p.c||'#E0A500',11));T(x+22,660,512,116,c,30,I,{b:1})};
+const D='#7C8A8E',g=(p,c)=>Object.assign(p,{c});
+f(96,'Nhất quán','Talarico và Rubin',[g([56,410,500,565]),g([56,428,500,583],D)],'Hai loại không khác nhau: cả hai đều giảm.');
+f(682,'Sống động, tin là đúng','Talarico và Rubin',[g([56,410,500,410]),g([56,428,500,583],D)],'Tự chấm điểm: chỉ giảm ở ký ức đời thường.');
+f(1268,'Mười năm sau','Hirst và cộng sự',[g([56,400,500,400],MK.q),g([56,420,130,540,220,575,500,580])],'Quên nhanh trong năm đầu rồi phẳng lại. Tự tin vẫn cao.');
+T(1490,404,300,44,'tự tin',28,MK.q,{b:1,r:1});T(1490,524,300,44,'ký ức',28,'#8A6400',{b:1,r:1});
+R(96,816,40,24,'#E0A500',{r:4,w:3});T(150,804,230,48,'ký ức chói',29,I,{b:1});R(390,816,40,24,D,{r:4,w:3});T(444,804,300,48,'ký ức đời thường',29,I,{b:1});
+R(740,808,1084,132,I);T(768,814,1028,120,'Talarico và Rubin: ký ức chói chỉ đặc biệt về độ chính xác cảm nhận.',37,W,{b:1});
+T(96,856,620,84,'Ô phải: “ký ức” là cả ký ức chói lẫn ký ức sự kiện.',28,'#3E565A');

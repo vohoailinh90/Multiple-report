@@ -1,0 +1,10 @@
+Z(22,2,1,'Muốn với tay lấy ly nước, não phải vẽ bản đồ trước','Vùng đỉnh sau gom tín hiệu, dịch vị trí, rồi gửi đi.','[S1]. Sơ đồ minh hoạ; ly nước là ví dụ của người viết');
+['xúc giác','tư thế','thị giác','thính giác','vận động,\ntrước trán'].forEach((t,i)=>{const y=236+i*142;MA(96,y,270,122,i==2?CM:i==3?TD:i==4?TR:DI,t,33);Y(366,y+61,560,460+i*62,W,9)});
+R(560,300,700,570,DI);TB(580,316,660,60,'VÙNG ĐỈNH SAU: bản đồ',40,I);
+E(610,420,220,220,W);E(745,480,50,50,CM);TB(590,650,260,100,'vị trí trên\nvõng mạc',34,I);
+Y(850,530,980,530,NH,14,{z:40});TB(840,460,150,50,'dịch',36,I);
+R(990,420,220,220,W,{r:0});R(1090,500,60,80,'#8FD3FF',{r:6});L(990,582,1210,582,I,5);TB(960,650,280,100,'vị trí trong\nkhông gian',34,I);
+T(590,760,640,96,'phụ thuộc hướng của mắt và đầu',34,I,{c:1});
+Y(1260,440,1420,370,W,12);Y(1260,730,1420,800,W,12);
+MA(1424,270,400,230,TR,'Vùng vận động\n(thùy trán): lập\nkế hoạch cử động',36);
+MA(1424,690,400,230,TR,'Vùng điều khiển\nmắt (thùy trán):\nhướng mắt, chú ý',36);

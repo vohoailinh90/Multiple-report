@@ -1,0 +1,4 @@
+HS(23,3,0,'Sợ: báo có điều đe dọa','Cùng sáu câu hỏi. Mạch chi tiết ở trang sau.','[S2] [S4] [S6] [S8] [S11] [S12]',SO,['nhân trung tâm của hạnh nhân → chất xám quanh cống não, ở não giữa [S2]','glutamate, CRF, ACTH (chất truyền tin, hormone); thuốc benzodiazepine ức chế mạch [S2]','báo có điều đe dọa [S2]; học được tín hiệu nguy hiểm mới [S12]','ký ức sợ được củng cố quá mạnh có thể góp phần gây lo âu, PTSD (rối loạn sau sang chấn): giả thuyết [S6]','phần lớn bằng chứng là đứng im ở chuột, không phải cảm giác sợ [S11]','hạnh nhân không phải “trung tâm sợ hãi” [S4]; theo hướng kiến tạo, nó báo điều đáng chú ý [S8]']);
+NG(960,600,270);for(const x of [930,990]){E(x-16,634,32,32,W,{w:4});E(x-5,645,10,10,I,{s:0})}E(948,672,24,26,I,{s:0});
+for(const s of [-1,1])L(960+s*70,770,960+s*52,690,I,14);
+TB(760,510,400,80,'“Nguy hiểm!”',40);

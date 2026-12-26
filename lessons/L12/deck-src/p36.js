@@ -1,0 +1,10 @@
+S('PAGE',36,DEM,C4,X4,'Mỗi nhóm điều trị tác động vào đâu trong mạch?','Bảng này không xếp hạng, không khuyến nghị. Cột cuối: rối loạn mà nhóm đó được nghiên cứu.','Nguồn: [S2][S3][S4], ghi rõ ở từng hàng',{k:1});
+[['Nhóm tác động',96,650],['Đích trong mạch',770,540],['Được nghiên cứu ở',1334,490]].forEach(([t,x,w])=>(R(x,222,w,52,X4,{r:8,s:W,w:3}),T(x,226,w,44,t,28,W,{b:1,c:1})));
+[['Ức chế thu hồi serotonin (SSRI),\nhoặc cả noradrenaline (SNRI)','Chất dẫn truyền ở khớp thần kinh','Trầm cảm, lo âu [S2][S3]'],['Ức chế enzyme phân hủy\nmonoamine (MAOI)','Tăng serotonin,\nnoradrenaline, dopamine','Trầm cảm [S2]'],['Tăng ức chế GABA-A (benzodiazepine)','Giảm đáp ứng của hạnh nhân','Lo âu [S3]'],['Ổn định khí sắc','Giảm dẫn truyền kích thích, tăng ức chế','Lưỡng cực [S2]'],['Nhận thức hành vi (CBT)\nvà phơi nhiễm','Nhận thức, hạnh nhân, dập tắt sợ','Trầm cảm, lo âu, PTSD\n[S2][S3][S4]'],['Sốc điện (ECT), kích thích não sâu (DBS), từ xuyên sọ (rTMS)','Mạch viền–vỏ, vỏ trước trán','Trầm cảm kháng điều trị [S2]']].forEach(([a,b,c],i)=>{const y=286+i*110;R(96,y,1728,98,i%2?'#E3EEF3':W,{r:10});R(96,y,110,98,i%2?'#C3D8E2':MAY,{r:10});T(224,y+6,520,86,a,29,I,{b:1});T(790,y+6,520,86,b,29);T(1354,y+6,460,86,c,29)});
+const c=(i,x,y,d,f)=>E(x-d/2,286+i*110+y-d/2,d,d,f,{w:4});
+c(0,132,34,24,ST);c(0,170,34,24,NA);c(0,132,68,24,ST);c(0,170,68,24,NA);
+R(122,436,58,18,'#8FA8AC',{r:4,w:4});xx(130,424,42);
+nv(1,151,594,84);
+L(118,690,184,690,I,6);L(151,690,151,642,I,6);c(3,124,56,20,NG);c(3,178,56,20,AT);
+nguoi(151,816,80,'#A9B2E0');
+R(116,858,70,62,'#E3CFC9',{r:30,w:4});L(166,846,142,886,ST,9,{a:1,z:20});

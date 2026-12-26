@@ -1,0 +1,11 @@
+Z(8,1,1,'Sáu lớp vải: lớp 4 là cửa vào, lớp 5 và 6 là cửa ra','Phần lớn vỏ não có sáu lớp, đánh số từ ngoài vào trong.','[S1] [S2]. Sơ đồ minh hoạ');
+const c=['#E9E2FB','#CDBFF5','#CDBFF5',TD,VO,VO];
+c.forEach((f,i)=>{R(560,240+i*114,420,114,f,{r:0});TB(576,260+i*114,74,74,''+(i+1),46,I);TB(680,250+i*114,270,94,i?'●  ●  ●':'●',50,I)});
+TL(96,236,390,120,'rất ít thân tế bào, chủ yếu đầu sợi',34);
+TL(96,400,330,130,'gửi và nhận với vùng vỏ gần đó',34,'#CDBFF5');Y(430,468,560,468,'#CDBFF5',12,{b:1});
+TL(96,582,330,114,'nhận tín hiệu từ đồi thị, ở sâu trong não (L07)',31,TD);Y(430,639,560,639,TD,14);
+TL(96,740,330,150,'gửi tín hiệu\nra khỏi vỏ',34,VO);Y(560,810,430,810,VO,14);
+const s=(x,t,h,g)=>{let y=330;h.forEach((k,i)=>{R(x,y,270,k,c[[0,1,3,4][i]],{r:0,w:4});TB(x,y,270,k,['1','2, 3','4','5, 6'][i]+(k>150?': '+g:''),34,I);y+=k});TB(x-60,234,390,92,t,36)};
+s(1130,'Vỏ cảm giác:\nlớp 4 dày',[50,110,180,100],'nhận nhiều');
+s(1490,'Vỏ vận động:\nlớp 5, 6 dày',[50,110,44,236],'gửi nhiều');
+T(1070,800,754,130,'Độ dày đổi theo việc của vùng [S2]. Nơron cùng một cột dọc thường đáp ứng cùng loại kích thích [S2].',32,W);

@@ -1,0 +1,10 @@
+Z(18,2,1,'Thích: khoái cảm lúc đã nhận được','Thích (liking) được đo bằng nét mặt và cái lưỡi, ở trẻ nhỏ và động vật [S2].','[S2] [S10]');
+DN(960,250,960,866,740,TH,.45);
+E(750,370,420,420,'#FFE3CF',{s:W});for(const x of [850,1030])V(x+20,520,34,200,340,I,10);
+V(960,600,100,20,160,I,12);R(925,690,90,110,TH,{r:44});
+E(910,800,120,120,RE,{s:W});
+[[96,250,'nét mặt vui',820,500],[96,430,'động tác thè lưỡi',918,735],[96,610,'tốc độ liếm',912,820]].forEach(([x,y,t,a,b])=>{B(x,y,440,130,W,t,42);const e=Math.hypot(a-536,b-y-65);L(536,y+65,a-(a-536)*34/e,b-(b-y-65)*34/e,W,18);Y(536,y+65,a,b,I,8)});
+T(1300,250,524,60,'“Thích” khác “muốn”',42,TH,{b:1});
+T(1300,316,524,200,'Muốn nhiều không nhất thiết là thích nhiều; cấu trúc lo hai việc cũng khác nhau [S2]',37,W);
+T(1300,560,524,60,'Có thể vô thức',42,TH,{b:1});
+T(1300,626,524,200,'Phản ứng “thích” có thể xảy ra mà người đó không nhận ra [S10]',37,W);

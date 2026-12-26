@@ -1,0 +1,10 @@
+S('PAGE',4,DEM,C1,X1,'Bốn trạm đo, cùng một câu hỏi','Mỗi trạm là một nhóm rối loạn. Đứng trong trạm: vùng não được nói đến nhiều nhất.','Nguồn: [S2][S3][S4][S10]. Chung một vùng không có nghĩa là chung nguyên nhân',{k:1});
+const k=(i,c,a,q,l,b)=>{const x=96+i*440;GG(x-10,218,428,130,3,c);R(x+14,330,380,356,W,{r:0});T(x+20,338,368,56,a,35,I,{b:1,c:1});R(x+34,400,340,176,MAY,{r:8,w:4});q.forEach((n,j)=>nv(n,x+204+(j-(q.length-1)/2)*(q.length>2?104:140),572,140));T(x+24,582,360,40,l,26,'#3E565A',{c:1});T(x+24,620,360,58,b,30,I,{b:1,c:1})};
+k(0,X2,'Trầm cảm',[2,1],'Chất được nghiên cứu','Nhóm monoamine');
+k(1,X2,'Lưỡng cực',[2,1,0],'Điều được nghiên cứu','Phần thưởng');
+k(2,X3,'Lo âu',[1,2],'Chất được nghiên cứu','GABA');
+k(3,X3,'PTSD',[0,1,2],'Chất được nghiên cứu','Noradrenaline');
+R(60,686,1800,14,'#5C8A9C',{s:0,r:7});
+[[0,HM,'Hải mã'],[1,HN,'Hạnh nhân'],[2,VT,'Vỏ trước trán']].forEach(([i,c,t],j)=>{const x=96+[0,250,540][j];R(x,722,36,36,c,{r:i==1?18:8,w:4,s:W});T(x+50,714,260,52,t,29,W,{b:1})});
+T(950,714,874,52,'Monoamine: serotonin, noradrenaline. GABA: chất ức chế chính',28,'#DCEBE9',{r:1});
+B(96,786,1728,150,NG,'Ở nhóm người đã có chẩn đoán, nghiên cứu thấy gì ở vùng não, ở chất dẫn truyền và ở gen?\nĐiều đó chứng minh được đến đâu?',36);

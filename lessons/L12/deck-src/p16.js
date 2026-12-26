@@ -1,0 +1,11 @@
+S('PAGE',16,DEM,C2,X2,'Serotonin tăng sớm, triệu chứng đổi muộn: vì sao?','SSRI: nhóm thuốc chặn thu hồi serotonin. Synapse: khớp thần kinh.','Nguồn: [S2][S7][S8]. Độ dài hai thanh chỉ là minh họa, không theo tỷ lệ',{k:1});
+R(96,226,1728,330,W);tem(1540,246,0);
+T(124,246,560,84,'Serotonin ở khe synapse\ncó thể tăng',32,ST,{b:1});R(700,256,110,64,ST,{r:10});T(830,250,420,76,'trong vòng một giờ',36,ST,{b:1});
+T(124,360,560,84,'Triệu chứng thường\nmới cải thiện',32,VT,{b:1});R(700,370,820,64,VT,{r:10});T(1540,364,270,76,'sau vài tuần',36,VT,{b:1});
+L(830,470,1500,470,I,6,{a:1,b:1,z:24});T(830,482,670,60,'độ trễ: cơ chế tác dụng chính xác chưa rõ',32,I,{b:1,c:1});
+T(96,580,1000,52,'Ba hướng giải thích, đều ở mức giả thuyết',36,W,{b:1});tem(1584,582,1);
+const k=(x,w,a,b,c)=>{R(x,650,w,292,'#D3DCE0');T(x+178,668,w-200,96,a,33,I,{b:1});T(x+178,770,w-200,160,b,30,I,{t:1});};
+k(96,540,'Xử lý cảm xúc\nđổi sớm','Thay đổi sớm trong xử lý cảm xúc và xã hội [S7]');k(676,520,'Tính dẻo thần kinh','neural plasticity [S7]');k(1236,588,'Sinh khớp thần kinh','Duman, Aghajanian. Có thí nghiệm tiền lâm sàng, thường trên động vật [S8]');
+nguoi(180,880,160,'#A9B2E0');
+L(716,850,770,720,VT,12);L(770,720,826,850,VT,12);L(716,850,826,850,VT,12);[[716,850],[770,720],[826,850]].forEach(([x,y])=>E(x-22,y-22,44,44,VT1));
+R(1264,690,60,90,AT1,{r:20});R(1264,820,60,90,AT1,{r:20});[0,1,2].forEach(i=>{R(1322,700+i*66,60,44,AT,{r:14,w:4})});L(1294,780,1294,820,AT,16);

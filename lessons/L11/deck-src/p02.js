@@ -1,0 +1,10 @@
+S('PAGE',2,KEM,'MỤC LỤC',I,'Mục lục','Bốn mảng ghép thành bức tranh của bài. Màu số ở đây là màu nhãn chương ở đầu mỗi trang.','');
+const p=(x,y,w,h,c,n,a,b,t)=>{R(x,y,w,h,W,{r:8,sh:8});R(x+26,y+26,84,84,c,{r:8});T(x+26,y+26,84,84,''+n,52,W,{b:1,c:1});T(x+130,y+22,t-130,92,a,34,I,{b:1});T(x+28,y+130,t-30,h-146,b,30,I,{t:1})};
+p(96,222,980,346,X1,1,'Loại trí nhớ và củng cố','Các loại trí nhớ, ba giai đoạn của một ký ức, hải mã, vỏ não và giấc ngủ',640);
+kg(780,262,46,HOA);
+p(1100,222,724,346,X2,2,'Hạnh nhân và vỏ trước trán','Vì sao điều xúc động được nhớ lâu; giữ, điều khiển và kiềm chế ký ức',430);
+tho(1,1614,528,160,{t:0});tho(2,1744,528,160,{t:0});
+p(96,594,724,346,X3,3,'Ký ức sợ, tái củng cố, ký ức chói','Học và dập tắt; nhớ lại có thể dễ sửa; sống động không có nghĩa là chính xác',470);
+kg(612,660,50,'rrs/rss/sss');
+p(844,594,980,346,X4,4,'Căng thẳng,\nsang chấn và hiểu lầm','Căng thẳng và sang chấn trong trí nhớ, hiểu lầm thường gặp, điều cần nhớ',680);
+nguoi(1660,922,230,'#A9B7E0');R(1560,612,90,78,VU,{r:10});T(1560,612,90,78,'?',52,I,{b:1,c:1});

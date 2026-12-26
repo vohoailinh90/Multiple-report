@@ -1,0 +1,12 @@
+Z(6,1,1,'Vỏ não: một tấm mỏng gấp nếp, phủ ngoài não','“Cortex”, tên Latin của vỏ não, nghĩa là vỏ cây [S1].','[S1] [S2] [S4]. Sơ đồ minh hoạ, không đúng tỷ lệ');
+for(let i=0;i<4;i++)R(96+i*245,330,245,600,VO,{r:100});
+for(let i=0;i<4;i++)R(156+i*245,394,125,400,W,{r:60});
+R(96,670,980,266,W,{r:0});
+TB(96,336,245,54,'hồi',34,I);TB(526,216,120,44,'rãnh',34);Y(586,262,586,348);
+TB(140,690,900,60,'CHẤT TRẮNG',40,I);T(140,750,900,150,'các sợi trục (dây dẫn của nơron) bọc myelin,\nlớp chất béo cách điện; mang tín hiệu đi xa',34,I,{c:1});
+TL(1200,236,624,60,'Vỏ não là CHẤT XÁM',42,VO);T(1200,296,624,96,'thân tế bào thần kinh (nơron) và kết nối tầm ngắn',34,W);
+Y(1190,340,1052,440);
+TL(1200,424,624,96,'Hồi: gờ nổi.\nRãnh: chỗ lõm giữa hai hồi.',36);
+R(1200,560,624,370,VO);
+for(let i=0;i<3;i++)E(1240,740-i*56,200,90,TD);
+TB(1460,580,340,110,'dày khoảng\n2–4 mm [S1]',42,I);T(1460,700,340,210,'như chồng hai hoặc ba đồng xu mười xu, theo NINDS (viện thần kinh Hoa Kỳ) [S4]',30,I,{c:1});

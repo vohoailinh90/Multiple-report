@@ -1,0 +1,12 @@
+S('PAGE',4,'#E3F1EE',CG(1),X[1],'Người bệnh đau thật, bác sĩ không thấy tổn thương','Cuối thế kỷ XIX, nhiều người liệt, co giật, mất tiếng mà khám không ra tổn thương tương ứng.','Nguồn: [S2][S15]. Hai bờ và khoảng trống là so sánh của bài');
+const g=x=>R(x,580,690,366,X[1],{r:0});R(786,700,348,246,I,{r:0,s:0});
+g(96);g(1134);R(96,560,690,34,'#7DB8A9',{r:0});R(1134,560,690,34,'#7DB8A9',{r:0});
+divan(150,564,.95);ghe(1310,564,.98);
+chi([323,362,420,300,560,330,700,400,860,470,1040,440,1190,340,1320,268,1375,276]);
+B(400,222,330,66,QS,'Đau thật, sợ thật',30);
+E(1498,318,22,22,W,{w:4});E(1526,296,30,30,W,{w:4});R(1562,222,262,172,W,{r:26});T(1574,232,238,152,'Có sách giải phẫu, mà không thấy gì để chỉ vào',28,I,{b:1,c:1});
+T(796,540,328,150,'KHOẢNG TRỐNG',38,X[1],{b:1,c:1});
+T(860,710,200,140,'≠',110,W,{b:1,c:1});T(800,846,320,80,'Hai câu hỏi\nkhác nhau',30,W,{b:1,c:1});
+[[96,1,'Người bệnh trải qua điều gì, ta nghe được gì?','Bắt đầu được ngay: ngồi xuống và nghe.'],[1134,2,'Điều gì gây ra triệu chứng?','Cần dữ liệu để loại trừ lời giải thích khác.']].forEach(([x,n,a,b],i)=>{SO(x+76,666,n,i?GT:QS,44);T(x+146,612,520,110,a,36,W,{b:1});T(x+146,724,520,80,b,28,'#D6EFEA',{t:1})});
+T(1164,808,640,130,'Tên cũ là hysteria. DSM-III của Mỹ bỏ tên "hysterical neurosis" năm 1980 [S15]. Nay không dùng để gọi ai.',28,W);
+T(126,830,500,100,'Nghe chăm chú không tự động cho ra nguyên nhân đúng.',28,W);

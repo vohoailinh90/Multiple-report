@@ -1,0 +1,10 @@
+S('PAGE',5,KEM,CG(2),X[2],'Ba người, ba phần việc trên cùng một sợi chỉ','Không ai phát minh mọi thứ từ đầu. Trước Freud, nhiều người đã quan tâm tới đời sống ngoài ý thức.','Nguồn: [S1][S2][S3][S5]. Phân biệt đóng góp theo tư liệu, không phải cuộc thi');
+R(76,236,22,486,GO,{r:4});R(1822,236,22,486,GO,{r:4});
+chi([87,262,300,296,520,284,740,300,960,286,1180,300,1400,284,1620,298,1833,262],{m:4,w:12});
+const a=[[96,'Jean-Martin Charcot','TẠO BỐI CẢNH','Nghiên cứu hysteria và thôi miên ở Paris','charcot',CH,W,-2],[536,'Josef Breuer','ĐEM KINH NGHIỆM','Điều trị Anna O., cùng viết sách năm 1895','breuer',BR,I,1],[976,'Sigmund Freud','DỰNG HỆ THỐNG','Phát triển khái niệm và kỹ thuật tiếp theo','freud',FR,W,-1]];
+a.forEach(([x,n,t,b,m,c,z])=>{R(x+52,310,304,400,W,{r:6,sh:8});M(x+66,324,276,340,FI[m],{r:2,w:3});T(x+60,666,288,42,n,26,I,{b:1,c:1});for(const d of [120,264])R(x+d,274,22,62,GO,{r:4,w:4});
+B(x+14,728,380,62,c,t,30,z,{r:10});T(x+14,800,380,84,b,28,I,{t:1,c:1})});
+R(1468,310,304,400,'#F1E4D0',{r:6,d:1});for(const d of [1536,1680])R(d,274,22,62,GO,{r:4,w:4});
+E(1570,372,100,108,'#CDB99B');R(1530,490,180,150,'#CDB99B',{r:60});T(1570,372,100,108,'?',64,I,{b:1,c:1});T(1476,666,288,42,'Ít được kể tên',26,I,{b:1,c:1});
+B(1430,728,380,62,W,'NGƯỜI BỆNH',30,I,{r:10,d:1});T(1430,800,380,84,'Và người phiên dịch,\nbiên tập, truyền bá',28,I,{t:1,c:1});
+T(96,906,1570,40,'Ảnh: NLM; tác giả không rõ, 1897; Max Halberstadt, khoảng 1921. Wikimedia Commons, phạm vi công cộng',22,'#5A4A44');

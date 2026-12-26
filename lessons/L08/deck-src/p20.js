@@ -1,5 +1,5 @@
 Z(20,2,1,'Trên vỏ não, đôi môi chiếm chỗ nhiều hơn cả thân','“Người lùn cảm giác”: bản đồ vẽ theo độ nhạy, không theo kích thước.','[S1] [S2] [S10]. Hai mảnh bên phải: minh hoạ, không theo tỷ lệ');
-R(96,222,690,680,W);M(104,230,674,664,'file_2RV9CRKZRM880AA8RT6Y45YKPK',{s:W,w:1,fit:'contain'});
+R(96,222,690,680,W);M(104,230,674,664,'file_49HZQ5NCJ8933SHF6H6946N9AG',{s:W,w:1,fit:'contain'});
 T(96,904,1100,40,'Hình: Wikipedia, CC BY-SA theo sách; Hove & Martinez, Hình 17 (chương 2.6)',24,W);
 const m=(a,b,c,d)=>{const e=Math.hypot(c-a,d-b);L(a,b,c-(c-a)*34/e,d-(d-b)*34/e,W,20);Y(a,b,c,d,NH,10)};
 B(860,236,220,80,DI,'thân',38);m(860,276,430,276);

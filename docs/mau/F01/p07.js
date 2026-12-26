@@ -1,0 +1,16 @@
+S('PAGE',7,TOI,CG(3),X[3],'Nút thắt chìm xuống, rồi ló ra ở chỗ khác','Năm bước do bài dựng lại từ các bài giảng của Freud. Đi theo sợi chỉ.','Nguồn: [S3][S4]. Tái dựng để giảng dạy, chưa được xác nhận là cơ chế sinh học',{k:1});
+R(0,220,1920,310,'#F3DCCF',{s:0,r:0});L(0,530,1920,530,GO,12);
+T(96,478,420,44,'TRONG Ý THỨC',26,FR,{b:1});T(96,546,420,44,'NGOÀI Ý THỨC',26,'#FFB9A8',{b:1});
+ghe(1590,526,.86);
+chi([0,410,140,440,300,420,440,436,560,600,660,690,760,700],{w:13});
+chi([1010,690,1130,700,1240,640,1320,480,1440,380,1540,300,1645,272],{w:13});
+nut(885,680,140,TOI);
+const k=(x,y,n)=>{E(x-32,y-32,64,64,TH);T(x-32,y-32,64,64,''+n,34,I,{b:1,c:1})};
+k(300,420,1);k(536,560,2);k(1296,530,4);k(1500,330,5);
+const t=(x,y,w,a,b,c,o)=>{T(x,y,w,48,a,34,c,Object.assign({b:1},o));T(x,y+48,w,76,b,28,c,Object.assign({t:1},o))};
+t(96,240,620,'Khó chấp nhận','Một mong muốn hay ý nghĩ trái với điều ta cho phép ở mình',I);
+t(96,626,440,'Bị đẩy xuống','Dồn nén (repression): bị loại\nkhỏi ý thức, không hẳn do cố ý',W);
+E(605,846,64,64,TH);T(605,846,64,64,'3',34,I,{b:1,c:1});t(690,826,540,'Vẫn còn đó','Không nhận ra, nhưng được cho là vẫn gây ảnh hưởng',W);
+t(1330,570,494,'Ló ra gián tiếp','Qua lời kể, sự lặp lại,\nnhững chỗ khó nói',W);
+t(880,240,560,'Cùng dò lại ý nghĩa','Hai người cùng tìm ý nghĩa; người bệnh đồng ý vẫn chưa chứng minh là đúng',I);
+R(1330,750,494,150,GT,{s:W,r:14});T(1346,760,462,60,'MÔ HÌNH GIẢ ĐỊNH',38,I,{b:1,c:1});T(1346,820,462,70,'Đề xuất của Freud, không phải sự thật đã kiểm chứng',26,I,{c:1});

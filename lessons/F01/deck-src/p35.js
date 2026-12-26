@@ -1,0 +1,5 @@
+S('PAGE',35,TOI,CG(5),X[5],'Sáu điều cần nhớ, gỡ ra từ một sợi chỉ','Lần theo chỉ, từ nút 1 tới nút 6.','Nguồn: [S1][S2][S3][S6][S7][S8]',{k:1});
+const Y=[282,512,742];
+chi([0,240,60,270,142,282,560,276,1026,282,1500,276,1790,300,1850,400,1780,496,1500,516,1026,512,560,518,200,512,70,560,50,640,80,720,142,742,560,736,1026,742,1500,738,1920,744],{w:12});
+[[0,0,'Bắt đầu từ một vấn đề thật','Người bệnh đau khổ mà y học lúc đó chưa giải thích được [S1][S2]'],[1,0,'Nhiều người cùng góp','Charcot, Breuer, Freud và người bệnh. Anna O. là ca của Breuer [S1][S2]'],[1,1,'Đổi kỹ thuật vì gặp trở ngại','Thôi miên, thúc hỏi, rồi liên tưởng tự do [S3]'],[0,1,'Mô hình là giả thuyết','Mong muốn khó chấp nhận, xung đột, dồn nén, triệu chứng thay thế [S3]'],[0,2,'Hai cặp năm','Giải mộng: viết 1899, ghi 1900 [S6]. Clark: nói 1909, in 1910 [S7]'],[1,2,'Có ích chưa phải là đúng','Trị liệu hiện đại có bằng chứng; điều đó không xác nhận toàn bộ học thuyết [S8]']].forEach(([c,r,a,b],i)=>{const x=142+c*884,y=Y[r];SO(x,y,i+1,GT,46);
+T(x+66,y+18,760,54,a,38,'#FFB9A8',{b:1});T(x+66,y+74,740,90,b,30,W,{t:1})});

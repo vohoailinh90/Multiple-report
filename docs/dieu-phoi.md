@@ -65,8 +65,9 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | L00 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
 | L17 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
 | L07 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
-| F01 | viết | `claude/lesson-F01` | phiên Freud | giao | 2026-12-26 |
-| A01 | viết | `claude/lesson-A01` | phiên Adler–Jung | giao | 2026-12-26 |
+| F01 | viết | `claude/lesson-F01` | session_01CcCX9pmC… | xong | 2026-12-26 |
+| F02 | viết | `claude/lesson-F02` | session_01CcCX9pmC… | đang làm | 2026-12-26 |
+| A01 | viết | `claude/lesson-A01` | session_01CcCX9rkQ… | đang làm | 2026-12-26 |
 
 Ghi chú: L11–L14 do phiên điều phối giao viết và phản biện (hai phiên phản biện chỉ đọc mỗi bài, không cần khoá); chưa có file khoá vì chúng viết trước khi có công cụ này.
 Mỗi bài đi qua một PR riêng, lần lượt L11 → L14; sau khi gộp mới dựng deck.

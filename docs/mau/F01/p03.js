@@ -1,0 +1,12 @@
+S('PAGE',3,'#E3F1EE',CG(1),X[1],'Người bệnh đau thật, bác sĩ chưa giải thích được','Cuối thế kỷ XIX, giữa hai bên có một khoảng trống. Freud, bác sĩ thần kinh, bước vào đó.','Nguồn: [S1][S5]. Hai câu hỏi: cách bài này phân tích');
+const g=(x)=>R(x,580,690,366,'#0B6E69',{r:0});R(786,700,348,246,I,{r:0,s:0});
+g(96);g(1134);R(96,560,690,34,'#7DB8A9',{r:0});R(1134,560,690,34,'#7DB8A9',{r:0});
+divan(150,564,.95);ghe(1330,564,.98);
+chi([323,362,420,300,560,330,700,400,860,470,1040,440,1210,340,1340,268,1395,276]);
+B(400,226,250,64,QS,'Đau khổ thật',30);
+E(1522,318,22,22,W,{w:4});E(1552,296,30,30,W,{w:4});R(1590,226,234,160,W,{r:26});T(1600,236,214,140,'Nhìn dây thần kinh vẫn khó giải thích',28,I,{b:1,c:1});
+T(800,520,320,110,'KHOẢNG TRỐNG\nGIẢI THÍCH',34,X[1],{b:1,c:1});
+T(860,710,200,140,'≠',110,W,{b:1,c:1});T(800,846,320,80,'Hai câu hỏi\nkhác nhau',30,W,{b:1,c:1});
+[[96,'1','Có thể lắng nghe điều gì từ trải nghiệm người bệnh?','Định hướng để tìm hiểu'],[1134,'2','Cơ chế nào gây ra\ntriệu chứng?','Cần dữ liệu để phân biệt']].forEach(([x,n,a,b],i)=>{E(x+30,630,92,92,i?GT:QS);T(x+30,630,92,92,n,48,I,{b:1,c:1});T(x+146,612,520,140,a,38,W,{b:1});T(x+146,762,520,90,b,30,'#D6EFEA',{t:1})});
+T(126,860,640,76,'Lắng nghe có giá trị, nhưng chưa đủ để chứng minh cơ chế.',28,W);
+T(1164,812,640,126,'Thời đó gọi là hysteria: tên cũ cho các chứng như liệt, co giật mà bác sĩ không tìm ra tổn thương. Nay không dùng để gán cho ai.',27,W);

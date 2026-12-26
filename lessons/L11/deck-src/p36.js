@@ -1,0 +1,11 @@
+S('PAGE',36,I,C3,X3,'Dùng tái củng cố để sửa ký ức sợ ở người: chưa rõ','Bằng chứng còn tranh luận, chưa kết luận chắc.','Nguồn: [S13][S14][S15][S18]',{k:1});
+R(620,240,680,560,VU,{r:10,s:W});
+[[640,260,'a'],[1120,260,'p'],[640,620,'g'],[1120,620,'y']].forEach(([x,y,c])=>R(x,y,160,160,MK[c],{r:14}));
+R(820,260,280,160,MK.p,{r:14});R(820,620,280,160,MK.a,{r:14});R(640,440,160,160,MK.y,{r:14});R(1120,440,160,160,MK.g,{r:14});
+R(820,440,280,160,I,{d:1,s:W,r:14});T(820,440,280,160,'?',120,W,{f:1,c:1});
+const q=(x,y,h,a,b,f)=>{R(x,y,480,h,f);T(x+22,y+12,436,56,a,34,I,{b:1});T(x+22,y+70,436,h-80,b,35,I,{t:1})};
+q(96,240,270,'Kết quả Schiller','Bị đặt dấu hỏi nghiêm trọng sau báo cáo kiểm chứng.',MK.p);
+q(1344,240,270,'Hướng propranolol','Có thêm bằng chứng, nhưng không đồng nhất.',MK.g);
+q(96,540,260,'Đừng đi quá xa','Chalkia không nói tái củng cố không tồn tại ở người.',W);
+q(1344,540,260,'Câu hỏi còn mở','Có sửa được ký ức sợ ở người hay không?',W);
+dau(96,846,2,'SUY LUẬN CỦA NGƯỜI VIẾT');T(596,832,1228,80,'Rút từ các bản tóm tắt và phụ lục. Đừng dùng trang này để kết luận về điều trị.',32,W,{b:1});

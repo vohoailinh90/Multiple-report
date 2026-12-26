@@ -1,0 +1,10 @@
+S('PAGE',17,KEM,C2,X2,'Từ xúc động đến củng cố mạnh hơn, qua hạnh nhân','Chuỗi do các bài tổng quan mô tả, chủ yếu dựng từ nghiên cứu ở động vật.','Nguồn: [S2][S5][S6]. Cấu trúc các nhân: xem bài L07');
+L(420,440,533,440,NA,34,{a:1,z:80});
+E(110,310,300,260,NA1);T(130,340,260,200,'Trải nghiệm xúc động',40,I,{b:1,c:1});
+R(540,316,330,248,NA);T(556,326,298,228,'Hormone căng thẳng và noradrenaline',36,W,{b:1,c:1});
+L(884,440,1016,440,NA,34,{a:1,z:80});
+tho(1,1140,590,340,{t:0});T(980,596,320,90,'Hạnh nhân, phức hợp đáy bên (BLA)',30,I,{b:1,c:1});
+[['Nhân đuôi',250],['Nhân accumbens',404],['Vỏ não',558]].forEach(([t,y])=>{L(1266,440,1486,y+61,HN,18,{a:1,z:48});R(1496,y,328,122,VN,{sh:8});T(1512,y+8,296,106,t,34,I,{b:1,c:1})});
+R(96,716,880,226,W,{sh:8});T(122,726,560,206,'Ở vùng nhận, củng cố có thể mạnh hơn. Hạnh nhân chủ yếu chỉnh độ mạnh củng cố.',34,I,{b:1});kg(706,740,48,'ppp/pyp/ppp');
+dau(1010,722,0,'CHỦ YẾU Ở ĐỘNG VẬT');T(1010,774,814,80,'Cách làm: tiêm hormone, thuốc sau huấn luyện; hoặc làm tổn thương chọn lọc từng nhân.',28,I,{t:1});
+dau(1010,866,2,'VÍ DỤ CỦA NGƯỜI VIẾT');T(1430,852,394,90,'Xe lao ra: chưa ai đo trong chính tình huống này.',28,I);

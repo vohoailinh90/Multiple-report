@@ -1,0 +1,10 @@
+S('PAGE',8,I,C1,X1,'Trí nhớ làm việc: vừa cầm khay vừa xoay mảnh','Tạm giữ và thao tác thông tin, cần cho học tập và suy luận.','Nguồn: [S1]. Dãy 7-2-9 là ví dụ minh họa của người viết',{k:1});
+R(96,860,1728,16,'#5FA39E',{s:0,r:8});
+tho(2,300,860,470,{t:0,g:W});
+R(480,640,1310,26,VT,{r:6,s:W,w:4});L(410,650,490,650,W,24);
+const o=(x,y,n,c)=>{R(x,y,120,120,c,{r:14});T(x,y,120,120,n,72,I,{b:1,c:1})},a=['7','2','9'],c=[MK.a,MK.p,MK.y];
+a.forEach((n,i)=>{o(520+i*140,506,n,c[i]);o(1330+i*140,506,a[2-i],c[2-i])});
+L(966,566,1322,566,W,12,{a:1,z:40});T(950,486,330,60,'xoay lại',36,W,{b:1,c:1});
+R(480,240,460,220,W);T(504,250,412,200,'Nhắc xuôi: chỉ giữ.\nChủ yếu đo\ntrí nhớ ngắn hạn.',33,I,{b:1});
+R(1290,240,500,220,W);T(1314,250,452,200,'Nhắc ngược:\ngiữ rồi thao tác.\nĐo trí nhớ làm việc.',33,I,{b:1});
+R(480,700,1310,120,SAN,{s:W,w:3});T(510,708,1250,104,'Hiệu suất nhắc ngược liên quan đến trí tuệ linh hoạt. Khay chỉ tạm giữ, không phải kho dài hạn.',32,W);

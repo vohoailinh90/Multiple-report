@@ -1,0 +1,10 @@
+S('PAGE',12,I,C1,X1,'Dây nối hải mã yếu dần, dây trong vỏ não mạnh dần','Mô hình củng cố chuẩn (standard consolidation model): đọc hình từ trái sang phải.','Nguồn: [S3][S8]',{k:1});
+R(96,222,740,720,W,{r:8});M(114,236,704,694,'file_1C5S7X2PT196QTZ9PNZNRQJTFW',{fit:'contain',s:W,w:1,r:0});
+const c='#1D4FB8';T(150,298,280,44,'LÚC ĐẦU',30,c,{b:1,c:1});T(530,298,280,44,'VỀ SAU',30,c,{b:1,c:1});
+const t=(y,h,f,a,b,k)=>{R(920,y,904,h,f);T(948,y+12,848,50,a,35,k,{b:1});T(948,y+64,848,h-74,b,31,k,{t:1})};
+t(226,196,VN,'Vỏ não (cortical modules)','Mỗi mô-đun giữ một đặc điểm: hình ảnh, âm thanh, liên kết giữa vật và bối cảnh.',I);
+t(446,150,W,'Dây đỏ giữa các mô-đun','Mạnh lên theo thời gian.',I);
+t(620,150,HM,'Hải mã (hippocampus)','Lúc đầu tích hợp, buộc các mảnh. Dây xám: yếu đi.',I);
+L(918,330,832,390,VN,9,{a:1,z:30});L(918,520,702,488,'#E63200',9,{a:1,z:30});L(918,700,782,716,HM,9,{a:1,z:30});
+dau(920,800,3,'MỘT MÔ HÌNH, ĐƯỢC GỌI LÀ CHIẾM ƯU THẾ');
+T(920,858,904,88,'Hình: Hove & Martinez, Hình 13 (chương 8.5), CC BY-NC-SA 4.0; điều chỉnh từ Frankland & Bontempi (2005).',24,'#DCEBE9');

@@ -1,0 +1,11 @@
+S('PAGE',10,I,C1,X1,'Hải mã gắn đồ vật với nơi chốn và thời điểm','Giáo trình gọi là gắn quan hệ (relational binding). Tranh khảm là so sánh.','Nguồn: [S2]. Vị trí hải mã và ca H.M.: xem bài L07',{k:1});
+R(96,240,470,330,W);[0,1,2,3].forEach(i=>{R(136+i*98,274,92,180,'#9DB7C4',{r:4});R(196+i*98,354,12,30,I,{r:3,s:0})});T(116,470,430,86,'Dãy tủ khóa',38,I,{b:1,c:1});
+R(1354,240,470,330,W);[0,1,2].forEach(i=>R(1424,264+i*64,330,58,i==2?MK.y:'#D9DEDC',{r:0}));T(1424,392,330,58,'Tầng một',30,I,{b:1,c:1});T(1374,470,430,86,'Bối cảnh: ở đâu, lúc nào',34,I,{b:1,c:1});
+L(566,460,850,460,HM,22);L(1070,460,1354,460,HM,22);
+tho(0,960,660,360,{t:0,g:W});
+T(590,226,740,90,'Ví dụ của giáo trình:\nvào tòa nhà mới tìm phòng học',30,W,{c:1});
+R(96,600,640,140,HM);T(120,608,592,124,'Về sau, gợi lại bối cảnh có thể gợi ra ký ức.',36,I,{b:1});
+R(1184,600,640,140,SAN,{s:W,w:4});T(1208,608,592,124,'Khung mới hơn: gắn một mục với nhiều dạng bối cảnh.',32,W,{b:1});
+T(96,762,1728,46,'Không làm một mình. Cùng quan trọng cho củng cố và lưu ký ức tường thuật:',31,W,{b:1});
+['Hải mã','Vỏ nội khứu','Vỏ cạnh khứu','Vỏ cạnh hải mã'].forEach((t,i)=>B(96+i*300,820,280,110,i?VN:HM,t,32));
+PP([1302,820,1322,820,1322,930,1302,930],W,5);T(1346,812,478,126,'thùy thái dương trong (medial temporal lobe)',32,W,{b:1});

@@ -1,0 +1,11 @@
+S('PAGE',25,'#F1E9F7',CG(3),X[3],'Hai lời kể về cùng một kết quả','Hai nguồn lệch nhau thì ghi cả hai.','Nguồn: [S1][S2]. Ảnh: Halberstadt, khoảng 1921, Wikimedia Commons, công cộng');
+R(96,226,800,264,W,{sh:8});M(116,246,166,224,FI.freud,{r:6});
+TX(306,244,570,'Lời Freud [S2]','Nhớ lại một cảnh bên giường bệnh, tay phải hết liệt, việc điều trị kết thúc.',I,{k:FR,z:38,q:32,h:170});
+R(1024,226,800,264,W,{sh:8});mai(1044,250,180,62,GO);R(1044,312,180,18,GO,{r:0});for(let i=0;i<4;i++)R(1052+i*46,330,26,110,HG,{r:0});R(1038,440,192,22,GO,{r:0});
+TX(1254,244,560,'Library of Congress [S1]','Breuer điều trị không thành công như ông và Freud tuyên bố.',I,{k:X[3],z:38,q:32,h:170});
+SO(960,358,'≠',TH,50,W);
+chi([96,580,300,574,900,588,1500,574,1824,582],{w:12});T(96,508,400,44,'VỀ SAU [S1]',30,X[3],{b:1});
+[[180,'Vượt qua được các triệu chứng'],[730,'Làm công tác xã hội với nhiều đổi mới'],[1290,'Là một lãnh đạo phong trào phụ nữ ở Đức']].forEach(([x,t])=>{got(x,580,50);T(x-60,612,480,80,t,30,I,{t:1,b:1})});
+R(96,716,560,214,W,{d:1});T(122,728,508,50,'ĐỪNG VIẾT',32,'#A32A22',{b:1});T(122,780,508,130,'"Anna O. được chữa khỏi nhờ trò chuyện."',34,I,{t:1});X2(616,752,16,'#A32A22');
+L(666,822,716,822,X[3],12,{a:1,z:32});
+R(756,716,1068,214,KC,{sh:8});T(786,728,1000,50,'NÊN VIẾT',32,I,{b:1});T(786,780,1010,140,'"Theo Breuer và Freud, một số triệu chứng giảm sau khi cô kể lại; đánh giá lịch sử sau này cho rằng kết quả kém hơn lời kể."',34,I,{t:1});

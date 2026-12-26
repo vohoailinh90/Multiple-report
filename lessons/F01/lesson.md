@@ -96,7 +96,7 @@ So với Janet, nét riêng của Freud hiện rõ. Theo lời Freud, Janet cho 
 
 ## Từ thôi miên đến liên tưởng tự do
 
-Con đường này có bốn chặng. Mỗi chặng bắt đầu từ một trở ngại.
+Con đường này có bốn chặng. Từ chặng hai trở đi, lần đổi nào cũng do gặp trở ngại.
 
 **Chặng 1. Thôi miên và thanh tẩy.** Breuer đưa người bệnh vào trạng thái **thôi miên** (hypnosis) để họ nhớ lại lúc triệu chứng bắt đầu và để cảm xúc bộc lộ. Cách này được gọi là phương pháp thanh tẩy (cathartic method). Theo Freud, chỉ nhắc lại sự việc thì không đủ: nếu cảm xúc không xuất hiện, việc kể lại không có tác dụng [S2].
 
@@ -235,7 +235,7 @@ Một tổng quan năm 2023 dùng tiêu chí mới hơn, xem lại các phân t�
 
 Khi đọc, nhớ hai điều. Hai tổng quan này có chung một số tác giả, nên không hoàn toàn độc lập [S8][S9]. Và các con số nói về nhóm người, không cho biết cách nào hợp với riêng bạn.
 
-**Câu hỏi về cơ chế: vì sao có tác dụng?** Đây là phần yếu hơn. Tổng quan năm 2023 thấy sự hiểu ra về bản thân (insight) và quan hệ hợp tác với nhà trị liệu có liên quan tới kết quả. Nhưng nhiều mối liên quan mới chỉ là tương quan, và các tác giả viết rằng cần nghiên cứu thêm xem điều gì thật sự thay đổi trước [S8]. Điều này không phải là phép kiểm tra học thuyết dồn nén của Freud. **Trị liệu có ích không chứng minh rằng lý thuyết Freud là đúng.** So sánh của bài: một món gia truyền có thể ngon, dù lời giải thích vì sao nó ngon là sai.
+**Câu hỏi về cơ chế: vì sao có tác dụng?** Đây là phần yếu hơn. Tổng quan năm 2023 thấy sự hiểu ra về bản thân (insight) và quan hệ hợp tác với nhà trị liệu có liên quan tới kết quả. Vài nghiên cứu thấy người bệnh hiểu mình hơn trước, rồi mới đỡ hơn. Nhưng nhiều mối liên quan mới chỉ là tương quan, và các tác giả cho rằng cần nghiên cứu thêm về thứ tự trước sau [S8]. Điều này không phải là phép kiểm tra học thuyết dồn nén của Freud. **Trị liệu có ích không chứng minh rằng lý thuyết Freud là đúng.** So sánh của bài: một món gia truyền có thể ngon, dù lời giải thích vì sao nó ngon là sai.
 
 **Câu hỏi về ký ức bị dồn nén: đang có tranh cãi mạnh.** Freud tin ký ức bị quên không mất và có thể gọi về [S3]. Một bài tổng quan năm 2019 của các nhà nghiên cứu trí nhớ phê phán ý tưởng ký ức sang chấn bị dồn nén hoàn toàn rồi được khôi phục nguyên vẹn. Họ nêu ba ý [S10]:
 

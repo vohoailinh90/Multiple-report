@@ -1,0 +1,12 @@
+S('PAGE',20,'#23122F',CG(3),X[3],'Ba lối ra của một mong muốn khó chấp nhận','Mục tiêu của trị liệu, theo Freud, là cho xung đột một lối ra tốt hơn.','Nguồn: [S3]',{k:1});
+nut(300,500,130,'#23122F',26,42);
+for(const [y,m] of [[340,390],[570,520],[800,680]])chi([425,m==390?450:m==520?510:575,520,m,620,y,744,y],{w:12});
+T(120,660,380,50,'XUNG ĐỘT',36,'#FFB9A8',{b:1,c:1});
+const g=(y,x,c,a,b)=>{R(x,y,1824-x,204,c,{s:W,r:16});TX(x+250,y+26,1540-x,a,b,W,{z:42,q:34,h:120})};
+g(238,750,'#2A4FA3','Chấp nhận','Toàn bộ, hoặc chỉ một phần.');
+g(468,750,'#6B3A8E','Hướng sang mục tiêu cao hơn','Freud gọi là thăng hoa (sublimation).');
+g(698,750,CH,'Từ chối có ý thức','Biết rõ mình muốn gì, và quyết định không làm.');
+R(800,262,130,156,'#0C1D45',{s:W,r:4});R(800,262,56,156,GO,{s:W,r:4});E(836,334,14,14,I,{s:0});
+for(let i=0;i<4;i++)R(796+i*38,626-i*38,38,26+i*38,GO,{s:W,r:0,w:4});
+G(790,718,166,166,8,'#A32A22',{s:W,a:22.5});T(790,718,166,166,'KHÔNG',30,W,{b:1,c:1});
+R(96,736,430,190,'#3A2149',{s:HG,d:1});T(116,750,390,90,'"Freud khuyên cứ làm điều mình muốn"',30,W,{c:1,b:1});B(191,850,240,60,'#A32A22','HIỂU SAI',30,W,{s:W,r:10});

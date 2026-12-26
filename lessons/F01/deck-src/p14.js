@@ -1,0 +1,5 @@
+S('PAGE',14,'#101C3D',CG(2),X[2],'Bốn bóng người sau câu chuyện quen thuộc','Bỏ họ ra thì câu chuyện chỉ còn một nhân vật chính.','Nguồn: [S1][S2][S3][S7]. Bóng người là hình minh hoạ',{k:1});
+chi([0,560,150,470,400,420,760,530,1000,430,1250,410,1700,565,1850,595,1868,670,1780,735,1300,690,1100,800,860,700,480,730,220,800,0,760],{w:12});
+[[96,232,QS,'Pierre Janet','Học trò của Charcot, người đầu tiên thử đi sâu vào tâm lý của hysteria. Freud và Breuer theo gương ông [S3]'],[976,232,GT,'Hippolyte Bernheim','Đối thủ của Charcot. Ông cho rằng hysteria là sản phẩm của ám thị [S1]'],[96,596,KC,'Hall và Chase','G. Stanley Hall mời Freud sang Mỹ; học trò của ông, Harry W. Chase, dịch các bài giảng [S7]'],[976,596,HG,'Người bệnh','Chính Anna O. đặt tên "talking cure", tức chữa bằng trò chuyện [S2]']].forEach(([x,y,c,a,b],i)=>{
+E(x,y+20,270,270,c,{s:W});if(i==2){ng(x+96,y+272,1.15,'#26344F',{f:'#26344F'});ng(x+184,y+280,1,'#3D4F70',{f:'#3D4F70'})}else ng(x+135,y+280,1.4,i==3?FR:'#26344F',{f:i==3?'#5B3526':'#26344F'});
+R(x+296,y+10,i%2?552:544,300,'#1B2B57',{s:c,r:18});T(x+326,y+24,490,54,a,38,c,{b:1});T(x+326,y+82,500,216,b,30,W,{t:1})});

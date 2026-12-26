@@ -1,0 +1,11 @@
+S('PAGE',6,KEM,CG(1),X[1],'Vô thức đã có người quan tâm trước Freud','Ông không xây từ con số không: nền nhà đã có, Freud dựng thêm tầng.','Nguồn: [S1][S2]. Ngôi nhà là so sánh của bài');
+R(0,900,1920,40,'#D8C9AE',{s:0,r:0});
+mai(396,224,828,176,'#FFFFFF',{d:1});T(610,296,400,96,'Làm sao biết ý nghĩa ấy đúng?',30,'#A32A22',{b:1,c:1});
+const f=(y,h,c,t,b)=>{R(430,y,760,h,c,{r:0});TX(460,y+12,700,t,b,W,{c:1,h:84})};
+f(400,146,FR,'Tầng 2: kỹ thuật','Cách dò ra ý nghĩa của xung đột [S1]');
+f(546,160,'#93294A','Tầng 1: cách hiểu mới','Hành vi có vẻ vô nghĩa diễn tả xung đột vô thức [S1]');
+R(360,706,900,196,'#B7A390',{r:0});for(let i=1;i<6;i++)L(360+i*150,706,360+i*150,730,I,4);for(let i=0;i<6;i++)L(435+i*150,878,435+i*150,900,I,4);
+T(390,732,840,56,'NỀN CÓ SẴN',38,I,{b:1,c:1});T(390,786,840,88,'Nhiều bác sĩ, nhà văn, triết gia cuối thế kỷ XIX đã quan tâm tới vô thức [S1]',28,I,{t:1,c:1});
+T(96,430,190,220,'FREUD XÂY THÊM',38,FR,{b:1});L(300,470,404,470,FR,9,{a:1});L(300,626,404,626,FR,9,{a:1});L(300,470,300,626,FR,9);
+R(1330,400,494,500,'#E3F1EE',{sh:8});SO(1384,454,'?',GT,34);T(1436,416,370,76,'Ám thị sau thôi miên',32,X[1],{b:1});
+[['Lúc bị thôi miên, nhận một mệnh lệnh',QS],['Lúc tỉnh, vẫn làm theo mệnh lệnh',QS],['Không biết vì sao mình làm [S2]',GT]].forEach(([t,c],i)=>{B(1360,508+i*128,434,96,c,t,28,I,{r:14});if(i<2)L(1577,606+i*128,1577,614+i*128,TH,9,{a:1,z:20})});

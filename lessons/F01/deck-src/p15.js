@@ -1,0 +1,10 @@
+S('PAGE',15,KEM,CG(2),X[2],'Mỗi lần gặp tường, Freud đổi cách làm','Bốn chặng. Từ chặng hai, lần đổi nào cũng do gặp trở ngại.','Nguồn: [S1][S2][S3][S4]. Bức tường là hình ảnh so sánh của bài');
+R(96,640,1728,14,GO,{r:0,s:0});
+xoan(300,430,130,2,12);L(430,430,650,430,TH,11);
+tuong(672,364,6);got(652,430,46);
+A(800,400,150,225,320,X[2],10,{a:1,z:32});
+ng(1130,640,1.9,'#5FA39E',{m:1});R(1172,320,240,70,FR,{r:20});R(1090,326,130,52,DA,{r:24});
+A(1390,390,140,228,316,X[2],10,{a:1,z:32});
+divan(1424,640,.68);
+chi([1528,494,1560,420,1530,350,1570,290,1650,330,1730,350,1824,250],{w:10,m:3});
+[[96,'THÔI MIÊN (hypnosis)','Nhớ lại lúc triệu chứng bắt đầu, để cảm xúc bộc lộ: thanh tẩy (cathartic) [S2]',CH,W],[534,'BỨC TƯỜNG','Freud không thích thôi miên, và không thôi miên được tất cả [S3]',W,I],[972,'THÚC HỎI','Đặt tay lên trán, quả quyết là họ còn biết. Chỉ hiệu quả vài lần đầu [S3][S4]',BR,I],[1410,'LIÊN TƯỞNG TỰ DO','(free association) Nói mọi ý vừa xuất hiện, kể cả thấy vô nghĩa [S4]',FR,W]].forEach(([x,a,b,c,z],i)=>{R(x,676,414,250,c,{r:16,sh:8});T(x+22,692,384,64,(i+1)+'. '+a,29,z,{b:1});T(x+22,768,372,150,b,28,z,{t:1})});

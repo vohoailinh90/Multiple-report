@@ -1,0 +1,12 @@
+S('PAGE',27,'#EAF3E3',CG(4),X[4],'Đổi chủ đề: hỏi thêm, đừng dán nhãn','Nam nói rất hăng về kỹ thuật, nhưng lảng đi khi được hỏi về một lần thuyết trình thất bại.','Tình huống giả định của bài, không phải ca bệnh thật');
+R(96,226,900,404,W,{r:16});
+R(116,560,860,50,'#D9D3C8',{r:0,s:0});ng(236,590,1.9,'#5FA39E',{m:1});T(160,500,150,50,'Nam',34,W,{b:1,c:1});
+chi([238,392,340,380,470,330,560,340,600,420,660,520,780,540,900,540],{w:13,a:1,z:36});
+B(690,250,280,110,HG,'Lần thuyết trình thất bại',32);X2(660,305,15,'#A32A22');
+B(690,420,280,76,QS,'Chuyện khác',32);
+B(366,496,250,96,QS,'THẤY ĐƯỢC: đổi một lần',28);
+T(96,654,900,50,'VÌ SAO? CHƯA BIẾT. CÓ THỂ LÀ',32,X[4],{b:1});
+[['Tránh cảm giác xấu hổ',96,714,440],['Không muốn nói chuyện riêng ở chỗ làm',556,714,440],['Thấy câu hỏi lạc đề',96,832,440],['Cuộc họp sắp hết giờ',556,832,440]].forEach(([t,x,y,w])=>B(x,y,w,102,GT,t,30,I,{r:14}));
+R(1050,226,774,170,W,{d:1,r:30});T(1080,238,600,46,'DÁN NHÃN',30,'#A32A22',{b:1});T(1080,288,700,90,'"Bạn đang chống cự."',44,I,{b:1});X2(1770,270,18,'#A32A22');
+R(1050,430,774,290,X[4],{r:30,sh:8,sc:'#A9C79C'});T(1080,444,600,46,'HỎI THÊM',30,GT,{b:1});T(1080,494,714,130,'"Bạn có muốn nói thêm về lần đó không?"',44,W,{b:1,t:1});T(1080,634,714,70,'Và chấp nhận câu trả lời "không".',32,'#D6EFEA');
+T(1050,760,774,160,'Người bệnh đã đồng ý tham gia một cuộc trị liệu. Đồng nghiệp thì không.',36,X[4],{b:1});

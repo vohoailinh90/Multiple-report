@@ -1,0 +1,11 @@
+S('PAGE',33,'#14301A',CG(4),X[4],'Ký ức bị dồn nén: hai phía còn tranh luận','Freud tin ký ức bị quên không mất và có thể gọi về [S3]. Nay ý này bị tranh cãi mạnh.','Nguồn: [S3][S10]',{k:1});
+R(96,226,1000,560,'#1F4526',{s:GT,r:16});TX(126,238,940,'PHÍA PHÊ PHÁN (tổng quan 2019) [S10]','Phần cốt lõi của sự kiện sang chấn thường được nhớ khá rõ.',W,{k:GT,q:30,h:50});
+T(126,352,940,80,'Gợi ý có thể tạo ký ức sai. Thí nghiệm họ dẫn: ba lần phỏng vấn gợi ý một chuyện bịa, bị lạc trong trung tâm mua sắm lúc nhỏ.',28,W,{t:1});
+const b=(y,p,t,c)=>{R(126,y,700,72,'#0E2413',{s:W,r:8});R(126,y,7*p,72,c,{s:W,r:8});T(850,y-6,230,84,p+'%',68,c,{f:1});T(126,y+78,940,40,t,28,W)};
+b(458,25,'6 người, tức 25%, tin rằng chuyện bịa ấy có thật',GT);
+b(616,58,'người trả lời khảo sát vẫn tin ở mức nào đó vào ký ức bị dồn nén',HG);
+R(1140,226,684,560,'#1F4526',{s:QS,r:16});T(1170,234,624,56,'PHÍA BẢO VỆ [S10]',34,QS,{b:1});
+T(1170,296,624,130,'Một số nhà nghiên cứu bảo vệ khái niệm quên do phân ly (dissociative amnesia).',30,W,{t:1});
+R(1180,434,200,150,QS,{s:W,r:6});R(1180,434,26,150,X[2],{s:W,r:4});T(1212,444,162,130,'DSM-5',40,I,{b:1,c:1});T(1404,444,390,130,'Khái niệm này vẫn có trong sổ tay chẩn đoán',30,W);
+T(1170,612,624,164,'Khác nhau: lâu không nghĩ tới chuyện buồn rồi nhớ lại khi có gì gợi nhắc, và dồn nén toàn bộ ký ức.',30,'#D6EFEA',{t:1});
+B(96,814,1728,122,'#EAF3E3','Không phải lý do để gạt đi lời kể của người từng trải. Và đừng cố "đào" ký ức.',38,I,{s:W,r:14});

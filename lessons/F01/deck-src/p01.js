@@ -1,0 +1,15 @@
+P='PAGE';update(P,{background:TOI});
+R(0,870,1920,210,DAM,{s:0,r:0});L(0,870,1920,870,HG,6);
+T(96,54,520,44,'Tâm lý học · Bài F01',30,HG,{b:1});
+T(96,108,1130,200,'Cuộc đời Freud và lịch sử\nra đời phân tâm học',74,W,{f:1});
+T(96,318,1080,130,'Một cách lắng nghe người bệnh đã trở thành một học thuyết về tâm trí như thế nào, và phần nào còn phải kiểm chứng?',34,HG);
+R(1340,100,480,640,FR,{r:90,s:HG});M(1408,150,344,464,FI.freud,{s:HG});
+R(1310,660,540,170,FR,{r:30,s:HG});R(1262,560,104,290,'#93294A',{r:44,s:HG});R(1794,560,104,290,'#93294A',{r:44,s:HG});
+R(1300,850,40,34,GO,{r:4,s:HG});R(1820,850,40,34,GO,{r:4,s:HG});
+T(1376,672,410,146,'Phân tâm học: cách trò chuyện để chữa bệnh, cũng là một học thuyết về tâm trí',28,W,{c:1});
+divan(96,872,.92,HG);
+chi([263,677,330,560,430,500,560,515,690,540,820,512,950,540,1080,508,1210,535,1314,516],{w:13});
+[['QUAN SÁT',QS,550,515],['GIẢ THUYẾT',GT,815,513],['KIỂM CHỨNG',KC,1080,508]].forEach(([t,c,x,y])=>{L(x,y,x,y+60,TH,7);got(x,y,42);B(x-122,y+56,244,72,c,t,28,I,{s:HG,r:14})});
+ong(1314,474,74,92,TH,HG);
+T(96,900,1500,50,'Sợi chỉ lời nói: từ miệng người kể tới tai người nghe. Đây là hình gợi nhớ của bài.',30,W,{b:1});
+T(96,960,1500,72,'Tài liệu giáo dục, không phải lời khuyên y tế.\nẢnh: Max Halberstadt, khoảng 1921, Wikimedia Commons, phạm vi công cộng',24,HG,{t:1});

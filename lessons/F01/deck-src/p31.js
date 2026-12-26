@@ -1,0 +1,11 @@
+S('PAGE',31,'#EAF3E3',CG(4),X[4],'Trị liệu tâm động học có bằng chứng về hiệu quả','Tâm động học (psychodynamic therapy): nhóm trị liệu hiện đại có nguồn gốc từ phân tâm học.','Nguồn: [S8][S9]. Hai tổng quan có chung một số tác giả');
+T(96,206,460,204,'2.173',160,X[4],{f:1});T(560,250,370,130,'người lớn, trong 33 nghiên cứu, Cochrane 2014 [S9]',32,I,{b:1});
+for(let i=0;i<33;i++)R(96+(i%11)*74,416+(i/11|0)*74,56,60,KC,{r:4,w:4});
+T(96,644,820,120,'Nhóm trị liệu ngắn hạn đỡ hơn nhóm chờ, chăm sóc thông thường hoặc điều trị tối thiểu, ở ngắn hạn và trung hạn.',30,I,{t:1});
+B(96,784,800,148,GT,'KẾT LUẬN TẠM THỜI: vài kết quả dài hạn không còn ý nghĩa thống kê, chất lượng không đều',30,I,{r:14});
+R(980,226,844,706,W,{sh:8});T(1010,238,790,54,'Tổng quan 2023: bằng chứng tới mức nào? [S8]',31,X[4],{b:1});
+L(1010,700,1794,700,I,6);
+R(1050,380,330,320,X[4],{r:0});T(1050,308,330,64,'MỨC CAO',38,X[4],{f:1,c:1});T(1066,396,298,290,'Trầm cảm; rối loạn triệu chứng cơ thể',34,W,{b:1,c:1});
+R(1430,500,330,200,'#8DBB79',{r:0});T(1430,428,330,64,'MỨC VỪA',38,X[4],{f:1,c:1});T(1446,512,298,178,'Lo âu; rối loạn nhân cách',34,I,{b:1,c:1});
+T(1010,716,784,100,'So với trị liệu tích cực khác: hiệu quả tương đương, bằng chứng mức vừa.',30,I,{b:1,t:1});
+T(1010,820,784,100,'Con số nói về nhóm người, không cho biết cách nào hợp với riêng bạn.',30,I,{t:1});

@@ -1,0 +1,11 @@
+S('PAGE',9,'#0B2E2C',CG(1),X[1],'Từ phòng khách ở Vienna tới Đại học Clark','Tám năm: từ một nhóm nhỏ ở nhà Freud tới giảng đường nước Mỹ.','Nguồn: [S7][S13]',{k:1});
+chi([0,840,60,790,200,690,330,640,470,560,640,500,820,470,960,440,1100,470],{w:14});
+mai(96,570,200,90,GO,{s:HG});R(116,660,160,110,HG,{r:4,s:HG});R(176,696,44,74,FR,{r:3,w:3});R(132,676,30,34,GT,{r:3,w:3});R(232,676,30,34,GT,{r:3,w:3});
+E(440,330,400,340,X[1],{s:HG});
+for(let i=0;i<40;i++)E(500+(i%8)*36,400+(i/8|0)*42,26,26,DA,{s:0});
+M(1090,232,734,500,CLARK,{s:HG});
+TX(96,774,330,'1902','Nhóm nhỏ họp tối thứ Tư ở nhà Freud [S13]',W,{k:'#FFB9A8',z:40});
+TX(450,684,510,'Tháng 4/1908','Hội nghị quốc tế đầu tiên, ở Salzburg: khoảng 40 người từ 5 nước [S7]',W,{k:'#FFB9A8',z:40});
+TX(1090,742,734,'7–11/9/1909','Freud giảng năm bài trong năm ngày, bằng tiếng Đức [S7]. Ông đứng ở hàng đầu trong ảnh.',W,{k:'#FFB9A8',z:40,h:80});
+B(1090,882,560,60,GT,'NÓI NĂM 1909, IN NĂM 1910',32,I,{r:30});
+AC(906,'Đại học Clark, 1909, tác giả không rõ',1,980);

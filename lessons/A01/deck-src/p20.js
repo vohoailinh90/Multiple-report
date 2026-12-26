@@ -1,0 +1,6 @@
+Z(20,'#162F45',2,'Ba thứ hay bị nhầm với cảm thức cộng đồng','Đây là cách bài giới hạn khái niệm để tránh dùng sai, không phải lời Adler.','Cách bài giới hạn khái niệm. Khái niệm gốc: [S4]',1);
+const t=[['Không phải hướng ngoại','Người ít nói, lặng lẽ sửa chỗ sai cho cả nhóm,\nvẫn đang góp phần.'],['Không phải chiều đám đông','Hùa theo để bắt nạt một người không phải là\nquan tâm tới con người.'],['Không phải thước đo đạo đức','Có khi chính nơi ấy, nơi đang phân biệt đối xử,\nmới có vấn đề.']];
+t.forEach(([a,b],i)=>{const y=226+i*240;R(96+i*70,y,1500,216,['#24506E','#2B5F80','#336F93'][i],{r:26,s:V});T(520+i*70,y+22,1040,60,a,42,W,{f:1});T(520+i*70,y+88,1040,110,b,33,W,{t:1})});
+ng(230,430,.72,NGOI,'#E8B23A');R(284,360,130,12,GO,{r:2});R(330,322,70,36,W,{r:3,w:4});R(400,372,12,56,GO,{r:0});
+for(let i=0;i<3;i++){R(178+i*50,540,42,120,'#8D99A0',{r:20,s:V,w:4});E(178+i*50,488,48,52,'#2A2A33',{s:V,w:4});E(188+i*50,496,38,42,DD,{s:0})}ng(356,672,.68,CHI,'#8D99A0',{h:'#2A2A33',b:1});ng(470,672,.6,DUNG,'#C75C5C',{f:-1,b:-1,e:6});
+R(256,770,270,64,KE,{r:4});for(let j=1;j<10;j+=2)L(256+j*27,772,256+j*27,790,I,3);L(300,740,480,866,W,12);L(480,740,300,866,W,12);L(300,740,480,866,'#D7263D',7);L(480,740,300,866,'#D7263D',7);

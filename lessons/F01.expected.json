@@ -1,0 +1,62 @@
+{
+  "id": "F01",
+  "title": "Cuộc đời Freud và lịch sử ra đời phân tâm học",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Bối cảnh: y học cuối thế kỷ XIX và một bác sĩ thần kinh",
+    "Các bước ngoặt trong đời Freud",
+    "Charcot, Breuer, Freud: ai đóng góp điều gì",
+    "Từ thôi miên đến liên tưởng tự do",
+    "Cơ chế Freud đề xuất: xung đột, dồn nén, triệu chứng",
+    "Ca Anna O.: đọc như một người nghiên cứu",
+    "Ba tình huống đời thường và cách vận dụng",
+    "Khoa học hôm nay nói gì",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.loc.gov/exhibits/freud/freud02.html",
+    "https://psychclassics.yorku.ca/Freud/Origin/origin1.htm",
+    "https://psychclassics.yorku.ca/Freud/Origin/origin2.htm"
+  ],
+  "key_terms": [
+    "phân tâm học",
+    "psychoanalysis",
+    "thôi miên",
+    "hypnosis",
+    "liên tưởng tự do",
+    "free association",
+    "dồn nén",
+    "repression",
+    "Charcot",
+    "Breuer",
+    "Anna O."
+  ],
+  "min_words": 3500,
+  "max_words": 9000,
+  "min_citations": 20,
+  "min_independent_sources": 7,
+  "min_layouts": 8,
+  "section_min_slides": 3,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 30,
+    "max": 45
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "A01",
+  "title": "Cuộc đời Adler và sự khác biệt với Freud",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Từ bác sĩ ở Vienna đến một trường phái riêng",
+    "Vì sao Adler rời nhóm của Freud",
+    "Con người là một chỉnh thể có mục tiêu",
+    "Vượt khó khác với vượt lên trên người khác",
+    "Cảm thức cộng đồng",
+    "Đặt Adler cạnh Freud",
+    "Ba tình huống và một ca giả định",
+    "Khoa học hôm nay nói gì về thứ tự sinh",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://geschichte.univie.ac.at/de/personen/alfred-adler",
+    "https://doi.org/10.1073/pnas.1506451112",
+    "https://doi.org/10.1073/pnas.2416709121"
+  ],
+  "key_terms": [
+    "Tâm lý học cá nhân",
+    "Individual Psychology",
+    "cảm thức cộng đồng",
+    "social interest",
+    "mặc cảm tự ti",
+    "inferiority",
+    "lối sống",
+    "thứ tự sinh",
+    "birth order"
+  ],
+  "min_words": 3500,
+  "max_words": 9000,
+  "min_citations": 20,
+  "min_independent_sources": 7,
+  "min_layouts": 8,
+  "section_min_slides": 3,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 30,
+    "max": 45
+  }
+}

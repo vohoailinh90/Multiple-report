@@ -1,0 +1,60 @@
+{
+  "id": "F02",
+  "title": "Ý thức, tiền ý thức và vô thức theo Freud",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Vì sao cần hơn một nghĩa của vô thức",
+    "Ba miền: ý thức, tiền ý thức, vô thức",
+    "Hai lý do khiến một điều không được nhận biết",
+    "Cơ chế động lực Freud đề xuất",
+    "Đừng trộn với id, ego, superego",
+    "Ba tình huống từ dễ tới khó",
+    "Một ca giả định: lời giải thích vô thức đã đủ chưa",
+    "Vô thức trong khoa học nhận thức hôm nay",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://psychclassics.yorku.ca/Freud/Dreams/dreams7a.htm",
+    "https://www.freudedition.net/en/werke/note-unconscious-psycho-analysis/druckschrift-1",
+    "https://doi.org/10.1126/science.3629249"
+  ],
+  "key_terms": [
+    "ý thức",
+    "conscious",
+    "tiền ý thức",
+    "preconscious",
+    "vô thức",
+    "unconscious",
+    "vô thức nhận thức",
+    "cognitive unconscious",
+    "dồn nén"
+  ],
+  "min_words": 3500,
+  "max_words": 9000,
+  "min_citations": 20,
+  "min_independent_sources": 7,
+  "min_layouts": 8,
+  "section_min_slides": 3,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 30,
+    "max": 45
+  }
+}

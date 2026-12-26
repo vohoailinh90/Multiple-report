@@ -1,5 +1,5 @@
 S('PAGE',12,I,C1,X1,'Dây nối hải mã yếu dần, dây trong vỏ não mạnh dần','Mô hình củng cố chuẩn (standard consolidation model): đọc hình từ trái sang phải.','Nguồn: [S3][S8]',{k:1});
-R(96,222,740,720,W,{r:8});M(114,236,704,694,'file_579HE2SQCP9RYB972DNKTT9443',{fit:'contain',s:W,w:1,r:0});
+R(96,222,740,720,W,{r:8});M(114,236,704,694,'file_1C5S7X2PT196QTZ9PNZNRQJTFW',{fit:'contain',s:W,w:1,r:0});
 const c='#1D4FB8';T(150,298,280,44,'LÚC ĐẦU',30,c,{b:1,c:1});T(530,298,280,44,'VỀ SAU',30,c,{b:1,c:1});
 const t=(y,h,f,a,b,k)=>{R(920,y,904,h,f);T(948,y+12,848,50,a,35,k,{b:1});T(948,y+64,848,h-74,b,31,k,{t:1})};
 t(226,196,VN,'Vỏ não (cortical modules)','Mỗi mô-đun giữ một đặc điểm: hình ảnh, âm thanh, liên kết giữa vật và bối cảnh.',I);

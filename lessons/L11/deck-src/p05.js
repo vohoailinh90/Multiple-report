@@ -1,5 +1,5 @@
 S('PAGE',5,KEM,C1,X1,'Trí nhớ không phải một khối mà có nhiều nhánh','Đọc từ trên xuống. Chữ Anh là của hình gốc, chữ Việt màu xanh là nghĩa.','Nguồn: [S1]');
-R(96,222,1728,640,W);M(114,240,1692,542,'file_069KHXME3X87C85C4E17FE3M60',{fit:'contain',s:W,w:1,r:0});
+R(96,222,1728,640,W);M(114,240,1692,542,'file_6NA7BB047T8AWACKE57DY9CB2T',{fit:'contain',s:W,w:1,r:0});
 const c='#1D4FB8',t=(x,y,w,s,o)=>T(x,y,w,40,s,26,c,Object.assign({b:1,c:1},o));
 t(104,502,220,'Cảm giác');t(336,502,316,'Ngắn hạn, làm việc');t(1146,434,300,'Dài hạn',{c:0});
 T(440,556,236,76,'Tường thuật:\nkể ra được',26,c,{b:1,r:1});T(1522,556,290,76,'Không tường thuật:\nkhông cần ý thức',26,c,{b:1});

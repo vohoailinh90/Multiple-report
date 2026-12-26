@@ -1,5 +1,5 @@
 S('PAGE',19,KEM,C2,X2,'Hạnh nhân nằm ở đâu trên lát cắt này?','Tìm mảng tím có mũi tên đỏ. Đây là lát cắt đứng ngang (coronal) của não.','Nguồn: [S2]');
-R(96,222,670,720,W,{r:8});M(114,240,634,684,'file_0HP4B7G37F81TAWNS0KFGKH2FT',{fit:'contain',s:W,w:1,r:0});
+R(96,222,670,720,W,{r:8});M(114,240,634,684,'file_2VPFH8RCSC9MS9Y34AFFS20J4P',{fit:'contain',s:W,w:1,r:0});
 R(850,690,430,130,HN);T(868,698,394,114,'Hạnh nhân, tô tím',40,W,{b:1,c:1});L(846,762,586,774,HN,10,{a:1,z:32});
 tho(1,1590,846,190);
 R(850,232,974,150,W,{sh:8});T(876,240,922,134,'Nhãn gốc ở đáy hình, “Amygdaloid nucleus”, chính là hạnh nhân.',36,I);

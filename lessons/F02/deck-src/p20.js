@@ -7,4 +7,4 @@ den(1330,250,YT,{h:262,w:330,t:262,p:.5});anh(1230,350,200,204,1,1);ng(1560,560,
 [['TRƯỚC','Cái tên không có trong ý thức',TY],['GỢI Ý','Có người hỏi',W],['SAU','Minh nói ngay được tên',YT]].forEach(([a,b,c],i)=>{const x=96+i*592;R(x,612,544,112,c,{r:12});T(x+16,616,512,50,a,34,X[4],{f:1,c:1});T(x+16,664,512,50,b,32,I,{b:1,c:1})});
 B(96,760,420,178,TY,'Miền phù hợp:\ntiền ý thức',38);
 R(552,760,620,178,W,{r:14});TX(576,772,572,'Nếu Minh không nhớ ra?','Chỉ kết luận: "chưa nhớ ra trong lúc này". Có thể gợi ý chưa đủ.',I,{q:30});
-R(1208,760,616,178,'#F6D0C4',{r:14,d:1});TX(1232,772,500,'Suy quá mức','"Quên tên tức là có mâu thuẫn bị dồn nén."',I,{q:30,k:DO});X2(1776,806,18);
+R(1208,760,616,178,'#F6D0C4',{r:14,d:1});TX(1232,772,500,'Suy quá mức','"Quên tên tức là có\nmâu thuẫn bị dồn nén."',I,{q:30,k:DO});X2(1776,806,18);

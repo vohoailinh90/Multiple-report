@@ -9,7 +9,7 @@ const SO=(x,y,n,f=YT,r=32,c=I)=>{E(x-r,y-r,2*r,2*r,f);T(x-r,y-r,2*r,2*r,''+n,Mat
 const X2=(x,y,s,c=DO,w=9)=>{L(x-s,y-s,x+s,y+s,c,w);L(x+s,y-s,x-s,y+s,c,w)};
 const OK=(x,y,s,c,w=9)=>{L(x-s,y,x-s*.25,y+s*.7,c,w);L(x-s*.25,y+s*.7,x+s,y-s*.7,c,w)};
 const mai=(x,y,w,h,f,o)=>G(x-.0774*w,y,w/.866,h/.75,3,f,o);
-const AR=(a,b,c,d,k=I,w=13)=>L(a,b,c,d,k,w,{a:1,z:w*2.9});
+const AR=(a,b,c,d,k=I,w=13)=>{const z=w*2.9,l=Math.hypot(c-a,d-b);L(a,b,c+(c-a)/l*z/2,d+(d-b)/l*z/2,k,w,{a:1,z})};
 const ng=(x,y,u,f,o={})=>{const s=o.s||I,w=5*u,e=(a,b,p,q,c,z=0)=>E(x+a*u,y+b*u,p*u,q*u,c,{s:z?s:0,w});if(o.h)e(-50,-178,100,112,o.h,1);R(x-60*u,y-90*u,120*u,90*u,f,{r:42*u,w,s});e(-40,-166,80,84,DA,1);if(o.h)e(-38,-172,76,34,o.h);if(o.n){e(-22,-124,16,4,I);e(8,-124,16,4,I)}else{e(-20,-132,10,12,I);e(10,-132,10,12,I)}e(-10,-106,20,o.m?14:5,'#7A2B2B')};
 // cảnh trong khung ảnh: m=1 ảnh sáng (ý thức), 2 ảnh chờ (tiền ý thức), 3 âm bản (vô thức); k=0 núi, 1 người, 2 nhà
 const canh=(x,y,w,h,m,k=0,o={})=>{const c=['',['#2F5D50','#FFFFFF'],['#2E7F88','#DDF6F6'],[VT,'#8C78D6']][m],z={s:0};R(x,y,w,h,['',YT,TY,AB][m],{r:4,w:4,s:o.s});if(k==1){E(x+w/2-h*.17,y+h*.18,h*.34,h*.36,c[0],z);R(x+w/2-h*.32,y+h*.58,h*.64,h*.42-3,c[0],{s:0,r:h*.16})}else if(k==2){mai(x+w*.22,y+h*.16,w*.56,h*.32,c[0],z);R(x+w*.29,y+h*.5,w*.42,h*.5-3,c[0],{s:0,r:0});R(x+w*.44,y+h*.66,w*.12,h*.34-3,c[1],{s:0,r:0})}else{E(x+w*.66,y+h*.14,h*.24,h*.24,c[1],z);mai(x+w*.08,y+h*.34,w*.56,h*.66-3,c[0],z);mai(x+w*.44,y+h*.55,w*.48,h*.45-3,c[0],z)}};

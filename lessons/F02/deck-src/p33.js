@@ -1,6 +1,6 @@
 Q(33,6,1,'Tự kiểm tra: nhìn hình, trả lời năm câu','Quên câu nào, quay lại trang ghi bên cạnh. Đáp án có trong ghi chú của trang này.','Năm câu do bài đặt ra. Câu 5 dùng lại ca giả định của Linh');
 chi([0,240,480,262,960,268,1440,262,1920,240],{c:GO,w:8,m:3});
-const q=(x,y,w,n,t,p,c)=>{R(x,y,w,310,GI,{r:8,s:W});R(x+16,y+16,170,170,c||TY,{r:6,w:4});SO(x+232,y+50,n,YT,34);T(x+280,y+24,w-290,54,p,30,X[1],{b:1});if(w<600)T(x+206,y+86,w-216,226,t,30,I,{b:1,t:1});else T(x+206,y+92,w-226,210,t,34,I,{b:1,t:1})};
+const q=(x,y,w,n,t,p,c)=>{R(x,y,w,w<600?310:296,GI,{r:8,s:W});R(x+16,y+16,170,170,c||TY,{r:6,w:4});SO(x+232,y+50,n,YT,34);T(x+280,y+24,w-290,54,p,30,X[1],{b:1});if(w<600)T(x+206,y+86,w-216,226,t,30,I,{b:1,t:1});else T(x+206,y+92,w-226,210,t,34,I,{b:1,t:1})};
 q(96,300,544,1,'Bấm mã mở khóa rất nhanh, nhưng phải nhìn bàn phím mới đọc được số: có phải tiền ý thức?','Trang 21');
 q(688,300,544,2,'"Cái gì không được nhận biết thì bị dồn nén." Sai ở đâu?','Trang 5',MO);
 q(1280,300,544,3,'Trạm kiểm tra ứng với điều gì? Phép so sánh tráng ảnh dừng ở đâu?','Trang 8, 10, 15','#DCE8D0');

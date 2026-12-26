@@ -10,5 +10,5 @@ rao(572,690,130,160,{s:W});
 chi([560,470,760,496,960,502,1160,494,1360,462],{c:GO,w:7,m:3});
 anh(760,520,210,250,2,2,{k:1});anh(1010,522,210,250,2,0,{k:1});
 L(1360,756,1340,846,GO,16);L(1840,756,1860,846,GO,16);R(1300,736,600,28,GO,{r:4,s:W});anh(1440,410,320,324,1,1,{s:W});
-[[96,410,VT,'VÔ THỨC','bị ngăn lại'],[745,490,TY,'TIỀN Ý THỨC','gọi thì tới'],[1390,420,YT,'Ý THỨC','đang nhận biết']].forEach(([x,w,c,a,b])=>{R(x,862,w,92,c,{r:12,s:W});T(x,864,w,48,a,38,I,{f:1,c:1});T(x,908,w,40,b,30,I,{c:1})});
+[[96,410,VT,'VÔ THỨC','bị ngăn lại'],[745,490,TY,'TIỀN Ý THỨC','gọi thì tới'],[1390,420,YT,'Ý THỨC','đang nhận biết']].forEach(([x,w,c,a,b])=>{R(x,860,w,82,c,{r:12,s:W});T(x,861,w,46,a,38,I,{f:1,c:1});T(x,902,w,36,b,30,I,{c:1})});
 T(96,986,1560,70,'Phòng tối tráng ảnh: Freud dùng phép so sánh này năm 1912. Cách ghép chi tiết trong hình là của bài.\nTài liệu giáo dục, không phải lời khuyên y tế.',24,'#FFE3DB',{t:1});

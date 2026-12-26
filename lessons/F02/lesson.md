@@ -272,7 +272,7 @@ Ba mức này là cách xếp của bài, dựa trên các nguồn đã nêu.
 
 1. "Vô thức" có ít nhất ba nghĩa ở Freud: mô tả, động lực, hệ thống. Luôn hỏi: đang dùng nghĩa nào?
 2. Ý thức là điều đang nhận biết. Tiền ý thức là điều gọi thì tới. Vô thức theo nghĩa động lực là điều bị ngăn.
-3. Freud ví tâm trí với việc tráng ảnh: phim nào cũng qua âm bản, chỉ một số được in.
+3. Freud ví tâm trí với việc tráng ảnh: bức nào cũng qua âm bản, chỉ một số được in.
 4. Bị dồn nén chỉ là một phần của vô thức, theo chính Freud.
 5. Ba miền không phải ba vùng não, và không ghép một với một với id, ego, superego.
 6. Vô thức nhận thức là chuyện khác. Bằng chứng về nó không chứng minh dồn nén.

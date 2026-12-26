@@ -1,7 +1,7 @@
 S('PAGE',11,KEM,CG(2),X[2],'Ba người, ba phần việc trên cùng một sợi chỉ','Ở Clark, Freud nói công tạo ra phân tâm học không phải của ông, mà bắt đầu từ Breuer [S2].','Nguồn: [S1][S2][S3]');
 R(76,236,22,486,GO,{r:4});R(1822,236,22,486,GO,{r:4});
 chi([87,262,300,296,520,284,740,300,960,286,1180,300,1400,284,1620,298,1833,262],{m:4,w:12});
-const a=[[96,'Jean-Martin Charcot','TẠO BỐI CẢNH','Nghiên cứu hysteria và thôi miên ở Paris [S1][S3]','charcot',CH,W],[536,'Josef Breuer','ĐEM KINH NGHIỆM','Chữa cho Anna O., cùng viết sách năm 1895 [S1][S2]','breuer',BR,I],[976,'Sigmund Freud','DỰNG HỆ THỐNG','Đổi kỹ thuật, giải thích bằng xung đột và dồn nén [S3]','freud',FR,W]];
+const a=[[96,'Jean-Martin Charcot','TẠO BỐI CẢNH','Nghiên cứu hysteria và thôi miên ở Paris [S1][S3]','charcot',CH,W],[536,'Josef Breuer','ĐEM KINH NGHIỆM','Điều trị cho Anna O., cùng viết sách năm 1895 [S1][S2]','breuer',BR,I],[976,'Sigmund Freud','DỰNG HỆ THỐNG','Đổi kỹ thuật, giải thích bằng xung đột và dồn nén [S3]','freud',FR,W]];
 a.forEach(([x,n,t,b,m,c,z])=>{R(x+52,310,304,400,W,{r:6,sh:8});M(x+66,324,276,336,FI[m],{r:2,w:3});T(x+56,662,296,44,n,28,I,{b:1,c:1});for(const d of [120,264])R(x+d,274,22,62,GO,{r:4,w:4});
 B(x+14,728,380,62,c,t,30,z,{r:10});T(x+4,798,400,100,b,28,I,{t:1,c:1})});
 R(1468,310,304,400,'#F1E4D0',{r:6,d:1});for(const d of [1536,1680])R(d,274,22,62,GO,{r:4,w:4});

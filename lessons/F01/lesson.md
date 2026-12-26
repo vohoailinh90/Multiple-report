@@ -18,7 +18,7 @@ Bài này giữ ba câu hỏi luôn tách nhau:
 
 - **Quan sát:** người bệnh nói gì, triệu chứng thay đổi ra sao?
 - **Giả thuyết:** cơ chế nào được cho là đứng sau?
-- **Kiểm chứng:** bằng chứng nào cho thấy giả thuyết đúng, và cách chữa có giúp người bệnh không?
+- **Kiểm chứng**, gồm hai việc riêng: (a) giả thuyết có đúng không; (b) cách chữa có giúp người bệnh không. Trả lời được (b) chưa phải là trả lời (a).
 
 Phần lớn hiểu lầm về Freud đến từ việc trộn ba câu này làm một. Lắng nghe có thể là việc tốt mà lời giải thích vẫn sai. Một cách trị liệu có thể giúp nhiều người, mà học thuyết ban đầu vẫn chưa được chứng minh.
 
@@ -28,7 +28,7 @@ Ba miền ý thức sẽ học ở F02. So sánh Freud, Adler và Jung có ở L
 
 **Một nỗi đau thật, chưa có lời giải thích.** Cuối thế kỷ XIX, bác sĩ gặp nhiều người bị liệt, mất cảm giác, co giật hay mất tiếng, mà khám không thấy tổn thương tương ứng ở não hay cơ quan khác. Họ được xếp vào nhóm "hysteria". Đây là một thuật ngữ lịch sử. Tên gọi "hysterical neurosis" đã bị bỏ khỏi sổ tay chẩn đoán DSM-III của Mỹ năm 1980 [S15], và không nên dùng để gọi ai ngày nay.
 
-Trong bài giảng năm 1909, Freud mô tả thái độ của giới y khoa trước đó. Với bệnh não, bác sĩ có kiến thức giải phẫu để hiểu từng triệu chứng, dù thường không chữa được. Trước hysteria, kiến thức ấy bỏ rơi họ: họ đứng ngang hàng với người không học y. Theo lời Freud, điều đó làm nhiều bác sĩ khó chịu. Họ cho rằng người bệnh phóng đại hoặc giả vờ, rồi rút lại sự quan tâm [S2].
+Trong bài giảng năm 1909, Freud mô tả thái độ của giới y khoa trước đó. Với bệnh não, bác sĩ có kiến thức giải phẫu để hiểu từng triệu chứng, dù thường không chữa được. Trước hysteria, kiến thức ấy không giúp được gì; bác sĩ cũng bối rối như người không học y. Theo lời Freud, điều đó làm nhiều bác sĩ khó chịu. Họ cho rằng người bệnh phóng đại hoặc giả vờ, rồi rút lại sự quan tâm [S2].
 
 Hãy hình dung hai bờ của một khoảng trống. Bờ này là người bệnh: đau thật, sợ thật. Bờ kia là bác sĩ: có sách giải phẫu, nhưng không thấy gì để chỉ vào. (Đây là so sánh của bài.) Muốn bắc cầu, phải tách hai câu hỏi:
 
@@ -41,7 +41,7 @@ Câu đầu có thể bắt đầu ngay bằng cách ngồi xuống và nghe. C�
 
 Freud đến với tâm lý từ phòng khám. Chính ông nói rằng mình khác nhà tâm lý Pierre Janet ở điểm xuất phát: Janet đi từ nghiên cứu trong phòng thí nghiệm, còn ông đi từ nỗ lực chữa bệnh; nhu cầu thực tế thúc ông tiến lên [S3].
 
-**Vô thức đã có trước Freud.** Thư viện Quốc hội Mỹ mô tả ông như một trong nhiều bác sĩ, nhà văn và triết gia cuối thế kỷ XIX ngày càng quan tâm tới vô thức [S1]. Ông không nghĩ ra khái niệm này từ con số không. Ở thời ông, các thí nghiệm thôi miên cũng đã gợi ý rằng trong một người có thể có những nhóm ý nghĩ không biết gì về nhau. Freud dẫn ví dụ về ám thị sau thôi miên: một mệnh lệnh đưa ra lúc bị thôi miên được làm theo khi đã tỉnh, trong khi người ấy không biết vì sao mình làm [S2].
+**Vô thức đã có trước Freud.** Vô thức (unconscious), nói đơn giản, là phần tâm trí hoạt động mà ta không nhận ra. Thư viện Quốc hội Mỹ mô tả ông như một trong nhiều bác sĩ, nhà văn và triết gia cuối thế kỷ XIX ngày càng quan tâm tới vô thức [S1]. Ông không nghĩ ra khái niệm này từ con số không. Ở thời ông, các thí nghiệm thôi miên (đưa người ta vào trạng thái dễ làm theo lời gợi ý) cũng đã cho thấy rằng trong một người có thể có những nhóm ý nghĩ không biết gì về nhau. Freud dẫn ví dụ về ám thị sau thôi miên (ám thị là lời gợi ý khiến người ta tin hoặc làm theo): một mệnh lệnh đưa ra lúc bị thôi miên được làm theo khi đã tỉnh, trong khi người ấy không biết vì sao mình làm [S2].
 
 Phần riêng của Freud nằm ở chỗ khác. Ông cho rằng những hành vi có vẻ vô nghĩa thật ra diễn tả xung đột vô thức, rồi xây dựng kỹ thuật để dò ra ý nghĩa của chúng [S1]. Đó cũng là chỗ cần hỏi: làm sao biết ý nghĩa vừa tìm ra là đúng?
 
@@ -82,7 +82,7 @@ Freud mở đầu bài giảng ở Clark bằng một lời nhường công: n�
 
 Cách làm của Charcot có điểm yếu. Ông ghi lại các giai đoạn của hysteria bằng ảnh chụp. Theo Thư viện Quốc hội Mỹ, việc này đáng ngờ, vì người bệnh có xu hướng diễn trước ống kính, còn bác sĩ có xu hướng ghi lại những gì ăn ảnh nhất [S1]. Người quan sát có thể vô tình tạo ra điều mình muốn thấy.
 
-**Breuer: đem tới một kinh nghiệm.** Breuer chữa cho Anna O. và nhận ra rằng khi cô kể lại lúc triệu chứng xuất hiện, cùng với cảm xúc đã bị nén lại, triệu chứng có lúc biến mất [S2]. Ông cùng viết *Studies on Hysteria*. Cách giải thích của ông là "trạng thái giống thôi miên" (hypnoid states): trải nghiệm mạnh xảy ra trong lúc ý thức thay đổi thì dễ gây bệnh. Về sau Freud bỏ ý này và gọi nó là thừa [S2].
+**Breuer: đem tới một kinh nghiệm.** Breuer điều trị cho Anna O. và nhận ra rằng khi cô kể lại lúc triệu chứng xuất hiện, cùng với cảm xúc đã bị nén lại, triệu chứng có lúc biến mất [S2]. Ông cùng viết *Studies on Hysteria*. Cách giải thích của ông là "trạng thái giống thôi miên" (hypnoid states): trải nghiệm mạnh xảy ra trong lúc ý thức thay đổi thì dễ gây bệnh. Về sau Freud bỏ ý này và gọi nó là thừa [S2].
 
 **Freud: dựng một hệ thống.** Freud thử cách của Breuer trên người bệnh của mình, đổi kỹ thuật, rồi dựng một cách giải thích mới dựa trên xung đột và dồn nén [S3]. Hệ thống ấy còn tiếp tục thay đổi. Chẳng hạn, đến năm 1909 ông quy phần lớn nguyên nhân của bệnh về những mong muốn tính dục, và nói rõ rằng năm 1895 ông chưa nghĩ như vậy [S14]. Vì thế, khi đọc "Freud nói rằng...", nên hỏi thêm: Freud của năm nào?
 
@@ -92,19 +92,19 @@ Cách làm của Charcot có điểm yếu. Ông ghi lại các giai đoạn c�
 - *Người tổ chức và truyền bá.* G. Stanley Hall mời Freud sang Mỹ; học trò của ông là Harry W. Chase dịch các bài giảng [S7].
 - *Người bệnh.* Chính Anna O. đặt tên "talking cure". Người bệnh góp lời, góp cách làm, đôi khi góp cả tên gọi.
 
-So với Janet, nét riêng của Freud hiện rõ. Theo lời Freud, Janet cho rằng người bệnh có sự yếu bẩm sinh trong khả năng gom các ý nghĩ thành một khối. Freud ví: giống một người đi chợ về ôm quá nhiều gói, nhặt gói này thì rơi gói kia. Freud chọn một hình ảnh khác: các gói không tự rơi, mà có hai lực đang giằng co nhau [S3]. Từ "yếu" chuyển sang "xung đột": đó là bước rẽ quan trọng nhất của ông.
+So với Janet, nét riêng của Freud hiện rõ. Theo lời Freud, Janet cho rằng người bệnh có sự yếu bẩm sinh trong khả năng gom các ý nghĩ thành một khối. Freud ví: giống một người đi chợ về ôm quá nhiều gói, nhặt gói này thì rơi gói kia. Freud giải thích khác: không phải vì yếu bẩm sinh, mà vì có những lực tâm lý trong cùng một người đang giằng co nhau [S3]. Từ "yếu" chuyển sang "xung đột" là một bước rẽ quan trọng (nhận xét của bài).
 
 ## Từ thôi miên đến liên tưởng tự do
 
 Con đường này có bốn chặng. Từ chặng hai trở đi, lần đổi nào cũng do gặp trở ngại.
 
-**Chặng 1. Thôi miên và thanh tẩy.** Breuer đưa người bệnh vào trạng thái **thôi miên** (hypnosis) để họ nhớ lại lúc triệu chứng bắt đầu và để cảm xúc bộc lộ. Cách này được gọi là phương pháp thanh tẩy (cathartic method). Theo Freud, chỉ nhắc lại sự việc thì không đủ: nếu cảm xúc không xuất hiện, việc kể lại không có tác dụng [S2].
+**Chặng 1. Thôi miên và thanh tẩy.** Breuer đưa người bệnh vào trạng thái **thôi miên** (hypnosis) để họ nhớ lại lúc triệu chứng bắt đầu và để cảm xúc bộc lộ. Cách này được gọi là phương pháp thanh tẩy (cathartic method), hiểu là để cảm xúc bị nén được trút ra. Theo Freud, chỉ nhắc lại sự việc thì không đủ: nếu cảm xúc không xuất hiện, việc kể lại không có tác dụng [S2].
 
 **Chặng 2. Bức tường.** Freud gặp hai vấn đề. Ông không thích thôi miên, cho rằng nó mơ hồ, gần như thần bí. Và dù cố gắng, ông không thôi miên được tất cả người bệnh của mình. Ông quyết định làm việc với họ khi họ tỉnh [S3].
 
 **Chặng 3. Thúc hỏi và đặt tay lên trán.** Freud nhớ lại một điều đã thấy ở phòng khám của Bernheim tại Nancy. Người vừa ra khỏi thôi miên nói mình không nhớ gì. Nhưng khi Bernheim khăng khăng rằng họ biết, ký ức dần trở lại. Freud làm theo: khi người bệnh nói đã hết, ông quả quyết rằng họ còn biết, rồi đặt tay lên trán họ và nói điều hiện ra lúc đó sẽ là điều cần tìm [S3]. Ông tự nhận cách này mệt mỏi và không thể là kỹ thuật cuối cùng [S3].
 
-Hôm sau, ông đính chính trước cử tọa. Cách thúc hỏi chỉ có kết quả trong vài lần đầu. Sau đó người bệnh đưa ra những ý không khớp và chính họ cũng thấy là sai [S4]. Người giảng tự sửa lời mình vì hôm trước đã nói quá gọn.
+Đó là lời ông kể trong bài giảng. Ở bài giảng kế tiếp, ông tự đính chính. Cách thúc hỏi chỉ có kết quả trong vài lần đầu. Sau đó người bệnh đưa ra những ý không khớp và chính họ cũng thấy là sai [S4]. Ông nói hôm trước mình đã kể quá gọn.
 
 **Chặng 4. Liên tưởng tự do.** Cuối cùng ông thôi thúc ép và đổi quy tắc. Trong **liên tưởng tự do** (free association), người bệnh nói mọi ý vừa xuất hiện, kể cả khi thấy nó không quan trọng, lạc đề, vô nghĩa hoặc khó chịu [S4]. Freud cho rằng ý nghĩ bật ra không hoàn toàn ngẫu nhiên. Nó giống lời bóng gió về điều đang bị giữ lại [S4].
 
@@ -149,7 +149,7 @@ Anna O. là tên trong sách của Bertha Pappenheim (1859–1936). Người đi
 
 **Ca bệnh theo lời kể.** Cô phát bệnh khi đang chăm cha ốm nặng. Cô bị liệt và mất cảm giác hai chi bên phải, có lúc cả bên trái, rối loạn thị giác, ho, khó ăn uống. Có thời gian cô chỉ dùng được tiếng Anh. Có lúc cô lơ mơ, lẩm bẩm vài từ. Breuer ghi lại các từ ấy, thôi miên cô rồi nhắc lại để cô kể tiếp. Kể xong, cô dễ chịu vài giờ; hôm sau lại cần kể tiếp. Cô đùa gọi việc này là "chimney sweeping", tức quét ống khói [S2].
 
-Chuyện được nhắc nhiều nhất là cốc nước. Giữa mùa hè nóng, cô bỗng không uống được nước dù rất khát. Khoảng sáu tuần như vậy, cô chỉ ăn trái cây. Rồi trong lúc bị thôi miên, cô kể với vẻ ghê tởm rằng đã thấy con chó của cô gia sư uống nước từ một chiếc cốc. Hôm đó cô im lặng vì phép lịch sự. Kể xong, cô đòi nước và uống được. Theo lời kể, triệu chứng này biến mất hẳn [S2].
+Chuyện dễ nhớ nhất là cốc nước. Giữa mùa hè nóng, cô bỗng không uống được nước dù rất khát. Khoảng sáu tuần như vậy, cô chỉ ăn trái cây. Rồi trong lúc bị thôi miên, cô kể với vẻ ghê tởm rằng đã thấy con chó của cô gia sư uống nước từ một chiếc cốc. Hôm đó cô im lặng vì phép lịch sự. Kể xong, cô đòi nước và uống được. Theo lời kể, triệu chứng này biến mất hẳn [S2].
 
 **Ai kể cho ai?** Hãy đếm số lần câu chuyện được truyền tay.
 
@@ -160,7 +160,7 @@ Chuyện được nhắc nhiều nhất là cốc nước. Giữa mùa hè nóng
 
 Mỗi lần kể là một lần chọn chi tiết. Không ai cần nói dối, mà câu chuyện vẫn có thể gọn gàng hơn sự thật.
 
-**Kết quả ra sao?** Trong lời Freud, khi ký ức về một cảnh bên giường bệnh được khơi lại, chứng liệt tay phải khỏi và việc điều trị kết thúc [S2]. Nhưng Thư viện Quốc hội Mỹ, nơi giữ nhiều tư liệu của Freud, viết khác: Breuer điều trị không thành công như ông và Freud tuyên bố. Về sau Pappenheim vượt qua được các triệu chứng, trở thành người làm công tác xã hội có nhiều đổi mới và là một lãnh đạo phong trào phụ nữ ở Đức [S1].
+**Kết quả ra sao?** Trong lời Freud, khi ký ức về một cảnh bên giường bệnh được khơi lại, chứng liệt tay phải khỏi và việc điều trị kết thúc [S2]. Nhưng Thư viện Quốc hội Mỹ, nơi giữ nhiều tư liệu của Freud, viết khác: việc điều trị kém thành công hơn điều Breuer và Freud tuyên bố. Về sau Pappenheim vượt qua được các triệu chứng, trở thành người làm công tác xã hội có nhiều đổi mới và là một lãnh đạo phong trào phụ nữ ở Đức [S1].
 
 Vì thế không nên viết "Anna O. được chữa khỏi nhờ trò chuyện". Có thể viết: "Theo Breuer và Freud, một số triệu chứng giảm sau khi cô kể lại; đánh giá lịch sử sau này cho rằng kết quả kém hơn lời kể."
 
@@ -185,7 +185,7 @@ Ba tình huống dưới đây là **giả định**, do bài đặt ra để lu
 - *Giả thuyết theo hướng xung đột:* Mai vừa muốn tham gia vừa ngại bị đánh giá.
 - *Giải thích thay thế:* điện thoại tắt thông báo; Mai đang quá tải; tin bị trôi.
 - *Suy quá mức:* "Mai đang dồn nén sự thù ghét."
-- *Bước nên làm:* hỏi một câu mở, chẳng hạn "Bạn có nhận được lời mời không, lịch tuần này thế nào?"
+- *Bước nên làm:* hỏi thêm, chẳng hạn "Lịch tuần này của bạn thế nào? Bạn thấy sao về buổi họp?"
 
 **Tình huống 2. Đổi chủ đề.** Nam nói rất hăng về kỹ thuật, nhưng lảng sang chuyện khác khi được hỏi về một lần thuyết trình thất bại.
 
@@ -209,8 +209,8 @@ Người bệnh đã đồng ý tham gia một cuộc trị liệu. Đồng nghi
 
 1. *Viết hai cột.* Cột trái ghi điều thấy hoặc nghe được. Cột phải ghi điều mình đoán. Đừng để câu ở cột phải lẻn sang cột trái.
 2. *Luôn có ít nhất hai cách giải thích khác.*
-3. *Hỏi bằng câu mở, cho phép từ chối.*
-4. *Khi đọc một câu tâm lý phổ biến, viết lại thành câu có thể sai.* "Mọi sự quên đều có lý do sâu xa" quá rộng để kiểm. Hãy hỏi: quên việc gì, trong hoàn cảnh nào, khác gì lúc mất tập trung?
+3. *Hỏi nhẹ nhàng, cho phép từ chối.*
+4. *Khi gặp một câu tâm lý phổ biến, viết lại thành câu kiểm được.* "Mọi sự quên đều có lý do sâu xa" quá rộng để kiểm. "Tôi hay quên hẹn vào những hôm ngủ ít" thì kiểm được: ghi lại vài tuần là biết.
 
 Đừng dùng các thuật ngữ này để phân tích bạn bè, để thắng một cuộc cãi nhau, hay để tự chẩn đoán.
 
@@ -229,25 +229,25 @@ Bảng này là khung suy luận của bài.
 
 **Câu hỏi về hiệu quả: trị liệu tâm động học có giúp không?** Trị liệu tâm động học (psychodynamic therapy) là nhóm trị liệu hiện đại có nguồn gốc từ phân tâm học, nhưng không giống hệt cách Freud làm.
 
-Tổng quan Cochrane năm 2014 gộp 33 nghiên cứu với 2.173 người lớn. So với chờ điều trị, chăm sóc thông thường hoặc điều trị tối thiểu, nhóm được trị liệu tâm động học ngắn hạn cải thiện nhiều hơn ở ngắn hạn và trung hạn. Nhưng một số kết quả dài hạn không còn có ý nghĩa thống kê, các nghiên cứu khác nhau nhiều về thiết kế và chất lượng không đều. Các tác giả gọi kết luận này là tạm thời [S9].
+Tổng quan là bài gom và đánh giá nhiều nghiên cứu. Tổng quan Cochrane năm 2014 gộp 33 nghiên cứu với 2.173 người lớn. So với chờ điều trị, chăm sóc thông thường hoặc điều trị tối thiểu, nhóm được trị liệu tâm động học ngắn hạn cải thiện nhiều hơn ở ngắn hạn và trung hạn. Nhưng một số kết quả dài hạn không còn có ý nghĩa thống kê (chênh lệch chưa đủ rõ để loại trừ may rủi), các nghiên cứu khác nhau nhiều về thiết kế và chất lượng không đều. Các tác giả gọi kết luận này là tạm thời [S9].
 
-Một tổng quan năm 2023 dùng tiêu chí mới hơn, xem lại các phân tích gộp gần đó. Các tác giả xếp chất lượng bằng chứng ở mức cao cho trầm cảm và rối loạn triệu chứng cơ thể, mức vừa cho lo âu và rối loạn nhân cách. Trị liệu tâm động học hơn các nhóm đối chứng. Khi so với những trị liệu tích cực khác, hiệu quả tương đương, với bằng chứng mức vừa [S8].
+Một tổng quan năm 2023 dùng tiêu chí mới hơn, xem lại các phân tích gộp gần đó. Các tác giả xếp chất lượng bằng chứng ở mức cao cho trầm cảm và rối loạn triệu chứng cơ thể, mức vừa cho lo âu và rối loạn nhân cách. Trị liệu tâm động học hơn các nhóm đối chứng. Khi so với các liệu pháp khác đang được dùng, hiệu quả tương đương, với bằng chứng mức vừa [S8].
 
 Khi đọc, nhớ hai điều. Hai tổng quan này có chung một số tác giả, nên không hoàn toàn độc lập [S8][S9]. Và các con số nói về nhóm người, không cho biết cách nào hợp với riêng bạn.
 
 **Câu hỏi về cơ chế: vì sao có tác dụng?** Đây là phần yếu hơn. Tổng quan năm 2023 thấy sự hiểu ra về bản thân (insight) và quan hệ hợp tác với nhà trị liệu có liên quan tới kết quả. Vài nghiên cứu thấy người bệnh hiểu mình hơn trước, rồi mới đỡ hơn. Nhưng nhiều mối liên quan mới chỉ là tương quan, và các tác giả cho rằng cần nghiên cứu thêm về thứ tự trước sau [S8]. Điều này không phải là phép kiểm tra học thuyết dồn nén của Freud. **Trị liệu có ích không chứng minh rằng lý thuyết Freud là đúng.** So sánh của bài: một món gia truyền có thể ngon, dù lời giải thích vì sao nó ngon là sai.
 
-**Câu hỏi về ký ức bị dồn nén: đang có tranh cãi mạnh.** Freud tin ký ức bị quên không mất và có thể gọi về [S3]. Một bài tổng quan năm 2019 của các nhà nghiên cứu trí nhớ phê phán ý tưởng ký ức sang chấn bị dồn nén hoàn toàn rồi được khôi phục nguyên vẹn. Họ nêu ba ý [S10]:
+**Câu hỏi về ký ức bị dồn nén: đang có tranh cãi mạnh.** Freud tin ký ức bị quên không mất và có thể gọi về [S3]. Một bài tổng quan năm 2019 của các nhà nghiên cứu trí nhớ phê phán ý tưởng ký ức sang chấn (sự kiện gây tổn thương tâm lý nặng) bị dồn nén hoàn toàn rồi được khôi phục nguyên vẹn. Họ nêu ba ý [S10]:
 
 - phần cốt lõi của sự kiện sang chấn thường được nhớ khá rõ;
-- kỹ thuật gợi ý có thể tạo ra ký ức sai. Trong một thí nghiệm họ dẫn, sau ba lần phỏng vấn có gợi ý, 6 người, tức 25%, tin rằng mình từng bị lạc trong trung tâm mua sắm lúc nhỏ, dù chuyện đó được bịa ra;
-- niềm tin vào ký ức bị dồn nén vẫn phổ biến: gộp các khảo sát, 58% người trả lời tin ở mức nào đó.
+- kỹ thuật gợi ý có thể tạo ra ký ức sai. Trong một thí nghiệm họ dẫn, sau ba lần phỏng vấn có gợi ý, 6 người, tức một phần tư số người tham gia, tin rằng mình từng bị lạc trong trung tâm mua sắm lúc nhỏ, dù chuyện đó được bịa ra;
+- niềm tin vào ký ức bị dồn nén vẫn phổ biến: gộp các khảo sát, 58% người trả lời tin ở mức nào đó. Nhiều người tin không có nghĩa là đúng.
 
-Cũng bài ấy ghi nhận phía bên kia: có những nhà nghiên cứu bảo vệ khái niệm quên do phân ly (dissociative amnesia), và khái niệm này vẫn có trong sổ tay DSM-5 [S10]. Người ta cũng có thể lâu không nghĩ tới một chuyện buồn rồi nhớ lại khi có gì gợi nhắc; điều đó khác với dồn nén toàn bộ ký ức [S10]. Và cần nói rõ: tranh luận khoa học này không phải lý do để gạt đi lời kể của một người về chuyện họ đã trải qua.
+Cũng bài ấy ghi nhận phía bên kia: có những nhà nghiên cứu bảo vệ khái niệm quên do phân ly (dissociative amnesia), tức không nhớ được trải nghiệm của chính mình, thường sau sang chấn, và khái niệm này vẫn có trong sổ tay DSM-5 [S10]. Người ta cũng có thể lâu không nghĩ tới một chuyện buồn rồi nhớ lại khi có gì gợi nhắc; điều đó khác với dồn nén toàn bộ ký ức [S10]. Và cần nói rõ: tranh luận khoa học này không phải lý do để gạt đi lời kể của một người về chuyện họ đã trải qua.
 
 Bài học thực tế: đừng cố "đào" ký ức. Cách thúc hỏi "bạn còn biết, cứ nói ra" mà Freud từng dùng gần với kiểu gợi ý mà các nhà nghiên cứu này lo ngại (nhận xét của bài, dựa trên [S3] và [S10]).
 
-**Vậy còn lại gì từ Freud?** Phần lịch sử thì chắc: ông đặt lời kể của người bệnh vào trung tâm cuộc điều trị. Phần cơ chế thì phải xét từng ý một. Trong triển lãm của Thư viện Quốc hội Mỹ có cả lời chê rất nặng, chẳng hạn câu của Eysenck và Wilson năm 1973: không có một nghiên cứu nào để có thể chỉ vào mà nói chắc rằng nó ủng hộ dứt khoát ý này hay ý kia của Freud [S13]. Đó là ý kiến của hai người phê bình ở một thời điểm, không phải phán quyết cuối cùng.
+**Vậy còn lại gì từ Freud?** Phần lịch sử thì chắc: ông đặt lời kể của người bệnh vào trung tâm cuộc điều trị. Phần cơ chế thì phải xét từng ý một. Trong triển lãm của Thư viện Quốc hội Mỹ có cả lời chê nặng. Eysenck và Wilson viết năm 1973 rằng chưa có nghiên cứu nào để có thể chỉ vào mà tự tin nói nó ủng hộ dứt khoát một ý nào của Freud [S13]. Đó là ý kiến của hai người phê bình ở một thời điểm, không phải phán quyết cuối cùng.
 
 ## Những hiểu lầm thường gặp
 
@@ -262,13 +262,11 @@ Bài học thực tế: đừng cố "đào" ký ức. Cách thúc hỏi "bạn 
 ## Điều cần nhớ
 
 1. Phân tâm học ra đời từ một vấn đề thật: người bệnh đau khổ mà y học lúc đó chưa giải thích được.
-2. Nhiều người góp vào: Charcot tạo bối cảnh, Breuer đem kinh nghiệm, Freud dựng hệ thống, người bệnh góp lời và tên gọi.
+2. Nhiều người góp vào: Charcot tạo bối cảnh, Breuer đem kinh nghiệm, Freud dựng hệ thống, người bệnh góp lời và tên gọi. Anna O. là ca của Breuer, và kết quả không tốt như lời kể.
 3. Đường đi của kỹ thuật là thôi miên, thúc hỏi, rồi liên tưởng tự do. Mỗi lần đổi đều do gặp trở ngại.
-4. Mô hình của Freud có dạng: mong muốn khó chấp nhận, xung đột, dồn nén, triệu chứng thay thế. Đây là giả thuyết.
-5. Anna O. là ca của Breuer. Kết quả kém tốt hơn lời kể, và chính Freud không dùng ca này để minh họa dồn nén.
-6. Nhớ hai cặp năm: sách về giấc mơ viết năm 1899, ghi năm 1900; bài giảng Clark nói năm 1909, in năm 1910.
-7. Khi nghe một lời giải thích về tâm trí, hãy tách quan sát, giả thuyết và kiểm chứng.
-8. Trị liệu tâm động học hiện đại có bằng chứng về hiệu quả. Bằng chứng đó không xác nhận toàn bộ học thuyết Freud.
+4. Mô hình của Freud có dạng: mong muốn khó chấp nhận, xung đột, dồn nén, triệu chứng thay thế. Đây là giả thuyết. Gặp lời giải thích nào về tâm trí cũng nên tách quan sát, giả thuyết và kiểm chứng.
+5. Nhớ hai cặp năm: sách về giấc mơ viết năm 1899, ghi năm 1900; bài giảng Clark nói năm 1909, in năm 1910.
+6. Trị liệu tâm động học hiện đại có bằng chứng về hiệu quả. Bằng chứng đó không xác nhận toàn bộ học thuyết Freud.
 
 ## Tự kiểm tra
 

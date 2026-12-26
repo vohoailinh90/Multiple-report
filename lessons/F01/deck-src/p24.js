@@ -1,10 +1,10 @@
-S('PAGE',24,'#23122F',CG(3),X[3],'Qua bốn lần kể, sợi chỉ mảnh dần','Mỗi lần kể là một lần chọn chi tiết. Không ai cần nói dối, chuyện vẫn gọn hơn sự thật.','Nguồn: [S1][S2][S3]. Sợi chỉ mảnh dần là hình so sánh của bài',{k:1});
-const y=[496,576,656,728],c=[X[3],BR,FR,'#35525C'],z=[W,I,W,W],a=['Bertha Pappenheim','Josef Breuer','Sigmund Freud','Bài này'],b=['Trải qua và kể cho Breuer','Nghe, chọn, viết thành ca bệnh in năm 1895','Kể lại năm 1909 trong bài giảng','Kể lại cho bạn, qua ba lượt người kể'];
+S('PAGE',24,'#23122F',CG(3),X[3],'Qua bốn lần kể, sợi chỉ mảnh dần','Mỗi lần kể là một lần chọn chi tiết. Không ai cần nói dối, mà chuyện vẫn có thể gọn hơn.','Nguồn: [S1][S2][S3]. Sợi chỉ mảnh dần là hình so sánh của bài',{k:1});
+const y=[496,576,656,728],c=[X[3],BR,FR,'#35525C'],z=[W,I,W,W],a=['Bertha Pappenheim','Josef Breuer','Sigmund Freud','Bài này'],b=['Trải qua và kể cho Breuer','Nghe, chọn, viết thành ca bệnh in năm 1895','Kể lại năm 1909 trong bài giảng','4. Tới bạn, chuyện đã qua tay ba người'];
 y.forEach((v,i)=>{const x=96+i*432;R(x,v,432,900-v,c[i],{r:0,s:HG});T(x+24,v+12,390,54,a[i],36,z[i],{b:1});T(x+24,v+66,396,96,b[i],29,z[i],{t:1});if(i<3)T(x+24,822,390,64,['1. TRẢI QUA','2. VIẾT RA','3. KỂ LẠI'][i],44,z[i],{f:1})});
 const p=(i,m)=>M(146+i*432,y[i]-222,190,220,FI[m],{r:8,s:HG});
 chi([336,380,420,320,500,410,578,450],{w:16});chi([768,450,850,400,930,510,1010,540],{w:9});chi([1200,540,1290,500,1370,615,1478,612],{w:4});
 p(0,'pappenheim');p(1,'breuer');p(2,'freud');
 R(1450,634,180,92,'#5FA39E',{r:40,s:HG});E(1482,530,116,120,DA);E(1512,578,12,14,I,{s:0});E(1556,578,12,14,I,{s:0});L(1522,618,1558,618,I,5);
-R(910,226,914,196,GT,{r:16,s:W});T(936,234,870,54,'CHÍNH FREUD DẶN [S3]',34,I,{b:1});
+R(910,226,914,172,GT,{r:16,s:W});T(936,234,870,54,'CHÍNH FREUD DẶN [S3]',34,I,{b:1});
 T(936,288,870,124,'Đừng dùng dồn nén để giải thích ca Anna O. Ca này dùng thôi miên, mà theo ông thôi miên che mất sự chống cự.',30,I,{t:1});
 AC(906,'Pappenheim, 1909; Breuer, 1897; Halberstadt, khoảng 1921',1);

@@ -2,13 +2,13 @@ S('PAGE',18,TOI,CG(3),X[3],'Nút thắt chìm xuống, rồi ló ra ở chỗ kh
 R(0,220,1920,310,HG,{s:0,r:0});L(0,530,1920,530,GO,12);
 T(96,478,420,44,'TRONG Ý THỨC',28,FR,{b:1});T(96,546,420,44,'NGOÀI Ý THỨC',28,'#FFB9A8',{b:1});
 ghe(1590,526,.86);
-chi([0,410,300,420,440,436,560,600,640,690,760,700],{w:13,m:3});
-chi([1010,690,1130,700,1240,640,1320,480,1480,340,1645,272],{w:13,m:3});
-nut(885,680,140,TOI,26,32);
+chi([0,410,300,420,440,436,560,600,640,690,760,700],{w:13,m:5});
+chi([1010,690,1130,700,1240,640,1320,480,1480,340,1645,272],{w:13,m:5});
+nut(885,680,140,TOI,26,60);
 SO(300,420,1);SO(536,560,2);SO(1296,530,4);SO(1500,330,5);SO(600,850,3);
 TX(96,232,600,'Khó chấp nhận','Một mong muốn trái với điều người ấy cho là đúng, là đẹp',I);
 TX(96,624,430,'Bị đẩy ra','Dồn nén (repression): bị loại khỏi ý thức và bị quên',W);
 TX(660,822,540,'Chưa mất','Trong mô hình, nó vẫn ở vô thức và chờ dịp hoạt động',W,{h:80});
-TX(1340,556,484,'Quay lại dưới dạng khác','Triệu chứng là một thứ thay thế được ngụy trang',W);
-TX(860,232,560,'Dò ngược lại','Hai người lần từ triệu chứng về ý bị dồn nén',I);
+TX(760,374,500,'Quay lại dưới dạng khác','Thứ thay thế đi vào ý thức: triệu chứng',I,{h:80});
+TX(860,232,560,'Dò ngược lại','Hai người lần từ triệu chứng (4) về ý bị dồn nén (3)',I);
 R(1330,740,494,176,GT,{s:W,r:14});T(1346,752,462,60,'MÔ HÌNH GIẢ ĐỊNH',38,I,{b:1,c:1});T(1346,812,462,90,'Đề xuất của Freud, không phải sự thật đã xác nhận',28,I,{c:1});

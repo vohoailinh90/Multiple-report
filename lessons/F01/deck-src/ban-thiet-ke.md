@@ -22,7 +22,7 @@
 11. S Dây phơi ảnh.
 12. T Vòng lặp quanh máy ảnh; tranh Brouillet.
 13. S Người ôm gói hàng và kéo co.
-14. T Bốn bóng người.
+14. T Những người sau câu chuyện.
 15. S Xoắn ốc, tường, tay lên trán, sợi chỉ thả.
 16. T Đèn pin và ngôi nhà bốn phòng.
 17. S Ba nút bác sĩ vẫn tác động.

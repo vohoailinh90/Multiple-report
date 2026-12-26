@@ -31,7 +31,7 @@
    "bullets": [
     "Quan sát: người bệnh nói gì, triệu chứng thay đổi ra sao?",
     "Giả thuyết: cơ chế nào được cho là đứng sau?",
-    "Kiểm chứng: bằng chứng nào cho thấy nó đúng? Cách chữa có giúp không?",
+    "Kiểm chứng: hai việc riêng. Giả thuyết đúng không? Cách chữa có giúp không?",
     "Phân tâm học (psychoanalysis): vừa là cách trò chuyện để điều trị, vừa là học thuyết về tâm trí"
    ],
    "notes": "Câu chuyện bắt đầu ở Vienna, khoảng năm 1880. Một cô gái hai mươi mốt tuổi bị liệt tay chân, khó nhìn, có lúc quên cả tiếng mẹ đẻ. Bác sĩ Josef Breuer ngồi nghe cô kể; kể xong, cô nhẹ đi vài giờ và gọi việc ấy là talking cure, tức chữa bằng trò chuyện. Freud lúc đó còn là sinh viên y khoa. Ông không chữa cô gái này, nhưng nghe Breuer kể lại, sang Paris học với Charcot, rồi thử và sửa cách làm trong nhiều năm. Chỗ dễ nhầm: lắng nghe có thể là việc tốt mà lời giải thích vẫn sai. Một cách trị liệu có thể giúp nhiều người mà học thuyết ban đầu vẫn chưa được chứng minh."
@@ -86,10 +86,10 @@
    ],
    "bullets": [
     "Nền có sẵn: nhiều bác sĩ, nhà văn, triết gia cuối thế kỷ XIX đã quan tâm tới vô thức [S1]",
-    "Tầng 1, cách hiểu mới: hành vi có vẻ vô nghĩa diễn tả xung đột vô thức [S1]",
+    "Tầng 1, cách hiểu mới: Freud cho rằng hành vi có vẻ vô nghĩa diễn tả xung đột vô thức [S1]",
     "Tầng 2, kỹ thuật: cách dò ra ý nghĩa của xung đột [S1]",
     "Mái còn để ngỏ: làm sao biết ý nghĩa ấy đúng?",
-    "Ám thị sau thôi miên: lúc tỉnh vẫn làm theo mệnh lệnh nhận lúc bị thôi miên, mà không biết vì sao [S2]"
+    "Ám thị (lời gợi ý) sau thôi miên: lúc tỉnh vẫn làm theo mệnh lệnh nhận lúc bị thôi miên, mà không biết vì sao [S2]"
    ],
    "notes": "Thư viện Quốc hội Mỹ mô tả Freud là một trong nhiều bác sĩ, nhà văn và triết gia cuối thế kỷ XIX ngày càng quan tâm tới vô thức. Các thí nghiệm thôi miên khi ấy cũng gợi ý rằng trong một người có thể có những nhóm ý nghĩ không biết gì về nhau. Ví dụ Freud dẫn: một mệnh lệnh đưa ra lúc bị thôi miên được làm theo khi đã tỉnh, mà người ấy không biết vì sao mình làm. Phần riêng của Freud là cho rằng hành vi có vẻ vô nghĩa thật ra diễn tả xung đột vô thức, rồi xây kỹ thuật để dò ý nghĩa. Mái nhà vẽ nét đứt vì câu hỏi khó vẫn còn: làm sao biết ý nghĩa vừa tìm ra là đúng?"
   },
@@ -193,11 +193,11 @@
    ],
    "bullets": [
     "Jean-Martin Charcot, tạo bối cảnh: nghiên cứu hysteria và thôi miên ở Paris [S1][S3]",
-    "Josef Breuer, đem kinh nghiệm: chữa cho Anna O., cùng viết sách năm 1895 [S1][S2]",
+    "Josef Breuer, đem kinh nghiệm: điều trị cho Anna O., cùng viết sách năm 1895 [S1][S2]",
     "Sigmund Freud, dựng hệ thống: đổi kỹ thuật, giải thích bằng xung đột và dồn nén [S3]",
     "Người bệnh, ít được kể tên: góp lời, góp cách làm, có khi góp cả tên gọi"
    ],
-   "notes": "Freud mở đầu bài giảng ở Clark bằng một lời nhường công: nếu tạo ra phân tâm học là một công lao, thì đó không phải công của ông; người đầu tiên áp dụng phương pháp này là bác sĩ Breuer. Charcot làm việc ở bệnh viện Salpêtrière, dùng thôi miên để tạo ra lại một số chứng liệt sau chấn thương, nhưng theo Freud, ông không có khuynh hướng dựng lý thuyết tâm lý. Breuer giải thích bằng trạng thái giống thôi miên; về sau Freud bỏ ý này và gọi nó là thừa. Hệ thống của Freud cũng tiếp tục thay đổi. Vì thế khi đọc câu Freud nói rằng, nên hỏi thêm: Freud của năm nào? Đây là cách chia phần việc, không phải cuộc thi xem ai hơn.",
+   "notes": "Freud mở đầu bài giảng ở Clark bằng một lời nhường công: nếu tạo ra phân tâm học là một công lao, thì đó không phải công của ông; người đầu tiên áp dụng phương pháp này là bác sĩ Breuer. Charcot làm việc ở bệnh viện Salpêtrière, dùng thôi miên để tạo ra lại một số chứng liệt sau chấn thương, nhưng theo Freud, ông không có khuynh hướng dựng lý thuyết tâm lý. Breuer giải thích bằng trạng thái giống thôi miên; về sau Freud bỏ ý này và gọi nó là thừa. Hệ thống của Freud cũng tiếp tục thay đổi. Ví dụ, đến năm 1909 ông quy phần lớn nguyên nhân của bệnh về những mong muốn tính dục, và nói rõ rằng năm 1895 ông chưa nghĩ như vậy. Vì thế khi đọc câu Freud nói rằng, nên hỏi thêm: Freud của năm nào? Đây là cách chia phần việc, không phải cuộc thi xem ai hơn.",
    "images": [
     {
      "file": "images/charcot.jpg",
@@ -220,7 +220,7 @@
    ]
   },
   {
-   "title": "Trước ống kính, người bệnh có xu hướng diễn",
+   "title": "Ảnh của Charcot: vì sao phải dè chừng?",
    "section": "Charcot, Breuer, Freud: ai đóng góp điều gì",
    "chapter": "Ba người, một phương pháp",
    "layout": "connection-diagram",
@@ -232,7 +232,7 @@
    "bullets": [
     "Người bệnh có xu hướng diễn trước ống kính",
     "Bác sĩ có xu hướng ghi lại cảnh ăn ảnh nhất",
-    "Vì vậy bộ ảnh đáng ngờ [S1]",
+    "Vì vậy bộ ảnh đáng ngờ [S1]. Không có nghĩa là họ giả vờ",
     "Người quan sát có thể vô tình tạo ra điều mình muốn thấy"
    ],
    "notes": "Charcot ghi lại các giai đoạn của hysteria bằng ảnh chụp. Theo Thư viện Quốc hội Mỹ, việc này đáng ngờ vì hai xu hướng gặp nhau: người bệnh có xu hướng diễn trước ống kính, còn bác sĩ có xu hướng ghi lại những gì ăn ảnh nhất. Vòng tròn trên hình là cách bài vẽ lại nhận xét ấy. Bức hình bên trái là tranh của Brouillet, không phải ảnh chụp ca bệnh, nên đừng dùng nó làm bằng chứng về người bệnh. Điều này không có nghĩa là người bệnh giả vờ: họ vẫn đau thật. Bài học rộng hơn là khi ai đó biết mình đang được nhìn, và người nhìn biết mình muốn thấy gì, ghi chép có thể không còn trung lập. Hãy nhớ điều này khi tới phần liên tưởng tự do."
@@ -249,13 +249,13 @@
    "bullets": [
     "Janet, yếu: người bệnh yếu bẩm sinh trong khả năng gom ý nghĩ, giống người đi chợ ôm quá nhiều gói",
     "Nhặt gói này, rơi gói kia",
-    "Freud, xung đột: các gói không tự rơi, có hai lực đang giằng co nhau",
-    "Bước rẽ quan trọng nhất của Freud"
+    "Freud, xung đột: không phải yếu bẩm sinh, hai lực trong cùng một người đang giằng co nhau",
+    "Ta chỉ nghe Janet qua lời Freud; hình kéo dây là của bài"
    ],
-   "notes": "Theo lời Freud, Janet cho rằng người bệnh có sự yếu bẩm sinh trong khả năng gom các ý nghĩ thành một khối. Freud ví như người đi chợ về ôm quá nhiều gói, nhặt gói này thì rơi gói kia. Còn Freud chọn một hình ảnh khác: các gói không tự rơi, mà có hai lực đang giằng co nhau. Từ yếu chuyển sang xung đột là bước rẽ quan trọng nhất của ông. Ví dụ, cùng một việc quên, cách thứ nhất nói là không giữ nổi; cách thứ hai nói là có gì đó đang đẩy ra. Chỗ dễ nhầm: cả hai hình ở đây đều do Freud kể. Ta đang nghe Janet qua lời một người không đồng ý với ông, nên đừng coi đó là toàn bộ ý của Janet."
+   "notes": "Theo lời Freud, Janet cho rằng người bệnh có sự yếu bẩm sinh trong khả năng gom các ý nghĩ thành một khối. Freud ví như người đi chợ về ôm quá nhiều gói, nhặt gói này thì rơi gói kia. Còn Freud giải thích bằng những lực tâm lý đối nghịch nhau; hình kéo dây là của bài. Từ yếu chuyển sang xung đột là một bước rẽ quan trọng. Ví dụ, cùng một việc quên, cách thứ nhất nói là không giữ nổi; cách thứ hai nói là có gì đó đang đẩy ra. Chỗ dễ nhầm: ta đang nghe Janet qua lời một người không đồng ý với ông, nên đừng coi đó là toàn bộ ý của Janet."
   },
   {
-   "title": "Bốn bóng người sau câu chuyện quen thuộc",
+   "title": "Những người sau câu chuyện quen thuộc",
    "section": "Charcot, Breuer, Freud: ai đóng góp điều gì",
    "chapter": "Ba người, một phương pháp",
    "layout": "card-grid",
@@ -287,12 +287,12 @@
     "S4"
    ],
    "bullets": [
-    "1. Thôi miên (hypnosis): nhớ lại lúc triệu chứng bắt đầu, để cảm xúc bộc lộ: thanh tẩy (cathartic) [S2]",
+    "1. Thôi miên (hypnosis), cách của Breuer: nhớ lại lúc phát bệnh, trút cảm xúc ra (thanh tẩy) [S2]",
     "2. Bức tường: Freud không thích thôi miên, và không thôi miên được tất cả [S3]",
     "3. Thúc hỏi: đặt tay lên trán, quả quyết là họ còn biết. Chỉ hiệu quả vài lần đầu [S3][S4]",
     "4. Liên tưởng tự do (free association): nói mọi ý vừa xuất hiện, kể cả thấy vô nghĩa [S4]"
    ],
-   "notes": "Breuer thôi miên người bệnh để họ nhớ lại lúc triệu chứng bắt đầu và để cảm xúc bộc lộ. Theo Freud, chỉ nhắc lại sự việc thì không đủ. Rồi Freud gặp hai vấn đề: ông thấy thôi miên mơ hồ, gần như thần bí, và ông không thôi miên được tất cả người bệnh. Ông quyết định làm việc khi họ tỉnh. Nhớ lại điều đã thấy ở phòng khám của Bernheim tại Nancy, ông quả quyết rằng người bệnh còn biết và đặt tay lên trán họ. Ông tự nhận cách này mệt mỏi, không thể là kỹ thuật cuối cùng. Hôm sau ông đính chính rằng nó chỉ có kết quả trong vài lần đầu. Chỗ dễ nhầm: liên tưởng tự do không ra đời một lần, mà sau nhiều lần đổi cách."
+   "notes": "Breuer thôi miên người bệnh để họ nhớ lại lúc triệu chứng bắt đầu và để cảm xúc bộc lộ. Theo Freud, chỉ nhắc lại sự việc thì không đủ. Rồi Freud gặp hai vấn đề: ông thấy thôi miên mơ hồ, gần như thần bí, và ông không thôi miên được tất cả người bệnh. Ông quyết định làm việc khi họ tỉnh. Nhớ lại điều đã thấy ở phòng khám của Bernheim tại Nancy, ông quả quyết rằng người bệnh còn biết và đặt tay lên trán họ. Ông tự nhận cách này mệt mỏi, không thể là kỹ thuật cuối cùng. Ở bài giảng kế tiếp, ông đính chính rằng nó chỉ có kết quả trong vài lần đầu. Chỗ dễ nhầm: liên tưởng tự do không ra đời một lần, mà sau nhiều lần đổi cách."
   },
   {
    "title": "Thúc hỏi rọi một góc, liên tưởng tự do đi cả nhà",
@@ -344,8 +344,8 @@
     "1. Khó chấp nhận: một mong muốn trái với điều người ấy cho là đúng, là đẹp",
     "2. Bị đẩy ra: dồn nén (repression), bị loại khỏi ý thức và bị quên",
     "3. Chưa mất: trong mô hình, nó vẫn ở vô thức và chờ dịp hoạt động",
-    "4. Quay lại dưới dạng khác: triệu chứng là một thứ thay thế được ngụy trang",
-    "5. Dò ngược lại: hai người lần từ triệu chứng về ý bị dồn nén. Mô hình giả định, chưa phải sự thật đã xác nhận"
+    "4. Quay lại dưới dạng khác: thứ thay thế đi vào ý thức, thành triệu chứng",
+    "5. Dò ngược lại: hai người lần từ triệu chứng (4) về ý bị dồn nén (3). Mô hình giả định, chưa phải sự thật đã xác nhận"
    ],
    "notes": "Khi yêu cầu người bệnh nhớ lại lúc tỉnh, Freud có cảm giác như phải đẩy ngược một lực. Ông gọi lực cản đó là sự chống cự, rồi suy ra rằng chính lực ấy đã đẩy ký ức đi. Quá trình giả định này ông gọi là dồn nén. Năm bước ở đây do bài dựng lại từ hai bài giảng để dễ học. Freud coi việc đẩy mong muốn ra khỏi ý thức là một cách tự bảo vệ của nhân cách, nhờ đó người ấy tránh được đau khổ. Chỗ dễ nhầm: hình vẽ có nút thắt không có nghĩa là trong não có một nút thắt. Đây là mô hình Freud đề xuất, không phải cơ chế sinh học đã được xác nhận. Hãy che chữ đi và thử kể lại năm bước theo sợi chỉ."
   },
@@ -385,7 +385,7 @@
    "notes": "Trong mô hình của Freud, trị liệu dò ngược từ triệu chứng về ý bị dồn nén để xung đột có một lối ra tốt hơn. Lối ra ấy không nhất thiết là làm theo mong muốn. Freud nêu ba khả năng. Thứ nhất, chấp nhận mong muốn, toàn bộ hoặc một phần. Thứ hai, hướng nó sang mục tiêu cao hơn, gọi là thăng hoa. Thứ ba, từ chối nó một cách có ý thức. Lối thứ ba dễ bị nhầm với dồn nén. Khác nhau ở chỗ: khi dồn nén, mong muốn bị loại khỏi ý thức và bị quên; khi từ chối có ý thức, người ấy biết mong muốn đó và tự quyết định. Vì thế câu Freud khuyên cứ làm điều mình muốn là sai."
   },
   {
-   "title": "Khi câu trả lời nào cũng thành đúng rồi",
+   "title": "Khi câu trả lời nào cũng thành \"đúng rồi\"",
    "section": "Cơ chế Freud đề xuất: xung đột, dồn nén, triệu chứng",
    "chapter": "Nút thắt và ca Anna O.",
    "layout": "connection-diagram",
@@ -441,9 +441,9 @@
     "Kể ra: lúc bị thôi miên, cô kể với vẻ ghê tởm: con chó của cô gia sư đã uống từ cốc",
     "Uống được: kể xong, cô đòi nước và uống",
     "Mô tả được báo cáo: \"Cô uống được nước sau khi kể.\"",
-    "Giải thích: \"Cảm xúc bị nén gây ra triệu chứng.\""
+    "Giải thích: \"Cảm xúc bị nén gây ra triệu chứng.\" Cũng có thể do thôi miên, kỳ vọng, được quan tâm mỗi ngày, hay bệnh tự lui"
    ],
-   "notes": "Đây là chuyện được nhắc nhiều nhất trong ca Anna O. Giữa mùa hè nóng, cô bỗng không uống được nước dù rất khát. Khoảng sáu tuần như vậy, cô chỉ ăn trái cây. Rồi trong lúc bị thôi miên, cô kể rằng đã thấy con chó của cô gia sư uống nước từ một chiếc cốc; hôm đó cô im lặng vì phép lịch sự. Kể xong, cô uống được, và theo lời kể, triệu chứng biến mất hẳn. Hai khung dưới là phần quan trọng. Khung bên trái là điều được báo cáo. Khung bên phải là lời giải thích. Còn những khả năng khác: tác động của thôi miên, sự kỳ vọng, sự quan tâm mỗi ngày của bác sĩ, hay diễn biến tự nhiên theo thời gian."
+   "notes": "Đây là chuyện dễ nhớ nhất trong ca Anna O. Giữa mùa hè nóng, cô bỗng không uống được nước dù rất khát. Khoảng sáu tuần như vậy, cô chỉ ăn trái cây. Rồi trong lúc bị thôi miên, cô kể rằng đã thấy con chó của cô gia sư uống nước từ một chiếc cốc; hôm đó cô im lặng vì phép lịch sự. Kể xong, cô uống được, và theo lời kể, triệu chứng biến mất hẳn. Hai khung dưới là phần quan trọng. Khung bên trái là điều được báo cáo. Khung bên phải là lời giải thích. Còn những khả năng khác: tác động của thôi miên, sự kỳ vọng, sự quan tâm mỗi ngày của bác sĩ, hay diễn biến tự nhiên theo thời gian."
   },
   {
    "title": "Qua bốn lần kể, sợi chỉ mảnh dần",
@@ -460,7 +460,7 @@
     "1. Bertha Pappenheim: trải qua và kể cho Breuer",
     "2. Josef Breuer: nghe, chọn, viết thành ca bệnh in năm 1895",
     "3. Sigmund Freud: kể lại năm 1909 trong bài giảng",
-    "4. Bài này: kể lại cho bạn, qua ba lượt người kể",
+    "4. Bài này: tới bạn, chuyện đã qua tay ba người",
     "Chính Freud dặn: đừng dùng dồn nén để giải thích ca Anna O.; theo ông, thôi miên che mất sự chống cự [S3]"
    ],
    "notes": "Hãy đếm số lần câu chuyện được truyền tay. Pappenheim trải qua và kể cho Breuer. Breuer nghe, chọn, rồi viết thành ca bệnh in năm 1895, nhiều năm sau điều trị. Freud kể lại năm 1909 để giải thích nguồn gốc phương pháp của mình. Bài này kể lại cho bạn. Mỗi lần kể là một lần chọn chi tiết. Không ai cần nói dối, mà câu chuyện vẫn có thể gọn gàng hơn sự thật. Sợi chỉ mảnh dần là hình so sánh. Một chi tiết hay bị bỏ qua: Freud dặn cử tọa đừng dùng dồn nén để giải thích ca này. Vậy ngay theo Freud, ca nổi tiếng này cũng không phải bằng chứng cho dồn nén. Ca này cho biết một ý tưởng ra đời thế nào, không cho biết phương pháp có hiệu quả với mọi người."
@@ -477,12 +477,12 @@
    ],
    "bullets": [
     "Lời Freud: nhớ lại một cảnh bên giường bệnh, tay phải hết liệt, việc điều trị kết thúc [S2]",
-    "Library of Congress: Breuer điều trị không thành công như ông và Freud tuyên bố [S1]",
-    "Về sau: vượt qua được các triệu chứng; làm công tác xã hội; là một lãnh đạo phong trào phụ nữ ở Đức [S1]",
+    "Thư viện Quốc hội Mỹ: việc điều trị kém thành công hơn điều Breuer và Freud tuyên bố [S1]",
+    "Về sau (không có nghĩa là nhờ đợt điều trị ấy): vượt qua được các triệu chứng; làm công tác xã hội; là một lãnh đạo phong trào phụ nữ ở Đức [S1]",
     "Đừng viết: \"Anna O. được chữa khỏi nhờ trò chuyện.\"",
     "Nên viết: \"Theo Breuer và Freud, một số triệu chứng giảm; đánh giá sau này cho rằng kết quả kém hơn lời kể.\""
    ],
-   "notes": "Trong lời Freud, khi ký ức về một cảnh bên giường bệnh được khơi lại, chứng liệt tay phải khỏi và việc điều trị kết thúc. Thư viện Quốc hội Mỹ, nơi giữ nhiều tư liệu của Freud, viết khác: Breuer điều trị không thành công như ông và Freud tuyên bố. Về sau Pappenheim vượt qua được các triệu chứng và trở thành người làm công tác xã hội có nhiều đổi mới. Chỗ dễ nhầm: việc bà khá lên về sau không có nghĩa là nhờ đợt điều trị ấy. Khi hai nguồn lệch nhau, cách làm đúng là ghi cả hai và nói rõ câu nào của ai. Câu mẫu trong khung xanh làm đúng việc đó: nêu người kể, nêu điều được kể, rồi nêu đánh giá sau này."
+   "notes": "Trong lời Freud, khi ký ức về một cảnh bên giường bệnh được khơi lại, chứng liệt tay phải khỏi và việc điều trị kết thúc. Thư viện Quốc hội Mỹ, nơi giữ nhiều tư liệu của Freud, viết khác: việc điều trị kém thành công hơn điều Breuer và Freud tuyên bố. Về sau Pappenheim vượt qua được các triệu chứng và trở thành người làm công tác xã hội có nhiều đổi mới. Chỗ dễ nhầm: việc bà khá lên về sau không có nghĩa là nhờ đợt điều trị ấy. Khi hai nguồn lệch nhau, cách làm đúng là ghi cả hai và nói rõ câu nào của ai. Câu mẫu trong khung xanh làm đúng việc đó: nêu người kể, nêu điều được kể, rồi nêu đánh giá sau này."
   },
   {
    "title": "Một tin nhắn chưa trả lời có nhiều đường giải thích",
@@ -495,9 +495,9 @@
     "Thấy được: chưa có tin trả lời. Chỉ vậy thôi",
     "Giả thuyết: điện thoại tắt thông báo, tin bị trôi; Mai đang quá tải; vừa muốn tham gia, vừa ngại bị đánh giá",
     "Suy quá mức: \"Mai đang dồn nén sự thù ghét.\"",
-    "Hỏi câu mở: \"Bạn có nhận được lời mời không, lịch tuần này thế nào?\" Giữ nhiều giả thuyết cho tới khi hỏi được thêm"
+    "Hỏi thêm: \"Lịch tuần này của bạn thế nào? Bạn thấy sao về buổi họp?\" Giữ nhiều giả thuyết cho tới khi hỏi được thêm"
    ],
-   "notes": "Tình huống này là giả định, do bài đặt ra để luyện cách nghĩ. Mai chưa trả lời lời mời họp của một đồng nghiệp từng chê mình. Điều thấy được chỉ có một: chưa có tin trả lời. Từ đó đi ra nhiều nhánh. Giả thuyết theo hướng xung đột là Mai vừa muốn tham gia vừa ngại bị đánh giá. Nhưng điện thoại tắt thông báo, công việc quá tải hay tin bị trôi cũng giải thích được. Câu Mai đang dồn nén sự thù ghét là suy quá mức, nên nhánh ấy là đường cụt. Chỗ dễ nhầm: giả thuyết nghe sâu sắc hơn không vì thế mà đúng hơn. Bước nên làm là hỏi một câu mở, rồi để câu trả lời thu hẹp các nhánh."
+   "notes": "Tình huống này là giả định, do bài đặt ra để luyện cách nghĩ. Mai chưa trả lời lời mời họp của một đồng nghiệp từng chê mình. Điều thấy được chỉ có một: chưa có tin trả lời. Từ đó đi ra nhiều nhánh. Giả thuyết theo hướng xung đột là Mai vừa muốn tham gia vừa ngại bị đánh giá. Nhưng điện thoại tắt thông báo, công việc quá tải hay tin bị trôi cũng giải thích được. Câu Mai đang dồn nén sự thù ghét là suy quá mức, nên nhánh ấy là đường cụt. Chỗ dễ nhầm: giả thuyết nghe sâu sắc hơn không vì thế mà đúng hơn. Bước nên làm là hỏi thêm một câu nhẹ nhàng, rồi để câu trả lời thu hẹp các nhánh."
   },
   {
    "title": "Đổi chủ đề: hỏi thêm, đừng dán nhãn",
@@ -513,7 +513,7 @@
     "Hỏi thêm: \"Bạn có muốn nói thêm về lần đó không?\" Và chấp nhận câu trả lời \"không\"",
     "Người bệnh đã đồng ý tham gia một cuộc trị liệu. Đồng nghiệp thì không"
    ],
-   "notes": "Đây cũng là tình huống giả định. Nam nói rất hăng về kỹ thuật, nhưng lảng sang chuyện khác khi được hỏi về một lần thuyết trình thất bại. Điều thấy được là Nam đổi chủ đề một lần. Có thể Nam tránh cảm giác xấu hổ. Cũng có thể Nam không muốn nói chuyện riêng ở chỗ làm, thấy câu hỏi lạc đề, hoặc cuộc họp sắp hết giờ. Câu bạn đang chống cự lấy một từ trong phòng trị liệu rồi dán lên đồng nghiệp. Người bệnh đã đồng ý tham gia một cuộc trị liệu; đồng nghiệp thì không. Câu nên hỏi là: bạn có muốn nói thêm về lần đó không? Câu hỏi này chỉ thật sự mở khi ta chấp nhận câu trả lời không."
+   "notes": "Đây cũng là tình huống giả định. Nam nói rất hăng về kỹ thuật, nhưng lảng sang chuyện khác khi được hỏi về một lần thuyết trình thất bại. Điều thấy được là Nam đổi chủ đề một lần. Có thể Nam tránh cảm giác xấu hổ. Cũng có thể Nam không muốn nói chuyện riêng ở chỗ làm, thấy câu hỏi lạc đề, hoặc cuộc họp sắp hết giờ. Câu bạn đang chống cự lấy một từ trong phòng trị liệu rồi dán lên đồng nghiệp. Người bệnh đã đồng ý tham gia một cuộc trị liệu; đồng nghiệp thì không. Câu nên hỏi là: bạn có muốn nói thêm về lần đó không? Câu hỏi này chỉ thật sự nhẹ nhàng khi ta chấp nhận câu trả lời không."
   },
   {
    "title": "Kể ra thì nhẹ lòng, nhưng nhờ điều gì?",
@@ -524,7 +524,7 @@
    "sources": [],
    "bullets": [
     "Thấy được: Lan nói mình nhẹ hơn",
-    "Giả thuyết theo hướng thanh tẩy: cảm xúc bị giữ lại đã được bộc lộ",
+    "Giả thuyết (thanh tẩy): cảm xúc bị giữ lại đã được bộc lộ",
     "Giải thích khác: được lắng nghe; bạn hứa giúp một việc cụ thể; hôm đó Lan ngủ đủ giấc",
     "Suy quá mức: \"Ký ức bị dồn nén đã được giải phóng.\"",
     "Trân trọng việc Lan thấy đỡ. Nhưng đừng vì thế mà ép người khác kể chuyện đau lòng"
@@ -540,11 +540,11 @@
    "sources": [],
    "bullets": [
     "Viết hai cột: thấy, nghe được / mình đoán. Đừng để câu đoán lẻn sang cột thấy được",
-    "Có thêm hai cách giải thích: luôn có ít nhất hai cách giải thích khác",
-    "Hỏi bằng câu mở: người được hỏi có quyền từ chối",
-    "Viết lại thành câu có thể sai: từ \"Mọi sự quên đều có lý do sâu xa\" thành \"Quên việc gì, trong hoàn cảnh nào?\""
+    "Có thêm hai cách giải thích: ý đầu tiên chưa chắc đúng",
+    "Hỏi nhẹ nhàng: người được hỏi có quyền từ chối",
+    "Viết lại thành câu kiểm được: từ \"Mọi sự quên đều có lý do sâu xa\" thành \"Tôi hay quên hẹn vào những hôm ngủ ít\""
    ],
-   "notes": "Bốn thói quen này không phụ thuộc vào việc học thuyết Freud đúng hay sai. Thứ nhất, viết hai cột: cột trái ghi điều thấy hoặc nghe được, cột phải ghi điều mình đoán. Thứ hai, luôn có ít nhất hai cách giải thích khác. Thứ ba, hỏi bằng câu mở và cho phép từ chối. Thứ tư, khi đọc một câu tâm lý phổ biến, viết lại thành câu có thể sai. Ví dụ, mọi sự quên đều có lý do sâu xa là câu quá rộng để kiểm. Hãy hỏi: quên việc gì, trong hoàn cảnh nào, khác gì lúc mất tập trung? Đừng dùng các thuật ngữ này để phân tích bạn bè, để thắng một cuộc cãi nhau, hay để tự chẩn đoán."
+   "notes": "Bốn thói quen này không phụ thuộc vào việc học thuyết Freud đúng hay sai. Thứ nhất, viết hai cột: cột trái ghi điều thấy hoặc nghe được, cột phải ghi điều mình đoán. Thứ hai, luôn có ít nhất hai cách giải thích khác. Thứ ba, hỏi nhẹ nhàng và cho phép từ chối. Thứ tư, khi đọc một câu tâm lý phổ biến, viết lại thành câu kiểm được. Ví dụ, mọi sự quên đều có lý do sâu xa là câu quá rộng để kiểm. Còn câu tôi hay quên hẹn vào những hôm ngủ ít thì ghi sổ hai tuần là kiểm được. Đừng dùng các thuật ngữ này để phân tích bạn bè, để thắng một cuộc cãi nhau, hay để tự chẩn đoán."
   },
   {
    "title": "Bốn khẳng định cần bốn cây thước khác nhau",
@@ -576,7 +576,7 @@
     "Kết luận tạm thời: vài kết quả dài hạn không còn ý nghĩa thống kê, chất lượng không đều",
     "Tổng quan 2023 [S8]: mức cao cho trầm cảm, rối loạn triệu chứng cơ thể; mức vừa cho lo âu, rối loạn nhân cách"
    ],
-   "notes": "Trị liệu tâm động học là nhóm trị liệu hiện đại có nguồn gốc từ phân tâm học, nhưng không giống hệt cách Freud làm. Tổng quan Cochrane năm 2014 gộp 33 nghiên cứu; mỗi ô vuông trên hình là một nghiên cứu. Nhóm được trị liệu ngắn hạn cải thiện nhiều hơn ở ngắn hạn và trung hạn. Tổng quan năm 2023 dùng tiêu chí mới hơn. Khi so với những trị liệu tích cực khác, hiệu quả tương đương, với bằng chứng mức vừa. Chiều cao hai cột chỉ cho biết mức nào cao hơn, không phải số đo. Hai tổng quan có chung một số tác giả nên không hoàn toàn độc lập. Và các con số nói về nhóm người, không cho biết cách nào hợp với riêng bạn."
+   "notes": "Trị liệu tâm động học là nhóm trị liệu hiện đại có nguồn gốc từ phân tâm học, nhưng không giống hệt cách Freud làm. Tổng quan Cochrane năm 2014 gộp 33 nghiên cứu; mỗi ô vuông trên hình là một nghiên cứu. Nhóm được trị liệu ngắn hạn cải thiện nhiều hơn ở ngắn hạn và trung hạn. Tổng quan năm 2023 dùng tiêu chí mới hơn. Khi so với các liệu pháp khác, hiệu quả tương đương, với bằng chứng mức vừa. Chiều cao hai cột cho biết bằng chứng chắc tới đâu, không phải bệnh đỡ bao nhiêu. Hai tổng quan có chung một số tác giả nên không hoàn toàn độc lập. Và các con số nói về nhóm người, không cho biết cách nào hợp với riêng bạn."
   },
   {
    "title": "Có ích chưa chứng minh lời giải thích là đúng",
@@ -607,10 +607,10 @@
    ],
    "bullets": [
     "Phía phê phán (tổng quan 2019): phần cốt lõi của sự kiện sang chấn thường được nhớ khá rõ [S10]",
-    "Gợi ý có thể tạo ký ức sai: 6 người, tức 25%, tin rằng một chuyện bịa có thật [S10]",
-    "58% người trả lời khảo sát vẫn tin ở mức nào đó vào ký ức bị dồn nén [S10]",
-    "Phía bảo vệ: quên do phân ly (dissociative amnesia), khái niệm vẫn có trong DSM-5 [S10]",
-    "Không phải lý do để gạt đi lời kể của người từng trải. Và đừng cố \"đào\" ký ức"
+    "Gợi ý có thể tạo ký ức sai: 6 người, tức một phần tư, tin rằng một chuyện bịa có thật [S10]",
+    "58% người trả lời khảo sát vẫn tin ở mức nào đó vào ký ức bị dồn nén [S10]. Nhiều người tin chưa có nghĩa là đúng",
+    "Phía bảo vệ: quên do phân ly (dissociative amnesia), không nhớ được trải nghiệm của chính mình; khái niệm vẫn có trong DSM-5 [S10]",
+    "Không phải lý do để gạt đi lời kể của người đã trải qua chuyện đau lòng. Và đừng cố \"đào\" ký ức"
    ],
    "notes": "Freud tin ký ức bị quên không mất và có thể gọi về. Bài tổng quan năm 2019 của các nhà nghiên cứu trí nhớ phê phán ý tưởng ký ức sang chấn bị dồn nén hoàn toàn rồi được khôi phục nguyên vẹn. Trong một thí nghiệm họ dẫn, sau ba lần phỏng vấn có gợi ý, 6 người, tức 25%, tin rằng mình từng bị lạc trong trung tâm mua sắm lúc nhỏ, dù chuyện đó được bịa ra. Cũng bài ấy ghi nhận những nhà nghiên cứu bảo vệ khái niệm quên do phân ly. Chỗ dễ nhầm: lâu không nghĩ tới một chuyện buồn rồi nhớ lại khác với dồn nén toàn bộ ký ức. Tranh luận khoa học này không phải lý do để gạt đi lời kể của một người về chuyện họ đã trải qua."
   },
@@ -657,7 +657,7 @@
     "5. Hai cặp năm: Giải mộng viết 1899, ghi 1900 [S6]; Clark nói 1909, in 1910 [S7]",
     "6. Có ích chưa phải là đúng: trị liệu hiện đại có bằng chứng, không xác nhận toàn bộ học thuyết [S8]"
    ],
-   "notes": "Sáu nút này gom lại cả bài. Nút một là lý do phân tâm học ra đời. Nút hai nhắc rằng Charcot tạo bối cảnh, Breuer đem kinh nghiệm, Freud dựng hệ thống, người bệnh góp lời và tên gọi. Nút ba kể đường đi của kỹ thuật. Nút bốn là mô hình, và chữ cần nhớ nhất là giả thuyết. Nút năm giúp bạn không bối rối khi gặp hai năm khác nhau cho cùng một cuốn sách hay cùng một loạt bài giảng. Nút sáu tách hiệu quả khỏi học thuyết. Về ca Anna O., nhớ thêm: kết quả kém tốt hơn lời kể, và chính Freud không dùng ca này để minh họa dồn nén. Khi nghe một lời giải thích về tâm trí, hãy tách quan sát, giả thuyết và kiểm chứng."
+   "notes": "Sáu nút này gom lại cả bài. Nút một là lý do phân tâm học ra đời. Nút hai nhắc rằng Charcot tạo bối cảnh, Breuer đem kinh nghiệm, Freud dựng hệ thống, người bệnh góp lời và tên gọi. Nút ba kể đường đi của kỹ thuật. Nút bốn là mô hình, và chữ cần nhớ nhất là giả thuyết. Nút năm giúp bạn không bối rối khi gặp hai năm khác nhau cho cùng một cuốn sách hay cùng một loạt bài giảng. Nút sáu tách hiệu quả khỏi học thuyết. Về ca Anna O., nhớ thêm: kết quả không tốt như lời kể, và chính Freud không dùng ca này để minh họa dồn nén. Khi nghe một lời giải thích về tâm trí, hãy tách quan sát, giả thuyết và kiểm chứng."
   },
   {
    "title": "Nhìn hình, tự kể lại năm câu trả lời",
@@ -667,11 +667,11 @@
    "tone": "light",
    "sources": [],
    "bullets": [
-    "1. Ai điều trị cho Anna O.? Vì sao quan trọng? (Trang 22)",
+    "1. Ai điều trị cho Anna O.? Vì sao quan trọng? (Trang 22, 24)",
     "2. Vì sao Freud rời bỏ thôi miên? (Trang 15)",
-    "3. \"Im lặng\" và \"dồn nén\": đâu là quan sát? (Trang 3)",
+    "3. \"Im lặng\" và \"dồn nén\": đâu là quan sát? (Trang 21)",
     "4. Đồng ý là đúng, phản đối là chống cự: sai ở đâu? (Trang 21)",
-    "5. Trị liệu giảm trầm cảm: có chứng minh dồn nén? (Trang 32)"
+    "5. Trị liệu giảm trầm cảm: thuyết dồn nén đúng chưa? (Trang 32)"
    ],
    "notes": "Đáp án câu một: Josef Breuer; Freud là người kể lại, nên phải cẩn thận hơn, nhất là phần kết quả. Câu hai: ông không thích thôi miên và không thôi miên được tất cả người bệnh, nên chuyển sang làm việc khi họ tỉnh. Câu ba: người ấy im lặng là quan sát; người ấy đang dồn nén là giả thuyết. Muốn đi từ câu đầu sang câu sau phải loại trừ những khả năng khác, như không muốn kể, không nhớ, hoặc chưa tin người hỏi. Câu bốn: giả thuyết không còn cách nào để sai, và cách này lấy mất tiếng nói của người bệnh. Câu năm: không; nghiên cứu đo việc người tham gia có đỡ hơn không, không đo trực tiếp dồn nén."
   },

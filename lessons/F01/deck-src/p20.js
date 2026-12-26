@@ -1,8 +1,8 @@
 S('PAGE',20,'#23122F',CG(3),X[3],'Ba lối ra của một mong muốn khó chấp nhận','Mục tiêu của trị liệu, theo Freud, là cho xung đột một lối ra tốt hơn.','Nguồn: [S3]',{k:1});
-nut(300,500,130,'#23122F',26,42);
-for(const [y,m] of [[340,390],[570,520],[800,680]])chi([425,m==390?450:m==520?510:575,520,m,620,y,744,y],{w:12});
+nut(300,500,130,'#23122F',26,60);
+for(const [y,m] of [[340,390],[570,520],[800,680]])chi([m==680?408:425,m==390?450:m==520?510:545,520,m,620,y,744,y],{w:12});
 T(120,660,380,50,'XUNG ĐỘT',36,'#FFB9A8',{b:1,c:1});
-const g=(y,x,c,a,b)=>{R(x,y,1824-x,204,c,{s:W,r:16});TX(x+250,y+26,1540-x,a,b,W,{z:42,q:34,h:120})};
+const g=(y,x,c,a,b)=>{R(x,y,1824-x,204,c,{s:W,r:16});TX(x+250,y+50,1540-x,a,b,W,{z:42,q:34,h:120})};
 g(238,750,'#2A4FA3','Chấp nhận','Toàn bộ, hoặc chỉ một phần.');
 g(468,750,'#6B3A8E','Hướng sang mục tiêu cao hơn','Freud gọi là thăng hoa (sublimation).');
 g(698,750,CH,'Từ chối có ý thức','Biết rõ mình muốn gì, và quyết định không làm.');

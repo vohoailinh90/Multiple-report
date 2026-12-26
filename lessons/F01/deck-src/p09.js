@@ -1,4 +1,4 @@
-S('PAGE',9,'#0B2E2C',CG(1),X[1],'Từ phòng khách ở Vienna tới Đại học Clark','Tám năm: từ một nhóm nhỏ ở nhà Freud tới giảng đường nước Mỹ.','Nguồn: [S7][S13]',{k:1});
+S('PAGE',9,'#0B2E2C',CG(1),X[1],'Từ phòng khách ở Vienna tới Đại học Clark','Bảy năm: từ một nhóm nhỏ ở nhà Freud tới giảng đường nước Mỹ.','Nguồn: [S7][S13]',{k:1});
 chi([0,840,60,790,200,690,330,640,470,560,640,500,820,470,960,440,1100,470],{w:14});
 mai(96,570,200,90,GO,{s:HG});R(116,660,160,110,HG,{r:4,s:HG});R(176,696,44,74,FR,{r:3,w:3});R(132,676,30,34,GT,{r:3,w:3});R(232,676,30,34,GT,{r:3,w:3});
 E(440,330,400,340,X[1],{s:HG});

@@ -1,0 +1,7 @@
+Z(17,'#33203F',2,'Khi “chưa làm được” hóa thành “mình là người kém”','Khác nhau ở phạm vi: một vết nhỏ, hay cả con người.','Nguồn: [S4][S9]. Khái niệm của một học thuyết, không phải tên bệnh',1);
+const f=(x,c)=>{E(x-56,250,112,112,c,{s:V});R(x-85,372,170,250,c,{r:60,s:V});R(x-70,600,60,170,c,{r:24,s:V});R(x+10,600,60,170,c,{r:24,s:V})};
+f(790,'#F6E7C8');E(818,470,40,40,'#1A1020',{s:0});f(1130,'#1A1020');E(1090,296,16,16,W);E(1150,296,16,16,W);
+T(96,222,560,50,'CẢM GIÁC THUA KÉM',34,'#F6E7C8',{b:1});T(1264,222,560,50,'MẶC CẢM TỰ TI',34,'#E9A6C4',{b:1,r:1});T(1264,268,560,40,'(inferiority complex)',28,W,{r:1});T(96,268,560,40,'(inferiority feeling)',28,W);
+[['“Mình chưa làm được\nviệc này”','“Mình là người\nkhông làm được”','Câu trong đầu'],['Một việc, một lúc','Cả con người','Phạm vi'],['Tập, hỏi, đổi cách','Tránh, rút lui, hoặc\ntỏ ra hơn người','Thường dẫn tới']].forEach(([a,b,h],i)=>{const y=330+i*152;T(96,y-2,300,38,h,26,'#C9B4D8');T(1524,y-2,300,38,h,26,'#C9B4D8',{r:1});T(96,y+34,560,90,a,36,W,{b:1,t:1});T(1264,y+34,560,90,b,36,W,{b:1,r:1,t:1});L(96,y-14,640,y-14,'#5E4470',3);L(1280,y-14,1824,y-14,'#5E4470',3)});
+E(96,800,124,124,KE,{s:V,w:8});T(96,800,124,124,'thua\nkém',28,I,{b:1,c:1});E(250,800,124,124,'#E9A6C4',{s:V,w:8});T(250,800,124,124,'hơn\nngười',28,I,{b:1,c:1});
+T(400,800,1240,124,'Hai mặt của một đồng xu. Phức cảm tự tôn (superiority complex):\nvẻ hơn người dùng để che cảm giác thua kém bên dưới [S4]',32,W,{b:1});

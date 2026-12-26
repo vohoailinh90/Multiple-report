@@ -1,0 +1,14 @@
+P='PAGE';V='#FFF1D6';update(P,{background:'#132A45'});
+E(1500,70,150,150,'#FFE9A8',{s:0});[[1240,90],[1380,250],[1130,330]].forEach(([x,y])=>E(x,y,9,9,W,{s:0}));
+doc(0,900,1920,430,'#24506A','#3F7F78');
+T(96,54,600,44,'Tâm lý học · Bài A01',30,'#FFE0B8',{b:1});
+T(96,104,1080,190,'Cuộc đời Adler và\nsự khác biệt với Freud',76,W,{f:1});
+T(96,306,900,130,'Cùng nhìn một người đang vấp ngã, vì sao Freud hỏi điều gì đang bị đè xuống, còn Adler hỏi người ấy đang hướng tới đâu?',32,'#DCEBF2');
+co(1730,Y(1730),230,170);
+ng(560,Y(560),1.05,CUI,FR,{m:'F',h:'#D9D3C8',e:4});kl(690,Y(690)-34,34);
+ng(1000,Y(1000),1.1,VAP,'#E8B23A',{b:1});da(960,Y(960)+12,64,48);
+ng(1330,Y(1330),1.1,CHI,AD,{m:'A',e:-5});
+day([1160,Y(1160)-110,1230,Y(1230)-70,1322,Y(1322)-110],{w:8,m:3});
+for(let i=0;i<4;i++)E(1430+i*52,Y(1330)-290-i*13,12,12,CO,{s:0});
+[['CHỈNH THỂ',DA],['HƯỚNG ĐÍCH',CO],['VƯỢT KHÓ',GAY],['CỘNG ĐỒNG',DAY]].forEach(([t,c],i)=>{const x=760+i*280,y=Y(x)+130;B(x,y,250,64,c,t,28,I,{s:V,r:14})});
+T(96,968,1500,72,'Freud cúi xuống soi mặt đường, Adler ngẩng lên nhìn cờ: hình so sánh của bài.\nTài liệu giáo dục, không thay chăm sóc chuyên môn.',26,W,{t:1});

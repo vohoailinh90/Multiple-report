@@ -182,13 +182,13 @@ McCluskey dẫn một cách làm do con gái Adler kể lại. Một em viết k
 
 ### Chỗ Adler sai hoặc đã cũ
 
-Không nên làm Adler hiện đại hơn ông vốn thế. Ông coi đồng tính là một lựa chọn và là dấu hiệu thiếu quan tâm xã hội; những người theo Adler ngày nay đã bác bỏ quan điểm này. Ông cũng xếp thuận tay trái vào nhóm "thua kém của cơ quan" [S4]. Hai ví dụ ấy cho thấy một khái niệm tốt đẹp như cảm thức cộng đồng vẫn có thể bị dùng để dán nhãn những người chỉ khác số đông.
+Không nên làm Adler hiện đại hơn ông vốn thế. Ông coi đồng tính là một lựa chọn và là dấu hiệu thiếu quan tâm xã hội; những người theo Adler ngày nay đã bác bỏ quan điểm này và không xem đó là điều cần sửa. Ông cũng xếp thuận tay trái vào nhóm "thua kém của cơ quan", điều ngày nay được coi là hoàn toàn bình thường [S4]. Hai ví dụ ấy cho thấy một khái niệm tốt đẹp như cảm thức cộng đồng vẫn có thể bị dùng để dán nhãn những người chỉ khác số đông.
 
 ## Đặt Adler cạnh Freud
 
 ### Freud nhìn thấy gì ở người vấp ngã
 
-Để công bằng, hãy đọc chính Freud. Trong bài giảng thứ hai ở Mỹ (in năm 1910), ông giải thích dồn nén bằng một cảnh trong giảng đường. Một người ngồi dưới cười nói, giậm chân, quấy rối buổi giảng. Vài người khỏe mạnh đưa anh ta ra ngoài rồi chặn cửa. Yên tĩnh trở lại. Nhưng người bị đuổi chưa biến mất: anh ta la hét và đấm cửa, có khi còn ồn hơn trước [S3].
+Để công bằng, hãy đọc chính Freud. Trong bài giảng thứ hai ở Mỹ (in năm 1910), ông giải thích dồn nén bằng một cảnh trong giảng đường. Một người ngồi dưới cười nói, giậm chân, quấy rối buổi giảng. Vài người khỏe mạnh đưa anh ta ra ngoài rồi chặn cửa; sức giữ cửa ấy Freud gọi là **sự chống cự** (resistance). Yên tĩnh trở lại. Nhưng người bị đuổi chưa biến mất: anh ta la hét và đấm cửa, có khi còn ồn hơn trước [S3].
 
 Phòng học là ý thức, bên ngoài là vô thức. Người bị đuổi là một mong muốn không hợp với đòi hỏi đạo đức và thẩm mỹ của chính người ấy. Tiếng đấm cửa là **triệu chứng**: hình thức cải trang của điều bị đuổi [S3]. Vì vậy, trước một người vấp ngã, Freud hỏi: *điều gì đang bị đè xuống, và ai đang giữ cửa?*
 
@@ -202,7 +202,7 @@ Cách chữa cũng không phải là đuổi mạnh hơn. Freud kể tiếp: v�
 | Điều gì đẩy con người? | Các lực tính dục, theo nghĩa của Freud, va với những đòi hỏi khác của người ấy [S2][S3] | Nỗ lực vượt qua cảm giác thua kém [S4][S5] |
 | Ý thức và vô thức? | Có cửa và người canh cửa [S3] | Một khối, không chia thành hai nửa đối địch [S5] |
 | Người khác ở đâu? | Xung đột trong tâm trí là trung tâm | Quan hệ, gia đình, xã hội là trung tâm [S4] |
-| Ngồi thế nào khi chữa? | Người bệnh nằm trên đi-văng (nếp quen của phân tâm học) | Ngồi đối diện, ngang hàng [S4] |
+| Ngồi thế nào khi chữa? | Người bệnh nằm trên đi-văng (nếp quen của phân tâm học) | Ngồi đối diện, để bớt chênh lệch quyền lực [S4] |
 
 Bảng này nói về **trọng tâm**, không nói mỗi người chỉ có một ý. Cột Freud chủ yếu dựa vào hai văn bản năm 1910 và 1914; ông còn viết hơn hai mươi năm nữa.
 

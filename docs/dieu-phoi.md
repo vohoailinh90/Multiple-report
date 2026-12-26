@@ -42,6 +42,7 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | Bài | Việc | Nhánh | Phiên | Trạng thái | Cập nhật |
 |---|---|---|---|---|---|
 | L11 | sửa | `claude/lesson-L11` | session_01G8FY… | xong | 2026-10-22 |
+| L12 | sửa | `claude/lesson-L12` | session_01CcCX9q4K… | đang làm | 2026-12-26 |
 | L12 | sửa | `claude/lesson-L12` | session_01APRS… | xong | 2026-10-22 |
 | L13 | sửa | `claude/lesson-L13` | session_013hwz… | xong | 2026-10-22 |
 | L14 | sửa | `claude/lesson-L14` | session_012AtG… | xong | 2026-10-22 |
@@ -59,7 +60,8 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | L06 | sửa | `claude/lesson-L06` | session_01CcCX9qf9… | xong | 2026-12-26 |
 | L09 | sửa | `claude/lesson-L09` | session_01CcCX9qf9… | xong | 2026-12-26 |
 | L08 | sửa | `claude/lesson-L08-so-do` | session_01CcCX9qf9… | đang làm | 2026-12-26 |
-| L11 | sửa | `claude/lesson-L11` | session_01CcCX9q4K… | đang làm | 2026-12-26 |
+| L11 | sửa | `claude/lesson-L11` | session_01CcCX9q4K… | xong | 2026-12-26 |
+| L12 | sửa | `claude/lesson-L12` | session_01CcCX9q4K… | đang làm | 2026-12-26 |
 | L00 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
 | L17 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
 | L07 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |

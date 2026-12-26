@@ -8,4 +8,4 @@ TX(96,774,330,'1902','Nhóm nhỏ họp tối thứ Tư ở nhà Freud [S13]',W,
 TX(450,684,510,'Tháng 4/1908','Hội nghị quốc tế đầu tiên, ở Salzburg: khoảng 40 người từ 5 nước [S7]',W,{k:'#FFB9A8',z:40});
 TX(1090,742,734,'7–11/9/1909','Freud giảng năm bài trong năm ngày, bằng tiếng Đức [S7]. Ông đứng ở hàng đầu trong ảnh.',W,{k:'#FFB9A8',z:40,h:80});
 B(1090,882,560,60,GT,'NÓI NĂM 1909, IN NĂM 1910',32,I,{r:30});
-AC(906,'Đại học Clark, 1909, tác giả không rõ',1,980);
+AC(906,'Schervee & Bushong, Đại học Clark, 1909',1,980);

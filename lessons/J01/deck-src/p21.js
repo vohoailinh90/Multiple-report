@@ -1,0 +1,10 @@
+Z(21,'#3A1F2E',4,'Cùng hai con người, ba thời điểm, ba chân dung','Hỏi thêm: ai vẽ bức này, và vẽ lúc nào?','Nguồn: [S1][S3][S5]. Tranh chỉ minh họa lời văn, không phải tranh thật',1);
+L(96,250,1824,250,GO,10);
+const k=(x,y,w,h,c,b)=>{L(x+w/2,250,x+60,y,GO,5);L(x+w/2,250,x+w-60,y,GO,5);R(x,y,w,h,GO,{r:6,sh:8,sc:'#1D0E17'});R(x+22,y+22,w-44,h-44,b,{r:0});B(x+20,y+h+24,w-40,64,c,...c==JU?['1912 · thư của Jung',32,W]:c==FR?['1914 · sách của Freud',32,W]:['Tuổi già · hồi ký',32,I],{r:8,s:V})};
+k(96,310,480,370,JU,'#CFE0FA');k(690,350,540,330,FR,'#F1D9C4');k(1344,310,480,370,YT,'#FBE3A0');
+V=I;mat(250,500,1.7,1,'J');mat(430,500,1.7,-1,'F');
+mat(880,520,2,1,'J');E(1010,420,150,150,YT);T(1010,420,150,150,'TÔI',44,I,{f:1,c:1});
+for(let i=0;i<9;i++){const t=Math.PI*(1+i/8);L(1584+125*Math.cos(t),500+125*Math.sin(t),1584+165*Math.cos(t),500+165*Math.sin(t),'#C2453A',8)}mat(1584,510,2.3,1,'F');V=GI;
+T(96,782,480,160,'Jung về Freud:\n“Tôi vẫn sẽ công khai\nđứng về phía ông” [S3]',32,W,{b:1,c:1});
+T(690,782,540,160,'Freud về Jung:\nmột người chỉ theo đuổi\nlợi ích riêng [S5]',32,W,{b:1,c:1});
+T(1344,782,480,160,'Jung về Freud:\nnhà tiên tri dám\nlật đổ thần giả [S1]',32,W,{b:1,c:1});

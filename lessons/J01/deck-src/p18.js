@@ -1,0 +1,12 @@
+Z(18,'#EFE8F8',3,'Trở thành chính mình, và không đi một mình','Hướng đi riêng của Jung tên là Tâm lý học phân tích (Analytical Psychology).','Nguồn: [S2][S7]. Mảnh ghép là hình so sánh của bài');
+E(150,250,420,420,RI,{sh:8});R(360,238,240,222,'#EFE8F8',{s:0,r:0});L(360,254,360,460,I,6);L(360,460,566,460,I,6);
+T(176,470,370,130,'phần tôi\nđã biết',38,I,{f:1,c:1});R(470,236,200,190,YT,{d:1,r:14});T(470,236,200,190,'phần\nchưa\nnhận ra',32,I,{b:1,c:1});L(500,430,410,410,DO,11,{a:1,z:28});
+tt(96,700,800,'Cá nhân hóa (individuation)','Trò chuyện với những phần chưa nhận ra của mình,\nvà dần trở nên trọn vẹn hơn [S2]',80,{z:40,k:X[3]});
+T(96,852,800,84,'Trị liệu, theo ông, không chỉ để hết bệnh\nmà còn để phát triển [S2]',30,I,{b:1});
+L(940,240,940,930,'#C9B8E6',6,{d:1});
+R(980,760,844,20,'#8A7BB5',{r:8});
+ng(1100,760,1.55,DUNG,JU,'J');ng(1500,760,1.5,CAM,'#8A3F7A','',1,'#3A2A22');E(1432,342,46,46,'#3A2A22',{w:4});
+E(1610,480,120,110,YT);R(1604,470,132,44,YT,{r:6});R(1660,586,20,54,YT,{r:0});R(1626,636,88,20,YT,{r:6});T(1574,664,192,44,'Chén Thánh',28,I,{b:1,c:1});
+E(1200,560,200,180,GO);R(1262,530,76,44,GO,{r:8});T(1200,590,200,120,'của cải\nthừa kế',30,I,{b:1,c:1});
+T(980,226,440,100,'Emma Jung, vợ ông,\nnhà phân tích có tiếng',34,X[3],{b:1});
+T(980,800,844,130,'Bà nghiên cứu truyền thuyết Chén Thánh ba mươi\nnăm. Của cải thừa kế của bà cho ông tự do\nlàm việc riêng [S7]',32,I,{b:1});

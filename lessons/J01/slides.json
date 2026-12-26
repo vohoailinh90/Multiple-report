@@ -1,0 +1,699 @@
+{
+ "title": "Cuộc đời Jung và mối quan hệ với Freud",
+ "subtitle": "Tâm lý học · Bài J01",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Tóm tắt",
+   "layout": "contents",
+   "tone": "light",
+   "sources": [],
+   "bullets": [
+    "Trước cây cầu: Jung là ai trước khi gặp Freud",
+    "Dựng rồi nứt: 1906–1914 và ba tầng của cuộc chia tách",
+    "Hướng đi riêng: Sách Đỏ, vô thức tập thể, nguyên mẫu",
+    "Đọc nguồn và đặt câu hỏi: thư, hồi ký, cách nghĩ kiểu Jung, ba tình huống",
+    "Khoa học và nhìn lại: điều đã đo, hiểu lầm, tự kiểm tra"
+   ],
+   "notes": "Cả bài đi dọc một cây cầu xếp bằng những lá thư, nối Vienna của Freud với Zurich của Jung. Đây là hình so sánh của bài. Chặng một ở bờ Zurich: Jung là ai trước khi có cây cầu. Chặng hai xem cây cầu được dựng, rồi nứt, và tách ba lý do khác nhau của vết nứt. Chặng ba theo Jung đi tiếp một mình. Chặng bốn dạy cách đọc từng mảnh giấy: viết khi nào, cho ai, qua tay ai, rồi tập trên vài tình huống giả định. Chặng năm hỏi khoa học hôm nay đã đo được gì, gom các hiểu lầm và năm câu tự kiểm tra. Màu của mỗi chặng cũng là màu nhãn chương ở đầu trang.",
+   "chapter": "Mục lục"
+  },
+  {
+   "title": "“Chia tay” là ba việc, không phải một",
+   "section": "Tóm tắt",
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "sources": [
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "bullets": [
+    "Cuối 1912: cãi nhau gay gắt trong thư [S3]",
+    "Đầu 1913: chấm dứt quan hệ cá nhân [S4]",
+    "1914: Jung rời tổ chức [S2]",
+    "Dây và cầu thư là hình so sánh của bài"
+   ],
+   "notes": "Hỏi hai người chia tay năm nào nghe như câu hỏi dễ. Nhưng có ba câu trả lời vì có ba việc khác nhau. Cuối năm 1912, hai người cãi nhau gay gắt trong thư. Ba sợi dây trên hình, một rạn rồi hai đứt, vào ba lúc khác nhau. Đầu năm 1913, Freud đề nghị chấm dứt quan hệ cá nhân. Năm 1914, Jung rút khỏi phong trào phân tâm học, tức là rời tổ chức. Vì vậy hai cuốn sách ghi hai năm khác nhau chưa chắc có cuốn nào sai. Câu hỏi của cả bài: hai người từng rất gần nhau đã chia tay thế nào, và ta biết điều đó từ thư từ hay từ những câu chuyện kể lại về sau? Về sau Jung lập hướng đi riêng tên là Tâm lý học phân tích, tiếng Anh là Analytical Psychology.",
+   "chapter": "Trước cây cầu"
+  },
+  {
+   "title": "Con trai mục sư đi tìm lời giải cho chuyện gọi hồn",
+   "section": "Jung trước khi gặp Freud",
+   "layout": "flow",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "bullets": [
+    "1875, Kesswil, Thụy Sĩ: cha là mục sư",
+    "Từ 1895: học y ở Basel, dự gọi hồn cùng người em họ",
+    "1902, luận án: “Ma có thật không?” → “Tâm trí đang làm gì ở đây?”",
+    "Nhìn chuyện ấy bằng con mắt khoa học"
+   ],
+   "notes": "Jung sinh ngày 26 tháng 7 năm 1875 ở Kesswil, bên hồ Constance. Cha ông là mục sư đạo Tin Lành. Tuổi trẻ của ông đầy giấc mơ sống động, câu hỏi về tôn giáo và rất nhiều sách. Từ năm 1895 ông học y ở Basel. Trong những năm ấy ông dự các buổi gọi hồn với một người em họ, người như thể bị những người đã khuất nhập vào. Luận án năm 1902 cố nhìn chuyện đó bằng con mắt khoa học. Câu hỏi đổi từ hồn ma có thật không sang tâm trí đang làm gì ở đây; cách nói này là của bài. Đứa trẻ, bàn gọi hồn và cuốn luận án trên hình là ba chặng của cùng một thắc mắc.",
+   "chapter": "Trước cây cầu"
+  },
+  {
+   "title": "Hai cánh cửa khác nhau vào tâm trí",
+   "section": "Jung trước khi gặp Freud",
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2",
+    "S10"
+   ],
+   "bullets": [
+    "Freud, Vienna: chủ yếu gặp bệnh nhân đến khám [S10]",
+    "Jung, Zurich, từ cuối 1900: làm việc giữa những người bệnh rất nặng [S1][S10]",
+    "Người đứng đầu Burghölzli: Eugen Bleuler, tác giả chữ “tâm thần phân liệt” [S1]"
+   ],
+   "notes": "Cuối năm 1900 Jung vào làm ở Burghölzli, bệnh viện tâm thần gắn với Đại học Zurich. Người đứng đầu là Eugen Bleuler, tác giả của chữ tâm thần phân liệt. Freud, người lập ra phân tâm học, tức cách tìm hiểu tâm trí qua trò chuyện, chủ yếu gặp bệnh nhân ở phòng khám tư tại Vienna. Jung thì hằng ngày ở giữa những người bệnh rất nặng. Hai người đến với tâm trí từ hai cánh cửa khác nhau, và cánh cửa ở đây là hình so sánh của bài. Chỗ dễ nhầm: gọi Jung là học trò của Freud làm mất đoạn này. Khi hai người gặp nhau, Jung đã là bác sĩ tâm thần có tên tuổi và có công trình riêng ở Zurich.",
+   "chapter": "Trước cây cầu"
+  },
+  {
+   "title": "Chỗ khựng lại có thể kể điều gì đó",
+   "section": "Jung trước khi gặp Freud",
+   "layout": "sequence-diagram",
+   "tone": "light",
+   "sources": [
+    "S2",
+    "S5",
+    "S10"
+   ],
+   "bullets": [
+    "Nghe “bàn”: đáp ngay “ghế”",
+    "Nghe “mẹ”: khựng lại vài giây",
+    "Phức cảm (complex): chùm ý nghĩ, ký ức, cảm giác dính vào nhau quanh một chủ đề [S10]",
+    "Thí nghiệm này làm Jung nổi tiếng ở châu Âu [S2]"
+   ],
+   "notes": "Hãy thử: ai đó đọc một từ, bạn nói ngay từ đầu tiên hiện ra. Nghe bàn, bạn đáp ghế. Nghe mẹ, bạn khựng lại vài giây. Vì sao lại khựng? Đó là ý của thí nghiệm liên tưởng từ. Hai từ này là ví dụ của người viết. Theo Jung, chỗ khựng hay câu trả lời lạ có thể chỉ tới một phức cảm: một chùm ý nghĩ, ký ức và cảm giác dính vào nhau quanh một chủ đề. Công việc này làm ông nổi tiếng trong giới tâm thần học châu Âu. Năm 1914, dù đã giận, Freud vẫn công nhận chữ phức cảm tiện lợi và được nhiều người dùng. Chỗ dễ nhầm: đây là cách giải thích của Jung về chỗ khựng, và chữ dùng là có thể chỉ tới, không phải chắc chắn chỉ tới.",
+   "chapter": "Trước cây cầu"
+  },
+  {
+   "title": "Vết nứt đã có trong bản vẽ",
+   "section": "Jung trước khi gặp Freud",
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S10"
+   ],
+   "bullets": [
+    "Jung mang ơn những ý tưởng của Freud",
+    "Nhưng không “đầu hàng vô điều kiện”",
+    "Và không gán cho tính dục vai trò bao trùm [S10]",
+    "Bản vẽ cây cầu, trước 3/1907: chưa có cầu, đã có một chỗ mảnh"
+   ],
+   "notes": "Khoảng 1906 đến 1907 Jung in cuốn sách về chứng mà thời ấy gọi là mất trí sớm, nay gọi là tâm thần phân liệt. Ông coi lời nói lạ của người bệnh là điều đáng tìm hiểu, không phải lời mê sảng vô nghĩa. Trong lời tựa, ông viết rằng ông mang ơn những ý tưởng của Freud. Ngay sau đó ông nói rõ: công bằng với Freud không có nghĩa là đầu hàng vô điều kiện, và ông không gán cho tính dục vai trò bao trùm như Freud có vẻ đã gán. Suy luận của người viết: vết nứt của cây cầu đã có trong bản vẽ, từ trước khi hai người gặp mặt. Vì thế, kể rằng họ đồng ý mọi điều rồi bỗng đổ vỡ là không đúng.",
+   "chapter": "Trước cây cầu"
+  },
+  {
+   "title": "Mười ba giờ trò chuyện, ngày 3/3/1907",
+   "section": "Từ gặp gỡ đến chia tay: dòng thời gian",
+   "layout": "one-big-number",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "bullets": [
+    "13 giờ liền: trọn một vòng kim giờ, rồi thêm một giờ nữa",
+    "Từ 1906: quen qua thư và sách gửi cho nhau [S2]",
+    "3/3/1907: gặp mặt, phòng làm việc của Freud, Vienna [S1]"
+   ],
+   "notes": "Jung bắt đầu cộng tác với Freud năm 1906, qua thư và sách gửi cho nhau. Họ gặp nhau lần đầu ở Vienna ngày 3 tháng 3 năm 1907. Triển lãm của Thư viện Quốc hội Mỹ kể rằng hai người vào phòng làm việc của Freud và nói chuyện suốt mười ba giờ. Trên mặt đồng hồ, mười ba giờ là trọn một vòng kim giờ rồi thêm một giờ nữa. Chỗ dễ nhầm: có sách ghi hai người quen nhau năm 1906, có sách ghi 1907. Cả hai có thể đúng, vì quen qua thư và gặp mặt là hai mốc khác nhau. Ta sẽ gặp lại kiểu nhầm này ở chuyện chia tay.",
+   "chapter": "Dựng rồi nứt"
+  },
+  {
+   "title": "Những năm dựng cầu",
+   "section": "Từ gặp gỡ đến chia tay: dòng thời gian",
+   "layout": "figure",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2",
+    "S5"
+   ],
+   "bullets": [
+    "1908: Jung mời mọi người tới Salzburg [S5]",
+    "1909: cùng Freud giảng ở Đại học Clark, Mỹ [S1]",
+    "1910: chủ tịch đầu tiên của hiệp hội quốc tế [S2]",
+    "Vì sao là Jung? Freud muốn một người trẻ, có tài thay mình [S5]"
+   ],
+   "notes": "Đây là ảnh nhóm chụp ở Đại học Clark năm 1909. Freud và Jung đều có mặt ở hội nghị này. Freud giảng năm bài, Jung ba bài. Trong vài năm, Jung trở thành trụ cột của phong trào. Ông mời mọi người tới cuộc gặp đầu tiên ở Salzburg mùa xuân 1908, biên tập tờ tạp chí đầu tiên, cùng Freud sang Mỹ, rồi làm chủ tịch đầu tiên của hiệp hội quốc tế. Vì sao lại là Jung? Bốn năm sau Freud giải thích: ông sợ phân tâm học bị coi là chuyện riêng của Vienna, thấy mình đã già, và muốn một người trẻ có tài thay mình. Rồi ông viết thêm rằng đó là lựa chọn rất không may. Câu ấy viết sau khi chia tay.",
+   "chapter": "Dựng rồi nứt",
+   "images": [
+    {
+     "file": "images/clark-1909.jpg",
+     "alt": "Ảnh nhóm những người dự hội nghị ở Đại học Clark, 1909",
+     "credit": "Schervee & Bushong, Đại học Clark, 1909, phạm vi công cộng, Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Freud_at_Clark_University_in_1909.jpg"
+    }
+   ]
+  },
+  {
+   "title": "Đúng tỷ lệ: tám năm từ thư đầu tới năm rời đi",
+   "section": "Từ gặp gỡ đến chia tay: dòng thời gian",
+   "layout": "timeline",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "bullets": [
+    "1906: cộng tác qua thư. 3/1907: gặp mặt ở Vienna",
+    "5/1912, “cử chỉ Kreuzlingen”: Freud tới gần Zurich mà không gặp Jung vì nhầm lẫn liên lạc; Jung thấy bị coi thường [S4]",
+    "18/12/1912: thư của Jung. 3/1/1913: thư của Freud",
+    "9/1913: Jung vẫn được bầu lại",
+    "1914: rời phong trào"
+   ],
+   "notes": "Mỗi lá thư là một năm. Đường thời gian vẽ đúng tỷ lệ cho thấy sự đổ vỡ dồn vào cuối. Tháng 5 năm 1912 Freud đến Kreuzlingen, không xa Zurich, thăm một đồng nghiệp. Do nhầm lẫn liên lạc, ông không gặp Jung. Jung thấy bị coi thường và gọi đó là cử chỉ Kreuzlingen. Hai lá thư quyết định chỉ cách nhau mười sáu ngày. Nhưng tình bạn hết mà tổ chức vẫn còn: tháng 9 năm 1913, ở đại hội Munich, Jung được bầu lại làm chủ tịch, dù khoảng hai phần năm người dự không ủng hộ. Năm 1914 ông mới rút khỏi phong trào và thôi việc ở Đại học Zurich. Ai chỉ nhớ một năm sẽ bỏ mất đoạn lạ này.",
+   "chapter": "Dựng rồi nứt"
+  },
+  {
+   "title": "Hai lá thư, cách nhau mười sáu ngày",
+   "section": "Từ gặp gỡ đến chia tay: dòng thời gian",
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "bullets": [
+    "Jung viết, 18/12/1912: đối xử với học trò như với người bệnh là một sai lầm [S3]",
+    "“Tôi vẫn sẽ công khai đứng về phía ông” [S3]",
+    "Freud đáp, 3/1/1913: lời buộc tội ấy sai, và chứng minh được là sai [S4]",
+    "“Tôi đề nghị chúng ta chấm dứt hoàn toàn quan hệ cá nhân” [S4]",
+    "Dừng quan hệ cá nhân. Tổ chức thì chưa: Jung vẫn là chủ tịch"
+   ],
+   "notes": "Ngày 18 tháng 12 năm 1912 Jung viết: cách Freud đối xử với học trò như với người bệnh là một sai lầm. Theo ông, làm vậy chỉ tạo ra những đứa con phục tùng hoặc những kẻ hỗn xược, còn Freud cứ ngồi trên cao như người cha. Dù vậy ông hứa vẫn đứng về phía Freud trước công chúng. Ngày 3 tháng 1 năm 1913 Freud trả lời rằng lời buộc tội ấy sai và có thể chứng minh là sai; ở Vienna người ta còn trách ông điều ngược lại. Rồi ông đề nghị chấm dứt hoàn toàn quan hệ cá nhân. Các câu trong ngoặc kép dịch gần nghĩa từ bản tiếng Anh. Để ý: người đề nghị dừng là Freud, không phải Jung.",
+   "chapter": "Dựng rồi nứt"
+  },
+  {
+   "title": "Tầng 1, ý tưởng: chữ libido rộng tới đâu?",
+   "section": "Ba tầng của cuộc chia tách",
+   "layout": "connection-diagram",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "bullets": [
+    "Libido của Freud: xung lực tính dục",
+    "Libido của Jung: năng lượng tâm lý nói chung; tính dục: một dạng [S1]",
+    "Freud, 1914: mở rộng thế thì chữ này thành bí ẩn với mọi người [S5]",
+    "Vòng lớn chứa được nhiều hơn, nhưng cũng khó kiểm hơn"
+   ],
+   "notes": "Điểm va chạm rõ nhất là chữ libido. Với Freud, đó là năng lượng của xung lực tính dục. Jung muốn mở rộng nó thành năng lượng tâm lý nói chung, trong đó tính dục chỉ là một dạng. Ví dụ của người viết: một người thức đêm viết nhạc. Hỏi theo Freud: năng lượng tính dục nào đã được chuyển sang việc sáng tác? Hỏi theo Jung: năng lượng tâm lý đang chảy vào đâu, và vì sao lúc này lại chảy vào nhạc? Freud thấy cách mở rộng ấy làm chữ libido thành một ý trừu tượng bí ẩn. Suy luận của người viết: khái niệm rộng chứa được nhiều hiện tượng hơn, nhưng cũng khó bị chứng minh là sai hơn.",
+   "chapter": "Dựng rồi nứt"
+  },
+  {
+   "title": "Tầng 2, quan hệ: một lời trách, một lời phủ nhận",
+   "section": "Ba tầng của cuộc chia tách",
+   "layout": "sequence-diagram",
+   "tone": "dark",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "bullets": [
+    "Jung, 37 tuổi: “Ông đóng vai người cha” [S3]",
+    "Freud, 56 tuổi: “Điều đó không đúng” [S4]",
+    "Lá thư chứng minh: Jung đã trách như vậy",
+    "Chưa chứng minh: Freud thật sự luôn làm như vậy"
+   ],
+   "notes": "Chiếc ghế cao trên hình vẽ lại lời Jung trách, không phải sự thật đã chứng minh. Hai lá thư đầy hình ảnh cha và con, thầy và trò. Freud lúc đó 56 tuổi, Jung 37. Jung trách Freud đóng vai cha. Freud nhắc lại điều Jung vừa nói ở Munich, trước lá thư ấy chứ không phải ở đại hội tháng 9 năm 1913: quan hệ quá thân với một người đàn ông làm Jung mất tự do khoa học. Các câu trên slide là diễn đạt lại, không phải trích nguyên văn. Ta có gì trong tay? Một lời buộc tội và một lời phủ nhận. Thư chứng minh rằng Jung đã trách như thế vào ngày ấy. Nó không chứng minh Freud thật sự luôn làm như thế. Đây là quy tắc đọc thư đáng mang theo: thư là bằng chứng rất tốt về điều người viết nói, và là bằng chứng yếu hơn nhiều về điều người viết kể.",
+   "chapter": "Dựng rồi nứt"
+  },
+  {
+   "title": "Tầng 3, tổ chức: ai được giữ cái tên?",
+   "section": "Ba tầng của cuộc chia tách",
+   "layout": "numbered-rows",
+   "tone": "light",
+   "sources": [
+    "S2",
+    "S5"
+   ],
+   "bullets": [
+    "Ghế chủ tịch: Jung ngồi từ 1910, được bầu lại 9/1913 [S5]",
+    "Tờ tạp chí: Jung biên tập tờ đầu tiên [S2]",
+    "Cái tên: Freud không công nhận nhóm Thụy Sĩ là người kế tục chính đáng của phân tâm học [S5]"
+   ],
+   "notes": "Tầng thứ ba là tổ chức. Ai làm chủ tịch, ai giữ tờ tạp chí, ai được quyền nói đây là phân tâm học? Năm 1914 Freud viết rằng ông không thể công nhận đổi mới của nhóm Thụy Sĩ là sự tiếp nối chính đáng của phân tâm học. Đây là câu hỏi về cái tên và quyền giữ cái tên. Ba tầng kéo nhau xuống, nhưng không tầng nào giải thích hết hai tầng kia. Câu Jung bỏ đi vì muốn thoát khỏi người cha nghe hay, song nó xóa mất một bất đồng về ý tưởng đã có từ trước khi hai người gặp nhau. Khi bạn thấy một cuộc chia tay ở nơi làm việc, thử hỏi cả ba tầng.",
+   "chapter": "Dựng rồi nứt"
+  },
+  {
+   "title": "Những hình ảnh ập tới, và một cuộc tự thử nghiệm",
+   "section": "Sau Freud: một hướng đi riêng",
+   "layout": "flow",
+   "tone": "dark",
+   "sources": [
+    "S2"
+   ],
+   "bullets": [
+    "1. Một loạt hình ảnh dữ dội, màu tận thế",
+    "2. Để trí tưởng tượng tự chảy khi vẫn thức",
+    "3. Ghi lại, trò chuyện với các nhân vật hiện ra",
+    "Về sau ông gọi đó là tưởng tượng chủ động (active imagination)",
+    "Chuyện lịch sử, không phải bài tập để tự làm ở nhà"
+   ],
+   "notes": "Năm 1913 Jung trải qua một loạt hình ảnh dữ dội trong đầu, mang màu tận thế. Khi Thế chiến thứ nhất nổ ra, ông thấy chúng ăn khớp với sự kiện ấy. Ông bắt đầu một cuộc tự thử nghiệm mà ông gọi là đối diện với vô thức: để trí tưởng tượng tự chảy khi vẫn thức, rồi ghi lại và trò chuyện với các nhân vật hiện ra. Về sau ông gọi cách này là tưởng tượng chủ động. Đây là lời một người tự quan sát chính mình. Nó cho biết ông đã trải qua gì, không chứng minh điều ông kết luận từ đó. Bài nhắc chuyện này như lịch sử, không phải bài tập để bạn tự làm.",
+   "chapter": "Hướng đi riêng"
+  },
+  {
+   "title": "Sách Đỏ: cuốn sổ của mười mấy năm",
+   "section": "Sau Freud: một hướng đi riêng",
+   "layout": "layers",
+   "tone": "light",
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "bullets": [
+    "Chép lại, vẽ minh họa, bình luận những trải nghiệm ấy [S2]",
+    "Theo lời Jung: mọi công việc sáng tạo của ông đều bắt nguồn từ những hình ảnh khởi đầu năm 1912 [S7]",
+    "1913: các hình ảnh ập tới, cuộc tự thử nghiệm bắt đầu [S2]",
+    "Khoảng 1928: mải nghiên cứu giả kim thuật, ông ngừng làm sách [S7]"
+   ],
+   "notes": "Jung chép lại những trải nghiệm ấy, minh họa và bình luận trong một cuốn sách lớn, gọi là Sách Đỏ, tiếng Anh là The Red Book. Jung nói rằng mọi công việc sáng tạo của ông đều bắt nguồn từ những hình ảnh khởi đầu ấy. Khoảng năm 1928, sau khi đọc một văn bản Trung Hoa cổ, ông mải mê nghiên cứu giả kim thuật và ngừng làm cuốn sách. Từ 1913 tới khoảng 1928 là chừng mười lăm năm; con số này do người viết tính. Hai nguồn ghi mốc hơi khác nhau: tiểu sử của Quỹ Philemon kể các hình ảnh ập tới năm 1913, còn triển lãm dẫn lời Jung nói về những hình ảnh khởi đầu năm 1912. Chỗ dễ nhầm: Sách Đỏ là tư liệu về cách Jung hiểu mình. Nó không phải là một thí nghiệm, và cũng không phải bằng chứng cho lý thuyết của ông.",
+   "chapter": "Hướng đi riêng"
+  },
+  {
+   "title": "Vô thức tập thể và nguyên mẫu: khuôn, không phải bánh",
+   "section": "Sau Freud: một hướng đi riêng",
+   "layout": "connection-diagram",
+   "tone": "dark",
+   "sources": [
+    "S8",
+    "S9"
+   ],
+   "bullets": [
+    "Vô thức tập thể (collective unconscious): lớp chung cho cả loài người, theo Jung",
+    "Nguyên mẫu (archetype) = khuôn còn trống: khả năng tạo ra hình ảnh, theo Jung là điều có sẵn [S9]",
+    "Bánh: hình ảnh cụ thể, mỗi nền văn hóa một khác, không di truyền [S9]",
+    "Khuôn ấy có thật không? Câu hỏi còn mở"
+   ],
+   "notes": "Theo Jung, dưới lớp vô thức riêng của mỗi người còn có một lớp chung cho cả loài người. Ông gọi đó là vô thức tập thể, tiếng Anh là collective unconscious. Trong lớp ấy có những khuôn chung gọi là nguyên mẫu, như người anh hùng hay người mẹ. Hình dung khuôn làm bánh; đây là so sánh của người viết. Khuôn giống nhau, còn bột và nhân thì mỗi nền văn hóa một khác. Jung nhấn mạnh rằng bản thân các hình ảnh không được di truyền; cái có sẵn chỉ là khả năng tạo ra chúng. Vì vậy câu ta thừa kế ký ức của tổ tiên là hiểu sai ngay cả điều Jung viết. Và khuôn ấy có thật hay không vẫn là câu hỏi mở.",
+   "chapter": "Hướng đi riêng"
+  },
+  {
+   "title": "Trở thành chính mình, và không đi một mình",
+   "section": "Sau Freud: một hướng đi riêng",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "bullets": [
+    "Cá nhân hóa (individuation): trò chuyện với những phần chưa nhận ra của mình, và dần trở nên trọn vẹn hơn [S2]",
+    "Trị liệu, theo ông, không chỉ để hết bệnh mà còn để phát triển [S2]",
+    "Emma Jung, vợ ông, nhà phân tích có tiếng: nghiên cứu truyền thuyết Chén Thánh ba mươi năm [S7]",
+    "Của cải thừa kế của bà cho ông tự do làm việc riêng [S7]"
+   ],
+   "notes": "Mục tiêu trung tâm của Jung về sau là cá nhân hóa: quá trình một người trò chuyện với những phần chưa nhận ra của mình và dần trở nên trọn vẹn hơn. Trị liệu, theo ông, không chỉ để hết bệnh mà còn để phát triển. Ông gọi cả hướng đi này là Tâm lý học phân tích. Nhưng ông không đi một mình. Emma Jung, vợ ông, là nhà phân tích có tiếng và nghiên cứu truyền thuyết Chén Thánh suốt ba mươi năm. Của cải thừa kế của bà cho ông tự do làm việc riêng. Lịch sử một trường phái hiếm khi là chuyện của một người, dù tên trên bìa sách thường chỉ có một. Jung mất năm 1961.",
+   "chapter": "Hướng đi riêng"
+  },
+  {
+   "title": "Mỗi mảnh giấy cách sự kiện bao xa?",
+   "section": "Đọc nguồn: thư từ, hồi ký và khoảng cách",
+   "layout": "lookup-table",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+   ],
+   "bullets": [
+    "Hai lá thư [S3][S4]: ngay lúc cãi nhau, cho một người. Qua tay: người dịch",
+    "Sách của Freud, 1914 [S5]: khoảng 1 năm sau, cho công chúng. Qua tay: một bên trong cuộc",
+    "Hồi ký Jung, 1963 [S6]: khoảng 50 năm sau, cho công chúng. Qua tay: người biên tập",
+    "Triển lãm, tiểu sử [S1][S2]: khoảng 1 thế kỷ sau, cho công chúng. Qua tay: người chọn tư liệu",
+    "Gần chưa chắc đúng. Xa chưa chắc sai"
+   ],
+   "notes": "Hãy đặt mỗi nguồn lên một cây thước, tính từ sự kiện năm 1912 đến 1913. Hai lá thư nằm ngay tại vạch số không. Sách của Freud cách khoảng một năm. Hồi ký của Jung cách khoảng năm mươi năm và đã qua tay người biên tập. Bài triển lãm và tiểu sử cách khoảng một thế kỷ, và đã qua tay người chọn tư liệu. Gần không có nghĩa là đúng: người đang giận viết rất gần sự kiện, và viết không công bằng. Xa cũng không có nghĩa là sai: người viết sau có thể đối chiếu nhiều nguồn. Mỗi khoảng cách có một kiểu méo riêng, nên ta hỏi ba câu: viết khi nào, cho ai, qua tay ai.",
+   "chapter": "Đọc nguồn và đặt câu hỏi"
+  },
+  {
+   "title": "Cuốn “tự truyện” có nhiều bàn tay",
+   "section": "Đọc nguồn: thư từ, hồi ký và khoảng cách",
+   "layout": "connection-diagram",
+   "tone": "light",
+   "sources": [
+    "S6"
+   ],
+   "bullets": [
+    "Jung: trò chuyện, và tự viết phần tuổi nhỏ",
+    "Aniela Jaffé: ghi và biên tập",
+    "Kurt Wolff, nhà xuất bản: khởi xướng",
+    "Ngoài trang sách: nhiều chất liệu bị giữ lại, nhiều đoạn bị sửa"
+   ],
+   "notes": "Memories, Dreams, Reflections thường được gọi là tự truyện của Jung. Thật ra cuốn sách do Aniela Jaffé ghi và biên tập. Bà dựa vào các buổi trò chuyện với ông, ghép thêm phần Jung tự viết về tuổi nhỏ và những tư liệu khác; nhà xuất bản Kurt Wolff là người khởi xướng. Quỹ Philemon cho biết bản ghi các buổi phỏng vấn cho thấy nhiều chất liệu đáng kể đã bị giữ lại, và nhiều đoạn đã bị sửa. Trong bản ghi, Jung nói lan man; trong sách, đời ông thành một câu chuyện theo thứ tự thời gian. Cuốn sách vẫn quý: nó cho biết ở tuổi già Jung hiểu đời mình ra sao. Chỉ là khi nó kể chuyện năm 1912, hãy tìm thêm một mảnh giấy của năm 1912.",
+   "chapter": "Đọc nguồn và đặt câu hỏi"
+  },
+  {
+   "title": "Cùng hai con người, ba thời điểm, ba chân dung",
+   "section": "Đọc nguồn: thư từ, hồi ký và khoảng cách",
+   "layout": "card-grid",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S3",
+    "S5"
+   ],
+   "bullets": [
+    "1912, thư của Jung. Jung về Freud: “Tôi vẫn sẽ công khai đứng về phía ông” [S3]",
+    "1914, sách của Freud. Freud về Jung: một người chỉ theo đuổi lợi ích riêng [S5]",
+    "Tuổi già, hồi ký. Jung về Freud: nhà tiên tri dám lật đổ thần giả [S1]"
+   ],
+   "notes": "Đây là một bài tập nhỏ: nhìn mỗi bức tranh, hỏi ai vẽ và vẽ lúc nào. Trong thư năm 1912, Jung viết rằng ông vẫn sẽ công khai đứng về phía Freud. Trong sách năm 1914, Freud tả Jung như một người chỉ theo đuổi lợi ích riêng. Trong hồi ký ở tuổi già, Jung kính trọng gọi Freud là một nhà tiên tri Cựu Ước dám lật đổ thần giả. Cùng hai con người, ba thời điểm, ba bức chân dung. Không bức nào là toàn bộ sự thật. Còn một chi tiết: thư của Jung từng bị tưởng là đã mất khi Freud rời Vienna năm 1938, rồi được tìm thấy ở London năm 1954. Trước đó, người ta kể câu chuyện này mà thiếu một nửa.",
+   "chapter": "Đọc nguồn và đặt câu hỏi"
+  },
+  {
+   "title": "Phần bị gạt đi vẫn tìm cách lên tiếng",
+   "section": "Cách Jung đặt giả thuyết về tâm trí",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "sources": [
+    "S8"
+   ],
+   "bullets": [
+    "Ý thức nghiêng về một phía, gạt phần khác đi: “Tôi luôn điềm tĩnh”",
+    "Phần bị gạt vẫn đẩy lên. Sức căng ấy có thể dẫn tới đau khổ [S8]",
+    "Phần nào của mình mà người này chưa chịu nghe?",
+    "Ví dụ của người viết: tin mình luôn điềm tĩnh, rồi mơ thấy mình đập phá đồ đạc"
+   ],
+   "notes": "Một ý hay gặp ở Jung: khi ý thức nghiêng hẳn về một phía và gạt phần khác đi, phần bị gạt vẫn tìm cách lên tiếng. Bài nghiên cứu của Roesler và cộng sự tóm tắt như sau: nếu cái tôi trở nên một chiều và tách bỏ những phần khác của tâm trí, sức căng tạo ra có thể dẫn tới đau khổ. Ví dụ của người viết: một người tin mình luôn điềm tĩnh, rồi mơ thấy mình đập phá đồ đạc. Cách đọc kiểu Jung hỏi: phần nào của tôi đang không được nhìn thấy? Hình chiếc thuyền nghiêng chỉ giúp nhớ ý, không phải bằng chứng. Đây là một mô hình để đặt câu hỏi, chưa được chứng minh là cơ chế có thật.",
+   "chapter": "Đọc nguồn và đặt câu hỏi"
+  },
+  {
+   "title": "Năm bước từ giấc mơ tới một câu hỏi tốt",
+   "section": "Cách Jung đặt giả thuyết về tâm trí",
+   "layout": "flow",
+   "tone": "dark",
+   "sources": [
+    "S8"
+   ],
+   "bullets": [
+    "1. Tôi tin: “Tôi luôn điềm tĩnh”",
+    "2. Không khớp: mơ mình đập phá đồ đạc",
+    "3. Hỏi: phần nào của tôi chưa được nhìn thấy?",
+    "4. So với đời thật: có ai lấn át tôi? tôi ngủ đủ không?",
+    "5. Sửa cách hiểu: có lẽ tôi cũng biết giận, cần nói ra sớm hơn"
+   ],
+   "notes": "Năm bước này do bài sắp xếp để dễ học, không phải quy trình của Jung và chưa được chứng minh là cơ chế có thật. Bước một, tôi tin về mình một điều: tôi là người luôn điềm tĩnh. Bước hai, có gì đó không khớp: tôi mơ mình đập phá đồ đạc. Bước ba, đặt câu hỏi kiểu Jung: phần nào của tôi đang không được nhìn thấy? Bước bốn được tô nổi trên hình: so với đời thật. Gần đây có ai lấn át tôi không, tôi có ngủ đủ không? Bước năm, sửa cách hiểu mình: có lẽ tôi cũng biết giận và cần nói ra sớm hơn. Giấc mơ cũng có thể đến từ thiếu ngủ hay từ bộ phim tối qua.",
+   "chapter": "Đọc nguồn và đặt câu hỏi"
+  },
+  {
+   "title": "Từ đâu tới, và đang đi về đâu?",
+   "section": "Cách Jung đặt giả thuyết về tâm trí",
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "sources": [
+    "S8"
+   ],
+   "bullets": [
+    "Freud thường hỏi: từ đâu tới? Quá khứ, điều đã xảy ra",
+    "Jung hỏi thêm: đang gợi ý đi về đâu? Vô thức còn có sức xây dựng [S8]",
+    "Giấc mơ đập phá có thể đến từ thiếu ngủ, từ bộ phim tối qua, hay từ một cuộc cãi nhau có thật",
+    "Cái neo: viết trước điều gì sẽ khiến bạn bỏ cách hiểu ấy, trước khi bạn yêu nó"
+   ],
+   "notes": "Freud thường hỏi một triệu chứng từ đâu tới. Jung thêm câu hỏi nó đang gợi ý đi về đâu. Trong cách nhìn của Jung, vô thức không chỉ là chỗ chứa điều bị đẩy đi mà còn có sức xây dựng. Đây là khác trọng tâm; cả hai đều coi điều nằm ngoài ý thức là đáng nghiên cứu. Nhưng câu hỏi nào cũng cần một cái neo. Giấc mơ đập phá có thể đến từ thiếu ngủ, từ bộ phim tối qua, hay từ một cuộc cãi nhau có thật. Nếu cách giải thích nào cũng đúng, ta chưa biết thêm gì. Suy luận của người viết: hãy viết ra điều gì sẽ khiến bạn bỏ cách hiểu ấy, trước khi bạn yêu nó.",
+   "chapter": "Đọc nguồn và đặt câu hỏi"
+  },
+  {
+   "title": "Hà bất đồng với thầy: tách ba tầng",
+   "section": "Ba tình huống và một ca đọc tiểu sử",
+   "layout": "layers",
+   "tone": "dark",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "bullets": [
+    "1. Ý tưởng: phương pháp mới có lỗi thật không?",
+    "2. Quan hệ: kiểu Jung hỏi, Hà đang tìm tiếng nói riêng?",
+    "3. Quyền quyết định: ai được đứng tên bài?",
+    "Hà đề xuất cách khác; thầy hướng dẫn không vui"
+   ],
+   "notes": "Hà là nhân vật giả định. Hà làm theo thầy hướng dẫn hai năm, rồi đề xuất một phương pháp khác. Thầy không vui. Cách đọc kiểu Jung hỏi: Hà đang tìm tiếng nói riêng? Nhưng có những giải thích thay thế: phương pháp mới có lỗi thật và thầy nói đúng, hoặc hai người đang tranh nhau quyền đứng tên bài. Bài học từ cây cầu giữa Freud và Jung là tách ba tầng. Ý tưởng, quan hệ và quyền quyết định cần ba cuộc nói chuyện khác nhau. Nếu gộp cả ba vào một buổi, người ta dễ trả lời câu hỏi về phương pháp bằng một lời trách về tính cách, đúng như trong hai lá thư cuối 1912 và đầu 1913.",
+   "chapter": "Đọc nguồn và đặt câu hỏi"
+  },
+  {
+   "title": "Giấc mơ của Minh, và hai bản kể về một dự án",
+   "section": "Ba tình huống và một ca đọc tiểu sử",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "sources": [
+    "S9"
+   ],
+   "bullets": [
+    "Minh mơ: phòng họp ở đâu? Kiểu Jung hỏi: hình ảnh ấy nói gì với Minh lúc này?",
+    "Hoặc: hôm qua Minh lạc đường trong tòa nhà mới thật",
+    "Nhóm: trưởng nhóm độc đoán. Trưởng nhóm: cả nhóm thiếu kỷ luật",
+    "Cả hai viết sau khi dự án hỏng. Hãy tìm thư từ, lịch họp, bản nháp viết trong lúc làm",
+    "Hoặc: khách đổi yêu cầu ba lần, và cả hai bản kể đều quên nói tới"
+   ],
+   "notes": "Hai tình huống này đều là giả định. Vừa đổi việc, Minh mơ mình tìm mãi không thấy phòng họp. Cách đọc tốt hỏi hình ảnh ấy nói gì với Minh, trong lúc này. Giải thích thay thế: hôm qua Minh lạc đường trong tòa nhà mới thật. Đi quá xa là nói ai mơ đi lạc cũng đang chạm vào một nguyên mẫu. Ở câu chuyện thứ hai, nhóm nói trưởng nhóm độc đoán, trưởng nhóm nói cả nhóm thiếu kỷ luật, và cả hai đều viết sau khi dự án hỏng. Hãy tìm thư từ, lịch họp, bản nháp viết trong lúc làm. Có thể khách hàng đã đổi yêu cầu ba lần, và cả hai bản kể đều quên nói tới.",
+   "chapter": "Đọc nguồn và đặt câu hỏi"
+  },
+  {
+   "title": "Sửa một câu quá đẹp",
+   "section": "Ba tình huống và một ca đọc tiểu sử",
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "sources": [
+    "S2",
+    "S3",
+    "S4",
+    "S9"
+   ],
+   "bullets": [
+    "“Jung rời Freud năm 1913 để chứng minh giấc mơ của ông chứa ký ức chung của nhân loại.”",
+    "“Rời” là việc nào? Quan hệ cá nhân, hay tổ chức?",
+    "Hai năm, hai việc. 1913: quan hệ [S4]. 1914: tổ chức [S2]",
+    "“Để chứng minh”: không có giấy đỡ. Hai lá thư không nói mục đích ấy; người đề nghị dừng là Freud [S3][S4]",
+    "Ông viết: hình ảnh không di truyền [S9]. Và chưa ai chứng minh “ký ức chung”"
+   ],
+   "notes": "Đây là ca đọc tiểu sử, và câu trên slide do bài dựng ra. Một câu lạc bộ sách định đăng nó. Bước một, tách câu ra thành bốn khẳng định. Bước hai, hỏi rời nghĩa là gì: quan hệ cá nhân chấm dứt đầu 1913, rời phong trào là năm 1914. Bước ba, tìm bằng chứng cho chữ để: hai lá thư nói về cách đối xử và tự do khoa học, không thư nào nói mục đích là chứng minh một giấc mơ. Lại thêm, người đề nghị chấm dứt là Freud. Bước bốn, xem câu cuối: Jung viết rằng hình ảnh không được di truyền. Có thể câu lạc bộ đọc được một nguồn ta chưa biết; khi đó hãy hỏi nguồn nào, viết năm nào.",
+   "chapter": "Đọc nguồn và đặt câu hỏi"
+  },
+  {
+   "title": "Câu mới: kém kịch tính, nhưng có giấy đỡ bên dưới",
+   "section": "Ba tình huống và một ca đọc tiểu sử",
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "sources": [
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "bullets": [
+    "Quan hệ cá nhân giữa Jung và Freud chấm dứt đầu năm 1913, (thư của Freud) [S4]",
+    "sau những bất đồng về lý thuyết và cách đối xử; (hai lá thư) [S3][S4]",
+    "Jung rời phong trào phân tâm học năm 1914 (tiểu sử của Quỹ Philemon) [S2]",
+    "và phát triển hướng đi riêng. (tiểu sử của Quỹ Philemon) [S2]"
+   ],
+   "notes": "Đây là câu đã sửa: quan hệ cá nhân giữa Jung và Freud chấm dứt đầu năm 1913, sau những bất đồng về lý thuyết và cách đối xử; Jung rời phong trào phân tâm học năm 1914 và phát triển hướng đi riêng. Câu mới kém kịch tính hơn, nhưng mỗi phần của nó đều có một mảnh giấy đỡ bên dưới. Phần đầu dựa vào thư của Freud ngày 3 tháng 1 năm 1913. Phần thứ hai dựa vào cả hai lá thư. Phần cuối dựa vào tiểu sử của Quỹ Philemon. Bạn có thể dùng cách này cho mọi câu chuyện đẹp về người nổi tiếng: tách câu, tìm giấy cho từng phần, bỏ phần không có giấy.",
+   "chapter": "Đọc nguồn và đặt câu hỏi"
+  },
+  {
+   "title": "Đo 104 người: triệu chứng giảm. Nhờ trị liệu, hay nhờ thời gian?",
+   "section": "Khoa học hôm nay nói gì",
+   "layout": "one-big-number",
+   "tone": "dark",
+   "sources": [
+    "S8"
+   ],
+   "bullets": [
+    "104 người được trị liệu. Trầm cảm, lo âu, ám ảnh giảm từ vừa tới lớn; rối loạn ăn uống không cải thiện rõ",
+    "Nhóm đối chứng: không có. Không ai để so, nên chưa biết nguyên nhân",
+    "So sánh của người viết: 100 người cảm uống trà gừng, hai tuần sau đều đỡ. Nhờ trà, hay vì phần lớn cũng đỡ?"
+   ],
+   "notes": "Christian Roesler và cộng sự theo dõi 104 người được trị liệu tại một viện đào tạo ở Đức, do các nhà trị liệu đang học nghề và có người giám sát thực hiện. Các triệu chứng trầm cảm, lo âu và ám ảnh giảm, mức thay đổi từ vừa tới lớn. Riêng triệu chứng rối loạn ăn uống không cải thiện rõ. Nhưng nghiên cứu không có nhóm đối chứng, tức không có một nhóm tương tự không được trị liệu để so. Người tham gia tự chấm điểm, và số người bỏ dở không được ghi lại đầy đủ. Ví dụ của người viết: một trăm người bị cảm uống trà gừng, hai tuần sau đều đỡ. Trà có thể có ích, nhưng phần lớn người bị cảm cũng đỡ sau hai tuần.",
+   "chapter": "Khoa học và nhìn lại"
+  },
+  {
+   "title": "Biểu tượng “đúng cặp” dễ nhớ hơn. Vì sao?",
+   "section": "Khoa học hôm nay nói gì",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "sources": [
+    "S9"
+   ],
+   "bullets": [
+    "Nhớ được khoảng: cặp đúng nghĩa 67%, cặp ghép lệch 60%",
+    "Có sẵn trong đầu? Các tác giả coi là dấu hiệu “trí nhớ nguyên mẫu”",
+    "Từ giống hình hơn? Nghi vấn chính các tác giả cũng ghi nhận",
+    "Đã học từ văn hóa? Phim, truyện, biểu tượng tôn giáo gần nhau",
+    "Thí nghiệm này chưa tách được ba khả năng"
+   ],
+   "notes": "Một nhóm nghiên cứu ở Thụy Sĩ và Mỹ cho 402 sinh viên nói tiếng Đức học các cặp hình biểu tượng và từ. Một nửa ghép đúng nghĩa được cho là nguyên mẫu, một nửa ghép lệch. Cặp đúng được nhớ khoảng 67%, cặp lệch khoảng 60%. Hai cột trên hình vẽ đúng tỷ lệ, khung nét đứt là 100%. Các tác giả coi đó là dấu hiệu của một trí nhớ nguyên mẫu, cũng ghi nhận nghi vấn rằng từ đúng có thể đơn giản là giống hình hơn, và nói cần nghiên cứu thêm. Suy luận của người viết: những người tham gia đều lớn lên với phim, truyện và biểu tượng gần nhau, nên học được từ văn hóa cũng là một giải thích. Kết quả là thật, còn nguyên nhân thì để ngỏ.",
+   "chapter": "Khoa học và nhìn lại"
+  },
+  {
+   "title": "Ba câu hỏi, ba cái cân khác nhau",
+   "section": "Khoa học hôm nay nói gì",
+   "layout": "lookup-table",
+   "tone": "dark",
+   "sources": [
+    "S8",
+    "S9"
+   ],
+   "bullets": [
+    "Trị liệu có giúp không? 104 người, đo trước và sau, không đối chứng [S8]: hứa hẹn, chưa rõ nguyên nhân",
+    "Có nguyên mẫu không? 402 sinh viên, thí nghiệm trí nhớ [S9]: một hiện tượng, nhiều cách giải thích",
+    "Học thuyết đúng không? Không nghiên cứu nào ở đây kiểm cả hệ thống: chưa được xác nhận",
+    "“Chưa được xác nhận” ≠ “đã bị bác bỏ” ≠ “vô nghĩa”"
+   ],
+   "notes": "Độ nghiêng của cân trên hình chỉ để minh họa. Ba câu hỏi này cần ba cái cân khác nhau, và trả lời được câu này không có nghĩa là trả lời được câu kia. Dù trị liệu theo Jung được chứng minh là hiệu quả, điều đó chưa chứng minh vô thức tập thể có thật. Người ta có thể khá hơn vì được lắng nghe đều đặn, vì hy vọng, vì thời gian. Muốn kiểm nguyên mẫu, phải đo nguyên mẫu, mà ngay trong giới theo Jung cũng chưa thống nhất nó là gì: có người đếm được ít nhất bốn định nghĩa trong các tác phẩm của Jung. Chưa được xác nhận khác với đã bị bác bỏ. Và cả hai đều khác với vô nghĩa: một hình ảnh vẫn có thể giúp bạn hiểu mình.",
+   "chapter": "Khoa học và nhìn lại"
+  },
+  {
+   "title": "Sáu lá thư gửi nhầm địa chỉ",
+   "section": "Những hiểu lầm thường gặp",
+   "layout": "numbered-rows",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S6",
+    "S8",
+    "S9"
+   ],
+   "bullets": [
+    "1. “Jung là học trò của Freud”: đã là bác sĩ có tiếng, có công trình riêng từ trước [S1][S2]",
+    "2. “1913 đúng, 1914 sai”: hai năm, hai việc, quan hệ cá nhân và tổ chức [S2][S4]",
+    "3. “Chia tay chỉ vì tính dục”: còn cách đối xử và tự do khoa học [S3][S4]",
+    "4. “Tự truyện Jung tự viết”: Aniela Jaffé ghi và biên tập, có phần Jung viết [S6]",
+    "5. “Ký ức tổ tiên truyền lại”: Jung nói hình ảnh không di truyền [S9]",
+    "6. “Nghiên cứu 2025: Jung đúng rồi”: chỉ đo triệu chứng, không đo nguyên mẫu [S8]"
+   ],
+   "notes": "Sáu câu này hay gặp khi nói về Jung, và mỗi câu cần gửi lại đúng địa chỉ. Jung không phải học trò theo nghĩa thông thường: ông đã là bác sĩ tâm thần có tiếng trước khi gặp Freud. Năm 1913 và 1914 chỉ hai việc khác nhau, và có tác giả còn chọn 1912, khi cuộc cãi vã bùng lên. Vai trò của tính dục là bất đồng lớn nhưng không phải lý do duy nhất. Cuốn hồi ký nổi tiếng đã qua tay Aniela Jaffé. Vô thức tập thể không phải ký ức tổ tiên truyền lại, và sự tồn tại của nó chưa được xác nhận. Nghiên cứu năm 2025 đo triệu chứng trước và sau trị liệu, không đo nguyên mẫu.",
+   "chapter": "Khoa học và nhìn lại"
+  },
+  {
+   "title": "Cả cây cầu trên một trang",
+   "section": "Điều cần nhớ",
+   "layout": "layers",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "bullets": [
+    "Jung có công trình riêng từ trước; gặp nhau 3/1907 [S1]",
+    "Ý tưởng, quan hệ, tổ chức",
+    "Chia tay thế nào? Cuối 1912: cãi nhau trong thư [S3]. Đầu 1913: Freud dừng quan hệ cá nhân [S4]. 1914: Jung rời phong trào [S2]",
+    "Biết từ đâu? Từ hai lá thư, rồi mới tới lời kể sau. Thư cho biết ai đã nói gì, chưa chắc đúng",
+    "Hỏi: khi nào, cho ai, qua tay ai?",
+    "Tâm lý học phân tích: hướng đi riêng. Vô thức tập thể, nguyên mẫu: chưa được khoa học xác nhận"
+   ],
+   "notes": "Trang này trả lời hai câu hỏi mở bài. Họ chia tay thế nào? Theo ba bước: cãi nhau gay gắt trong thư cuối 1912, Freud đề nghị chấm dứt quan hệ cá nhân đầu 1913, rồi Jung rời phong trào năm 1914. Ta biết điều đó từ đâu? Trước hết từ hai lá thư viết ngay lúc ấy, sau đó mới tới sách của Freud, cuốn hồi ký và các bài viết về sau. Thư chứng minh ai đã nói gì, không chứng minh lời nói ấy đúng. Ba trụ cầu là ba tầng: ý tưởng, quan hệ, tổ chức. Bên bờ Zurich, Jung đi tiếp với Tâm lý học phân tích; đích đến là cá nhân hóa. Vô thức tập thể và nguyên mẫu chưa được khoa học xác nhận. Trị liệu có ích và học thuyết đúng là hai câu hỏi khác nhau.",
+   "chapter": "Khoa học và nhìn lại"
+  },
+  {
+   "title": "Tự kiểm tra: năm lá thư chưa mở",
+   "section": "Tự kiểm tra",
+   "layout": "numbered-rows",
+   "tone": "light",
+   "sources": [
+    "S3",
+    "S8",
+    "S9"
+   ],
+   "bullets": [
+    "1. Sách ghi 1913, sách ghi 1914: cuốn nào sai? (Trang 3)",
+    "2. Jung trách Freud coi học trò như người bệnh: ta được kết luận gì? (Trang 13)",
+    "3. Jaffé biên tập hồi ký: sách có thành vô dụng? (Trang 20)",
+    "4. Cặp “nguyên mẫu” dễ nhớ hơn: nêu một giải thích khác (Trang 30)",
+    "5. 104 người, triệu chứng giảm: cần thêm gì để nói nhờ trị liệu? (Trang 29)"
+   ],
+   "notes": "Hãy che trang sau lại và thử trả lời từng câu bằng lời của mình. Mỗi lá thư gợi lại một trang bạn đã xem: hai năm 1913 và 1914, lời trách trong thư, cuốn sách nhiều bàn tay, hai cột nhớ được, và 104 người. Câu hai là câu quan trọng nhất cho việc đọc lịch sử: hãy phân biệt điều lá thư chứng minh với điều lá thư chỉ kể. Câu bốn và câu năm có cùng một bài học: thấy một kết quả là một chuyện, biết vì sao có kết quả ấy là chuyện khác. Nếu bí, hãy quay lại trang có hình tương ứng thay vì mở ngay đáp án. Trang sau có đáp án kèm lý do.",
+   "chapter": "Khoa học và nhìn lại"
+  },
+  {
+   "title": "Đáp án: năm lá thư đã mở",
+   "section": "Tự kiểm tra",
+   "layout": "lookup-table",
+   "tone": "dark",
+   "sources": [
+    "S2",
+    "S3",
+    "S4",
+    "S6",
+    "S8",
+    "S9"
+   ],
+   "bullets": [
+    "1. Có thể không cuốn nào sai: 1913 là quan hệ cá nhân [S4], 1914 là tổ chức [S2]",
+    "2. Jung đã trách như vậy, ngày 18/12/1912. Chưa kết luận được rằng Freud luôn làm vậy; Freud phủ nhận [S3][S4]",
+    "3. Không vô dụng: sách cho biết Jung hiểu đời mình ra sao khi về già [S6]",
+    "4. Từ giống hình hơn, hoặc đã học từ văn hóa [S9]",
+    "5. Một nhóm so sánh, tốt nhất chia ngẫu nhiên; ghi lại ai bỏ dở, theo dõi lâu hơn [S8]"
+   ],
+   "notes": "Câu một: trước khi cãi về năm, hãy hỏi chia tay nghĩa là việc gì. Câu hai: lỗi thường gặp là coi lời trong thư là sự thật vì nó ở ngay lúc đó, nhất là khi Freud đã phủ nhận. Câu ba: ta chỉ đổi câu hỏi, dùng sách để tìm hiểu cách ông nhớ và tìm nguồn khác để kiểm từng sự kiện. Câu bốn: từ đúng có thể giống hình hơn, hoặc người tham gia đã học các biểu tượng ấy từ phim, truyện, tôn giáo mà không nhớ mình đã học. Câu năm: cần một nhóm so sánh, tốt nhất là chia ngẫu nhiên. Và ngay cả khi đó, ta mới biết về trị liệu, chưa biết về nguyên mẫu.",
+   "chapter": "Khoa học và nhìn lại"
+  },
+  {
+   "title": "Tài liệu để học, không để chẩn đoán",
+   "section": "Lưu ý",
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "sources": [],
+   "bullets": [
+    "Đừng chẩn đoán mình, người khác, hay Jung và Freud qua thư",
+    "Đừng tự tập tưởng tượng chủ động: đây là chuyện lịch sử",
+    "Hà, Minh, nhóm dự án, câu lạc bộ sách đều là giả định",
+    "Khó khăn kéo dài: gặp bác sĩ. Có ý nghĩ tự làm hại mình: gọi cấp cứu ngay"
+   ],
+   "notes": "Bài này là tài liệu để học, không phải lời khuyên y tế hay tâm lý. Đừng dùng nó để tự chẩn đoán, để chẩn đoán người khác, hay để chẩn đoán Jung và Freud qua thư của họ. Tưởng tượng chủ động được nhắc ở đây như một phần lịch sử, không phải bài tập để tự làm. Các nhân vật Hà, Minh, nhóm dự án và câu lạc bộ sách đều là giả định. Nếu bạn hoặc người thân gặp khó khăn kéo dài về cảm xúc, thấy hình ảnh hay nghe tiếng nói làm mình sợ, hãy gặp bác sĩ hoặc chuyên gia tâm lý. Nếu có ý nghĩ tự làm hại mình, hãy liên hệ ngay dịch vụ cấp cứu hoặc người tin cậy ở gần.",
+   "chapter": "Khoa học và nhìn lại"
+  },
+  {
+   "title": "Mười nguồn, bấm để mở",
+   "section": "Nguồn tham khảo",
+   "layout": "references",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+   ],
+   "bullets": [
+    "S1: Before the Red Book. Library of Congress, triển lãm",
+    "S2: Shamdasani, About Jung. Philemon Foundation, tiểu sử",
+    "S3: Jung, thư gửi Freud, 18/12/1912. Library of Congress",
+    "S4: Freud, thư gửi Jung, 3/1/1913. Library of Congress, từ trang 2",
+    "S5: Freud, Lịch sử phong trào phân tâm học. 1914, bản tiếng Anh 1917",
+    "S6: Về hồi ký và Aniela Jaffé. Philemon Foundation, 2025",
+    "S7: The Red Book and Beyond. Library of Congress, triển lãm",
+    "S8: Roesler và cs., trị liệu theo Jung. Research in Psychotherapy, 2025",
+    "S9: Sotirova-Kohli và cs., trí nhớ. Behavioral Sciences, 2013",
+    "S10: Woods, Jung và Babette. History of the Present, 2011"
+   ],
+   "notes": "Mỗi thẻ là một liên kết bấm được, trỏ thẳng tới trang nguồn. Hai lá thư là tư liệu gốc trong bản dịch tiếng Anh; lời của Freud năm 1914 là lời của một bên trong cuộc. Với mỗi nguồn, hãy hỏi lại ba câu của bài: viết khi nào, cho ai đọc, đã qua tay ai. Nghiên cứu năm 2025 đo triệu chứng trước và sau trị liệu, không có nhóm đối chứng; thí nghiệm năm 2013 đo trí nhớ, không đo cả học thuyết. Nếu chỉ mở hai nguồn, hãy mở hai lá thư để tự nghe giọng của mỗi người. Thư của Freud bắt đầu từ trang 2 trong liên kết, các trang kế tiếp ở cùng triển lãm.",
+   "chapter": "Nguồn tham khảo"
+  }
+ ]
+}

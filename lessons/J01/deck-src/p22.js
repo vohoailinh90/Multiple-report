@@ -1,0 +1,10 @@
+Z(22,'#E4EEF7',4,'Phần bị gạt đi vẫn tìm cách lên tiếng','Một ý hay gặp ở Jung: ý thức nghiêng hẳn về một phía. Chiếc thuyền là so sánh của bài.','Nguồn: [S8]. Đây là mô hình để đặt câu hỏi, chưa được chứng minh');
+R(0,640,1920,306,'#6FB1D6',{s:0,r:0});
+R(470,560,900,90,'#A8693A',{a:-9,r:40});L(930,570,912,300,I,14);G(912,290,230,270,3,W,{a:-9});
+B(400,396,330,200,YT,'“Tôi luôn\nđiềm tĩnh”',44,I,{r:14,a:-9});
+ng(1230,520,1.1,DUNG,'#E08A3C','',-1);
+E(1090,730,230,190,DO);T(1090,730,230,190,'giấc mơ\nđập phá',34,W,{b:1,c:1});L(1205,728,1205,612,DO,16,{a:1,z:36});
+T(96,250,560,120,'Ý thức nghiêng về một phía,\ngạt phần khác đi',34,I,{b:1});L(400,372,480,400,I,8,{a:1});
+T(1370,690,454,220,'Phần bị gạt vẫn đẩy lên.\nSức căng ấy có thể dẫn\ntới đau khổ [S8]',34,I,{b:1});
+T(1430,250,394,170,'Phần nào của mình\nmà người này\nchưa chịu nghe?',32,X[4],{b:1});
+T(130,740,840,130,'Ví dụ của người viết: tin mình luôn điềm tĩnh,\nrồi mơ thấy mình đập phá đồ đạc.',32,I);

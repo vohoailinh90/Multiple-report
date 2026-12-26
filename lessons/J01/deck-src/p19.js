@@ -1,0 +1,10 @@
+Z(19,'#1F2440',4,'Mỗi mảnh giấy cách sự kiện bao xa?','Cây thước vẽ đúng tỷ lệ, tính từ lúc hai người cãi nhau, 1912–1913.','Nguồn: [S1][S2][S3][S4][S5][S6]. Các khoảng cách đều là số tròn',1);
+R(96,546,1728,64,YT,{r:6,s:V});for(let i=0;i<=20;i++)L(150+i*80,546,150+i*80,i%5?562:576,I,5);
+[[0,'0'],[25,'25'],[50,'50'],[75,'75'],[100,'100 năm']].forEach(([a,t])=>T(70+a*16,578,160,30,t,24,I,{b:1,c:1}));
+const k=(x,y,w,t,a,b,c,px)=>{const u=y<500;L(px,u?y+230:y,px,u?540:616,c,8,{a:1});R(x,y,w,230,GI,{r:6});R(x,y,w,62,c,{r:6});T(x+16,y,w-32,62,t,32,I,{b:1});T(x+16,y+70,w-32,152,a+'\n'+b,30,I)};
+k(96,230,520,'Hai lá thư [S3][S4]','Ngay lúc cãi nhau,\ncho một người.','Qua tay: người dịch',QH,150);
+k(96,690,560,'Sách của Freud, 1914 [S5]','Khoảng 1 năm sau,\ncho công chúng.','Qua tay: một bên trong cuộc',TO,172);
+k(690,230,520,'Hồi ký Jung, 1963 [S6]','Khoảng 50 năm sau,\ncho công chúng.','Qua tay: người biên tập',RI,950);
+k(1284,230,540,'Triển lãm, tiểu sử [S1][S2]','Khoảng 1 thế kỷ sau,\ncho công chúng.','Qua tay: người chọn tư liệu',SG,1750);
+T(760,680,1064,124,'Gần chưa chắc đúng.\nXa chưa chắc sai.',46,YT,{f:1});
+T(760,816,1064,110,'Người đang giận viết rất gần sự kiện, và không công bằng.\nNgười viết sau có thể đối chiếu nhiều nguồn.',32,W);

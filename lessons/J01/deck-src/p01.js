@@ -1,0 +1,12 @@
+P='PAGE';V=GI;update(P,{background:'#2A1B3D'});
+E(1440,70,170,170,'#F7C9A0',{s:0});R(0,880,1920,200,'#2F5878',{s:0,r:0});
+T(96,54,600,44,'Tâm lý học · Bài J01',30,'#F7C9A0',{b:1});
+T(96,102,1180,190,'Cuộc đời Jung và\nmối quan hệ với Freud',76,W,{f:1});
+T(96,304,1130,130,'Hai người từng rất gần nhau đã chia tay thế nào, và ta biết\nđiều đó từ thư từ hay từ những câu chuyện kể lại về sau?',32,'#EADFF2');
+[['Ý TƯỞNG',YT,680],['QUAN HỆ',QH,960],['TỔ CHỨC',TO,1240]].forEach(([t,c,x])=>{R(x-42,x==960?800:660,84,x==960?140:280,c,{r:0,s:V});B(x-105,860,210,60,c,t,30,I,{s:V,r:12})});
+cau(420,1500,700,90,8,2,DO);thu(894,720,132);vet(960,540,690,11,20);
+R(2,752,422,200,'#5A2440',{s:V,r:0});R(1496,752,422,200,'#26407A',{s:V,r:0});
+vie(120,752,.95);zur(1800,752,.95);
+ng(320,752,1.05,CHI,FR,'F');ng(1600,752,1.1,CAM,JU,'J',-1);thu(1480,592,66,0);
+T(96,800,290,50,'VIENNA · Freud',30,W,{b:1});T(1530,800,300,50,'ZURICH · Jung',30,W,{b:1,r:1});
+T(450,964,1020,80,'Cây cầu xếp bằng thư là hình so sánh của bài.\nTài liệu để học, không phải lời khuyên y tế.',28,W,{c:1});

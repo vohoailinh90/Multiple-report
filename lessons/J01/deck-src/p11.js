@@ -1,0 +1,12 @@
+Z(11,'#143238',2,'Hai lá thư, cách nhau mười sáu ngày','Người đề nghị dừng là Freud, không phải Jung.','Nguồn: [S3][S4]. Lời thư dịch từ bản tiếng Anh, không phải từ bản gốc tiếng Đức',1);
+const p=(x,c,a,d)=>{R(x,236,700,560,GI,{r:4,sh:10,sc:c});R(x,236,700,84,c,{r:4});T(x+30,236,340,84,a,36,W,{f:1});T(x+330,236,340,84,d,36,W,{f:1,r:1})};
+p(96,JU,'JUNG VIẾT','18/12/1912');p(1124,FR,'FREUD ĐÁP','3/1/1913');
+T(130,340,632,150,'Đối xử với học trò như với\nngười bệnh là một sai lầm [S3]',38,I,{b:1});
+R(130,530,632,150,'#CFE0FA',{s:0,r:8});T(150,530,592,150,'“Tôi vẫn sẽ công khai\nđứng về phía ông” [S3]',38,JU,{b:1});
+T(1158,340,632,150,'Lời buộc tội ấy sai, và chứng\nminh được là sai [S4]',38,I,{b:1});
+R(1158,530,632,150,'#F6CDD5',{s:0,r:8});T(1178,530,600,150,'“Tôi đề nghị chúng ta chấm dứt\nhoàn toàn quan hệ cá nhân” [S4]',36,FR,{b:1});
+for(const x of [130,1158])for(const [y,w] of [[710,620],[746,420]])L(x,y,x+w,y,'#C9B98F',6);
+thu(880,330,160,JU);L(850,520,1062,520,YT,14,{a:1,z:34});T(820,530,280,114,'16',90,YT,{f:1,c:1});T(820,630,280,50,'ngày',36,W,{b:1,c:1});
+thu(880,700,160,FR);
+T(96,830,700,100,'Vừa trách nặng lời,\nvừa hứa vẫn ủng hộ trước công chúng.',32,W);
+T(1124,830,700,100,'Dừng quan hệ cá nhân.\nTổ chức thì chưa: Jung vẫn là chủ tịch.',32,W);

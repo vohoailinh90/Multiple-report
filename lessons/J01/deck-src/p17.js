@@ -1,0 +1,10 @@
+Z(17,'#143238',3,'Vô thức tập thể và nguyên mẫu: khuôn, không phải bánh','Đây là mô hình của Jung. Khuôn và bánh là so sánh của người viết.','Nguồn: [S8][S9]. Vì vậy nói “ta thừa kế ký ức tổ tiên” là hiểu sai ngay cả điều Jung viết',1);
+R(96,426,1040,16,TO,{s:0,r:0});
+[[330,'#E08A3C'],[900,'#8A5AA8']].forEach(([x,c],i)=>{ng(x,428,.72,DUNG,c,'',i?-1:1,i?'#2E2A2A':'#6B4429');R(x-110,456,220,130,'#2C5C66',{r:12,s:V});T(x-110,456,220,130,'vô thức\nriêng',32,W,{b:1,c:1});L(x,590,x,640,V,7,{d:1})});
+R(96,646,1040,284,'#4A3B8C',{r:16,s:V});T(130,656,980,54,'VÔ THỨC TẬP THỂ (collective unconscious)',34,W,{b:1,c:1});T(130,706,980,44,'lớp chung cho cả loài người, theo Jung',30,W,{c:1});
+[250,700].forEach((x,i)=>G(x-70,760,150,160,[5,8][i],'#4A3B8C',{s:YT,d:1}));T(350,776,260,130,'khuôn “người\nanh hùng”',30,YT,{b:1});T(800,776,260,130,'khuôn\n“người mẹ”',30,YT,{b:1});
+T(1190,226,634,50,'NGUYÊN MẪU (archetype) = KHUÔN',34,YT,{b:1});
+G(1200,290,190,190,5,'#143238',{s:YT,d:1});T(1400,296,424,150,'Khuôn còn trống: khả năng\ntạo ra hình ảnh, theo Jung\nlà điều có sẵn [S9]',30,W);
+[RI,QH,TO].forEach((c,i)=>{G(1200+i*200,540,170,170,5,c,{s:V});E(1262+i*200,602,46,46,[YT,W,DO][i],{w:4});L(1290+i*8,472,1285+i*200,534,V,5,{a:1})});
+T(1190,712,634,90,'Bánh: hình ảnh cụ thể, mỗi nền văn hóa\nmột khác, không di truyền [S9]',31,W,{b:1});
+B(1190,826,634,104,YT,'Khuôn ấy có thật không?\nCâu hỏi còn mở.',34,I,{r:14,s:V});

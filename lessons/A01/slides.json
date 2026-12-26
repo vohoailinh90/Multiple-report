@@ -1,0 +1,756 @@
+{
+ "title": "Cuộc đời Adler và sự khác biệt với Freud",
+ "subtitle": "Tâm lý học · Bài A01",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Tóm tắt",
+   "layout": "contents",
+   "tone": "light",
+   "sources": [],
+   "bullets": [
+    "Adler là ai: từ bác sĩ của người nghèo tới trường phái riêng",
+    "Bốn ý nền: chỉnh thể, hướng đích, vượt khó, cộng đồng",
+    "Đặt cạnh Freud: cùng một cú vấp, hai loại câu hỏi",
+    "Thứ tự sinh: hai nghiên cứu lớn nói gì",
+    "Nhìn lại: hiểu lầm, điều cần nhớ, tự kiểm tra"
+   ],
+   "notes": "Năm chặng của bài nằm trên cùng một con dốc. Chặng một kể Adler là ai và vì sao ông rời nhóm của Freud. Chặng hai giải thích bốn ý nền của ông. Chặng ba đặt ông cạnh Freud, rồi thử hai cách hỏi trên vài tình huống giả định. Chặng bốn xem khoa học hôm nay nói gì về thứ tự sinh, ý bị dùng sai nhiều nhất của Adler. Chặng năm gom lại hiểu lầm thường gặp, điều cần nhớ và năm câu tự kiểm tra. Màu của mỗi chặng cũng là màu của nhãn chương ở đầu trang, nên bạn luôn biết mình đang đứng ở đâu trên dốc.",
+   "chapter": "Mục lục"
+  },
+  {
+   "title": "Cùng một cú vấp, hai câu hỏi",
+   "section": "Tóm tắt",
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "bullets": [
+    "Freud cúi xuống: “Điều gì đang bị đè xuống?”",
+    "Adler ngẩng lên: “Người ấy đang hướng tới đâu?”",
+    "Hình so sánh của bài, không phải lời của hai ông"
+   ],
+   "notes": "Hãy hình dung một người đang leo dốc và vấp ngã. Người hỏi theo Freud cúi xuống, tìm điều đang bị đè dưới mặt đường: một mong muốn hay xung đột đã bị đẩy khỏi ý thức. Người hỏi theo Adler ngẩng lên, tìm lá cờ mà người kia đang leo tới, và nhìn xem ai đang đi cùng. Đây là hình so sánh của bài để dễ nhớ, không phải lời của hai ông. Chỗ dễ nhầm: hai câu hỏi khác trọng tâm, nhưng không xóa nhau. Freud không quên hiện tại, Adler cũng không bỏ quá khứ. Và cả hai câu trả lời đều chỉ là phỏng đoán cho tới khi được kiểm chứng.",
+   "chapter": "Adler là ai"
+  },
+  {
+   "title": "Bốn món đồ mang theo khi đọc Adler",
+   "section": "Tóm tắt",
+   "layout": "card-grid",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S4",
+    "S5"
+   ],
+   "bullets": [
+    "Chỉnh thể: con người là một khối, không phải các mảnh rời",
+    "Hướng đích: hành vi xoay quanh mục tiêu đang mang trong đầu",
+    "Vượt khó: vươn lên, khác với trèo lên người khác",
+    "Cộng đồng: thấy mình thuộc về và góp phần"
+   ],
+   "notes": "Bốn món đồ này đi cùng bạn suốt bài, mỗi món là một ý nền của Adler. Tảng đá liền khối nhắc ý chỉnh thể: con người không phải các mảnh rời ghép lại. Lá cờ nhắc ý hướng đích: hành vi được tổ chức quanh một mục tiêu đang được hình dung. Cây gậy leo núi nhắc ý vượt khó: ai cũng có lúc thấy mình còn thiếu và tìm cách vươn lên. Sợi dây nhắc ý cộng đồng: khỏe mạnh về tâm lý gắn với việc thuộc về và góp phần. Trường phái của ông mang tên Tâm lý học cá nhân, tiếng Anh là Individual Psychology. Mỗi ý sẽ có riêng vài trang ở chương hai.",
+   "chapter": "Adler là ai"
+  },
+  {
+   "title": "Đứa trẻ ốm yếu có người anh khỏe hơn",
+   "section": "Từ bác sĩ ở Vienna đến một trường phái riêng",
+   "layout": "figure",
+   "tone": "light",
+   "sources": [
+    "S4"
+   ],
+   "bullets": [
+    "Sinh 7/2/1870, ngoại ô Vienna, con thứ hai",
+    "Còi xương, khó thở, thấy mình thua anh",
+    "Bệnh của mình và cái chết của em: lý do được kể khi ông chọn nghề y",
+    "Tuổi thơ gợi câu hỏi, không chứng minh câu trả lời"
+   ],
+   "notes": "Người bên trái trong ảnh gốc là Adler, chụp năm 1925 ở Salzburg cùng đồng nghiệp Leonhard Seif. Ông sinh ngày 7 tháng 2 năm 1870, là con thứ hai trong một gia đình Do Thái thuộc tầng lớp trung lưu dưới. Theo bài tổng quan của McCluskey, cậu bé Adler bị còi xương, khó thở, luôn thấy mình thua người anh, và mất một người em khi còn nhỏ. Rất dễ kể tiếp rằng vì ốm yếu nên ông nghĩ ra lý thuyết về sự thua kém. Câu chuyện ấy đẹp nhưng không kiểm tra được. Suy luận của người viết: tuổi thơ có thể cho biết vì sao ông quan tâm tới một câu hỏi, không cho biết câu trả lời của ông đúng hay sai.",
+   "chapter": "Adler là ai",
+   "images": [
+    {
+     "file": "images/adler.jpg",
+     "alt": "Alfred Adler năm 1925 tại Salzburg",
+     "credit": "Ảnh: Deutsche Gesellschaft für Individualpsychologie, 1925, CC BY-SA 3.0 DE, đã cắt",
+     "url": "https://commons.wikimedia.org/wiki/File:Alfred_Adler_und_Leonhard_Seif_%281925%29.jpg"
+    }
+   ]
+  },
+  {
+   "title": "Ông nhìn người bệnh cùng với chỗ làm của họ",
+   "section": "Từ bác sĩ ở Vienna đến một trường phái riêng",
+   "layout": "flow",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "bullets": [
+    "1895: nhận bằng y khoa ở Vienna [S1]",
+    "Bệnh nhân phần lớn là người nghèo [S4]",
+    "Viết về bệnh của nghề may, đòi luật lao động [S4]",
+    "1907: sự thua kém của cơ quan và cách cơ thể bù lại [S1]"
+   ],
+   "notes": "Adler nhận bằng y khoa năm 1895. Lúc đầu ông quan tâm nhãn khoa, rồi mở phòng khám làm bác sĩ thực hành. Bệnh nhân phần lớn là người nghèo. Trong một cuốn sách nhỏ về sức khỏe nghề may, ông đòi có luật lao động để cải thiện chỗ làm, vì cho rằng nhiều bệnh do xã hội tạo ra. Năm 1907 ông in công trình về sự thua kém của cơ quan: khi một cơ quan yếu, con người có thể tìm cách bù lại, và phần bù đôi khi thành thế mạnh. Điều đáng nhớ là thứ tự: trước khi gắn với tên tuổi Freud, ông đã quen nhìn một người bệnh cùng với đồng lương, chỗ làm và những người xung quanh.",
+   "chapter": "Adler là ai"
+  },
+  {
+   "title": "Một đời người trên con dốc 1870–1937",
+   "section": "Từ bác sĩ ở Vienna đến một trường phái riêng",
+   "layout": "timeline",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S2",
+    "S4"
+   ],
+   "bullets": [
+    "1870: sinh ở ngoại ô Vienna [S4]",
+    "1895: nhận bằng y khoa [S1]",
+    "1907: công trình về cơ quan yếu [S1]",
+    "1911: rời nhóm của Freud [S1][S2]",
+    "1927: in Menschenkenntnis (Hiểu biết con người) [S1]",
+    "1937: mất ở Aberdeen, giữa chuyến diễn thuyết [S1]"
+   ],
+   "notes": "Đường thời gian này vẽ theo đúng khoảng cách giữa các năm. Adler trẻ hơn Freud mười bốn tuổi. Ông rời nhóm Freud năm 1911, khi đã bốn mươi mốt tuổi và có nghề nghiệp riêng. Trường phái mới ban đầu tên là Phân tâm học tự do, rồi đổi thành Tâm lý học cá nhân. Năm 1915 ông xin tư cách giảng dạy đại học bằng học thuyết này nhưng bị Wagner von Jauregg phản đối dữ dội. Cuốn sách năm 1927 viết cho công chúng rộng. Ông mất ngày 28 tháng 5 năm 1937 ở Aberdeen, Scotland, trong một chuyến đi diễn thuyết. Chỗ dễ nhầm: năm 1911 là mốc rời nhóm, không phải ngày mọi ý tưởng của ông ra đời.",
+   "chapter": "Adler là ai"
+  },
+  {
+   "title": "Từ phòng khám ra trường học",
+   "section": "Từ bác sĩ ở Vienna đến một trường phái riêng",
+   "layout": "connection-diagram",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "bullets": [
+    "28 phòng tư vấn trẻ em, tính đến năm 1930",
+    "Phụ huynh, giáo viên, bác sĩ cùng bàn về một đứa trẻ",
+    "Sau Thế chiến I, Vienna cải cách trường học",
+    "Ông cũng bênh vực quyền của phụ nữ [S1]"
+   ],
+   "notes": "Sau Thế chiến thứ nhất, đảng Dân chủ Xã hội lên cầm quyền ở Vienna và cải cách trường học. Adler tham gia phong trào ấy. Đến năm 1930, ông và cộng sự đã lập hai mươi tám phòng tư vấn cho trẻ em. Ở đó phụ huynh, giáo viên và bác sĩ cùng ngồi bàn về một đứa trẻ, thay vì mỗi người nhìn một mảnh. Trang lịch sử Đại học Vienna còn ghi ông coi việc phụ nữ được phát triển trọn vẹn là cần cho sức khỏe tâm lý của họ. Vợ ông, Raissa Epstein, từng học ở Zurich và Vienna nhưng không thể nhận bằng tiến sĩ vì nơi đây khi ấy chưa cấp bằng này cho nữ.",
+   "chapter": "Adler là ai"
+  },
+  {
+   "title": "1910–1911: cuộc chia tay, theo lời Freud",
+   "section": "Vì sao Adler rời nhóm của Freud",
+   "layout": "sequence-diagram",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2",
+    "S4"
+   ],
+   "bullets": [
+    "1910: Adler lo có “kiểm duyệt” trong hiệp hội mới",
+    "1910: Freud giao Adler chức chủ tịch nhóm Vienna",
+    "Hè 1911: báo đăng Adler “tự nguyện” rời ban biên tập",
+    "Freud viết năm 1914: chính ông đã khiến Adler rời",
+    "Adler lập hội riêng, rồi đặt tên Tâm lý học cá nhân"
+   ],
+   "notes": "Đây là lời của một bên trong cuộc cãi vã. Freud viết Lịch sử phong trào phân tâm học năm 1914 và tự báo trước rằng nó chủ quan. Theo ông, năm 1910 nhóm lập hiệp hội quốc tế, Adler lo sẽ có kiểm duyệt và hạn chế tự do khoa học, và Freud giao cho Adler chức chủ tịch nhóm Vienna. Mùa hè 1911, tạp chí thông báo Adler tự nguyện rút khỏi ban biên tập. Ở đoạn khác, Freud viết chính ông phải khiến Adler rời đi. Các nguồn cũng khác nhau về vai trò: Đại học Vienna gọi Adler là học trò, McCluskey nói ông không phải học trò. Điều chắc hơn: ông thuộc nhóm, đã có nghề riêng, và rời đi năm 1911.",
+   "chapter": "Adler là ai"
+  },
+  {
+   "title": "Ba chỗ rẽ về nội dung",
+   "section": "Vì sao Adler rời nhóm của Freud",
+   "layout": "numbered-rows",
+   "tone": "light",
+   "sources": [
+    "S2",
+    "S4",
+    "S5"
+   ],
+   "bullets": [
+    "Điều gì đẩy con người: lực tính dục, hay nỗ lực vượt cảm giác thua kém? [S2][S5]",
+    "Dồn nén (đẩy một mong muốn khỏi ý thức) có phải chìa khóa? Freud: có. Adler nghi ngờ [S2]",
+    "Nhìn từ bản năng của cá nhân, hay từ gia đình và xã hội? [S4]"
+   ],
+   "notes": "Nếu chỉ kể chuyện ganh đua, ta bỏ mất phần đáng học. Có ba chỗ rẽ về nội dung. Một là động lực chính: Freud giải thích chứng nhiễu tâm bằng những lực mang tính dục, còn phía Adler đặt trọng tâm vào nỗ lực vượt qua cảm giác thua kém. Hai là dồn nén, tức ý rằng tâm trí đẩy một mong muốn không chấp nhận được ra khỏi ý thức. Freud dẫn lời Adler năm 1911, đại ý: dồn nén từ văn hóa ra, văn hóa lại từ dồn nén ra, vậy chỉ là chơi chữ. Ba là điểm nhìn: Freud bắt đầu từ bản năng của cá nhân, Adler nghiêng về gia đình và xã hội.",
+   "chapter": "Adler là ai"
+  },
+  {
+   "title": "Đừng đọc Adler chỉ qua mắt Freud",
+   "section": "Vì sao Adler rời nhóm của Freud",
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "sources": [
+    "S2",
+    "S4"
+   ],
+   "bullets": [
+    "Freud, 1914: hệ thống của Adler là “ý chí quyền lực”, “không có chỗ cho tình yêu” [S2]",
+    "Đó là lời một đối thủ, viết trước khi có các phòng tư vấn trẻ em",
+    "Hai người vẫn ảnh hưởng lẫn nhau [S4]"
+   ],
+   "notes": "Trong cuốn sách năm 1914, Freud mô tả hệ thống của Adler là ý chí quyền lực và không có chỗ cho tình yêu. Các câu trong ngoặc kép ở đây dịch từ bản tiếng Anh. Suy luận của người viết: hình ảnh Adler chỉ nói về quyền lực mà ta hay gặp giống lời một đối thủ hơn là một bản tóm tắt công bằng. Lời ấy cũng viết trước khi Adler lập các phòng tư vấn trẻ em. Điều ngược lại cũng đúng: hai người ảnh hưởng lẫn nhau. Theo McCluskey, Adler nhận từ Freud sự chú ý tới tuổi thơ và giấc mơ; còn Freud, người từng bác ý về xung lực gây hấn, nhiều năm sau đưa ra lý thuyết gây hấn của riêng mình.",
+   "chapter": "Adler là ai"
+  },
+  {
+   "title": "“Cá nhân” nghĩa là không chia cắt",
+   "section": "Con người là một chỉnh thể có mục tiêu",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S4",
+    "S5"
+   ],
+   "bullets": [
+    "Nhìn từng mảnh: bỏ bài toán, đùa trong lớp, cáu với em",
+    "Kết luận vội: lười, nghịch, hung hăng",
+    "Nhìn một khối: ba việc có cùng xoay quanh một điều?",
+    "Không phải “chủ nghĩa cá nhân” [S4]"
+   ],
+   "notes": "Cái tên Tâm lý học cá nhân gây hiểu lầm ngay từ đầu. Nghĩa bài này theo là nghĩa gốc của chữ individual: cái không thể chia nhỏ. Có nguồn thêm một nét nghĩa khác, rằng mỗi người là duy nhất. Hai cách hiểu đi cùng nhau được: một khối, và là khối riêng. Cả hai đều loại nghĩa chủ nghĩa cá nhân. Ví dụ của người viết: một học sinh bỏ dở bài toán, đùa trong lớp và về nhà cáu với em. Nhìn từng mảnh, ta có ba vấn đề. Nhìn cả khối, ta hỏi ba việc có cùng xoay quanh một điều gì không, chẳng hạn sợ bị thấy là kém. Câu trả lời có thể là không, nhưng câu hỏi đã khác.",
+   "chapter": "Bốn ý nền"
+  },
+  {
+   "title": "Lá cờ có tác dụng vì ta đang nghĩ tới nó",
+   "section": "Con người là một chỉnh thể có mục tiêu",
+   "layout": "flow",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "bullets": [
+    "Hôm nay: người leo hình dung lá cờ",
+    "Hình dung ấy hướng bước chân ngay lúc này",
+    "Sai: ngày mai tác động ngược về hôm nay",
+    "Mục tiêu hư cấu: bức tranh tự vẽ rồi sống theo như thật [S4]"
+   ],
+   "notes": "Hướng đích, tiếng Anh là teleology, là cách hiểu hành vi qua điều nó đang nhắm tới. Có một chỗ rất dễ trượt chân. Câu tương lai quyết định hiện tại nghe như ngày mai tác động ngược về hôm nay. Không phải vậy. Lá cờ có tác dụng vì người leo dốc đang nghĩ tới nó ngay lúc này. Cái làm việc là hình dung hiện tại về đích, dù đích ấy có thật hay không, có tới được hay không. Vì thế Adler gọi nó là mục tiêu hư cấu: một bức tranh ta tự vẽ rồi sống theo như thể nó có thật. Trang của Đại học Vienna gọi đó là một kế hoạch sống riêng của mỗi người.",
+   "chapter": "Bốn ý nền"
+  },
+  {
+   "title": "Lối sống: con đường mòn quen chân",
+   "section": "Con người là một chỉnh thể có mục tiêu",
+   "layout": "layers",
+   "tone": "light",
+   "sources": [
+    "S4"
+   ],
+   "bullets": [
+    "Trẻ quan sát giỏi: “Cha mẹ bận chăm em”",
+    "Nhưng diễn giải kém: “Mình chỉ được để ý khi giỏi nhất”",
+    "Lặp lại thành kiểu ứng phó quen: lối sống (style of life)",
+    "Adler cho rằng nó thành hình lúc 4–5 tuổi; bài không có nguồn chứng minh"
+   ],
+   "notes": "Lối sống trong ngôn ngữ Adler không phải là sở thích ăn mặc hay du lịch. Đó là kiểu ứng phó quen thuộc của một người, gồm những giả định về mình, về người khác và về cách để an toàn. Adler cho rằng kiểu này thành hình rất sớm, khoảng bốn hay năm tuổi. Trẻ quan sát giỏi nhưng diễn giải kém, nên dễ dựng cả lối sống trên một kết luận sai. Ví dụ của người viết: đứa trẻ thấy cha mẹ bận chăm em, rồi kết luận mình chỉ được để ý khi giỏi nhất. Điều nó thấy là đúng; điều nó kết luận thì chưa chắc. Đây là lý thuyết của Adler. Bài không có nguồn nào chứng minh tính cách được chốt lúc bốn, năm tuổi.",
+   "chapter": "Bốn ý nền"
+  },
+  {
+   "title": "Một câu trả lời luôn đúng thì chưa giải thích gì",
+   "section": "Con người là một chỉnh thể có mục tiêu",
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "sources": [
+    "S4"
+   ],
+   "bullets": [
+    "Khóc: “để được chú ý”",
+    "Nín: “để tỏ ra mạnh”",
+    "Cách giữ mình: viết kèm điều gì sẽ khiến ta bỏ phỏng đoán",
+    "Người được đoán có quyền nói: “Không phải vậy”"
+   ],
+   "notes": "Hỏi mục tiêu rất hấp dẫn vì nó luôn cho ra câu trả lời. Đó cũng là chỗ nguy hiểm. Khóc thì để được chú ý, nín thì để tỏ ra mạnh. Nếu kết quả nào cũng khớp, ta chưa giải thích được gì. Suy luận của người viết: mỗi lần đoán một mục tiêu, hãy viết kèm một điều mà nếu thấy, ta sẽ bỏ phỏng đoán đó. Chẳng hạn, nếu học sinh làm bài tốt ngay sau khi đề được giải thích rõ, phỏng đoán em muốn chống đối phải nhường chỗ. Người được đoán cũng có quyền nói không phải vậy. Hướng đích là một cách đặt câu hỏi, không phải giấy phép đọc suy nghĩ người khác.",
+   "chapter": "Bốn ý nền"
+  },
+  {
+   "title": "Cảm giác thua kém là chuyện của mọi người",
+   "section": "Vượt khó khác với vượt lên trên người khác",
+   "layout": "flow",
+   "tone": "light",
+   "sources": [
+    "S5",
+    "S9"
+   ],
+   "bullets": [
+    "Lần đầu tập xe đạp: “Mình còn kém”",
+    "Cảm giác thua kém (inferiority feeling) thúc ta tập, hỏi, đổi cách",
+    "Bù trừ (compensation): lấp chỗ thiếu",
+    "Với Adler, đây không phải bệnh"
+   ],
+   "notes": "Hãy nhớ lần đầu bạn tập đi xe đạp giữa những đứa trẻ đã biết đi. Cảm giác mình còn kém ấy là cảm giác thua kém, tiếng Anh là inferiority feeling. Với Adler, nó không phải bệnh. Ai cũng có, ở những mức khác nhau, và nó đẩy người ta tập thêm, hỏi thêm, tìm cách khác. Việc tìm cách lấp chỗ thiếu gọi là bù trừ. Chữ này vốn chỉ việc một cơ quan yếu được bù bằng cách khác; Adler đưa nó từ sinh lý học sang tâm lý học. Chỗ dễ nhầm: cảm giác thua kém không tự nó xấu. Trang sau nói điều gì xảy ra khi nó phình to và trùm lên cả con người.",
+   "chapter": "Bốn ý nền"
+  },
+  {
+   "title": "Khi “chưa làm được” hóa thành “mình là người kém”",
+   "section": "Vượt khó khác với vượt lên trên người khác",
+   "layout": "lookup-table",
+   "tone": "dark",
+   "sources": [
+    "S4",
+    "S9"
+   ],
+   "bullets": [
+    "Câu trong đầu: “Mình chưa làm được việc này” / “Mình là người không làm được”",
+    "Phạm vi: một việc, một lúc / cả con người",
+    "Thường dẫn tới: tập, hỏi, đổi cách / tránh, rút lui, hoặc tỏ ra hơn người",
+    "Phức cảm tự tôn: vẻ hơn người che cảm giác thua kém [S4]"
+   ],
+   "notes": "Cột trái là cảm giác thua kém, cột phải là mặc cảm tự ti, tiếng Anh là inferiority complex. Khác biệt nằm ở phạm vi. Một bên nói mình chưa làm được việc này; bên kia nói mình là người không làm được. Khi đã thành mặc cảm, người ta ngừng thử, rút khỏi người khác và tin rằng mình không thể tiến bộ. Theo McCluskey, Adler nhìn thấy mặt kia của cùng một đồng xu là phức cảm tự tôn: vẻ hơn người dùng để che cảm giác thua kém bên dưới. Đây là khái niệm của một học thuyết, không phải tên bệnh trong sổ tay chẩn đoán ngày nay. Đừng dùng nó để dán nhãn ai từ một lần họ im lặng.",
+   "chapter": "Bốn ý nền"
+  },
+  {
+   "title": "Lên cao bằng bậc thang, hay bằng vai người khác?",
+   "section": "Vượt khó khác với vượt lên trên người khác",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "sources": [
+    "S4",
+    "S5",
+    "S10"
+   ],
+   "bullets": [
+    "Vượt khó: cao hơn chỗ mình đứng hôm qua",
+    "Người khác có thể cùng lên",
+    "Hơn người: cao hơn người bên cạnh",
+    "Phải có ai đó ở dưới",
+    "Nhìn từ ngoài, hai người đều chăm như nhau: phải hỏi"
+   ],
+   "notes": "Cụm vươn tới sự vượt trội, tiếng Anh là striving for superiority, dễ làm ta nghĩ tới thống trị. Nhưng nó có thể chỉ hai việc. Vượt khó là lên cao hơn chỗ mình đứng hôm qua; người khác có thể cùng lên. Hơn người là lên cao hơn người bên cạnh; phải có ai đó ở dưới. Một bài Adler viết năm 1935, được García-Alandete dẫn lại, mô tả chứng nhiễu tâm bằng nỗ lực vượt trội mang tính cá nhân, quy về mình. Không phải nguồn nào cũng tách rõ; có bài gọi gọn đó là ý chí quyền lực. Nhìn từ ngoài, hai người học khuya giống hệt nhau. Phải hỏi, và xem họ thấy sao khi bạn mình cũng giỏi lên.",
+   "chapter": "Bốn ý nền"
+  },
+  {
+   "title": "Sợi dây buộc những người cùng leo",
+   "section": "Cảm thức cộng đồng",
+   "layout": "connection-diagram",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "bullets": [
+    "Cảm thức cộng đồng (Gemeinschaftsgefühl): thấy mình là một phần của con người",
+    "Social interest: cảm giác ấy khi đã thành hành động",
+    "Ba lĩnh vực ai cũng gặp: xã hội, công việc, tình yêu"
+   ],
+   "notes": "Cảm thức cộng đồng dịch chữ Đức Gemeinschaftsgefühl. Tiếng Anh có hai cách gọi: community feeling và social interest. Một cách phân biệt do McCluskey dẫn lại: community feeling là cảm giác gắn bó sâu, thấy mình là một phần của cộng đồng con người; social interest là cảm giác ấy khi đã thành hành động. Trên con dốc của bài, đây là sợi dây buộc những người cùng leo. Có dây, người vấp được đỡ, và người đỡ cũng có lúc cần được đỡ. Adler nói tới ba lĩnh vực mà ai cũng phải trả lời: xã hội, công việc và tình yêu. Trang của Đại học Vienna ghi rằng nhu cầu sống trong cộng đồng được học thuyết này coi là cơ bản.",
+   "chapter": "Bốn ý nền"
+  },
+  {
+   "title": "Ba thứ hay bị nhầm với cảm thức cộng đồng",
+   "section": "Cảm thức cộng đồng",
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "sources": [
+    "S4"
+   ],
+   "bullets": [
+    "Không phải hướng ngoại: người ít nói vẫn góp phần",
+    "Không phải chiều đám đông: hùa theo bắt nạt không phải quan tâm tới con người",
+    "Không phải thước đo đạo đức: có khi chính nơi ấy mới có vấn đề",
+    "Cách bài giới hạn khái niệm, không phải lời Adler"
+   ],
+   "notes": "Ba điểm này là cách bài giới hạn khái niệm để tránh dùng sai, không phải lời Adler. Thứ nhất, không phải hướng ngoại: người ít nói lặng lẽ sửa chỗ sai trong bài của cả nhóm vẫn đang góp phần. Thứ hai, không phải chiều theo đám đông: hùa theo số đông để bắt nạt một người là thuộc về một nhóm, nhưng không phải quan tâm tới con người. Thứ ba, không phải thước đo đạo đức: người không hòa nhập được vào một nơi đang phân biệt đối xử với mình không vì thế mà thiếu cảm thức cộng đồng. Có khi nơi ấy mới là vấn đề. Khi nghe ai đó bị chê là thiếu hòa đồng, hãy thử ba câu này trước.",
+   "chapter": "Bốn ý nền"
+  },
+  {
+   "title": "Từ một bức tranh tới một trang chữ",
+   "section": "Cảm thức cộng đồng",
+   "layout": "flow",
+   "tone": "light",
+   "sources": [
+    "S4"
+   ],
+   "bullets": [
+    "Một em viết kém nhưng thích vẽ",
+    "Mời em mang một bức tranh tới",
+    "“Tập viết như tập vẽ, em cũng làm được”",
+    "Chỉ ra từng tiến bộ nhỏ",
+    "Khích lệ (encouragement): gắn với việc cụ thể"
+   ],
+   "notes": "Công cụ chính của các phòng tư vấn là khích lệ, tiếng Anh là encouragement. McCluskey dẫn một cách làm do con gái Adler kể lại. Một em viết kém nhưng thích vẽ được mời mang một bức tranh tới. Người lớn xem tranh, nói rằng em cũng có thể viết tốt như thế nếu tập viết nhiều như tập vẽ, rồi chỉ ra từng tiến bộ nhỏ trong những bài viết sau. Lời khích lệ gắn với một việc cụ thể em đã làm được, không phải câu con giỏi lắm chung chung. Các phòng tư vấn cũng khuyên cha mẹ không đánh, không hạ nhục, không nuông chiều. Đây là một câu chuyện được kể lại, không phải bằng chứng rằng cách này hiệu quả với mọi trẻ.",
+   "chapter": "Bốn ý nền"
+  },
+  {
+   "title": "Chỗ Adler sai hoặc đã cũ",
+   "section": "Cảm thức cộng đồng",
+   "layout": "card-grid",
+   "tone": "dark",
+   "sources": [
+    "S4"
+   ],
+   "bullets": [
+    "Coi đồng tính là lựa chọn và thiếu quan tâm xã hội: người theo Adler ngày nay đã bác bỏ",
+    "Xếp thuận tay trái vào nhóm “cơ quan thua kém”",
+    "Bài học: khái niệm đẹp vẫn có thể thành cái nhãn"
+   ],
+   "notes": "Không nên làm Adler hiện đại hơn ông vốn thế. Ông coi đồng tính là một lựa chọn và là dấu hiệu thiếu quan tâm xã hội. Những người theo Adler ngày nay đã bác bỏ quan điểm này: họ không xem đồng tính là lựa chọn hay điều cần sửa. Ông cũng xếp thuận tay trái vào nhóm thua kém của cơ quan, trong khi ngày nay thuận tay trái được coi là hoàn toàn bình thường. Hai ví dụ cho thấy một khái niệm tốt đẹp như cảm thức cộng đồng vẫn có thể bị dùng để dán nhãn những người chỉ khác số đông. Vì vậy, khi dùng ý của Adler, hãy hỏi thêm: ai đang được quyền quyết định thế nào là hòa hợp?",
+   "chapter": "Bốn ý nền"
+  },
+  {
+   "title": "Người bị đuổi khỏi giảng đường vẫn đấm cửa",
+   "section": "Đặt Adler cạnh Freud",
+   "layout": "sequence-diagram",
+   "tone": "light",
+   "sources": [
+    "S3"
+   ],
+   "bullets": [
+    "Một mong muốn “gây rối” trong phòng (ý thức)",
+    "Bị đưa ra ngoài: dồn nén",
+    "Có người chặn cửa: sức chống cự",
+    "Vẫn đấm cửa từ ngoài (vô thức): triệu chứng",
+    "Freud: nói chuyện rồi cho vào lại, có điều kiện"
+   ],
+   "notes": "Để công bằng, hãy đọc chính Freud. Trong bài giảng thứ hai ở Mỹ, in năm 1910, ông kể một cảnh trong giảng đường. Một người cười nói, giậm chân, quấy rối. Vài người khỏe đưa anh ta ra ngoài rồi chặn cửa. Nhưng người bị đuổi chưa biến mất: anh ta la hét và đấm cửa, có khi còn ồn hơn trước. Phòng học là ý thức, bên ngoài là vô thức. Người bị đuổi là một mong muốn không hợp với đòi hỏi đạo đức của chính người ấy. Tiếng đấm cửa là triệu chứng. Cách chữa không phải là đuổi mạnh hơn, mà là nhận ra mong muốn ấy rồi chấp nhận một phần, chuyển hướng nó, hoặc từ chối một cách có ý thức.",
+   "chapter": "Đặt cạnh Freud"
+  },
+  {
+   "title": "Năm chỗ đặt trọng tâm khác nhau",
+   "section": "Đặt Adler cạnh Freud",
+   "layout": "lookup-table",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "bullets": [
+    "Nhìn về đâu: xuống dưới, điều bị đẩy đi [S3] / lên trước, mục tiêu đang hình dung [S1][S4]",
+    "Điều gì đẩy ta: lực tính dục va với đòi hỏi khác [S2][S3] / vượt cảm giác thua kém [S4][S5]",
+    "Ý thức, vô thức: có cửa, có người canh [S3] / một khối, không chia đôi [S5]",
+    "Người khác: xung đột bên trong / gia đình, xã hội [S4]",
+    "Khi chữa: nằm đi-văng / ngồi đối diện, ngang hàng [S4]"
+   ],
+   "notes": "Bảng này nói về trọng tâm, không nói mỗi người chỉ có một ý. Cột Freud chủ yếu dựa vào hai văn bản năm 1910 và 1914, trong khi ông còn viết hơn hai mươi năm nữa. Freud nhìn xuống điều đã bị đẩy khỏi ý thức; Adler nhìn lên mục tiêu đang được hình dung. Freud vẽ một cánh cửa có người canh giữa ý thức và vô thức; Adler không chấp nhận chia tâm trí thành hai nửa đối địch. Adler bỏ đi-văng, ngồi đối diện người bệnh để giảm chênh lệch quyền lực. Chỗ dễ nhầm: đừng đọc bảng như một trận đấu có người thắng. Mỗi hàng là một câu hỏi có thể đặt cho cùng một người.",
+   "chapter": "Đặt cạnh Freud"
+  },
+  {
+   "title": "Hai khẩu hiệu đều sai, và hai ông gần nhau hơn ta tưởng",
+   "section": "Đặt Adler cạnh Freud",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "bullets": [
+    "“Freud chỉ nói tình dục”: người giữ cửa là đòi hỏi đạo đức, thẩm mỹ [S3]",
+    "“Adler chỉ nói quyền lực”: bỏ mất cộng đồng và phòng tư vấn trẻ em [S1][S4]",
+    "Cùng coi trọng tuổi thơ và giấc mơ [S4]",
+    "Cùng cho rằng ta không thấy hết điều chi phối mình [S5]"
+   ],
+   "notes": "Hai khẩu hiệu quen thuộc đều biến một hệ thống thành một chữ. Freud chỉ nói tình dục: trong cảnh giảng đường, người giữ cửa là những đòi hỏi đạo đức và thẩm mỹ, nên không có xung đột nếu chỉ có một phía. Freud còn viết rằng phân tâm học chưa bao giờ tự nhận là lý thuyết trọn vẹn về đời sống tâm trí. Adler chỉ nói quyền lực: câu này bỏ mất cảm thức cộng đồng và các phòng tư vấn trẻ em. Hai ông còn gần nhau ở nhiều chỗ: cùng coi trọng tuổi thơ, cùng dùng giấc mơ, cùng cho rằng ta không thấy hết điều chi phối mình. Adler cũng hỏi về ký ức đầu tiên, nên ông không bỏ quá khứ.",
+   "chapter": "Đặt cạnh Freud"
+  },
+  {
+   "title": "Hà im lặng khi tới lượt đọc to",
+   "section": "Ba tình huống và một ca giả định",
+   "layout": "connection-diagram",
+   "tone": "dark",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "bullets": [
+    "Kiểu Freud: xung đột nào đang bị giữ lại?",
+    "Kiểu Adler: im lặng giúp Hà giữ chỗ đứng nào?",
+    "Giải thích thay thế: Hà chưa được dạy phát âm",
+    "Tình huống giả định"
+   ],
+   "notes": "Hà là nhân vật giả định. Hà học tiếng Anh nhưng im lặng mỗi khi tới lượt đọc to. Hỏi kiểu Adler: Hà đang cố giữ điều gì? Có thể là chỗ đứng trong lớp, vì không đọc thì không ai cười. Hỏi kiểu Freud: có mong muốn hay xung đột nào đang bị giữ lại mỗi khi phải cất tiếng? Rồi tới con đường thứ ba, dễ bị quên nhất: Hà chưa từng được dạy cách phát âm mấy âm đó. Nếu tập mười phút và Hà đọc được ngay, hai câu hỏi trên có thể đều thừa. Thói quen nên tập: trước khi đi tìm ý nghĩa sâu xa, hãy kiểm tra những giải thích đơn giản và dễ thử.",
+   "chapter": "Đặt cạnh Freud"
+  },
+  {
+   "title": "Hai lần suýt kết luận vội",
+   "section": "Ba tình huống và một ca giả định",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "sources": [
+    "S4",
+    "S6"
+   ],
+   "bullets": [
+    "Minh luôn nhận thêm việc: muốn góp phần, hay sợ không ai cần?",
+    "Thay thế: cần tiền, hoặc quản lý giao quá nhiều",
+    "Chị cả lo hết chuyến đi, em út im lặng: do thứ tự sinh?",
+    "Thay thế: chị từng làm du lịch, em đang bận",
+    "Tình huống giả định"
+   ],
+   "notes": "Hai tình huống này đều là giả định. Minh ở lại muộn mỗi tối, việc ai nhờ cũng nhận. Kiểu Adler hỏi Minh muốn góp phần, hay chỉ thấy mình có giá trị khi không ai thay được. Kiểu Freud hỏi Minh có đang giận mà không cho phép mình biết không. Nhưng có thể Minh cần tiền làm thêm giờ, hoặc từ chối thì bị trừ điểm; khi đó điều cần sửa là cách giao việc. Ở chuyến đi của gia đình, chị cả lo vé và phòng, em út không nói gì. Phản xạ dễ mắc là con cả lãnh đạo, con út ỷ lại. Có thể chị từng làm ở công ty du lịch còn em đang bận. Chương sau cho thấy vì sao thứ tự sinh là bằng chứng rất yếu ở đây.",
+   "chapter": "Đặt cạnh Freud"
+  },
+  {
+   "title": "Ca An: “Em phải chắc hoàn toàn mới dám lên”",
+   "section": "Ba tình huống và một ca giả định",
+   "layout": "connection-diagram",
+   "tone": "dark",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "bullets": [
+    "Dữ kiện: làm bài đủ, sửa tài liệu kỹ, luôn tránh phần nói; lớp hay cười bạn nói nhầm",
+    "Kiểu Adler: lá cờ “không ai được thấy mình kém”?",
+    "Kiểu Freud: vừa muốn được nhìn, vừa sợ?",
+    "Thay thế: lớp không an toàn, hoặc chưa được tập nói"
+   ],
+   "notes": "Ca An hoàn toàn giả định. An mười lăm tuổi, làm bài đầy đủ ở nhà, sửa tài liệu nhóm rất kỹ, nhưng không bao giờ nhận phần nói. Em bảo phải chắc hoàn toàn mới dám lên. Lớp hay cười khi có bạn nói nhầm. Bước một là mô tả hẹp: An tránh một loại việc, không phải lười mọi thứ. Bước hai là đặt hai câu hỏi. Kiểu Adler: chắc hoàn toàn là lá cờ gì? Kiểu Freud: có phải em vừa muốn được nhìn vừa sợ được nhìn? Bước ba là viết ra giải thích thay thế: có thể An phản ứng rất hợp lý với một nơi không an toàn, hoặc chưa được tập nói, hoặc chưa hiểu cách chấm.",
+   "chapter": "Đặt cạnh Freud"
+  },
+  {
+   "title": "Thử việc nhỏ, rồi để kết quả sửa ta",
+   "section": "Ba tình huống và một ca giả định",
+   "layout": "flow",
+   "tone": "light",
+   "sources": [
+    "S4"
+   ],
+   "bullets": [
+    "Hỏi ý An trước",
+    "Nhóm ba người, tiêu chí rõ, luật không cười",
+    "Lớp thôi cười, An nói: phần lớn do hoàn cảnh",
+    "Tập vài lần là xong: do kỹ năng",
+    "Vẫn khó hoặc kéo dài: gặp người có chuyên môn"
+   ],
+   "notes": "Đây là nửa sau của ca An, vẫn là giả định. Bước bốn là tìm điều phân biệt các giải thích. Nếu lớp thôi cười và An bắt đầu nói, hoàn cảnh là phần lớn câu chuyện. Nếu tập vài lần là xong, đó là kỹ năng. Nếu An nói tốt trong nhóm ba người nhưng không nói trước lớp, vấn đề có thể nằm ở việc bị nhiều người đánh giá. Bước năm là làm việc nhỏ và hỏi ý em trước; đây là hỗ trợ học tập bình thường, không phải điều trị. Bước sáu là sửa kết luận. Nếu mọi kết quả đều chứng tỏ An sợ thua, ta đã ngừng tìm hiểu An. Khó khăn kéo dài thì em cần gặp người có chuyên môn.",
+   "chapter": "Đặt cạnh Freud"
+  },
+  {
+   "title": "Adler đoán gì về con cả và các em?",
+   "section": "Khoa học hôm nay nói gì về thứ tự sinh",
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "sources": [
+    "S4",
+    "S6",
+    "S8"
+   ],
+   "bullets": [
+    "Con cả: dễ lo âu hơn [S6]",
+    "Các em: dễ thiếu đồng cảm xã hội hơn [S6]",
+    "Vì sao ta dễ tin: con cả luôn lớn tuổi hơn; ta thấy tuổi rồi gọi là thứ tự sinh [S8]"
+   ],
+   "notes": "Adler dùng thứ tự sinh, tiếng Anh là birth order, như một công cụ để tìm hiểu vị trí của một người giữa những người khác. Theo phần tóm tắt trong nghiên cứu của Rohrer và cộng sự, ông cho rằng con cả dễ lo âu hơn, còn các em dễ thiếu đồng cảm xã hội hơn. Bản thân ông là con thứ hai. Nhận định ấy đi vào sách báo phổ thông và sống tới hôm nay. Damian và Roberts chỉ ra một lý do khiến niềm tin này sống dai: con cả luôn lớn tuổi hơn. Khi thấy chị chín chắn hơn em, ta đang nhìn thấy tuổi, rồi gọi nó là thứ tự sinh. Trang sau xem điều gì xảy ra khi đo trên hàng nghìn người.",
+   "chapter": "Thứ tự sinh"
+  },
+  {
+   "title": "Năm 2015: tính cách không khác, trí tuệ chênh rất nhỏ",
+   "section": "Khoa học hôm nay nói gì về thứ tự sinh",
+   "layout": "one-big-number",
+   "tone": "light",
+   "sources": [
+    "S6"
+   ],
+   "bullets": [
+    "52%: khả năng con đầu có IQ cao hơn con thứ, ở gia đình hai con (đồng xu: 50%)",
+    "Hướng ngoại, ổn định cảm xúc, dễ chịu, tận tâm, trí tưởng tượng: không thấy khác",
+    "Mỹ 5.240 người, Anh 4.489, Đức 10.457"
+   ],
+   "notes": "Julia Rohrer, Boris Egloff và Stefan Schmukle dùng ba khảo sát quốc gia lớn ở Mỹ, Anh và Đức. Họ so sánh theo hai cách: giữa các gia đình, và giữa anh chị em trong cùng một nhà. Kết quả: không thấy ảnh hưởng của thứ tự sinh lên hướng ngoại, ổn định cảm xúc, dễ chịu, tận tâm hay trí tưởng tượng. Điểm IQ trung bình giảm khoảng một phẩy năm điểm mỗi bậc sinh sau; mức tự đánh giá về trí tuệ cũng giảm nhẹ. Con số 52% là khi so người từ các gia đình hai con khác nhau. Tung đồng xu là 50%. Nói cách khác, biết ai là con đầu gần như không giúp ta đoán ai có điểm cao hơn.",
+   "chapter": "Thứ tự sinh"
+  },
+  {
+   "title": "Vị trí sinh, hay nhà đông con?",
+   "section": "Khoa học hôm nay nói gì về thứ tự sinh",
+   "layout": "connection-diagram",
+   "tone": "light",
+   "sources": [
+    "S7"
+   ],
+   "bullets": [
+    "Con giữa so với con một: chênh d từ 0,20 trở lên, nhưng con giữa chỉ có ở nhà từ ba con",
+    "Theo số con: nhà 6+ con so với nhà 1 con, d = 0,30 và 0,36",
+    "Theo vị trí, cùng số con: d tối đa khoảng 0,10",
+    "d: khoảng cách hai trung bình, tính bằng độ lệch chuẩn; 0,2 là nhỏ"
+   ],
+   "notes": "Ashton và Lee dùng bảng hỏi HEXACO với mẫu thứ nhất hơn bảy trăm nghìn người và mẫu thứ hai hơn bảy mươi nghìn. Hai chiều Trung thực–Khiêm tốn và Dễ chịu cao nhất ở con giữa, thấp nhất ở con một. Nhưng con giữa chỉ có trong nhà từ ba con trở lên, nên so sánh ấy trộn vị trí với số con. Mẫu thứ hai cho phép tách hai thứ. Theo số con trong nhà, chênh lệch là 0,30 và 0,36. Theo vị trí, trong các nhà cùng số con, chênh lệch tối đa khoảng 0,10. Các tác giả kết luận khác biệt theo thứ tự sinh phần lớn phản ánh số con. Tính thêm yếu tố tôn giáo thì chênh lệch theo số con giảm khoảng một phần tư.",
+   "chapter": "Thứ tự sinh"
+  },
+  {
+   "title": "Hai nghiên cứu cãi nhau ở đâu?",
+   "section": "Khoa học hôm nay nói gì về thứ tự sinh",
+   "layout": "lookup-table",
+   "tone": "dark",
+   "sources": [
+    "S6",
+    "S7"
+   ],
+   "bullets": [
+    "Ai tham gia: khảo sát quốc gia ở Mỹ, Anh, Đức [S6] / người tự vào một trang web [S7]",
+    "Bảng hỏi: Big Five ngắn [S6] / HEXACO 100 câu [S7]",
+    "So anh chị em cùng nhà: có, một phần mẫu [S6] / không [S7]",
+    "Tính cách theo vị trí: không thấy khác [S6] / khác nhỏ, khi cùng số con [S7]",
+    "Cả hai là quan sát: chưa chứng minh nguyên nhân"
+   ],
+   "notes": "Hai nghiên cứu khác nhau ở người tham gia, bảng hỏi và cách so sánh. Rohrer dùng khảo sát quốc gia nhưng bảng tính cách ngắn. Ashton và Lee dùng bảng một trăm câu nhưng người tham gia tự tìm tới một trang web, đa số từ các nước nói tiếng Anh. Họ cho rằng bảng hỏi ngắn trước đây có thể đã bỏ sót khác biệt, và cũng nói rõ chưa biết kết quả có đúng cho người không đọc tiếng Anh hay không. Cả hai đều là nghiên cứu quan sát: chúng cho thấy những gì đi cùng nhau, chưa chứng minh cái nào gây ra cái nào. Chỗ gặp nhau: khi giữ nguyên số con, khác biệt theo vị trí là không thấy hoặc rất nhỏ.",
+   "chapter": "Thứ tự sinh"
+  },
+  {
+   "title": "Thứ tự sinh không phải định mệnh",
+   "section": "Khoa học hôm nay nói gì về thứ tự sinh",
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "sources": [
+    "S7"
+   ],
+   "bullets": [
+    "Hai nhóm chênh d = 0,10: hai ngọn đồi gần như trùng nhau",
+    "Bốc mỗi nhóm một người: nhóm cao hơn thắng khoảng 53/100 lần (tự tính)",
+    "Chênh lệch lớn nhất, d = 0,36 theo số con: khoảng 60/100 [S7]"
+   ],
+   "notes": "Hai ngọn đồi trên hình là phân bố của hai nhóm người, vẽ đúng khoảng cách 0,10 độ lệch chuẩn. Chúng gần như trùng nhau. Tự tính: nếu bốc ngẫu nhiên một người từ mỗi nhóm, nhóm có trung bình cao hơn thắng khoảng 53 lần trên 100. Ngay ở chênh lệch lớn nhất, 0,36 theo số con trong nhà, chính các tác giả tính ra 60%. Cuộc tranh luận khoa học chưa khép lại, nhưng với câu hỏi đời thường, câu trả lời đã rõ. Biết ai đó là con cả gần như không cho ta đoán được tính cách người ấy. Muốn hiểu một người, hãy hỏi về trải nghiệm thật của họ trong gia đình.",
+   "chapter": "Thứ tự sinh"
+  },
+  {
+   "title": "Chương trình có ích chưa chứng minh cả học thuyết",
+   "section": "Khoa học hôm nay nói gì về thứ tự sinh",
+   "layout": "layers",
+   "tone": "dark",
+   "sources": [
+    "S4"
+   ],
+   "bullets": [
+    "Chỉnh thể, mục tiêu hư cấu, lối sống: khó đo; bài không tìm thấy phép kiểm chung",
+    "Trị liệu chơi theo Adler ở tiểu học: một thử nghiệm ngẫu nhiên hứa hẹn",
+    "Lớp dạy cha mẹ, 35 người: bớt roi vọt, có thể không đổi sự đồng cảm",
+    "Nguồn viết để ủng hộ Adler, và nói cần thêm nghiên cứu"
+   ],
+   "notes": "Thứ tự sinh là phần dễ đo nhất của Adler. Các ý lớn như chỉnh thể, mục tiêu hư cấu hay lối sống khó biến thành phép đo hơn nhiều, và bài này không tìm thấy một phép kiểm chung cho cả hệ thống. Với trị liệu, McCluskey nhắc tới một thử nghiệm ngẫu nhiên về trị liệu chơi theo Adler cho học sinh tiểu học, với kết quả hứa hẹn ở hành vi gây rối trong lớp. Một chương trình dạy cha mẹ, thử trên 35 người, giảm việc dùng roi vọt nhưng có thể không thay đổi sự đồng cảm. Bài của bà viết để ủng hộ Adler và chính bà nói cần thêm nghiên cứu. Một chương trình có ích chưa chứng minh lời giải thích của Adler là đúng.",
+   "chapter": "Thứ tự sinh"
+  },
+  {
+   "title": "Sáu tấm biển chỉ sai đường",
+   "section": "Những hiểu lầm thường gặp",
+   "layout": "numbered-rows",
+   "tone": "light",
+   "sources": [
+    "S2",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S9"
+   ],
+   "bullets": [
+    "“Cá nhân là sống cho riêng mình”: không chia cắt [S5]",
+    "“Freud chỉ tình dục, Adler chỉ quyền lực”: khẩu hiệu [S2]",
+    "“Tương lai gây ra quá khứ”: mục tiêu đang hình dung lúc này",
+    "“Thấy thua kém là có mặc cảm”: ai cũng có lúc thấy vậy [S9]",
+    "“Con cả trách nhiệm, con út ỷ lại”: khác biệt không thấy hoặc rất nhỏ [S6][S7]",
+    "“Hỏi mục tiêu là đổ lỗi”: mục tiêu có thể ngoài ý thức"
+   ],
+   "notes": "Sáu tấm biển này là sáu câu hay nghe về Adler, và mỗi câu có một chỗ sửa. Cá nhân ở đây nghĩa là không chia cắt. Hai khẩu hiệu về tình dục và quyền lực đều làm hẹp hai hệ thống; câu về Adler còn gần với lời Freud nói sau khi chia tay. Tương lai không gây ra quá khứ; điều có tác dụng là mục tiêu đang được hình dung. Thấy mình thua kém là chuyện thường, chưa phải mặc cảm. Khi so các gia đình có cùng số con, khác biệt theo vị trí sinh là không thấy hoặc rất nhỏ. Và hỏi mục tiêu không có nghĩa người ta cố ý gây ra vấn đề; đừng dùng câu hỏi để làm gì để đổ lỗi cho người đang khổ.",
+   "chapter": "Nhìn lại"
+  },
+  {
+   "title": "Cả bài trên một con dốc",
+   "section": "Điều cần nhớ",
+   "layout": "layers",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S7"
+   ],
+   "bullets": [
+    "Bác sĩ ở Vienna, rời nhóm Freud năm 1911 [S1]",
+    "Chỉnh thể: hiểu cả con người, trong hoàn cảnh của họ",
+    "Hướng đích: lá cờ đang được hình dung lúc này",
+    "Vượt khó: cao hơn mình hôm qua, không phải cao hơn người",
+    "Cộng đồng: thuộc về và góp phần",
+    "Thứ tự sinh không phải định mệnh [S7]"
+   ],
+   "notes": "Đây là cả bài trên một hình. Dưới chân dốc là Adler, bác sĩ ở Vienna, người rời nhóm của Freud năm 1911 và lập Tâm lý học cá nhân. Bốn món đồ là bốn ý nền: tảng đá liền khối là chỉnh thể; lá cờ là mục tiêu đang được hình dung lúc này; cây gậy là vượt khó, tức cao hơn mình hôm qua chứ không phải cao hơn người bên cạnh; sợi dây là cộng đồng, thấy mình thuộc về và góp phần. Tấm biển cuối nhắc rằng thứ tự sinh không phải định mệnh. Và một điều giữ cho cả bài khỏi trôi: một cách hiểu nghe hợp lý vẫn chỉ là phỏng đoán, cho tới khi có điều gì đó có thể chứng tỏ nó sai.",
+   "chapter": "Nhìn lại"
+  },
+  {
+   "title": "Tự kiểm tra: nhìn hình, thử nhớ lại",
+   "section": "Tự kiểm tra",
+   "layout": "numbered-rows",
+   "tone": "light",
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "bullets": [
+    "Vì sao “cá nhân” không phải là tách khỏi xã hội?",
+    "Người né việc khó: hỏi kiểu Freud, kiểu Adler, và một giải thích thay thế?",
+    "Bạn học rất chăm: có chắc là muốn hơn người?",
+    "Con giữa điểm cao hơn con một: do làm con giữa?",
+    "Freud viết Adler “không có chỗ cho tình yêu”: dùng câu này thế nào?"
+   ],
+   "notes": "Hãy che trang sau lại và thử trả lời từng câu bằng lời của mình. Mỗi hình nhỏ gợi lại một trang bạn đã xem: tảng đá liền khối, người leo dốc vấp ngã, hai cách lên cao, ngôi nhà đông con, và trang sách của Freud. Câu hai là câu quan trọng nhất, vì nó buộc bạn nghĩ ra ba khả năng thay vì một. Nếu chỉ nghĩ ra được một câu, ta dễ tin ngay câu đó. Câu bốn dùng số liệu của Ashton và Lee; hãy nhớ lại con giữa chỉ có trong gia đình nào. Câu năm là câu về cách đọc nguồn: ai viết, viết khi nào, và người ấy đứng ở phía nào. Trang sau có đáp án kèm lý do.",
+   "chapter": "Nhìn lại"
+  },
+  {
+   "title": "Đáp án, và lỗi hay gặp",
+   "section": "Tự kiểm tra",
+   "layout": "lookup-table",
+   "tone": "dark",
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "bullets": [
+    "Một khối không chia cắt luôn sống giữa người khác",
+    "Điều gì bị giữ ngoài cửa? Né giúp giữ điều gì? Đã được chỉ cách làm chưa?",
+    "Không: có thể vượt khó, giúp nhóm, cần học bổng, hay vì thích",
+    "Chưa: vị trí trộn với số con; cùng số con thì d tối đa khoảng 0,10 [S7]",
+    "Bằng chứng về ý Freud, không phải tóm tắt Adler [S2]"
+   ],
+   "notes": "Câu một: lỗi thường gặp là đọc tên theo nghĩa chủ nghĩa cá nhân. Câu hai: Freud hỏi có mong muốn hay nỗi sợ nào đang bị giữ ngoài cửa; Adler hỏi né việc giúp người ấy giữ được điều gì; giải thích thay thế là họ chưa được chỉ cách làm hoặc đang quá tải. Câu ba: hành vi giống nhau không cho biết mục tiêu, phải hỏi. Câu bốn: con giữa chỉ có ở nhà từ ba con, còn con một là nhà một con, nên so sánh ấy trộn vị trí với số con; hơn nữa đây là nghiên cứu quan sát. Câu năm: đó là lời của một bên trong cuộc bất đồng, và chính Freud báo trước bài viết của mình là chủ quan.",
+   "chapter": "Nhìn lại"
+  },
+  {
+   "title": "Tài liệu để học, không để chẩn đoán",
+   "section": "Lưu ý",
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "sources": [],
+   "bullets": [
+    "Không phải lời khuyên y tế; đừng tự chẩn đoán hay dán nhãn người khác",
+    "Hà, Minh, An và hai chị em đều là giả định",
+    "Khó khăn kéo dài: hãy gặp bác sĩ hoặc chuyên gia tâm lý",
+    "Có ý nghĩ tự hại: gọi cấp cứu hoặc người tin cậy ngay"
+   ],
+   "notes": "Bài này là tài liệu để học, không phải lời khuyên y tế hay tâm lý. Đừng dùng nó để tự chẩn đoán hoặc chẩn đoán người khác. Mặc cảm tự ti, phức cảm tự tôn và nhiễu tâm là khái niệm của một học thuyết lịch sử, không phải kết luận về một con người cụ thể. Các nhân vật Hà, Minh, An và hai chị em đều là giả định. Nếu bạn hoặc người thân đang gặp khó khăn kéo dài về cảm xúc, học tập hay quan hệ, hãy tìm bác sĩ hoặc chuyên gia tâm lý. Nếu có ý nghĩ tự làm hại mình, hãy liên hệ ngay dịch vụ cấp cứu hoặc người tin cậy ở gần.",
+   "chapter": "Nhìn lại"
+  },
+  {
+   "title": "Mười nguồn, bấm để mở",
+   "section": "Nguồn tham khảo",
+   "layout": "references",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+   ],
+   "bullets": [
+    "S1: Horn, Alfred Adler, Đại học Vienna",
+    "S2: Freud, Lịch sử phong trào phân tâm học, 1914",
+    "S3: Freud, bài giảng thứ hai ở Mỹ, 1910",
+    "S4: McCluskey, Revitalizing Alfred Adler, 2021",
+    "S5: Tarzian và cộng sự, tổng quan phân tâm học, 2023",
+    "S6: Rohrer và cộng sự, PNAS, 2015",
+    "S7: Ashton & Lee, PNAS, 2025",
+    "S8: Damian & Roberts, PNAS, 2015",
+    "S9: Yang và cộng sự, thang bù trừ thua kém, 2023",
+    "S10: García-Alandete, về Rudolf Allers, 2022"
+   ],
+   "notes": "Mỗi thẻ là một liên kết bấm được, trỏ thẳng tới trang nguồn. Hai văn bản của Freud là tư liệu gốc trong bản dịch tiếng Anh; văn bản năm 1914 là lời của một bên trong cuộc chia tay. Chữ của Adler trong bài phần lớn được dẫn lại qua các tác giả sau, nhất là McCluskey, người viết để ủng hộ ông. Ba bài trên tạp chí PNAS là nghiên cứu và bình luận về thứ tự sinh. Nếu chỉ mở hai nguồn, hãy mở Freud năm 1914 để thấy giọng văn của cuộc chia tay, và Ashton cùng Lee để xem cách tách số con khỏi vị trí sinh.",
+   "chapter": "Nguồn tham khảo"
+  }
+ ]
+}

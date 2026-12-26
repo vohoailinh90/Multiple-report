@@ -57,6 +57,8 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | L04 | sửa | `claude/lesson-L04` | session_01CcCX9q4K… | xong | 2026-12-26 |
 | L05 | sửa | `claude/lesson-L05` | session_01CcCX9qf9… | xong | 2026-12-25 |
 | L06 | sửa | `claude/lesson-L06` | session_01CcCX9qf9… | xong | 2026-12-26 |
+| L09 | sửa | `claude/lesson-L09` | session_01CcCX9qf9… | giao | 2026-12-26 |
+| L11 | sửa | `claude/lesson-L11` | session_01CcCX9q4K… | giao | 2026-12-26 |
 | L00 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
 | L17 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
 | L07 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
@@ -67,7 +69,9 @@ Mỗi bài đi qua một PR riêng, lần lượt L11 → L14; sau khi gộp m�
 Đợt dựng lại deck bằng sơ đồ khối (2026-12-25): một phiên làm L18 → L16 → L15, một phiên làm L14 → L13 → L10, phiên điều phối làm L19, L20, L21. Bảng chỉ ghi
 bài đang làm; bài sau thêm vào khi tới lượt. Phiên viết đẩy nhánh `claude/lesson-<id>`, phiên điều phối mở PR và gộp lần lượt.
 
-Đợt hai (giao 2026-12-25): một phiên làm L01 → L02 → L04, một phiên làm L03 → L05 → L06, phiên điều phối làm L00 → L17 → L07. Còn lại chưa giao: L08, L09, L11, L12.
+Đợt hai (giao 2026-12-25): một phiên làm L01 → L02 → L04, một phiên làm L03 → L05 → L06, phiên điều phối làm L00 → L17 → L07. Đã gộp cả chín bài.
+
+Đợt ba (giao 2026-12-26): một phiên làm L11 → L12, một phiên làm L09 → L08. L08 dùng nhánh `claude/lesson-L08-so-do`, vì `claude/lesson-L08` còn giữ bản nháp tháng 10.
 
 ### Nhánh tồn đọng (chủ repo để xoá sau, 2026-10-21: chưa xoá nhánh nào)
 

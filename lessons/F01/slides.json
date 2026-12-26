@@ -1,0 +1,736 @@
+{
+ "title": "Cuộc đời Freud và lịch sử ra đời phân tâm học",
+ "subtitle": "Lắng nghe đã thành học thuyết ra sao, phần nào còn phải kiểm chứng?",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Tóm tắt",
+   "chapter": "Mục lục",
+   "layout": "contents",
+   "tone": "light",
+   "sources": [],
+   "bullets": [
+    "Người bệnh và bác sĩ: nỗi đau thật chưa ai giải thích được; đời Freud 1856–1939",
+    "Ba người, một phương pháp: Charcot, Breuer, Freud; từ thôi miên tới liên tưởng tự do",
+    "Nút thắt và ca Anna O.: mô hình năm bước; một ca qua bốn lần kể",
+    "Đời thường và khoa học: ba tình huống giả định; bốn cây thước cho bằng chứng",
+    "Nhìn lại: hiểu lầm, điều cần nhớ, tự kiểm tra, lưu ý"
+   ],
+   "notes": "Bài đi theo một sợi chỉ, từ miệng người kể tới tai người nghe. Chương một đặt câu chuyện vào y học cuối thế kỷ XIX và kể đời Freud qua các mốc chính. Chương hai tách phần việc của Charcot, Breuer và Freud, rồi theo dõi cách làm đổi từ thôi miên sang liên tưởng tự do. Chương ba trình bày mô hình dồn nén và đọc kỹ ca Anna O. Chương bốn mang cách nghĩ ấy ra đời thường và đặt cạnh nghiên cứu hôm nay. Chương năm gom lại hiểu lầm, điều cần nhớ và câu hỏi tự kiểm tra. Khi đọc, hãy luôn hỏi: đây là điều quan sát được, điều giả định, hay điều đã kiểm chứng?"
+  },
+  {
+   "title": "Một sợi chỉ, ba câu hỏi phải tách nhau",
+   "section": "Tóm tắt",
+   "chapter": "Người bệnh và bác sĩ",
+   "layout": "flow",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "bullets": [
+    "Quan sát: người bệnh nói gì, triệu chứng thay đổi ra sao?",
+    "Giả thuyết: cơ chế nào được cho là đứng sau?",
+    "Kiểm chứng: hai việc riêng. Giả thuyết đúng không? Cách chữa có giúp không?",
+    "Phân tâm học (psychoanalysis): vừa là cách trò chuyện để điều trị, vừa là học thuyết về tâm trí"
+   ],
+   "notes": "Câu chuyện bắt đầu ở Vienna, khoảng năm 1880. Một cô gái hai mươi mốt tuổi bị liệt tay chân, khó nhìn, có lúc quên cả tiếng mẹ đẻ. Bác sĩ Josef Breuer ngồi nghe cô kể; kể xong, cô nhẹ đi vài giờ và gọi việc ấy là talking cure, tức chữa bằng trò chuyện. Freud lúc đó còn là sinh viên y khoa. Ông không chữa cô gái này, nhưng nghe Breuer kể lại, sang Paris học với Charcot, rồi thử và sửa cách làm trong nhiều năm. Chỗ dễ nhầm: lắng nghe có thể là việc tốt mà lời giải thích vẫn sai. Một cách trị liệu có thể giúp nhiều người mà học thuyết ban đầu vẫn chưa được chứng minh."
+  },
+  {
+   "title": "Người bệnh đau thật, bác sĩ không thấy tổn thương",
+   "section": "Bối cảnh: y học cuối thế kỷ XIX và một bác sĩ thần kinh",
+   "chapter": "Người bệnh và bác sĩ",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "sources": [
+    "S2",
+    "S15"
+   ],
+   "bullets": [
+    "Người bệnh: đau thật, sợ thật. Câu 1: họ trải qua điều gì, ta nghe được gì?",
+    "Bác sĩ: có sách giải phẫu, không thấy gì để chỉ vào. Câu 2: điều gì gây ra triệu chứng?",
+    "Câu 1 bắt đầu được ngay; câu 2 cần dữ liệu để loại trừ lời giải thích khác",
+    "Hysteria là tên cũ. DSM-III bỏ tên \"hysterical neurosis\" năm 1980 [S15]. Nay không dùng để gọi ai"
+   ],
+   "notes": "Cuối thế kỷ XIX, bác sĩ gặp nhiều người liệt, mất cảm giác, co giật hay mất tiếng mà khám không thấy tổn thương tương ứng. Trong bài giảng năm 1909, Freud kể rằng với bệnh não, bác sĩ có kiến thức giải phẫu để hiểu từng triệu chứng. Trước hysteria, kiến thức ấy bỏ rơi họ. Nhiều người khó chịu, cho rằng người bệnh phóng đại hoặc giả vờ, rồi rút lại sự quan tâm. Hai bờ và khoảng trống là so sánh của bài. Chỗ dễ nhầm: nghe chăm chú trả lời được câu hỏi thứ nhất, nhưng không tự động cho ra nguyên nhân. Hysteria chỉ là một thuật ngữ lịch sử; đừng dùng nó cho người hôm nay."
+  },
+  {
+   "title": "Freud bước vào tâm lý từ phòng khám",
+   "section": "Bối cảnh: y học cuối thế kỷ XIX và một bác sĩ thần kinh",
+   "chapter": "Người bệnh và bác sĩ",
+   "layout": "timeline",
+   "tone": "dark",
+   "sources": [
+    "S3",
+    "S11"
+   ],
+   "bullets": [
+    "1856: sinh ở Freiberg, nay thuộc Cộng hòa Séc [S11]",
+    "1860: gia đình tới Vienna; ông học văn chương, triết học [S11]",
+    "Nghiên cứu: sớm chọn thần kinh học, ngành đổi rất nhanh [S11]",
+    "Khám bệnh: chuyển nghề vì chuyện tiền bạc [S11]",
+    "Pierre Janet: đi từ phòng thí nghiệm, từ nghiên cứu [S3]",
+    "Freud: đi từ phòng khám, nhu cầu thực tế thúc ông tiến lên [S3]"
+   ],
+   "notes": "Freud sinh ngày 6 tháng 5 năm 1856 ở Freiberg, một thị trấn nhỏ. Năm 1860 gia đình chuyển tới Vienna, nơi ông được học nhiều văn chương cổ điển và triết học. Ông sớm chọn nghiên cứu thần kinh học, rồi vì chuyện tiền bạc mà chuyển sang khám chữa bệnh. Chi tiết này quan trọng: ông đến với tâm lý từ phòng khám. Chính ông nói mình khác nhà tâm lý Pierre Janet ở điểm xuất phát. Janet đi từ nghiên cứu trong phòng thí nghiệm, còn ông đi từ nỗ lực chữa bệnh. Hãy nhớ lời so sánh này là của Freud, một bên trong cuộc, chứ không phải của một người quan sát đứng ngoài."
+  },
+  {
+   "title": "Vô thức đã có người quan tâm trước Freud",
+   "section": "Bối cảnh: y học cuối thế kỷ XIX và một bác sĩ thần kinh",
+   "chapter": "Người bệnh và bác sĩ",
+   "layout": "layers",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "bullets": [
+    "Nền có sẵn: nhiều bác sĩ, nhà văn, triết gia cuối thế kỷ XIX đã quan tâm tới vô thức [S1]",
+    "Tầng 1, cách hiểu mới: Freud cho rằng hành vi có vẻ vô nghĩa diễn tả xung đột vô thức [S1]",
+    "Tầng 2, kỹ thuật: cách dò ra ý nghĩa của xung đột [S1]",
+    "Mái còn để ngỏ: làm sao biết ý nghĩa ấy đúng?",
+    "Ám thị (lời gợi ý) sau thôi miên: lúc tỉnh vẫn làm theo mệnh lệnh nhận lúc bị thôi miên, mà không biết vì sao [S2]"
+   ],
+   "notes": "Thư viện Quốc hội Mỹ mô tả Freud là một trong nhiều bác sĩ, nhà văn và triết gia cuối thế kỷ XIX ngày càng quan tâm tới vô thức. Các thí nghiệm thôi miên khi ấy cũng gợi ý rằng trong một người có thể có những nhóm ý nghĩ không biết gì về nhau. Ví dụ Freud dẫn: một mệnh lệnh đưa ra lúc bị thôi miên được làm theo khi đã tỉnh, mà người ấy không biết vì sao mình làm. Phần riêng của Freud là cho rằng hành vi có vẻ vô nghĩa thật ra diễn tả xung đột vô thức, rồi xây kỹ thuật để dò ý nghĩa. Mái nhà vẽ nét đứt vì câu hỏi khó vẫn còn: làm sao biết ý nghĩa vừa tìm ra là đúng?"
+  },
+  {
+   "title": "Những nút thắt trên sợi chỉ đời Freud",
+   "section": "Các bước ngoặt trong đời Freud",
+   "chapter": "Người bệnh và bác sĩ",
+   "layout": "timeline",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S6",
+    "S7",
+    "S11",
+    "S12",
+    "S13"
+   ],
+   "bullets": [
+    "1856: sinh ở Freiberg; năm 1860 tới Vienna [S11]",
+    "1880–1882: Breuer điều trị Anna O. [S2]. 1885–1886: Freud học với Charcot ở Paris [S1][S3]",
+    "1895: cùng Breuer in Nghiên cứu về hysteria [S1]",
+    "1899/1900: Giải mộng, viết năm 1899, sách ghi 1900 [S6][S12]",
+    "1902: nhóm tối thứ Tư họp tại nhà Freud [S13]. 1909/1910: giảng ở Clark; năm sau in tiếng Anh [S7]",
+    "1933–1939: sách bị đốt; Áo bị sáp nhập, ông sang Anh; mất năm 1939 [S5][S11]"
+   ],
+   "notes": "Sợi chỉ này vẽ đúng tỷ lệ thời gian nên bạn thấy ngay: nhiều nút dồn vào quãng từ 1880 tới 1910. Freud tới Paris năm 1885, lúc Charcot đã chuyển sự chú ý sang hysteria, thôi miên và ám thị. Về lại Vienna, ông dùng thôi miên, xoa bóp và cả cách ấn tay lên đầu để người bệnh nhớ lại. Mười năm sau, ông và Breuer in chung cuốn Studies on Hysteria. Chỗ dễ nhầm thứ nhất: người điều trị trong mốc 1880–1882 là Breuer, không phải Freud. Chỗ dễ nhầm thứ hai: mốc sau không có nghĩa là đúng hơn mốc trước. Dòng thời gian chỉ cho biết việc nào đến trước, không chấm điểm học thuyết."
+  },
+  {
+   "title": "Sách về giấc mơ mang hai năm: 1899 và 1900",
+   "section": "Các bước ngoặt trong đời Freud",
+   "chapter": "Người bệnh và bác sĩ",
+   "layout": "one-big-number",
+   "tone": "light",
+   "sources": [
+    "S6",
+    "S12"
+   ],
+   "bullets": [
+    "1899: năm viết, theo lời tựa của Freud cho lần in thứ ba [S6]",
+    "1900: năm ghi trên sách [S12]",
+    "Ý then chốt: giấc mơ diễn tả một mong muốn được ngụy trang [S12]. Freud đề xuất, không phải kết quả đã được chứng minh"
+   ],
+   "notes": "Trong lời tựa cho lần in thứ ba, Freud viết rằng ông viết cuốn sách năm 1899. Bản in lần đầu lưu ở Thư viện Quốc hội Mỹ lại ghi Leipzig và Vienna, 1900. Vì thế bạn sẽ gặp cả hai năm và không cần chọn một. Thư viện coi cuốn sách này là điểm khởi đầu của phân tâm học. Ý then chốt của nó là giấc mơ diễn tả một mong muốn được ngụy trang; chiếc mặt nạ trên hình giúp nhớ ý ấy. Đây là điều Freud đề xuất, chưa phải điều đã chứng minh. Sách cũng không làm ông nổi tiếng ngay: trong lời tựa lần in thứ hai, ông phàn nàn rằng giới chuyên môn ít quan tâm, còn người đọc chủ yếu là công chúng ham hiểu biết."
+  },
+  {
+   "title": "Từ phòng khách ở Vienna tới Đại học Clark",
+   "section": "Các bước ngoặt trong đời Freud",
+   "chapter": "Người bệnh và bác sĩ",
+   "layout": "figure",
+   "tone": "dark",
+   "sources": [
+    "S7",
+    "S13"
+   ],
+   "bullets": [
+    "1902: nhóm nhỏ họp tối thứ Tư ở nhà Freud [S13]",
+    "Tháng 4/1908: hội nghị quốc tế đầu tiên, ở Salzburg, khoảng 40 người từ 5 nước [S7]",
+    "7–11/9/1909: Freud giảng năm bài trong năm ngày, bằng tiếng Đức [S7]. Ông đứng ở hàng đầu trong ảnh",
+    "Nói năm 1909, in năm 1910"
+   ],
+   "notes": "Năm 1902, một nhóm nhỏ gồm bác sĩ, nhà văn và nhà phê bình bắt đầu gặp nhau tối thứ Tư ở nhà Freud. Đó là mầm của Hội Phân tâm học Vienna. Tháng 4 năm 1908, hội nghị quốc tế đầu tiên ở Salzburg có khoảng bốn mươi người từ năm nước; bốn mươi chấm trên hình là để đếm họ. Tháng 12 năm 1908, nhà tâm lý học G. Stanley Hall mời Freud tới Đại học Clark. Ông giảng năm bài trong năm ngày, rồi viết lại thành văn bản. Bản dịch tiếng Anh ra mắt trên American Journal of Psychology số tháng 4 năm 1910. Chỗ dễ nhầm: các bài giảng này nói năm 1909, nhưng in năm 1910, nên tài liệu có thể ghi cả hai năm.",
+   "images": [
+    {
+     "file": "images/clark-1909.jpg",
+     "alt": "Ảnh nhóm tại Đại học Clark năm 1909, có Freud ở hàng đầu",
+     "credit": "Đại học Clark, 1909, tác giả không rõ, phạm vi công cộng, Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Freud_at_Clark_University_in_1909.jpg"
+    }
+   ]
+  },
+  {
+   "title": "Bị đàn áp không cho biết học thuyết đúng hay sai",
+   "section": "Các bước ngoặt trong đời Freud",
+   "chapter": "Người bệnh và bác sĩ",
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "sources": [
+    "S5"
+   ],
+   "bullets": [
+    "1933: sách của ông bị ném vào lửa",
+    "1938: Áo bị sáp nhập, nhà bị lục soát, tiền bị lấy đi; ông được phép sang Anh",
+    "1939: ông mất ở Anh. Các em gái của ông bị sát hại trong trại tập trung",
+    "Việc đàn áp cho thấy chế độ ấy tàn bạo; nó không nói học thuyết đúng hay sai. Câu ấy cần bằng chứng khác"
+   ],
+   "notes": "Freud sinh trong một gia đình Do Thái. Chế độ Quốc xã căm ghét cả nguồn gốc lẫn công trình của ông. Sau khi Áo bị sáp nhập năm 1938, nhà ông bị lục soát và tiền bị lấy đi. Nhờ quốc tế can thiệp, ông được phép sang Anh cùng vợ, con gái và vài người thân cận. Ông đã mắc ung thư từ khi còn ở Áo và mất năm 1939. Các em gái của ông bị sát hại trong trại tập trung. Hai câu hỏi trên trang này cần tách ra. Một học thuyết bị đốt sách không vì thế mà đúng, cũng không vì thế mà sai. Lịch sử trả lời câu thứ nhất; câu thứ hai phải có bằng chứng khác."
+  },
+  {
+   "title": "Ba người, ba phần việc trên cùng một sợi chỉ",
+   "section": "Charcot, Breuer, Freud: ai đóng góp điều gì",
+   "chapter": "Ba người, một phương pháp",
+   "layout": "figure",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "bullets": [
+    "Jean-Martin Charcot, tạo bối cảnh: nghiên cứu hysteria và thôi miên ở Paris [S1][S3]",
+    "Josef Breuer, đem kinh nghiệm: điều trị cho Anna O., cùng viết sách năm 1895 [S1][S2]",
+    "Sigmund Freud, dựng hệ thống: đổi kỹ thuật, giải thích bằng xung đột và dồn nén [S3]",
+    "Người bệnh, ít được kể tên: góp lời, góp cách làm, có khi góp cả tên gọi"
+   ],
+   "notes": "Freud mở đầu bài giảng ở Clark bằng một lời nhường công: nếu tạo ra phân tâm học là một công lao, thì đó không phải công của ông; người đầu tiên áp dụng phương pháp này là bác sĩ Breuer. Charcot làm việc ở bệnh viện Salpêtrière, dùng thôi miên để tạo ra lại một số chứng liệt sau chấn thương, nhưng theo Freud, ông không có khuynh hướng dựng lý thuyết tâm lý. Breuer giải thích bằng trạng thái giống thôi miên; về sau Freud bỏ ý này và gọi nó là thừa. Hệ thống của Freud cũng tiếp tục thay đổi. Ví dụ, đến năm 1909 ông quy phần lớn nguyên nhân của bệnh về những mong muốn tính dục, và nói rõ rằng năm 1895 ông chưa nghĩ như vậy. Vì thế khi đọc câu Freud nói rằng, nên hỏi thêm: Freud của năm nào? Đây là cách chia phần việc, không phải cuộc thi xem ai hơn.",
+   "images": [
+    {
+     "file": "images/charcot.jpg",
+     "alt": "Chân dung Jean-Martin Charcot",
+     "credit": "NLM, tác giả không rõ, phạm vi công cộng, Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Jean-Martin_Charcot.jpg"
+    },
+    {
+     "file": "images/breuer.jpg",
+     "alt": "Chân dung Josef Breuer năm 1897",
+     "credit": "Tác giả không rõ, 1897, phạm vi công cộng, Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Josef_Breuer,_1897.jpg"
+    },
+    {
+     "file": "images/freud.jpg",
+     "alt": "Chân dung Sigmund Freud khoảng năm 1921",
+     "credit": "Max Halberstadt, khoảng 1921, phạm vi công cộng, Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt.jpg"
+    }
+   ]
+  },
+  {
+   "title": "Ảnh của Charcot: vì sao phải dè chừng?",
+   "section": "Charcot, Breuer, Freud: ai đóng góp điều gì",
+   "chapter": "Ba người, một phương pháp",
+   "layout": "connection-diagram",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "bullets": [
+    "Người bệnh có xu hướng diễn trước ống kính",
+    "Bác sĩ có xu hướng ghi lại cảnh ăn ảnh nhất",
+    "Vì vậy bộ ảnh đáng ngờ [S1]. Không có nghĩa là họ giả vờ",
+    "Người quan sát có thể vô tình tạo ra điều mình muốn thấy"
+   ],
+   "notes": "Charcot ghi lại các giai đoạn của hysteria bằng ảnh chụp. Theo Thư viện Quốc hội Mỹ, việc này đáng ngờ vì hai xu hướng gặp nhau: người bệnh có xu hướng diễn trước ống kính, còn bác sĩ có xu hướng ghi lại những gì ăn ảnh nhất. Vòng tròn trên hình là cách bài vẽ lại nhận xét ấy. Bức hình bên trái là tranh của Brouillet, không phải ảnh chụp ca bệnh, nên đừng dùng nó làm bằng chứng về người bệnh. Điều này không có nghĩa là người bệnh giả vờ: họ vẫn đau thật. Bài học rộng hơn là khi ai đó biết mình đang được nhìn, và người nhìn biết mình muốn thấy gì, ghi chép có thể không còn trung lập. Hãy nhớ điều này khi tới phần liên tưởng tự do."
+  },
+  {
+   "title": "Janet nói sức yếu, Freud nói hai lực giằng co",
+   "section": "Charcot, Breuer, Freud: ai đóng góp điều gì",
+   "chapter": "Ba người, một phương pháp",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "sources": [
+    "S3"
+   ],
+   "bullets": [
+    "Janet, yếu: người bệnh yếu bẩm sinh trong khả năng gom ý nghĩ, giống người đi chợ ôm quá nhiều gói",
+    "Nhặt gói này, rơi gói kia",
+    "Freud, xung đột: không phải yếu bẩm sinh, hai lực trong cùng một người đang giằng co nhau",
+    "Ta chỉ nghe Janet qua lời Freud; hình kéo dây là của bài"
+   ],
+   "notes": "Theo lời Freud, Janet cho rằng người bệnh có sự yếu bẩm sinh trong khả năng gom các ý nghĩ thành một khối. Freud ví như người đi chợ về ôm quá nhiều gói, nhặt gói này thì rơi gói kia. Còn Freud giải thích bằng những lực tâm lý đối nghịch nhau; hình kéo dây là của bài. Từ yếu chuyển sang xung đột là một bước rẽ quan trọng. Ví dụ, cùng một việc quên, cách thứ nhất nói là không giữ nổi; cách thứ hai nói là có gì đó đang đẩy ra. Chỗ dễ nhầm: ta đang nghe Janet qua lời một người không đồng ý với ông, nên đừng coi đó là toàn bộ ý của Janet."
+  },
+  {
+   "title": "Những người sau câu chuyện quen thuộc",
+   "section": "Charcot, Breuer, Freud: ai đóng góp điều gì",
+   "chapter": "Ba người, một phương pháp",
+   "layout": "card-grid",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S7"
+   ],
+   "bullets": [
+    "Pierre Janet: học trò của Charcot, người đầu tiên thử đi sâu vào tâm lý của hysteria. Freud và Breuer theo gương ông [S3]",
+    "Hippolyte Bernheim: đối thủ của Charcot, cho rằng hysteria là sản phẩm của ám thị [S1]",
+    "Hall và Chase: G. Stanley Hall mời Freud sang Mỹ; học trò của ông, Harry W. Chase, dịch các bài giảng [S7]",
+    "Người bệnh: chính Anna O. đặt tên \"talking cure\", tức chữa bằng trò chuyện [S2]"
+   ],
+   "notes": "Câu chuyện quen thuộc thường chỉ có một nhân vật chính, nhưng ít nhất ba nhóm người nữa có mặt. Nhóm thứ nhất là các nhà nghiên cứu khác. Janet là người đầu tiên thử đi sâu vào quá trình tâm lý của hysteria; Freud nói ông và Breuer đã theo gương Janet. Bernheim, đối thủ của Charcot, cho rằng hysteria là sản phẩm của ám thị. Nhóm thứ hai là người tổ chức và truyền bá: Hall mời Freud sang Mỹ, còn Harry W. Chase dịch các bài giảng. Nhóm thứ ba là người bệnh. Họ góp lời, góp cách làm, đôi khi góp cả tên gọi. Bóng người trên hình chỉ là minh hoạ, không phải chân dung. Hãy thử nhớ mỗi người bằng một việc họ đã làm."
+  },
+  {
+   "title": "Mỗi lần gặp tường, Freud đổi cách làm",
+   "section": "Từ thôi miên đến liên tưởng tự do",
+   "chapter": "Ba người, một phương pháp",
+   "layout": "flow",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "bullets": [
+    "1. Thôi miên (hypnosis), cách của Breuer: nhớ lại lúc phát bệnh, trút cảm xúc ra (thanh tẩy) [S2]",
+    "2. Bức tường: Freud không thích thôi miên, và không thôi miên được tất cả [S3]",
+    "3. Thúc hỏi: đặt tay lên trán, quả quyết là họ còn biết. Chỉ hiệu quả vài lần đầu [S3][S4]",
+    "4. Liên tưởng tự do (free association): nói mọi ý vừa xuất hiện, kể cả thấy vô nghĩa [S4]"
+   ],
+   "notes": "Breuer thôi miên người bệnh để họ nhớ lại lúc triệu chứng bắt đầu và để cảm xúc bộc lộ. Theo Freud, chỉ nhắc lại sự việc thì không đủ. Rồi Freud gặp hai vấn đề: ông thấy thôi miên mơ hồ, gần như thần bí, và ông không thôi miên được tất cả người bệnh. Ông quyết định làm việc khi họ tỉnh. Nhớ lại điều đã thấy ở phòng khám của Bernheim tại Nancy, ông quả quyết rằng người bệnh còn biết và đặt tay lên trán họ. Ông tự nhận cách này mệt mỏi, không thể là kỹ thuật cuối cùng. Ở bài giảng kế tiếp, ông đính chính rằng nó chỉ có kết quả trong vài lần đầu. Chỗ dễ nhầm: liên tưởng tự do không ra đời một lần, mà sau nhiều lần đổi cách."
+  },
+  {
+   "title": "Thúc hỏi rọi một góc, liên tưởng tự do đi cả nhà",
+   "section": "Từ thôi miên đến liên tưởng tự do",
+   "chapter": "Ba người, một phương pháp",
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "bullets": [
+    "Thúc hỏi: \"Nó ở đây, nhìn đi!\" Bác sĩ quả quyết người bệnh còn biết",
+    "Về sau họ đưa ra ý không khớp, chính họ cũng thấy là sai [S4]",
+    "Liên tưởng tự do: kể mọi ý nảy ra, cả ý thấy không quan trọng, lạc đề, vô nghĩa, khó chịu",
+    "Freud coi đó là lời bóng gió về điều bị giữ lại [S4]"
+   ],
+   "notes": "Đây là so sánh của bài để dễ nhớ. Thúc hỏi giống việc rọi đèn pin vào một góc và bảo: nó ở đây, nhìn đi. Liên tưởng tự do giống việc để người ta đi trong nhà mình và kể từng thứ gặp trên đường. Quy tắc của liên tưởng tự do là nói mọi ý vừa xuất hiện, kể cả khi thấy nó không quan trọng, lạc đề, vô nghĩa hoặc khó chịu. Freud cho rằng ý nghĩ bật ra không hoàn toàn ngẫu nhiên; nó giống lời bóng gió về điều đang bị giữ lại. Chỗ dễ nhầm: quy tắc là điều người bệnh làm, còn lời bóng gió là điều Freud tin. Một người có thể kể đủ mọi thứ trong nhà mà ta vẫn chưa biết thứ nào quan trọng."
+  },
+  {
+   "title": "Nói tự do chưa phải là khách quan",
+   "section": "Từ thôi miên đến liên tưởng tự do",
+   "chapter": "Ba người, một phương pháp",
+   "layout": "connection-diagram",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "bullets": [
+    "Bác sĩ vẫn tác động: hỏi câu gì, chọn chỗ dừng, đưa cách hiểu",
+    "Wittgenstein: Freud không bao giờ cho thấy làm sao biết phải dừng ở đâu, đâu là lời giải đúng [S1]",
+    "Giả định đặt sẵn: Freud tin mọi điều nảy ra đều có liên hệ với điều đang tìm [S4]",
+    "Đã giả định thế thì luôn tìm được mối liên quan nào đó (nhận xét của bài)"
+   ],
+   "notes": "Chữ tự do dễ gây hiểu lầm. Bỏ thôi miên không có nghĩa là không còn ai ảnh hưởng. Bác sĩ vẫn hỏi, vẫn chọn chỗ để dừng, vẫn đưa ra cách hiểu; ba nút trên sợi chỉ là ba chỗ ấy. Triết gia Ludwig Wittgenstein từng nêu đúng điểm này. Phương pháp còn dựa trên một giả định: mọi điều nảy ra đều có liên hệ gián tiếp với điều đang tìm. Chính Freud gọi niềm tin ban đầu ấy là một định kiến có ích. Nhận xét của bài: nếu đã giả định trước rằng mọi ý đều liên quan, ta sẽ luôn tìm được mối liên quan nào đó. Vì vậy tìm ra một mối liên quan chưa đủ để nói mối liên quan ấy là thật."
+  },
+  {
+   "title": "Nút thắt chìm xuống, rồi ló ra ở chỗ khác",
+   "section": "Cơ chế Freud đề xuất: xung đột, dồn nén, triệu chứng",
+   "chapter": "Nút thắt và ca Anna O.",
+   "layout": "flow",
+   "tone": "dark",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "bullets": [
+    "1. Khó chấp nhận: một mong muốn trái với điều người ấy cho là đúng, là đẹp",
+    "2. Bị đẩy ra: dồn nén (repression), bị loại khỏi ý thức và bị quên",
+    "3. Chưa mất: trong mô hình, nó vẫn ở vô thức và chờ dịp hoạt động",
+    "4. Quay lại dưới dạng khác: thứ thay thế đi vào ý thức, thành triệu chứng",
+    "5. Dò ngược lại: hai người lần từ triệu chứng (4) về ý bị dồn nén (3). Mô hình giả định, chưa phải sự thật đã xác nhận"
+   ],
+   "notes": "Khi yêu cầu người bệnh nhớ lại lúc tỉnh, Freud có cảm giác như phải đẩy ngược một lực. Ông gọi lực cản đó là sự chống cự, rồi suy ra rằng chính lực ấy đã đẩy ký ức đi. Quá trình giả định này ông gọi là dồn nén. Năm bước ở đây do bài dựng lại từ hai bài giảng để dễ học. Freud coi việc đẩy mong muốn ra khỏi ý thức là một cách tự bảo vệ của nhân cách, nhờ đó người ấy tránh được đau khổ. Chỗ dễ nhầm: hình vẽ có nút thắt không có nghĩa là trong não có một nút thắt. Đây là mô hình Freud đề xuất, không phải cơ chế sinh học đã được xác nhận. Hãy che chữ đi và thử kể lại năm bước theo sợi chỉ."
+  },
+  {
+   "title": "Đuổi khỏi phòng chưa phải là hết chuyện",
+   "section": "Cơ chế Freud đề xuất: xung đột, dồn nén, triệu chứng",
+   "chapter": "Nút thắt và ca Anna O.",
+   "layout": "sequence-diagram",
+   "tone": "light",
+   "sources": [
+    "S3"
+   ],
+   "bullets": [
+    "Dồn nén: vài người khỏe đưa anh ta ra ngoài",
+    "Chống cự (resistance): kê ghế chặn cửa để anh ta không vào lại",
+    "Triệu chứng: anh ta la hét, đập cửa, còn phiền hơn trước",
+    "Trị liệu: chủ tọa thương lượng cho vào, nếu cư xử đàng hoàng",
+    "Trong mô hình: thứ bị đẩy đi vẫn ở ngoài cửa, và triệu chứng là tiếng đập cửa"
+   ],
+   "notes": "Freud minh họa bằng chính giảng đường của mình. Giả sử có người cười nói ồn ào khi ông đang giảng. Vài người khỏe mạnh đưa anh ta ra ngoài: đó là dồn nén. Họ kê ghế chặn cửa để anh ta không vào lại: đó là chống cự. Nhưng anh ta đứng ngoài la hét và đập cửa, còn phiền hơn lúc trước: đó là triệu chứng. Cuối cùng chủ tọa ra thương lượng, cho anh ta vào nếu chịu cư xử đàng hoàng: đó là việc của người trị liệu. Chỗ dễ nhầm là giữa bước một và bước hai: dồn nén đẩy ra, còn chống cự giữ cho nó không vào lại. Một hình ảnh hay giúp ta hiểu mô hình, nhưng không chứng minh mô hình."
+  },
+  {
+   "title": "Ba lối ra của một mong muốn khó chấp nhận",
+   "section": "Cơ chế Freud đề xuất: xung đột, dồn nén, triệu chứng",
+   "chapter": "Nút thắt và ca Anna O.",
+   "layout": "layers",
+   "tone": "dark",
+   "sources": [
+    "S3"
+   ],
+   "bullets": [
+    "Chấp nhận: toàn bộ, hoặc chỉ một phần",
+    "Hướng sang mục tiêu cao hơn: Freud gọi là thăng hoa (sublimation)",
+    "Từ chối có ý thức: biết rõ mình muốn gì, và quyết định không làm",
+    "\"Freud khuyên cứ làm điều mình muốn\": hiểu sai"
+   ],
+   "notes": "Trong mô hình của Freud, trị liệu dò ngược từ triệu chứng về ý bị dồn nén để xung đột có một lối ra tốt hơn. Lối ra ấy không nhất thiết là làm theo mong muốn. Freud nêu ba khả năng. Thứ nhất, chấp nhận mong muốn, toàn bộ hoặc một phần. Thứ hai, hướng nó sang mục tiêu cao hơn, gọi là thăng hoa. Thứ ba, từ chối nó một cách có ý thức. Lối thứ ba dễ bị nhầm với dồn nén. Khác nhau ở chỗ: khi dồn nén, mong muốn bị loại khỏi ý thức và bị quên; khi từ chối có ý thức, người ấy biết mong muốn đó và tự quyết định. Vì thế câu Freud khuyên cứ làm điều mình muốn là sai."
+  },
+  {
+   "title": "Khi câu trả lời nào cũng thành \"đúng rồi\"",
+   "section": "Cơ chế Freud đề xuất: xung đột, dồn nén, triệu chứng",
+   "chapter": "Nút thắt và ca Anna O.",
+   "layout": "connection-diagram",
+   "tone": "light",
+   "sources": [
+    "S3"
+   ],
+   "bullets": [
+    "Người bệnh đồng ý: \"Đã tìm đúng\". Người bệnh phản đối: \"Đang chống cự\". Ngả nào cũng quay về giả thuyết",
+    "Thấy được: họ ngừng nói, nói không nhớ, gạt một ý đi. Suy ra: có một lực vô thức đang ngăn lại",
+    "Cách hiểu khác: quên thật; mệt; thấy câu hỏi lạc đề; chưa tin người hỏi; biết rõ là không muốn nói",
+    "Cách thoát, nói trước: thấy điều gì thì tôi sẽ đổi ý?"
+   ],
+   "notes": "Freud nói dồn nén được chứng minh bởi sự tồn tại không thể chối cãi của chống cự. Hãy tách ra. Điều quan sát được là người bệnh ngừng nói, nói không nhớ hoặc gạt một ý đi. Điều suy ra là có một lực vô thức đang ngăn lại. Giữa hai điều ấy còn nhiều cách hiểu khác. Khi câu trả lời nào cũng thành bằng chứng ủng hộ, giả thuyết không còn cách nào để sai. Lời phản đối của người bệnh là thông tin cần nghe, không phải cớ để phủ nhận họ. Công bằng mà nói, Freud cũng nói ta mới đứng ở điểm bắt đầu của một lý thuyết tâm lý, và thừa nhận rằng xung đột rất thường gặp, nên phải có thêm điều kiện khác thì nó mới gây bệnh."
+  },
+  {
+   "title": "Anna O. là người bệnh của Breuer, không phải của Freud",
+   "section": "Ca Anna O.: đọc như một người nghiên cứu",
+   "chapter": "Nút thắt và ca Anna O.",
+   "layout": "figure",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "bullets": [
+    "Bertha Pappenheim, tên trong sách: Anna O. Phát bệnh khi chăm cha ốm",
+    "Liệt, mất cảm giác tay chân; rối loạn thị giác; ho, khó ăn uống; có lúc chỉ dùng tiếng Anh",
+    "Talking cure, quét ống khói: tên do cô đặt; kể xong dễ chịu vài giờ [S2]",
+    "Breuer: người điều trị, 1880–1882. Freud: chỉ nghe kể, rồi kể lại"
+   ],
+   "notes": "Anna O. là tên trong sách của Bertha Pappenheim. Cô phát bệnh khi đang chăm cha ốm nặng. Theo lời kể, cô bị liệt và mất cảm giác hai chi bên phải, có lúc cả bên trái, kèm rối loạn thị giác, ho và khó ăn uống. Có lúc cô lơ mơ, lẩm bẩm vài từ. Breuer ghi lại các từ ấy, thôi miên cô rồi nhắc lại để cô kể tiếp. Kể xong, cô dễ chịu vài giờ; hôm sau lại cần kể tiếp. Cô đùa gọi việc này là quét ống khói. Chỗ dễ nhầm nhất của cả bài nằm ở đây: Freud không điều trị cô. Bức ảnh được công bố năm 1909, nhiều năm sau điều trị. Bài không chẩn đoán lại Pappenheim vì ta không có đủ dữ kiện.",
+   "images": [
+    {
+     "file": "images/pappenheim.jpg",
+     "alt": "Chân dung Bertha Pappenheim, công bố năm 1909",
+     "credit": "Who's who, International Congress of Women, 1909, phạm vi công cộng, Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Bertha_Pappenheim_%28Who%27s_who_at_the_3d_Intl_Congress_of_Women,_1909%29.png"
+    }
+   ]
+  },
+  {
+   "title": "Cốc nước: sáu tuần khát, một lần kể",
+   "section": "Ca Anna O.: đọc như một người nghiên cứu",
+   "chapter": "Nút thắt và ca Anna O.",
+   "layout": "timeline",
+   "tone": "light",
+   "sources": [
+    "S2"
+   ],
+   "bullets": [
+    "Khát mà không uống được: khoảng sáu tuần giữa mùa hè nóng, cô chỉ ăn trái cây",
+    "Kể ra: lúc bị thôi miên, cô kể với vẻ ghê tởm: con chó của cô gia sư đã uống từ cốc",
+    "Uống được: kể xong, cô đòi nước và uống",
+    "Mô tả được báo cáo: \"Cô uống được nước sau khi kể.\"",
+    "Giải thích: \"Cảm xúc bị nén gây ra triệu chứng.\" Cũng có thể do thôi miên, kỳ vọng, được quan tâm mỗi ngày, hay bệnh tự lui"
+   ],
+   "notes": "Đây là chuyện dễ nhớ nhất trong ca Anna O. Giữa mùa hè nóng, cô bỗng không uống được nước dù rất khát. Khoảng sáu tuần như vậy, cô chỉ ăn trái cây. Rồi trong lúc bị thôi miên, cô kể rằng đã thấy con chó của cô gia sư uống nước từ một chiếc cốc; hôm đó cô im lặng vì phép lịch sự. Kể xong, cô uống được, và theo lời kể, triệu chứng biến mất hẳn. Hai khung dưới là phần quan trọng. Khung bên trái là điều được báo cáo. Khung bên phải là lời giải thích. Còn những khả năng khác: tác động của thôi miên, sự kỳ vọng, sự quan tâm mỗi ngày của bác sĩ, hay diễn biến tự nhiên theo thời gian."
+  },
+  {
+   "title": "Qua bốn lần kể, sợi chỉ mảnh dần",
+   "section": "Ca Anna O.: đọc như một người nghiên cứu",
+   "chapter": "Nút thắt và ca Anna O.",
+   "layout": "layers",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "bullets": [
+    "1. Bertha Pappenheim: trải qua và kể cho Breuer",
+    "2. Josef Breuer: nghe, chọn, viết thành ca bệnh in năm 1895",
+    "3. Sigmund Freud: kể lại năm 1909 trong bài giảng",
+    "4. Bài này: tới bạn, chuyện đã qua tay ba người",
+    "Chính Freud dặn: đừng dùng dồn nén để giải thích ca Anna O.; theo ông, thôi miên che mất sự chống cự [S3]"
+   ],
+   "notes": "Hãy đếm số lần câu chuyện được truyền tay. Pappenheim trải qua và kể cho Breuer. Breuer nghe, chọn, rồi viết thành ca bệnh in năm 1895, nhiều năm sau điều trị. Freud kể lại năm 1909 để giải thích nguồn gốc phương pháp của mình. Bài này kể lại cho bạn. Mỗi lần kể là một lần chọn chi tiết. Không ai cần nói dối, mà câu chuyện vẫn có thể gọn gàng hơn sự thật. Sợi chỉ mảnh dần là hình so sánh. Một chi tiết hay bị bỏ qua: Freud dặn cử tọa đừng dùng dồn nén để giải thích ca này. Vậy ngay theo Freud, ca nổi tiếng này cũng không phải bằng chứng cho dồn nén. Ca này cho biết một ý tưởng ra đời thế nào, không cho biết phương pháp có hiệu quả với mọi người."
+  },
+  {
+   "title": "Hai lời kể về cùng một kết quả",
+   "section": "Ca Anna O.: đọc như một người nghiên cứu",
+   "chapter": "Nút thắt và ca Anna O.",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "bullets": [
+    "Lời Freud: nhớ lại một cảnh bên giường bệnh, tay phải hết liệt, việc điều trị kết thúc [S2]",
+    "Thư viện Quốc hội Mỹ: việc điều trị kém thành công hơn điều Breuer và Freud tuyên bố [S1]",
+    "Về sau (không có nghĩa là nhờ đợt điều trị ấy): vượt qua được các triệu chứng; làm công tác xã hội; là một lãnh đạo phong trào phụ nữ ở Đức [S1]",
+    "Đừng viết: \"Anna O. được chữa khỏi nhờ trò chuyện.\"",
+    "Nên viết: \"Theo Breuer và Freud, một số triệu chứng giảm; đánh giá sau này cho rằng kết quả kém hơn lời kể.\""
+   ],
+   "notes": "Trong lời Freud, khi ký ức về một cảnh bên giường bệnh được khơi lại, chứng liệt tay phải khỏi và việc điều trị kết thúc. Thư viện Quốc hội Mỹ, nơi giữ nhiều tư liệu của Freud, viết khác: việc điều trị kém thành công hơn điều Breuer và Freud tuyên bố. Về sau Pappenheim vượt qua được các triệu chứng và trở thành người làm công tác xã hội có nhiều đổi mới. Chỗ dễ nhầm: việc bà khá lên về sau không có nghĩa là nhờ đợt điều trị ấy. Khi hai nguồn lệch nhau, cách làm đúng là ghi cả hai và nói rõ câu nào của ai. Câu mẫu trong khung xanh làm đúng việc đó: nêu người kể, nêu điều được kể, rồi nêu đánh giá sau này."
+  },
+  {
+   "title": "Một tin nhắn chưa trả lời có nhiều đường giải thích",
+   "section": "Ba tình huống đời thường và cách vận dụng",
+   "chapter": "Đời thường và khoa học",
+   "layout": "connection-diagram",
+   "tone": "dark",
+   "sources": [],
+   "bullets": [
+    "Thấy được: chưa có tin trả lời. Chỉ vậy thôi",
+    "Giả thuyết: điện thoại tắt thông báo, tin bị trôi; Mai đang quá tải; vừa muốn tham gia, vừa ngại bị đánh giá",
+    "Suy quá mức: \"Mai đang dồn nén sự thù ghét.\"",
+    "Hỏi thêm: \"Lịch tuần này của bạn thế nào? Bạn thấy sao về buổi họp?\" Giữ nhiều giả thuyết cho tới khi hỏi được thêm"
+   ],
+   "notes": "Tình huống này là giả định, do bài đặt ra để luyện cách nghĩ. Mai chưa trả lời lời mời họp của một đồng nghiệp từng chê mình. Điều thấy được chỉ có một: chưa có tin trả lời. Từ đó đi ra nhiều nhánh. Giả thuyết theo hướng xung đột là Mai vừa muốn tham gia vừa ngại bị đánh giá. Nhưng điện thoại tắt thông báo, công việc quá tải hay tin bị trôi cũng giải thích được. Câu Mai đang dồn nén sự thù ghét là suy quá mức, nên nhánh ấy là đường cụt. Chỗ dễ nhầm: giả thuyết nghe sâu sắc hơn không vì thế mà đúng hơn. Bước nên làm là hỏi thêm một câu nhẹ nhàng, rồi để câu trả lời thu hẹp các nhánh."
+  },
+  {
+   "title": "Đổi chủ đề: hỏi thêm, đừng dán nhãn",
+   "section": "Ba tình huống đời thường và cách vận dụng",
+   "chapter": "Đời thường và khoa học",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "sources": [],
+   "bullets": [
+    "Thấy được: Nam đổi chủ đề một lần khi được hỏi về lần thuyết trình thất bại",
+    "Có thể là: tránh cảm giác xấu hổ; không muốn nói chuyện riêng ở chỗ làm; thấy câu hỏi lạc đề; cuộc họp sắp hết giờ",
+    "Dán nhãn: \"Bạn đang chống cự.\"",
+    "Hỏi thêm: \"Bạn có muốn nói thêm về lần đó không?\" Và chấp nhận câu trả lời \"không\"",
+    "Người bệnh đã đồng ý tham gia một cuộc trị liệu. Đồng nghiệp thì không"
+   ],
+   "notes": "Đây cũng là tình huống giả định. Nam nói rất hăng về kỹ thuật, nhưng lảng sang chuyện khác khi được hỏi về một lần thuyết trình thất bại. Điều thấy được là Nam đổi chủ đề một lần. Có thể Nam tránh cảm giác xấu hổ. Cũng có thể Nam không muốn nói chuyện riêng ở chỗ làm, thấy câu hỏi lạc đề, hoặc cuộc họp sắp hết giờ. Câu bạn đang chống cự lấy một từ trong phòng trị liệu rồi dán lên đồng nghiệp. Người bệnh đã đồng ý tham gia một cuộc trị liệu; đồng nghiệp thì không. Câu nên hỏi là: bạn có muốn nói thêm về lần đó không? Câu hỏi này chỉ thật sự nhẹ nhàng khi ta chấp nhận câu trả lời không."
+  },
+  {
+   "title": "Kể ra thì nhẹ lòng, nhưng nhờ điều gì?",
+   "section": "Ba tình huống đời thường và cách vận dụng",
+   "chapter": "Đời thường và khoa học",
+   "layout": "flow",
+   "tone": "dark",
+   "sources": [],
+   "bullets": [
+    "Thấy được: Lan nói mình nhẹ hơn",
+    "Giả thuyết (thanh tẩy): cảm xúc bị giữ lại đã được bộc lộ",
+    "Giải thích khác: được lắng nghe; bạn hứa giúp một việc cụ thể; hôm đó Lan ngủ đủ giấc",
+    "Suy quá mức: \"Ký ức bị dồn nén đã được giải phóng.\"",
+    "Trân trọng việc Lan thấy đỡ. Nhưng đừng vì thế mà ép người khác kể chuyện đau lòng"
+   ],
+   "notes": "Tình huống giả định thứ ba: Lan kể cho bạn nghe về những tháng chăm người thân ốm, rồi thấy nhẹ hơn. Điều thấy được là Lan nói mình nhẹ hơn. Giả thuyết theo hướng thanh tẩy cho rằng cảm xúc bị giữ lại đã được bộc lộ. Nhưng còn ít nhất ba sợi khác: Lan được lắng nghe, bạn của Lan hứa giúp một việc cụ thể, và hôm đó Lan ngủ đủ giấc. Bốn sợi cùng kéo tới một kết quả nên từ kết quả không biết được sợi nào làm việc. Chỗ dễ nhầm: việc Lan đỡ hơn là thật và đáng trân trọng, dù ta chưa biết vì sao. Nhưng đừng từ đó mà suy ra rằng ai cũng phải kể, hay ép người khác kể chuyện đau lòng."
+  },
+  {
+   "title": "Bốn thói quen dùng được ngay",
+   "section": "Ba tình huống đời thường và cách vận dụng",
+   "chapter": "Đời thường và khoa học",
+   "layout": "card-grid",
+   "tone": "light",
+   "sources": [],
+   "bullets": [
+    "Viết hai cột: thấy, nghe được / mình đoán. Đừng để câu đoán lẻn sang cột thấy được",
+    "Có thêm hai cách giải thích: ý đầu tiên chưa chắc đúng",
+    "Hỏi nhẹ nhàng: người được hỏi có quyền từ chối",
+    "Viết lại thành câu kiểm được: từ \"Mọi sự quên đều có lý do sâu xa\" thành \"Tôi hay quên hẹn vào những hôm ngủ ít\""
+   ],
+   "notes": "Bốn thói quen này không phụ thuộc vào việc học thuyết Freud đúng hay sai. Thứ nhất, viết hai cột: cột trái ghi điều thấy hoặc nghe được, cột phải ghi điều mình đoán. Thứ hai, luôn có ít nhất hai cách giải thích khác. Thứ ba, hỏi nhẹ nhàng và cho phép từ chối. Thứ tư, khi đọc một câu tâm lý phổ biến, viết lại thành câu kiểm được. Ví dụ, mọi sự quên đều có lý do sâu xa là câu quá rộng để kiểm. Còn câu tôi hay quên hẹn vào những hôm ngủ ít thì ghi sổ hai tuần là kiểm được. Đừng dùng các thuật ngữ này để phân tích bạn bè, để thắng một cuộc cãi nhau, hay để tự chẩn đoán."
+  },
+  {
+   "title": "Bốn khẳng định cần bốn cây thước khác nhau",
+   "section": "Khoa học hôm nay nói gì",
+   "chapter": "Đời thường và khoa học",
+   "layout": "lookup-table",
+   "tone": "dark",
+   "sources": [],
+   "bullets": [
+    "Freud đã viết ý này: đọc văn bản gốc, đúng ấn bản. Chưa biết: ý ấy có đúng không?",
+    "Một người thấy đỡ sau khi trò chuyện: báo cáo ca, theo dõi đáng tin. Chưa biết: có phải nhờ trò chuyện không?",
+    "Một cách trị liệu giúp một nhóm người: thử nghiệm so sánh, tổng quan có đánh giá chất lượng. Chưa biết: lý thuyết nền có đúng không?",
+    "Một cơ chế gây ra thay đổi: đo cơ chế, xem cái gì đổi trước, thử giả thuyết cạnh tranh. Chưa biết: có đúng với mọi người không?"
+   ],
+   "notes": "Câu Freud đúng hay sai gồm nhiều câu hỏi, và mỗi câu cần một cây thước riêng. Muốn biết Freud có viết một ý hay không, hãy đọc văn bản gốc, đúng ấn bản. Muốn biết một người có đỡ sau khi trò chuyện không, cần báo cáo ca và theo dõi đáng tin. Muốn biết một cách trị liệu có giúp một nhóm người không, cần thử nghiệm so sánh. Muốn biết cơ chế nào gây ra thay đổi, phải đo cơ chế và xem cái gì đổi trước. Cột bên phải nhắc rằng thước nào cũng có chỗ dừng. Chỗ dễ nhầm: dùng kết quả của hàng thứ ba để trả lời hàng thứ tư. Bảng này là khung suy luận của bài, không phải trích từ một nguồn."
+  },
+  {
+   "title": "Trị liệu tâm động học có bằng chứng về hiệu quả",
+   "section": "Khoa học hôm nay nói gì",
+   "chapter": "Đời thường và khoa học",
+   "layout": "one-big-number",
+   "tone": "light",
+   "sources": [
+    "S8",
+    "S9"
+   ],
+   "bullets": [
+    "2.173 người lớn trong 33 nghiên cứu, Cochrane 2014 [S9]: đỡ hơn nhóm chờ, chăm sóc thông thường hoặc điều trị tối thiểu",
+    "Kết luận tạm thời: vài kết quả dài hạn không còn ý nghĩa thống kê, chất lượng không đều",
+    "Tổng quan 2023 [S8]: mức cao cho trầm cảm, rối loạn triệu chứng cơ thể; mức vừa cho lo âu, rối loạn nhân cách"
+   ],
+   "notes": "Trị liệu tâm động học là nhóm trị liệu hiện đại có nguồn gốc từ phân tâm học, nhưng không giống hệt cách Freud làm. Tổng quan Cochrane năm 2014 gộp 33 nghiên cứu; mỗi ô vuông trên hình là một nghiên cứu. Nhóm được trị liệu ngắn hạn cải thiện nhiều hơn ở ngắn hạn và trung hạn. Tổng quan năm 2023 dùng tiêu chí mới hơn. Khi so với các liệu pháp khác, hiệu quả tương đương, với bằng chứng mức vừa. Chiều cao hai cột cho biết bằng chứng chắc tới đâu, không phải bệnh đỡ bao nhiêu. Hai tổng quan có chung một số tác giả nên không hoàn toàn độc lập. Và các con số nói về nhóm người, không cho biết cách nào hợp với riêng bạn."
+  },
+  {
+   "title": "Có ích chưa chứng minh lời giải thích là đúng",
+   "section": "Khoa học hôm nay nói gì",
+   "chapter": "Đời thường và khoa học",
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "sources": [
+    "S8"
+   ],
+   "bullets": [
+    "Trị liệu có ích không chứng minh rằng lý thuyết Freud là đúng",
+    "Món gia truyền có thể ngon thật; lời giải thích vì sao ngon có thể sai (so sánh của bài)",
+    "Hiểu ra về bản thân (insight) và quan hệ hợp tác với nhà trị liệu có liên quan tới kết quả [S8]",
+    "Nhiều mối liên quan mới chỉ là tương quan: cần nghiên cứu thêm cái gì đổi trước"
+   ],
+   "notes": "Đây là câu quan trọng nhất của chương. So sánh của bài: một món gia truyền có thể ngon, dù lời giải thích vì sao nó ngon là sai. Khoa học về cơ chế là phần yếu hơn phần hiệu quả. Tổng quan năm 2023 thấy sự hiểu ra về bản thân và quan hệ hợp tác với nhà trị liệu có liên quan tới kết quả. Vài nghiên cứu thấy người bệnh hiểu mình hơn trước, rồi mới đỡ hơn. Nhưng nhiều mối liên quan mới chỉ là tương quan, và các tác giả cho rằng cần nghiên cứu thêm về thứ tự trước sau. Mũi tên hai đầu trên hình có nghĩa như vậy: đi cùng nhau, chưa đủ để nói cái nào kéo cái nào. Chỗ dễ nhầm: điều này cũng không phải là phép kiểm tra học thuyết dồn nén của Freud."
+  },
+  {
+   "title": "Ký ức bị dồn nén: hai phía còn tranh luận",
+   "section": "Khoa học hôm nay nói gì",
+   "chapter": "Đời thường và khoa học",
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "sources": [
+    "S3",
+    "S10"
+   ],
+   "bullets": [
+    "Phía phê phán (tổng quan 2019): phần cốt lõi của sự kiện sang chấn thường được nhớ khá rõ [S10]",
+    "Gợi ý có thể tạo ký ức sai: 6 người, tức một phần tư, tin rằng một chuyện bịa có thật [S10]",
+    "58% người trả lời khảo sát vẫn tin ở mức nào đó vào ký ức bị dồn nén [S10]. Nhiều người tin chưa có nghĩa là đúng",
+    "Phía bảo vệ: quên do phân ly (dissociative amnesia), không nhớ được trải nghiệm của chính mình; khái niệm vẫn có trong DSM-5 [S10]",
+    "Không phải lý do để gạt đi lời kể của người đã trải qua chuyện đau lòng. Và đừng cố \"đào\" ký ức"
+   ],
+   "notes": "Freud tin ký ức bị quên không mất và có thể gọi về. Bài tổng quan năm 2019 của các nhà nghiên cứu trí nhớ phê phán ý tưởng ký ức sang chấn bị dồn nén hoàn toàn rồi được khôi phục nguyên vẹn. Trong một thí nghiệm họ dẫn, sau ba lần phỏng vấn có gợi ý, 6 người, tức 25%, tin rằng mình từng bị lạc trong trung tâm mua sắm lúc nhỏ, dù chuyện đó được bịa ra. Cũng bài ấy ghi nhận những nhà nghiên cứu bảo vệ khái niệm quên do phân ly. Chỗ dễ nhầm: lâu không nghĩ tới một chuyện buồn rồi nhớ lại khác với dồn nén toàn bộ ký ức. Tranh luận khoa học này không phải lý do để gạt đi lời kể của một người về chuyện họ đã trải qua."
+  },
+  {
+   "title": "Sáu hiểu lầm và cách nói đúng hơn",
+   "section": "Những hiểu lầm thường gặp",
+   "chapter": "Nhìn lại",
+   "layout": "lookup-table",
+   "tone": "light",
+   "sources": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "bullets": [
+    "\"Freud chữa cho Anna O.\" Breuer điều trị; Freud nghe và kể lại [S2]",
+    "\"Anna O. khỏi bệnh nhờ kể chuyện.\" Lời kể lạc quan hơn đánh giá lịch sử sau này [S1]",
+    "\"Freud phát minh ra vô thức.\" Nhiều người đã quan tâm trước; ông xây học thuyết và kỹ thuật riêng [S1]",
+    "\"Liên tưởng tự do nên khách quan.\" Người hỏi và người diễn giải vẫn có ảnh hưởng",
+    "\"Dồn nén là cố tình không nghĩ tới.\" Trong mô hình của Freud, đó là cơ chế tự động [S3]",
+    "\"Trị liệu hiệu quả, vậy Freud đúng.\" Hiệu quả và tính đúng của cơ chế là hai câu hỏi khác nhau"
+   ],
+   "notes": "Cách học tốt nhất với trang này là che cột bên phải và tự sửa từng câu. Hai câu đầu nói về ca Anna O.: ai điều trị, và kết quả ra sao. Câu thứ ba nhắc rằng nhiều bác sĩ, nhà văn và triết gia đã quan tâm tới vô thức. Câu thứ tư gỡ chữ tự do. Câu thứ năm hay bị nhầm nhất: trong mô hình của Freud, dồn nén là một cơ chế tự động; ông phân biệt nó với việc làm chủ mong muốn bằng suy nghĩ có ý thức. Câu thứ sáu lặp lại bài học của chương trước. Còn một hiểu lầm thứ bảy không có trên hình: Freud sai vài chỗ, vậy bỏ hết. Cách nói đúng hơn là hãy xét từng ý."
+  },
+  {
+   "title": "Sáu điều cần nhớ, gỡ ra từ một sợi chỉ",
+   "section": "Điều cần nhớ",
+   "chapter": "Nhìn lại",
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S6",
+    "S7",
+    "S8"
+   ],
+   "bullets": [
+    "1. Bắt đầu từ một vấn đề thật: người bệnh đau khổ mà y học lúc đó chưa giải thích được [S1][S2]",
+    "2. Nhiều người cùng góp: Charcot, Breuer, Freud và người bệnh. Anna O. là ca của Breuer [S1][S2]",
+    "3. Đổi kỹ thuật vì gặp trở ngại: thôi miên, thúc hỏi, rồi liên tưởng tự do [S3]",
+    "4. Mô hình là giả thuyết: mong muốn khó chấp nhận, xung đột, dồn nén, triệu chứng thay thế [S3]",
+    "5. Hai cặp năm: Giải mộng viết 1899, ghi 1900 [S6]; Clark nói 1909, in 1910 [S7]",
+    "6. Có ích chưa phải là đúng: trị liệu hiện đại có bằng chứng, không xác nhận toàn bộ học thuyết [S8]"
+   ],
+   "notes": "Sáu nút này gom lại cả bài. Nút một là lý do phân tâm học ra đời. Nút hai nhắc rằng Charcot tạo bối cảnh, Breuer đem kinh nghiệm, Freud dựng hệ thống, người bệnh góp lời và tên gọi. Nút ba kể đường đi của kỹ thuật. Nút bốn là mô hình, và chữ cần nhớ nhất là giả thuyết. Nút năm giúp bạn không bối rối khi gặp hai năm khác nhau cho cùng một cuốn sách hay cùng một loạt bài giảng. Nút sáu tách hiệu quả khỏi học thuyết. Về ca Anna O., nhớ thêm: kết quả không tốt như lời kể, và chính Freud không dùng ca này để minh họa dồn nén. Khi nghe một lời giải thích về tâm trí, hãy tách quan sát, giả thuyết và kiểm chứng."
+  },
+  {
+   "title": "Nhìn hình, tự kể lại năm câu trả lời",
+   "section": "Tự kiểm tra",
+   "chapter": "Nhìn lại",
+   "layout": "flow",
+   "tone": "light",
+   "sources": [],
+   "bullets": [
+    "1. Ai điều trị cho Anna O.? Vì sao quan trọng? (Trang 22, 24)",
+    "2. Vì sao Freud rời bỏ thôi miên? (Trang 15)",
+    "3. \"Im lặng\" và \"dồn nén\": đâu là quan sát? (Trang 21)",
+    "4. Đồng ý là đúng, phản đối là chống cự: sai ở đâu? (Trang 21)",
+    "5. Trị liệu giảm trầm cảm: thuyết dồn nén đúng chưa? (Trang 32)"
+   ],
+   "notes": "Đáp án câu một: Josef Breuer; Freud là người kể lại, nên phải cẩn thận hơn, nhất là phần kết quả. Câu hai: ông không thích thôi miên và không thôi miên được tất cả người bệnh, nên chuyển sang làm việc khi họ tỉnh. Câu ba: người ấy im lặng là quan sát; người ấy đang dồn nén là giả thuyết. Muốn đi từ câu đầu sang câu sau phải loại trừ những khả năng khác, như không muốn kể, không nhớ, hoặc chưa tin người hỏi. Câu bốn: giả thuyết không còn cách nào để sai, và cách này lấy mất tiếng nói của người bệnh. Câu năm: không; nghiên cứu đo việc người tham gia có đỡ hơn không, không đo trực tiếp dồn nén."
+  },
+  {
+   "title": "Trước khi cất sợi chỉ: bốn lời dặn",
+   "section": "Lưu ý",
+   "chapter": "Nhìn lại",
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "sources": [],
+   "bullets": [
+    "1. Đừng tự chẩn đoán, đừng chẩn đoán người khác. Cũng đừng tự tìm cách khơi lại ký ức đau buồn",
+    "2. Triệu chứng cơ thể chưa rõ nguyên nhân cần được khám. Đừng kết luận là \"do tâm lý\" chỉ vì chưa tìm ra lý do",
+    "3. Đang khổ sở kéo dài? Hãy gặp bác sĩ hoặc chuyên gia tâm lý",
+    "4. Có nguy cơ làm hại bản thân hay người khác? Gọi cấp cứu hoặc tới cơ sở y tế gần nhất ngay"
+   ],
+   "notes": "Đây là tài liệu giáo dục về lịch sử và cách suy nghĩ, không phải lời khuyên y tế. Đừng dùng bài này để tự chẩn đoán hay chẩn đoán người khác, và đừng tự tìm cách khơi lại ký ức đau buồn. Hysteria là từ của thời trước, không phải nhãn cho người hôm nay. Bài học từ thời ấy vẫn còn nguyên: triệu chứng cơ thể chưa rõ nguyên nhân cần được khám, và đừng kết luận là do tâm lý chỉ vì chưa tìm ra lý do. Nếu bạn đang khổ sở kéo dài, hãy gặp bác sĩ hoặc chuyên gia tâm lý. Nếu có nguy cơ làm hại bản thân hay người khác, hãy gọi cấp cứu hoặc tới cơ sở y tế gần nhất ngay, đừng chờ đọc xong bài."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "layout": "references",
+   "tone": "dark",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15"
+   ],
+   "bullets": [
+    "S1: Library of Congress, Freud: Conflict & Culture, The Individual: Therapy, không ghi năm",
+    "S2: Freud, The Origin and Development of Psychoanalysis, Bài giảng I, 1910",
+    "S3: Freud, The Origin and Development of Psychoanalysis, Bài giảng II, 1910",
+    "S4: Freud, The Origin and Development of Psychoanalysis, Bài giảng III, 1910",
+    "S5: US Holocaust Memorial Museum, Sigmund Freud, Holocaust Encyclopedia, không ghi năm",
+    "S6: Freud, The Interpretation of Dreams, lời tựa lần in thứ hai và thứ ba (PDF), 1911",
+    "S7: Fancher, Introduction to \"The Origin and Development of Psychoanalysis\", 1998",
+    "S8: Leichsenring và cộng sự, The status of psychodynamic psychotherapy, World Psychiatry, 2023",
+    "S9: Abbass và cộng sự, Short-term psychodynamic psychotherapies, Cochrane, 2014",
+    "S10: Otgaar và cộng sự, The Return of the Repressed, 2019",
+    "S11: Library of Congress, Freud: Conflict & Culture, Formative Years, không ghi năm",
+    "S12: Library of Congress, Freud: Conflict & Culture, The Individual: Theory, không ghi năm",
+    "S13: Library of Congress, Freud: Conflict & Culture, From the Individual to Society, không ghi năm",
+    "S14: Freud, The Origin and Development of Psychoanalysis, Bài giảng IV, 1910",
+    "S15: Tasca và cộng sự, Women and Hysteria in the History of Mental Health, 2012"
+   ],
+   "notes": "Bấm vào tên nguồn để mở trang gốc. Bốn bài giảng của Freud, lời tựa và bài giới thiệu của Fancher cho biết Freud đã nói gì, chứ không tự chứng minh điều ông nói là đúng. Các trang của Thư viện Quốc hội Mỹ và Bảo tàng Holocaust giúp đối chiếu phần lịch sử. Ba nguồn S8, S9 và S10 là tổng quan nghiên cứu, dùng cho phần khoa học hôm nay; trong đó S8 và S9 có chung một số tác giả nên không hoàn toàn độc lập. Khi hai nguồn lệch nhau, như ở kết quả ca Anna O., hãy ghi cả hai. Nếu chỉ có thời gian mở một nguồn, hãy thử Bài giảng I và đọc chính lời Freud kể về Breuer."
+  }
+ ]
+}

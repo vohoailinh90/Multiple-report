@@ -1,0 +1,10 @@
+S('PAGE',32,'#FCEBD2',CG(4),X[4],'Có ích chưa chứng minh lời giải thích là đúng','Một món gia truyền có thể ngon, dù lời giải thích vì sao nó ngon là sai.','Nguồn: [S8]. Món gia truyền là so sánh của bài');
+R(96,850,820,30,GO,{r:4});
+for(const x of [360,480,600])chi([x,460,x-24,410,x+24,350,x,290,x+14,250],{w:9,c:'#B9A58A'});
+R(200,500,560,330,FR,{r:160});R(196,470,568,150,'#FCEBD2',{s:0,r:0});E(196,500,568,190,W);E(236,526,488,140,'#E9A93A');for(const [x,y,c] of [[320,570,X[4]],[430,540,'#A32A22'],[540,590,X[4]],[620,556,'#A32A22'],[430,610,W]])E(x,y,56,34,c,{w:4});R(370,816,220,34,FR,{r:6});
+B(96,226,250,90,KC,'NGON THẬT',34,I,{r:14});B(660,226,256,112,W,'Vì sao ngon? Có thể sai',30,I,{r:14,d:1});
+T(980,226,690,250,'Trị liệu có ích không chứng minh rằng lý thuyết Freud là đúng.',54,I,{f:1});
+L(980,500,1824,500,'#C9A877',4);T(980,512,844,50,'VÌ SAO CÓ TÁC DỤNG? PHẦN NÀY CÒN YẾU [S8]',30,X[4],{b:1});
+B(980,580,380,110,QS,'Hiểu ra về bản thân (insight)',30);B(980,716,380,110,QS,'Quan hệ hợp tác với nhà trị liệu',30);E(1580,594,230,220,KC);T(1590,640,210,128,'KẾT QUẢ',36,I,{b:1,c:1});
+L(1390,644,1552,676,TH,12,{a:1,b:1,z:30});L(1390,766,1552,734,TH,12,{a:1,b:1,z:30});
+T(980,842,844,96,'Nhiều mối liên quan mới chỉ là tương quan: cần nghiên cứu thêm cái gì đổi trước.',32,I,{b:1,t:1});

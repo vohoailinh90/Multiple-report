@@ -1,0 +1,11 @@
+Q(26,5,0,'Vô thức nhận thức: làm việc mà không báo cáo','Cognitive unconscious: tên bài tổng quan của nhà tâm lý học John Kihlstrom, 1987 [S4].','Nguồn: [S4], chỉ đọc qua phần tóm tắt. Hình vẽ là của bài');
+R(96,226,540,560,W,{r:14,sh:8});T(124,236,490,60,'Kỹ năng tự động',42,X[5],{f:1});
+const x=366,y=500;for(const d of [-130,130])E(x+d-80,y-20,160,160,'#F4E3EC',{w:9});
+PP([x-130,y+60,x-60,y-60,x+70,y-60,x+130,y+60],X[5],14);PP([x-60,y-60,x-10,y+60,x+70,y-60],X[5],14);L(x-130,y+60,x-10,y+60,X[5],14);L(x-72,y-86,x-60,y-60,X[5],14);R(x-110,y-100,76,18,I,{r:8});L(x+70,y-60,x+58,y-104,X[5],14);L(x+58,y-104,x+100,y-110,I,14);
+T(124,650,484,130,'Luyện tới mức tự động, nhờ đó diễn ra ngoài ý thức.',33,I);
+T(680,226,1144,56,'Không thấy rõ hoặc không nhớ, mà vẫn ảnh hưởng tới ta',36,X[5],{b:1});
+[['Tri giác dưới ngưỡng','Hình hoặc chữ lóe quá nhanh để kịp thấy rõ.'],['Trí nhớ ẩn (implicit memory)','Chuyện cũ vẫn ảnh hưởng dù ta không nhớ ra.'],['Thôi miên','Cũng là một nguồn bằng chứng cho nhóm này.']].forEach(([a,b],i)=>{const v=294+i*166;R(680,v,1144,148,W,{r:14});R(696,v+16,176,116,DE,{r:8});T(900,v+10,900,56,a,38,I,{b:1});T(900,v+66,900,70,b,32,I)});
+G(734,312,100,100,8,YT,{s:0});G(752,330,64,64,8,W,{s:0,a:22});
+R(722,496,56,76,'#5C6378',{r:4,w:3});AR(786,534,820,534,YT,9);E(836,516,28,36,YT,{s:0});
+L(784,644,748,712,KL,5);E(726,702,38,38,YT,{w:3});E(772,702,38,38,'#6E6536',{s:0});E(812,694,30,30,'#4A4530',{s:0});
+B(96,822,1728,116,X[5],'Ở đây không cần tới mong muốn khó chấp nhận hay lực dồn nén.',42,W,{r:14});

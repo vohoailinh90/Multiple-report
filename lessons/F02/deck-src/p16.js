@@ -1,0 +1,11 @@
+Q(16,3,0,'Suy từ dấu vết: hợp lệ, nhưng phải kiểm được','Freud thừa nhận: ta chỉ biết vô thức sau khi nó đã được chuyển thành ý thức [S3].','Nguồn: [S3]. Hai cột mạnh, yếu và câu hỏi kiểm tra: phân tích của bài');
+T(96,222,360,46,'TA THẤY',32,X[3],{b:1});
+['Tấm ảnh đã in','Chỗ ngập ngừng','Giấc mơ\nđược kể lại'].forEach((t,i)=>{const y=276+i*146;B(96,y,350,118,W,t,34,I,{r:12});L(462,y+59,574,[404,470,536][i],X[3],12,{a:1,z:36,d:1})});
+T(466,222,200,46,'SUY NGƯỢC',30,DO,{b:1});
+phim(610,346,350,250,7);R(640,388,290,166,VT,{r:4,s:W});T(640,388,290,166,'?',130,I,{f:1,c:1});L(946,576,996,626,I,20);E(834,464,132,132,W,{w:11});T(840,486,120,88,'?',60,I,{f:1,c:1});
+T(590,632,390,84,'KHÔNG AI THẤY\nTRỰC TIẾP',34,X[3],{f:1,c:1});
+R(1060,226,764,214,'#D6EBC4',{r:14});OK(1112,280,24,'#2F6B1F',11);TX(1160,248,640,'Điểm mạnh','Suy ngược từ dấu vết là việc hợp lệ. Nhiều ngành khoa học làm như vậy.',I,{z:40,q:33});
+R(1060,470,764,214,'#F6D0C4',{r:14});X2(1112,524,20);TX(1160,492,640,'Điểm yếu','Cùng một dấu vết có thể do nhiều nguyên nhân. Dễ chọn cái mình thích.',I,{z:40,q:33});
+R(96,730,1728,208,X[3],{r:16,sh:8});
+T(130,740,1660,100,'Nếu lời giải thích sai, ta sẽ thấy điều gì khác?',62,W,{f:1});
+T(130,842,1660,86,'Không trả lời được thì lời giải thích chưa kiểm được. Đồng ý, phản đối hay im lặng đều chưa quyết định nó đúng.',30,W);

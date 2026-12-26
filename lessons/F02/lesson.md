@@ -10,7 +10,7 @@ date: 2026-12-26
 
 Khi nói "tôi làm điều đó một cách vô thức", ta đang nói về một, hay nhiều điều khác nhau?
 
-Hãy thử ba câu. "Tôi vô thức lái xe về nhà." "Tôi quên tên cô giáo cũ, hỏi tới mới nhớ." "Trong vô thức, anh ấy ghét cha mình." Cả ba đều nói về điều không nằm trong ý thức. Nhưng câu đầu nói về thói quen, câu thứ hai về trí nhớ, câu thứ ba về một mong muốn bị ngăn lại. Dùng chung một từ khiến ta dễ trượt từ câu này sang câu kia mà không hay.
+Hãy thử ba câu. "Tôi vô thức lái xe về nhà." "Tôi quên tên cô giáo cũ, hỏi tới mới nhớ." "Trong vô thức, anh ấy ghét cha mình." Cả ba đều nói về điều không nằm trong ý thức. Nhưng câu đầu nói về thói quen, câu thứ hai về trí nhớ, câu thứ ba về một mong muốn bị ngăn lại. Cả ba đều có thể bị gọi là "vô thức", nên ta dễ trượt từ câu này sang câu kia mà không hay.
 
 Freud tách ba miền. **Ý thức** (conscious) là điều ta đang nhận biết. **Tiền ý thức** (preconscious) là điều chưa có mặt nhưng gọi thì tới. **Vô thức** (unconscious) theo nghĩa riêng của ông là điều bị ngăn lại, dù nó vẫn mạnh và vẫn đang tác động [S2][S3].
 
@@ -153,7 +153,7 @@ Nói thật ngắn, theo cách Boag tóm lại Freud [S7]: *id* (cái nó) là p
 
 **Vì sao phải vẽ bản đồ thứ hai?** Theo Boag, chính những thiếu sót của bản đồ địa hình đã khiến Freud xem lại quan hệ giữa ý thức và vô thức, rồi đưa ra mô hình có id, ego và superego [S7].
 
-**Vì sao không ghép một với một?** Cách ghép hay gặp là "ego là ý thức, id là vô thức". Nửa sau gần đúng: id được mô tả là vô thức. Nửa trước thì sai. Ý thức gắn với ego, nhưng một số hoạt động của ego cũng vô thức, chẳng hạn các cơ chế phòng vệ [S7].
+**Vì sao không ghép một với một?** Cách ghép hay gặp là "ego là ý thức, id là vô thức". Nửa sau gần đúng: id được mô tả là vô thức. Nửa trước thì sai. Ý thức gắn với ego, nhưng một số hoạt động của ego cũng vô thức, chẳng hạn các cơ chế phòng vệ, tức những cách ego ngăn một điều khó chấp nhận [S7].
 
 Hãy nghĩ kỹ thì thấy có lý. Nếu ego là bên ngăn một mong muốn, mà ta lại nhận biết rõ việc ngăn ấy, thì ta đã biết mình đang giấu điều gì. Để mô hình chạy được, việc ngăn cũng phải diễn ra ngoài nhận biết. Vậy "vô thức" không thể là tên của riêng một ngăn. (Diễn giải của bài.)
 
@@ -238,7 +238,7 @@ Bảng này là cách tóm tắt của bài. Hai cột có thể cùng tồn t�
 - *Hỏi trải nghiệm* (đo chủ quan): bạn có thấy gì không, rõ tới mức nào?
 - *Thử năng lực* (đo khách quan): hãy đoán hình ở bên trái hay bên phải, nhiều lần, xem có đúng hơn may rủi không.
 
-Kiefer và Kammer (2024) xem lại các nghiên cứu về nhận biết thị giác. Có khi hai cách đo lệch nhau, nhưng một số lượng đáng kể nghiên cứu cho kết quả hội tụ. Họ cho rằng chưa có cách đo nào được ưu tiên một cách hiển nhiên, và cần tìm hiểu trong điều kiện nào hai cách khớp hoặc lệch [S5].
+Kiefer và Kammer (2024) xem lại các nghiên cứu về nhận biết thị giác. Có khi hai cách đo lệch nhau, nhưng ở một số lượng đáng kể nghiên cứu, hai cách cho kết quả khớp nhau. Họ cho rằng chưa có cách đo nào được ưu tiên một cách hiển nhiên, và cần tìm hiểu trong điều kiện nào hai cách khớp hoặc lệch [S5].
 
 Một tổng quan năm 2025 cũng nói rằng việc chứng minh có tri giác mà không nhận biết khó hơn người ta từng nghĩ. Một lý do là câu hỏi có thể đến quá muộn: người tham gia đã kịp quên điều vừa thoáng thấy [S9].
 

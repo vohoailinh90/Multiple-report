@@ -1,0 +1,5 @@
+Q(31,6,1,'Sáu hiểu lầm và cách nói đúng hơn','Trái là hiểu lầm, phải là cách nói đúng hơn. Che cột phải lại, tự sửa trước khi xem.','Nguồn: [S1][S2][S3][S7][S8]');
+R(96,226,690,712,DE,{r:10,s:W});R(890,226,934,712,YT,{r:10,s:W});
+for(let i=0;i<9;i++)for(const x of [108,752])R(x,244+i*78,20,34,GI,{s:0,r:4});
+[['"Tiền ý thức là vô thức yếu hơn."','Điểm quyết định là có lực ngăn hay không [S2].'],['"Vô thức nằm ở một vùng não."','Bản đồ của Freud không phải bản đồ giải phẫu [S1][S3].'],['"Ego là ý thức, id là vô thức."','Một phần hoạt động của ego cũng vô thức [S7].'],['"Khoa học đã chứng minh vô thức, vậy Freud đúng."','Nghiên cứu về kỹ năng, tri giác, trí nhớ ẩn không đo mong muốn bị dồn nén.'],['"95% tâm trí là vô thức."','95% của cái gì? Ở [S8], đó là hoạt động có mục đích được làm tự động, không phải "tâm trí".'],['"Người ngoài biết vô thức của tôi rõ hơn tôi."','Họ có thể thấy điều bạn không thấy, cũng có thể đoán sai. Đó vẫn là giả thuyết.']].forEach(([a,b],i)=>{const y=236+i*116;
+R(142,y,596,106,AB,{r:6,s:VT,w:4});T(160,y+3,562,100,a,31,VT,{b:1});AR(796,y+53,842,y+53,YT,14);R(906,y,902,106,GI,{r:6,w:4});T(926,y+3,864,100,b,31,I)});

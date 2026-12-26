@@ -1,0 +1,12 @@
+Q(22,4,0,'Quên hẹn hai lần: đừng vội kết luận','Tình huống khó. Quân hai lần quên hẹn ăn tối với cùng một người bạn.','Tình huống giả định do bài đặt ra');
+R(96,226,640,430,W,{r:14,sh:8});
+R(126,250,250,190,GI,{r:8});R(126,250,250,44,DO,{r:8});for(let i=0;i<8;i++)R(146+(i%4)*56,308+(i/4|0)*60,44,46,i==2||i==5?YT:'#E3E6EC',{r:4,w:3});X2(280,331,15);X2(224,391,15);
+T(400,250,320,190,'Thấy được: hai lần quên, cùng một người',36,X[4],{b:1});
+ng(230,640,.95,KL);R(290,560,240,22,GO,{r:4});L(410,582,410,640,GO,18);E(306,540,70,18,W,{w:4});E(444,540,70,18,W,{w:4});
+R(580,470,24,170,'#8E6A48',{r:4,d:0});R(540,560,64,20,'#8E6A48',{r:4});L(550,580,550,640,'#8E6A48',12);T(520,424,200,40,'ghế của Quân',28,I,{c:1});
+const y=[270,378,486,600],c=[W,W,W,VT];
+['Không ghi lịch','Hai tuần ấy quá bận','Biết mình ngại gặp, nhưng không tiện nói','Không muốn gặp mà không nhận ra điều đó'].forEach((t,i)=>{L(736,440,960,y[i],i==3?'#7A5BD0':X[4],10,{a:1,z:34,d:i==3});B(996,y[i]-44,828,i==3?100:88,c[i],t,i==3?32:34,I,{r:14,d:i==3})});
+T(1010,656,814,44,'Nét đứt: giả thuyết động lực, cần thêm bằng chứng',28,'#4A2FA0',{b:1});
+R(96,716,1080,222,X[4],{r:14});T(124,724,1024,54,'Cách phân biệt',38,YT,{f:1});
+T(124,780,1024,150,'Quân có quên hẹn với người khác không? Khi ghi lịch thì còn quên không? Hỏi Quân, và cho phép không trả lời.',34,W,{t:1});
+R(1210,716,614,222,'#F6D0C4',{r:14,d:1});TX(1238,734,470,'Suy quá mức','"Quên tức là trong lòng ghét bạn."',I,{k:DO,q:36,z:38});X2(1776,762,20);

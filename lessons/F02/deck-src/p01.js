@@ -1,0 +1,14 @@
+P='PAGE';update(P,{background:'#1C0B0E'});
+den(1190,88,DO,{h:690,w:640,s:W,p:.3});den(1600,60,YT,{h:640,w:490,s:W,p:.35});
+R(0,850,1920,230,'#3A1418',{s:0,r:0});L(0,850,1920,850,GO,8);
+T(96,50,520,44,'Tâm lý học · Bài F02',30,DN,{b:1});
+T(96,100,1000,200,'Ý thức, tiền ý thức\nvà vô thức theo Freud',78,W,{f:1});
+T(96,312,960,100,'Khi nói "tôi làm điều đó một cách vô thức", ta đang nói về một, hay nhiều điều khác nhau?',34,'#FFE3DB');
+phim(176,500,250,170,5,{s:W});canh(214,536,174,98,3,1);
+hop(110,650,380,200,{s:W,u:1.5});
+rao(572,690,130,160,{s:W});
+chi([560,470,760,496,960,502,1160,494,1360,462],{c:GO,w:7,m:3});
+anh(760,520,210,250,2,2,{k:1});anh(1010,522,210,250,2,0,{k:1});
+L(1360,756,1340,846,GO,16);L(1840,756,1860,846,GO,16);R(1300,736,600,28,GO,{r:4,s:W});anh(1440,410,320,324,1,1,{s:W});
+[[96,410,VT,'VÔ THỨC','bị ngăn lại'],[745,490,TY,'TIỀN Ý THỨC','gọi thì tới'],[1390,420,YT,'Ý THỨC','đang nhận biết']].forEach(([x,w,c,a,b])=>{R(x,862,w,92,c,{r:12,s:W});T(x,864,w,48,a,38,I,{f:1,c:1});T(x,908,w,40,b,30,I,{c:1})});
+T(96,986,1560,70,'Phòng tối tráng ảnh: Freud dùng phép so sánh này năm 1912. Cách ghép chi tiết trong hình là của bài.\nTài liệu giáo dục, không phải lời khuyên y tế.',24,'#FFE3DB',{t:1});

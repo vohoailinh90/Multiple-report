@@ -1,0 +1,612 @@
+{
+ "title": "Ý thức, tiền ý thức và vô thức theo Freud",
+ "subtitle": "Nói \"làm một cách vô thức\" là nói về một, hay nhiều điều khác nhau?",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "bullets": [
+    "Một từ, nhiều nghĩa: ba câu nói, rồi ba nghĩa của Freud",
+    "Ba miền, hai lý do: gọi thì tới, hay bị ngăn lại?",
+    "Trạm kiểm tra và hai bản đồ: mô hình kiểm duyệt; đừng trộn hai bản đồ",
+    "Thử áp dụng: ba tình huống và một ca, đều giả định",
+    "Khoa học hôm nay: vô thức nhận thức và cách đo",
+    "Nhìn lại: hiểu lầm, ghi nhớ, tự kiểm tra, lưu ý"
+   ],
+   "notes": "Hãy hình dung một phòng tối tráng ảnh thời máy phim. Có âm bản, có trạm kiểm tra, có ảnh kẹp trên dây chờ tới lượt, có tấm đang nằm dưới đèn sáng. Chính Freud dùng phép so sánh với việc tráng ảnh năm 1912; bài này mượn lại và ghép thêm chi tiết cho dễ nhớ. Chương một tách các nghĩa của chữ vô thức. Chương hai đi qua ba miền và hai lý do. Chương ba xem trạm kiểm tra và bản đồ thứ hai của Freud. Chương bốn thử áp dụng vào đời thường. Chương năm hỏi khoa học hôm nay nói gì. Chương sáu gom lại.",
+   "section": "Tóm tắt",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light"
+  },
+  {
+   "title": "Ba câu nói, ba điều khác nhau",
+   "bullets": [
+    "Thói quen: \"Tôi vô thức lái xe về nhà.\"",
+    "Trí nhớ: \"Tôi quên tên cô giáo cũ, hỏi tới mới nhớ.\"",
+    "Mong muốn bị ngăn: \"Trong vô thức, anh ấy ghét cha mình.\"",
+    "Ba việc tách nhau: mô tả, giải thích, kiểm tra"
+   ],
+   "notes": "Ba câu này nghe na ná nhau vì đều nói về điều không nằm trong ý thức. Ý thức, tiếng Anh là conscious, là điều ta đang nhận biết. Nhưng câu đầu nói về một thói quen, câu thứ hai về trí nhớ, câu thứ ba về một mong muốn bị ngăn lại. Trộn chúng vào một chữ vô thức thì rất dễ trượt từ câu này sang câu kia mà không hay. Vì vậy bài giữ ba việc tách nhau. Mô tả: điều này có đang được nhận biết không? Giải thích: vì sao không? Kiểm tra: làm sao biết lời giải thích đúng? Không nhận biết là một mô tả, còn bị dồn nén là một giả thuyết.",
+   "section": "Tóm tắt",
+   "chapter": "Một từ, nhiều nghĩa",
+   "sources": [],
+   "layout": "flow",
+   "tone": "dark"
+  },
+  {
+   "title": "Ý thức lúc nào cũng chỉ là một ô cửa nhỏ",
+   "bullets": [
+    "Đang nhận biết: dòng chữ này",
+    "Tiềm ẩn: số nhà của mình, bài hát hôm qua, bạn hồi lớp một [S3]",
+    "Điền bước không nhận biết vào chỗ trống, chuỗi trở nên có nghĩa [S3]",
+    "Câu chuyện liền mạch chưa chắc là câu chuyện đúng (nhận xét của bài)"
+   ],
+   "notes": "Trước khi đọc dòng này, bạn không nghĩ tới số nhà của mình. Vậy mà hỏi là biết. Freud lập luận rằng mỗi lúc ý thức chỉ chứa một nội dung nhỏ, phần lớn điều ta biết đang ở trạng thái tiềm ẩn. Ông cũng thấy dữ kiện của ý thức có nhiều lỗ hổng: ý nghĩ chợt đến mà không biết từ đâu, kết luận mà ta không thấy mình đã làm ra thế nào. Điền thêm những bước không nhận biết thì chuỗi có nghĩa trở lại. Lập luận ấy có sức nặng, nhưng một câu chuyện liền mạch chưa chắc là đúng. Cũng nên nhớ Freud không phải người đầu tiên: cuối thế kỷ XIX, nhiều bác sĩ, nhà văn và triết gia đã quan tâm tới vô thức [S10].",
+   "section": "Vì sao cần hơn một nghĩa của vô thức",
+   "chapter": "Một từ, nhiều nghĩa",
+   "sources": [
+    "S3"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light"
+  },
+  {
+   "title": "Freud dùng một từ với ba nghĩa",
+   "bullets": [
+    "1. Mô tả (descriptive): không nhận biết, nhưng có lý do để tin là có mặt, như trí nhớ",
+    "2. Động lực (dynamic): mạnh mà không vào được ý thức, vì có lực ngăn",
+    "3. Hệ thống (systematic): tên của cả một hệ thống tâm lý có quy luật riêng",
+    "Dồn nén (repression): giữ một ý không cho thành ý thức; chỉ là một phần của vô thức [S3]"
+   ],
+   "notes": "Năm 1912 Freud viết một bài ngắn bằng tiếng Anh chỉ để nói rõ chữ unconscious nghĩa là gì trong phân tâm học. Nghĩa mô tả là rộng nhất: ta không nhận biết, nhưng có lý do để tin điều ấy có mặt. Nghĩa động lực hẹp hơn: điều ấy mạnh, đang hoạt động, mà vẫn không vào được ý thức vì có lực ngăn. Nghĩa hệ thống là tên của cả một hệ thống chạy theo quy luật riêng. Ba nghĩa chồng lên nhau chứ không thay nhau. Điều bị ngăn thì cũng không được nhận biết, còn điều không được nhận biết thì chưa chắc bị ngăn. Ba năm sau, ông nói gọn: mọi thứ bị dồn nén đều ở trong vô thức, nhưng đó chỉ là một phần của vô thức.",
+   "section": "Vì sao cần hơn một nghĩa của vô thức",
+   "chapter": "Một từ, nhiều nghĩa",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "layout": "layers",
+   "tone": "dark"
+  },
+  {
+   "title": "Từ đứng yên, nghĩa đã trượt",
+   "bullets": [
+    "Sự việc: \"Bạn quên cuộc hẹn.\"",
+    "Nghĩa mô tả: \"Vậy là bạn quên một cách vô thức.\" Đúng, bạn không nhận biết lúc quên",
+    "Bước nhảy sang nghĩa động lực: \"Vậy trong vô thức bạn không muốn tới.\" Cần thêm bằng chứng",
+    "Viết tắt của Freud: Bw ý thức, Vbw tiền ý thức, Ubw vô thức [S3]"
+   ],
+   "notes": "Đây là cú nhảy bạn sẽ gặp rất nhiều ngoài đời. Bắt đầu bằng một sự việc: bạn quên cuộc hẹn. Rồi một câu đúng theo nghĩa mô tả: bạn quên một cách vô thức, vì lúc quên bạn không nhận biết. Rồi bất ngờ: vậy trong vô thức bạn không muốn tới. Chữ vẫn là chữ cũ, nhưng nghĩa đã đổi từ mô tả sang động lực, và hai câu trước không hề cung cấp bằng chứng cho câu cuối. Chính Freud cũng thừa nhận mình không tránh được sự mơ hồ này. Ông đề nghị viết tắt tên ba hệ thống theo tiếng Đức: Bw, Vbw, Ubw. Sách tiếng Anh thường viết Cs, Pcs, Ucs.",
+   "section": "Vì sao cần hơn một nghĩa của vô thức",
+   "chapter": "Một từ, nhiều nghĩa",
+   "sources": [
+    "S3"
+   ],
+   "layout": "connection-diagram",
+   "tone": "light"
+  },
+  {
+   "title": "Ba miền theo khả năng vào được ý thức",
+   "bullets": [
+    "Vô thức (unconscious, nghĩa động lực): bị một lực cản ngăn khỏi ý thức",
+    "Tiền ý thức (preconscious): chưa có mặt, nhưng vào được khi có điều kiện, như tên trường cũ",
+    "Ý thức (conscious): điều đang được nhận biết, như bạn biết mình đang đọc"
+   ],
+   "notes": "Ba căn phòng, một câu hỏi: điều này có vào được ý thức không? Phòng bên phải sáng đèn là ý thức. Phòng giữa là tiền ý thức: ảnh kẹp sẵn trên dây, khi đủ mạnh và được chú ý thì vào được. Chữ tiền ở đây nghĩa là ngay trước, không phải sơ khai hay kém hơn. Phòng bên trái là vô thức theo nghĩa động lực: phim nằm trong hộp khóa. Theo Freud, nó không vào thẳng ý thức được mà phải đi qua tiền ý thức và chịu biến đổi trên đường [S1]. Các ví dụ do bài đặt ra. Ba phòng vẽ bằng nhau vì không có con số nào về tỷ lệ, và đây không phải ba vùng não.",
+   "section": "Ba miền: ý thức, tiền ý thức, vô thức",
+   "chapter": "Ba miền, hai lý do",
+   "sources": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark"
+  },
+  {
+   "title": "Freud ví tâm trí với việc tráng ảnh",
+   "bullets": [
+    "1. Âm bản: theo Freud, mọi hoạt động tâm lý bắt đầu ở dạng vô thức [S2]",
+    "2. Trạm kiểm tra: Freud gọi là sự kiểm duyệt (censorship) [S3]",
+    "3. Ảnh in: có cái đi tiếp và thành ý thức, có cái dừng lại [S2]",
+    "Bài ghép thêm: ảnh chưa in giống tiền ý thức; phim bị loại giống phần bị dồn nén"
+   ],
+   "notes": "Trước thời máy ảnh số, mỗi bức ảnh phải đi qua một tấm phim âm bản. Năm 1912 Freud dùng đúng việc này để so sánh: bức nào cũng qua giai đoạn âm bản, nhưng chỉ những âm bản được xét là đạt mới được in. Ông tự nhận đây là một phép so sánh thô, nhưng không đến nỗi sai. Hãy phân biệt phần của ông với phần của bài. Âm bản, việc xét duyệt và ảnh in là của Freud. Chi tiết ảnh kẹp chờ giống tiền ý thức, còn phim bị loại giống phần bị dồn nén, là do bài ghép thêm cho dễ nhớ. Phép so sánh giúp hiểu mô hình, không chứng minh mô hình đúng.",
+   "section": "Ba miền: ý thức, tiền ý thức, vô thức",
+   "chapter": "Ba miền, hai lý do",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "layout": "flow",
+   "tone": "light"
+  },
+  {
+   "title": "Vô thức chạy theo những quy luật riêng",
+   "bullets": [
+    "Không mâu thuẫn: hai mong muốn trái nhau cùng tồn tại",
+    "Không có phủ định, không nghi ngờ, không mức chắc nhiều hay chắc ít",
+    "Di chuyển (displacement): trọng tâm trượt sang ý khác. Cô đặc (condensation): nhiều ý dồn vào một",
+    "Không có trật tự thời gian, không để ý tới thực tế bên ngoài"
+   ],
+   "notes": "Theo Freud, vô thức không chỉ là một cái kho chứa đồ cũ. Bài năm 1915 kể những nét riêng của hệ thống này. Hai mong muốn trái nhau có thể cùng tồn tại mà không loại trừ nhau. Nó không biết nói không, không nghi ngờ, không có mức chắc nhiều hay chắc ít. Trọng tâm có thể trượt từ ý này sang ý khác, gọi là di chuyển, hoặc nhiều ý dồn vào một, gọi là cô đặc. Nó không theo trật tự thời gian và không để ý tới thực tế bên ngoài. Hãy nhớ đây là quy luật mà mô hình gán cho hệ thống. Một giấc mơ lộn xộn không tự chứng minh rằng có một hệ thống chạy đúng theo những quy luật ấy.",
+   "section": "Ba miền: ý thức, tiền ý thức, vô thức",
+   "chapter": "Ba miền, hai lý do",
+   "sources": [
+    "S3"
+   ],
+   "layout": "card-grid",
+   "tone": "dark"
+  },
+  {
+   "title": "Bản đồ tâm lý không phải bản đồ não",
+   "bullets": [
+    "Như máy ảnh hay kính hiển vi: có \"vị trí\" nơi hình ảnh hiện ra mà không có bộ phận nào nằm ở đấy [S1]",
+    "Năm 1915: bản đồ này hiện không liên quan gì tới giải phẫu [S3]",
+    "Tảng băng: ba văn bản dùng làm nguồn không nhắc tới; bài coi là cách minh hoạ về sau",
+    "Ranh giới quan trọng trong mô hình là chỗ có lực ngăn, không phải độ sâu"
+   ],
+   "notes": "Nghe nói tâm trí có ba miền, ta dễ đi tìm ba vùng trên ảnh chụp não. Freud đã chặn trước cách hiểu ấy. Trong chương VII, ông ví bộ máy tâm lý với kính hiển vi hoặc máy ảnh: hình ảnh hiện ra ở một vị trí mà tại đó không có bộ phận nào cả. Năm 1915 ông nhắc lại rằng bản đồ tâm lý này hiện không liên quan tới giải phẫu. Còn tảng băng nổi tiếng? Ba văn bản của Freud dùng làm nguồn cho bài không nhắc tới, nên bài không gán cho ông. Hình ấy gợi một tỷ lệ phần trăm mà mô hình không đưa ra, và một ranh giới chỉ do độ sâu. Trong mô hình, điều quan trọng là chỗ có lực ngăn.",
+   "section": "Ba miền: ý thức, tiền ý thức, vô thức",
+   "chapter": "Ba miền, hai lý do",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light"
+  },
+  {
+   "title": "Chưa tới lượt hay bị ngăn lại?",
+   "bullets": [
+    "1. Chưa tới lượt: chưa được chú ý, hoặc chưa đủ mạnh. Có gợi ý thì xuất hiện",
+    "Freud gọi loại này là \"tiền ý thức\" [S2]",
+    "2. Bị ngăn: mạnh tới đâu cũng không vào được; dấu hiệu là sự chống cự (resistance)",
+    "Đây mới là \"vô thức\" đúng nghĩa [S2]"
+   ],
+   "notes": "Một điều không nằm trong ý thức. Vì sao? Mô hình của Freud có hai loại câu trả lời. Loại thứ nhất là chưa tới lượt: chưa được chú ý hoặc chưa đủ mạnh, có gợi ý thì hiện ra. Loại thứ hai là bị ngăn: mạnh tới đâu cũng không vào được. Bằng chứng ông đưa ra là cảm giác phải gắng sức. Khi thử đưa điều ấy vào ý thức, ta thấy có sự đẩy lùi; ở người bệnh, ông thấy dấu hiệu của sự chống cự. Từ đó ông suy ra có lực đang ngăn. Chỗ dễ nhầm: dồn nén theo ông không phải là hủy bỏ một ý, mà là giữ nó không cho trở thành ý thức [S3].",
+   "section": "Hai lý do khiến một điều không được nhận biết",
+   "chapter": "Ba miền, hai lý do",
+   "sources": [
+    "S2"
+   ],
+   "layout": "connection-diagram",
+   "tone": "dark"
+  },
+  {
+   "title": "Mệnh lệnh quên rồi vẫn khiến người ta hành động",
+   "bullets": [
+    "Lúc bị thôi miên: nhận mệnh lệnh làm một việc nửa giờ sau khi tỉnh [S2]",
+    "Vừa tỉnh dậy: mệnh lệnh có mặt mà không được nhận biết",
+    "Đúng giờ: mệnh lệnh gây ra hành động, người ấy không biết vì sao",
+    "Chưa cho thấy mong muốn bị dồn nén: mệnh lệnh do bác sĩ đưa vào (nhận xét của bài)"
+   ],
+   "notes": "Đây là ví dụ Freud nêu ra năm 1912. Một người bị thôi miên được ra lệnh: nửa giờ sau khi tỉnh, hãy làm một việc. Người ấy tỉnh dậy, không nhớ gì. Đúng giờ, họ thấy muốn làm việc đó và làm một cách có ý thức, nhưng không biết vì sao. Lời thoại trong tranh do bài viết lại. Freud rút ra hai điều: mệnh lệnh đã có mặt mà không được nhận biết, và nó không nằm im. Vậy một điều có thể vừa vô thức vừa đang hoạt động. Nhưng đừng đi xa hơn. Mệnh lệnh này do bác sĩ đưa vào, không phải ý nghĩ mà người ấy thấy khó chấp nhận, nên ví dụ chưa cho thấy một mong muốn bị dồn nén.",
+   "section": "Hai lý do khiến một điều không được nhận biết",
+   "chapter": "Ba miền, hai lý do",
+   "sources": [
+    "S2"
+   ],
+   "layout": "timeline",
+   "tone": "light"
+  },
+  {
+   "title": "Sáu lý do đằng sau một câu \"tôi không biết\"",
+   "bullets": [
+    "Chưa chú ý tới",
+    "Chưa có gợi ý đúng để nhớ ra",
+    "Đã quên thật, hoặc chưa bao giờ ghi nhớ",
+    "Làm được nhưng khó nói thành lời",
+    "Biết, nhưng không muốn nói: đó là quyền riêng, không phải triệu chứng",
+    "Bị ngăn khỏi ý thức: chỉ khả năng này là vô thức động lực"
+   ],
+   "notes": "Sáu gương mặt vẽ giống hệt nhau là có chủ ý. Khi ai đó nói tôi không biết, từ bên ngoài ta thường không phân biệt được sáu khả năng này. Có thể họ chưa chú ý, chưa có gợi ý đúng, đã quên thật, hoặc làm được mà khó nói thành lời. Cũng có thể họ biết rõ nhưng không muốn kể. Khả năng thứ năm cần được tôn trọng riêng: không muốn kể là một lựa chọn về ranh giới, không phải triệu chứng. Chỉ khả năng thứ sáu là vô thức động lực, và đó là điều mô hình giả định. Danh sách này do bài lập ra để luyện suy nghĩ, không lấy từ một nghiên cứu nào.",
+   "section": "Hai lý do khiến một điều không được nhận biết",
+   "chapter": "Ba miền, hai lý do",
+   "sources": [],
+   "layout": "numbered-rows",
+   "tone": "dark"
+  },
+  {
+   "title": "Từ âm bản tới ảnh in, một nhánh bị giữ lại",
+   "bullets": [
+    "1. Bắt đầu ngoài ý thức, ở dạng vô thức",
+    "2. Trạm kiểm tra: một sự xét duyệt, tức kiểm duyệt",
+    "3. Qua được thì vào tiền ý thức; bị từ chối thì là phần bị dồn nén",
+    "4. Phần bị giữ vẫn hoạt động, tiếp tục gây ảnh hưởng",
+    "5. Hiện ra dưới dạng khác, ví dụ giấc mơ. Đây là giả thuyết"
+   ],
+   "notes": "Hãy lần theo mũi tên. Theo Freud, một hoạt động tâm lý khởi đầu ở dạng vô thức. Nó gặp một trạm xét duyệt. Qua được, nó vào tiền ý thức và có thể thành ý thức khi đủ điều kiện. Bị từ chối, nó là phần bị dồn nén. Nhưng phần bị giữ không nằm im: nó tiếp tục gây ảnh hưởng, và một số ảnh hưởng tới được ý thức. Ví dụ ông hay dùng là giấc mơ: suy nghĩ còn lại của ban ngày gặp một xu hướng vô thức, mượn sức của nó, bị ngụy trang và bóp méo, rồi hiện ra trong lúc ngủ [S2]. Dấu đỏ trên hình nhắc rằng đây là giả thuyết, không phải cơ chế đã được xác nhận cho mọi người.",
+   "section": "Cơ chế động lực Freud đề xuất",
+   "chapter": "Trạm kiểm tra và hai bản đồ",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "layout": "flow",
+   "tone": "light"
+  },
+  {
+   "title": "Hai cánh cửa, không gác như nhau",
+   "bullets": [
+    "Cửa 1, giữa vô thức và tiền ý thức: gác nghiêm ngặt, ranh giới quan trọng hơn [S3]",
+    "Cửa 2, giữa tiền ý thức và ý thức: phần tiền ý thức bắt nguồn từ vô thức bị xét thêm lần nữa [S3]",
+    "Phần khác của tiền ý thức đi qua tự do",
+    "Đầu bài năm 1915 ông mới để ngỏ trạm thứ hai; cuối bài ông khẳng định có"
+   ],
+   "notes": "Trong mô hình có hai chỗ phải đi qua. Cửa thứ nhất nằm giữa vô thức và tiền ý thức, và trạm nghiêm ngặt đặt ở đây. Cửa thứ hai nằm giữa tiền ý thức và ý thức. Về cửa này, Freud đổi cách nói ngay trong một bài. Đầu bài năm 1915, ông mới chỉ để ngỏ khả năng có trạm thứ hai. Cuối bài, ông khẳng định có trạm ấy: một phần lớn của tiền ý thức bắt nguồn từ vô thức nên còn bị xét thêm lần nữa, phần khác thì đi qua tự do. Dù vậy, theo ông, ranh giới quan trọng hơn vẫn là ranh giới đầu. Đọc một đoạn trích rồi dừng lại thì rất dễ kể thiếu nửa sau.",
+   "section": "Cơ chế động lực Freud đề xuất",
+   "chapter": "Trạm kiểm tra và hai bản đồ",
+   "sources": [
+    "S3"
+   ],
+   "layout": "sequence-diagram",
+   "tone": "dark"
+  },
+  {
+   "title": "Suy từ dấu vết: hợp lệ, nhưng phải kiểm được",
+   "bullets": [
+    "Ta thấy: tấm ảnh đã in, chỗ ngập ngừng, giấc mơ được kể lại",
+    "Suy ngược về tấm phim không ai thấy trực tiếp",
+    "Điểm mạnh: suy ngược từ dấu vết là việc hợp lệ",
+    "Điểm yếu: cùng một dấu vết có thể do nhiều nguyên nhân",
+    "Nếu lời giải thích sai, ta sẽ thấy điều gì khác?"
+   ],
+   "notes": "Freud thừa nhận ta chỉ biết vô thức sau khi nó đã được chuyển thành ý thức. Nói cách khác, không ai nhìn thấy trực tiếp tấm phim bị giữ lại. Người ta thấy dấu vết rồi suy ngược. Việc suy ngược là hợp lệ, nhiều ngành khoa học làm như vậy. Nhưng cùng một dấu vết có thể do nhiều nguyên nhân, và nếu không có cách phân biệt thì ta chỉ đang chọn nguyên nhân mình thích. Vì vậy hãy mang theo câu hỏi ở cuối trang: nếu lời giải thích sai, ta sẽ thấy điều gì khác? Không trả lời được nghĩa là lời giải thích chưa kiểm được. Người nghe đồng ý, phản đối hay im lặng đều chưa quyết định nó đúng. Đây là phân tích của bài.",
+   "section": "Cơ chế động lực Freud đề xuất",
+   "chapter": "Trạm kiểm tra và hai bản đồ",
+   "sources": [
+    "S3"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light"
+  },
+  {
+   "title": "Hai bản đồ trả lời hai câu hỏi",
+   "bullets": [
+    "Địa hình: ý thức, tiền ý thức, vô thức. Điều này có vào được ý thức không? [S1][S2][S3]",
+    "Cấu trúc: id, ego, superego. Phần nào của nhân cách đang làm gì? Từ năm 1923 [S7]",
+    "id: xung lực đòi được thỏa mãn; ego: dàn xếp đòi hỏi với thực tế",
+    "superego: quan sát, phê phán, cấm đoán"
+   ],
+   "notes": "Freud vẽ hai bản đồ ở hai thời kỳ. Bản đồ địa hình hỏi một điều có vào được ý thức không; nó xuất hiện trong Giải mộng năm 1900 và được nói rõ thêm năm 1912, 1915. Mô hình cấu trúc hỏi phần nào của nhân cách đang làm gì; id và ego chính thức xuất hiện năm 1923. Theo cách Boag tóm lại Freud, id là phần của những xung lực đòi được thỏa mãn, ego dàn xếp giữa đòi hỏi và thực tế, superego quan sát, phê phán và cấm đoán. Giống như một thành phố có bản đồ độ cao và bản đồ cơ quan: không ai hỏi độ cao của một sở để suy ra nhiệm vụ của nó. Theo Boag, chính thiếu sót của bản đồ đầu dẫn tới bản đồ sau.",
+   "section": "Đừng trộn với id, ego, superego",
+   "chapter": "Trạm kiểm tra và hai bản đồ",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S7"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark"
+  },
+  {
+   "title": "Không ghép một với một",
+   "bullets": [
+    "\"Ego là ý thức\": sai, ego có cả phần vô thức, như cơ chế phòng vệ [S7]",
+    "\"Id là vô thức\": gần đúng, id được mô tả là vô thức [S7]",
+    "Phòng vệ: cách ego ngăn một điều khó chấp nhận (cách nói gọn của bài)",
+    "\"Vô thức\" không phải tên của riêng một ngăn"
+   ],
+   "notes": "Cách ghép hay gặp nhất là ego là ý thức, id là vô thức. Nửa sau gần đúng: id được mô tả là vô thức, nên trong hình nó nằm hẳn ở bên tối. Nửa trước thì sai. Ý thức gắn với ego, nhưng một số hoạt động của ego cũng vô thức, chẳng hạn các cơ chế phòng vệ. Vì vậy tòa nhà ego có cả khu sáng đèn lẫn khu tối. Hình tòa nhà là so sánh của bài, và độ rộng hai bên không nói lên tỷ lệ nào. Hình cũng không xếp chỗ cho superego vì bài không bàn điều đó. Điều cần nhớ: vô thức trả lời câu có nhận biết được không, còn ego và id trả lời câu ai làm gì.",
+   "section": "Đừng trộn với id, ego, superego",
+   "chapter": "Trạm kiểm tra và hai bản đồ",
+   "sources": [
+    "S7"
+   ],
+   "layout": "layers",
+   "tone": "light"
+  },
+  {
+   "title": "Ngăn mà biết mình đang ngăn thì hết bí mật",
+   "bullets": [
+    "Nếu biết rõ việc ngăn thì ta đã biết mình đang giấu điều gì",
+    "Vậy trong mô hình, việc ngăn cũng phải ở ngoài nhận biết",
+    "Theo Boag, quá trình được coi là riêng của một hệ thống có thể gặp ở nhiều hệ thống [S7]"
+   ],
+   "notes": "Hãy thử nghĩ như đang giấu một món quà với chính mình. Nếu ta nhận biết rõ mình đang cất nó vào hộp nào, thì còn gì là giấu. Tương tự, nếu ego là bên ngăn một mong muốn mà ta lại nhận biết rõ việc ngăn, thì ta đã biết mình đang giấu điều gì. Để mô hình chạy được, việc ngăn cũng phải diễn ra ngoài nhận biết. Đây là diễn giải của bài, và món quà là so sánh của bài. Ranh giới giữa các hệ thống cũng bị phê bình: theo Boag, những quá trình được coi là riêng của một hệ thống có thể gặp ở nhiều hệ thống. Vì vậy hãy dùng hai mô hình như bản đồ để đọc Freud, đừng coi chúng là danh sách bộ phận có thật.",
+   "section": "Đừng trộn với id, ego, superego",
+   "chapter": "Trạm kiểm tra và hai bản đồ",
+   "sources": [
+    "S7"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark"
+  },
+  {
+   "title": "Tên người bạn cũ: gọi thì tới",
+   "bullets": [
+    "Trước: cái tên không có trong ý thức",
+    "Gợi ý: có người hỏi. Sau: Minh nói ngay được tên",
+    "Miền phù hợp: tiền ý thức",
+    "Nếu không nhớ ra, chỉ kết luận: \"chưa nhớ ra trong lúc này\"",
+    "Suy quá mức: \"Quên tên tức là có mâu thuẫn bị dồn nén.\""
+   ],
+   "notes": "Tình huống giả định, và là tình huống dễ nhất. Minh đang tính tiền ở quầy, không hề nghĩ tới người bạn hồi tiểu học. Có người hỏi, Minh nói ngay được tên. Cái tên không có trong ý thức, rồi có, và không gặp lực cản nào: đó là tiền ý thức. Phần khó nằm ở trường hợp ngược lại. Nếu Minh không nhớ ra thì sao? Ta chỉ được kết luận là chưa nhớ ra trong lúc này. Có thể đã lâu không dùng tới, có thể gợi ý chưa đủ. Nói rằng quên tên tức là có mâu thuẫn bị dồn nén là đi quá xa so với điều ta biết. Ở đây việc kiểm tra rất đơn giản: hỏi là biết.",
+   "section": "Ba tình huống từ dễ tới khó",
+   "chapter": "Thử áp dụng",
+   "sources": [],
+   "layout": "flow",
+   "tone": "light"
+  },
+  {
+   "title": "Mật khẩu ở đầu ngón tay",
+   "bullets": [
+    "Gõ: rất nhanh, đúng ngay",
+    "Đọc từng ký tự: phải tưởng tượng đang gõ mới đọc được",
+    "Kỹ năng luyện nhiều được tự động hóa và diễn ra ngoài ý thức [S4]",
+    "Suy quá mức: \"Hương đang giấu mình điều gì đó.\"",
+    "Không nhận biết từng bước không có nghĩa là có ai ngăn lại"
+   ],
+   "notes": "Tình huống giả định, khó hơn một chút. Hương gõ mật khẩu rất nhanh, nhưng khi được hỏi từng ký tự thì phải tưởng tượng mình đang gõ mới đọc ra. Điều này không nằm gọn trong ba miền của Freud. Nó là một kỹ năng đã thành thói quen. Theo phần tóm tắt bài của Kihlstrom, kỹ năng luyện nhiều sẽ được tự động hóa và diễn ra ngoài ý thức. Ta kiểm được bằng cách so sánh lúc gõ và lúc đọc. Có lẽ bạn cũng có vài việc tay làm được mà miệng khó kể lại. Bài học ở đây: không nhận biết được từng bước không có nghĩa là có ai đang ngăn lại, và càng không có nghĩa là Hương đang giấu mình điều gì.",
+   "section": "Ba tình huống từ dễ tới khó",
+   "chapter": "Thử áp dụng",
+   "sources": [
+    "S4"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark"
+  },
+  {
+   "title": "Quên hẹn hai lần: đừng vội kết luận",
+   "bullets": [
+    "Thấy được: Quân hai lần quên hẹn ăn tối, cùng một người bạn",
+    "Có thể: không ghi lịch; hai tuần ấy quá bận; biết mình ngại gặp nhưng không tiện nói",
+    "Giả thuyết động lực: không muốn gặp mà không nhận ra điều đó",
+    "Cách phân biệt: có quên người khác không, ghi lịch thì còn quên không; hỏi Quân"
+   ],
+   "notes": "Tình huống giả định, và là tình huống khó. Điều thấy được chỉ có vậy: hai lần quên, cùng một người. Giả thuyết động lực nói Quân không muốn gặp mà không nhận ra. Nghe hợp lý, nhưng còn những lời giải thích khác: không ghi lịch, hai tuần ấy quá bận, hoặc Quân biết mình ngại gặp nhưng không tiện nói. Muốn phân biệt, hãy xem Quân có quên hẹn với người khác không, và khi ghi lịch thì còn quên không. Có thể hỏi Quân, và cho phép không trả lời. Câu quên tức là trong lòng ghét bạn là suy quá mức. Nếu nguyên nhân chỉ là không ghi lịch, đi tìm xung đột trong lòng sẽ khiến ta sửa sai chỗ. Giả thuyết nói về điều không ai thấy thì cần nhiều thông tin hơn và khiêm tốn hơn.",
+   "section": "Ba tình huống từ dễ tới khó",
+   "chapter": "Thử áp dụng",
+   "sources": [],
+   "layout": "connection-diagram",
+   "tone": "light"
+  },
+  {
+   "title": "Linh im lặng bốn lần: ta thật sự biết gì?",
+   "bullets": [
+    "1. Linh đã chuẩn bị phản biện",
+    "2. Linh không nói ra trong bốn cuộc họp",
+    "3. Linh nói mình không biết vì sao",
+    "Bạn của Linh đoán: \"Rõ rồi, trong vô thức Linh sợ cha.\"",
+    "Đúng ba dữ kiện. \"Sợ cha\" không có trong đó"
+   ],
+   "notes": "Ca giả định do bài đặt ra. Linh, 29 tuổi, quản lý một nhóm nhỏ. Trong bốn cuộc họp với giám đốc, Linh không nêu những phản biện đã chuẩn bị, rồi nói: không biết sao mình lại im. Một người bạn nói ngay: rõ rồi, trong vô thức Linh sợ cha. Bước một là tách dữ kiện khỏi diễn giải. Hãy đếm những tấm ảnh kẹp trên dây: đúng ba dữ kiện. Tấm thứ tư, viền đứt, là do người bạn dán vào. Nó có thể đúng, có thể sai, nhưng nó không phải dữ kiện. Ta cũng không có hồ sơ y tế hay thông tin nào khác về Linh. Thử làm việc này với một chuyện của bạn: viết riêng điều thấy được và điều mình đoán.",
+   "section": "Một ca giả định: lời giải thích vô thức đã đủ chưa",
+   "chapter": "Thử áp dụng",
+   "sources": [],
+   "layout": "numbered-rows",
+   "tone": "dark"
+  },
+  {
+   "title": "Bốn giả thuyết, bốn cách phân biệt",
+   "bullets": [
+    "Không có cơ hội nói: xem cách chia lượt, thời lượng, có bị ngắt lời không",
+    "Lo hậu quả và biết rõ: hỏi Linh nghĩ điều gì sẽ xảy ra nếu nói",
+    "Căng thẳng nên khó nhớ ý: so với khi có giấy nhắc hoặc góp ý bằng văn bản",
+    "Có sự giằng co Linh chưa nhận ra: có lặp lại ở nơi khác không, Linh kể về nó thế nào"
+   ],
+   "notes": "Bước hai của ca giả định: đặt các giả thuyết cạnh nhau. Đọc bảng theo hàng ngang. Mỗi giả thuyết đi kèm một điều có thể giúp phân biệt nó với các giả thuyết khác, và một điều chưa được kết luận. Ví dụ hàng hai: nếu Linh biết rõ mình lo hậu quả, ta không được nói nỗi lo ấy là vô thức. Hàng ba: căng thẳng nên khó nhớ ý không có nghĩa là ký ức bị dồn nén. Hàng cuối, màu tím, là giả thuyết động lực. Nó có chỗ trong bảng như các giả thuyết khác, không hơn không kém. Và dù nó có vẻ đúng, ta vẫn chưa biết nguyên nhân. Việc cần làm là đi hỏi, không phải chọn câu nghe sâu sắc nhất.",
+   "section": "Một ca giả định: lời giải thích vô thức đã đủ chưa",
+   "chapter": "Thử áp dụng",
+   "sources": [],
+   "layout": "lookup-table",
+   "tone": "light"
+  },
+  {
+   "title": "Giả thuyết tốt là giả thuyết có thể thua",
+   "bullets": [
+    "Có thể thua: đồng nghiệp từng bị cắt thưởng thật, hoặc Linh nói mình biết mình sợ mất việc",
+    "Không thể thua: \"Đó là do Linh chống cự.\"",
+    "Nói được: Linh chưa hiểu hết hành vi của mình. Đó là chuyện bình thường",
+    "Chưa nói được: nguyên nhân là một nội dung vô thức cụ thể"
+   ],
+   "notes": "Bước ba: để giả thuyết có thể thua. Giả sử Linh nhớ ra một đồng nghiệp từng bị cắt thưởng sau khi phản biện, và chuyện đó có thật. Khi ấy nỗi sợ vô thức không còn là lời giải thích tốt nhất. Giả sử Linh nói thật ra mình biết mình sợ mất việc. Khi ấy phần động cơ này đã được nhận biết, không gọi là vô thức được nữa. Nhưng nếu người bạn đáp đó là do Linh chống cự, giả thuyết đã chui vào lồng kính: không gì đánh đổ được. Bước bốn: kết luận vừa đủ. Không hiểu hết mình là chuyện bình thường, và không tự chứng minh có một bí mật bị dồn nén. Ca này không dẫn tới chẩn đoán nào. Bước có ích có thể rất đơn giản: hỏi Linh muốn cuộc họp sau diễn ra thế nào.",
+   "section": "Một ca giả định: lời giải thích vô thức đã đủ chưa",
+   "chapter": "Thử áp dụng",
+   "sources": [],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark"
+  },
+  {
+   "title": "Vô thức nhận thức: làm việc mà không báo cáo",
+   "bullets": [
+    "Kỹ năng luyện tới mức tự động, nhờ đó diễn ra ngoài ý thức [S4]",
+    "Tri giác dưới ngưỡng: hình hoặc chữ lóe quá nhanh để kịp thấy rõ",
+    "Trí nhớ ẩn (implicit memory): chuyện cũ vẫn ảnh hưởng dù ta không nhớ ra",
+    "Ở đây không cần tới mong muốn khó chấp nhận hay lực dồn nén"
+   ],
+   "notes": "Năm 1987, nhà tâm lý học John Kihlstrom công bố trên tạp chí Science bài tổng quan về vô thức nhận thức, tiếng Anh là cognitive unconscious. Bài này chỉ dựa vào phần tóm tắt. Theo đó có hai nhóm hiện tượng. Nhóm thứ nhất là kỹ năng luyện tới mức tự động. Nhóm thứ hai là những sự kiện vẫn ảnh hưởng tới tâm trí dù ta không tri giác hoặc không nhớ được chúng một cách có ý thức. Bằng chứng cho nhóm này đến từ nghiên cứu về tri giác dưới ngưỡng, trí nhớ ẩn và thôi miên. Chiếc xe đạp là hình minh hoạ của bài. Điểm mấu chốt: không ai ngăn cả. Bộ não làm nhiều việc mà không báo cáo lên ý thức, đơn giản vì nó hoạt động như vậy.",
+   "section": "Vô thức trong khoa học nhận thức hôm nay",
+   "chapter": "Khoa học hôm nay",
+   "sources": [
+    "S4"
+   ],
+   "layout": "card-grid",
+   "tone": "light"
+  },
+  {
+   "title": "Hai loại vô thức, không chung bằng chứng",
+   "bullets": [
+    "Nhận thức: kỹ năng, tri giác, trí nhớ ẩn [S4]",
+    "Động lực: mong muốn, xung đột [S2]",
+    "Nhận thức: đã tự động hóa, tín hiệu yếu, không cần báo cáo",
+    "Động lực: bị ngăn bởi lực dồn nén",
+    "Nhận thức: thí nghiệm, đo phản ứng",
+    "Động lực: chủ yếu là diễn giải lâm sàng"
+   ],
+   "notes": "Hai cột có cùng chữ vô thức, nhưng khác ở cả ba hàng: nội dung, lý do không nhận biết và cách nghiên cứu. Một bên nói về kỹ năng, tri giác, trí nhớ ẩn, nghiên cứu bằng thí nghiệm. Bên kia nói về mong muốn và xung đột bị ngăn, chủ yếu dựa vào diễn giải lâm sàng. Hai loại có thể cùng tồn tại, và bài không nói loại nào sai. Điều bài muốn nhấn là cây cầu gãy ở giữa: bằng chứng cho cột trái không tự động chuyển sang cột phải. Khi ai đó nói khoa học đã chứng minh vô thức, hãy hỏi ngay: vô thức nào? Bảng này và hình cây cầu là cách tóm tắt của bài.",
+   "section": "Vô thức trong khoa học nhận thức hôm nay",
+   "chapter": "Khoa học hôm nay",
+   "sources": [
+    "S4",
+    "S2"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark"
+  },
+  {
+   "title": "Đo việc \"không nhận biết\" khó hơn ta tưởng",
+   "bullets": [
+    "Hỏi trải nghiệm (chủ quan): bạn có thấy gì không, rõ tới mức nào?",
+    "Thử năng lực (khách quan): đoán trái hay phải, nhiều lần, so với may rủi",
+    "Có khi lệch nhau, nhưng ở một số đáng kể nghiên cứu, hai cách khớp nhau [S5]",
+    "Hỏi quá muộn: người tham gia có thể đã quên điều vừa thoáng thấy [S9]"
+   ],
+   "notes": "Muốn nói một người bị ảnh hưởng bởi thứ họ không thấy, trước hết phải chắc là họ không thấy. Có hai cách chính. Hỏi trải nghiệm: bạn có thấy gì không? Thử năng lực: hãy đoán, nhiều lần, xem có đúng hơn may rủi không. Kiefer và Kammer năm 2024 thấy có khi hai cách lệch nhau, nhưng ở một số đáng kể nghiên cứu hai cách khớp nhau, và chưa có cách nào hiển nhiên được ưu tiên. Một tổng quan năm 2025 nhắc thêm: câu hỏi có thể đến quá muộn. Ví dụ 11 trên 20 do bài đặt ra. Nó cho thấy không tìm thấy dấu hiệu nhận biết khác với chắc chắn không có nhận biết.",
+   "section": "Vô thức trong khoa học nhận thức hôm nay",
+   "chapter": "Khoa học hôm nay",
+   "sources": [
+    "S5",
+    "S9"
+   ],
+   "layout": "connection-diagram",
+   "tone": "light"
+  },
+  {
+   "title": "Một ví dụ hẹp: ngữ pháp dưới ngưỡng",
+   "bullets": [
+    "16 thí nghiệm được gộp số liệu (phân tích gộp), nhưng chỉ từ 4 nghiên cứu [S6]",
+    "Phép thử trong từng thí nghiệm thường quá yếu để phát hiện một khác biệt nhỏ",
+    "Gộp lại, người tham gia đoán về những từ tưởng \"không thấy được\" đúng hơn may rủi"
+   ],
+   "notes": "Trong những thí nghiệm này, một từ lóe lên rất nhanh rồi bị che đi. Người ta xem nó có giúp xử lý ngữ pháp của từ kế tiếp không. Hernández-Gutiérrez và cộng sự năm 2025 gộp số liệu của 16 thí nghiệm, đến từ chỉ bốn nghiên cứu. Họ thấy phép thử trong từng thí nghiệm thường quá yếu, và khi gộp lại thì người tham gia đoán đúng hơn may rủi về những từ tưởng là không thấy được. Vì vậy họ nghi ngờ kết luận trước đây rằng việc xử lý ngữ pháp ở đây diễn ra hoàn toàn ngoài nhận biết. Phạm vi rất hẹp: một loại nhiệm vụ. Không thể suy ra là không có xử lý vô thức nào cả, và cũng không thể dùng nó để nói Freud đúng hay sai.",
+   "section": "Vô thức trong khoa học nhận thức hôm nay",
+   "chapter": "Khoa học hôm nay",
+   "sources": [
+    "S6"
+   ],
+   "layout": "one-big-number",
+   "tone": "dark"
+  },
+  {
+   "title": "Ba mức chắc chắn của điều nói được hôm nay",
+   "bullets": [
+    "Khá chắc: nhiều việc trong tâm trí diễn ra mà ta không nhận biết từng bước",
+    "Đang tranh luận: xử lý phức tạp tới đâu có thể diễn ra hoàn toàn ngoài nhận biết, và đo thế nào",
+    "Chưa được các nguồn xác nhận: một hệ thống chứa mong muốn bị dồn nén, đúng như Freud mô tả",
+    "Solms (2018): đề xuất lý thuyết nối hai loại vô thức, không phải kết luận chung [S8]"
+   ],
+   "notes": "Ba tấm ảnh đang tráng: tấm đầu đã rõ, tấm giữa còn mờ, tấm cuối chưa hiện hình. Đó là cách xếp và cách so sánh của bài, dựa trên các nguồn đã nêu. Chưa được xác nhận không có nghĩa là đã bị bác bỏ. Cũng có người thử nối hai loại vô thức. Mark Solms, nhà khoa học thần kinh theo phân tâm học, đề xuất rằng vô thức nhận thức là những dự đoán đã thành thói quen vì hiệu quả, còn phần bị dồn nén là những dự đoán thành thói quen quá sớm, khi vấn đề chưa được giải quyết. Ông gắn các hệ thống với những vùng não cụ thể, điều mà Freud năm 1915 nói là chưa làm được [S3]. Đáng đọc, nhưng đây là đề xuất của người ủng hộ.",
+   "section": "Vô thức trong khoa học nhận thức hôm nay",
+   "chapter": "Khoa học hôm nay",
+   "sources": [
+    "S3",
+    "S4",
+    "S5",
+    "S8",
+    "S9"
+   ],
+   "layout": "layers",
+   "tone": "light"
+  },
+  {
+   "title": "Sáu hiểu lầm và cách nói đúng hơn",
+   "bullets": [
+    "\"Tiền ý thức là vô thức yếu hơn.\" Điểm quyết định là có lực ngăn hay không [S2]",
+    "\"Vô thức nằm ở một vùng não.\" Bản đồ của Freud không phải bản đồ giải phẫu [S1][S3]",
+    "\"Ego là ý thức, id là vô thức.\" Một phần hoạt động của ego cũng vô thức [S7]",
+    "\"Khoa học đã chứng minh vô thức, vậy Freud đúng.\" Các nghiên cứu ấy không đo mong muốn bị dồn nén",
+    "\"95% tâm trí là vô thức.\" Ở [S8], đó là hoạt động có mục đích được làm tự động, không phải \"tâm trí\"",
+    "\"Người ngoài biết vô thức của tôi rõ hơn tôi.\" Họ cũng có thể đoán sai; đó vẫn là giả thuyết"
+   ],
+   "notes": "Che cột phải lại, đọc từng câu bên trái và thử tự sửa. Hàng thứ nhất: điều tiền ý thức khi đủ mạnh thì vào được ý thức, còn điều vô thức thì dù mạnh vẫn bị giữ lại. Hàng thứ năm đáng chú ý nhất: con số 95 phần trăm có thật trong một nguồn của bài, nhưng ở đó nó nói về các hoạt động có mục đích được thực hiện tự động, dẫn lại từ một bài khác. Nó không đo tâm trí và không nói về dồn nén. Hàng thứ sáu: người ngoài có thể thấy điều bạn không thấy, nhưng lời giải thích của họ vẫn là giả thuyết. Bài còn một hiểu lầm nữa không có trên hình: không nghĩ tới tức là dồn nén. Phần lớn điều ta biết đang tiềm ẩn, và đó là chuyện bình thường [S3].",
+   "section": "Những hiểu lầm thường gặp",
+   "chapter": "Nhìn lại",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S7",
+    "S8"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark"
+  },
+  {
+   "title": "Sáu tấm ảnh cần giữ",
+   "bullets": [
+    "Ba nghĩa: mô tả, động lực, hệ thống. Phần bị dồn nén chỉ là một phần của vô thức [S3]",
+    "Ba miền: đang nhận biết; gọi thì tới; bị ngăn lại",
+    "Tráng ảnh: theo Freud, phim nào cũng qua âm bản, chỉ một số được in [S2]",
+    "Bản đồ khác nhau: ba miền không phải ba vùng não, không khớp từng cặp với id, ego, superego",
+    "Vô thức nhận thức: chuyện khác, không chứng minh dồn nén",
+    "Giả thuyết: \"vì bị dồn nén\" phải có cách để thua"
+   ],
+   "notes": "Nếu chỉ giữ một điều, hãy giữ thói quen hỏi: đang dùng chữ vô thức theo nghĩa nào? Tấm một: ba nghĩa, và phần bị dồn nén chỉ là một phần, theo chính Freud. Tấm hai: ý thức là đang nhận biết, tiền ý thức là gọi thì tới, vô thức theo nghĩa động lực là bị ngăn. Tấm ba là hình ảnh do Freud chọn. Tấm bốn nhắc đừng ghép bản đồ này với bản đồ não hay với id, ego, superego. Tấm năm: vô thức nhận thức có bằng chứng riêng, không chứng minh hộ cho dồn nén. Tấm sáu: tôi không biết vì sao là một dữ kiện; vì một điều bị dồn nén là một giả thuyết, và giả thuyết phải có cách để thua.",
+   "section": "Điều cần nhớ",
+   "chapter": "Nhìn lại",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light"
+  },
+  {
+   "title": "Tự kiểm tra: nhìn hình, trả lời năm câu",
+   "bullets": [
+    "1. Bấm mã mở khóa rất nhanh, nhưng phải nhìn bàn phím mới đọc được số: tiền ý thức? (Trang 21)",
+    "2. \"Cái gì không được nhận biết thì bị dồn nén.\" Sai ở đâu? (Trang 5)",
+    "3. Trạm kiểm tra ứng với điều gì? Phép so sánh dừng ở đâu? (Trang 8, 10, 15)",
+    "4. Phản ứng nhanh hơn sau một từ không thấy: chứng minh vô thức của Freud chưa? (Trang 27, 28)",
+    "5. Dữ kiện nào có thể khiến giả thuyết về Linh thua? (Trang 24, 25)"
+   ],
+   "notes": "Đáp án. Câu 1: không nằm gọn trong ba miền; đây là kỹ năng đã tự động hóa, không có dấu hiệu nào cho thấy lực ngăn. Câu 2: câu ấy trộn nghĩa mô tả với nghĩa động lực; cái bị dồn nén chỉ là một phần của vô thức, phần còn lại có thể chỉ là chưa được chú ý. Câu 3: ứng với sự kiểm duyệt giữa vô thức và tiền ý thức; phép so sánh không cho biết có một trạm như vậy trong não. Câu 4: chưa; phải xem họ có thật sự không thấy không, và dù đúng thì thí nghiệm đo xử lý từ ngữ, không đo mong muốn hay lực dồn nén. Câu 5: ví dụ Linh nói rõ mình biết mình sợ mất việc, hoặc Linh góp ý bình thường ở những cuộc họp có chia lượt nói. Không nghĩ ra được dữ kiện nào là dấu hiệu giả thuyết chưa kiểm được.",
+   "section": "Tự kiểm tra",
+   "chapter": "Nhìn lại",
+   "sources": [],
+   "layout": "timeline",
+   "tone": "dark"
+  },
+  {
+   "title": "Trước khi bật đèn phòng tối: vài lời dặn",
+   "bullets": [
+    "Đừng tự chẩn đoán, đừng giải mã người khác, đừng suy ra mình có một sang chấn bị quên",
+    "Nhớ kém, thay đổi cảm xúc hay một giấc mơ lạ không tự chứng minh điều đó",
+    "Đang đau khổ, sinh hoạt bị ảnh hưởng kéo dài? Hãy gặp bác sĩ hoặc chuyên gia tâm lý",
+    "Có nguy cơ làm hại bản thân hay người khác? Gọi cấp cứu hoặc tới cơ sở y tế gần nhất ngay"
+   ],
+   "notes": "Đây là tài liệu giáo dục, không phải lời khuyên y tế hay tâm lý trị liệu. Hiểu các khái niệm của Freud không làm ta thành người có thể đọc vô thức của ai, kể cả của chính mình. Đừng dùng bài để giải mã bạn bè, người thân hay đồng nghiệp. Nhớ kém, tâm trạng thay đổi hay một giấc mơ lạ không tự chứng minh rằng có một sang chấn bị quên. Các tình huống Minh, Hương, Quân và Linh đều là giả định. Nếu bạn đang đau khổ hoặc sinh hoạt bị ảnh hưởng kéo dài, hãy gặp bác sĩ hoặc chuyên gia tâm lý. Nếu có nguy cơ làm hại bản thân hay người khác, hãy gọi cấp cứu hoặc tới cơ sở y tế gần nhất ngay.",
+   "section": "Lưu ý",
+   "chapter": "Nhìn lại",
+   "sources": [],
+   "layout": "one-highlighted-sentence",
+   "tone": "light"
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "bullets": [
+    "S1: Freud, The Interpretation of Dreams, chương VII, 1900 (bản tiếng Anh)",
+    "S2: Freud, A Note on the Unconscious in Psycho-Analysis, 1912",
+    "S3: Freud, Das Unbewusste (Vô thức), 1915, bản in 1924, tiếng Đức",
+    "S4: Kihlstrom, The Cognitive Unconscious, Science, 1987 (trả phí; dựa vào phần tóm tắt)",
+    "S5: Kiefer và Kammer, 2024, đo nhận biết chủ quan và khách quan",
+    "S6: Hernández-Gutiérrez và cộng sự, 2025, ngữ pháp dưới ngưỡng",
+    "S7: Boag, 2014, id, ego, superego và phê bình",
+    "S8: Solms, 2018, đề xuất nối hai loại vô thức",
+    "S9: Jimenez và cộng sự, 2025, tri giác không nhận biết",
+    "S10: Library of Congress, Sigmund Freud: Conflict & Culture, không ghi năm"
+   ],
+   "notes": "Mỗi tên nguồn là một liên kết bấm được. Ba khung vàng là chữ của chính Freud: chương VII của Giải mộng, bài tiếng Anh năm 1912 và bài tiếng Đức năm 1915. Các khung trắng là người khác viết. Muốn đọc Freud mà ngại sách dày, hãy bắt đầu bằng S2: bài ngắn, và có cả phép so sánh với việc tráng ảnh. S4 là bài trả phí, ở đây chỉ dựa vào phần tóm tắt. S5, S6 và S9 nói về việc đo nhận biết; S6 chỉ nói về một loại nhiệm vụ ngữ pháp. S8 là đề xuất của một người ủng hộ phân tâm học. S10 cho biết nhiều người đã quan tâm tới vô thức trước Freud.",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+   ],
+   "layout": "references",
+   "tone": "dark"
+  }
+ ]
+}

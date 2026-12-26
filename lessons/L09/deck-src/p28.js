@@ -1,0 +1,4 @@
+HS(28,3,1,'Giận: hồ sơ còn nhiều chỗ trống','Cùng sáu câu hỏi. Chất của giận chưa được hiểu rõ.','[S2] [S5]',GI,['hạnh nhân giữa → một số phần của vùng dưới đồi → chất xám quanh cống não [S2]','chưa hiểu rõ; chất P có thể quan trọng; testosterone, vasopressin có thể tham gia [S2]','tranh lãnh thổ, thức ăn, bạn tình; nhiều cuộc kết thúc bằng phục tùng hay nghi thức [S5]','giáo trình không mô tả rõ; kích thích điện vài vùng não từng làm người ta bộc phát hung hăng [S5]','suy luận của người viết: thấy được hành vi tấn công, không thấy được cảm giác bực','testosterone không phải “hormone giận dữ”: hormone và hành vi không ghép một - một [S2] [S5]']);
+NG(960,600,270);for(const s of [-1,1])L(960+s*42,636,960+s*12,652,I,9);V(960,694,20,200,340,I,7);
+for(const s of [-1,1]){L(960+s*76,790,960+s*110,720,W,16);E(960+s*116-24,680,48,48,W)}
+TB(760,510,400,80,'“Tránh ra!”',42);

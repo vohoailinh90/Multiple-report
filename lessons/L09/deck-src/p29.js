@@ -1,0 +1,11 @@
+Z(29,3,0,'Mạch giận: sát mạch sợ, nối với ham muốn','Cùng đổ về chất xám quanh cống não, nhưng bằng hai đường tách riêng.','[S2] [S13]. Sơ đồ minh hoạ; mạch là từ động vật');
+R(96,410,1280,176,GI,{op:.25,s:0});B(96,240,300,110,SO,'Mạng sợ',40);B(456,240,400,110,W,'nhân trung tâm hạnh nhân',34);
+B(96,444,300,110,GI,'Mạch giận',40);B(456,444,360,110,W,'hạnh nhân giữa',36);B(896,444,420,110,W,'vùng dưới đồi\n(một số phần)',34);
+B(1450,240,374,314,VA,'chất xám quanh cống não',42);
+Y(856,295,1446,295,SO,20,{z:54});Y(816,499,892,499,GI,18,{z:44});Y(1316,499,1446,499,GI,20,{z:54});
+L(396,295,456,295,SO,20);L(396,499,456,499,GI,18);
+TB(880,330,540,60,'gần nhau, tách riêng [S2]',36);
+B(96,690,300,110,HM,'Mạch\nham muốn',35);L(246,690,246,556,HM,18,{a:1,b:1,z:40});
+T(430,660,500,170,'Mất phần thưởng mong đợi có thể gây giận [S2]',36,I,{b:1});
+R(980,640,844,296,W,{sh:8});R(980,640,24,296,YE,{r:0});CU(1120,820,130,X);CU(1300,820,130,X,-1);TB(1040,840,350,60,'một đôi',32);
+T(1450,654,360,270,'Vasopressin ở vùng dưới đồi trước cần cho “canh giữ bạn đời”, ở chuột đồng thảo nguyên [S13]',33,I);

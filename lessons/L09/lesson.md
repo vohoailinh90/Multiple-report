@@ -334,19 +334,19 @@ hoặc đường dây hỗ trợ khẩn cấp tại nơi bạn sống.
 
 ## Nguồn tham khảo
 
-- [S1] Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), Chương 10, mục 10.1 "Affective Neuroscience: What is it?", Hình 2, ROTEL Pressbooks, 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/affective-neuroscience-what-is-it/
-- [S2] Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), Chương 10, mục 10.2 "Basic Emotions", Hình 3, 4, 5, ROTEL Pressbooks, 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/basic-emotions/
-- [S3] Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), Chương 10, mục 10.3 "Plasticity: Experiences Can Alter the Brain", Hình 6, ROTEL Pressbooks, 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/plasticity-experiences-can-alter-the-brain/
-- [S4] Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), Chương 10, mục 10.4 "Brain Structures have Multiple Functions", ROTEL Pressbooks, 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/brain-structures-have-multiple-functions/
-- [S5] Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), Chương 6, mục 6.4 "Hormones and Behavior: Aggression and Parental Behaviors", Hình 10, ROTEL Pressbooks, 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/parental-behaviors/
-- [S6] Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), Chương 8, mục 8.3, phần "Emotional Memories—Amygdala", ROTEL Pressbooks, 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-3-brain-structures-in-memory/
-- [S7] Panksepp J., Cross-species affective neuroscience decoding of the primal affective experiences of humans and related animals, PLoS ONE 6(9): e21236, 2011 https://doi.org/10.1371/journal.pone.0021236
-- [S8] Lindquist K. A., Wager T. D., Kober H., Bliss-Moreau E. & Barrett L. F., The brain basis of emotion: a meta-analytic review, Behavioral and Brain Sciences 35(3): 121-143, 2012 https://doi.org/10.1017/S0140525X11000446
-- [S9] Barrett L. F., The theory of constructed emotion: an active inference account of interoception and categorization, Social Cognitive and Affective Neuroscience 12(1): 1-23, 2017 https://doi.org/10.1093/scan/nsw154
-- [S10] Berridge K. C. & Kringelbach M. L., Pleasure systems in the brain, Neuron 86(3): 646-664, 2015 https://doi.org/10.1016/j.neuron.2015.02.018
-- [S11] LeDoux J. E., Emotion circuits in the brain, Annual Review of Neuroscience 23: 155-184, 2000 https://doi.org/10.1146/annurev.neuro.23.1.155
-- [S12] LeDoux J., Rethinking the emotional brain, Neuron 73(4): 653-676, 2012 https://doi.org/10.1016/j.neuron.2012.02.004
-- [S13] Walum H. & Young L. J., The neural mechanisms and circuitry of the pair bond, Nature Reviews Neuroscience 19: 643-654, 2018 https://doi.org/10.1038/s41583-018-0072-6
-- [S14] Reynolds S. M. & Berridge K. C., Emotional environments retune the valence of appetitive versus fearful functions in nucleus accumbens, Nature Neuroscience 11(4): 423-425, 2008 https://doi.org/10.1038/nn2061
-- [S15] Craig A. D., How do you feel? Interoception: the sense of the physiological condition of the body, Nature Reviews Neuroscience 3: 655-666, 2002 https://doi.org/10.1038/nrn894
-- [S16] Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), Chương 10, mục 10.7 "References" (nguồn chuyển thể của chương và danh mục tài liệu), ROTEL Pressbooks, 2024 https://rotel.pressbooks.pub/biologicalpsychology/chapter/references-9/
+- [S1] [Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), Chương 10, mục 10.1 "Affective Neuroscience: What is it?", Hình 2, ROTEL Pressbooks, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/affective-neuroscience-what-is-it/)
+- [S2] [Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), Chương 10, mục 10.2 "Basic Emotions", Hình 3, 4, 5, ROTEL Pressbooks, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/basic-emotions/)
+- [S3] [Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), Chương 10, mục 10.3 "Plasticity: Experiences Can Alter the Brain", Hình 6, ROTEL Pressbooks, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/plasticity-experiences-can-alter-the-brain/)
+- [S4] [Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), Chương 10, mục 10.4 "Brain Structures have Multiple Functions", ROTEL Pressbooks, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/brain-structures-have-multiple-functions/)
+- [S5] [Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), Chương 6, mục 6.4 "Hormones and Behavior: Aggression and Parental Behaviors", Hình 10, ROTEL Pressbooks, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/parental-behaviors/)
+- [S6] [Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), Chương 8, mục 8.3, phần "Emotional Memories—Amygdala", ROTEL Pressbooks, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-3-brain-structures-in-memory/)
+- [S7] [Panksepp J., Cross-species affective neuroscience decoding of the primal affective experiences of humans and related animals, PLoS ONE 6(9): e21236, 2011](https://doi.org/10.1371/journal.pone.0021236)
+- [S8] [Lindquist K. A., Wager T. D., Kober H., Bliss-Moreau E. & Barrett L. F., The brain basis of emotion: a meta-analytic review, Behavioral and Brain Sciences 35(3): 121-143, 2012](https://doi.org/10.1017/S0140525X11000446)
+- [S9] [Barrett L. F., The theory of constructed emotion: an active inference account of interoception and categorization, Social Cognitive and Affective Neuroscience 12(1): 1-23, 2017](https://doi.org/10.1093/scan/nsw154)
+- [S10] [Berridge K. C. & Kringelbach M. L., Pleasure systems in the brain, Neuron 86(3): 646-664, 2015](https://doi.org/10.1016/j.neuron.2015.02.018)
+- [S11] [LeDoux J. E., Emotion circuits in the brain, Annual Review of Neuroscience 23: 155-184, 2000](https://doi.org/10.1146/annurev.neuro.23.1.155)
+- [S12] [LeDoux J., Rethinking the emotional brain, Neuron 73(4): 653-676, 2012](https://doi.org/10.1016/j.neuron.2012.02.004)
+- [S13] [Walum H. & Young L. J., The neural mechanisms and circuitry of the pair bond, Nature Reviews Neuroscience 19: 643-654, 2018](https://doi.org/10.1038/s41583-018-0072-6)
+- [S14] [Reynolds S. M. & Berridge K. C., Emotional environments retune the valence of appetitive versus fearful functions in nucleus accumbens, Nature Neuroscience 11(4): 423-425, 2008](https://doi.org/10.1038/nn2061)
+- [S15] [Craig A. D., How do you feel? Interoception: the sense of the physiological condition of the body, Nature Reviews Neuroscience 3: 655-666, 2002](https://doi.org/10.1038/nrn894)
+- [S16] [Hove M. J. & Martinez S. A., Biological Psychology (Revised Edition), Chương 10, mục 10.7 "References" (nguồn chuyển thể của chương và danh mục tài liệu), ROTEL Pressbooks, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/references-9/)

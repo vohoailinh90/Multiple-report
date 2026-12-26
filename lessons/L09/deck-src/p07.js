@@ -1,0 +1,11 @@
+Z(7,1,0,'Cảm xúc khác cảm giác: tim đập và câu “sợ quá!”','Ở đây “cảm xúc” hiểu theo nghĩa hẹp: phần đo được. Ví dụ của người viết: xe phanh gấp sát người.','[S10] [S12] [S15]');
+R(96,226,810,430,W,{sh:8});R(1014,226,810,430,DA,{sh:8});
+T(126,240,750,60,'CẢM XÚC (emotion)',40,RE,{b:1});T(1044,240,750,60,'CẢM GIÁC (feeling)',40,VA,{b:1});
+NG(230,330,220,VA);PL([350,440,430,440,460,360,500,520,540,400,565,440,640,440],RE,10);
+T(350,518,540,130,'Phản ứng đo được ở hành vi, cơ thể, não; có khi chính ta không nhận ra [S10]',32,I,{b:1});
+NG(1160,390,220,VA);R(1330,320,440,130,W,{r:60});TB(1330,320,440,130,'“Sợ quá!”',50,I);E(1290,440,36,36,W);
+T(1310,500,490,140,'Trải nghiệm có ý thức, chỉ biết qua lời kể',34,W,{b:1});
+E(900,380,120,120,W);TB(900,380,120,120,'≠',70,I);
+TB(96,676,1728,56,'Thường đi cùng nhau, nhưng có thể tách rời [S10]',38);
+Q(96,750,852,186,'LeDoux','mạch sinh tồn (mạch chung giữa các loài) góp phần, nhưng không trực tiếp gây ra cảm giác [S12]',X,33);
+Q(972,750,852,186,'Craig: cảm nhận nội thân (interoception)','hệ báo tình trạng cơ thể về não, có thể là nền cho cảm giác [S15]',X,33);

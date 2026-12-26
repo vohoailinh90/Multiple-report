@@ -1,0 +1,10 @@
+Z(3,1,0,'Sợ, giận hay nhớ ai: não chạy cả một mạng lưới','Không cảm xúc nào nằm gọn trong một vùng não.','[S1]. Sơ đồ minh hoạ, vị trí chấm không theo giải phẫu');
+let q=NA(110,300,400);E(...q(46,26),50,50,RE);
+L(120,300,500,600,RE,16);L(500,300,120,600,RE,16);
+TB(96,650,430,90,'Một cảm xúc = một vùng',36,RE);
+q=NA(640,226,760);
+const p=[[14,30],[28,14],[30,42],[46,28],[50,50],[62,12],[66,38],[82,26],[84,46],[45,68]].map(a=>q(...a));
+[[0,1],[0,2],[1,3],[2,3],[2,4],[3,5],[3,6],[4,6],[5,7],[6,7],[6,8],[4,9]].forEach(([a,b])=>L(...p[a],...p[b],I,6));
+p.forEach(([x,y],i)=>E(x-24,y-24,48,48,i==4||i==9||i==3?RE:VA));
+T(1450,250,374,330,'Mỗi phản ứng cảm xúc huy động một mạng lưới trải gần khắp não [S1]',44,I,{b:1});
+Q(1450,620,374,300,'Chấm đỏ sẫm','các mạch sâu dưới vỏ não, được xem là chủ yếu tạo ra cảm xúc cơ bản [S1]',W,32,{sh:8});

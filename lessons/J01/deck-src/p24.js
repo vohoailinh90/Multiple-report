@@ -5,5 +5,5 @@ ng(330,550,1.15,CHI,FR,'F',-1);ng(1590,550,1.15,CHI,JU,'J');
 T(440,290,370,150,'Freud thường hỏi:\ntừ đâu tới?',38,FR,{f:1,c:1});T(1110,290,370,150,'Jung hỏi thêm: đang\ngợi ý đi về đâu?',36,JU,{f:1,c:1});
 T(96,590,560,90,'QUÁ KHỨ\nđiều đã xảy ra',30,I,{b:1});T(1264,590,560,90,'PHÍA TRƯỚC\nvô thức còn có sức xây dựng [S8]',30,I,{b:1,r:1});
 L(960,718,960,890,I,16);L(900,770,1020,770,I,14);PL([850,830,880,890,960,916,1040,890,1070,830],I,16);
-B(1110,740,560,190,W,'CÁI NEO: viết trước điều gì\nsẽ khiến bạn bỏ cách hiểu ấy,\ntrước khi bạn yêu nó',34,I,{r:14});L(1106,800,1030,800,I,6);
+B(1110,740,560,190,W,'CÁI NEO: viết trước điều gì\nsẽ khiến bạn bỏ cách hiểu ấy,\ntrước khi bạn yêu nó',34,I,{r:14});L(1106,770,1026,770,I,6);
 T(150,740,650,190,'Giấc mơ đập phá có thể đến từ thiếu ngủ,\ntừ bộ phim tối qua, hay từ một cuộc\ncãi nhau có thật.',32,I,{r:1});

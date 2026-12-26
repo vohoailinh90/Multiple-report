@@ -1,10 +1,10 @@
-Z(16,'#F7E6E4',3,'Sách Đỏ: cuốn sổ của mười mấy năm','The Red Book: cuốn sách lớn ông tự chép, tự vẽ, rồi dừng lại.','Nguồn: [S2][S7]. Là tư liệu về cách Jung hiểu mình, không phải một thí nghiệm');
+Z(16,'#F7E6E4',3,'Sách Đỏ: cuốn sổ của mười mấy năm','The Red Book: cuốn sách lớn ông tự chép, tự vẽ, rồi dừng lại.','Nguồn: [S2][S7]; hai nguồn ghi mốc lệch nhau, 1913 và 1912. Là tư liệu, không phải thí nghiệm');
 R(330,236,1260,500,'#B3202E',{r:14,sh:12});R(360,256,594,456,GI,{r:6});R(966,256,594,456,GI,{r:6});L(960,250,960,722,I,8);
 [[260,'#B3202E'],[196,YT],[132,JU],[66,QH]].forEach(([r,c],i)=>G(657-r/2,440-r/2,r,r,i%2?4:8,c,{w:4}));
 for(const [a,b] of [[430,300],[884,300],[430,580],[884,580]])E(a-16,b-16,32,32,TO,{w:4});
 T(380,610,554,90,'Chép lại, vẽ minh họa,\nbình luận những trải nghiệm ấy [S2]',30,I,{b:1,c:1});
 R(1000,290,110,110,'#B3202E',{r:4});T(1000,290,110,110,'J',76,YT,{f:1,c:1});
-T(1130,290,400,120,'Theo lời Jung: mọi\ncông việc sáng tạo',34,I,{b:1});T(1000,420,530,130,'của ông đều bắt nguồn từ\nnhững hình ảnh\nkhởi đầu ấy [S7]',34,I,{b:1,t:1});
+T(1130,290,400,120,'Theo lời Jung: mọi\ncông việc sáng tạo',34,I,{b:1});T(1000,420,530,130,'của ông đều bắt nguồn từ\nnhững hình ảnh\nkhởi đầu năm 1912 [S7]',34,I,{b:1,t:1});
 for(const y of [600,634,668])L(1000,y,y>660?1300:1520,y,'#D9C9A3',6);
 L(220,820,1560,820,I,10);E(202,802,36,36,DO);R(1546,796,44,48,'#5B6470',{r:4});
 T(96,852,560,84,'1913 · các hình ảnh ập tới\ncuộc tự thử nghiệm bắt đầu [S2]',30,I,{b:1});

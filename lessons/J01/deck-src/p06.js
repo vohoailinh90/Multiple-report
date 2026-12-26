@@ -1,4 +1,4 @@
-Z(6,'#FBEFD9',1,'Chỗ khựng lại có thể kể điều gì đó','Thí nghiệm liên tưởng từ (word association test): nghe một từ, nói ngay từ đầu tiên hiện ra.','Nguồn: [S2][S5][S10]. Hai từ “bàn”, “mẹ” là ví dụ của bài. Phức cảm là cách giải thích của Jung',0);
+Z(6,'#FBEFD9',1,'Chỗ khựng lại có thể kể điều gì đó','Thí nghiệm liên tưởng từ (word association test): nghe một từ, nói ngay từ đầu tiên hiện ra.','Nguồn: [S2][S10]. Hai từ “bàn”, “mẹ” là ví dụ của bài. Phức cảm là cách giải thích của Jung',0);
 ng(210,900,2.1,DUNG,'#E08A3C','');
 loa(420,250,190,100,'“bàn”',42,300,410,YT);L(610,300,718,300,I,12,{a:1,z:30});B(730,250,220,100,TO,'“ghế”',42,I,{r:24});
 T(420,356,530,44,'Đáp ngay',32,I,{b:1,c:1});

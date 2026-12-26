@@ -12,7 +12,7 @@ Câu có `[Sn]` là điều nguồn nói. Câu ghi "Suy luận của người vi
 
 ## Tóm tắt
 
-Carl Gustav Jung (1875–1961) là bác sĩ tâm thần người Thụy Sĩ. Ông đã có tên tuổi riêng trước khi gặp Freud. Từ năm 1907 đến 1912 hai người cộng tác rất chặt, và nhiều người coi Jung là người kế vị [S1]. Rồi họ chia tay.
+Carl Gustav Jung (1875–1961) là bác sĩ tâm thần người Thụy Sĩ. Ông đã có tên tuổi riêng trước khi gặp Sigmund Freud, bác sĩ ở Vienna, người lập ra **phân tâm học** (psychoanalysis): một cách tìm hiểu và chữa những khó khăn tâm lý bằng trò chuyện, dựa trên ý rằng có những điều ngoài ý thức vẫn tác động tới ta. Từ năm 1907 đến 1912 hai người cộng tác rất chặt, và nhiều người coi Jung là người kế vị [S1]. Rồi họ chia tay.
 
 "Chia tay năm nào?" nghe như câu hỏi dễ. Nhưng có ba câu trả lời, vì có ba việc khác nhau:
 
@@ -107,7 +107,7 @@ Freud thấy cách mở rộng ấy làm chữ libido mất nghĩa. Ông viết 
 
 ### Tầng 2: quan hệ
 
-Hai lá thư cho thấy chuyện cha và con, thầy và trò. Freud lúc đó 56 tuổi, Jung 37. Jung trách Freud đóng vai cha. Freud nhắc lại điều Jung nói ở Munich: quan hệ quá thân với một người đàn ông làm ông mất tự do khoa học [S3][S4].
+Hai lá thư cho thấy chuyện cha và con, thầy và trò. Freud lúc đó 56 tuổi, Jung 37. Jung trách Freud đóng vai cha. Trong thư đáp, Freud nhắc lại điều Jung vừa nói ở Munich, trước lá thư ấy (không phải ở đại hội tháng 9/1913): quan hệ quá thân với một người đàn ông làm Jung mất tự do khoa học [S4].
 
 Ta có gì trong tay? Một lời buộc tội và một lời phủ nhận. Thư chứng minh rằng Jung *đã trách* như thế. Nó không chứng minh Freud *thật sự luôn làm* như thế.
 
@@ -133,7 +133,7 @@ Năm 1913 Jung trải qua một loạt hình ảnh dữ dội trong đầu, mang
 
 ### Sách Đỏ
 
-Ông chép lại những trải nghiệm ấy, minh họa và bình luận trong một cuốn sách lớn, gọi là **Sách Đỏ** (The Red Book) [S2]. Khoảng năm 1928, sau khi đọc một văn bản Trung Hoa cổ, ông mải mê nghiên cứu giả kim thuật và ngừng làm cuốn sách [S7]. Jung nói rằng mọi công việc sáng tạo của ông đều bắt nguồn từ những hình ảnh khởi đầu năm 1912 [S7].
+Ông chép lại những trải nghiệm ấy, minh họa và bình luận trong một cuốn sách lớn, gọi là **Sách Đỏ** (The Red Book) [S2]. Khoảng năm 1928, sau khi đọc một văn bản Trung Hoa cổ, ông mải mê nghiên cứu giả kim thuật và ngừng làm cuốn sách [S7]. Jung nói rằng mọi công việc sáng tạo của ông đều bắt nguồn từ những hình ảnh khởi đầu năm 1912 [S7]. Hai nguồn ghi mốc hơi khác nhau: tiểu sử của Quỹ Philemon kể các hình ảnh ập tới năm 1913 [S2], còn triển lãm dẫn lời Jung nói về năm 1912 [S7].
 
 ### Hai khái niệm lớn
 
@@ -172,7 +172,7 @@ Cuốn sách vẫn quý. Nó cho biết ở tuổi già Jung *hiểu* đời mì
 
 ### Đọc hai lá thư như thế nào
 
-Có một chi tiết đẹp để tập. Thư Jung viết rằng ông vẫn sẽ công khai đứng về phía Freud [S3]. Nếu chỉ đọc lời kể năm 1914 của Freud, ta thấy một người chỉ theo đuổi lợi ích riêng [S5]. Nếu chỉ đọc hồi ký, ta thấy Jung kính trọng gọi Freud là một nhà tiên tri Cựu Ước dám lật đổ thần giả [S1]. Cùng hai con người, ba thời điểm, ba bức chân dung.
+Có một chi tiết đẹp để tập. Thư Jung viết rằng ông vẫn sẽ công khai đứng về phía Freud [S3]. Nếu chỉ đọc lời kể năm 1914 của Freud, ta thấy Jung hiện ra như một người chỉ theo đuổi lợi ích riêng [S5]. Nếu chỉ đọc hồi ký, ta thấy Jung kính trọng gọi Freud là một nhà tiên tri Cựu Ước dám lật đổ thần giả [S1]. Cùng hai con người, ba thời điểm, ba bức chân dung.
 
 Thư của Jung từng bị tưởng là đã mất khi Freud rời Vienna năm 1938. Chúng được tìm thấy ở London năm 1954 [S1]. Trước đó, người ta kể câu chuyện này mà thiếu một nửa.
 
@@ -316,7 +316,7 @@ Không. Dù trị liệu theo Jung được chứng minh là hiệu quả, đi�
 
 **Đáp án:** Từ đúng có thể giống hình hơn; hoặc người tham gia đã học các biểu tượng ấy từ phim, truyện, tôn giáo mà không nhớ mình đã học. Kết quả là thật, còn nguyên nhân thì để ngỏ [S9].
 
-**5. 104 người khá hơn sau trị liệu theo Jung. Cần thêm gì để nói trị liệu ấy là nguyên nhân?**
+**5. Ở một nhóm 104 người, nhiều triệu chứng giảm sau trị liệu theo Jung. Cần thêm gì để nói trị liệu ấy là nguyên nhân?**
 
 **Đáp án:** Cần một nhóm so sánh, tốt nhất là chia ngẫu nhiên, cùng việc ghi lại ai bỏ dở và theo dõi lâu hơn [S8]. Và ngay cả khi đó, ta mới biết về trị liệu, chưa biết về nguyên mẫu.
 

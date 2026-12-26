@@ -1,4 +1,4 @@
-Z(12,'#FFF6DF',2,'Tầng ý tưởng: chữ libido rộng tới đâu?','Cùng một chữ, hai người khoanh hai vòng khác cỡ.','Nguồn: [S1][S5]. Câu “khó kiểm hơn” là suy luận của người viết');
+Z(12,'#FFF6DF',2,'Tầng 1, ý tưởng: chữ libido rộng tới đâu?','Cầu nứt ở ba tầng: ý tưởng, quan hệ, tổ chức. Tầng 1: cùng một chữ, hai vòng khác cỡ.','Nguồn: [S1][S5]. Câu “khó kiểm hơn” là suy luận của người viết');
 E(1010,236,690,690,'#CFE0FA',{s:JU,w:9});E(1230,600,250,250,YT,{s:FR,w:9});T(1240,610,230,230,'tính dục:\nmột dạng',34,I,{b:1,c:1});
 T(1080,300,550,60,'LIBIDO CỦA JUNG',38,JU,{f:1,c:1});T(1080,366,550,190,'năng lượng tâm lý\nnói chung [S1]',46,I,{b:1,c:1});
 E(480,600,250,250,YT,{s:FR,w:9});T(490,610,230,230,'xung lực\ntính dục',36,I,{b:1,c:1});

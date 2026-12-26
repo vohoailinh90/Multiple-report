@@ -1,6 +1,6 @@
-Z(5,'#143238',1,'Hai cánh cửa khác nhau vào tâm trí','Trước khi gặp nhau, mỗi người đã có một nghề và một nơi làm việc riêng.','Nguồn: [S1][S2][S10]. Cánh cửa là hình so sánh của bài',1);
+Z(5,'#143238',1,'Hai cánh cửa khác nhau vào tâm trí','Freud lập ra phân tâm học: tìm hiểu tâm trí qua trò chuyện. Jung đã có nghề và nơi làm việc riêng.','Nguồn: [S1][S2][S10]. Cánh cửa là hình so sánh của bài',1);
 R(96,300,520,520,'#5A2440',{r:0,s:V});R(170,400,190,420,GO,{r:0,s:V});E(320,600,20,20,YT,{s:0});
-R(400,400,170,110,W,{r:4,s:V});T(400,400,170,110,'PHÒNG\nKHÁM TƯ',28,FR,{b:1,c:1});ng(480,820,1.2,CHI,FR,'F');
+R(400,330,170,110,W,{r:4,s:V});T(400,330,170,110,'PHÒNG\nKHÁM TƯ',28,FR,{b:1,c:1});ng(480,820,1.2,CHI,FR,'F');
 R(1180,300,644,520,'#26407A',{r:0,s:V});G(1160,216,684,112,3,'#4B69B0',{s:V});
 for(let i=0;i<10;i++)if(i%5!=2)R(1216+i%5*122,440+(i>4)*130,80,86,i%3?YT:'#8FB4EE',{r:4,s:V,w:4});
 R(1410,600,184,220,GO,{r:0,s:V});B(1200,352,604,62,W,'BỆNH VIỆN BURGHÖLZLI',30,JU,{r:4,s:V});ng(1340,820,1.2,CHI,JU,'J',-1);

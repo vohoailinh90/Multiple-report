@@ -1,12 +1,12 @@
-Z(26,'#F1EBDD',4,'Giấc mơ của Minh, và hai bản kể về một dự án','Hai tình huống giả định. Thẻ vàng là giải thích thay thế: thử nó trước khi tin.','Nguồn: [S9]. Một giấc mơ có nghĩa với Minh chưa nói gì về cả loài người');
+Z(26,'#F1EBDD',4,'Giấc mơ của Minh, và hai bản kể về một dự án','Hai tình huống giả định. Thẻ vàng là giải thích thay thế: thử nó trước khi tin.','Tình huống giả định. Một giấc mơ có nghĩa với Minh chưa nói gì về cả loài người');
 R(96,226,820,714,'#23305E',{r:24});V=GI;
 E(140,250,730,300,'#E4EEF7',{s:0});for(const [x,y,s] of [[330,560,50],[300,625,28]])E(x,y,s,s,'#E4EEF7',{s:0});
 V=I;for(let i=0;i<3;i++)R(250+i*90,300,64,104,GO,{r:0,w:4});T(610,290,190,120,'phòng họp\nở đâu?',30,I,{b:1,c:1});mat(545,472,.9,1);V=GI;
 R(130,740,500,40,GO,{r:4,s:V});R(130,680,130,60,W,{r:20,s:V});R(270,672,350,68,'#C75C6E',{r:24,s:V});mat(220,672,.9,1);
-T(640,570,260,190,'Kiểu Jung hỏi:\nhình ảnh ấy\nnói gì với\nMinh lúc này?',30,W,{b:1});
+T(656,570,250,190,'Kiểu Jung hỏi:\nhình ảnh ấy\nnói gì với\nMinh lúc này?',30,W,{b:1});
 B(130,808,752,104,YT,'Hoặc: hôm qua Minh lạc đường\ntrong tòa nhà mới thật.',32,I,{r:12});V=I;
 R(1000,560,824,20,'#B9AE92',{r:6});ng(1110,560,.88,CHI,'#4E6B4A','');ng(1714,560,.88,CHI,'#8A3F7A','',-1,'#2E2A2A');
 B(1210,376,190,194,W,'BẢN\nKỂ 1',36,I,{r:4});B(1424,376,190,194,W,'BẢN\nKỂ 2',36,I,{r:4});
-T(960,226,430,90,'Nhóm: trưởng nhóm\nđộc đoán',30,'#3B5638',{b:1});T(1400,226,424,90,'Trưởng nhóm: cả nhóm\nthiếu kỷ luật',30,'#8A3F7A',{b:1,r:1});
+T(1000,226,430,90,'Nhóm: trưởng nhóm\nđộc đoán',30,'#3B5638',{b:1});T(1400,226,424,90,'Trưởng nhóm: cả nhóm\nthiếu kỷ luật',30,'#8A3F7A',{b:1,r:1});
 T(960,600,864,176,'Cả hai viết sau khi dự án hỏng.\nHãy tìm thư từ, lịch họp, bản nháp\nviết trong lúc làm.',34,I,{b:1,c:1});
 B(1000,808,824,104,YT,'Hoặc: khách đổi yêu cầu ba lần,\nvà cả hai bản kể đều quên nói tới.',32,I,{r:12});

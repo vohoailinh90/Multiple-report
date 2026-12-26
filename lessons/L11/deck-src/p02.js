@@ -6,5 +6,5 @@ p(1100,222,724,346,X2,2,'Hạnh nhân và vỏ trước trán','Vì sao điều 
 tho(1,1614,528,160,{t:0});tho(2,1744,528,160,{t:0});
 p(96,594,724,346,X3,3,'Ký ức sợ, tái củng cố, ký ức chói','Học và dập tắt; nhớ lại có thể dễ sửa; sống động không có nghĩa là chính xác',470);
 kg(612,660,50,'rrs/rss/sss');
-p(844,594,980,346,X4,4,'Căng thẳng, sang chấn và hiểu lầm','Căng thẳng và sang chấn trong trí nhớ, hiểu lầm thường gặp, điều cần nhớ',680);
+p(844,594,980,346,X4,4,'Căng thẳng,\nsang chấn và hiểu lầm','Căng thẳng và sang chấn trong trí nhớ, hiểu lầm thường gặp, điều cần nhớ',680);
 nguoi(1660,922,230,'#A9B7E0');R(1560,612,90,78,VU,{r:10});T(1560,612,90,78,'?',52,I,{b:1,c:1});

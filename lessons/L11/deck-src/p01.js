@@ -5,8 +5,8 @@ T(96,112,960,300,'Trí nhớ cảm xúc:\nhải mã, hạnh nhân\nvà vỏ trư
 T(96,440,800,190,'Vì sao bạn nhớ rõ một lần suýt tai nạn nhưng quên bữa trưa hôm qua? Và vì sao nhớ rõ chưa chắc là nhớ đúng?',36,W);
 kg(1130,90,92,HOA,{sh:10,sc:'#5FA39E'});
 tho(0,1010,850,250,{g:W});tho(1,1725,850,250,{g:W,m:-1});tho(2,1330,850,200,{g:W});
-B(800,872,320,82,HM,'HẢI MÃ: gắn các mảnh',26);
-B(1144,872,320,82,VT,'VỎ TRƯỚC TRÁN: giữ tạm vài mảnh',25,W);
-B(1488,872,336,82,HN,'HẠNH NHÂN: chỉnh độ dính của keo',25,W);
+B(800,862,320,82,HM,'HẢI MÃ: gắn các mảnh',26);
+B(1144,862,320,82,VT,'VỎ TRƯỚC TRÁN: giữ tạm vài mảnh',25,W);
+B(1488,862,336,82,HN,'HẠNH NHÂN: chỉnh độ dính của keo',25,W);
 T(96,868,670,90,'Ba người thợ và bức tranh khảm là phép so sánh để dễ nhớ.',30,W);
 T(96,972,1500,56,'Bài nói về cơ chế, không phải lời khuyên y tế.',28,'#DCEBE9');

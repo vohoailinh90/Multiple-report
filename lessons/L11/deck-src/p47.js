@@ -5,4 +5,4 @@ q(686,2,'Người này đang có thứ gì?','Tự tin: tin chắc mình đúng.
 q(1276,3,'Phải so hai tranh\nmới biết thứ gì?','Nhất quán: khớp với lời kể đầu. Ký ức chói không hơn ký ức đời thường.','#D9ECF2');
 for(let i=0;i<12;i++){const a=i*Math.PI/6;L(370+118*Math.cos(a),382+118*Math.sin(a),370+142*Math.cos(a),382+142*Math.sin(a),'#C48F00',10)}kg(300,312,40,'apa/pyp/agg');
 nguoi(960,508,190,W);R(1070,262,140,70,W);T(1070,262,140,70,'Đúng!',34,I,{b:1,c:1});
-kg(1360,320,46,'apa/pyp/agg');kg(1580,320,46,'apa/pyq/agg');
+kg(1360,340,46,'apa/pyp/agg');kg(1580,340,46,'apa/pyq/agg');

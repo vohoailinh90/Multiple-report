@@ -2,7 +2,7 @@ S('PAGE',16,I,C2,X2,'Hạnh nhân chỉnh độ dính của keo, không vẽ tra
 R(96,850,1728,14,'#5FA39E',{s:0,r:7});
 tho(1,330,850,430,{g:W,m:1});
 kg(800,300,86,HOA);
-L(606,560,784,500,HN1,26,{a:1,z:60});T(560,350,232,130,'chỉnh độ mạnh củng cố',34,W,{b:1,c:1});
+L(652,548,786,500,HN1,26,{a:1,z:60});T(560,350,232,130,'chỉnh độ mạnh củng cố',34,W,{b:1,c:1});
 tho(0,1490,850,220,{g:W,m:-1});
 R(1330,240,494,300,W);T(1354,250,446,280,'Phelps: hạnh nhân có thể điều biến cả mã hóa lẫn lưu trữ của ký ức phụ thuộc hải mã. Hải mã cũng có thể ảnh hưởng ngược lại.',28,I);
 R(1580,620,244,190,HM);T(1596,628,212,174,'Hải mã: hai hệ độc lập nhưng phối hợp',30,I,{b:1,c:1});

@@ -20,7 +20,7 @@ E(x-20*u,y-78*u,18*u,20*u,W,{w});E(x+2*u,y-78*u,18*u,20*u,W,{w});E(x+(m*3-14)*u,
 if(o.t===0)return;
 if(k==0){q(38,-52,22,22,MK.a);q(62,-52,22,22,MK.p);q(54,-46,14,10,HM,{r:2})}
 if(k==1){l(56,-46,68,-80,5);q(38,-52,32,36,HN1);q(38,-42,32,14,W,{r:0})}
-if(k==2){q(30,-42,68,8,VT,{r:2});q(39,-60,16,16,MK.a);q(59,-60,16,16,MK.p);q(79,-60,16,16,MK.y)}};
+if(k==2){q(30,-42,68,8,VT,{r:2,s:g,w:Math.max(3,1.5*u)});q(39,-60,16,16,MK.a);q(59,-60,16,16,MK.p);q(79,-60,16,16,MK.y)}};
 const chuot=(x,y,s,m=1)=>{const u=s/100,w=Math.max(3,3*u),e=(a,b,c,d,f,p)=>E(m>0?x+a*u:x-(a+c)*u,y+b*u,c*u,d*u,f,p||{w});L(x-m*26*u,y-12*u,x-m*56*u,y-30*u,I,4*u);e(-32,-44,62,44,'#C9C1B2');e(12,-50,38,32,'#C9C1B2');e(8,-66,24,24,'#F0D3CB');e(34,-41,6,7,I,{s:0})};
 const nguoi=(x,y,s,c='#8FA8AC')=>{const u=s/100,w=Math.max(3,3*u);R(x-36*u,y-42*u,72*u,42*u,c,{r:18*u,w});E(x-24*u,y-94*u,48*u,54*u,'#F0CBA8',{w});E(x-12*u,y-73*u,6*u,8*u,I,{s:0});E(x+6*u,y-73*u,6*u,8*u,I,{s:0});L(x-6*u,y-54*u,x+6*u,y-54*u,I,3*u)};
 // con dấu bằng chứng: k 0 ở động vật, 1 ở người, 2 suy luận hoặc ví dụ của người viết, 3 giả thuyết, tranh luận

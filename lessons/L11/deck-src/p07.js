@@ -8,6 +8,6 @@ E(1620,262,170,96,W,{w:7});E(1676,282,56,56,I,{s:0});L(1612,310,1587,310,I,9,{a:
 const t=(x,y,w,a,b,i=1)=>{T(x,y,w,54,a,40,I,{b:1});T(x,y+56,w,i?170:118,b,30,I,{t:1})};
 t(124,712,510,'1 · Mã hóa','Lưu trữ tốn năng lượng, nên ưu tiên điều nổi bật. Bạn nhớ cả màu áo người lái.',0);
 t(684,576,510,'2 · Củng cố','Ký ức ngắn hạn thành ký ức dài hạn. So sánh: keo khô dần.');
-t(1244,532,560,'3 · Truy xuất','Được gợi ý theo nhóm thì nhớ lại tốt hơn: gợi ý kích hoạt bối cảnh và liên kết tạo lúc mã hóa.');
+T(1244,532,560,54,'3 · Truy xuất',40,I,{b:1});T(1244,596,560,330,'Được gợi ý theo nhóm thì nhớ lại tốt hơn: gợi ý kích hoạt bối cảnh và liên kết tạo lúc mã hóa.',38,I,{t:1});
 R(684,790,504,130,NA1,{w:4});T(704,796,464,118,'Cảm xúc: ưu tiên khi mã hóa, điều biến củng cố',29,I,{b:1});
 dau(124,888,2,'VÍ DỤ CỦA NGƯỜI VIẾT');

@@ -3,7 +3,7 @@ const h=(x,w,t)=>T(x,222,w,46,t,30,'#B9D3D1',{b:1,c:1});h(80,332,'Ký ức đã 
 const r=(y,a,b,c,ma,f)=>{L(396,y+77,1313,y+77,'#8FB3B0',8,{a:1,z:30});R(96,y,300,154,'#E4D7BC');chuot(240,y+128,150);
 R(490,y+17,300,120,a?MK.y:'#5C6D70',{s:W});T(500,y+22,280,110,a||'Không nhắc',32,a?I:W,{b:1,c:1});R(910,y+17,300,120,HN1);T(920,y+22,280,110,b,32,I,{b:1,c:1});
 R(1320,y,504,154,f,{s:W});ma?kh(1342,y+25,48,ma,5):R(1342,y+25,154,101,'#3C4B50',{d:1,s:W,w:4});T(1520,y+8,296,138,c,36,f==W?I:W,{b:1})};
-r(272,'Có, sau 1 hoặc 14 ngày','Ngay sau đó','Mất ký ức sợ','',"#3C4B50");
+r(272,'Có, sau\n1 hoặc 14 ngày','Ngay sau đó','Mất ký ức sợ','',"#3C4B50");
 r(446,'','Có tiêm','Ký ức vẫn còn','rrr/rrr',W);
 r(620,'Có nhắc lại','Hoãn đến 6 giờ','Ký ức vẫn còn','rrr/rrr',W);
 R(96,798,1190,144,W);T(122,804,1138,132,'Các tác giả kết luận: ký ức sợ được kích hoạt lại thì dễ sửa trở lại, và cần protein mới để tái củng cố.',33,I,{b:1});

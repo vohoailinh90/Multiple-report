@@ -1,6 +1,6 @@
 S('PAGE',35,KEM,C3,X3,'Propranolol: ba bài, kết quả không đồng nhất','Thuốc chẹn thụ thể beta-adrenergic. Nó có phá được tái củng cố không?','Nguồn: [S15][S18]. g là độ lớn hiệu ứng gộp; âm là giảm');
 R(560,226,44,716,'#8B6B4E',{r:0});
-const p=(x,y,w,h,f,dir)=>{R(x,y,w,h,f,{r:0,sh:8});const u=h*.4,g=(X,d)=>GG(X-(h-u)/2,y+(h-u)/2,h,u,3,f,{a:d*90});g(x+w-3,1);if(!dir)g(x+3-u,-1)};
+const p=(x,y,w,h,f,dir)=>{R(x,y,w,h,f,{r:0});const u=h*.4,g=(X,d)=>GG(X-(h-u)/2,y+(h-u)/2,h,u,3,f,{a:d*90});g(x+w-3,1);if(!dir)g(x+3-u,-1)};
 p(170,240,880,176,W,1);p(170,450,880,206,W,1);p(170,690,880,176,'#E4D7BC',0);
 dau(192,252,1,'Ở NGƯỜI');T(416,248,620,54,'Kindt và cộng sự (2009)',35,I,{b:1});T(192,306,840,104,'Theo các tác giả: biểu hiện hành vi của ký ức sợ bị xóa sau 24 giờ, sợ không trở lại.',31,I);
 dau(192,462,1,'Ở NGƯỜI');T(416,458,620,54,'Pigeon và cộng sự (2022)',35,I,{b:1});T(192,516,840,134,'Gộp 14 nghiên cứu, 478 người khỏe mạnh: giảm nhớ lại chất liệu khó chịu (Hedges g = −0,51). Họ tự gọi là vững.',31,I);

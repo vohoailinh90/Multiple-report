@@ -1,6 +1,6 @@
 {
-  "slides_sha256": "63dcd56416d86c43a8d4fdb0d542f5115660b4f4178658a543cb109d740fd2e9",
-  "pptx_sha256": "f2f20f2b3c409f5aee476aa0ffde2410ca085c12d99955218ef9f521e8451751",
+  "slides_sha256": "4a2831329f964327881c703966e5f2116e403ff3445fa368afdf5869fba50bcd",
+  "pptx_sha256": "593929dc4ca6852a31332dbd22084504221da290be26585d5e55dde9726526bd",
   "canvas": "https://moda.app/canvas/3ffd32f7-7a0a-43d1-8088-1274239bcfe3",
   "built": "2026-12-26",
   "slide_count": 49,
@@ -51,7 +51,7 @@
     "numbered-rows",
     "lookup-table",
     "card-grid",
-    "lookup-table",
+    "one-highlighted-sentence",
     "numbered-rows",
     "references"
   ]

@@ -1,0 +1,10 @@
+S('PAGE',13,KEM,C1,X1,'Mô hình chuẩn có chỗ dựa, nhưng chưa đóng lại','Một ca bệnh, một bài tổng quan, một thí nghiệm ở chuột và một giới hạn.','Nguồn: [S2][S3][S8]. Mô hình đa dấu vết: bài chưa kiểm nguồn');
+R(96,226,1728,300,W,{sh:8});dau(122,244,1,'Ở NGƯỜI');T(338,240,1460,56,'Ca H.M.: mất ký ức gần, giữ ký ức xa',36,I,{b:1});
+R(130,318,1010,84,VN,{r:0});T(130,318,1010,84,'Ký ức thơ ấu: còn',34,I,{b:1,c:1});R(1140,318,440,84,'#C3C8C9',{r:0,d:1});T(1140,318,440,84,'khoảng hai năm: mất',32,I,{b:1,c:1});
+L(1580,300,1580,420,I,12);T(1600,318,200,84,'ca mổ',34,I,{b:1});
+T(130,416,1660,100,'Giải thích của mô hình: ký ức gần còn phụ thuộc hải mã, ký ức xa đã chuyển sang vỏ não. Thời gian vẽ không theo tỷ lệ.',29,I);
+Q(96,556,520,384,VN,'Tổng quan 2005','Ký ức đời thường “chín” dần thì được cho là ngày càng phụ thuộc vỏ não. Tác giả nói thẳng: còn hiểu ít về cách chuyển.',I,33);
+R(646,556,600,384,W,{sh:8});T(670,568,370,54,'Lashley, những năm 1950',29,I,{b:1});
+[[60,'hỏng ít'],[130,'hỏng nhiều']].forEach(([d,t],i)=>{const x=682+i*280;R(x,634,240,150,VN,{r:70});E(x+120-d/2,709-d/2,d,d,I,{s:0});T(x,786,240,44,t,29,I,{b:1,c:1})});
+T(670,832,552,100,'Độ lớn tổn thương vỏ não mới quyết định mức hỏng: dấu vết trải rộng.',29,I);dau(1040,572,0,'Ở CHUỘT');
+R(1276,556,548,384,I,{sh:0});T(1304,570,492,54,'Giới hạn',36,W,{b:1});T(1304,630,492,296,'Đây là một mô hình được gọi là chiếm ưu thế, không phải sự thật đã đóng. Có mô hình khác, như mô hình đa dấu vết.',36,W,{t:1});

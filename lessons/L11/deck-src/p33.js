@@ -1,0 +1,14 @@
+S('PAGE',33,KEM,C3,X3,'Bảy mốc cho thấy một cuộc tranh luận chưa xong','Nửa trên: ở người. Nửa dưới: ở chuột.','Nguồn: [S12][S13][S14][S15][S18]');
+R(96,604,1728,64,X3,{r:0});
+const m=(x,y,w,h,a,b,f=W)=>Q(x,y,w,h,f,a,b,I,28,{sh:6});
+[[120,'2000'],[330,'2009'],[640,'12/2009'],[860,'2010'],[1060,'2018'],[1340,'2020'],[1640,'2022']].forEach(([x,t],i)=>{const d=i%3==0&&i<4;L(x,d?650:560,x,d?720:622,I,6);E(x-15,621,30,30,W,{w:5});T(x+20,608,130,56,t,28,W,{b:1})});
+dau(96,226,1,'Ở NGƯỜI');
+m(230,300,290,258,'Kindt','Uống propranolol trước khi nhắc lại ký ức');
+m(544,300,290,258,'Schiller','Dập tắt trong cửa sổ tái củng cố, không xâm lấn',MK.y);
+m(858,300,290,258,'Phụ lục Schiller','Tả đầy đủ hơn tiêu chí loại người',MK.y);
+m(1172,300,290,258,'Chalkia','Kiểm chứng bài Schiller, không xác nhận khác biệt',MK.p);
+m(1486,300,338,258,'Pigeon','Gộp 14 nghiên cứu propranolol: thấy giảm nhớ lại');
+dau(96,890,0,'Ở CHUỘT');
+m(96,720,480,150,'Nader, Schafe, LeDoux','Thí nghiệm gốc về tái củng cố');
+m(640,720,540,150,'Muravieva & Alberini','Propranolol: hiệu quả bị hạn chế');
+dau(1240,726,3,'CHƯA KẾT LUẬN CHẮC');T(1240,786,584,140,'Dòng thời gian cho thấy tranh luận, không cho biết ai đúng.',35,I,{b:1});

@@ -1,0 +1,10 @@
+S('PAGE',20,I,C2,X2,'Chuột cho cơ chế, người cho thuốc và tương quan','Hai loại bằng chứng, đừng trộn. BLA: phức hợp đáy bên của hạnh nhân.','Nguồn: [S2][S5][S9]. Mục propranolol: Cahill và cộng sự, 1994',{k:1});
+R(96,226,660,716,'#E4D7BC');dau(124,246,0,'Ở CHUỘT');
+chuot(420,560,330);R(560,300,150,34,W,{r:8});R(710,310,30,14,NA,{r:0,w:3});L(558,317,512,350,I,8);
+T(124,576,604,60,'Tiêm noradrenaline',38,I,{b:1,c:1});
+R(124,648,292,130,HN);T(134,656,272,114,'Vào BLA: củng cố tăng',32,W,{b:1,c:1});R(436,648,292,130,'#C3C8C9');T(446,656,272,114,'Vào phần kế cận: không',32,I,{b:1,c:1});
+T(124,790,604,140,'Ở động vật, tác động của hormone căng thẳng lên trí nhớ đi qua hạnh nhân.',31,I);
+R(790,226,1034,440,W);dau(818,246,1,'Ở NGƯỜI');T(1030,242,770,56,'Uống propranolol, thuốc chẹn thụ thể beta',32,I,{b:1});
+nguoi(930,646,270);
+[['Truyện xúc động','nhớ giảm đáng kể',NA1],['Truyện trung tính','không đổi','#E3E8E9']].forEach(([a,b,f],i)=>{const x=1090+i*362;R(x,316,338,326,f);T(x+10,326,318,50,a,33,I,{b:1,c:1});T(x+10,580,318,54,b,32,I,{b:1,c:1});i?L(x+60,480,x+278,480,I,20):L(x+169,390,x+169,540,NA,26,{a:1,z:66})});
+R(790,694,1034,248,W);T(818,704,978,54,'Hình ảnh não: chỉ là tương quan',36,I,{b:1});T(818,762,978,170,'Mức hạnh nhân được cảm xúc kích hoạt lúc mã hóa tương quan chặt với việc nhớ lại về sau, cả chất liệu dễ chịu lẫn khó chịu. Tương quan không phải nhân quả.',31,I);

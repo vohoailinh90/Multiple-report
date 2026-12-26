@@ -1,0 +1,5 @@
+S('PAGE',44,I,C4,X4,'Ba điều rút ra, điều nào cũng kèm một chữ “nhưng”','Đọc từng hàng: điều các nguồn nói, rồi giới hạn của nó.','Nguồn: [S2][S4][S6][S14][S15][S16]',{k:1});
+const a=[['Cùng một cơ chế giúp nhớ chuyện xúc động và có thể góp phần giữ ký ức sang chấn.','“Có thể góp phần” không phải “luôn gây ra”.',NA1],['Ở sinh viên Duke, cảm xúc ban đầu mạnh dự báo triệu chứng PTSD (rối loạn stress sau sang chấn).','Tương quan trong một nhóm; không nói gì về một cá nhân.',W],['Có hướng thử thay đổi ký ức sang chấn: tái củng cố, tái hoạt hóa có đích khi ngủ (TMR).','Ở người: còn tranh luận\nhoặc lẫn lộn.',MK.g]];
+a.forEach(([t,b,f],i)=>{const y=226+i*204;R(96,y,1050,184,f,{r:12});so(120,y+52,i+1,X4,W,80);T(224,y+8,880,168,t,36,I,{b:1});
+R(1206,y,618,184,MK.y,{r:12});R(1104,y+60,146,64,I,{r:32,s:W});T(1104,y+60,146,64,'nhưng',31,W,{b:1,c:1});T(1268,y+8,536,168,b,34,I)});
+T(96,850,1728,84,'Bài nhằm hiểu cơ chế, không phải lời khuyên y tế. Mọi chuyện về rối loạn: xem bài L12.',36,W,{b:1,c:1});

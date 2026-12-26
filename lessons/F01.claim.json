@@ -1,7 +1,8 @@
 {
   "claimed_at": "2026-12-26T10:22:39Z",
-  "heartbeat_at": "2026-12-26T10:48:36Z",
+  "done_at": "2026-12-26T11:21:58Z",
+  "heartbeat_at": "2026-12-26T11:21:58Z",
   "id": "F01",
   "owner": "claude/lesson-F01",
-  "status": "doing"
+  "status": "done"
 }

@@ -173,13 +173,13 @@ Mỗi hiểu lầm dưới đây đi kèm điều nguồn nói. Chỉ những hi
 
 ## Nguồn tham khảo
 
-- [S1] Hove & Martinez, Biological Psychology (Revised Edition), mục 2.6 The Brain, 2024, https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-brain/
-- [S2] Hall, C. N., Introduction to Biological Psychology, chương 2 Exploring the brain, University of Sussex Library, 2023, https://openpress.sussex.ac.uk/introductiontobiologicalpsychology/chapter/exploring-the-brain-a-tour-of-the-structures-and-cells-of-the-nervous-system/
-- [S3] Betts, J. G. và cộng sự, Anatomy and Physiology 2e, mục 13.2 The Central Nervous System, OpenStax, 2022, https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system
-- [S4] NINDS, Brain Basics: Know Your Brain, https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain
-- [S5] Kanwisher, McDermott & Chun, The fusiform face area: a module in human extrastriate cortex specialized for face perception, J Neurosci, 1997, https://doi.org/10.1523/JNEUROSCI.17-11-04302.1997
-- [S6] Kanwisher & Yovel, The fusiform face area: a cortical region specialized for the perception of faces, Phil Trans R Soc B, 2006, https://doi.org/10.1098/rstb.2006.1934
-- [S7] Goodale & Milner, Separate visual pathways for perception and action, Trends Neurosci, 1992, https://doi.org/10.1016/0166-2236(92)90344-8
-- [S8] Hickok & Poeppel, The cortical organization of speech processing, Nat Rev Neurosci, 2007, https://doi.org/10.1038/nrn2113
-- [S9] Corbetta & Shulman, Control of goal-directed and stimulus-driven attention in the brain, Nat Rev Neurosci, 2002, https://doi.org/10.1038/nrn755
-- [S10] Penfield & Boldrey, Somatic motor and sensory representation in the cerebral cortex of man as studied by electrical stimulation, Brain, 1937, https://doi.org/10.1093/brain/60.4.389
+- [S1] [Hove & Martinez, Biological Psychology (Revised Edition), mục 2.6 The Brain, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/the-brain/)
+- [S2] [Hall, C. N., Introduction to Biological Psychology, chương 2 Exploring the brain, University of Sussex Library, 2023](https://openpress.sussex.ac.uk/introductiontobiologicalpsychology/chapter/exploring-the-brain-a-tour-of-the-structures-and-cells-of-the-nervous-system/)
+- [S3] [Betts, J. G. và cộng sự, Anatomy and Physiology 2e, mục 13.2 The Central Nervous System, OpenStax, 2022](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system)
+- [S4] [NINDS, Brain Basics: Know Your Brain](https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain)
+- [S5] [Kanwisher, McDermott & Chun, The fusiform face area: a module in human extrastriate cortex specialized for face perception, J Neurosci, 1997](https://doi.org/10.1523/JNEUROSCI.17-11-04302.1997)
+- [S6] [Kanwisher & Yovel, The fusiform face area: a cortical region specialized for the perception of faces, Phil Trans R Soc B, 2006](https://doi.org/10.1098/rstb.2006.1934)
+- [S7] [Goodale & Milner, Separate visual pathways for perception and action, Trends Neurosci, 1992](https://doi.org/10.1016/0166-2236%2892%2990344-8)
+- [S8] [Hickok & Poeppel, The cortical organization of speech processing, Nat Rev Neurosci, 2007](https://doi.org/10.1038/nrn2113)
+- [S9] [Corbetta & Shulman, Control of goal-directed and stimulus-driven attention in the brain, Nat Rev Neurosci, 2002](https://doi.org/10.1038/nrn755)
+- [S10] [Penfield & Boldrey, Somatic motor and sensory representation in the cerebral cortex of man as studied by electrical stimulation, Brain, 1937](https://doi.org/10.1093/brain/60.4.389)

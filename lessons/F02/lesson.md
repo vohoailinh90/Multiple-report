@@ -62,9 +62,9 @@ Ví dụ trong bảng do bài đặt ra để dễ hình dung, không phải ph�
 
 **Ý thức.** Freud dùng từ này theo nghĩa hẹp và đơn giản: điều đang có mặt và ta nhận biết nó [S2]. Ý thức giống một ô cửa nhỏ. Nội dung đi qua ô cửa liên tục, và cái vừa rời đi không biến mất.
 
-**Tiền ý thức.** Trong chương VII của *The Interpretation of Dreams* (Giải mộng), Freud gọi là tiền ý thức cái hệ thống mà các quá trình trong đó có thể tới được ý thức không bị giữ lại nữa, miễn là đủ một số điều kiện, chẳng hạn đủ mạnh và được chú ý [S1]. Trong bài năm 1912, ông dùng từ "foreconscious" cho ý này [S2]. "Tiền" ở đây nghĩa là "ở ngay trước". Nó không có nghĩa là "sơ khai" hay "kém hơn".
+**Tiền ý thức.** Trong chương VII của *The Interpretation of Dreams* (Giải mộng), Freud mô tả tiền ý thức như phần nằm ngay trước ý thức. Điều gì đã ở đó thì có thể vào ý thức mà không bị giữ lại nữa, miễn là đủ một số điều kiện, chẳng hạn đủ mạnh và được chú ý [S1]. Trong bài năm 1912, ông dùng từ "foreconscious" cho ý này [S2]. "Tiền" ở đây nghĩa là "ở ngay trước". Nó không có nghĩa là "sơ khai" hay "kém hơn".
 
-**Vô thức.** Cũng trong chương ấy, hệ thống vô thức nằm phía sau. Nó không vào thẳng được ý thức. Nó phải đi qua tiền ý thức, và trên đường đi, nó phải chịu biến đổi [S1]. Vì thế, theo mô hình, ta chỉ gặp vô thức dưới dạng đã đổi khác, chẳng hạn trong giấc mơ.
+**Vô thức.** Cũng trong chương ấy, hệ thống vô thức nằm phía sau tiền ý thức. Nó không vào thẳng được ý thức. Nó phải đi qua tiền ý thức, và trên đường đi, nó phải chịu biến đổi [S1]. Vì thế, theo mô hình, ta chỉ gặp vô thức dưới dạng đã đổi khác, chẳng hạn trong giấc mơ.
 
 **Một hình ảnh do chính Freud chọn: tráng ảnh.** Trước thời máy ảnh số, mỗi bức ảnh phải đi qua một tấm phim âm bản. Năm 1912, Freud viết rằng có thể ví quan hệ giữa hoạt động có ý thức và vô thức với việc làm ảnh: bức nào cũng qua giai đoạn âm bản, nhưng chỉ những âm bản được xét là đạt mới được in thành ảnh. Ông tự gọi đây là một phép so sánh thô nhưng không đến nỗi sai [S2].
 
@@ -72,12 +72,12 @@ Hình ảnh ấy cho ta ba điều dễ nhớ:
 
 - *Âm bản có trước.* Freud cho rằng mọi hoạt động tâm lý bắt đầu ở dạng vô thức; có cái dừng ở đó, có cái đi tiếp thành ý thức [S2].
 - *Có một trạm kiểm tra.* Ông gọi nó là sự kiểm duyệt (censorship) [S3].
-- *Ảnh chưa in khác với phim bị loại.* Cái đầu giống tiền ý thức: đã qua kiểm tra, chỉ chờ tới lượt. Cái sau giống phần bị dồn nén. Cách ghép chi tiết này là của bài.
+- *Ảnh chưa in khác với phim bị loại.* Cái đầu giống tiền ý thức: đã qua trạm chính, thường chỉ chờ tới lượt. Cái sau giống phần bị dồn nén. Cách ghép chi tiết này là của bài.
 
 **Quy luật riêng của hệ thống vô thức.** Theo Freud, vô thức không chỉ là một cái kho. Trong bài năm 1915, ông kể những nét riêng của nó [S3]:
 
 - không có mâu thuẫn: hai mong muốn trái nhau cùng tồn tại, không loại trừ nhau;
-- không có "không", không có nghi ngờ, không có mức độ chắc chắn;
+- không có phủ định (không biết nói "không"), không có nghi ngờ, không có mức chắc nhiều hay chắc ít;
 - trọng tâm có thể trượt từ ý này sang ý khác (di chuyển, displacement), hoặc nhiều ý dồn vào một (cô đặc, condensation);
 - không có trật tự thời gian;
 - không để ý tới thực tế bên ngoài.
@@ -86,7 +86,7 @@ Hình ảnh ấy cho ta ba điều dễ nhớ:
 
 **Ba miền không phải ba vùng não.** Freud nói rất rõ. Trong chương VII, ông viết rằng sẽ cẩn thận tránh xác định vị trí tâm lý theo nghĩa giải phẫu, và ví bộ máy tâm lý với một chiếc kính hiển vi hoặc máy ảnh: có những "vị trí" trong đó hình ảnh hình thành mà không có bộ phận nào nằm ở đấy [S1]. Năm 1915, ông nhắc lại: bản đồ tâm lý này hiện không liên quan gì tới giải phẫu [S3].
 
-Bạn có thể đã thấy hình **tảng băng**: phần nổi là ý thức, phần chìm là vô thức. Bài này chưa thấy hình ấy trong những văn bản Freud đã đọc, nên coi nó là cách minh họa về sau và không gán cho ông. Hình ấy còn dễ gây hiểu nhầm. Nó gợi ý một tỷ lệ phần trăm mà không ai đo, và một ranh giới chỉ do độ sâu. Trong mô hình của Freud, ranh giới quan trọng nằm ở chỗ có lực ngăn.
+Bạn có thể đã thấy hình **tảng băng**: phần nổi là ý thức, phần chìm là vô thức. Ba văn bản của Freud dùng làm nguồn cho bài này không nhắc tới hình ấy. Bài coi nó là cách minh họa về sau, không gán cho ông. Hình ấy còn dễ gây hiểu nhầm. Nó gợi ý một tỷ lệ phần trăm mà mô hình của Freud không hề đưa ra, và một ranh giới chỉ do độ sâu. Trong mô hình của Freud, ranh giới quan trọng nằm ở chỗ có lực ngăn.
 
 ## Hai lý do khiến một điều không được nhận biết
 
@@ -98,7 +98,7 @@ Khi một điều không nằm trong ý thức, câu hỏi tiếp theo là: vì 
 
 Bằng chứng ông đưa ra là cảm giác phải gắng sức. Khi thử đưa điều ấy vào ý thức, ta thấy có sự đẩy lùi; ở người bệnh, ông thấy dấu hiệu của sự chống cự (resistance) [S2]. Từ đó ông suy ra có những lực sống động đang ngăn lại. **Dồn nén** (repression), theo ông, không phải là hủy bỏ một ý. Đó là giữ nó không cho trở thành ý thức [S3].
 
-**Ví dụ Freud ưa dùng: mệnh lệnh sau thôi miên.** Một người bị thôi miên được ra lệnh: nửa giờ sau khi tỉnh, hãy làm một việc. Người ấy tỉnh dậy, không nhớ gì về lúc bị thôi miên. Đúng giờ, họ thấy muốn làm việc đó, và làm một cách có ý thức, nhưng không biết vì sao [S2]. Freud rút ra hai điều. Mệnh lệnh đã có mặt mà không được nhận biết. Và nó không nằm im: nó gây ra hành động. Một điều có thể vừa hoạt động vừa vô thức.
+**Ví dụ Freud nêu ra: mệnh lệnh sau thôi miên.** Một người bị thôi miên được ra lệnh: nửa giờ sau khi tỉnh, hãy làm một việc. Người ấy tỉnh dậy, không nhớ gì về lúc bị thôi miên. Đúng giờ, họ thấy muốn làm việc đó, và làm một cách có ý thức, nhưng không biết vì sao [S2]. Freud rút ra hai điều. Mệnh lệnh đã có mặt mà không được nhận biết. Và nó không nằm im: nó gây ra hành động. Một điều có thể vừa hoạt động vừa vô thức.
 
 Ví dụ này cho thấy sự ảnh hưởng ngoài nhận biết. Nó chưa cho thấy một *mong muốn bị dồn nén*. Mệnh lệnh do bác sĩ đưa vào, không phải ý nghĩ mà người ấy thấy khó chấp nhận. (Nhận xét của bài.)
 
@@ -119,15 +119,15 @@ Khả năng thứ năm cần được tôn trọng riêng. Không muốn kể l�
 
 Phần này mô tả mô hình của Freud, dựng lại từ hai bài năm 1912 và 1915 [S2][S3]. Đây là giả thuyết, không phải cơ chế đã được xác nhận cho mọi người.
 
-1. **Bắt đầu ở ngoài ý thức.** Một hoạt động tâm lý khởi đầu ở dạng vô thức.
+1. **Bắt đầu ở ngoài ý thức.** Theo Freud, một hoạt động tâm lý khởi đầu ở dạng vô thức, rồi mới có thể đi tiếp sang giai đoạn sau.
 2. **Gặp trạm kiểm tra.** Giữa hai giai đoạn có một sự xét duyệt, tức kiểm duyệt.
 3. **Rẽ hai đường.** Nếu qua được, nó vào hệ thống thứ hai và có thể trở thành ý thức khi đủ điều kiện: đó là tiền ý thức. Nếu bị từ chối, nó không được đi tiếp: đó là phần bị dồn nén.
 4. **Phần bị giữ vẫn hoạt động.** Nó tiếp tục gây ảnh hưởng, và một số ảnh hưởng tới được ý thức.
 5. **Quay lại dưới dạng đổi khác.** Ví dụ Freud hay dùng là giấc mơ. Những suy nghĩ còn lại của ban ngày gặp một xu hướng vô thức, mượn sức của nó, bị ngụy trang và bóp méo, rồi hiện ra trong lúc ngủ [S2].
 
-**Chỗ khác nhau giữa hai loại cửa.** Từ vô thức sang tiền ý thức là cửa có người gác nghiêm ngặt. Từ tiền ý thức sang ý thức thì dễ hơn nhiều. Freud để ngỏ khả năng ở cửa thứ hai cũng có một sự kiểm duyệt nào đó, nhưng vẫn đặt trạm nghiêm ngặt ở cửa thứ nhất [S3].
+**Chỗ khác nhau giữa hai loại cửa.** Trạm nghiêm ngặt nằm giữa vô thức và tiền ý thức. Đầu bài năm 1915, Freud mới chỉ để ngỏ khả năng có trạm thứ hai, giữa tiền ý thức và ý thức. Cuối bài, ông khẳng định có trạm ấy: một phần lớn của tiền ý thức bắt nguồn từ vô thức và còn bị xét thêm lần nữa; phần khác thì đi qua tự do. Dù vậy, theo ông, ranh giới quan trọng hơn vẫn là ranh giới đầu [S3].
 
-**"Vô thức" nào cũng do dồn nén sao?** Không. Nhắc lại câu của chính Freud: cái bị dồn nén chỉ là một phần của vô thức [S3].
+**"Vô thức" nào cũng do dồn nén sao?** Không. Theo nghĩa rộng, vô thức gồm cả những điều chỉ tạm vắng mặt, như một cái tên chưa ai hỏi tới. Phần bị dồn nén nằm trong đó chứ không phải là tất cả [S3].
 
 **Ông suy ra bằng cách nào?** Freud thừa nhận rằng ta chỉ biết vô thức sau khi nó đã được chuyển thành ý thức [S3]. Tức là không ai nhìn thấy trực tiếp tấm phim bị giữ lại. Người ta thấy tấm ảnh đã in, chỗ ngập ngừng, giấc mơ được kể lại, rồi suy ngược. Có một điểm mạnh và một điểm yếu ở đây.
 
@@ -141,6 +141,8 @@ Tranh luận về ký ức bị dồn nén đã được nhắc ở F01, và có
 ## Đừng trộn với id, ego, superego
 
 Freud có hai bản đồ, vẽ ở hai thời kỳ, để trả lời hai câu hỏi khác nhau.
+
+Nói thật ngắn, theo cách Boag tóm lại Freud [S7]: *id* (cái nó) là phần của những xung lực đòi được thỏa mãn; *ego* (cái tôi) là phần dàn xếp giữa các đòi hỏi ấy và thực tế; *superego* (cái siêu tôi) là phần quan sát, phê phán và cấm đoán.
 
 | | Bản đồ địa hình | Mô hình cấu trúc |
 |---|---|---|
@@ -175,19 +177,19 @@ Cả ba tình huống là **giả định**, do bài đặt ra. Không có ca b�
 **Tình huống 2 (vừa). Mật khẩu ở đầu ngón tay.** Hương gõ mật khẩu rất nhanh. Khi được hỏi từng ký tự, Hương phải tưởng tượng đang gõ mới đọc ra được.
 
 - *Mô tả:* làm được, nhưng khó nói thành lời.
-- *Miền phù hợp:* không nằm gọn trong ba miền. Đây là kỹ năng đã thành thói quen. Nghiên cứu nhận thức cho thấy kỹ năng luyện nhiều sẽ tự động hóa và không còn cần ý thức theo dõi [S4].
+- *Miền phù hợp:* không nằm gọn trong ba miền. Đây là kỹ năng đã thành thói quen. Nghiên cứu nhận thức cho thấy kỹ năng luyện nhiều sẽ được tự động hóa và diễn ra ngoài ý thức [S4].
 - *Suy quá mức:* "Hương đang giấu mình điều gì đó."
 - *Bài học:* không nhận biết được từng bước không có nghĩa là có ai ngăn lại.
 
-**Tình huống 3 (khó). Im lặng trong cuộc họp.** Quân ghi sẵn góp ý, nhưng nhiều lần không nói ra trước mặt sếp.
+**Tình huống 3 (khó). Quên hẹn hai lần.** Quân hai lần quên hẹn ăn tối với cùng một người bạn.
 
-- *Mô tả:* có ghi chú, không phát biểu, lặp lại nhiều lần.
-- *Giả thuyết động lực:* Quân giằng co giữa muốn được công nhận và sợ bị bác bỏ, mà không nhận ra.
-- *Giải thích thay thế:* sếp từng phạt người góp ý; cuộc họp luôn hết giờ; Quân biết rõ mình sợ và chọn im lặng; Quân gửi góp ý qua email.
-- *Cách phân biệt:* xem Quân có nói được khi sếp vắng mặt không; hỏi Quân, và cho phép không trả lời.
-- *Suy quá mức:* "Quân có vấn đề với người cha."
+- *Mô tả:* hai lần quên, cùng một người.
+- *Giả thuyết động lực:* Quân không muốn gặp mà không nhận ra điều đó.
+- *Giải thích thay thế:* Quân không ghi lịch; hai tuần ấy quá bận; Quân biết mình ngại gặp nhưng không tiện nói.
+- *Cách phân biệt:* xem Quân có quên hẹn với người khác không, và khi ghi lịch thì còn quên không; hỏi Quân, và cho phép không trả lời.
+- *Suy quá mức:* "Quên tức là trong lòng ghét bạn."
 
-Hãy để ý: nếu nguyên nhân nằm ở cách điều hành cuộc họp, việc đi tìm "xung đột trong lòng Quân" sẽ khiến ta sửa sai chỗ.
+Hãy để ý: nếu nguyên nhân chỉ là không ghi lịch, việc đi tìm "xung đột trong lòng Quân" sẽ khiến ta sửa sai chỗ.
 
 **Từ dễ tới khó, điều gì thay đổi?** Ở tình huống 1, ta kiểm được ngay: hỏi là biết. Ở tình huống 2, ta kiểm được bằng cách so sánh lúc gõ và lúc đọc. Ở tình huống 3, giả thuyết nói về một điều không ai thấy, nên cần nhiều thông tin hơn, và cần khiêm tốn hơn.
 
@@ -218,8 +220,8 @@ Ca này không dẫn tới chẩn đoán hay lời khuyên trị liệu nào. N�
 
 **Một từ khác, một câu hỏi khác.** Năm 1987, nhà tâm lý học John Kihlstrom công bố trên *Science* bài tổng quan về **vô thức nhận thức** (cognitive unconscious). Theo tóm tắt của bài, có hai nhóm hiện tượng chính [S4]:
 
-- kỹ năng được luyện tập tới mức tự động, nên không còn cần ý thức;
-- những sự kiện vẫn ảnh hưởng tới tâm trí dù người ta không tri giác hoặc không nhớ được chúng một cách có ý thức. Bằng chứng đến từ nghiên cứu về tri giác dưới ngưỡng, trí nhớ ẩn (implicit memory) và thôi miên.
+- kỹ năng được luyện tập tới mức tự động, nhờ đó diễn ra ngoài ý thức;
+- những sự kiện vẫn ảnh hưởng tới tâm trí dù người ta không tri giác hoặc không nhớ được chúng một cách có ý thức. Bằng chứng đến từ nghiên cứu về tri giác dưới ngưỡng (hình hoặc chữ lóe quá nhanh để kịp thấy rõ), trí nhớ ẩn (implicit memory: chuyện cũ vẫn ảnh hưởng tới ta dù ta không nhớ ra nó) và thôi miên.
 
 Ở đây không cần tới mong muốn khó chấp nhận hay lực dồn nén. Bộ não làm nhiều việc mà không báo cáo lên ý thức, đơn giản vì nó hoạt động như vậy.
 
@@ -240,9 +242,9 @@ Kiefer và Kammer (2024) xem lại các nghiên cứu về nhận biết thị g
 
 Một tổng quan năm 2025 cũng nói rằng việc chứng minh có tri giác mà không nhận biết khó hơn người ta từng nghĩ. Một lý do là câu hỏi có thể đến quá muộn: người tham gia đã kịp quên điều vừa thoáng thấy [S9].
 
-**Một ví dụ hẹp: ngữ pháp dưới ngưỡng.** Có những thí nghiệm cho một từ lóe lên rất nhanh, bị che đi, rồi xem nó có giúp xử lý ngữ pháp của từ kế tiếp không. Hernández-Gutiérrez và cộng sự (2025) phân tích gộp các thí nghiệm này. Họ thấy phép thử có lực thống kê thấp, và người tham gia nhận biết những từ "dưới ngưỡng" tốt hơn mức may rủi. Vì vậy họ nghi ngờ kết luận trước đây rằng xử lý ngữ pháp ở đây diễn ra hoàn toàn ngoài nhận biết [S6].
+**Một ví dụ hẹp: ngữ pháp dưới ngưỡng.** Có những thí nghiệm cho một từ lóe lên rất nhanh, bị che đi, rồi xem nó có giúp xử lý ngữ pháp của từ kế tiếp không. Hernández-Gutiérrez và cộng sự (2025) gộp số liệu của 16 thí nghiệm như vậy (phân tích gộp). Họ thấy hai điều. Phép thử trong từng thí nghiệm thường quá yếu để phát hiện một khác biệt nhỏ. Và khi gộp lại, người tham gia đoán về những từ tưởng là "không thấy được" đúng hơn mức may rủi. Vì vậy họ nghi ngờ kết luận trước đây rằng xử lý ngữ pháp ở đây diễn ra hoàn toàn ngoài nhận biết [S6].
 
-Kết quả này chỉ nói về một loại nhiệm vụ. Các tác giả cũng lưu ý rằng 16 thí nghiệm được gộp chỉ đến từ bốn nghiên cứu [S6]. Không thể từ đó kết luận "không có xử lý vô thức nào cả". Cũng không thể lấy nó làm bằng chứng về Freud: thí nghiệm đo ngữ pháp, không đo mong muốn.
+Kết quả này chỉ nói về một loại nhiệm vụ. Các tác giả cũng lưu ý rằng 16 thí nghiệm ấy chỉ đến từ bốn nghiên cứu [S6]. Không thể từ đó kết luận "không có xử lý vô thức nào cả". Cũng không thể lấy nó làm bằng chứng về Freud: thí nghiệm đo ngữ pháp, không đo mong muốn.
 
 **Thử hiểu một con số.** Giả sử một người đoán đúng 11 trên 20 lượt, mỗi lượt có hai lựa chọn. Chỉ nhỉnh hơn một nửa, vậy là không thấy gì? Chưa chắc: 20 lượt quá ít để phân biệt "đoán mò" với "thấy lờ mờ". Con số này do bài đặt ra. Nhưng nó cho thấy vì sao "chúng tôi không tìm thấy dấu hiệu nhận biết" khác với "chắc chắn không có nhận biết".
 
@@ -259,11 +261,11 @@ Ba mức này là cách xếp của bài, dựa trên các nguồn đã nêu.
 ## Những hiểu lầm thường gặp
 
 1. **"Không nghĩ tới tức là dồn nén."** Phần lớn điều ta biết đang ở trạng thái tiềm ẩn [S3]. Đó là chuyện bình thường.
-2. **"Tiền ý thức là vô thức yếu hơn."** Khác nhau ở chỗ có lực ngăn hay không, không phải ở độ mạnh [S2].
+2. **"Tiền ý thức là vô thức yếu hơn."** Điểm quyết định là có lực ngăn hay không. Điều tiền ý thức khi đủ mạnh thì vào được ý thức. Điều vô thức thì dù mạnh vẫn bị giữ lại [S2].
 3. **"Vô thức nằm ở một vùng não."** Freud nói rõ bản đồ của ông không phải bản đồ giải phẫu [S1][S3].
 4. **"Ego là ý thức, id là vô thức."** Một phần hoạt động của ego cũng vô thức [S7].
 5. **"Khoa học đã chứng minh vô thức, vậy Freud đúng."** Các nghiên cứu về kỹ năng, tri giác và trí nhớ ẩn không đo mong muốn bị dồn nén.
-6. **"95% tâm trí là vô thức."** Những con số kiểu này cần hỏi lại: 95% của cái gì, đo bằng cách nào? Các nguồn của bài không cho phép vẽ tâm trí thành một tỷ lệ như vậy.
+6. **"95% tâm trí là vô thức."** Hãy hỏi: 95% của cái gì? Con số này có trong [S8], nhưng ở đó nó nói về các hoạt động có mục đích được thực hiện tự động, dẫn lại từ một bài khác. Nó không đo "tâm trí", và không nói về mong muốn bị dồn nén.
 7. **"Người ngoài biết vô thức của tôi rõ hơn tôi."** Người ngoài có thể thấy điều bạn không thấy. Họ cũng có thể đoán sai. Lời giải thích của họ vẫn là giả thuyết.
 
 ## Điều cần nhớ
@@ -278,9 +280,9 @@ Ba mức này là cách xếp của bài, dựa trên các nguồn đã nêu.
 
 ## Tự kiểm tra
 
-**Câu 1. Được hỏi tên trường tiểu học, bạn nhớ ra ngay. Trước lúc được hỏi, cái tên ấy ở miền nào?**
+**Câu 1. Bạn bấm mã mở khóa điện thoại rất nhanh, nhưng phải nhìn bàn phím mới đọc được từng số. Đây có phải tiền ý thức không?**
 
-*Đáp án:* Tiền ý thức. Nó không có trong ý thức nhưng vào được khi có gợi ý, không gặp lực cản. Ví dụ này minh họa khái niệm, không chứng minh cả mô hình.
+*Đáp án:* Không nằm gọn trong ba miền. Đây là kỹ năng đã tự động hóa: làm được nhưng khó nói thành lời. Không có dấu hiệu nào cho thấy có lực ngăn.
 
 **Câu 2. "Cái gì không được nhận biết thì bị dồn nén." Câu này sai ở đâu?**
 

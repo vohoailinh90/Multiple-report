@@ -1,0 +1,10 @@
+S('PAGE',15,NEN,C2,X2,'Giả thuyết monoamine: năm mốc trong tài liệu','Monoamine: nhóm chất gồm serotonin và noradrenaline. Chỉ là các mốc bài đã đọc.','Nguồn: [S2][S5][S6][S7][S8]. Khoảng cách giữa các mốc không theo tỷ lệ');
+L(96,586,450,586,I,12);L(500,586,1800,586,I,12,{a:1,z:36});L(452,612,472,560,I,7);L(478,612,498,560,I,7);
+const k=(x,u,c,n,t,w,f=W)=>{const y=u?226:646,h=u?296:270;L(x,u?522:586,x,u?586:646,c,8);E(x-20,566,40,40,c);R(x-w/2,y,w,h,f,{sh:8});T(x-w/2+20,y+12,w-40,60,n,40,c,{b:1});T(x-w/2+20,y+76,w-40,h-86,t,30,I,{t:1})};
+k(316,1,X1,'Thập niên 1950','Tình cờ: thuốc ức chế monoamine oxidase (MAOI) dùng cho bệnh nhân lao, tâm trạng trầm của họ cũng cải thiện [S2]',440);
+k(640,0,AT,'2012','Duman và Aghajanian đề xuất giả thuyết sinh khớp thần kinh [S8]',400);
+k(960,1,VT,'2017','Harmer, Duman và Cowen: độ trễ thách thức cách giải thích chỉ bằng chất dẫn truyền [S7]',430);
+k(1230,0,ST,'2022','Moncrieff và cộng sự: tổng quan hệ thống về giả thuyết serotonin [S5]',400);
+k(1600,1,HN,'2023','Jauhar, Cowen và Browning tóm tắt bằng chứng quanh serotonin và trầm cảm [S6]',440);
+tem(1460,646,1,'ĐANG TRANH LUẬN');T(1460,706,364,190,'Giáo trình: “cơ chế chính xác vẫn đang được nghiên cứu” [S2]',31,I,{b:1,t:1});
+tem(96,646,0);T(96,706,320,190,'Thuốc làm đổi\nhoạt động chất\ndẫn truyền [S2]',31,I,{b:1,t:1});

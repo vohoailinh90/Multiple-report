@@ -185,21 +185,21 @@ Bài này nhằm hiểu cơ chế, không phải lời khuyên y tế hay tâm l
 
 ## Nguồn tham khảo
 
-- [S1] Hove & Martinez, Biological Psychology (bản sửa đổi), mục 12.1 Biopsychology of Psychological Disorders Overview, 2024, https://rotel.pressbooks.pub/biologicalpsychology/chapter/biopsychology-of-psychological-disorders-overview/
-- [S2] Hove & Martinez, Biological Psychology, mục 12.3 Mood Disorders: Depression and Bipolar Disorder, 2024, https://rotel.pressbooks.pub/biologicalpsychology/chapter/mood-disorders-depression-and-bipolar-disorder/
-- [S3] Hove & Martinez, Biological Psychology, mục 12.4 Anxiety, 2024, https://rotel.pressbooks.pub/biologicalpsychology/chapter/anxiety/
-- [S4] Hove & Martinez, Biological Psychology, mục 12.6 Post-Traumatic Stress Disorder, 2024, https://rotel.pressbooks.pub/biologicalpsychology/chapter/post-traumatic-stress-disorder/
-- [S5] Moncrieff, Cooper, Stockmann, Amendola và cộng sự, The serotonin theory of depression: a systematic umbrella review of the evidence, Molecular Psychiatry, 2022, https://doi.org/10.1038/s41380-022-01661-0
-- [S6] Jauhar, Cowen, Browning, Fifty years on: Serotonin and depression, Journal of Psychopharmacology, 2023, https://doi.org/10.1177/02698811231161813
-- [S7] Harmer, Duman, Cowen, How do antidepressants work? New perspectives for refining future treatment approaches, The Lancet Psychiatry, 2017, https://doi.org/10.1016/S2215-0366(17)30015-9
-- [S8] Duman, Aghajanian, Synaptic dysfunction in depression: potential therapeutic targets, Science, 2012, https://doi.org/10.1126/science.1222939
-- [S9] Price, Drevets, Neurocircuitry of mood disorders, Neuropsychopharmacology, 2010, https://doi.org/10.1038/npp.2009.104
-- [S10] Phillips, Swartz, A critical appraisal of neuroimaging studies of bipolar disorder, American Journal of Psychiatry, 2014, https://doi.org/10.1176/appi.ajp.2014.13081008
-- [S11] Etkin, Wager, Functional neuroimaging of anxiety: a meta-analysis of emotional processing in PTSD, social anxiety disorder, and specific phobia, American Journal of Psychiatry, 2007, https://doi.org/10.1176/appi.ajp.2007.07030504
-- [S12] Shin, Liberzon, The neurocircuitry of fear, stress, and anxiety disorders, Neuropsychopharmacology, 2010, https://doi.org/10.1038/npp.2009.83
-- [S13] Gauthier, Nuss, Anxiety disorders and GABA neurotransmission: a disturbance of modulation, Neuropsychiatric Disease and Treatment, 2015, https://doi.org/10.2147/NDT.S58841
-- [S14] Shin, Rauch, Pitman, Amygdala, medial prefrontal cortex, and hippocampal function in PTSD, Annals of the New York Academy of Sciences, 2006, https://doi.org/10.1196/annals.1364.007
-- [S15] Rauch, Shin, Phelps, Neurocircuitry models of posttraumatic stress disorder and extinction: human neuroimaging research, Biological Psychiatry, 2006, https://doi.org/10.1016/j.biopsych.2006.06.004
-- [S16] Kessler, Berglund, Demler, Jin và cộng sự, Lifetime prevalence and age-of-onset distributions of DSM-IV disorders in the National Comorbidity Survey Replication, Archives of General Psychiatry, 2005, https://doi.org/10.1001/archpsyc.62.6.593
-- [S17] World Health Organization, Depressive disorder (depression), trang thông tin, https://www.who.int/news-room/fact-sheets/detail/depression
-- [S18] National Institute of Mental Health, Post-Traumatic Stress Disorder (PTSD), trang thông tin, https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd
+- [S1] [Hove & Martinez, Biological Psychology (bản sửa đổi), mục 12.1 Biopsychology of Psychological Disorders Overview, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/biopsychology-of-psychological-disorders-overview/)
+- [S2] [Hove & Martinez, Biological Psychology, mục 12.3 Mood Disorders: Depression and Bipolar Disorder, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/mood-disorders-depression-and-bipolar-disorder/)
+- [S3] [Hove & Martinez, Biological Psychology, mục 12.4 Anxiety, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/anxiety/)
+- [S4] [Hove & Martinez, Biological Psychology, mục 12.6 Post-Traumatic Stress Disorder, 2024](https://rotel.pressbooks.pub/biologicalpsychology/chapter/post-traumatic-stress-disorder/)
+- [S5] [Moncrieff, Cooper, Stockmann, Amendola và cộng sự, The serotonin theory of depression: a systematic umbrella review of the evidence, Molecular Psychiatry, 2022](https://doi.org/10.1038/s41380-022-01661-0)
+- [S6] [Jauhar, Cowen, Browning, Fifty years on: Serotonin and depression, Journal of Psychopharmacology, 2023](https://doi.org/10.1177/02698811231161813)
+- [S7] [Harmer, Duman, Cowen, How do antidepressants work? New perspectives for refining future treatment approaches, The Lancet Psychiatry, 2017](https://doi.org/10.1016/S2215-0366%2817%2930015-9)
+- [S8] [Duman, Aghajanian, Synaptic dysfunction in depression: potential therapeutic targets, Science, 2012](https://doi.org/10.1126/science.1222939)
+- [S9] [Price, Drevets, Neurocircuitry of mood disorders, Neuropsychopharmacology, 2010](https://doi.org/10.1038/npp.2009.104)
+- [S10] [Phillips, Swartz, A critical appraisal of neuroimaging studies of bipolar disorder, American Journal of Psychiatry, 2014](https://doi.org/10.1176/appi.ajp.2014.13081008)
+- [S11] [Etkin, Wager, Functional neuroimaging of anxiety: a meta-analysis of emotional processing in PTSD, social anxiety disorder, and specific phobia, American Journal of Psychiatry, 2007](https://doi.org/10.1176/appi.ajp.2007.07030504)
+- [S12] [Shin, Liberzon, The neurocircuitry of fear, stress, and anxiety disorders, Neuropsychopharmacology, 2010](https://doi.org/10.1038/npp.2009.83)
+- [S13] [Gauthier, Nuss, Anxiety disorders and GABA neurotransmission: a disturbance of modulation, Neuropsychiatric Disease and Treatment, 2015](https://doi.org/10.2147/NDT.S58841)
+- [S14] [Shin, Rauch, Pitman, Amygdala, medial prefrontal cortex, and hippocampal function in PTSD, Annals of the New York Academy of Sciences, 2006](https://doi.org/10.1196/annals.1364.007)
+- [S15] [Rauch, Shin, Phelps, Neurocircuitry models of posttraumatic stress disorder and extinction: human neuroimaging research, Biological Psychiatry, 2006](https://doi.org/10.1016/j.biopsych.2006.06.004)
+- [S16] [Kessler, Berglund, Demler, Jin và cộng sự, Lifetime prevalence and age-of-onset distributions of DSM-IV disorders in the National Comorbidity Survey Replication, Archives of General Psychiatry, 2005](https://doi.org/10.1001/archpsyc.62.6.593)
+- [S17] [World Health Organization, Depressive disorder (depression), trang thông tin](https://www.who.int/news-room/fact-sheets/detail/depression)
+- [S18] [National Institute of Mental Health, Post-Traumatic Stress Disorder (PTSD), trang thông tin](https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd)

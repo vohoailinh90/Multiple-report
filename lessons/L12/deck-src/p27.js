@@ -1,0 +1,12 @@
+S('PAGE',27,NEN,C3,X3,'Đường ra cơ thể: hai nhánh hệ thần kinh tự chủ','Dùng để hình dung đường tín hiệu từ thân não. Ghép hình này với lo âu là của người viết.','Nguồn: [S3]. Hình lấy từ chương khác của giáo trình');
+R(610,222,700,720,W);M(626,240,668,684,'file_3WEEWANB7J8M5T67W75QDX9SSR',{s:W,w:0,r:0,fit:'contain'});
+R(96,222,440,720,SAN);T(120,236,392,60,'Đối giao cảm',38,W,{b:1});T(120,296,392,40,'Parasympathetic',28,W);
+B(120,346,392,64,W,'Chậm nhịp tim',33);B(120,424,392,64,W,'Co phế quản',33);
+L(540,380,616,380,SAN,10,{a:1,z:26});L(540,456,616,428,SAN,10,{a:1,z:26});
+R(1384,222,440,720,X1);T(1408,236,392,60,'Giao cảm',38,W,{b:1});T(1408,296,392,40,'Sympathetic',28,W);
+B(1408,346,392,64,W,'Tăng nhịp tim',33);B(1408,424,392,64,W,'Giãn phế quản',33);
+L(1380,378,1264,374,X1,10,{a:1,z:26});L(1380,456,1238,408,X1,10,{a:1,z:26});
+T(120,520,392,250,'Giáo trình: nhân trung tâm của hạnh nhân nối với cấu trúc thân não điều khiển hô hấp và nhịp tim [S3].',32,W,{t:1});
+T(1408,520,392,250,'Hình không vẽ hạnh nhân, cũng không vẽ riêng cơn hoảng loạn.',32,W,{t:1});
+nv(1,316,926,170,{g:W});
+T(1408,776,400,156,'Hình: OpenStax, CC BY-NC-SA theo sách; Hove & Martinez, Hình 4 (chương 2).',24,W);

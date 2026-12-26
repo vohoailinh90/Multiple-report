@@ -1,0 +1,11 @@
+S('PAGE',22,DEM,C2,X2,'Một mô hình: hai mạch lệch song song','Mô hình tổng hợp của Phillips và Swartz về rối loạn lưỡng cực.','Nguồn: [S10]',{k:1});
+tem(1584,164,1);
+R(96,226,846,400,VT1);T(120,240,800,50,'Mạch xử lý và điều hòa cảm xúc, hai bên não',32,I,{b:1});
+[[2,240,VT,'Vỏ trước trán,\nnhất là bụng-bên'],[0,520,'#8A5A00','Hải mã'],[1,790,HN,'Hạnh nhân']].forEach(([n,x,c,t])=>{nv(n,x,510,190);T(x-130,520,260,90,t,29,c,{b:1,c:1})});L(330,420,430,420,I,9);L(610,420,700,420,I,9);
+R(978,226,846,400,ST1);T(1002,240,800,50,'Mạch thưởng bên trái, “quá hoạt động”',32,I,{b:1});
+[['Thể vân bụng',1116,350],['Vỏ bụng-bên',1400,470],['Vỏ ổ mắt',1684,350]].forEach(([t,x,y],i,q)=>{if(i)L(q[i-1][1],q[i-1][2]+40,x,y+40,I,9)});
+[['Thể vân bụng',1116,350],['Vỏ bụng-bên',1400,470],['Vỏ ổ mắt',1684,350]].forEach(([t,x,y])=>B(x-116,y,232,84,ST,t,28,W));
+L(519,644,700,692,NG,14,{a:1,z:38});L(1401,644,1220,692,NG,14,{a:1,z:38});
+B(470,706,980,96,NG,'Lệch cảm xúc, tăng nhạy cảm với phần thưởng',36);
+T(96,824,1250,120,'Về cấu trúc: chất xám giảm ở vỏ trước trán, vỏ thái dương, hạnh nhân, hải mã; chất trắng nối trước trán với vùng dưới vỏ giảm chỉ số nguyên vẹn.',30,W);
+R(1390,824,434,118,SAN,{s:'#8FB4C2'});T(1406,830,402,106,'Hai tác giả nhận: các nghiên cứu còn nhiều hạn chế',29,W,{b:1});

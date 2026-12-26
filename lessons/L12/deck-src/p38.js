@@ -1,4 +1,4 @@
-S('PAGE',38,DEM,C4,X4,'Liệu pháp tâm lý: sửa cách nghĩ, dập tắt sợ','Mô tả cơ chế được đề xuất, không khuyến nghị.','Nguồn: [S2][S3][S4]. Dập tắt sợ và tái củng cố: bài L11',{k:1});
+S('PAGE',38,DEM,C4,X4,'Liệu pháp tâm lý: suy nghĩ, hành vi, liên kết sợ','Mô tả cơ chế được đề xuất, không khuyến nghị; đừng tự thử ở nhà.','Nguồn: [S2][S3][S4]. Dập tắt sợ và tái củng cố: bài L11',{k:1});
 R(96,226,700,716,W);T(120,240,652,90,'Liệu pháp nhận thức hành vi (CBT):\nmột tam giác',34,X4,{b:1});
 PP([446,410,226,680,666,680,446,410],X4,14);
 [['Suy nghĩ',446,400],['Hành vi',236,680],['Cảm xúc',656,680]].forEach(([t,x,y])=>B(x-110,y-44,220,88,X4,t,34,W));nguoi(446,640,120,'#A9B2E0');

@@ -1,4 +1,4 @@
-S('PAGE',20,DEM,C2,X2,'Phiếu 2 · Rối loạn lưỡng cực: hưng cảm là đặc trưng','Bipolar disorder. Hưng cảm (mania): trạng thái phấn khích và kích động quá mức.','Nguồn: [S2][S10]. fMRI: chụp cộng hưởng từ chức năng. Đường khí sắc là minh họa',{k:1});
+S('PAGE',20,DEM,C2,X2,'Phiếu 2 · Rối loạn lưỡng cực: hưng cảm là đặc trưng','Bipolar disorder. Hưng cảm (mania): trạng thái phấn khích và kích động quá mức.','Nguồn: [S2][S10]. fMRI: chụp cộng hưởng từ chức năng. Đường minh họa, không để tự chẩn đoán',{k:1});
 R(96,236,436,706,SAN);T(116,250,396,50,'Khí sắc theo thời gian',30,W,{b:1,c:1});
 const g=(y,t,q)=>{R(116,y,396,276,W,{r:10});T(130,y+8,368,44,t,30,I,{b:1});L(136,y+166,492,166+y,'#9DB4BE',4);PP(q.map((v,i)=>i%2?y+v:v),X2,9)};
 g(312,'Lưỡng cực I',[140,166,200,166,250,76,330,76,380,166,488,166]);g(610,'Lưỡng cực II',[140,166,180,166,215,126,265,126,300,166,340,166,380,240,440,240,488,166]);

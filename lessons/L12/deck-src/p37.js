@@ -8,4 +8,4 @@ E(540,360,96,70,'#8FA8AC');xx(566,372,44,'#B3301E',10);so(640,316,2,X4);
 R(240,684,46,100,AT,{r:10});R(318,684,46,100,AT,{r:10});L(302,640,302,800,'#1D4FB8',9,{a:1,z:26});T(104,610,184,56,'ion chloride',28,'#1D4FB8',{b:1,r:1});so(386,700,3,X4);
 L(560,790,720,790,I,8);L(640,790,640,740,I,8);E(566,752,34,34,NG,{w:4});E(684,752,34,34,AT,{w:4});so(752,730,4,X4);
 [['Chặn thu hồi','SSRI: serotonin. Thuốc ba vòng: cả serotonin và noradrenaline [S2]'],['Chặn enzyme dọn dẹp','MAOI: noradrenaline, serotonin, dopamine tăng lên [S2]'],['Gắn vào thụ thể GABA-A','Benzodiazepine: ion chloride vào nơron, nơron khó phát xung hơn; hạnh nhân đáp ứng ít hơn [S3]'],['Ổn định khí sắc','Giảm dẫn truyền kích thích, tăng dẫn truyền ức chế [S2]']].forEach(([a,b],i)=>{const y=226+i*150;R(936,y,888,136,W,{r:12});so(954,y+36,i+1,X4);T(1034,y+6,770,46,a,32,X4,{b:1});T(1034,y+50,776,80,b,28)});
-B(936,830,888,112,NG,'Vì sao tác dụng cần vài tuần: vẫn chưa được giải thích hết [S2][S7]',33);
+B(936,830,888,112,NG,'Nhóm chặn thu hồi: vì sao tác dụng\ncần vài tuần, vẫn chưa giải thích hết [S2][S7]',33);

@@ -66,12 +66,12 @@
       "layout": "numbered-rows",
       "tone": "light",
       "bullets": [
-        "Giáo khoa: điều giáo trình nêu; ví dụ tiêu chí chẩn đoán PTSD [S4]",
+        "Giáo khoa: điều giáo trình trình bày như kiến thức nền; ví dụ tiêu chí chẩn đoán PTSD [S4]",
         "Giả thuyết, đang tranh luận: có nguồn nhưng chưa chắc, bài nói rõ ai tranh luận; ví dụ “trầm cảm do thiếu serotonin” [S5][S6]",
         "Suy luận của người viết: ý nối, không gắn nguồn; ví dụ gộp ba rối loạn thành một mẫu chung",
         "Nhãn cách đo: ở nhóm, ở động vật, so sánh"
       ],
-      "notes": "Ba con tem này theo bạn suốt bài. Tem xanh lá có hình quyển sách là giáo khoa: điều giáo trình nêu. Tem xám có hai mũi tên ngược chiều là giả thuyết hoặc đang tranh luận: có nguồn hẳn hoi nhưng chưa chắc, và bài nói rõ ai tranh luận. Tem vàng có dấu hỏi là suy luận của người viết: ý nối do bài tự đưa ra, không gắn nguồn. Ngoài tem, còn có nhãn bo tròn cho biết cách đo: đo ở nhóm người, đo ở động vật, hay chỉ là hình so sánh đời thường. Chỗ dễ nhầm: một ý có trích dẫn vẫn có thể là giả thuyết. Con số trong ngoặc vuông chỉ cho biết ai nói, không cho biết ý đó chắc đến đâu.",
+      "notes": "Ba con tem này theo bạn suốt bài. Tem xanh lá có hình quyển sách là giáo khoa: điều giáo trình trình bày như kiến thức nền. Tem xám có hai mũi tên ngược chiều là giả thuyết hoặc đang tranh luận: có nguồn hẳn hoi nhưng chưa chắc, và bài nói rõ ai tranh luận. Tem vàng có dấu hỏi là suy luận của người viết: ý nối do bài tự đưa ra, không gắn nguồn. Ngoài tem, còn có nhãn bo tròn cho biết cách đo: đo ở nhóm người, đo ở động vật, hay chỉ là hình so sánh đời thường. Chỗ dễ nhầm: một ý có trích dẫn vẫn có thể là giả thuyết. Con số trong ngoặc vuông chỉ cho biết ai nói, không cho biết ý đó chắc đến đâu.",
       "chapter": "Rối loạn tâm lý ở mức cơ chế"
     },
     {
@@ -304,7 +304,7 @@
       "bullets": [
         "Giáo trình: hoạt động thấp của serotonin và noradrenaline “từ lâu được ghi nhận” là yếu tố góp phần; cơ chế vẫn đang được nghiên cứu [S2]",
         "Moncrieff và cộng sự, 2022: “không cho thấy bằng chứng nhất quán”; không ủng hộ ý trầm cảm do serotonin thấp gây ra [S5]",
-        "Jauhar, Cowen, Browning, 2023: “một số tác giả” nghi ngờ giả thuyết; rồi tóm tắt bằng chứng; bản tóm tắt không nêu kết luận [S6]",
+        "Jauhar, Cowen, Browning, 2023: ghi nhận “một số tác giả” nghi ngờ giả thuyết, rồi tóm tắt bằng chứng; bản tóm tắt không nêu kết luận [S6]",
         "Giáo khoa: thuốc làm đổi hoạt động chất dẫn truyền [S2]",
         "Giả thuyết: “trầm cảm do thiếu serotonin” [S5][S6]"
       ],
@@ -340,7 +340,7 @@
       "bullets": [
         "Giả thuyết serotonin thấp đang có tranh luận công khai trong tài liệu.",
         "Moncrieff và cộng sự, 2022; Jauhar, Cowen, Browning, 2023",
-        "Ai cần chi tiết nên đọc nguồn gốc."
+        "Đây không phải lý do để tự đổi hay tự ngừng thuốc."
       ],
       "notes": "Hai người cùng chĩa ống kính vào một đám mây. Hình muốn nói: họ nhìn cùng một câu hỏi, và bài này không đứng ra phân xử. Giả thuyết serotonin thấp đang có tranh luận công khai trong tài liệu khoa học. Ví dụ bài đã đọc là tổng quan của Moncrieff và cộng sự năm 2022, cùng tổng quan tường thuật của Jauhar, Cowen và Browning năm 2023. Với bài thứ hai, người viết chỉ đọc phần tóm tắt, và phần đó không nêu kết luận, nên bài không gán cho họ một kết luận nào. Nếu bạn muốn biết chi tiết, trang nguồn ở cuối có liên kết tới cả hai. Chỗ dễ nhầm: tranh luận về một giả thuyết hóa học không đồng nghĩa với kết luận về bất cứ phương pháp điều trị nào.",
       "chapter": "Trầm cảm và lưỡng cực"
@@ -417,7 +417,7 @@
       "chapter": "Trầm cảm và lưỡng cực"
     },
     {
-      "title": "Phiếu 3 · Lo âu: ai cũng có, khi nào là rối loạn?",
+      "title": "Phiếu 3 · Rối loạn lo âu: khác lo âu hằng ngày",
       "section": "Lo âu: hạnh nhân, vỏ trước trán và GABA",
       "sources": [
         "S3",
@@ -434,7 +434,7 @@
         "Gen và môi trường: tính di truyền vừa phải, khoảng 30–40%, ước tính cho quần thể [S3]",
         "Đừng hiểu nhầm: chưa rõ khác biệt ở não là dấu hiệu mắc phải hay yếu tố có từ trước [S12]"
       ],
-      "notes": "Lo âu là trạng thái khí sắc tiêu cực kèm triệu chứng cơ thể như tim đập nhanh, căng cơ, bất an và lo về tương lai; ai cũng có lo âu hằng ngày. Rối loạn lo âu là lo sợ quá mức và dai dẳng cùng các rối loạn hành vi liên quan. Giáo trình kể các dạng thường gặp: lo âu lan tỏa, ám sợ cụ thể, sợ khoảng trống, lo âu xã hội và rối loạn hoảng sợ. Trên hình, hạnh nhân giữ chiếc chuông và vỏ trước trán giữ cần chỉnh; đó là so sánh sẽ dùng ở các trang sau. Hai cột đo là minh họa cho trung bình của nhóm. Tính di truyền khoảng 30–40% thấp hơn lưỡng cực hay tâm thần phân liệt, và là ước tính cho quần thể, không phải cho một người.",
+      "notes": "Lo âu là trạng thái khí sắc tiêu cực kèm triệu chứng cơ thể như tim đập nhanh, căng cơ, bất an và lo về tương lai; ai cũng có lo âu hằng ngày. Rối loạn lo âu là lo sợ quá mức và dai dẳng cùng các rối loạn hành vi liên quan. Giáo trình kể các dạng thường gặp: lo âu lan tỏa, ám sợ cụ thể, sợ khoảng trống, lo âu xã hội và rối loạn hoảng sợ. Trên hình, hạnh nhân giữ chiếc chuông và vỏ trước trán giữ cần chỉnh; đó là so sánh sẽ dùng ở các trang sau. Hai cột đo là minh họa cho trung bình của nhóm. Tính di truyền khoảng 30–40% thấp hơn lưỡng cực hay tâm thần phân liệt, và là ước tính cho quần thể, không phải cho một người. Việc áp dụng tiêu chí thuộc về người có chuyên môn.",
       "chapter": "Lo âu và PTSD"
     },
     {
@@ -513,7 +513,7 @@
         "Người khỏe mạnh cũng có hình mẫu tương tự khi học sợ có điều kiện [S11]",
         "Chưa rõ: dấu hiệu mắc phải hay yếu tố có từ trước? [S12]"
       ],
-      "notes": "Phân tích gộp là cách gộp nhiều nghiên cứu để tìm hình mẫu chung. Etkin và Wager gộp các nghiên cứu fMRI (chụp cộng hưởng từ chức năng) và PET (chụp cắt lớp phát positron) về ba nhóm. Ở cả ba, hạnh nhân và thùy đảo hoạt động mạnh hơn nhóm so sánh khi xử lý kích thích cảm xúc tiêu cực. Mức tăng này thấy thường hơn ở lo âu xã hội và ám sợ cụ thể so với PTSD. Các mũi tên bằng nhau vì hình chỉ nói chiều tăng, không nói tăng bao nhiêu. Ô xám là ngoại lệ quan trọng: giảm hoạt động ở vỏ vòng đai trước và vỏ trước trán giữa-dưới chỉ thấy ở PTSD. Shin và Liberzon nêu câu hỏi còn mở: đây là dấu hiệu mắc phải hay yếu tố dễ tổn thương có từ trước?",
+      "notes": "Phân tích gộp là cách gộp nhiều nghiên cứu để tìm hình mẫu chung. Etkin và Wager gộp các nghiên cứu fMRI (chụp cộng hưởng từ chức năng) và PET (chụp cắt lớp phát positron) về ba nhóm. Ở cả ba, hạnh nhân và thùy đảo hoạt động mạnh hơn nhóm so sánh khi xử lý kích thích cảm xúc tiêu cực. Mức tăng này thấy thường hơn ở lo âu xã hội và ám sợ cụ thể so với PTSD. Các mũi tên bằng nhau vì hình chỉ nói chiều tăng, không nói tăng bao nhiêu. Ô xám là ngoại lệ quan trọng: giảm hoạt động ở vỏ vòng đai trước và vỏ trước trán giữa-dưới chỉ thấy ở PTSD. Điều này khác với giáo trình ở trang 25, vốn ghi vỏ trước trán giảm ở nhóm lo âu nói chung. Shin và Liberzon nêu câu hỏi còn mở: đây là dấu hiệu mắc phải hay yếu tố dễ tổn thương có từ trước?",
       "chapter": "Lo âu và PTSD"
     },
     {
@@ -548,7 +548,7 @@
       "bullets": [
         "Là gì: sau phơi nhiễm với việc chết hoặc đe dọa chết, chấn thương nặng hoặc bạo lực tình dục; triệu chứng kéo dài [S4]",
         "Vùng và mạch (đo ở nhóm): hải mã, hạnh nhân, vỏ trước trán, vỏ vòng đai; hải mã nhỏ hơn, hoạt động giảm khi bị đe dọa [S4][S14]",
-        "Chất nghiên cứu (giả thuyết): noradrenaline, chất được giải phóng khi căng thẳng [S4]",
+        "Chất nghiên cứu (giả thuyết): noradrenaline, giải phóng khi căng thẳng, có thể chuyển việc xử lý thông tin khỏi hải mã [S4]",
         "Gen và môi trường: gen có vai trò trong mạch sợ và căng thẳng [S4]; nghịch cảnh trước đó có thể làm tăng khả năng mắc [S18]",
         "Đừng hiểu nhầm: giáo trình không nói hải mã nhỏ gây PTSD [S4]; hầu hết người gặp điều nguy hiểm không phát triển PTSD [S18]"
       ],
@@ -583,8 +583,8 @@
       "tone": "dark",
       "bullets": [
         "Hạnh nhân: đáp ứng quá mức; học liên kết sợ và biểu hiện sợ nhiều",
-        "Vỏ trước trán: yếu; khó dập tắt sợ, khó kìm sự chú ý tới kích thích sang chấn",
-        "Hải mã: yếu; khó nhận biết bối cảnh an toàn, khó học và nhớ tường thuật",
+        "Vỏ trước trán: chức năng yếu; khó dập tắt sợ, khó kìm sự chú ý tới kích thích sang chấn",
+        "Hải mã: chức năng yếu; khó nhận biết bối cảnh an toàn, khó học và nhớ tường thuật",
         "Giả thuyết: dựa trên nghiên cứu học sợ ở loài gặm nhấm"
       ],
       "notes": "Rauch, Shin và Phelps đề xuất mô hình này dựa trên nghiên cứu học sợ ở loài gặm nhấm. Hãy nhớ bằng ba người trực đài. Hạnh nhân ở giữa rung chuông quá mức: học liên kết sợ và biểu hiện sợ nhiều. Vỏ trước trán bên trái chỉnh yếu tay: khó dập tắt sợ, khó kìm sự chú ý tới kích thích sang chấn. Hải mã bên phải ghi sổ kém hơn: khó nhận biết bối cảnh an toàn, khó học và nhớ tường thuật. Chuông, cần chỉnh và quyển sổ là phép so sánh của người viết. Mức chắc chắn: mô hình đề xuất, ở mức giả thuyết có ủng hộ. Chính các tác giả ghi rằng nghiên cứu hình ảnh chưa chủ yếu dùng bài học sợ và dập tắt trực tiếp. Dập tắt sợ xem bài L11.",
@@ -688,13 +688,13 @@
         "Chặn enzyme dọn dẹp. MAOI: noradrenaline, serotonin, dopamine tăng lên [S2]",
         "Gắn vào thụ thể GABA-A. Benzodiazepine: ion chloride vào nơron, nơron khó phát xung hơn; hạnh nhân đáp ứng ít hơn [S3]",
         "Ổn định khí sắc: giảm dẫn truyền kích thích, tăng dẫn truyền ức chế [S2]",
-        "Vì sao tác dụng cần vài tuần: vẫn chưa được giải thích hết [S2][S7]"
+        "Nhóm chặn thu hồi: vì sao tác dụng cần vài tuần, vẫn chưa giải thích hết [S2][S7]"
       ],
-      "notes": "Hình bên trái là một khớp thần kinh vẽ gộp, để bốn cơ chế cùng nằm trên một sơ đồ; ngoài đời chúng ở nhiều loại khớp khác nhau. Số một là chỗ thu hồi chất dẫn truyền bị chặn: SSRI chặn thu hồi serotonin, thuốc ba vòng chặn cả serotonin và noradrenaline, nên chất ở lại khe nhiều hơn. Số hai là enzyme monoamine oxidase bị MAOI chặn; bình thường nó dọn bớt noradrenaline, serotonin và dopamine. Số ba là thụ thể GABA-A, nơi benzodiazepine gắn vào; ion chloride đi vào làm màng tế bào tăng phân cực nên nơron khó phát xung hơn. Số bốn là cán cân giữa kích thích và ức chế. Chỗ dễ nhầm: các cơ chế này là giáo khoa, nhưng vì sao tác dụng cần vài tuần thì vẫn chưa giải thích hết.",
+      "notes": "Hình bên trái là một khớp thần kinh vẽ gộp, để bốn cơ chế cùng nằm trên một sơ đồ; ngoài đời chúng ở nhiều loại khớp khác nhau. Số một là chỗ thu hồi chất dẫn truyền bị chặn: SSRI chặn thu hồi serotonin, thuốc ba vòng chặn cả serotonin và noradrenaline, nên chất ở lại khe nhiều hơn. Số hai là enzyme monoamine oxidase bị MAOI chặn; bình thường nó dọn bớt noradrenaline, serotonin và dopamine. Số ba là thụ thể GABA-A, nơi benzodiazepine gắn vào; ion chloride đi vào làm màng tế bào tăng phân cực nên nơron khó phát xung hơn. Số bốn là cán cân giữa kích thích và ức chế. Chỗ dễ nhầm: các cơ chế này là giáo khoa, nhưng vì sao nhóm chặn thu hồi cần vài tuần mới có tác dụng thì vẫn chưa giải thích hết.",
       "chapter": "Điều trị, hiểu lầm và lưu ý"
     },
     {
-      "title": "Liệu pháp tâm lý: sửa cách nghĩ, dập tắt sợ",
+      "title": "Liệu pháp tâm lý: suy nghĩ, hành vi, liên kết sợ",
       "section": "Các cách điều trị tác động vào mạch nào",
       "sources": [
         "S2",
@@ -749,7 +749,6 @@
       "title": "Năm hiểu lầm và điều nguồn nói",
       "section": "Những hiểu lầm thường gặp",
       "sources": [
-        "S1",
         "S2",
         "S4",
         "S5",
@@ -765,9 +764,9 @@
         "“Trầm cảm là do thiếu serotonin”: cơ chế còn nghiên cứu [S2]; tổng quan 2022 không thấy bằng chứng nhất quán [S5]; có tranh luận [S6]",
         "“Hạnh nhân quá mức gây lo âu”: mạnh hơn ở nhóm có lo âu [S11]; chưa rõ là hậu quả hay yếu tố có từ trước [S12]",
         "“Hải mã nhỏ gây PTSD”: hải mã nhỏ hơn đi kèm PTSD; giáo trình không nói nó gây PTSD [S4]",
-        "“Mọi biến cố buồn đều gây PTSD”: tiêu chí đòi hỏi phơi nhiễm theo định nghĩa [S4]; hầu hết không phát triển PTSD [S18]"
+        "“Mọi biến cố buồn đều gây PTSD”: tiêu chí đòi hỏi phơi nhiễm với sang chấn nặng [S4]; hầu hết người gặp điều nguy hiểm không phát triển PTSD [S18]"
       ],
-      "notes": "Năm đám mây bên trái là năm câu hay nghe; khung trắng bên phải là điều nguồn thật sự nói. Hãy thử che cột phải và tự trả lời trước. Câu thứ nhất nhảy từ nhóm sang một người. Câu thứ hai biến một giả thuyết đang tranh luận thành sự thật đã xong. Câu thứ ba và thứ tư biến quan hệ đi kèm thành nguyên nhân. Câu thứ năm quên rằng chẩn đoán PTSD có tiêu chí chặt: phơi nhiễm với việc chết hoặc đe dọa chết, chấn thương nặng hoặc bạo lực tình dục. Cách gom thành năm câu là của người viết; phần trả lời thì theo từng nguồn ghi trong ngoặc. fMRI là chụp cộng hưởng từ chức năng. Trang sau cho thấy mỗi hiểu lầm đều có một phần đúng.",
+      "notes": "Năm đám mây bên trái là năm câu hay nghe; khung trắng bên phải là điều nguồn thật sự nói. Hãy thử che cột phải và tự trả lời trước. Câu thứ nhất nhảy từ nhóm sang một người. Câu thứ hai biến một giả thuyết đang tranh luận thành sự thật đã xong. Câu thứ ba và thứ tư biến quan hệ đi kèm thành nguyên nhân. Câu thứ năm quên rằng chẩn đoán PTSD có tiêu chí chặt: phơi nhiễm với việc chết hoặc đe dọa chết, chấn thương nặng hoặc bạo lực tình dục. Cách gom thành năm câu là của người viết; phần trả lời thì theo từng nguồn ghi trong ngoặc. fMRI là chụp cộng hưởng từ chức năng. Trang sau cho thấy phần đúng của bốn trong năm câu.",
       "chapter": "Điều trị, hiểu lầm và lưu ý"
     },
     {
@@ -810,7 +809,6 @@
       "title": "Điều cần nhớ: nhìn hình, tự kể lại năm ý",
       "section": "Điều cần nhớ",
       "sources": [
-        "S1",
         "S2",
         "S3",
         "S4",
@@ -830,7 +828,7 @@
         "Ngoại lệ của ý 2: phân tích gộp thấy vỏ trước trán giảm chỉ ở PTSD, không ở lo âu xã hội hay ám sợ [S11]",
         "Giả thuyết serotonin thấp đang có tranh luận; giáo trình nói cơ chế chưa rõ [S2][S5][S6]",
         "Lưỡng cực: fMRI về cảm xúc chưa nhất quán [S2]; GABA ức chế không đủ là giả thuyết, bằng chứng từ động vật [S3][S13]",
-        "PTSD cần phơi nhiễm theo tiêu chí; hải mã nhỏ hơn là quan hệ đi kèm [S4][S18]"
+        "Chẩn đoán PTSD đòi hỏi đã phơi nhiễm với sang chấn theo tiêu chí; hải mã nhỏ hơn là quan hệ đi kèm [S4][S18]"
       ],
       "notes": "Trang này để tự kiểm tra. Che cột chữ, nhìn từng hình bên trái và thử nói thành lời. Bốn người đứng cạnh nhau: đo ở nhóm. Ba người trực đài: mẫu chung giữa ba rối loạn. Đám mây có chữ serotonin: giả thuyết đang tranh luận. Đồng hồ đo và chiếc chuông: fMRI ở lưỡng cực chưa nhất quán, và GABA là giả thuyết. Hai hải mã to nhỏ: quan hệ đi kèm ở PTSD. Ý thứ hai được tách làm đôi. Ô vàng là cách gộp của người viết, dựa trên giáo trình và các tổng quan [S2][S3][S11][S14]; ô trắng là ngoại lệ của phân tích gộp, và bạn nên nhớ cả hai. Nếu quên ý nào, quay lại trang có cùng hình. Trang tiếp theo là lưu ý, xin đừng bỏ qua.",
       "chapter": "Điều trị, hiểu lầm và lưu ý"

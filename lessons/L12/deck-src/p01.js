@@ -9,4 +9,4 @@ nv(1,620,800,170,{t:1,g:W});nv(2,860,800,170,{t:1,g:W});nv(0,1625,800,170,{t:1,g
 B(500,824,280,72,HN,'HẠNH NHÂN',28,W,{s:W});B(800,824,300,72,VT,'VỎ TRƯỚC TRÁN',28,W,{s:W});B(1490,824,280,72,HM,'HẢI MÃ',28,I,{s:W});
 T(96,630,380,156,'Ba vùng não hay gặp\ntrong bài, vẽ thành\nba người trực đài.',30,'#DCEBE9');
 T(96,924,1480,44,'Đài quan sát thời tiết là phép so sánh để dễ nhớ, không ví bệnh với thời tiết.',29,W);
-T(96,972,1480,44,'PTSD: rối loạn căng thẳng sau sang chấn. Bài nói về cơ chế, không phải lời khuyên y tế.',29,W);
+T(96,972,1480,44,'PTSD: rối loạn căng thẳng sau sang chấn. Bài nói về cơ chế, không phải lời khuyên y tế. Cần trợ giúp: trang 45.',29,W);

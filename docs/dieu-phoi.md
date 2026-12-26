@@ -65,6 +65,8 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | L00 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
 | L17 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
 | L07 | sửa | `claude/amazing-bell-xqp5tf` | session_01CcCX9okU… (điều phối) | xong | 2026-12-25 |
+| F01 | viết | `claude/lesson-F01` | phiên Freud | giao | 2026-12-26 |
+| A01 | viết | `claude/lesson-A01` | phiên Adler–Jung | giao | 2026-12-26 |
 
 Ghi chú: L11–L14 do phiên điều phối giao viết và phản biện (hai phiên phản biện chỉ đọc mỗi bài, không cần khoá); chưa có file khoá vì chúng viết trước khi có công cụ này.
 Mỗi bài đi qua một PR riêng, lần lượt L11 → L14; sau khi gộp mới dựng deck.
@@ -75,6 +77,9 @@ bài đang làm; bài sau thêm vào khi tới lượt. Phiên viết đẩy nh�
 Đợt hai (giao 2026-12-25): một phiên làm L01 → L02 → L04, một phiên làm L03 → L05 → L06, phiên điều phối làm L00 → L17 → L07. Đã gộp cả chín bài.
 
 Đợt ba (giao 2026-12-26): một phiên làm L11 → L12, một phiên làm L09 → L08. L08 dùng nhánh `claude/lesson-L08-so-do`, vì `claude/lesson-L08` còn giữ bản nháp tháng 10.
+
+Đợt làm lại giáo trình Freud–Adler–Jung (giao 2026-12-26): một phiên làm F01 → F02, một phiên làm A01 → J01, mỗi bài gồm bài viết mới trong `lessons/<id>/` và deck sơ đồ khối.
+Bản cũ trong `psychology-knowledge/` giữ nguyên. Phiên viết tự dựng deck của bài mình giữ (luật 8); phiên điều phối mở PR, xin phản biện và gộp.
 
 ### Nhánh tồn đọng (chủ repo để xoá sau, 2026-10-21: chưa xoá nhánh nào)
 

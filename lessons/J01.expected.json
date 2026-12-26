@@ -1,0 +1,59 @@
+{
+  "id": "J01",
+  "title": "Cuộc đời Jung và mối quan hệ với Freud",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Jung trước khi gặp Freud",
+    "Từ gặp gỡ đến chia tay: dòng thời gian",
+    "Ba tầng của cuộc chia tách",
+    "Sau Freud: một hướng đi riêng",
+    "Đọc nguồn: thư từ, hồi ký và khoảng cách",
+    "Cách Jung đặt giả thuyết về tâm trí",
+    "Ba tình huống và một ca đọc tiểu sử",
+    "Khoa học hôm nay nói gì",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.loc.gov/exhibits/red-book-of-carl-jung/before-the-red-book.html",
+    "https://philemonfoundation.org/about-philemon/about-jung/",
+    "https://doi.org/10.4081/ripppo.2025.869"
+  ],
+  "key_terms": [
+    "Tâm lý học phân tích",
+    "Analytical Psychology",
+    "libido",
+    "vô thức tập thể",
+    "collective unconscious",
+    "nguyên mẫu",
+    "archetype",
+    "Sách Đỏ"
+  ],
+  "min_words": 3500,
+  "max_words": 9000,
+  "min_citations": 20,
+  "min_independent_sources": 7,
+  "min_layouts": 8,
+  "section_min_slides": 3,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 30,
+    "max": 45
+  }
+}

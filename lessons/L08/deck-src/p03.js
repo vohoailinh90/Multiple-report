@@ -1,0 +1,10 @@
+Z(3,1,0,'Cắt đi một mảnh, mất đi phần việc nào?','Câu hỏi mở bài, và câu trả lời ngắn.','[S1] [S2]. Sơ đồ minh hoạ');
+TL(96,240,760,320,'Nếu cắt đi một mảnh vỏ não nhỏ, người ta mất đi điều gì, và vì sao mất đúng điều đó?',50);
+NA(940,240,800);
+MA(1250,560,130,120,KE,'',30,{s:RE});
+MA(960,760,130,120,TD,'',30,{a:-14});Y(1240,650,1112,770,U,9);
+R(96,620,760,316,TD,{sh:8});
+TB(126,636,700,60,'Trả lời ngắn',40,I);
+TB(126,700,700,150,'thường mất phần việc dựa nhiều vào chỗ ấy',44,I);
+T(126,856,700,60,'Suy luận của người viết, từ [S1] [S2]',30,I,{c:1});
+TL(1180,770,560,150,'Mỗi mảnh nhận một loại tín hiệu và nối với những mảnh khác.',36);

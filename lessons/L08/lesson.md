@@ -82,7 +82,7 @@ Một mô hình nhìn khác (**giả thuyết**, do Hickok và Poeppel đề xu�
 
 **Ở đâu.** Thùy đỉnh nằm phía trên thùy thái dương và phía sau thùy trán [S1], tức ngay sau rãnh trung tâm [S1] [S3].
 
-**Gồm những phần nào.** Phần trước thùy đỉnh là hồi sau trung tâm (postcentral gyrus), nằm ngay sau rãnh trung tâm, nơi có vỏ thể cảm chính (primary somatosensory cortex, S1), tương ứng các vùng Brodmann 1, 2 và 3 [S1] [S3]. Phần sau thùy đỉnh (posterior parietal cortex) là vùng "liên hợp": không thuần cảm giác cũng không thuần vận động [S1].
+**Gồm những phần nào.** Phần trước thùy đỉnh là hồi sau trung tâm (postcentral gyrus), nằm ngay sau rãnh trung tâm, nơi có vỏ thể cảm chính (primary somatosensory cortex), tương ứng các vùng Brodmann 1, 2 và 3 [S1] [S3]. Phần sau thùy đỉnh (posterior parietal cortex) là vùng "liên hợp": không thuần cảm giác cũng không thuần vận động [S1].
 
 **Vai trò chính và bằng chứng.**
 

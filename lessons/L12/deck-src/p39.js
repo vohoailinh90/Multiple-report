@@ -1,0 +1,13 @@
+S('PAGE',39,NEN,C4,X4,'Ba cách kích thích não, tác động ở ba chỗ','Trầm cảm kháng điều trị: theo giáo trình, ít nhất hai lần thử thuốc thất bại.','Nguồn: [S2]. Sơ đồ, không theo tỷ lệ; không nói ai nên dùng cách nào');
+R(620,226,680,716,W);R(850,800,220,142,'#F0CBA8',{r:0,s:0});E(690,280,540,600,'#F0CBA8',{w:7});E(750,340,420,330,'#F2C7C1',{w:6});
+R(780,400,120,170,VT,{r:50});nv(1,960,650,110,{});
+R(630,330,90,150,X4,{r:20,a:12});[0,1].forEach(i=>L(728+i*22,390+i*14,752+i*22,384+i*14,X4,8));
+L(1040,246,975,540,X4,12);E(960,530,30,30,NG,{w:5});
+AA(960,560,262,10,60,NG,14);AA(960,560,262,120,170,NG,14);
+R(96,226,484,440,VT1);so(116,246,1,X4);T(192,240,370,72,'Từ ngoài da đầu',35,X4,{b:1});T(120,322,440,330,'Kích thích từ xuyên sọ lặp lại (rTMS): xung từ khử cực nơron ở vỏ trước trán, điều biến mạch điều hòa cảm xúc.',36,I,{t:1});
+L(586,410,618,408,X4,12,{a:1,z:30});
+R(1340,226,484,330,W);so(1360,246,2,X4);T(1436,240,370,72,'Cấy sâu trong não',35,X4,{b:1});T(1364,322,440,226,'Kích thích não sâu (DBS): điện cực làm gián đoạn mạch viền–vỏ.',36,I,{t:1});
+L(1334,320,1052,320,X4,8,{a:1,z:26});
+R(1340,596,484,346,MAY);so(1360,616,3,X4);T(1436,610,370,72,'Dòng điện qua não',35,X4,{b:1});T(1364,690,440,246,'Liệu pháp sốc điện (ECT): dòng điện qua não người được gây mê, gây một cơn co giật.',34,I,{t:1});
+L(1334,680,1222,650,X4,8,{a:1,z:26});
+R(96,706,484,236,I);T(118,716,442,216,'ECT: một phân tích gộp ghi giảm triệu chứng đáng kể, nhưng cơ chế “chưa được hiểu rõ”.',33,W,{b:1});

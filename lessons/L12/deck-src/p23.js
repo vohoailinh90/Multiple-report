@@ -1,0 +1,10 @@
+S('PAGE',23,NEN,C2,X2,'Nhạy cảm với phần thưởng: một giả thuyết','Đọc từ trái sang phải: quan sát trước, gợi ý sau.','Nguồn: [S2], dẫn các nghiên cứu của Johnson và cộng sự. Hệ thưởng: bài L05');
+nang(1680,320,56);may(1420,350,110);may(860,340,80);
+E(90,436,700,328,DAT,{s:0});R(90,606,700,164,DAT,{s:0,r:0});
+L(490,440,490,262,I,10);R(490,262,170,84,ST,{r:4});T(490,266,170,76,'mục tiêu',33,W,{b:1,c:1});nguoi(410,446,170,'#A9B2E0');
+so(180,570,1,X2);T(256,536,430,210,'Người có lưỡng cực đạt\nmột mục tiêu\nmong muốn',36,I,{b:1});
+L(806,610,862,610,X2,14,{a:1,z:40});
+R(890,470,420,270,W,{sh:8});so(912,490,2,X2);T(912,560,380,166,'Sau đó có thể có thêm triệu chứng hưng cảm',36,I,{b:1});
+L(1330,610,1376,610,X2,14,{a:1,z:40});
+R(1404,470,420,270,NG,{sh:8});so(1426,490,3,X2);T(1426,560,380,166,'Gợi ý: có thể quá nhạy với phần thưởng',36,I,{b:1});
+R(96,790,1728,152,I);tem(122,808,1,'GIẢ THUYẾT GIÁO TRÌNH NÊU');T(122,864,1640,64,'Chưa phải điều đã chứng minh, cũng không phải lời khuyên tránh đạt mục tiêu.',38,W,{b:1});

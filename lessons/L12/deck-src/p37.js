@@ -1,0 +1,11 @@
+S('PAGE',37,NEN,C4,X4,'Thuốc tác động vào đâu ở khớp thần kinh?','Chỉ nêu cơ chế theo giáo trình. Số là vị trí trên hình, không phải thứ hạng.','Nguồn: [S2][S3][S7]. Sơ đồ gộp nhiều loại khớp vào một hình, không theo tỷ lệ');
+R(96,226,800,716,W);
+R(210,180+66,560,250,'#CFE0E8',{r:70});R(146,712,700,206,'#CFE0E8',{r:60});
+T(230,256,520,50,'Đầu nơron gửi tín hiệu',30,I,{b:1,c:1});T(250,850,500,50,'Nơron nhận tín hiệu',30,I,{b:1,c:1});
+[[330,420],[390,450],[450,410],[340,550],[410,590],[480,550],[540,600],[600,560]].forEach(([x,y],i)=>E(x,y,28,28,i%3==2?NA:ST,{w:3}));
+R(660,440,70,110,X4,{r:12});L(695,630,695,566,I,9,{a:1,z:26});xx(672,474,46,NG,12);so(756,450,1,X4);
+E(540,360,96,70,'#8FA8AC');xx(566,372,44,'#B3301E',10);so(640,316,2,X4);
+R(240,684,46,100,AT,{r:10});R(318,684,46,100,AT,{r:10});L(302,640,302,800,'#1D4FB8',9,{a:1,z:26});T(104,610,184,56,'ion chloride',28,'#1D4FB8',{b:1,r:1});so(386,700,3,X4);
+L(560,790,720,790,I,8);L(640,790,640,740,I,8);E(566,752,34,34,NG,{w:4});E(684,752,34,34,AT,{w:4});so(752,730,4,X4);
+[['Chặn thu hồi','SSRI: serotonin. Thuốc ba vòng: cả serotonin và noradrenaline [S2]'],['Chặn enzyme dọn dẹp','MAOI: noradrenaline, serotonin, dopamine tăng lên [S2]'],['Gắn vào thụ thể GABA-A','Benzodiazepine: ion chloride vào nơron, nơron khó phát xung hơn; hạnh nhân đáp ứng ít hơn [S3]'],['Ổn định khí sắc','Giảm dẫn truyền kích thích, tăng dẫn truyền ức chế [S2]']].forEach(([a,b],i)=>{const y=226+i*150;R(936,y,888,136,W,{r:12});so(954,y+36,i+1,X4);T(1034,y+6,770,46,a,32,X4,{b:1});T(1034,y+50,776,80,b,28)});
+B(936,830,888,112,NG,'Vì sao tác dụng cần vài tuần: vẫn chưa được giải thích hết [S2][S7]',33);

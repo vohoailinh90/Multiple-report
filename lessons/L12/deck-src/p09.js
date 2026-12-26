@@ -1,0 +1,11 @@
+S('PAGE',9,NEN,C1,X1,'Đọc ảnh chụp não như đọc bản đồ thời tiết','Mỗi lần bài nói “vùng này hoạt động yếu hơn” hay “lớn hơn”, hãy đọc theo bốn bước.','Nguồn: [S1][S12]. Cột đo trong hình chỉ là minh họa');
+R(96,226,500,440,W,{sh:8});so(116,244,1,X1);T(190,244,390,60,'Hai nhóm người',34,I,{b:1});
+nhom(130,330,84,5,VT1,90);T(130,430,440,44,'có chẩn đoán',30,I,{b:1});nhom(130,496,84,5,'#E3E8E9',90);T(130,596,440,44,'không có chẩn đoán',30,I,{b:1});
+L(612,446,652,446,I,12,{a:1,z:34});
+R(690,226,500,440,W,{sh:8});so(710,244,2,X1);T(784,244,400,60,'So trung bình',34,I,{b:1});nk(800,600,260,.35,VT);nk(1010,600,260,.7,'#8FA8AC');T(836,470,130,60,'khác',32,I,{b:1,c:1});L(836,540,972,540,I,6);T(716,608,450,48,'tại thời điểm đo',30,I,{b:1,c:1});
+L(1206,446,1246,446,I,12,{a:1,z:34});
+R(1284,226,540,440,SAN);so(1304,244,3,W,I);T(1378,244,430,60,'Chưa biết cái nào',34,W,{b:1});
+['nguyên nhân?','hậu quả?','chỉ đi kèm?'].forEach((t,i)=>B(1330+i*30,330+i*104,400,84,NG,t,36));
+R(96,706,1728,236,I);so(122,736,4,W,I);xx(214,744,46,'#FF8A73',12);T(290,726,960,80,'Không dùng để chẩn đoán một người',42,W,{b:1});
+T(122,824,1150,100,'Ví dụ của người viết: chiều cao trung bình của hai đội bóng có thể khác nhau; biết một người cao không cho biết người đó thuộc đội nào.',30,W,{t:1});
+nguoi(1520,916,180,VT1);T(1630,760,160,150,'?',110,NG,{b:1,c:1});

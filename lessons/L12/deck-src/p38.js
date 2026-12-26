@@ -1,0 +1,10 @@
+S('PAGE',38,DEM,C4,X4,'Liệu pháp tâm lý: sửa cách nghĩ, dập tắt sợ','Mô tả cơ chế được đề xuất, không khuyến nghị.','Nguồn: [S2][S3][S4]. Dập tắt sợ và tái củng cố: bài L11',{k:1});
+R(96,226,700,716,W);T(120,240,652,90,'Liệu pháp nhận thức hành vi (CBT):\nmột tam giác',34,X4,{b:1});
+PP([446,410,226,680,666,680,446,410],X4,14);
+[['Suy nghĩ',446,400],['Hành vi',236,680],['Cảm xúc',656,680]].forEach(([t,x,y])=>B(x-110,y-44,220,88,X4,t,34,W));nguoi(446,640,120,'#A9B2E0');
+T(120,744,652,90,'Sửa các suy nghĩ và hành vi không thích nghi [S2].',32,I,{b:1});T(120,836,652,96,'Ở lo âu, một nghiên cứu thấy CBT có thể giảm hoạt hóa quá mức của hạnh nhân [S3].',30);
+R(836,226,988,380,W);T(860,238,940,56,'Liệu pháp phơi nhiễm',36,X4,{b:1});
+nguoi(930,466,170,'#8FA8AC');L(1010,420,1110,420,X4,14,{a:1,z:40});B(1136,370,230,100,NG,'dấu hiệu',34);L(1386,420,1480,420,X4,14,{a:1,z:40});chg(1580,330,150,0);T(1660,360,150,120,'dập tắt liên kết sợ',30,AT,{b:1});
+T(860,494,940,100,'Tiếp xúc với dấu hiệu gắn với ký ức sang chấn, nhằm dập tắt các liên kết sợ [S4].',32);
+R(836,646,478,296,'#D3DCE0');tem(858,664,1,'ĐANG NGHIÊN CỨU');T(858,722,436,210,'Can thiệp tái củng cố: phơi nhiễm kết hợp một loại thuốc dùng lúc nhắc lại ký ức [S4]',33,I,{b:1,t:1});
+R(1346,646,478,296,'#D3DCE0');tem(1368,664,1,'ĐANG NGHIÊN CỨU');T(1368,722,436,210,'Chất gây ảo giác kết hợp liệu pháp tâm lý: bài không nêu kết quả [S2][S4]',33,I,{b:1,t:1});

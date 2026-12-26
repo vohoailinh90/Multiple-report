@@ -276,21 +276,21 @@ Hiểu lầm chung: coi mỗi cấu trúc là một việc, hoặc là nơi ký 
 
 ## Nguồn tham khảo
 
-- [S1] Hove & Martinez, Biological Psychology (Revised Edition), 2024, mục 8.2 Types of Memory, https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-2-types-of-memory/
-- [S2] Hove & Martinez, Biological Psychology (Revised Edition), 2024, mục 8.3 Brain Structures in Memory, https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-3-brain-structures-in-memory/
-- [S3] Hove & Martinez, Biological Psychology (Revised Edition), 2024, mục 8.5 Stages of Memory, https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-5-stages-of-memory/
-- [S4] Hove & Martinez, Biological Psychology (Revised Edition), 2024, mục 8.6 Memory Reconsolidation, https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-6-memory-reconsolidation-new-views-and-applications/
-- [S5] McGaugh, J. L., The amygdala modulates the consolidation of memories of emotionally arousing experiences, Annual Review of Neuroscience, 2004, https://doi.org/10.1146/annurev.neuro.27.070203.144157
-- [S6] Roozendaal, B., McEwen, B. S., Chattarji, S., Stress, memory and the amygdala, Nature Reviews Neuroscience, 2009, https://doi.org/10.1038/nrn2651
-- [S7] Phelps, E. A., Human emotion and memory: interactions of the amygdala and hippocampal complex, Current Opinion in Neurobiology, 2004, https://doi.org/10.1016/j.conb.2004.03.015
-- [S8] Frankland, P. W., Bontempi, B., The organization of recent and remote memories, Nature Reviews Neuroscience, 2005, https://doi.org/10.1038/nrn1607
-- [S9] Cahill, L. và cộng sự, β-adrenergic activation and memory for emotional events, Nature, 1994, https://doi.org/10.1038/371702a0
-- [S10] Milad, M. R., Quirk, G. J., Neurons in medial prefrontal cortex signal memory for fear extinction, Nature, 2002, https://doi.org/10.1038/nature01138
-- [S11] Phelps, E. A. và cộng sự, Extinction learning in humans, Neuron, 2004, https://doi.org/10.1016/j.neuron.2004.08.042
-- [S12] Nader, K., Schafe, G. E., LeDoux, J. E., Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval, Nature, 2000, https://doi.org/10.1038/35021052
-- [S13] Schiller, D. và cộng sự, Preventing the return of fear in humans using reconsolidation update mechanisms, Nature, 2009 (trực tuyến; thường dẫn là 2010), https://doi.org/10.1038/nature08637 và Addendum 2018, https://doi.org/10.1038/s41586-018-0405-7
-- [S14] Chalkia, A. và cộng sự, Preventing the return of fear in humans using reconsolidation update mechanisms: A verification report of Schiller et al. (2010), Cortex, 2020, https://doi.org/10.1016/j.cortex.2020.03.031
-- [S15] Kindt, M., Soeter, M., Vervliet, B., Beyond extinction: erasing human fear responses and preventing the return of fear, Nature Neuroscience, 2009, https://doi.org/10.1038/nn.2271
-- [S16] Talarico, J. M., Rubin, D. C., Confidence, not consistency, characterizes flashbulb memories, Psychological Science, 2003, https://doi.org/10.1111/1467-9280.02453
-- [S17] Hirst, W. và cộng sự, A ten-year follow-up of a study of memory for the attack of September 11, 2001, Journal of Experimental Psychology: General, 2015, https://doi.org/10.1037/xge0000055
-- [S18] Pigeon, S. và cộng sự, Impairing memory reconsolidation with propranolol in healthy and clinical samples: a meta-analysis, Journal of Psychiatry and Neuroscience, 2022, https://doi.org/10.1503/jpn.210057 và Muravieva, E. V., Alberini, C. M., Limited efficacy of propranolol on the reconsolidation of fear memories, Learning & Memory, 2010, https://doi.org/10.1101/lm.1794710
+- [S1] [Hove & Martinez, Biological Psychology (Revised Edition), 2024, mục 8.2 Types of Memory](https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-2-types-of-memory/)
+- [S2] [Hove & Martinez, Biological Psychology (Revised Edition), 2024, mục 8.3 Brain Structures in Memory](https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-3-brain-structures-in-memory/)
+- [S3] [Hove & Martinez, Biological Psychology (Revised Edition), 2024, mục 8.5 Stages of Memory](https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-5-stages-of-memory/)
+- [S4] [Hove & Martinez, Biological Psychology (Revised Edition), 2024, mục 8.6 Memory Reconsolidation](https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-6-memory-reconsolidation-new-views-and-applications/)
+- [S5] [McGaugh, J. L., The amygdala modulates the consolidation of memories of emotionally arousing experiences, Annual Review of Neuroscience, 2004](https://doi.org/10.1146/annurev.neuro.27.070203.144157)
+- [S6] [Roozendaal, B., McEwen, B. S., Chattarji, S., Stress, memory and the amygdala, Nature Reviews Neuroscience, 2009](https://doi.org/10.1038/nrn2651)
+- [S7] [Phelps, E. A., Human emotion and memory: interactions of the amygdala and hippocampal complex, Current Opinion in Neurobiology, 2004](https://doi.org/10.1016/j.conb.2004.03.015)
+- [S8] [Frankland, P. W., Bontempi, B., The organization of recent and remote memories, Nature Reviews Neuroscience, 2005](https://doi.org/10.1038/nrn1607)
+- [S9] [Cahill, L. và cộng sự, β-adrenergic activation and memory for emotional events, Nature, 1994](https://doi.org/10.1038/371702a0)
+- [S10] [Milad, M. R., Quirk, G. J., Neurons in medial prefrontal cortex signal memory for fear extinction, Nature, 2002](https://doi.org/10.1038/nature01138)
+- [S11] [Phelps, E. A. và cộng sự, Extinction learning in humans, Neuron, 2004](https://doi.org/10.1016/j.neuron.2004.08.042)
+- [S12] [Nader, K., Schafe, G. E., LeDoux, J. E., Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval, Nature, 2000](https://doi.org/10.1038/35021052)
+- [S13] [Schiller, D. và cộng sự, Preventing the return of fear in humans using reconsolidation update mechanisms, Nature, 2009 (trực tuyến; thường dẫn là 2010)](https://doi.org/10.1038/nature08637); [Addendum 2018](https://doi.org/10.1038/s41586-018-0405-7)
+- [S14] [Chalkia, A. và cộng sự, Preventing the return of fear in humans using reconsolidation update mechanisms: A verification report of Schiller et al. (2010), Cortex, 2020](https://doi.org/10.1016/j.cortex.2020.03.031)
+- [S15] [Kindt, M., Soeter, M., Vervliet, B., Beyond extinction: erasing human fear responses and preventing the return of fear, Nature Neuroscience, 2009](https://doi.org/10.1038/nn.2271)
+- [S16] [Talarico, J. M., Rubin, D. C., Confidence, not consistency, characterizes flashbulb memories, Psychological Science, 2003](https://doi.org/10.1111/1467-9280.02453)
+- [S17] [Hirst, W. và cộng sự, A ten-year follow-up of a study of memory for the attack of September 11, 2001, Journal of Experimental Psychology: General, 2015](https://doi.org/10.1037/xge0000055)
+- [S18] [Pigeon, S. và cộng sự, Impairing memory reconsolidation with propranolol in healthy and clinical samples: a meta-analysis, Journal of Psychiatry and Neuroscience, 2022](https://doi.org/10.1503/jpn.210057); [Muravieva, E. V., Alberini, C. M., Limited efficacy of propranolol on the reconsolidation of fear memories, Learning & Memory, 2010](https://doi.org/10.1101/lm.1794710)

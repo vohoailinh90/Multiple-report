@@ -22,7 +22,7 @@ Nhãn mức chắc chắn: **giáo khoa** (nguồn đồng thuận), **đang tra
 
 **Cảm xúc là gì, theo nghĩa làm việc.** Giáo trình dùng định nghĩa của Izard: cảm xúc là hiện tượng tâm lý gồm thay đổi trên cơ thể (như
 nét mặt), thay đổi hoạt động của hệ thần kinh tự chủ (autonomic nervous system), trạng thái cảm nhận chủ quan, và thôi thúc hành động theo
-một hướng nhất định [S1]. Mức chắc chắn: giáo khoa. Định nghĩa này cho ta bốn thứ đo được thay vì một từ mơ hồ.
+một hướng nhất định [S1]. Mức chắc chắn: giáo khoa. Định nghĩa này cho ta bốn phần cụ thể để tìm hiểu thay vì một từ mơ hồ; riêng cảm nhận chủ quan chỉ biết được qua lời kể.
 
 **Đo bằng gì ở người.** Nghiên cứu ở người chủ yếu dựa vào kỹ thuật không xâm lấn như điện não đồ (EEG) và cộng hưởng từ chức năng (fMRI),
 cùng nghiên cứu trên người bị tổn thương não do tai nạn hoặc bệnh [S1]. fMRI cho biết vùng nào hoạt động cùng lúc với cảm xúc, nhưng chưa
@@ -52,7 +52,7 @@ Ví dụ của người viết: tim đập nhanh khi xe phanh gấp sát ngườ
 
 ## Hai cách nhìn: cảm xúc cơ bản hay cảm xúc được kiến tạo
 
-Cách chia "sáu hệ" là một lập trường, không phải sự thật đã xong. Mục này trình bày ba cách nhìn, nói rõ ai nói gì, không phân xử.
+Cách chia "sáu hệ" là một lập trường, không phải sự thật đã xong. Mục này trình bày hai cách nhìn chính và cách nhìn thứ ba của LeDoux, nói rõ ai nói gì, không phân xử.
 
 **Cách nhìn hệ cảm xúc cơ bản (Panksepp).** Panksepp cho rằng mọi loài có vú có các mạng cảm xúc mang giá trị dương và âm, tập trung ở những
 vùng não tương đồng; ông mô tả bảy hệ, viết in hoa để khỏi lẫn với từ thường: SEEKING (tìm kiếm), RAGE (giận dữ), FEAR (sợ), LUST (dục), CARE

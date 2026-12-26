@@ -1,0 +1,12 @@
+Q(9,2,1,'Vô thức chạy theo những quy luật riêng','Bốn khung phim, theo Freud năm 1915: vô thức không chỉ là một cái kho.','Nguồn: [S3]. Hình trong khung là minh hoạ của bài');
+R(0,226,1920,470,'#05070A',{r:0,s:0});for(let i=0;i<20;i++)for(const y of [238,658])R(24+i*96,y,46,26,'#E8E6DF',{s:0,r:6});
+const x=i=>96+i*438;for(let i=0;i<4;i++)R(x(i),282,414,358,AB,{r:6,s:VT});
+AR(290,370,170,370,VT,18);AR(316,370,436,370,YT,18);T(116,420,374,200,'Không mâu thuẫn: hai mong muốn trái nhau cùng tồn tại.',31,W,{c:1});
+T(554,304,374,120,'KHÔNG',84,VT,{f:1,c:1});L(576,366,906,366,DN,14);T(554,420,374,200,'Không có phủ định, không nghi ngờ, không mức chắc nhiều hay chắc ít.',31,W,{c:1});
+E(1000,330,60,60,VT,{s:W});AR(1070,360,1112,360,W,9);E(1146,330,60,60,DE,{s:VT});
+[[1240,308],[1240,376]].forEach(([a,b])=>{E(a,b,36,36,VT,{s:W});L(a+42,b+18,1300,360,W,6)});E(1302,322,76,76,VT,{s:W});
+T(988,420,382,204,'Trọng tâm trượt sang ý khác (di chuyển, displacement), hoặc nhiều ý dồn vào một (cô đặc, condensation).',29,W,{c:1});
+E(1552,300,130,130,W,{s:VT,w:8});for(let i=0;i<4;i++)E(1611+48*Math.cos(i*1.571),359+48*Math.sin(i*1.571),12,12,I,{s:0});
+T(1430,440,374,180,'Không có trật tự thời gian, không để ý tới thực tế bên ngoài.',31,W,{c:1});
+B(96,736,840,196,X[2],'Đây là quy luật mà mô hình gán cho hệ thống vô thức.',38,W,{s:W,r:14});
+B(984,736,840,196,W,'Một giấc mơ lộn xộn không tự chứng minh rằng có một hệ thống như vậy.',38,I,{r:14});

@@ -1,0 +1,11 @@
+Q(15,3,1,'Hai cánh cửa, không gác như nhau','Đường đi trong mô hình của Freud: vô thức, rồi tiền ý thức, rồi ý thức.','Nguồn: [S3]. Hai cánh cửa là hình minh hoạ của bài');
+R(96,226,1728,400,DE,{r:0,s:W});R(99,229,500,394,AB,{r:0,s:0});R(599,229,650,394,'#123F42',{r:0,s:0});R(1249,229,572,394,'#6B5A1C',{r:0,s:0});
+T(116,240,340,50,'VÔ THỨC',34,VT,{f:1});T(780,240,400,50,'TIỀN Ý THỨC',34,TY,{f:1});T(1500,240,304,50,'Ý THỨC',34,YT,{f:1,r:1});
+canh(130,360,190,150,3,1,{s:VT});AR(336,436,440,436,VT,18);
+R(496,240,220,376,'#5A6172',{s:W,r:6});R(520,264,172,328,'#434959',{s:KL,r:4});for(const y of [290,340,510,560])for(const x of [532,664])E(x,y,16,16,KL,{s:0});khoa(606,430,2.2,'#434959',W);
+AR(720,549,764,549,VT,14);anh(790,320,150,150,2,0,{s:W});anh(790,484,150,130,2,1,{s:W});
+for(const [y,h] of [[229,106],[446,54]])R(1234,y,30,h,GO,{r:0,s:W});
+AR(960,390,1376,390,YT,16);AR(960,560,1090,560,YT,16);rao(1160,524,140,99,{s:W});AR(1306,560,1376,560,YT,16);
+T(1430,360,380,60,'Phần khác: tự do',32,W,{b:1});T(1430,520,380,90,'Phần bắt nguồn từ vô thức: xét thêm',32,W,{b:1});
+[[96,VT,'CỬA 1: gác nghiêm ngặt','Giữa vô thức và tiền ý thức. Theo Freud, đây vẫn là ranh giới quan trọng hơn [S3].'],[984,YT,'CỬA 2: xét thêm một phần','Giữa tiền ý thức và ý thức. Phần tiền ý thức bắt nguồn từ vô thức bị xét lần nữa [S3].']].forEach(([x,c,a,b])=>{R(x,650,840,190,c,{r:14,s:W});T(x+28,658,784,60,a,42,I,{f:1});T(x+28,722,784,110,b,33,I,{t:1})});
+T(96,858,1728,80,'Đầu bài năm 1915, ông mới để ngỏ khả năng có trạm thứ hai. Cuối bài, ông khẳng định có.',34,W,{b:1});

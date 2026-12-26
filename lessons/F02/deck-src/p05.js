@@ -1,0 +1,11 @@
+Q(5,1,1,'Freud dùng một từ với ba nghĩa','Năm 1912 ông viết hẳn một bài để giải thích "unconscious" (vô thức) có nghĩa gì [S2].','Nguồn: [S2][S3]. Hình do bài vẽ; ba nghĩa có chồng lên nhau');
+R(96,226,1090,560,'#253A63',{s:MO,r:40});
+SO(156,286,1,MO,38);T(212,252,900,66,'Nghĩa mô tả (descriptive)',42,W,{f:1});
+T(212,320,930,90,'Ta không nhận biết nó, nhưng có lý do để tin là nó có mặt. Ví dụ đơn giản nhất: trí nhớ.',30,W,{t:1});
+R(400,440,740,316,VT,{r:36,s:W});SO(462,500,2,W,38);T(518,466,600,66,'Nghĩa động lực (dynamic)',42,I,{f:1});
+T(518,536,390,200,'Mạnh và đang hoạt động mà không vào được ý thức, vì có lực ngăn lại.',32,I,{t:1});khoa(1020,646,1.8,VT);
+R(130,500,220,190,TY,{r:6,s:W});T(142,506,196,178,'Quên tạm: không ai ngăn',30,I,{b:1,c:1});
+R(1234,226,590,560,'#253A63',{s:W,r:14});SO(1294,286,3,YT,38);T(1350,252,460,66,'Nghĩa hệ thống',42,W,{f:1});T(1350,312,460,46,'(systematic)',32,W);
+phim(1264,384,530,196,8,{s:W});[0,1,2].forEach(i=>canh(1284+i*168,418,154,128,3,i));
+T(1264,596,530,170,'Tên của cả một hệ thống tâm lý, nơi các quá trình chạy theo quy luật riêng.',32,W,{t:1});
+R(96,816,1728,122,W,{r:14,s:0});T(126,822,1668,110,'Dồn nén (repression) là giữ một ý không cho thành ý thức. Theo Freud, cái bị dồn nén chỉ là một phần của vô thức [S3].',36,I,{b:1});

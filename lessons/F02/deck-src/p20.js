@@ -1,0 +1,10 @@
+Q(20,4,0,'Tên người bạn cũ: gọi thì tới','Tình huống dễ. Minh đang tính tiền ở quầy, không hề nghĩ tới người bạn hồi tiểu học.','Tình huống giả định do bài đặt ra');
+chi([96,240,400,266,960,276,1500,266,1824,240],{c:GO,w:8,m:3});
+R(96,560,1728,34,GO,{r:4});
+anh(120,290,220,240,2,1,{k:1});ng(460,560,1.45,X[4]);
+bong(620,232,540,104,'"Bạn hồi tiểu học của bạn\ntên gì?"',34,{x:760});ng(760,560,1,KL,{m:1});AR(860,480,1130,480,X[4],16);
+den(1330,250,YT,{h:262,w:330,t:262,p:.5});anh(1230,350,200,204,1,1);ng(1560,560,1.45,X[4],{m:1});B(1640,300,184,90,W,'"Nhớ rồi!"',28,I,{r:20});
+[['TRƯỚC','Cái tên không có trong ý thức',TY],['GỢI Ý','Có người hỏi',W],['SAU','Minh nói ngay được tên',YT]].forEach(([a,b,c],i)=>{const x=96+i*592;R(x,612,544,112,c,{r:12});T(x+16,616,512,50,a,34,X[4],{f:1,c:1});T(x+16,664,512,50,b,32,I,{b:1,c:1})});
+B(96,760,420,178,TY,'Miền phù hợp:\ntiền ý thức',38);
+R(552,760,620,178,W,{r:14});TX(576,772,572,'Nếu Minh không nhớ ra?','Chỉ kết luận: "chưa nhớ ra trong lúc này". Có thể gợi ý chưa đủ.',I,{q:30});
+R(1208,760,616,178,'#F6D0C4',{r:14,d:1});TX(1232,772,500,'Suy quá mức','"Quên tên tức là có\nmâu thuẫn bị dồn nén."',I,{q:30,k:DO});X2(1776,806,18);

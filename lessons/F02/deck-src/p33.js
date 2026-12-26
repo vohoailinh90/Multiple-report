@@ -1,0 +1,14 @@
+Q(33,6,1,'Tự kiểm tra: nhìn hình, trả lời năm câu','Quên câu nào, quay lại trang ghi bên cạnh. Đáp án có trong ghi chú của trang này.','Năm câu do bài đặt ra. Câu 5 dùng lại ca giả định của Linh');
+chi([0,240,480,262,960,268,1440,262,1920,240],{c:GO,w:8,m:3});
+const q=(x,y,w,n,t,p,c)=>{R(x,y,w,w<600?310:296,GI,{r:8,s:W});R(x+16,y+16,170,170,c||TY,{r:6,w:4});SO(x+232,y+50,n,YT,34);T(x+280,y+24,w-290,54,p,30,X[1],{b:1});if(w<600)T(x+206,y+86,w-216,226,t,30,I,{b:1,t:1});else T(x+206,y+92,w-226,210,t,34,I,{b:1,t:1})};
+q(96,300,544,1,'Bấm mã mở khóa rất nhanh, nhưng phải nhìn bàn phím mới đọc được số: có phải tiền ý thức?','Trang 21');
+q(688,300,544,2,'"Cái gì không được nhận biết thì bị dồn nén." Sai ở đâu?','Trang 5',MO);
+q(1280,300,544,3,'Trạm kiểm tra ứng với điều gì? Phép so sánh tráng ảnh dừng ở đâu?','Trang 8, 10, 15','#DCE8D0');
+for(const x of [368,960,1552])kep(x,262);
+q(96,640,840,4,'Phản ứng nhanh hơn với một từ, sau một từ lóe lên mà họ nói là không thấy: đã chứng minh vô thức của Freud chưa?','Trang 27, 28','#F2C9DD');
+q(984,640,840,5,'Bạn của Linh nói Linh im vì nỗi sợ vô thức. Dữ kiện nào có thể khiến giả thuyết ấy thua?','Trang 24, 25',VT);
+for(let i=0;i<9;i++)R(132+(i%3)*42,332+(i/3|0)*46,34,38,i==4||i==2?YT:W,{r:6,w:4});
+E(716,336,146,130,W);E(752,370,84,76,VT);
+rao(1346,366,100,110);
+R(122,672,138,100,DE,{r:6});T(122,672,138,100,'TỪ',44,YT,{f:1,c:1});R(176,772,30,26,I,{s:0,r:0});
+R(1036,676,100,126,GI,{r:6,a:14});T(1036,676,100,126,'?',72,I,{f:1,c:1});

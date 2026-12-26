@@ -1,4 +1,4 @@
-Z(37,3,0,'Tên vùng chỉ là nhãn cho nơi hoạt động mạnh','Mẹo đọc báo về não, suy luận của người viết.','[S6] [S8]. Suy luận của người viết; sơ đồ minh hoạ');
+Z(37,3,0,'“Vùng của X” là nơi hoạt động mạnh khi làm X','Mẹo đọc báo về não, suy luận của người viết.','[S6] [S8]. Suy luận của người viết; sơ đồ minh hoạ');
 const c=[X,'#FFE9B8',X,'#FFE9B8','#FFD983','#FFE9B8','#FFD983',TD,'#FFD983'];
 c.forEach((f,i)=>MA(96+i%3*276,250+(i/3|0)*166,268,158,f,'',90,{n:1}));
 R(372,582,268,158,TD,{w:12,s:NH});TB(372,582,268,158,'X',90,I);

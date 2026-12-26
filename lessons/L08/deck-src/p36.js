@@ -1,4 +1,4 @@
-Z(36,3,1,'Cái tên chỉ nói chỗ, không nói hết việc','Vì sao hiểu lầm dễ nảy sinh: ta đọc nhãn vị trí thành nhãn công việc.','[S1] [S3] [S6] [S8]. Cách gom là của người viết');
+Z(36,3,1,'Tên thùy chỉ nói chỗ, không nói hết việc','Vì sao hiểu lầm dễ nảy sinh: ta đọc nhãn vị trí thành nhãn công việc.','[S1] [S3] [S6] [S8]. Cách gom là của người viết');
 MA(96,330,420,300,CM,'');R(180,250,250,130,W,{a:-5});TB(180,250,250,130,'THÙY CHẨM',36,I);TB(110,430,392,180,'Một cái tên\nghim trên mảnh vải',38,I);
 Y(516,420,700,330,DI,14);Y(516,520,700,600,RE,14);
 MA(704,240,520,190,DI,'Đọc đúng: nhãn vị trí,\ncho biết nó ở đâu',40);

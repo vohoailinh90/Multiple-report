@@ -2,10 +2,10 @@ Z(20,2,1,'Trên vỏ não, đôi môi chiếm chỗ nhiều hơn cả thân','�
 R(96,222,690,680,W);M(104,230,674,664,'file_49HZQ5NCJ8933SHF6H6946N9AG',{s:W,w:1,fit:'contain'});
 T(96,904,1100,40,'Hình: Wikipedia, CC BY-SA theo sách; Hove & Martinez, Hình 17 (chương 2.6)',24,W);
 const m=(a,b,c,d)=>{const e=Math.hypot(c-a,d-b);L(a,b,c-(c-a)*34/e,d-(d-b)*34/e,W,20);Y(a,b,c,d,NH,10)};
-B(860,236,220,80,DI,'thân',38);m(860,276,430,276);
-B(860,420,220,80,TD,'ngón tay',38);m(860,460,690,430);
-B(860,640,220,80,TD,'môi, lưỡi',38);m(860,680,768,680);
+B(860,236,220,80,X,'thân',38);m(860,276,300,262);
+B(860,420,220,80,DI,'ngón tay',38);m(860,460,690,430);
+B(860,640,220,80,DI,'môi, lưỡi',38);m(860,680,752,640);
 TB(1160,226,664,56,'Bộ phận nhạy chiếm nhiều vỏ',38);
-MA(1160,300,400,300,TD,'ngón tay,\nmôi, lưỡi:\nnhiều thụ thể',42);MA(1600,440,224,160,DI,'chân,\nthân',38);
+MA(1160,300,400,300,DI,'ngón tay,\nmôi, lưỡi:\nnhiều thụ thể',42);MA(1600,440,224,160,X,'chân,\nthân',38);
 T(1160,616,664,120,'Thụ thể: đầu nhận cảm giác trên da. Chỗ da kề nhau thì vùng vỏ kề nhau.',34,W);
 R(1160,756,664,170,VO);T(1186,764,612,154,'1937: Penfield và Boldrey nghiên cứu bản đồ này trên vỏ não người bằng kích thích điện [S10].',33,I,{b:1,c:1});

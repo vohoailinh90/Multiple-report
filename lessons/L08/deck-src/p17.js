@@ -7,6 +7,6 @@ B(780,500,220,170,X,'âm thanh\ntiếng nói',34);
 Y(1000,540,1140,430,U,18,{z:44});Y(1000,630,1140,750,TD,18,{z:44});
 const h=(y,a,b)=>{R(1150,y,150,170,a,{r:60});R(1306,y,150,170,b,{r:60});TB(1150,y,150,170,'trái',34,I);TB(1306,y,150,170,'phải',34,I)};
 h(340,TR,W);h(660,TD,TD);
-TL(1480,320,330,60,'Dòng lưng (dorsal)',34);T(1480,380,330,170,'nối âm thanh với phát âm ở thùy trán; nghiêng mạnh về bán cầu trái',31);
-TL(1480,640,330,60,'Dòng bụng (ventral)',34);T(1480,700,330,170,'biến âm thanh thành sự hiểu; phần lớn ở cả hai bán cầu',31);
+TL(1480,320,330,60,'Dòng lưng (dorsal)',31);T(1480,380,330,170,'nối âm thanh với phát âm ở thùy trán; nghiêng mạnh về bán cầu trái',31);
+TL(1480,640,330,60,'Dòng bụng (ventral)',31);T(1480,700,330,170,'biến âm thanh thành sự hiểu; phần lớn ở cả hai bán cầu',31);
 

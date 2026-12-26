@@ -80,7 +80,7 @@
       "layout": "two-column-comparison",
       "tone": "dark",
       "bullets": [
-        "Chất xám = vỏ não: thân tế bào thần kinh (nơron) và kết nối tầm ngắn",
+        "Vỏ não là chất xám: thân tế bào thần kinh (nơron) và kết nối tầm ngắn",
         "Chất trắng: các sợi trục bọc myelin, lớp chất béo cách điện; mang tín hiệu đi xa",
         "Hồi: gờ nổi. Rãnh: chỗ lõm giữa hai hồi",
         "Dày khoảng 2–4 mm [S1], như chồng hai hoặc ba đồng xu mười xu, theo NINDS [S4]"
@@ -170,7 +170,7 @@
       "bullets": [
         "Vùng 4: vỏ vận động chính (ra lệnh cử động)",
         "Vùng 1, 2, 3: vỏ thể cảm chính, cảm giác da và cơ thể",
-        "Vùng 41, 42: vỏ thính giác, ở hồi thái dương trên",
+        "Vùng 41, 42: vỏ thính giác, phần trên thùy thái dương",
         "Vùng 17: vỏ thị giác chính (primary visual cortex, V1)",
         "Vùng 18: cùng vùng 17 lo tri giác thị giác"
       ],
@@ -261,7 +261,7 @@
         "Kết nối: bó cung tới vùng Broca; mặt dưới nhận tín hiệu từ vỏ thị giác [S1]",
         "Chất dẫn truyền: giáo trình không nêu chất đặc thù (xem bài L03)",
         "Khi tổn thương: mặt dưới, có thể mất nhận mặt (prosopagnosia) [S1]",
-        "Ký ức không nằm gọn ở đây: nơi lưu cuối cùng thường là vùng xử lý giác quan tương ứng [S3]"
+        "Ký ức không nằm gọn ở đây: nơi lưu cuối thường là vùng giác quan tương ứng [S3]"
       ],
       "notes": "Đọc thẻ mảnh vải theo hàng; mảnh rách bên trái là khi tổn thương. \"Ở đâu\": phần bên, dưới rãnh bên. \"Gồm\": bốn khu vực chính, vỏ thính giác, vùng Wernicke, mặt dưới và phần trong của thùy thái dương. \"Kết nối\": bó cung tới vùng Broca, và mặt dưới nhận tín hiệu từ vỏ thị giác. \"Chất dẫn truyền\": giáo trình không nêu chất đặc thù cho các vùng này, nên thẻ chỉ dẫn sang L03 thay vì đoán. \"Khi tổn thương\": mất nhận mặt do tổn thương mặt dưới thùy, ví dụ sau đột quỵ. \"Đừng hiểu nhầm\": ký ức không nằm gọn trong thùy này. Chỗ dễ nhầm: ô chất dẫn truyền để trống nội dung là có chủ ý, vì viết ra một chất khi không có nguồn là bịa. Mức chắc chắn: giáo khoa, trừ ô cuối là điều nguồn nói.",
       "chapter": "Thùy thái dương, đỉnh và chẩm"
@@ -384,9 +384,9 @@
       "bullets": [
         "Ở đâu: trên thùy thái dương, sau thùy trán, ngay sau rãnh trung tâm [S1] [S3]",
         "Gồm: trước là hồi sau trung tâm, vỏ thể cảm chính; sau là vỏ liên hợp [S1] [S3]",
-        "Kết nối: gửi tới vùng vận động và vùng điều khiển mắt ở thùy trán; nhận dòng lưng thị giác [S1]",
+        "Kết nối: gửi tới vùng vận động và vùng điều khiển mắt ở thùy trán; nhận tín hiệu nhìn từ thùy chẩm (dòng lưng) [S1]",
         "Chất dẫn truyền: giáo trình không nêu chất đặc thù (xem bài L03)",
-        "Khi tổn thương: hỏng động tác tay dẫn bằng mắt, nhận thức không gian; có thể bỏ rơi nửa không gian [S1]",
+        "Khi tổn thương: có thể hỏng động tác tay dẫn bằng mắt, nhận thức không gian, hoặc bỏ rơi nửa không gian [S1]",
         "Bỏ rơi nửa không gian gắn với chú ý và nhận biết [S1] [S9]; “không phải mù một nửa” là suy luận của người viết"
       ],
       "notes": "Đọc thẻ mảnh vải theo hàng. \"Ở đâu\": trên thùy thái dương, sau thùy trán, sau rãnh trung tâm. \"Gồm\": phần trước là hồi sau trung tâm với vỏ thể cảm chính, phần sau là vỏ liên hợp. \"Kết nối\": vùng đỉnh sau gửi tín hiệu tới vùng vận động và vùng điều khiển mắt ở thùy trán, và dòng lưng của thị giác đi tới đây. \"Chất dẫn truyền\": giáo trình không nêu chất đặc thù; xem L03. \"Khi tổn thương\": tổn thương vùng đỉnh sau làm hỏng động tác với tay dẫn bằng mắt và nhận thức không gian, và có thể gây bỏ rơi nửa không gian. \"Đừng hiểu nhầm\": nguồn gắn nó với chú ý và nhận biết, không phải với tổn thương vỏ thị giác (cách nói \"không phải mù\" là suy luận của người viết). Mức chắc chắn: giáo khoa, cộng một bài tổng quan về chú ý.",
@@ -418,7 +418,7 @@
       "layout": "connection-diagram",
       "tone": "light",
       "bullets": [
-        "Hệ 1: rãnh đỉnh, vỏ trán trên; chọn lọc có chủ đích",
+        "Hệ 1: vỏ trong rãnh đỉnh, vỏ trán trên; chọn lọc có chủ đích",
         "Hệ 2: thái dương–đỉnh, vỏ trán dưới; lệch nhiều về bán cầu phải",
         "Hệ 2 bắt thứ quan trọng, nổi bật, bất ngờ",
         "Hệ 2 đóng vai “cầu dao” cho hệ 1"
@@ -436,7 +436,7 @@
       "layout": "one-highlighted-sentence",
       "tone": "dark",
       "bullets": [
-        "Đột quỵ vùng đỉnh sau bên phải: người bệnh hành xử như thể nửa không gian bên trái không tồn tại",
+        "Đột quỵ vùng đỉnh sau bên phải có thể khiến người bệnh hành xử như thể nửa không gian bên trái không tồn tại",
         "Cả hai hệ chú ý đều bị rối loạn [S9]"
       ],
       "notes": "Ví dụ của giáo trình: một đột quỵ ở vùng đỉnh sau bên phải có thể khiến người bệnh bỏ qua thức ăn ở phía trái đĩa, hoặc khi chép một bức tranh thì chỉ vẽ nửa bên phải. Hình ngôi nhà trên slide là minh hoạ của người viết. Đây là bỏ rơi nửa không gian (hemispatial neglect): mất nhận biết một bên của không gian, liên quan đến chú ý và nhận biết. Bài tổng quan của Corbetta và Shulman cho biết cả hai hệ chú ý bị rối loạn trong chứng này. Điểm cần nhấn, theo suy luận của người viết: nên đọc đây là rối loạn chú ý và nhận biết chứ không phải tổn thương mắt hay vỏ thị giác; NINDS nêu mù ở thùy chẩm, và giáo trình vẫn mô tả người bệnh như không nhận thấy nửa thị trường bên trái. Chỗ dễ nhầm: nửa trái hay nửa phải phụ thuộc bên tổn thương; ví dụ trên là bên phải. Mức chắc chắn: ví dụ là giáo khoa; vai trò của hai hệ chú ý là giả thuyết có bằng chứng.",
@@ -501,7 +501,7 @@
       "bullets": [
         "Ở đâu: phía sau não; mặt ngoài không có ranh giới rõ, mốc là rãnh đỉnh–chẩm ở mặt trong [S1] [S3]",
         "Gồm: V1 ở phần sau cùng và các vùng thị giác khác; vùng Brodmann 17, 18 [S1] [S3]",
-        "Kết nối: nhận từ nhân gối ngoài; gửi dòng bụng tới thái dương, dòng lưng tới đỉnh [S1] [S7]",
+        "Kết nối: nhận từ nhân gối ngoài; gửi tới thái dương (dòng bụng) và đỉnh (dòng lưng) [S1] [S7]",
         "Chất dẫn truyền: giáo trình không nêu chất đặc thù (xem bài L03)",
         "Khi tổn thương: có thể gây mù, theo NINDS [S4]",
         "Nhìn không chỉ ở thùy chẩm: còn được xử lý ở thái dương và đỉnh [S3]"
@@ -618,7 +618,7 @@
       "bullets": [
         "Không có ranh giới rõ: khớp với việc các vùng có chức năng liên quan [S3]",
         "Khoảng 5% kết nối là đường dài; phần lớn là cục bộ [S2]",
-        "Thùy thái dương tạo trí nhớ dài hạn; nơi lưu cuối cùng thường là vùng xử lý giác quan tương ứng [S3]"
+        "Thùy thái dương tạo trí nhớ dài hạn; nơi lưu cuối thường là vùng giác quan tương ứng [S3]"
       ],
       "notes": "Slide này gom ba nhận xét từ hai sách giáo khoa miễn phí. OpenStax cho rằng thùy chẩm không có ranh giới giải phẫu rõ với thùy đỉnh và thùy thái dương, và nhận xét điều đó khớp với việc các vùng này có chức năng liên quan với nhau. Hall cho biết phần lớn kết nối trong vỏ não là cục bộ, chỉ khoảng 5% là kết nối đường dài. OpenStax cũng viết rằng nơi lưu cuối cùng của ký ức thường là vùng xử lý giác quan tương ứng, dù các cấu trúc ở thùy thái dương tạo trí nhớ dài hạn. Điểm chung: chức năng không gói gọn trong ranh giới thùy. Chỗ dễ nhầm: nhận xét của OpenStax là cách lý giải của sách, không phải kết luận của một thí nghiệm riêng. Mức chắc chắn: giáo khoa theo hai sách, phần lý giải là nhận xét của tác giả sách.",
       "chapter": "Phối hợp, hiểu lầm và ghi nhớ"
@@ -652,13 +652,13 @@
         "“Mỗi thùy làm đúng một việc”: thị giác còn được xử lý ở thái dương và đỉnh [S3]",
         "“Wernicke là trung tâm hiểu lời nói”: mô hình hai dòng (giả thuyết) đặt phần hiểu chủ yếu ở cả hai bán cầu [S8]",
         "“Có vùng nhận mặt là hết tranh cãi”: còn tranh luận, dù tác giả nghiêng về chuyên biệt [S6]",
-        "“Ký ức nằm trong thùy thái dương”: nơi lưu cuối cùng thường là vùng xử lý giác quan tương ứng [S3]"
+        "“Ký ức nằm trong thùy thái dương”: nơi lưu cuối thường là vùng giác quan tương ứng [S3]"
       ],
       "notes": "Bốn hiểu lầm đầu, mỗi cái kèm điều nguồn nói. Một: mỗi thùy làm đúng một việc; OpenStax nhắc thông tin thị giác còn được xử lý ở thùy thái dương và thùy đỉnh. Hai: vùng Wernicke là trung tâm hiểu lời nói; mô hình hai dòng của Hickok và Poeppel, giả thuyết, mô tả phần hiểu dựa vào một dòng tổ chức chủ yếu ở cả hai bán cầu. Ba: có vùng nhận mặt nghĩa là hết tranh cãi; chính bài tổng quan của Kanwisher và Yovel mô tả tranh luận giữa cơ chế chuyên biệt và đa dụng, còn nghiên cứu 1997 cho thấy vùng hoạt động mạnh hơn với mặt. Bốn: ký ức nằm trong thùy thái dương; OpenStax viết nơi lưu cuối cùng thường là vùng giác quan tương ứng. Mức chắc chắn: nêu từng cái.",
       "chapter": "Phối hợp, hiểu lầm và ghi nhớ"
     },
     {
-      "title": "Cái tên chỉ nói chỗ, không nói hết việc",
+      "title": "Tên thùy chỉ nói chỗ, không nói hết việc",
       "section": "Những hiểu lầm thường gặp",
       "sources": [
         "S1",
@@ -678,7 +678,7 @@
       "chapter": "Phối hợp, hiểu lầm và ghi nhớ"
     },
     {
-      "title": "Tên vùng chỉ là nhãn cho nơi hoạt động mạnh",
+      "title": "“Vùng của X” là nơi hoạt động mạnh khi làm X",
       "section": "Những hiểu lầm thường gặp",
       "sources": [
         "S6",
@@ -730,7 +730,7 @@
       "bullets": [
         "Vỏ não: mỏng khoảng 2–4 mm, thường sáu lớp, gấp nếp; chia thùy theo rãnh [S1] [S3]",
         "Thái dương: nghe, hiểu ngôn ngữ, nhận mặt và nơi chốn, trí nhớ [S1] [S4]",
-        "Đỉnh: cảm giác cơ thể theo độ nhạy, bản đồ không gian, chú ý [S1] [S9]",
+        "Đỉnh: bản đồ cơ thể theo độ nhạy, bản đồ không gian, chú ý [S1] [S9]",
         "Chẩm: thị giác; hai dòng đi tới thái dương và đỉnh [S1] [S7]",
         "Mạng nối: việc thật qua nhiều thùy; vùng nhận mặt [S6], hai dòng tiếng nói [S8] còn tranh luận"
       ],

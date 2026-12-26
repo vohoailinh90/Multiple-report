@@ -4,7 +4,7 @@ for(let i=0;i<4;i++)R(156+i*245,394,125,400,W,{r:60});
 R(96,670,980,266,W,{r:0});
 TB(96,336,245,54,'hồi',34,I);TB(526,216,120,44,'rãnh',34);Y(586,262,586,348);
 TB(140,690,900,60,'CHẤT TRẮNG',40,I);T(140,750,900,150,'các sợi trục (dây dẫn của nơron) bọc myelin,\nlớp chất béo cách điện; mang tín hiệu đi xa',34,I,{c:1});
-TL(1200,236,624,60,'CHẤT XÁM = vỏ não',42,VO);T(1200,296,624,96,'thân tế bào thần kinh (nơron) và kết nối tầm ngắn',34,W);
+TL(1200,236,624,60,'Vỏ não là CHẤT XÁM',42,VO);T(1200,296,624,96,'thân tế bào thần kinh (nơron) và kết nối tầm ngắn',34,W);
 Y(1190,340,1052,440);
 TL(1200,424,624,96,'Hồi: gờ nổi.\nRãnh: chỗ lõm giữa hai hồi.',36);
 R(1200,560,624,370,VO);

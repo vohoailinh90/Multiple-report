@@ -1,12 +1,12 @@
 Z(25,2,0,'Thùy chẩm: nơi tín hiệu từ mắt vào vỏ não','Mảnh chăn ở phía sau não (occipital lobe).','[S1] [S2] [S3] [S4]. Sơ đồ minh hoạ');
 MT(196,400,1.3);TB(96,470,200,56,'mắt',36);
 Y(292,400,560,400,U,14,{z:40});TB(300,300,240,90,'dây thần kinh\nthị giác',32);
-B(564,310,340,180,VO,'Nhân gối ngoài\n(LGN), ở đồi thị',37);
+B(564,310,340,180,X,'Nhân gối ngoài\n(LGN), ở đồi thị',37);
 Y(904,400,1130,400,U,14,{z:40});
 R(1134,236,690,480,CM);R(1150,252,658,448,CM,{d:1,w:3});TB(1160,262,638,100,'V1 (vỏ thị giác chính),\nphần sau cùng của thùy chẩm',38,I);
 const g=(x,y,s)=>{for(let i=0;i<4;i++){R(x+i%2*s,y+(i>>1)*s,s,s,[W,X,VO,'#8CC9F2'][i],{r:0,w:4});TB(x+i%2*s,y+(i>>1)*s,s,s,'ABCD'[i],46,I)}};
 g(205,570,120);g(1360,396,120);
 Y(460,690,1130,610,NH,10,{d:1});TB(180,822,290,50,'trên võng mạc',32);TB(1180,648,600,46,'trên vỏ: kề nhau vẫn kề nhau',32,I);
-T(500,730,560,100,'Như bản đồ: ô nào cạnh nhau vẫn cạnh nhau (tổ chức theo võng mạc).',33,I,{c:1});
+T(500,730,560,100,'Như bản đồ: ô nào cạnh nhau vẫn cạnh nhau (tổ chức theo võng mạc).',31,I,{c:1});
 R(1134,756,690,176,W,{s:RE});XX(1190,844);T(1246,766,560,156,'Nhìn không chỉ diễn ra ở đây: còn xử lý ở thùy thái dương và thùy đỉnh [S3].',36,I,{b:1});
 T(96,886,990,50,'NINDS: thùy chẩm còn nối ảnh với hình đã lưu trong trí nhớ [S4].',31);

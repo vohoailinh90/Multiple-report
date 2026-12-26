@@ -4,7 +4,7 @@ Y(526,300,690,345);Y(526,440,690,395);
 R(700,236,470,270,RE,{sh:8});TB(720,250,430,120,'Khái niệm cảm xúc',42,W);TB(720,360,430,120,'não dùng để phân loại tín hiệu',34,W);
 Y(1180,370,1330,370,I,16,{z:44});
 DN(1580,262,1580,506,420,SO,.8);TB(1400,400,360,96,'một trường hợp “sợ”',36);
-T(96,540,1728,60,'Nhiều bộ nơron khác nhau, cùng một loại cảm xúc: thoái hóa (degeneracy) [S9]',38,I,{b:1});
+T(96,540,1728,60,'Nhiều bộ nơron, cùng một loại cảm xúc: “thoái hóa” (degeneracy), không phải hư hỏng [S9]',38,I,{b:1});
 [[[0,0],[1,1]],[[0,1],[1,0]],[[0,0],[1,0],[0,1]]].forEach((a,i)=>{const x=96+i*400;R(x,620,360,180,W);for(let k=0;k<4;k++){const u=k%2,v=k>>1;E(x+88+u*130,646+v*74,52,52,a.some(p=>p[0]==u&&p[1]==v)?SO:KE,{w:3})}});
 Y(1262,710,1384,710,I,14,{z:40});B(1390,630,434,160,SO,'đều gọi là “sợ”',42);
 B(96,836,1728,100,W,'Kiến tạo không có nghĩa là giả: người trong cuộc vẫn có một cảm xúc thật.',36);

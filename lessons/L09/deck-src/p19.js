@@ -1,4 +1,4 @@
-Z(19,2,1,'“Điểm nóng” nhỏ mà tăng “thích” ít nhất gấp đôi','Kết quả ở chuột, chủ yếu của một nhóm nghiên cứu. Mỗi điểm nóng khoảng 1 mm³ [S10].','[S10]. Độ dài cột: minh hoạ “ít nhất gấp đôi”. Vị trí minh hoạ');
+Z(19,2,1,'“Điểm nóng” nhỏ mà tăng “thích” ít nhất gấp đôi','Kết quả ở chuột, chủ yếu của một nhóm nghiên cứu. Mỗi điểm nóng khoảng 1 mm³ [S10].','[S10]. Cột và vị trí: minh hoạ. Nhạt cầu bụng: một vùng của hệ thưởng');
 E(96,270,700,330,X,{s:W});E(150,330,190,190,TH);E(560,350,170,170,W,{d:1});
 TB(150,380,190,90,'điểm\nnóng',34,I);TB(560,390,170,90,'điểm\nlạnh',34,I);
 TB(300,470,280,90,'nhân\naccumbens',34,I);TB(96,212,220,50,'trước',32);TB(576,212,220,50,'sau',32);

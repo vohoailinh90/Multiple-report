@@ -1,6 +1,6 @@
 Z(38,4,1,'Xa bạn đời thì đổi hẳn, xa anh em ruột thì không','Thí nghiệm ở chuột đồng thảo nguyên: tách khỏi ai thì có hiệu ứng?','[S13]. CRF: hormone của trục căng thẳng, xem L05');
 [['tách khỏi\nbạn đời',BU],['tách khỏi anh\nem ruột',X]].forEach(([t,c],i)=>{const y=290+i*200;R(96,y,470,176,c);CU(205,y+150,110);CU(355,y+150,110,W,-1);L(281,y+66,281,y+150,RE,10,{d:1});T(100,y+4,460,60,t.replace('\n',' '),34,I,{b:1,c:1});
-for(let j=0;j<3;j++)if(!i)B(590+j*418,y,398,176,BU,['đối phó thụ động (bài kiểm tra giống trầm cảm)','trục căng thẳng tăng hoạt động','nhạy đau hơn'][j],35)});
+for(let j=0;j<3;j++)if(!i)B(590+j*418,y,398,176,BU,['đối phó thụ động (bài kiểm tra giống trầm cảm)','hệ hormone căng thẳng tăng hoạt động','nhạy đau hơn'][j],35)});
 B(590,490,1234,176,DA,'không có các thay đổi này [S13]',42,W,{s:W,d:1});
 TB(96,226,470,54,'CAN THIỆP',34,VA);TB(590,226,1234,54,'KẾT QUẢ [S13]',34,VA);
 TB(96,690,1728,50,'Cơ chế hai tác giả đề xuất [S13]',36,VA);

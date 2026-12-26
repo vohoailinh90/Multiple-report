@@ -103,7 +103,7 @@
    "bullets": [
     "Cảm xúc (emotion): phản ứng đo được ở hành vi, cơ thể, não; có khi chính ta không nhận ra [S10]",
     "Cảm giác (feeling): trải nghiệm có ý thức, chỉ biết qua lời kể",
-    "LeDoux: mạch sinh tồn góp phần, nhưng không trực tiếp gây ra cảm giác [S12]",
+    "LeDoux: mạch sinh tồn (mạch chung giữa các loài) góp phần, nhưng không trực tiếp gây ra cảm giác [S12]",
     "Craig: cảm nhận nội thân có thể là nền cho cảm giác [S15]"
    ],
    "notes": "Đây là phân biệt quan trọng nhất của mục này. 'Cảm xúc' theo nghĩa hẹp là phản ứng đo được: nét mặt, nhịp tim, hành vi, hoạt động thần kinh. 'Cảm giác' là điều người đó tự trải nghiệm và kể lại. Berridge và Kringelbach cho thấy phản ứng 'thích' có thể xảy ra mà người đó không nhận ra. LeDoux cho rằng mạch sinh tồn không trực tiếp gây ra cảm giác. Craig mô tả hệ cảm nhận nội thân, báo về tình trạng cơ thể, như nền có thể có của cảm giác. Ví dụ của người viết: tim đập nhanh khi suýt bị xe đâm là phần cảm xúc; câu 'sợ quá' bạn tự nói sau đó là phần cảm giác. Hai phần thường đi cùng nhau nhưng không phải là một.",
@@ -182,7 +182,7 @@
     "Tín hiệu từ cơ thể và giác quan",
     "Khái niệm cảm xúc: não dùng để phân loại tín hiệu",
     "Một trường hợp “sợ”",
-    "Thoái hóa (degeneracy): nhiều bộ nơron khác nhau, cùng một loại cảm xúc [S9]",
+    "“Thoái hóa” (degeneracy), không phải hư hỏng: nhiều bộ nơron, cùng một loại cảm xúc [S9]",
     "Kiến tạo không có nghĩa là giả"
    ],
    "notes": "Lisa Feldman Barrett đi theo hướng ngược lại. Bà cho rằng cách tiếp cận cổ điển bắt đầu từ các từ cảm xúc quen thuộc rồi đi tìm dấu vân tay sinh học cho từng từ. Lý thuyết của bà nói não dùng khái niệm cảm xúc để phân loại cảm giác, và chính sự phân loại đó tạo ra một trường hợp cảm xúc. Theo bà, 'sợ' là tập hợp những lần sợ rất khác nhau. Khái niệm thoái hóa nghĩa là nhiều mạch khác nhau tạo ra cùng một loại kết quả. Chỗ dễ nhầm: 'kiến tạo' không có nghĩa cảm xúc là giả hay do ta tự bịa; nó nói về cách não tạo ra cảm xúc.",
@@ -378,7 +378,7 @@
     },
     {
      "label": "Khi mất cân bằng",
-     "text": "mất khoái cảm (anhedonia); ở chuột hỏng điểm nóng, vị ngọt gây phản ứng ghê [S10]"
+     "text": "mất khoái cảm (anhedonia); ở chuột hỏng điểm nóng nhạt cầu bụng, vị ngọt gây phản ứng ghê [S10]"
     },
     {
      "label": "Khác cảm giác",
@@ -742,7 +742,7 @@
    "chapter": "Yêu thương và đau buồn"
   },
   {
-   "title": "Bốn vùng gợi ra tiếng kêu, ba chất làm dịu",
+   "title": "Năm vùng gợi ra tiếng kêu, ba chất làm dịu",
    "section": "Đau buồn và cô đơn (grief)",
    "sources": [
     "S2"
@@ -778,7 +778,7 @@
     },
     {
      "label": "Vai trò thích nghi",
-     "text": "tiếng kêu giúp con non được tìm lại; khó chịu khi xa thúc cá thể quay về: giả thuyết [S13]"
+     "text": "tiếng kêu giúp con non được tìm lại (ý người viết); khó chịu khi xa bạn đời thúc quay về: giả thuyết [S13]"
     },
     {
      "label": "Khi mất cân bằng",
@@ -790,7 +790,7 @@
     },
     {
      "label": "Đừng hiểu nhầm",
-     "text": "morphin, heroin, nicotine “có thể” gây nghiện vì giống cảm giác giao tiếp xã hội: giả thuyết [S2]"
+     "text": "chưa có bằng chứng “nghiện vì thiếu tình cảm”; nicotine “có thể” gây nghiện vì cho cảm giác giống giao tiếp xã hội: giả thuyết [S2]"
     }
    ],
    "bullets": [],
@@ -806,7 +806,7 @@
    "layout": "card-grid",
    "tone": "dark",
    "bullets": [
-    "Tách khỏi bạn đời: đối phó thụ động, trục căng thẳng tăng hoạt động, nhạy đau hơn [S13]",
+    "Tách khỏi bạn đời: đối phó thụ động, hệ hormone căng thẳng tăng hoạt động, nhạy đau hơn [S13]",
     "Tách khỏi anh em ruột: không có các thay đổi này [S13]",
     "Cơ chế đề xuất: hệ CRF ở nhân accumbens, oxytocin được giải phóng ít hơn [S13]",
     "Cho oxytocin vào nhân accumbens: xóa được tác động [S13]"
@@ -863,7 +863,7 @@
     "Nhiều nhân: một vùng gồm nhiều nhóm nhân làm việc khác nhau [S4]",
     "Nhiều cảm xúc: hạnh nhân hoạt động khi sợ, khi bất định, khi có cảm xúc tích cực [S4] [S8]",
     "Nhiều mạch: có bệnh nhân mất mạch viền (limbic) vẫn có cảm xúc [S9]",
-    "Cùng loại dữ kiện, Panksepp đọc ngược lại: cảm giác nguyên thủy sinh ra dưới vỏ [S7]"
+    "Panksepp: hỏng thùy đảo vẫn còn cảm giác, nên cảm giác nguyên thủy sinh ra dưới vỏ [S7]"
    ],
    "notes": "Ba lý do, từ ba hướng khác nhau. Một: mỗi vùng là nhiều nhân khác việc nhau, theo giáo trình. Hai: một vùng góp mặt trong nhiều cảm xúc; cả giáo trình lẫn nhóm Lindquist đều thừa nhận. Ba: một cảm xúc dùng được nhiều mạch; Barrett dẫn ca bệnh nhân mất mạch viền vẫn có cảm xúc, và cặp sinh đôi cùng trứng cùng vôi hóa phần đáy bên hạnh nhân nhưng khả năng cảm xúc khác nhau. Thêm một ví dụ: nhân accumbens chứa cả vùng tạo ham muốn và vùng tạo sợ, xếp như phím đàn. Với loại dữ kiện tương tự, hai bên đọc ngược nhau: Barrett xem là thoái hóa; Panksepp dẫn Damasio, rằng phá hủy hoàn toàn thùy đảo hai bên không xóa hết cảm giác, nên cảm giác nguyên thủy sinh ra dưới vỏ. Chỗ dễ nhầm: điều này đúng cho cả hai phe tranh luận; giáo trình theo dòng cảm xúc cơ bản cũng viết như vậy.",
    "chapter": "Một cấu trúc, nhiều chức năng"
@@ -959,7 +959,7 @@
    "bullets": [
     "Bàn phím dời ranh giới: chuột, môi trường đổi vùng “thèm” và vùng “sợ” [S14]",
     "Quen dần thì chăm: chuột trưởng thành tiếp xúc hằng ngày với chuột con thì dần chăm sóc [S5]",
-    "Xúc động thì nhớ mạnh: noradrenaline ở hạnh nhân củng cố ký ức [S6]"
+    "Xúc động thì nhớ mạnh: noradrenaline ở hạnh nhân củng cố ký ức; cơ chế này có thể góp phần gây lo âu: giả thuyết [S6]"
    ],
    "notes": "Ba ví dụ từ ba chương của giáo trình. Một: bàn phím nhân accumbens ở chuột được môi trường chỉnh lại, như trang 90% đã nói. Hai: chuột trưởng thành vốn né chuột con, nhưng nếu được tiếp xúc hằng ngày thì dần có hành vi chăm sóc. Ba: sự kiện gây xúc động được nhớ mạnh nhờ phần đáy bên hạnh nhân và noradrenaline; cùng cơ chế ấy, khi căng thẳng kéo dài hoặc sang chấn, có thể góp phần gây lo âu. Ảnh hưởng của căng thẳng lên cấu trúc não thuộc L05.",
    "chapter": "Một cấu trúc, nhiều chức năng"

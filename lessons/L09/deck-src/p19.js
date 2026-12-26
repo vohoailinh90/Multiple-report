@@ -1,0 +1,10 @@
+Z(19,2,1,'“Điểm nóng” nhỏ mà tăng “thích” ít nhất gấp đôi','Kết quả ở chuột, chủ yếu của một nhóm nghiên cứu. Mỗi điểm nóng khoảng 1 mm³ [S10].','[S10]. Độ dài cột: minh hoạ “ít nhất gấp đôi”. Vị trí minh hoạ');
+E(96,270,700,330,X,{s:W});E(150,330,190,190,TH);E(560,350,170,170,W,{d:1});
+TB(150,380,190,90,'điểm\nnóng',34,I);TB(560,390,170,90,'điểm\nlạnh',34,I);
+TB(300,470,280,90,'nhân\naccumbens',34,I);TB(96,212,220,50,'trước',32);TB(576,212,220,50,'sau',32);
+E(1010,310,400,250,X,{s:W});E(1040,360,150,150,TH);TB(1040,390,150,90,'điểm\nnóng',34,I);TB(1190,390,210,90,'nhạt cầu\nbụng',34,I);
+L(796,435,1010,435,TH,14,{a:1,b:1,z:36});TB(790,350,226,60,'một mạch',34);
+R(1530,560,100,150,X,{r:0});R(1670,410,100,300,TH,{r:0});R(1670,300,100,110,DA,{d:1,s:TH,r:0});TB(1490,720,160,60,'lúc đầu',32);TB(1650,720,180,60,'sau khi bật',32);TB(1470,226,354,60,'“thích” vị ngọt',36);
+const f=(x,w,a,b)=>Q(x,656,w,264,a,b,W,33);
+f(96,440,'Bật điểm nóng','kích thích thụ thể mu-opioid (ổ nhận opioid, chất giảm đau của não): “thích” tăng');f(556,420,'Bật điểm lạnh','cùng kích thích đó lại làm giảm “thích”');f(996,440,'Chặn một điểm','kích thích điểm kia không còn làm tăng “thích”');
+T(1466,790,358,146,'Điểm nóng này chiếm khoảng 10% nhân accumbens',33,VA,{b:1});

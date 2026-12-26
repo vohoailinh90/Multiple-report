@@ -1,0 +1,3 @@
+HS(34,4,1,'Yêu thương: bằng chứng rõ nhất là ở chuột','Cùng sáu câu hỏi. Đọc kỹ chữ “ở chuột”.','[S2] [S5] [S13]',YE,['vùng trước thị phía lưng, nhân giường của dải tận [S2]; kết đôi ở chuột: nhân accumbens, nhạt cầu bụng [S13]','oxytocin, vasopressin, opioid nội sinh (do cơ thể tự tạo) [S2]; ở chuột: thêm dopamine [S13]','chăm con quyết định sự sống của con non ở động vật có vú [S5]','ở chuột, thụ thể oxytocin liên quan đến việc con non bị cách ly còn kết đôi được không [S13]','tình yêu ở người còn gồm nhớ quá khứ chung và nghĩ về tương lai [S13]','kết quả ở chuột không chuyển thẳng sang người; “hormone tình yêu”: xem L10']);
+NG(890,600,270);NG(1060,690,180);L(960,750,1010,790,I,14);
+TB(760,510,400,80,'“Ở gần nhé!”',40);

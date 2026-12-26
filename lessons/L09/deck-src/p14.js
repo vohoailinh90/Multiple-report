@@ -1,0 +1,10 @@
+Z(14,2,1,'Ham muốn: cảm xúc của việc đi tìm','Ham muốn (desire): thèm, và đi tìm phần thưởng. Mức chắc chắn: giáo khoa, mô tả hành vi.','[S2]');
+DN(300,250,300,640,360,HM,.6);NG(300,400,240);
+R(96,640,1728,16,SN,{s:0,r:0});
+['hăng hái','quan tâm','tò mò'].forEach((t,i)=>{const x=590+i*280;TB(x-130,400,260,60,t,42);E(x-26,575,52,26,HM,{s:0})});
+Y(440,510,1330,510,HM,18,{z:56});
+R(1420,440,300,200,HM,{s:W});R(1400,390,340,64,VA,{s:W,r:10});R(1545,390,50,250,RE,{s:0,r:0});
+TB(1370,300,400,70,'phần thưởng',42,VA);
+T(96,680,1728,50,'thức ăn ngon, bạn tình và các kích thích dễ chịu khác [S2]',36,W,{b:1,c:1});
+[['“muốn” (wanting)','Berridge & Kringelbach'],['“tìm kiếm” (seeking)','Panksepp & Biven'],['“kích hoạt hành vi”','Gray']].forEach(([a,b],i)=>{const x=96+i*418;R(x,756,396,176,W);TB(x+8,772,380,70,a,35,I);T(x+8,846,380,60,b,31,I,{c:1})});
+R(1350,756,474,176,X);T(1376,766,430,156,'Hệ hoạt động quá yếu: con vật trông chán nản, bất lực [S2]',35,I,{b:1});

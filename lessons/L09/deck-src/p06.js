@@ -1,0 +1,10 @@
+Z(6,1,1,'Ở người nhìn từ ngoài, ở động vật chạm vào trong','Hai cách đo bù cho nhau.','[S1] [S4] [S7]. Nhân: cụm thân tế bào thần kinh nằm sâu trong não');
+for(const i of [0,1])R(96+i*876,226,852,510,i?'#2B3A66':'#24305A',{s:W,w:4});
+TB(96,240,852,56,'Ở NGƯỜI: không xâm lấn [S1]',36,VA);TB(972,240,852,56,'Ở ĐỘNG VẬT: xâm lấn [S1]',36,VA);
+E(140,330,300,300,X,{s:W});E(185,375,210,210,I,{s:W});NG(290,410,150);
+CU(1230,600,240,W);L(1346,496,1346,366,VA,10);E(1330,342,32,32,VA);
+['điện não đồ (EEG)','cộng hưởng từ chức năng (fMRI)','người bị tổn thương não'].forEach((t,i)=>B(470,320+i*110,464,94,W,t,30,I));
+['cấy điện cực','gây tổn thương','đưa hormone vào'].forEach((t,i)=>B(1480,320+i*110,310,94,W,t,32,I));
+TB(120,650,804,76,'fMRI chưa xem được từng nhân nhỏ [S4]',34);
+TB(996,644,804,86,'Con vật tìm hoặc tránh kích thích điện, như thưởng hoặc phạt [S7]',32);
+R(96,764,1728,170,W);T(130,774,1660,150,'Giáo trình cho rằng mạch cảm xúc ở loài có vú xã hội (chuột, chó, khỉ) vận hành tương tự ở người, dù thừa nhận hệ thần kinh của chúng đơn giản hơn [S1]',37,I,{b:1});

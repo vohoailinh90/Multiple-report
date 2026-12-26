@@ -19,7 +19,7 @@ if(k==1)E(x-34*u,y-96*u,68*u,84*u,HN,{w,s:g});else R(x-(k?33:27)*u,y-96*u,(k?66:
 [-20,2].forEach(a=>{E(x+a*u,y-78*u,18*u,20*u,W,{s:0});E(x+(a+6)*u,y-71*u,8*u,9*u,I,{s:0})});if(s>149)L(x-7*u,y-44*u,x+7*u,y-44*u,k?W:I,3*u);
 if(!o.t)return;
 if(k==0){R(x+34*u,y-62*u,36*u,46*u,W,{r:3*u,w,s:g});[0,1,2].forEach(i=>L(x+41*u,y-(50-i*11)*u,x+63*u,y-(50-i*11)*u,HM,3*u))}
-if(k==1)chg(x+58*u,y-82*u,46*u,o.t>1,g);
+if(k==1)chg(x+(o.t>1?69:58)*u,y-82*u,46*u,o.t>1,g);
 if(k==2){R(x+40*u,y-52*u,50*u,36*u,VT1,{r:5*u,w,s:g});L(x+65*u,y-36*u,x+74*u,y-68*u,g,5*u);E(x+67*u,y-78*u,14*u,14*u,W,{w,s:g})}};
 const nguoi=(x,y,s,c='#8FA8AC')=>{const u=s/100,w=Math.max(3,3*u);R(x-36*u,y-42*u,72*u,42*u,c,{r:18*u,w});E(x-24*u,y-94*u,48*u,54*u,'#F0CBA8',{w});E(x-12*u,y-73*u,6*u,8*u,I,{s:0});E(x+6*u,y-73*u,6*u,8*u,I,{s:0});if(s>149)L(x-6*u,y-54*u,x+6*u,y-54*u,I,3*u)};
 // nhóm người: n người, d cách nhau, c cột

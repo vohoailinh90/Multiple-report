@@ -4,7 +4,7 @@ const m=(x,y,w,h,a,b,f=W)=>Q(x,y,w,h,f,a,b,I,28,{sh:6});
 [[120,'2000'],[330,'2009'],[640,'12/2009'],[860,'2010'],[1060,'2018'],[1340,'2020'],[1640,'2022']].forEach(([x,t],i)=>{const d=i%3==0&&i<4;L(x,d?650:560,x,d?720:622,I,6);E(x-15,621,30,30,W,{w:5});T(x+20,608,130,56,t,28,W,{b:1})});
 dau(96,226,1,'Ở NGƯỜI');
 m(230,300,290,258,'Kindt','Uống propranolol trước khi nhắc lại ký ức');
-m(544,300,290,258,'Schiller','Dập tắt trong cửa sổ tái củng cố, không xâm lấn',MK.y);
+m(544,300,290,258,'Schiller','Dập tắt sau khi nhắc lại ký ức, không xâm lấn',MK.y);
 m(858,300,290,258,'Phụ lục Schiller','Tả đầy đủ hơn tiêu chí loại người',MK.y);
 m(1172,300,290,258,'Chalkia','Kiểm chứng bài Schiller, không xác nhận khác biệt',MK.p);
 m(1486,300,338,258,'Pigeon','Gộp 14 nghiên cứu propranolol: thấy giảm nhớ lại');

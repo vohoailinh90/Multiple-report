@@ -1,4 +1,4 @@
-S('PAGE',32,I,C3,X3,'Ký ức sợ chỉ mất khi vừa được nhắc lại rồi tiêm ngay','Thí nghiệm gốc (2000). Anisomycin: chất ức chế tổng hợp protein, tiêm vào hạnh nhân.','Nguồn: [S12] Nader, Schafe, LeDoux, 2000',{k:1});
+S('PAGE',32,I,C3,X3,'Ở chuột: nhắc lại rồi tiêm ngay thì mất ký ức sợ','Thí nghiệm gốc (2000). Anisomycin: chất ức chế tổng hợp protein, tiêm vào hạnh nhân.','Nguồn: [S12] Nader, Schafe, LeDoux, 2000',{k:1});
 const h=(x,w,t)=>T(x,222,w,46,t,30,'#B9D3D1',{b:1,c:1});h(80,332,'Ký ức đã củng cố');h(470,340,'Nhắc lại ký ức?');h(890,340,'Tiêm thuốc');h(1320,504,'Lần thử sau');
 const r=(y,a,b,c,ma,f)=>{L(396,y+77,1313,y+77,'#8FB3B0',8,{a:1,z:30});R(96,y,300,154,'#E4D7BC');chuot(240,y+128,150);
 R(490,y+17,300,120,a?MK.y:'#5C6D70',{s:W});T(500,y+22,280,110,a||'Không nhắc',32,a?I:W,{b:1,c:1});R(910,y+17,300,120,HN1);T(920,y+22,280,110,b,32,I,{b:1,c:1});

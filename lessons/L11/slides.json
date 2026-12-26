@@ -37,7 +37,8 @@
       "section": "Tóm tắt",
       "sources": [
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ],
       "layout": "flow",
       "tone": "dark",
@@ -96,7 +97,8 @@
       "title": "Từ một cú phanh đến một bức tranh",
       "section": "Các loại trí nhớ và ba giai đoạn của một ký ức",
       "sources": [
-        "S3"
+        "S3",
+        "S5"
       ],
       "layout": "flow",
       "tone": "light",
@@ -160,7 +162,7 @@
       "chapter": "Loại trí nhớ và củng cố"
     },
     {
-      "title": "Hải mã là thợ gắn mảnh, không phải nhà kho",
+      "title": "Hải mã là thợ gắn mảnh, cần nhất lúc đầu",
       "section": "Củng cố: hải mã, vỏ não và giấc ngủ",
       "sources": [
         "S2",
@@ -175,7 +177,7 @@
         "Theo mô hình chuẩn: lúc đầu rất cần nó, về sau ký ức ít phụ thuộc vào nó hơn",
         "Đừng hiểu nhầm: “hải mã giữ ký ức mãi mãi”"
       ],
-      "notes": "Thẻ này gom bốn điều về hải mã, đọc theo chiều kim đồng hồ. Việc nó làm là gắn thông tin với bối cảnh và góp phần củng cố ký ức tường thuật. Theo mô hình củng cố chuẩn, lúc đầu hải mã quan trọng để lưu và truy xuất, rồi theo thời gian ký ức ít phụ thuộc vào nó hơn. Bằng chứng ở người là bệnh nhân H.M.: sau khi bị cắt phần lớn hải mã hai bên, ông không tạo được ký ức tường thuật mới. Ô đừng hiểu nhầm là ô quan trọng nhất. Câu hải mã giữ ký ức mãi mãi không khớp với mô hình chuẩn, và chính mô hình chuẩn cũng chỉ là một mô hình.",
+      "notes": "Thẻ này gom bốn điều về hải mã. Việc nó làm là gắn thông tin với bối cảnh và góp phần củng cố ký ức tường thuật. Theo mô hình củng cố chuẩn, lúc đầu hải mã quan trọng để lưu và truy xuất, rồi theo thời gian ký ức ít phụ thuộc vào nó hơn. Bằng chứng ở người là bệnh nhân H.M.: sau khi bị cắt phần lớn hải mã hai bên, ông không tạo được ký ức tường thuật mới. Ô đừng hiểu nhầm là ô quan trọng nhất. Câu hải mã giữ ký ức mãi mãi không khớp với mô hình chuẩn, và chính mô hình chuẩn cũng chỉ là một mô hình.",
       "chapter": "Loại trí nhớ và củng cố"
     },
     {
@@ -298,7 +300,7 @@
         "Hormone căng thẳng và noradrenaline",
         "Hạnh nhân, phức hợp đáy bên (BLA)",
         "Vùng nhận: nhân đuôi, nhân accumbens, vỏ não",
-        "Ở vùng nhận, củng cố có thể mạnh hơn; chủ yếu dựng từ nghiên cứu ở động vật"
+        "Ở vùng nhận, củng cố có thể mạnh hơn, hạnh nhân chủ yếu chỉnh độ mạnh; chủ yếu dựng từ nghiên cứu ở động vật"
       ],
       "notes": "Đi theo mũi tên từ trái sang phải. Trải nghiệm xúc động đi cùng hormone căng thẳng thượng thận và vài nhóm chất dẫn truyền như noradrenaline. Tác động của chúng lên trí nhớ do phức hợp đáy bên của hạnh nhân làm trung gian chọn lọc. Phức hợp này điều biến củng cố qua các đường tới nhân đuôi, nhân accumbens và vỏ não. Bằng chứng chủ yếu từ động vật: tiêm hormone và thuốc sau huấn luyện, hoặc tổn thương chọn lọc từng nhân. Ví dụ của người viết: khi xe lao ra, cơ chế này có thể làm khoảnh khắc ấy được củng cố mạnh hơn, nhưng chưa ai đo trong chính tình huống đó.",
       "chapter": "Hạnh nhân và vỏ trước trán"
@@ -351,7 +353,7 @@
       "chapter": "Hạnh nhân và vỏ trước trán"
     },
     {
-      "title": "Chuột cho cơ chế, người cho thuốc và tương quan",
+      "title": "Chuột cho thấy cơ chế, người có thử thuốc và tương quan",
       "section": "Hạnh nhân: vì sao điều xúc động được nhớ lâu",
       "sources": [
         "S2",
@@ -362,7 +364,7 @@
       "tone": "dark",
       "bullets": [
         "Ở chuột: tiêm noradrenaline vào BLA làm tăng củng cố; vào phần kế cận thì không",
-        "Ở người, uống propranolol: nhớ truyện xúc động giảm đáng kể, truyện trung tính không đổi",
+        "Ở người, dùng propranolol: nhớ truyện xúc động giảm đáng kể, truyện trung tính không đổi",
         "Ở người, hình ảnh não: mức kích hoạt hạnh nhân tương quan chặt với nhớ lại; không phải nhân quả"
       ],
       "notes": "Hai cột giúp bạn không trộn mức bằng chứng. Bên trái là chuột: tiêm noradrenaline vào phức hợp đáy bên, không vào phần kế cận, làm tăng củng cố ký ức cảm xúc. Bên phải là người. Cahill và cộng sự năm 1994 thử trí nhớ dài hạn với một truyện ngắn gây xúc động hoặc một truyện trung tính, sau khi dùng propranolol. Thuốc làm giảm đáng kể trí nhớ của truyện xúc động nhưng không đổi trí nhớ của truyện trung tính; tác giả cho rằng điều đó không do phản ứng cảm xúc giảm hay an thần. Ô dưới là hình ảnh não: mức hạnh nhân được cảm xúc kích hoạt lúc mã hóa tương quan với việc nhớ lại về sau. Đây không phải lời khuyên dùng thuốc.",
@@ -494,10 +496,10 @@
       "bullets": [
         "Ký ức sợ ban đầu",
         "Học thêm: một ký ức mới, an toàn",
-        "Mảng mới lấn át, mảng cũ có thể vẫn còn (giả thuyết từ thời Pavlov; bằng chứng phù hợp ở chuột)",
+        "Mảng mới che mảng cũ, mảng cũ có thể vẫn còn (giả thuyết từ thời Pavlov; bằng chứng phù hợp ở chuột)",
         "Suy luận của người viết: bị chó cắn rồi gặp nhiều chó hiền, “chó này an toàn” lấn át “chó nguy hiểm”"
       ],
-      "notes": "Dập tắt là khi tín hiệu sợ, ví dụ âm thanh, được lặp lại mà không kèm sốc thì đáp ứng sợ giảm dần. Từ thời Pavlov, người ta đã giả thuyết rằng dập tắt không xóa điều kiện hóa ban đầu mà tạo ra một ký ức mới. Trên tranh, mảng xanh lan dần còn một mảnh đỏ vẫn ở góc. Nghiên cứu năm 2002 ở chuột cung cấp bằng chứng thần kinh phù hợp với giả thuyết đó. Ô vàng là suy luận của người viết: một người bị chó cắn rồi gặp nhiều con chó hiền, nỗi sợ nhạt dần vì ký ức an toàn lấn át ký ức nguy hiểm. Chưa ai đo điều này ở một người cụ thể.",
+      "notes": "Dập tắt là khi tín hiệu sợ, ví dụ âm thanh, được lặp lại mà không kèm sốc thì đáp ứng sợ giảm dần. Từ thời Pavlov, người ta đã giả thuyết rằng dập tắt không xóa điều kiện hóa ban đầu mà tạo ra một ký ức mới. Trên tranh, mảng xanh phủ dần lên trên, mảng đỏ vẫn nằm bên dưới. Nghiên cứu năm 2002 ở chuột cung cấp bằng chứng thần kinh phù hợp với giả thuyết đó. Ô vàng là suy luận của người viết: một người bị chó cắn rồi gặp nhiều con chó hiền, nỗi sợ nhạt dần vì ký ức an toàn lấn át ký ức nguy hiểm. Chưa ai đo điều này ở một người cụ thể.",
       "chapter": "Ký ức sợ, tái củng cố, ký ức chói"
     },
     {
@@ -544,7 +546,7 @@
       "tone": "dark",
       "bullets": [
         "Thêm, không xóa",
-        "Mảng xanh là điều mới học; mảng đỏ có thể vẫn còn",
+        "Mảng xanh phủ lên trên; mảng đỏ bên dưới có thể vẫn còn",
         "Giả thuyết, có bằng chứng ở chuột"
       ],
       "notes": "Một câu để mang về, kèm nhãn mức chắc chắn. Dập tắt được hiểu là thêm một ký ức mới lên trên ký ức sợ cũ. Đây là giả thuyết có từ thời Pavlov và có bằng chứng thần kinh phù hợp ở chuột, không phải định luật. Vì vậy nên nói nguồn đã đọc ủng hộ cách nhìn này, thay vì nói đã chứng minh xong. Trang này cũng là cầu nối sang mục sau. Nếu dập tắt chỉ thêm mảng mới, liệu có sửa được chính mảng cũ khi nó đang được nhớ lại không? Đó là câu hỏi của tái củng cố, và mỗi khái niệm có thí nghiệm riêng, mức bằng chứng riêng.",
@@ -569,7 +571,7 @@
       "chapter": "Ký ức sợ, tái củng cố, ký ức chói"
     },
     {
-      "title": "Ký ức sợ chỉ mất khi vừa được nhắc lại rồi tiêm ngay",
+      "title": "Ở chuột: nhắc lại rồi tiêm ngay thì mất ký ức sợ",
       "section": "Tái củng cố: ký ức được nhớ lại có thể dễ sửa",
       "sources": [
         "S12"
@@ -600,7 +602,7 @@
       "bullets": [
         "2000, ở chuột: Nader, Schafe, LeDoux, thí nghiệm gốc",
         "2009, ở người: Kindt, uống propranolol trước khi nhắc lại ký ức",
-        "12/2009, ở người: Schiller, dập tắt trong cửa sổ tái củng cố; phụ lục 2018 tả đầy đủ hơn tiêu chí loại người",
+        "12/2009, ở người: Schiller, dập tắt sau khi nhắc lại ký ức; phụ lục 2018 tả đầy đủ hơn tiêu chí loại người",
         "2010, ở chuột: Muravieva và Alberini, hiệu quả propranolol bị hạn chế",
         "2020: Chalkia kiểm chứng bài Schiller, không xác nhận khác biệt",
         "2022: Pigeon gộp 14 nghiên cứu propranolol, thấy giảm nhớ lại"
@@ -621,7 +623,7 @@
         "Schiller báo cáo: sợ không còn biểu hiện, kéo dài ít nhất một năm, chỉ với ký ức đã nhắc",
         "Chalkia: loại người có nguyên tắc thì mức sợ trở lại gần như giống nhau (Thí nghiệm 1)",
         "Phụ lục 2018 của nhóm Schiller: việc loại dựa trên đánh giá định tính từng lần thử của đáp ứng điện da",
-        "Chalkia kết luận kết quả này “không đáng tin cậy và có lỗi”; họ chỉ kiểm một nghiên cứu"
+        "Thí nghiệm 2: kiểm lại cũng không xác nhận khác biệt. Chalkia kết luận kết quả này “không đáng tin cậy và có lỗi”; họ chỉ kiểm một nghiên cứu"
       ],
       "notes": "Đây là trang nên đọc chậm. Bên trái là điều nhóm Schiller báo cáo. Bên phải là điều Chalkia và cộng sự thấy khi phân tích lại dữ liệu gốc. Họ nêu rằng tiêu chí loại người và số người bị loại bị khai sai, quyết định định tính của người làm thí nghiệm mới thực sự quyết định ai được giữ, và phân tích thống kê không nhất quán. Ở Thí nghiệm 1, mọi khác biệt đều phụ thuộc vào các loại trừ định tính. Ở Thí nghiệm 2, kiểm chứng trên mẫu gốc không xác nhận khác biệt đã báo cáo. Cột trên hình chỉ là nét phác. Abstract của Chalkia không tuyên bố tái củng cố không tồn tại ở người.",
       "chapter": "Ký ức sợ, tái củng cố, ký ức chói"
@@ -773,7 +775,7 @@
         "Ngả khác: căng thẳng nặng thường biến ký ức ấy thành nguồn lo âu mạn tính",
         "Đây là cơ chế, không phải lời khuyên y tế"
       ],
-      "notes": "Cùng một cơ chế có hai ngả. Roozendaal, McEwen và Chattarji viết rằng trải nghiệm có ý nghĩa cảm xúc thường được nhớ tốt và hạnh nhân đóng vai trò then chốt. Nhưng việc mã hóa hiệu quả đó có thể thành bất lợi: căng thẳng nặng thường biến chúng thành nguồn lo âu mạn tính. Giáo trình nói tương tự: dưới căng thẳng sang chấn hoặc mãn tính, cơ chế noradrenaline có thể góp phần vào lo âu và việc giữ ký ức sang chấn như trong PTSD, tức rối loạn stress sau sang chấn. Trục HPA, cortisol và căng thẳng mãn tính nằm ở bài L05; PTSD ở bài L12. Trang này chỉ giải thích cơ chế, không phải lời khuyên y tế.",
+      "notes": "Cùng một cơ chế có hai ngả. Roozendaal, McEwen và Chattarji viết rằng trải nghiệm có ý nghĩa cảm xúc thường được nhớ tốt và hạnh nhân đóng vai trò then chốt. Nhưng việc mã hóa hiệu quả đó có thể thành bất lợi: căng thẳng nặng thường biến chúng thành nguồn lo âu mạn tính. Giáo trình nói tương tự: dưới căng thẳng sang chấn hoặc mạn tính, cơ chế noradrenaline có thể góp phần vào lo âu và việc giữ ký ức sang chấn như trong PTSD, tức rối loạn stress sau sang chấn. Trục HPA, cortisol và căng thẳng mạn tính nằm ở bài L05; PTSD ở bài L12. Trang này chỉ giải thích cơ chế, không phải lời khuyên y tế.",
       "chapter": "Căng thẳng, sang chấn và hiểu lầm"
     },
     {
@@ -793,7 +795,7 @@
         "McGaugh, 2004 (ở động vật): hạnh nhân làm trung gian cho tác động của hormone căng thẳng lên trí nhớ",
         "Sinh viên Duke, 2003: cảm xúc nội tạng ban đầu dự báo triệu chứng PTSD; tương quan, không phải chẩn đoán"
       ],
-      "notes": "Bốn bậc là bốn nguồn, mỗi nguồn nói trong một phạm vi khác nhau. Roozendaal và cộng sự viết ở mức tổng quan. Giáo trình nói căng thẳng sang chấn hoặc mãn tính có thể khiến cơ chế noradrenaline góp phần vào lo âu. McGaugh nêu hormone căng thẳng thượng thận là một trong những yếu tố mà hạnh nhân làm trung gian cho tác động lên trí nhớ, ở động vật. Bậc cuối là nghiên cứu sinh viên Duke của Talarico và Rubin: mức cảm xúc nội tạng ban đầu dự báo triệu chứng PTSD về sau. Đó là tương quan trong một nhóm sinh viên, không phải nhân quả hay chẩn đoán. PTSD là rối loạn stress sau sang chấn; xem bài L12.",
+      "notes": "Bốn bậc là bốn nguồn, mỗi nguồn nói trong một phạm vi khác nhau. Roozendaal và cộng sự viết ở mức tổng quan. Giáo trình nói căng thẳng sang chấn hoặc mạn tính có thể khiến cơ chế noradrenaline góp phần vào lo âu. McGaugh nêu hormone căng thẳng thượng thận là một trong những yếu tố mà hạnh nhân làm trung gian cho tác động lên trí nhớ, ở động vật. Bậc cuối là nghiên cứu sinh viên Duke của Talarico và Rubin: mức cảm xúc nội tạng ban đầu dự báo triệu chứng PTSD về sau. Đó là tương quan trong một nhóm sinh viên, không phải nhân quả hay chẩn đoán. PTSD là rối loạn stress sau sang chấn; xem bài L12.",
       "chapter": "Căng thẳng, sang chấn và hiểu lầm"
     },
     {
@@ -814,7 +816,7 @@
         "Ở sinh viên Duke, cảm xúc ban đầu mạnh dự báo triệu chứng PTSD; tương quan, không nói gì về một cá nhân",
         "Hướng thử thay đổi ký ức sang chấn (tái củng cố, TMR): ở người còn tranh luận hoặc lẫn lộn"
       ],
-      "notes": "Ba hàng, mỗi hàng là một điều rút ra kèm giới hạn của nó. Hàng một: cơ chế noradrenaline và hạnh nhân giúp ký ức cảm xúc được nhớ mạnh, và dưới căng thẳng sang chấn hoặc mãn tính có thể góp phần giữ ký ức sang chấn. Hàng hai: kết quả ở sinh viên Duke là một tương quan trong một nhóm, nên không dùng để nói về một cá nhân. Hàng ba: tái củng cố ở người còn tranh luận, còn tái hoạt hóa có đích, viết tắt TMR, cho kết quả lẫn lộn với ký ức cảm xúc. Bài nhằm hiểu cơ chế, không phải lời khuyên y tế. PTSD và rối loạn lo âu nằm ở bài L12.",
+      "notes": "Ba hàng, mỗi hàng là một điều rút ra kèm giới hạn của nó. Hàng một: cơ chế noradrenaline và hạnh nhân giúp ký ức cảm xúc được nhớ mạnh, và dưới căng thẳng sang chấn hoặc mạn tính có thể góp phần giữ ký ức sang chấn. Hàng hai: kết quả ở sinh viên Duke là một tương quan trong một nhóm, nên không dùng để nói về một cá nhân. Hàng ba: tái củng cố ở người còn tranh luận, còn tái hoạt hóa có đích, viết tắt TMR, cho kết quả lẫn lộn với ký ức cảm xúc. Bài nhằm hiểu cơ chế, không phải lời khuyên y tế. PTSD và rối loạn lo âu nằm ở bài L12.",
       "chapter": "Căng thẳng, sang chấn và hiểu lầm"
     },
     {
@@ -845,7 +847,7 @@
         "“Ký ức chói là ghi hình đúng”: sống động không giảm dù nhất quán giảm",
         "“Tái củng cố chữa chắc chắn”: ở người, kết quả không đồng nhất"
       ],
-      "notes": "Sáu hiểu lầm, mỗi câu đã gặp ở một mục trước. Hãy che cột phải và thử tự sửa. Hạnh nhân chủ yếu điều biến củng cố; với ký ức sợ ở chuột có thể nó cũng giữ một phần. Hải mã, theo mô hình chuẩn, chỉ cần nhiều lúc đầu, và đó cũng chỉ là một mô hình. Nhớ lại được giáo trình mô tả là dựng lại; ở chuột có thí nghiệm gốc, ở người còn tranh luận. Dập tắt là giả thuyết thêm ký ức mới. Ký ức chói sống động nhưng không vì thế mà nhất quán hơn. Tái củng cố chưa phải cách chữa chắc chắn ở người: bài gốc bị kiểm chứng đặt dấu hỏi, còn propranolol cho kết quả không đồng nhất.",
+      "notes": "Sáu hiểu lầm, mỗi câu đã gặp ở một mục trước. Hãy che cột phải và thử tự sửa. Hạnh nhân chủ yếu điều biến củng cố; với ký ức sợ ở chuột có thể nó cũng giữ một phần. Hải mã, theo mô hình chuẩn, chỉ cần nhiều lúc đầu, và đó cũng chỉ là một mô hình. Nhớ lại được giáo trình mô tả là dựng lại; ở chuột có thí nghiệm gốc, ở người còn tranh luận. Dập tắt là giả thuyết thêm ký ức mới. Ký ức chói sống động nhưng không vì thế mà nhất quán hơn. Tái củng cố chưa phải cách chữa chắc chắn ở người: bài của Schiller bị kiểm chứng đặt dấu hỏi, còn propranolol cho kết quả không đồng nhất.",
       "chapter": "Căng thẳng, sang chấn và hiểu lầm"
     },
     {
@@ -912,7 +914,7 @@
         "Ba bước: mã hóa, củng cố, truy xuất",
         "Hạnh nhân chủ yếu chỉnh độ mạnh củng cố; hải mã buộc mảnh lúc đầu, về sau dựa vào vỏ não",
         "Giấc ngủ: tái hoạt hóa ngày càng được xem là cơ chế then chốt của củng cố",
-        "Dập tắt: học thêm, không phải xóa; vmPFC liên quan (giả thuyết, ở chuột)",
+        "Dập tắt: học thêm, không phải xóa; giả thuyết, bằng chứng ở chuột; vmPFC liên quan, ở chuột và người",
         "Tái củng cố: thí nghiệm gốc ở chuột; ở người chưa kết luận",
         "Ký ức chói: nhất quán không hơn ký ức đời thường; bài không phải lời khuyên y tế"
       ],

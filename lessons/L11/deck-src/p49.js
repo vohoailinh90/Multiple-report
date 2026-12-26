@@ -1,4 +1,4 @@
-S('PAGE',49,I,'NGUỒN THAM KHẢO',X1,'Nguồn tham khảo','Bấm vào tên màu xanh để mở. S1–S4 đọc toàn văn; S5–S18 đọc phần tóm tắt.','Tên rút gọn; tên gốc đầy đủ ở bài viết',{k:1});
+S('PAGE',49,I,'NGUỒN THAM KHẢO',X1,'Nguồn tham khảo','Bấm vào tên màu xanh để mở. Nhiều bài báo chỉ được đọc phần tóm tắt.','Tên rút gọn; tên gốc đầy đủ ở bài viết',{k:1});
 const D='https://doi.org/',O='https://rotel.pressbooks.pub/biologicalpsychology/chapter/8-',a=`Hove & Martinez, mục 8.2|${O}2-types-of-memory/|Biological Psychology, 2024
 Hove & Martinez, mục 8.3|${O}3-brain-structures-in-memory/|Biological Psychology, 2024
 Hove & Martinez, mục 8.5|${O}5-stages-of-memory/|Biological Psychology, 2024

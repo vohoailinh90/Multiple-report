@@ -1,4 +1,4 @@
-S('PAGE',11,KEM,C1,X1,'Hải mã là thợ gắn mảnh, không phải nhà kho','Thẻ vai trò của hải mã (hippocampus) trong trí nhớ.','Nguồn: [S2][S3][S8]. Vị trí và ca H.M.: xem bài L07');
+S('PAGE',11,KEM,C1,X1,'Hải mã là thợ gắn mảnh, cần nhất lúc đầu','Thẻ vai trò của hải mã (hippocampus) trong trí nhớ.','Nguồn: [S2][S3][S8]. Vị trí và ca H.M.: xem bài L07');
 E(660,250,600,600,HM1,{s:0});tho(0,960,850,520,{t:0});L(930,690,990,690,I,14);R(862,646,90,90,MK.a,{r:10});R(970,646,90,90,MK.p,{r:10});
 L(600,400,812,470,I,8);L(600,730,812,650,I,8);L(1320,400,1108,470,I,8);L(1320,730,1108,650,I,8);
 Q(96,236,500,262,W,'Việc nó làm','Gắn thông tin với bối cảnh. Quan trọng cho củng cố ký ức tường thuật.',I,31);

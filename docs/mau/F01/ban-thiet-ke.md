@@ -37,3 +37,10 @@ Chủ repo duyệt phong cách này ngày 2026-12-26 cho đợt làm lại Freud
 
 Rút ra cho bài đầy đủ: chú thích ảnh và chân trang tăng cỡ (>= 24 px); nút thắt và xoắn ốc vẽ mượt hơn; đặt `[Sn]` cạnh từng mốc khi một trang có nhiều nguồn; mỗi bài một hình xuyên suốt riêng, không chép sợi chỉ sang bài khác.
 Chữ trong mẫu chưa qua đối chiếu nguồn đầy đủ: lấy sự kiện từ `lesson.md`, không lấy từ mẫu.
+
+## Xem trước mẫu
+`preview.js` tìm ảnh trong `lessons/F01/images/`, nên chép ảnh sang đó trong một bản sao của repo (không commit), rồi chạy từ gốc repo:
+
+```bash
+W=$(mktemp -d) && git archive HEAD scripts docs/mau/F01 | tar -x -C "$W" && mkdir -p "$W/lessons/F01" && cp -r docs/mau/F01/images "$W/lessons/F01/" && (cd "$W" && node scripts/deckgen/blocks/preview.js F01 docs/mau/F01) && echo "$W/docs/mau/F01/img"
+```

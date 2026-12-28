@@ -1,7 +1,8 @@
 {
   "claimed_at": "2026-12-28T07:11:00Z",
-  "heartbeat_at": "2026-12-28T07:24:27Z",
+  "done_at": "2026-12-28T07:27:44Z",
+  "heartbeat_at": "2026-12-28T07:27:44Z",
   "id": "F03",
   "owner": "claude/inspiring-pasteur-dbcrcc",
-  "status": "doing"
+  "status": "done"
 }

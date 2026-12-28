@@ -152,7 +152,7 @@ Bản xuất thật: [PPTX](https://github.com/vohoailinh90/Multiple-report/raw/
 Đã xem render canvas của tất cả trang đúng một lần theo nhóm tối đa ba trang; không thấy cắt chữ hoặc chồng nội dung cần sửa. Chưa mở binary bằng PowerPoint/PDF reader. Thử tải PPTX đúng một lần bị sandbox chặn: `URLError: <urlopen error [Errno 1] Operation not permitted>`. Vì vậy chưa có binary trong repo; không link tới file local chưa tồn tại và không lưu PDF. Trạng thái visual là exported theo bản xuất trên Moda, review vẫn pending.
 
 
-**Bản bàn giao thay thế sau phản biện:** [PPTX tương thích](../visuals/j03.pptx). Mỗi trang là một ảnh Moda đã được reviewer độc lập xem; 36 slide của file thật đã mở/render bằng LibreOffice và kiểm ảnh nhúng. Chữ không chỉnh sửa/chọn được; ảnh 1000×562. Chưa kiểm trực tiếp trên iPhone hoặc Microsoft PowerPoint. Bản PPTX native cũ chưa được nghiệm thu; không dùng cảnh báo exporter rỗng làm bằng chứng đạt. Chi tiết và giới hạn trong report.
+**Bản bàn giao thay thế sau phản biện:** [PPTX tương thích](../visuals/J03_Conscious%20Ego%20%E2%80%94%20Trung%20t%C3%A2m%20%C3%BD%20th%E1%BB%A9c%20theo%20Jung.pptx). Mỗi trang là một ảnh Moda đã được reviewer độc lập xem; 36 slide của file thật đã mở/render bằng LibreOffice và kiểm ảnh nhúng. Chữ không chỉnh sửa/chọn được; ảnh 1000×562. Chưa kiểm trực tiếp trên iPhone hoặc Microsoft PowerPoint. Bản PPTX native cũ chưa được nghiệm thu; không dùng cảnh báo exporter rỗng làm bằng chứng đạt. Chi tiết và giới hạn trong report.
 
 ## J. Key Takeaways — Tám điểm ghi nhớ
 

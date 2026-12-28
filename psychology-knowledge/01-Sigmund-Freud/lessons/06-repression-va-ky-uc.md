@@ -155,7 +155,7 @@ Sơ đồ so sánh bốn trường hợp thường bị gộp lại (xem mục I
 
 ## I. Visual Explanation — Bốn thứ hay bị gộp thành "dồn nén"
 
-**Trạng thái: exported.** Đã dựng [canvas Moda 30 trang](https://moda.app/canvas/46859ee1-667e-4370-868b-ddce58560d7d?source=agent) và lưu bản [PowerPoint](../visuals/f06.pptx) (chữ sửa được). [Kịch bản slide](../moda/f06-slides.json) · [Metadata và giới hạn](../moda/f06-report-v1.json).
+**Trạng thái: exported.** Đã dựng [canvas Moda 30 trang](https://moda.app/canvas/46859ee1-667e-4370-868b-ddce58560d7d?source=agent) và lưu bản [PowerPoint](../visuals/F06_D%E1%BB%93n%20n%C3%A9n%20%28repression%29%20v%C3%A0%20k%C3%BD%20%E1%BB%A9c.pptx) (chữ sửa được). [Kịch bản slide](../moda/f06-slides.json) · [Metadata và giới hạn](../moda/f06-report-v1.json).
 
 **Brief cho hình chính:** bảng bốn cột (dồn nén theo Freud, suppression, quên thông thường, dựng lại/gợi ý) với ba hàng: "Ai làm, có biết không", "Ký ức còn ở đâu", "Đo được gì" (mức quên đo được ở nhiều hiện tượng; riêng cơ chế dồn nén theo Freud chưa được kiểm chứng riêng). Dòng chú thích dưới đáy: "Khoảng trống ký ức ≠ sang chấn bị dồn nén".
 

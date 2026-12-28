@@ -26,7 +26,7 @@
  "construction": "canvas_create (không brand kit) rồi canvas_edit dựng từng trang bằng chương trình; trang 2 là mục lục, mỗi trang có nhãn chương",
  "exports": {
   "pptx": {
-   "path": "../visuals/a05.pptx",
+   "path": "../visuals/A05_Striving for Superiority — nỗ lực vươn lên.pptx",
    "format": "pptx",
    "page_count": 29,
    "sha256": "9ae2eaf514e09365d1aeb34f4786e8b2e68ee593194315d6344de2aaabc54c0a",

@@ -146,7 +146,7 @@ Hai hướng của mục tiêu (bước 4) có thể tóm gọn trong bảng h�
 
 ## I. Visual Explanation — Hai hướng của một nỗ lực
 
-**Trạng thái: exported.** Đã dựng [canvas Moda 29 trang](https://moda.app/canvas/56ef637e-cab7-4229-a8ef-f30331928b95?source=agent) và lưu bản [PowerPoint](../visuals/a05.pptx) (chữ sửa được). [Kịch bản slide](../moda/a05-slides.json) · [Metadata và giới hạn](../moda/a05-report-v1.json).
+**Trạng thái: exported.** Đã dựng [canvas Moda 29 trang](https://moda.app/canvas/56ef637e-cab7-4229-a8ef-f30331928b95?source=agent) và lưu bản [PowerPoint](../visuals/A05_Striving%20for%20Superiority%20%E2%80%94%20n%E1%BB%97%20l%E1%BB%B1c%20v%C6%B0%C6%A1n%20l%C3%AAn.pptx) (chữ sửa được). [Kịch bản slide](../moda/a05-slides.json) · [Metadata và giới hạn](../moda/a05-report-v1.json).
 
 **Brief cho hình chính:** từ trái sang phải. Ô "Cảm giác thiếu hụt (điểm xuất phát)" đi vào ô "Mục tiêu hướng tới vị trí tốt hơn (hư cấu định hướng)". Từ đó chia hai nhánh nét đứt gắn nhãn "giả thuyết": nhánh trên "Hướng năng lực và đóng góp (tình cảm xã hội cao)", nhánh dưới "Hướng thống trị, giữ khoảng cách (tình cảm xã hội thấp)". Một dải dưới đáy: "Hai hành vi giống nhau có thể do hai mục tiêu khác nhau (S1, tr. 82)".
 

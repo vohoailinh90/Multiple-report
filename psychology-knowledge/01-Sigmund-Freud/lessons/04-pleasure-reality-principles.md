@@ -159,7 +159,7 @@ Trong nghiên cứu, lập trước bảng gồm khái niệm, phép đo, giải
 PPTX xuất không có cảnh báo. Cảnh báo PDF nguyên văn: “1 page(s) shipped as pixels rather than a text layer (). Everything on them is visible and their hyperlinks still work, but their text is not selectable or searchable.” Dù đã dùng flatten=false, một trang PDF vẫn là ảnh; không nhận toàn bộ PDF có chữ chọn được. Tải PPTX thử đúng một lần bị sandbox chặn: `URLError: <urlopen error [Errno 1] Operation not permitted>`. Không thử lại, không lưu file giả, không lưu PDF; Claude có thể lấy bản xuất từ URL trong metadata. Chưa kiểm bản PPTX/PDF bằng phần mềm ngoài; nội dung vẫn chờ phản biện.
 
 
-**Bản bàn giao thay thế sau phản biện:** [PPTX tương thích](../visuals/f04.pptx). Mỗi trang là một ảnh Moda đã được reviewer độc lập xem; 36 slide của file thật đã mở/render bằng LibreOffice và kiểm ảnh nhúng. Chữ không chỉnh sửa/chọn được; ảnh 1000×562. Chưa kiểm trực tiếp trên iPhone hoặc Microsoft PowerPoint. Bản PPTX native cũ chưa được nghiệm thu; không dùng cảnh báo exporter rỗng làm bằng chứng đạt. Chi tiết và giới hạn trong report.
+**Bản bàn giao thay thế sau phản biện:** [PPTX tương thích](../visuals/F04_Pleasure%20Principle%20v%C3%A0%20Reality%20Principle.pptx). Mỗi trang là một ảnh Moda đã được reviewer độc lập xem; 36 slide của file thật đã mở/render bằng LibreOffice và kiểm ảnh nhúng. Chữ không chỉnh sửa/chọn được; ảnh 1000×562. Chưa kiểm trực tiếp trên iPhone hoặc Microsoft PowerPoint. Bản PPTX native cũ chưa được nghiệm thu; không dùng cảnh báo exporter rỗng làm bằng chứng đạt. Chi tiết và giới hạn trong report.
 
 ## J. Key Takeaways — Tám điểm cần nhớ
 

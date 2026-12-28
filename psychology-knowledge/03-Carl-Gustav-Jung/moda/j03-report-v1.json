@@ -2305,8 +2305,8 @@
   },
   "exports": {
     "pptx": {
-      "url": "https://github.com/vohoailinh90/Multiple-report/raw/refs/heads/main/psychology-knowledge/03-Carl-Gustav-Jung/visuals/j03.pptx",
-      "path": "../visuals/j03.pptx",
+      "url": "https://github.com/vohoailinh90/Multiple-report/raw/refs/heads/main/psychology-knowledge/03-Carl-Gustav-Jung/visuals/J03_Conscious%20Ego%20%E2%80%94%20Trung%20t%C3%A2m%20%C3%BD%20th%E1%BB%A9c%20theo%20Jung.pptx",
+      "path": "../visuals/J03_Conscious Ego — Trung tâm ý thức theo Jung.pptx",
       "format": "pptx",
       "status": "native-rebuilt",
       "producer": "Moda PPTX export of a rebuilt canvas (markup from this report), then font names set to Arial and embedded fonts removed",
@@ -2365,7 +2365,7 @@
     },
     "pptx_image_edition_replaced": {
       "url": "https://github.com/vohoailinh90/Multiple-report/raw/refs/heads/psychology/lesson-j03/psychology-knowledge/03-Carl-Gustav-Jung/visuals/j03.pptx",
-      "path": "../visuals/j03.pptx",
+      "path": "../visuals/J03_Conscious Ego — Trung tâm ý thức theo Jung.pptx",
       "format": "pptx",
       "status": "compatibility-built",
       "producer": "local packaging of genuine Moda page captures; not native Moda PPTX exporter",

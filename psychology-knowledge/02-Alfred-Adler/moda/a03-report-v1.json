@@ -2072,8 +2072,8 @@
   },
   "exports": {
     "pptx": {
-      "url": "https://github.com/vohoailinh90/Multiple-report/raw/refs/heads/main/psychology-knowledge/02-Alfred-Adler/visuals/a03.pptx",
-      "path": "../visuals/a03.pptx",
+      "url": "https://github.com/vohoailinh90/Multiple-report/raw/refs/heads/main/psychology-knowledge/02-Alfred-Adler/visuals/A03_Inferiority%20Feelings%20%E2%80%94%20C%E1%BA%A3m%20gi%C3%A1c%20thi%E1%BA%BFu%20h%E1%BB%A5t%20v%C3%A0%20gi%C3%A1%20tr%E1%BB%8B%20b%E1%BA%A3n%20th%C3%A2n.pptx",
+      "path": "../visuals/A03_Inferiority Feelings — Cảm giác thiếu hụt và giá trị bản thân.pptx",
       "format": "pptx",
       "status": "native-rebuilt",
       "producer": "Moda PPTX export of a rebuilt canvas (markup from this report), then font names set to Arial and embedded fonts removed",
@@ -2108,7 +2108,7 @@
     },
     "pptx_image_edition_replaced": {
       "url": "https://github.com/vohoailinh90/Multiple-report/raw/refs/heads/psychology/lesson-a03/psychology-knowledge/02-Alfred-Adler/visuals/a03.pptx",
-      "path": "../visuals/a03.pptx",
+      "path": "../visuals/A03_Inferiority Feelings — Cảm giác thiếu hụt và giá trị bản thân.pptx",
       "format": "pptx",
       "status": "compatibility-built",
       "producer": "local packaging of genuine Moda page captures; not native Moda PPTX exporter",

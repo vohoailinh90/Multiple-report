@@ -1105,7 +1105,7 @@
   "production_snapshot_review_status": "Pending at design/export time; current review is recorded in independent_review.",
   "integration_script_sha256": "711dd687ddf14c467dfb96be5202f8c06c7f0e10f6c208638b238532de090978",
   "repository_delivery": {
-    "pptx_path": "psychology-knowledge/01-Sigmund-Freud/visuals/f03.pptx",
+    "pptx_path": "psychology-knowledge/01-Sigmund-Freud/visuals/F03_Id, Ego và Superego.pptx",
     "commit": "121aacd8a787b5753b423165b0b153bd40b11c98",
     "raw_url": "https://github.com/vohoailinh90/Multiple-report/raw/121aacd8a787b5753b423165b0b153bd40b11c98/psychology-knowledge%2F01-Sigmund-Freud%2Fvisuals%2Ff03.pptx",
     "inspection": "Claude commit reports ZIP validity and 37 slides; coordinator verified added-file-only diff and preserved it. Binary not independently inspected here."

@@ -1,0 +1,3 @@
+Q(27,5,'#E9F5EA','Thấy mình vô dụng nhiều tuần? Hãy tìm người giúp','Bài này để học, không phải lời khuyên y tế, không thay chăm sóc chuyên môn');
+[[190,'#DDF0FF','Nhiều tuần thấy mình\nvô dụng, mất ngủ,\nhoặc chẳng muốn làm gì?','Gặp bác sĩ hoặc\nchuyên gia tâm lý'],[430,'#FFF0C7','Bị bắt nạt, bị đối xử tệ?','Tìm người giúp. Đó không\nphải do bạn nghĩ sai'],[670,'#FAD4D0','Có ý nghĩ tự làm hại mình?','Gọi cấp cứu hoặc nhờ\nngười thân giúp ngay']].forEach(([y,c,a,b])=>{R(560,y,1264,216,c,{r:26,sh:8});Z(596,y+10,600,196,a,42);AR(1176,y+108,1222,y+108,I,14);Z(1290,y+10,524,196,b,40,y>600?'#A1243B':I)});
+bi(200,930,1.2,{m:3,g:8,n:0});ng(420,930,1.2,'#4FB0A5',{k:1,m:0,g:-8,l:[-130,-226]});D(80,200,440,230,'Đừng dùng\nba bước để\nchẩn đoán ai',52,X[5]);

@@ -20,6 +20,8 @@ Tối về, Bình nhìn khung cửa bếp. Trên đó có những vạch bút ch
 
 Chưa có vạch nào ghi: "Con bé này kém".
 
+Sáng nay ở kho, Bình cũng vừa bị đo một lần.
+
 Alfred Adler là bác sĩ người Áo. Ông rất chú ý tới cảm giác của Bình lúc ấy, và gọi nó là **cảm giác thua kém** (feeling of inferiority) [S1]. Bài này gỡ nó ra bằng ba bước:
 
 - **Đo:** mình đang đứng cạnh ai, đo bằng thước nào?
@@ -60,7 +62,7 @@ Adler cũng nhìn ra điều này. Ông viết rằng người lớn hay đòi t
 
 ## Đọc: cái vạch nói gì về mình
 
-Cái vạch chỉ là một nét bút chì. Nó nặng hay nhẹ là do ta đọc.
+Kệ hàng còn dở chỉ là một cái vạch, của một buổi sáng. Nặng hay nhẹ, phần lớn là do ta đọc.
 
 Cùng một buổi sáng ở kho, Bình có thể đọc theo hai cách:
 
@@ -70,8 +72,6 @@ Cùng một buổi sáng ở kho, Bình có thể đọc theo hai cách:
 Câu đầu nói về một việc, ở một ngày. Câu sau nói về cả con người, và nói cho cả đời.
 
 Theo Adler, thua kém thật nhiều hay ít không cho biết ta sẽ thấy nặng nề tới đâu. Phần lớn là do ta hiểu nó thế nào [S1]. Vì vậy, có người giỏi mà lúc nào cũng thấy mình kém.
-
-Ông còn nói thêm: đừng mong một đứa trẻ tự đánh giá mình cho đúng. Ngay người lớn cũng khó làm được [S1].
 
 **Vậy chỉ cần nghĩ khác đi là xong?** Không. Bình đọc lại cái vạch cho đúng thì đỡ nặng lòng. Nhưng máy vẫn báo đỏ. Bình vẫn cần người chỉ, và cần thời gian để tập.
 
@@ -85,7 +85,7 @@ Hãy hình dung ba buổi sáng thứ Hai của Bình.
 
 - **Tập.** Bình hỏi: "Khoa ơi, sao máy của chú cứ báo đỏ?". Khoa chỉ cho. Trưa, Bình làm lại hai lần.
 - **Né.** Bình xin đi bốc hàng, để khỏi phải cầm máy. Nhẹ người, nhưng tuần sau vẫn chưa biết quét.
-- **Dìm.** Bình nói to: "Bọn trẻ bây giờ chỉ biết bấm máy, chứ biết làm gì". Bình thấy mình cao lên một chút, còn Khoa thì thôi không chỉ nữa.
+- **Dìm.** Bình nói to: "Bọn trẻ bây giờ chỉ biết bấm máy, chứ biết làm gì". Bình thấy mình cao lên một chút, còn Khoa thì chẳng muốn chỉ cho nữa.
 
 Adler gọi việc ta cố lấp chỗ thiếu là **bù đắp** (compensation) [S1]. Lối "tập" là kiểu bù đắp dễ thấy nhất.
 
@@ -93,9 +93,9 @@ Còn lối "dìm"? Adler nhận thấy có người muốn thấy mình cao hơn
 
 Vạch không nâng lên khi ta ấn đầu người bên cạnh.
 
-**Vì sao có lúc ta không tập nổi?** Vì đã nản. Con gái của Adler nối nghề cha. Bà nói về những em gặp khó ở trường: các em tin mình không làm nổi việc gì, rồi bỏ cuộc. Bà giúp bằng cách chỉ cho em thấy từng tiến bộ, dù rất nhỏ [S2].
+**Vì sao có lúc ta không tập nổi?** Vì đã nản. Con gái của Adler, cũng theo nghề cha, giúp những em đã nản bằng cách chỉ cho các em thấy từng tiến bộ nhỏ [S2].
 
-Khoa cũng làm thế. Chiều thứ Tư, Khoa nhìn màn hình rồi nói: "Hôm nay chú chỉ báo đỏ có hai lần".
+Bình chọn tập, và Khoa cũng giúp như thế. Chiều thứ Tư, Khoa nhìn màn hình rồi nói: "Hôm nay chú chỉ báo đỏ có hai lần".
 
 Tối ấy, Bình lấy bút chì. Dưới những vạch của con, Bình ghi một dòng nhỏ: "Bố, máy quét, thứ Tư".
 
@@ -109,21 +109,23 @@ Bạn thử đi ba bước trước khi đọc tiếp:
 
 1. Thu đang đo với ai, bằng thước nào?
 2. Thu có thể đang đọc cái vạch ấy ra sao?
-3. Thu có những lối đi nào?
+3. Với Thu, tập, né và dìm là gì?
 
 **Một cách trả lời:**
 
 - Đo: với một tấm ảnh đẹp nhất trong ngày của người khác. Ảnh không kể tiền từ đâu, nợ bao nhiêu.
 - Đọc: "nhà mình chưa mua được" đã thành "mình thất bại".
-- Đi: cất điện thoại đi ngủ; nói với chồng "em thấy tủi"; hoặc cùng tính chuyện tiền nong.
+- Đi: *tập* là nói với chồng "em thấy tủi", rồi cùng tính chuyện tiền nong. *Né* là lướt tiếp cho quên. *Dìm* là chê bạn khoe của.
+
+Còn câu gắt với chồng? Có lẽ nỗi tủi ấy tìm chỗ để trút.
 
 Ta mới chỉ đoán, phải hỏi Thu mới biết. Và giá nhà cao thì không phải lỗi của Thu.
 
 ## Cách nhìn này đứng vững tới đâu
 
-Phần dễ đồng ý là: so sánh làm ta vui hay buồn, tùy ta nhìn thế nào. Còn câu "mọi cố gắng đều do thua kém" thì chưa ai chứng minh được.
+Phần dễ đồng ý là: so sánh làm ta vui hay buồn, tùy ta nhìn thế nào. Còn nếu nói mọi cố gắng đều do thua kém thì chưa ai chứng minh được.
 
-**Cách nhìn có làm thay đổi tác động của so sánh không?** Có vài bằng chứng. Một nhóm nghiên cứu cho người ta so mình với một người chăm vận động hơn hoặc ít hơn [S3]. Khi tìm chỗ **giống nhau**, nhìn người chăm hơn lại có lợi: họ đánh giá mình cao hơn. Khi tìm chỗ **khác nhau** thì ngược lại. Nghiên cứu này chỉ nói về vận động, và chưa đo xem sau đó họ có tập thật không.
+**Cách nhìn có làm thay đổi tác động của so sánh không?** Có vài bằng chứng. Một nhóm nghiên cứu cho người ta so mình với một người chăm vận động hơn hoặc ít hơn [S3]. Ai tìm chỗ **giống** thì nhìn người chăm hơn lại thấy mình khá lên. Ai tìm chỗ **khác** thì nhìn người chăm hơn lại thấy mình kém đi. Nghiên cứu này chỉ nói về vận động.
 
 **Cố tránh thua kém có hại không?** Một khảo sát 491 người lớn ở Nhật cho thấy một mối liên hệ. Ai càng phải ganh đua vì sợ bị bỏ lại thì càng hay buồn, lo và căng thẳng [S4]. Nhưng khảo sát này chỉ hỏi một lần. Nó không cho biết cái nào gây ra cái nào.
 
@@ -163,7 +165,7 @@ Câu đầu nói về một việc ở một ngày. Câu sau nói về cả con 
 
 **4. Bình chê "bọn trẻ chỉ biết bấm máy". Đó là lối nào, và mất gì?**
 
-Lối dìm. Bình thấy mình cao lên một lúc. Nhưng Khoa không chỉ nữa, và Bình vẫn chưa biết quét.
+Lối dìm. Bình thấy mình cao lên một lúc. Nhưng Khoa chẳng muốn chỉ cho nữa, và Bình vẫn chưa biết quét.
 
 **5. Có người nói: "Ai cố gắng cũng vì thấy mình thua kém". Bạn trả lời sao?**
 
@@ -185,7 +187,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Có đo được việc bù đắp không?** Một nhóm nghiên cứu ở Trung Quốc đã làm bảng hỏi về chuyện này, thử với 1.187 học sinh cấp ba. Bảng hỏi có hai phần. Một phần về tự bù cho mình. Phần kia về việc thấy tự tin hơn nhờ thành công của người thân, của nhóm mình [S6]. Bảng hỏi cho biết các em trả lời ra sao. Nó không chứng minh cả lý thuyết của Adler.
 
-**Nghiên cứu về vận động làm thế nào?** Đó là ba thí nghiệm. Ở thí nghiệm thứ ba, người ta thử nghĩ ngược với ấn tượng đầu tiên. Họ tìm chỗ giống với người chăm hơn, và chỗ khác với người ít vận động hơn. Sau đó, họ tin mình làm được hơn và có ý định vận động nhiều hơn [S3]. Có ý định thì chưa chắc sẽ làm.
+**Nghiên cứu về vận động làm thế nào?** Đó là ba thí nghiệm. Ở thí nghiệm thứ ba, người ta thử nghĩ ngược với ấn tượng đầu tiên. Họ tìm chỗ giống với người chăm hơn, và chỗ khác với người ít vận động hơn. Sau đó, họ tin mình làm được hơn và có ý định vận động nhiều hơn [S3]. Nhưng nhóm này chưa đo xem sau đó họ có tập thật không.
 
 **Đọc tiếp:**
 

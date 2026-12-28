@@ -45,7 +45,7 @@ Khác nhau ở chữ "tin chắc". Người thứ nhất nghĩ "mình chưa bi�
 
 Niềm tin ấy có thể chỉ hiện ra ở một góc đời. Theo Adler, có người vững vàng khi làm việc, mà lại mất tự tin ở chỗ đông người [S2]. Trong bếp, Hân lo hai trăm suất ăn mỗi ngày, chỉ đâu ra đấy. Ra khỏi bếp, cầm tờ giấy lên là run.
 
-Vòng phấn đầu tiên cũng không phải do Hân tự vẽ. Nó bắt đầu từ một tràng cười của người khác.
+Niềm tin ấy bắt đầu từ một tràng cười của người khác.
 
 ## Tránh: nhẹ người hôm nay
 
@@ -79,9 +79,9 @@ Ban đầu là một căn phòng. Bây giờ là mọi chỗ đông người.
 
 Adler cũng dùng một hình ảnh như thế. Ông viết rằng có người dựng cho mình một cái chuồng hẹp, đóng cửa lại, rồi sống xa nắng gió [S1].
 
-**Vì sao vòng cứ nhỏ dần?** Vì né thì dễ chịu, nhưng việc khó vẫn nằm đó. Theo Adler, cảm giác thua kém vì thế cứ dồn lại [S1].
+**Vì sao vòng cứ nhỏ dần?** Né xong, việc khó vẫn nằm đó. Theo Adler, cảm giác thua kém vì vậy cứ dồn lại [S1].
 
-Với Hân, chuyện là thế này. Ba năm không nói, nên Hân không được tập. Không được tập thì nói càng ngượng. Càng ngượng, Hân càng tin: "Thấy chưa, mình có nói được đâu".
+Với Hân thì sao? Ba năm không nói, nên Hân không được tập. Không được tập thì nói càng ngượng. Càng ngượng, Hân càng tin: "Thấy chưa, mình có nói được đâu".
 
 Thế là quay lại bước đầu. *Tin, tránh, hẹp*, rồi lại *tin*.
 
@@ -157,7 +157,7 @@ Có mảnh được nghiên cứu ủng hộ, có mảnh chưa rõ. Còn cả v�
 
 **Tự tin hơn có giúp bớt sợ không?** Có dấu hiệu là có. Trong một thí nghiệm nhỏ, người ta được làm cho sợ một tấm hình. Ai được khen là giỏi đối phó thì bớt sợ nhanh hơn [S8]. Nhưng sợ một tấm hình khác với sợ cả phòng cười.
 
-**Chỗ yếu của Adler.** Rụt rè, ông bảo là tự ti. Khoe khoang, ông cũng bảo là tự ti. Nói vậy thì ai cũng khớp, và khó mà kiểm tra. Hãy dùng ba bước để hỏi mình, đừng coi đó là một phép đo.
+**Chỗ yếu của Adler.** Rụt rè, ông bảo là tự ti. Khoe khoang, ông cũng bảo là tự ti. Nói vậy thì ai cũng khớp, và khó mà kiểm tra. Hãy dùng Tin, Tránh, Hẹp để hỏi mình, đừng coi đó là một phép đo.
 
 ## Những hiểu lầm thường gặp
 

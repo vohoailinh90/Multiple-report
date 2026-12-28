@@ -44,7 +44,7 @@
     "S1"
    ],
    "bullets": [
-    "Cốm: “Cô không được ra khỏi vòng nha!” Nó chẳng cản được ai.",
+    "Cốm: “Cô không được ra khỏi vòng nha!” Vòng phấn chẳng cản được ai.",
     "Tin: “mình không làm được”. Bác sĩ Adler gọi chuyện này là mặc cảm tự ti [S1].",
     "Tránh: thế là mình né",
     "Hẹp: càng né, chỗ đứng càng nhỏ"
@@ -59,8 +59,8 @@
    "tone": "dark",
    "sources": [],
    "bullets": [
-    "“Mình vừa đọc vấp.” Một chuyện đã qua.",
-    "“Mình không biết nói trước đông người.” Nói luôn cho mọi lần sắp tới."
+    "“Mình vừa đọc vấp.” Ba năm trước: “cá kho” thành “khá co”. Một chuyện đã qua.",
+    "“Mình không biết nói trước đông người.” Mọi lần sắp tới."
    ],
    "notes": "Ba năm trước, Hân từng đọc thực đơn trước phụ huynh. Hân đọc vấp, “cá kho” thành “khá co”. Cả phòng cười ồ. Hôm đó Hân có thể nghĩ: “Mình vừa đọc vấp”. Nhưng câu ở lại trong đầu là: “Mình không biết nói trước đông người”. Hãy nhìn hình: câu đầu chỉ đứng ở một điểm đã qua. Câu sau trùm lên mọi cái bục phía trước, kể cả những lần chưa xảy ra. Hai câu nghe gần giống nhau mà khác nhau rất xa."
   },
@@ -146,7 +146,7 @@
    "notes": "Né một lần thì không sao. Né mãi thì chỗ đứng hẹp lại. Hãy nhìn ba năm của Hân. Năm đầu, Hân không nói trước phụ huynh. Năm sau, Hân không góp ý trong buổi họp tổ. Năm nay, đi họp phụ huynh cho con, Hân ngồi hàng cuối và cúi mặt. Ban đầu là một căn phòng, bây giờ là mọi chỗ đông người. Trong hình, Hân vẫn cao như cũ. Chỉ có cái vòng quanh chân là nhỏ lại."
   },
   {
-   "title": "Càng né càng ít tập, càng ít tập càng tin",
+   "title": "Càng né, càng ít tập, càng tin mình kém",
    "section": "Hẹp: vòng phấn nhỏ dần",
    "chapter": "Tin, tránh, hẹp",
    "layout": "connection-diagram",
@@ -157,7 +157,7 @@
    "bullets": [
     "TIN: né cho nhẹ người",
     "TRÁNH: không được tập",
-    "HẸP: càng nói càng ngượng",
+    "HẸP: ít tập, nói càng ngượng",
     "Adler ví: tự dựng chuồng hẹp, đóng cửa lại. Xa nắng, xa gió [S1]."
    ],
    "notes": "Vì sao vòng cứ nhỏ dần? Né thì dễ chịu, nhưng việc khó vẫn nằm đó. Theo Adler, cảm giác thua kém vì thế cứ dồn lại. Với Hân thì thế này: ba năm không nói nên không được tập. Không được tập thì nói càng ngượng. Càng ngượng, Hân càng tin mình không nói được. Thế là quay lại bước đầu. Adler cũng có một hình ảnh gần giống: có người dựng cho mình một cái chuồng hẹp, đóng cửa lại, rồi sống xa nắng gió. Vòng ba bước là của bài, cái chuồng là của Adler."
@@ -180,7 +180,7 @@
    "notes": "Người tự ti không phải lúc nào cũng rụt rè. Adler kể chuyện ba đứa trẻ lần đầu đi sở thú, đứng trước chuồng sư tử. Đứa thứ nhất nấp sau váy mẹ, đòi về. Đứa thứ hai mặt tái mét, run run mà nói là không sợ chút nào. Đứa thứ ba trừng mắt nhìn sư tử, hỏi mẹ cho nhổ nước bọt vào nó. Theo Adler, cả ba đều thấy mình nhỏ bé trước con sư tử. Chỉ có cách tỏ ra là khác nhau."
   },
   {
-   "title": "Gắt gỏng hay khoe khoang có khi là nhón chân",
+   "title": "Nghe thì mạnh, mà vẫn đứng trong vòng",
    "section": "Tự ti có khi trông rất tự tin",
    "chapter": "Tin, tránh, hẹp",
    "layout": "one-highlighted-sentence",
@@ -197,7 +197,7 @@
    "notes": "Tuần trước, chị phụ bếp trêu: “Hân sợ phụ huynh hả?”. Hân gắt lên, bảo mấy cái họp đó vô bổ. Nghe thì mạnh, nhưng đó vẫn là đứng trong vòng. Adler ví có người sợ mình thấp nên cứ đi nhón chân. Theo ông, khoe khoang có khi là nhón chân, và nổi giận cũng có khi là vậy. Nhưng đừng suy ngược lại. Cứ thấy ai khoe mà bảo họ tự ti là sai. Người ta khoe vì nhiều lẽ, có khi chỉ vì vui. Hãy dùng ý này để hỏi chính mình."
   },
   {
-   "title": "Gọi tên ra thì không đỡ. Hỏi bước tới thì đỡ",
+   "title": "Dán nhãn không giúp. Rủ thử thì giúp",
    "section": "Bước ra: một bước vừa sức",
    "chapter": "Bước ra",
    "layout": "two-column-comparison",
@@ -206,7 +206,7 @@
     "S1"
    ],
    "bullets": [
-    "Chỉ gọi tên: “Tôi biết rồi. Anh đau đầu!”",
+    "Chỉ dán nhãn: “Tôi biết rồi. Anh đau đầu!”",
     "Bảo “anh bị tự ti” cũng y vậy, theo Adler [S1].",
     "Khích lệ: “Mai em dám làm tới đâu?”",
     "Lấy lại can đảm, đúng chỗ đang nản [S1]."
@@ -305,7 +305,7 @@
     "Rụt rè? “Tự ti!”",
     "Khoe khoang? “Tự ti!”",
     "Ai cũng khớp, khó mà kiểm tra.",
-    "Đây không phải phép đo. Dùng ba bước để hỏi mình."
+    "Đây không phải phép đo. Dùng để hỏi mình thôi."
    ],
    "notes": "Cách giải thích của Adler có một chỗ yếu. Rụt rè, ông bảo là tự ti. Khoe khoang, ông cũng bảo là tự ti. Nói vậy thì ai cũng khớp, và khó mà kiểm tra xem đúng hay sai. Điều đó không làm bài học này vô ích, nhưng nó nhắc ta dùng cho đúng chỗ. Hãy dùng ba bước tin, tránh, hẹp để hỏi chính mình. Đừng coi đó là một phép đo, và đừng đem ra đoán bụng người khác."
   },
@@ -317,9 +317,9 @@
    "tone": "dark",
    "sources": [],
    "bullets": [
-    "“Tự ti là một bệnh.” Trong bài: một vòng luẩn quẩn, không phải tên bệnh.",
+    "“Mặc cảm tự ti là một bệnh.” Trong bài: một vòng luẩn quẩn, không phải tên bệnh.",
     "“Cứ tự tin lên là được.” Làm xong một việc nhỏ có ích hơn.",
-    "“Lỗi của người tự ti.” Vòng đầu có khi do người khác vẽ.",
+    "“Tự ti là lỗi của người tự ti.” Vòng đầu có khi do người khác vẽ.",
     "“Né lúc nào cũng xấu.” Tránh người làm nhục mình là khôn ngoan."
    ],
    "notes": "Trong bài này, mặc cảm tự ti là cách gọi một vòng luẩn quẩn, không phải tên bệnh bác sĩ ghi vào hồ sơ. Câu “cứ tự tin lên” không chỉ ra bước nào cả, còn một việc nhỏ làm xong thì có ích hơn. Tự ti cũng không phải là lỗi của người tự ti: vòng đầu tiên có khi do người khác vẽ, như một tràng cười hay một lần bị đọc điểm. Và né không phải lúc nào cũng xấu. Nơi nào hay cười chê thì nơi ấy cần sửa. Chỉ đáng lo khi ta né cả việc mình muốn làm."
@@ -349,16 +349,16 @@
    "tone": "dark",
    "sources": [],
    "bullets": [
-    "Thua kém khác mặc cảm ở đâu? Mặc cảm: tin chắc không làm nổi.",
+    "Cảm giác thua kém khác mặc cảm tự ti ở đâu? Mặc cảm: tin chắc không làm nổi.",
     "Né mãi, sao Hân sợ hơn? Không được tập, càng ngượng.",
     "Sao đứa trẻ đòi nhổ nước bọt? Theo Adler: thấy mình nhỏ bé.",
-    "Nói “cậu tự ti đấy” có giúp không? Không. Rủ tập có ích hơn.",
+    "Nói “cậu tự ti đấy” có giúp không? Không. Rủ bạn ấy tập thì có ích hơn.",
     "Cả vòng đã được chứng minh? Chưa. Mới có từng mảnh."
    ],
    "notes": "Hãy lấy tay che cột bên phải, trả lời từng câu rồi mới mở ra. Câu một: thua kém thì ai cũng có lúc gặp, còn mặc cảm là khi ta tin chắc mình không làm nổi nên thôi không thử. Câu ba: thấy nhỏ bé có thể lộ ra bằng vẻ dữ dằn; đó là ý của Adler, nhưng đừng vì thế mà đoán rằng ai mạnh miệng cũng tự ti. Câu bốn: bạn của bạn sợ phỏng vấn, hãy rủ bạn ấy tập trả lời một câu hỏi với mình. Câu năm: có mảnh kết quả còn chưa rõ, và cả vòng là cách bài sắp xếp ý của Adler."
   },
   {
-   "title": "Một lời giễu, và một lời chỉ cho thấy tiến bộ",
+   "title": "Giễu trước lớp, hay chỉ từng tiến bộ nhỏ?",
    "section": "Đọc thêm",
    "chapter": "Nhìn lại",
    "layout": "two-column-comparison",
@@ -369,30 +369,28 @@
    ],
    "bullets": [
     "Bị giễu trước lớp: “ha ha!”",
-    "Cậu rút dần, không nói với ai [S3].",
+    "Thầy giễu bài văn. Cậu bé rút dần [S3].",
     "Bắt đầu ở chỗ làm được: “Em cũng sẽ viết tốt, nếu tập như đã tập vẽ.”",
     "Rồi chỉ từng tiến bộ nhỏ [S4]."
    ],
    "notes": "Hai chuyện này dành cho ai muốn đi sâu. Chuyện bên trái: Adler kể về một người lớn lên trong đòn roi. Ở trường, thầy đọc to bài văn dở của cậu cho cả lớp nghe, vừa đọc vừa giễu. Cậu rút dần, rồi không nói với ai nữa. Đây là lời kể của riêng Adler, ta không kiểm lại được. Chuyện bên phải: một em viết kém mà vẽ giỏi. Người lớn nói rằng em cũng sẽ viết tốt, nếu chịu tập viết như đã tập vẽ, rồi chỉ cho em thấy từng tiến bộ nhỏ."
   },
   {
-   "title": "Ba nghiên cứu, ba điều cần dè dặt",
+   "title": "Hai nghiên cứu, hai điều cần dè dặt",
    "section": "Đọc thêm",
    "chapter": "Nhìn lại",
    "layout": "lookup-table",
    "tone": "dark",
    "sources": [
     "S6",
-    "S7",
     "S8"
    ],
    "bullets": [
     "674 em gốc Mexico ở Mỹ: thấy mình ít giá trị lúc 10 tuổi: dễ trầm cảm hơn lúc 12 tuổi [S6].",
     "Đo lòng tự trọng, không đo mặc cảm.",
-    "221 phụ nữ trẻ ở Đức: 130 sợ một thứ cụ thể, 91 sợ giao tiếp [S7]. Chỉ hỏi người 18–24 tuổi.",
-    "Người khỏe, một nửa được khen: lời khen là bịa, cuối buổi được nói rõ [S8]. Không khuyên ta khen dối."
+    "Người khỏe mạnh, một nửa được khen là giỏi đối phó: lời khen là bịa, cuối buổi được nói rõ [S8]. Không khuyên ta khen dối."
    ],
-   "notes": "Nghiên cứu thứ nhất theo dõi 674 em từ 10 tới 12 tuổi. Em nào thấy mình ít giá trị nói chung thì về sau dễ trầm cảm hơn. Nó đo lòng tự trọng, không phải mặc cảm tự ti theo Adler. Nghiên cứu thứ hai theo dõi 221 phụ nữ trẻ trong 18 tháng. Ở nhóm sợ giao tiếp, né có liên quan với mức lo về sau, nhưng không làm mối nối giữa lo lúc đầu và lo về sau mạnh lên. Ở thí nghiệm thứ ba, người ta học cách sợ một tấm hình; lời khen là bịa và về sau được nói rõ."
+   "notes": "Nghiên cứu thứ nhất theo dõi 674 em từ 10 tới 12 tuổi. Em nào thấy mình ít giá trị nói chung thì về sau dễ trầm cảm hơn. Nó đo lòng tự trọng, không phải mặc cảm tự ti theo Adler. Ở nghiên cứu thứ hai, người ta học cách sợ một tấm hình. Một nửa được khen là giỏi đối phó. Lời khen ấy là bịa, và cuối buổi họ được nói rõ. Vậy đừng rút ra rằng ta nên khen dối. Muốn đọc kỹ hơn về nghiên cứu né tránh ở phụ nữ trẻ, hãy xem mục Đọc thêm trong bài."
   },
   {
    "title": "Bước nhỏ không đủ? Hãy tìm người giúp",

@@ -1,8 +1,9 @@
 {
   "claimed_at": "2026-12-28T08:50:07Z",
-  "heartbeat_at": "2026-12-28T08:50:07Z",
+  "done_at": "2026-12-28T09:22:52Z",
+  "heartbeat_at": "2026-12-28T09:22:52Z",
   "id": "A03",
   "owner": "claude/inspiring-pasteur-dbcrcc",
   "session": "https://claude.ai/code/session_01CcCX9rbuikLGDdbHGX7YRD",
-  "status": "doing"
+  "status": "done"
 }

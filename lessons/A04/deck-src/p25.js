@@ -1,0 +1,3 @@
+Q(25,6,1,0,'Ba nghiên cứu, ba điều cần dè dặt','Nguồn: [S6], [S7], [S8]. Đọc tiếp: bài A03, A02, A01');
+[['674 em gốc\nMexico ở Mỹ','Thấy mình ít giá trị lúc 10 tuổi:\ndễ trầm cảm hơn lúc 12 tuổi [S6].','Đo lòng tự trọng, không đo mặc cảm.'],['221 phụ nữ trẻ\nở Đức','','Chỉ hỏi người 18–24 tuổi.'],['Người khỏe,\nmột nửa\nđược khen','Lời khen là bịa,\ncuối buổi được nói rõ [S8].','Không khuyên ta khen dối.']].forEach(([a,b,c],i)=>{const y=180+i*260;R(96,y,1728,240,W,{r:26});R(96,y,470,240,['#C9D6E2',TR,RA][i],{r:26});D(106,y,450,240,a,46);if(b)Z(606,y+14,1200,130,b,42);Z(606,y+160,1200,60,c,40,DO)});
+R(606,466,680,86,'#FFE3AE',{r:0});R(1286,466,476,86,'#8DBDEB',{r:0});D(606,466,680,86,'130 sợ một thứ cụ thể',40);D(1286,466,476,86,'91 sợ giao tiếp [S7]',40);

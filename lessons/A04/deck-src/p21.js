@@ -1,0 +1,2 @@
+Q(21,5,1,0,'Bốn điều hay hiểu lầm','');
+[['Tự ti là một bệnh.','Trong bài: một vòng luẩn quẩn,\nkhông phải tên bệnh.'],['Cứ tự tin lên là được.','Làm xong một việc nhỏ\ncó ích hơn.'],['Lỗi của người tự ti.','Vòng đầu có khi\ndo người khác vẽ.'],['Né lúc nào cũng xấu.','Tránh người làm nhục mình\nlà khôn ngoan.']].forEach(([a,b],i)=>{const y=180+i*194;R(96,y,1728,176,W,{r:26});R(96,y,730,176,'#F7B8B0',{r:26});X2(170,y+88,24);Z(228,y,590,176,'“'+a+'”',44);V2(890,y+88,28);Z(954,y,860,176,b,46)});

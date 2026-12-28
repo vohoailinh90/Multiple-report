@@ -1,0 +1,2 @@
+Q(23,6,1,0,'Tự kiểm tra: che bên phải, thử trả lời','');
+[['Thua kém khác\nmặc cảm ở đâu?','Mặc cảm: tin chắc không làm nổi.',TI],['Né mãi, sao\nHân sợ hơn?','Không được tập, càng ngượng.',HE],['Sao đứa trẻ đòi\nnhổ nước bọt?','Theo Adler: thấy mình nhỏ bé.','#C9D6E2'],['Nói “cậu tự ti đấy”\ncó giúp không?','Không. Rủ tập có ích hơn.',RA],['Cả vòng đã được\nchứng minh?','Chưa. Mới có từng mảnh.','#C9D6E2']].forEach(([a,b,c],i)=>{const y=180+i*155;R(190,y,1634,138,W,{r:24});R(190,y,680,138,c,{r:24});SO(136,y+69,i+1,W,40,I);Z(222,y,640,138,a,44);Z(904,y,910,138,b,46)});

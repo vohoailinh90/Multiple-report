@@ -1,0 +1,3 @@
+Q(11,2,1,0,'Giấu nghề hay chỉ nghề: hai lối của tổ sơn','Giả sử từ hôm ấy',[3]);
+[[96,'KHÔNG KÉO','#C6C3D6','#8A86A8',['Vinh giấu cách pha màu','Nam pha sai','Cả tổ về muộn','Nam thôi hỏi,\nthôi giữ thang']],[1164,'CÓ KÉO',KO,GO,['Vinh chỉ cách pha màu','Nam làm đều tay','Vinh lo mảng khó\nsát mái','Có người giữ thang.\nCả tổ cùng lên.']]].forEach(([x,h,c,g,r],k)=>{[50,610].forEach(d=>{L(x+d,186,x+d,940,I,40);L(x+d,186,x+d,940,g,30)});pil(x+110,182,440,80,h,46,c);r.forEach((t,i)=>{R(x,284+i*164,660,136,i==3?c:W,{r:18});D(x+10,284+i*164,640,136,t,44)})});
+D(790,250,340,110,'Vinh chọn\nlối nào?',44,W);AR(930,410,790,410,'#C6C3D6',14);AR(990,410,1130,410,KO,14);vi(960,936,1.15,{m:0,g:-8,l:[-92,-200],r:[92,-200]});

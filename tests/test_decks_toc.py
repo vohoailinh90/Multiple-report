@@ -28,6 +28,12 @@ def pages(pptx):
 
 
 class DeckContents(unittest.TestCase):
+    def test_every_deck_file_is_named_after_its_lesson(self):
+        for lesson in decks.lesson_ids(ROOT):
+            folder = ROOT / "lessons" / lesson
+            for deck in decks.deck_files(folder):
+                self.assertEqual(deck.name, decks.deck_name(folder), "run finish_deck.py, it renames the deck")
+
     def test_contents_page_and_chapter_labels(self):
         checked = 0
         for lesson in decks.lesson_ids(ROOT):

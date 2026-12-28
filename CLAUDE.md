@@ -44,7 +44,7 @@ lessons/<id>.expected.json   các kiểm tra của gate (Claude viết khi thi�
 lessons/<id>.claim.json      khoá của phiên đang viết bài (scripts/claims.py; chỉ trên nhánh của phiên đó, vào main khi đã `finish`)
 lessons/<id>/lesson.md       bài học
 lessons/<id>/slides.json     dàn ý slide đã duyệt
-lessons/<id>/<id>_<tên bài>.pptx  deck Moda (chỉ PPTX; không PNG, không PDF); bài cũ còn tên <id>.pptx
+lessons/<id>/<id>_<tên bài>.pptx  deck Moda (chỉ PPTX; không PNG, không PDF)
 lessons/<id>/deck.json       hash của slides.json mà deck được dựng từ đó (scripts/decks.py record)
 lessons/README.md            mục lục, sinh bởi scripts/decks.py index
 ```
@@ -72,7 +72,7 @@ thêm hai trường tuỳ chọn:
 
 **Tên file nói nội dung (chủ repo, 2026-12-28):** file giao cho người đọc (PPTX, PDF) đặt tên `<id>_<tên bài>`, ví dụ
 `A03_Cảm giác thua kém theo Adler.pptx`: tên bài là `title` trong `lesson.md`, lấy phần trước dấu `: `. Không gửi file chỉ có mã bài.
-`finish_deck.py` tự đặt tên này cho cả PPTX lẫn PDF; bài cũ giữ `<id>.pptx` cho tới khi dựng lại deck. Các file `lesson.md`, `slides.json`, `deck.json` giữ tên.
+`finish_deck.py` tự đặt tên này cho cả PPTX lẫn PDF. Các file `lesson.md`, `slides.json`, `deck.json` giữ tên.
 
 **Trang mục lục (chủ repo, 2026-11-08):** trang 2 của mọi deck, ngay sau bìa, là slide mục lục để người xem nắm khái quát các chương lớn của bài.
 Trong `slides.json` đó là slide đầu tiên: `layout` `contents`, `title` đúng `Mục lục`, `section` là mục `##` đầu tiên của bài, `sources` rỗng,

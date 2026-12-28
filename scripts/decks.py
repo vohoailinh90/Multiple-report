@@ -2,7 +2,7 @@
 """Which lessons still need a PowerPoint deck, and the record of each deck made.
 
 Every lesson in lessons/<id>/ has a slides.json (the approved outline). Its deck is
-lessons/<id>/<id>_<short title>.pptx (deck_name; decks made before 2026-12-28 are <id>.pptx),
+lessons/<id>/<id>_<short title>.pptx (deck_name),
 built with Moda by Claude, and lessons/<id>/deck.json records the
 sha256 of the slides.json it was built from. Whether a deck is missing or stale is a
 computable question, so this script answers it rather than a model.
@@ -76,7 +76,7 @@ def deck_name(folder: Path) -> str:
 
 
 def deck_files(folder: Path) -> list[Path]:
-    """The lesson's decks on disk: the plain `<id>.pptx` (a fresh export, or an older lesson), then the named one."""
+    """The lesson's decks on disk: the plain `<id>.pptx` (a fresh export), then the named one."""
     plain = folder / f"{folder.name}.pptx"
     return ([plain] if plain.is_file() else []) + sorted(folder.glob(f"{folder.name}_*.pptx"))
 

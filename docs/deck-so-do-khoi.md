@@ -2,7 +2,7 @@
 
 Cách dựng mọi deck mới và mọi deck dựng lại (chủ repo duyệt, 2026-12-25, sau khi chê deck toàn thẻ và gạch đầu dòng là đơn điệu, khó nhớ).
 
-- Deck mẫu: [L22](https://moda.app/canvas/d7142979-4a3f-4121-9b6a-f4380c207ab4) (`lessons/L22/L22.pptx`) và
+- Deck mẫu: [L22](https://moda.app/canvas/d7142979-4a3f-4121-9b6a-f4380c207ab4) (`lessons/L22/L22_OKX trong giao dịch.pptx`) và
   [Founder skill](https://moda.app/canvas/c3bc8d30-983f-4054-aace-dcc730195d1b).
 - Bản thiết kế mẫu: [`mau/L22-ban-thiet-ke.md`](mau/L22-ban-thiet-ke.md).
 - Quy tắc thiết kế và thông số (khung, cỡ chữ, màu, viền, chỗ trống cho logo): `.claude/agents/ppt-design.md`. Không chép lại ở đây.

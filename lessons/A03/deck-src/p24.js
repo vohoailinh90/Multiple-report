@@ -1,0 +1,3 @@
+Q(24,5,0,'Đáp án: năm vạch, năm câu trả lời','');
+R(110,180,84,760,GO,{r:6,w:6});
+[[HO,'Ai cũng từng bé','Nhỏ và yếu giữa người lớn. Không phải bệnh.'],[VA,'Hai năm và một ngày','Khoa quen máy rồi. Chưa ai chỉ cho Bình.'],[XA,'Một việc, cả đời','Cùng một cái vạch, nhưng hai cách đọc.'],['#F4B4B0','Lối dìm','Khoa chẳng muốn chỉ nữa, Bình vẫn chưa biết quét.'],['#D7DCE4','Chưa chứng minh','Còn có tò mò, có thích, có thương người khác.']].forEach(([c,a,b],i)=>{const y=184+i*152;L(194,y+67,260,y+67,I,9);R(260,y,1564,134,W,{r:20});R(260,y,500,134,c,{r:20});SO(152,y+67,i+1,X[5],38);D(270,y+8,480,118,a,44);Z(790,y+8,1020,118,b,40)});

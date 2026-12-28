@@ -1,0 +1,4 @@
+Q(13,2,'#EAF4E6','Cùng một cảm giác, ba lối đi','Nguồn: [S1]','3');
+[[280,LU],[555,'#D7DCE4'],[830,'#F4B4B0']].forEach(([y,c])=>{PL([330,555,560,y,640,y],I,56);PL([330,555,560,y,640,y],c,42)});E(306,531,48,48,I,{s:0});
+bi(210,790,1.2,{m:3,g:8});Z(96,812,430,130,'Bù đắp\n(compensation):\ncố lấp chỗ mình thiếu',34,X[5]);
+[[190,LU,'TẬP','“Khoa ơi, sao máy của chú\ncứ báo đỏ?”','Khoa chỉ cho.\nĐây là kiểu bù đắp\ndễ thấy nhất [S1].'],[445,'#D7DCE4','NÉ','Xin đi bốc hàng để khỏi\nphải cầm máy.','Nhẹ người.\nTuần sau vẫn chưa\nbiết quét.'],[700,'#F4B4B0','DÌM','“Bọn trẻ bây giờ chỉ\nbiết bấm máy!”','Thấy mình cao lên.\nKhoa chẳng muốn\nchỉ cho nữa.']].forEach(([y,c,a,b,d])=>{R(640,y,1184,232,W,{r:26,sh:8});R(640,y,220,232,c,{r:26});D(640,y,220,232,a,60);Z(890,y+10,520,212,b,38);L(1420,y+30,1420,y+202,'#9AA5A8',4,{d:1});T(1446,y+10,370,212,d,36)});

@@ -1,0 +1,2 @@
+Q(23,5,1,'Tự kiểm tra: năm căn phòng, năm câu hỏi','Tự trả lời trước, đáp án ở trang sau','');
+['Trong căn nhà tối,\nvùng sáng là gì?','Cái tôi theo Jung\nlà gì?','Loan quát con. “Mình\nkiên nhẫn” là nói dối?','“Tôi chắc chắn, nên\ntôi đúng.” Trả lời sao?','Đã chứng minh được\ncái tôi của Jung chưa?'].forEach((t,i)=>{const x=i<3?96+i*592:290+(i-3)*690,w=i<3?544:650,y=i<3?200:580;R(x,y,w,340,'#FFF3B8',{r:10,w:7});SO(x+w/2,y+76,i+1,X[5],48);D(x+10,y+136,w-20,190,t,46)});

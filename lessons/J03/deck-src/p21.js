@@ -1,0 +1,2 @@
+Q(21,4,0,'Ba điều hay hiểu lầm về cái tôi','Nguồn: [S1]');
+[['“Có cái tôi tức là\nkiêu ngạo.”','Theo cách Jung dùng, người khiêm tốn nhất\ncũng có cái tôi [S1].'],['“Cái tôi là toàn bộ\ncon người mình.”','Nó là người cầm đèn,\nkhông phải cả căn nhà [S1].'],['“Giống hệt cái tôi\ncủa Freud.”','Cùng chữ, khác cách dùng. Của Freud là\nngười dàn xếp giữa “muốn” và “phải”.']].forEach(([a,b],i)=>{const y=190+i*250;R(96,y,1728,224,W,{r:26,sh:8});R(96,y,640,224,'#F7B8B8',{r:26});X2(156,y+112,24);Z(210,y+12,510,200,a,48);V2(800,y+112,28);Z(860,y+12,950,200,b,44)});

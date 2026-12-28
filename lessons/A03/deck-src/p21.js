@@ -1,0 +1,2 @@
+Q(21,4,1,'Ba điều hay hiểu lầm','Nguồn: [S1]','',1);
+[['“Thấy thua kém\nlà yếu đuối.”','Theo Adler, ai cũng bắt đầu cuộc đời\nvới cảm giác ấy [S1].'],['“Thua kém thì\nphải cố gấp đôi.”','Xem lại thước đã. Có khi ta cần người chỉ,\nhoặc cần được đối xử công bằng.'],['“Đó chính là\nmặc cảm tự ti.”','Mặc cảm tự ti nặng và kéo dài hơn:\nta tin mình không làm nổi.']].forEach(([a,b],i)=>{const y=190+i*224;R(96,y,1728,200,W,{r:26});R(96,y,620,200,'#F7B8B8',{r:26});X2(156,y+100,24);Z(210,y+10,490,180,a,46);V2(780,y+100,28);Z(840,y+10,970,180,b,44)});

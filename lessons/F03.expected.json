@@ -1,0 +1,60 @@
+{
+  "id": "F03",
+  "title": "Id, ego và superego theo Freud",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Id: muốn ngay",
+    "Superego: phải và không được",
+    "Ego: người dàn xếp",
+    "Khi ba bên giằng co",
+    "Có lúc ta không biết mình đang dàn xếp",
+    "Thử với một chuyện khác",
+    "Mô hình này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.gutenberg.org/files/79682/79682-h/79682-h.htm",
+    "https://www.freud.org.uk/schools/resources/what-is-psychoanalysis-part-4-the-ego-the-id-and-the-superego/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4076885/"
+  ],
+  "key_terms": [
+    "id",
+    "ego",
+    "superego",
+    "cái nó",
+    "cái tôi",
+    "cái siêu tôi",
+    "phòng vệ",
+    "vô thức"
+  ],
+  "min_words": 2300,
+  "max_words": 4500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Thử với một chuyện khác",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 22,
+    "max": 30
+  }
+}

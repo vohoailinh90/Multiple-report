@@ -41,7 +41,8 @@ việc đó theo đúng file agent và nói rõ trong báo cáo là agent chưa 
 
    Script đổi mọi font về Arial, gắn ghi chú từ `slides.json`, kiểm số trang, font và liên kết nguồn, rồi xuất ảnh từng trang cùng `sheet.png`.
    Lần đầu cần `pip install python-pptx`.
-5. **Soi.** Gọi `ppt-design` việc 2 trên ảnh đó, và `document-expert` chấm. Kiểm từng góp ý với bài học rồi mới sửa. Sửa trên canvas, xuất lại, chạy lại
+5. **Soi.** Gọi `ppt-design` việc 2 trên ảnh đó, và một `document-expert` mới để chấm (cách giao việc và ngưỡng `ĐẠT`:
+   [`viet-de-hieu.md`](viet-de-hieu.md)). Kiểm từng góp ý với bài học rồi mới sửa. Sửa trên canvas, xuất lại, chạy lại
    bước 4, tự mở `sheet.png` xem. PPTX rộng chữ hơn canvas khoảng 10%, nên chỉ ảnh từ PPTX mới cho biết chữ có tràn không.
 6. **Giao.** `python3 scripts/decks.py record <id> --canvas <URL>`, `python3 scripts/decks.py index`, chạy test, commit và push theo `CLAUDE.md`.
    Báo điểm của hai agent đúng như họ chấm, và nói rõ nếu đã sửa sau khi chấm mà chưa chấm lại.

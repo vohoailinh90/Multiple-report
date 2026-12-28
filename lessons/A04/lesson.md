@@ -45,7 +45,7 @@ Khác nhau ở chữ "tin chắc". Người thứ nhất nghĩ "mình chưa bi�
 
 Niềm tin ấy có thể chỉ hiện ra ở một góc đời. Theo Adler, có người vững vàng khi làm việc, mà lại mất tự tin ở chỗ đông người [S2]. Trong bếp, Hân lo hai trăm suất ăn mỗi ngày, chỉ đâu ra đấy. Ra khỏi bếp, cầm tờ giấy lên là run.
 
-Vòng phấn đầu tiên cũng không phải do Hân tự vẽ. Nó bắt đầu từ một tràng cười của người khác. Adler từng kể về một cậu học trò rút dần khỏi mọi người, sau nhiều năm bị cười ở trường [S3].
+Vòng phấn đầu tiên cũng không phải do Hân tự vẽ. Nó bắt đầu từ một tràng cười của người khác.
 
 ## Tránh: nhẹ người hôm nay
 
@@ -73,13 +73,13 @@ Hãy nhìn ba năm của Hân:
 
 - Năm đầu, Hân không nói trước phụ huynh.
 - Năm sau, Hân không góp ý trong buổi họp tổ.
-- Năm nay, họp lớp cho con, Hân ngồi hàng cuối và cúi mặt.
+- Năm nay, đi họp phụ huynh cho con, Hân ngồi hàng cuối và cúi mặt.
 
 Ban đầu là một căn phòng. Bây giờ là mọi chỗ đông người.
 
 Adler cũng dùng một hình ảnh như thế. Ông viết rằng có người dựng cho mình một cái chuồng hẹp, đóng cửa lại, rồi sống xa nắng gió [S1].
 
-**Vì sao vòng cứ nhỏ dần?** Vì chuyện cũ còn nguyên. Ta thấy dễ chịu hơn, nhưng việc khó vẫn nằm đó. Theo Adler, vì vậy cảm giác thua kém cứ dồn lại [S1].
+**Vì sao vòng cứ nhỏ dần?** Vì né thì dễ chịu, nhưng việc khó vẫn nằm đó. Theo Adler, cảm giác thua kém vì thế cứ dồn lại [S1].
 
 Với Hân, chuyện là thế này. Ba năm không nói, nên Hân không được tập. Không được tập thì nói càng ngượng. Càng ngượng, Hân càng tin: "Thấy chưa, mình có nói được đâu".
 
@@ -97,7 +97,7 @@ Adler kể chuyện ba đứa trẻ lần đầu đi sở thú, đứng trước
 
 Theo Adler, cả ba đều thấy mình nhỏ bé trước con sư tử. Chỉ có cách tỏ ra là khác nhau.
 
-Người lớn cũng vậy. Ông ví có người sợ mình thấp nên cứ đi nhón chân [S1]. Khoe khoang có thể là nhón chân. Nổi giận cũng có thể là dấu của mặc cảm tự ti, chẳng khác gì khóc hay xin lỗi [S1].
+Người lớn cũng vậy. Ông ví có người sợ mình thấp nên cứ đi nhón chân [S1]. Theo ông, khoe khoang có khi là nhón chân, và nổi giận cũng có khi là vậy [S1].
 
 Tuần trước, chị phụ bếp trêu: "Hân sợ phụ huynh hả?". Hân gắt: "Ai mà sợ! Mấy cái họp đó vô bổ". Nghe thì mạnh. Nhưng đó vẫn là đứng trong vòng.
 
@@ -111,7 +111,9 @@ Có cần hết sợ rồi mới bước không? Không. Bước đầu chỉ c�
 
 **Điều giúp được** là **khích lệ** (encouragement): giúp người ta lấy lại can đảm, đúng ở chỗ họ đang nản [S1]. Theo Adler, họ cần thấy rằng mình đủ sức đối diện với việc khó [S2].
 
-Muốn thấy thì phải có một việc làm được. Hân và cô hiệu trưởng cùng chia việc ra thành những **bước nhỏ**:
+Chiều thứ Hai, bước ra khỏi vòng phấn của bé Cốm, Hân đi tìm cô hiệu trưởng: "Em muốn thử, mà em sợ". Cô không bảo Hân phải tự tin lên. Cô hỏi: "Vậy mai em dám làm tới đâu?".
+
+Hai người chia việc ra thành những **bước nhỏ**:
 
 1. Thứ Ba, Hân đọc thực đơn cho hai chị trong bếp nghe.
 2. Thứ Tư, Hân kể cho năm bé nghe vì sao canh hôm nay màu cam.
@@ -147,13 +149,13 @@ Ta mới chỉ đoán. Biết đâu Long thiếu ngủ, nhìn bảng không rõ,
 
 ## Cách nhìn này đứng vững tới đâu
 
-Từng mảnh của vòng này có nghiên cứu ủng hộ. Cả vòng, đúng như Adler tả, thì chưa ai chứng minh.
+Có mảnh được nghiên cứu ủng hộ, có mảnh chưa rõ. Còn cả vòng thì các nghiên cứu dưới đây chưa chứng minh.
 
 **Thấy mình thua kém có đi cùng với ngại người không?** Có. Một khảo sát hỏi 734 học sinh cấp hai ở Trung Quốc. Em nào càng thấy mình thua kém thì càng sợ bị chê và càng ngại giao tiếp [S5]. Nhưng khảo sát chỉ hỏi một lần. Nó không cho biết cái nào có trước.
 
-**Né có làm nỗi lo kéo dài không?** Tùy nỗi sợ. Một nhóm nghiên cứu theo dõi 221 phụ nữ trẻ ở Đức trong 18 tháng. Họ thuộc hai nhóm: sợ một thứ cụ thể, hoặc sợ giao tiếp. Ở nhóm đầu, ai né nhiều thì nỗi lo cũ dễ kéo dài hơn. Ở nhóm sợ giao tiếp thì không thấy rõ như vậy [S7].
+**Né có làm nỗi lo kéo dài không?** Tùy nỗi sợ. Một nghiên cứu ở phụ nữ trẻ thấy: với người sợ một thứ cụ thể, né nhiều thì nỗi lo dễ kéo dài hơn. Với người sợ giao tiếp thì chưa thấy rõ như vậy [S7].
 
-**Tự tin hơn có giúp bớt sợ không?** Có dấu hiệu là có. Trong một thí nghiệm nhỏ, người được khen là giỏi đối phó thì nỗi sợ vừa tập được tan nhanh hơn [S8]. Đó là nỗi sợ tạo ra trong phòng thí nghiệm, nhẹ hơn ngoài đời.
+**Tự tin hơn có giúp bớt sợ không?** Có dấu hiệu là có. Trong một thí nghiệm nhỏ, người ta được làm cho sợ một tấm hình. Ai được khen là giỏi đối phó thì bớt sợ nhanh hơn [S8]. Nhưng sợ một tấm hình khác với sợ cả phòng cười.
 
 **Chỗ yếu của Adler.** Rụt rè, ông bảo là tự ti. Khoe khoang, ông cũng bảo là tự ti. Nói vậy thì ai cũng khớp, và khó mà kiểm tra. Hãy dùng ba bước để hỏi mình, đừng coi đó là một phép đo.
 
@@ -173,7 +175,7 @@ Từng mảnh của vòng này có nghiên cứu ủng hộ. Cả vòng, đúng 
 
 Lần tới, miệng bạn sắp nói "tôi không làm được đâu". Hãy thử đổi thành: *tôi chưa làm được; bước nhỏ nhất là gì?*
 
-Vòng phấn thì mỏng. Mỗi lần bước qua, nó mờ đi một chút.
+Vòng phấn thì mỏng. Mỗi lần bước qua, vòng rộng thêm một chút.
 
 ## Tự kiểm tra
 
@@ -209,7 +211,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **"Một việc" và "cả con người".** Một nhóm nghiên cứu theo dõi 674 em gốc Mexico ở Mỹ, lúc 10 tuổi rồi lúc 12 tuổi. Em nào thấy mình ít giá trị nói chung thì về sau dễ trầm cảm hơn. Còn việc chê mình kém ở trường hay kém về ngoại hình thì không báo trước như vậy [S6]. Nghiên cứu này đo **lòng tự trọng** (self-esteem), không phải mặc cảm tự ti theo Adler.
 
-**Kỹ hơn về nghiên cứu 18 tháng.** Có 130 người sợ một thứ cụ thể và 91 người sợ giao tiếp. Ở nhóm sợ giao tiếp, né tránh có liên quan với mức lo về sau. Nhưng nó không làm mối nối giữa lo lúc đầu và lo về sau mạnh lên [S7]. Tác giả chỉ khảo sát phụ nữ từ 18 đến 24 tuổi.
+**Kỹ hơn về nghiên cứu né tránh.** Nhóm này theo dõi 221 phụ nữ trẻ ở Đức trong 18 tháng. Có 130 người sợ một thứ cụ thể, chẳng hạn một con vật, và 91 người sợ giao tiếp. Ở nhóm sợ giao tiếp, né tránh có liên quan với mức lo về sau. Nhưng nó không làm mối nối giữa lo lúc đầu và lo về sau mạnh lên [S7]. Tác giả chỉ khảo sát phụ nữ từ 18 đến 24 tuổi.
 
 **Kỹ hơn về thí nghiệm khen.** Người tham gia đều khỏe mạnh. Họ học cách sợ một tấm hình, vì hình ấy đi kèm một cú kích điện khó chịu nhưng không đau. Sau đó, một nửa được khen là giỏi đối phó. Lời khen ấy là bịa, và cuối buổi họ được cho biết sự thật [S8]. Vậy nghiên cứu này không khuyên ta khen dối.
 

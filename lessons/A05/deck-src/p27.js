@@ -1,0 +1,4 @@
+Q(27,6,1,0,'Khi nào nên nhờ người giúp?','Bài này để học, không phải lời khuyên y tế, không thay chăm sóc chuyên môn');
+[['Không dám nghỉ, mất ngủ\nnhiều tuần, thấy mình\nchẳng đáng gì nếu không đứng nhất','Gặp bác sĩ hoặc\nchuyên gia tâm lý','#C9D6E2',206],['Bị chèn ép, làm nhục\nở chỗ làm','Tìm người giúp. Việc cần\nsửa không nằm ở bạn','#FFE1BD',170],['Có ý nghĩ tự làm hại mình','Gọi cấp cứu hoặc nhờ\nngười thân ngay','#F9D5D0',170]].reduce((y,[a,b,c,h],i)=>{R(96,y,1728,h,W,{r:28});R(96,y,860,h,c,{r:28});SO(156,y+h/2,'!',i>1?DO:X[5],34,W);Z(214,y,730,h,a,40);AR(966,y+h/2,1040,y+h/2,I,14);Z(1066,y,740,h,b,46,i>1?'#9A1F30':I);return y+h+20},186);
+R(96,790,1728,150,W,{r:28});D(110,790,1700,150,'Đừng dùng Leo, Kê, Kéo\nđể chẩn đoán hay kết tội ai.',48);
+ng(1750,384,.46,W,{k:1,m:2,p:'#7089B8',g:-8});vi(1716,570,.37,{m:0});ba(1784,570,.35,{m:2,g:-8,l:[-78,-170]});R(1712,612,76,136,I,{r:14});R(1721,626,58,100,W,{r:6,s:0});D(1721,626,58,100,'SOS',22,DO);

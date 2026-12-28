@@ -217,6 +217,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Đọc tiếp:**
 
+- [Nỗ lực vươn lên theo Adler](../A05/lesson.md)
 - [Cảm giác thua kém theo Adler](../A03/lesson.md)
 - [Tâm lý học cá nhân của Adler](../A02/lesson.md)
 - [Cuộc đời Adler và sự khác biệt với Freud](../A01/lesson.md)

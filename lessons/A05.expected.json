@@ -1,0 +1,57 @@
+{
+  "id": "A05",
+  "title": "Nỗ lực vươn lên theo Adler: cái thang kê vào đâu",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Leo: ai cũng muốn lên cao hơn",
+    "Kê: thang đang dựa vào đâu",
+    "Kéo: ai được lên cùng",
+    "Cùng một việc, hai cái thang",
+    "Đổi chỗ kê thang",
+    "Thử với một chuyện khác",
+    "Cách nhìn này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://archive.org/stream/in.ernet.dli.2015.221693/2015.221693.What-Life_djvu.txt",
+    "https://archive.org/stream/scienceofliving029053mbp/scienceofliving029053mbp_djvu.txt",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6549959/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2966869/"
+  ],
+  "key_terms": [
+    "nỗ lực vươn lên",
+    "cảm giác thua kém",
+    "cảm thức cộng đồng",
+    "cái thang"
+  ],
+  "min_words": 2000,
+  "max_words": 3500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Thử với một chuyện khác",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 22,
+    "max": 28
+  }
+}

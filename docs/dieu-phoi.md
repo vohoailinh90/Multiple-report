@@ -75,6 +75,7 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | A03 | viết | `claude/inspiring-pasteur-dbcrcc` | session_01CcCX9rbu… (điều phối) | xong | 2026-12-28 |
 | J03 | viết | `claude/inspiring-pasteur-dbcrcc` | session_01CcCX9rbu… (điều phối) | xong | 2026-12-28 |
 | A04 | viết | `claude/inspiring-pasteur-dbcrcc` | session_01CcCX9rbu… (điều phối) | xong | 2026-12-28 |
+| A05 | viết | `claude/inspiring-pasteur-dbcrcc` | session_01CcCX9rbu… (điều phối) | xong | 2026-12-28 |
 
 Ghi chú: L11–L14 do phiên điều phối giao viết và phản biện (hai phiên phản biện chỉ đọc mỗi bài, không cần khoá); chưa có file khoá vì chúng viết trước khi có công cụ này.
 Mỗi bài đi qua một PR riêng, lần lượt L11 → L14; sau khi gộp mới dựng deck.
@@ -91,7 +92,7 @@ Bản cũ trong `psychology-knowledge/` giữ nguyên. Phiên viết tự dựng
 
 F03 (giao 2026-12-28): phiên điều phối tự viết và dựng deck, theo `docs/viet-de-hieu.md`; bài ngắn hơn vì chủ repo thấy bốn bài trước còn khó hiểu với người phổ thông.
 
-J02 và A02 (giao 2026-12-28): phiên điều phối tự viết và dựng deck cả hai theo khuôn F03, gộp chung một PR. A03 và J03 cũng vậy; A04 (giao 2026-12-28) một PR riêng.
+J02 và A02 (giao 2026-12-28): phiên điều phối tự viết và dựng deck cả hai theo khuôn F03, gộp chung một PR. A03 và J03 cũng vậy; A04 và A05 (giao 2026-12-28) mỗi bài một PR riêng.
 
 ### Nhánh tồn đọng (chủ repo để xoá sau, 2026-10-21: chưa xoá nhánh nào)
 

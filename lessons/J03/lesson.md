@@ -62,7 +62,7 @@ Cái tôi của Loan có một câu quen: "Mình là người kiên nhẫn". Câ
 
 Người cầm đèn sống trong nhà. Người ấy không phải là cả căn nhà.
 
-Jung viết điều này khá thẳng. Cái tôi chỉ là trung tâm của vùng sáng. Nó không phải là **toàn bộ tâm trí** (psyche) của ta [S1]. Trong nhà còn nhiều phòng khác: những điều ta quên, chưa để ý, hoặc chưa nhận là của mình.
+Jung viết điều này khá thẳng. Cái tôi chỉ đứng giữa vùng sáng. Nó không phải là **toàn bộ tâm trí** (psyche) của ta [S1]. Trong nhà còn nhiều phòng khác: những điều ta quên, chưa để ý, hoặc chưa nhận là của mình.
 
 Vậy vì sao ta hay tưởng mình đã biết hết? Theo Jung, ai cũng tưởng mình hiểu mình. Nhưng cái tôi chỉ biết những gì nằm trong vùng của nó. Ông so sánh với cơ thể: ta sống trong nó mỗi ngày, mà đâu biết bên trong ra sao [S2].
 
@@ -120,11 +120,11 @@ Ta mới chỉ đoán. Và đừng nghĩ xa quá: quên chìa khóa thường ch
 
 Phần khá vững là: ta không thấy hết mình. Phần chưa ai chứng minh được là tâm trí được sắp đúng như Jung vẽ.
 
-**Phần khá vững.** Chuyện khỉ đột cho thấy vùng ta để ý khá hẹp. Chuyện hai khuôn mặt cho thấy ta có thể tự tin mà sai. Người khác cũng thấy ta hơi khác với điều ta tự kể. Có việc, chẳng hạn làm tốt công việc hay không, người quen còn đoán đúng hơn ta [S5].
+**Phần khá vững.** Chuyện khỉ đột cho thấy vùng ta để ý khá hẹp. Chuyện hai khuôn mặt cho thấy ta có thể tự tin mà sai. Có chuyện người quen còn đoán đúng hơn ta, chẳng hạn ta có làm tốt công việc không [S5].
 
 **Nhưng đừng vội nghi ngờ mọi điều mình nghĩ.** Trong nhiều trường hợp, người ta vẫn hiểu khá đúng lý do của mình [S4]. Đèn của ta nhỏ, chứ không hỏng.
 
-**Phần chưa chứng minh được.** Các nghiên cứu ấy không thử lý thuyết của Jung. Chúng không cho thấy có một "cái tôi" đứng giữa, hay một "căn nhà" quanh nó. Jung đưa ra những chữ này để dễ nói về tâm trí. Ông đặt định nghĩa, không làm thí nghiệm.
+**Phần chưa chứng minh được.** Các nghiên cứu ấy không thử lý thuyết của Jung. Jung đưa ra những chữ này để dễ nói về tâm trí. Ông đặt định nghĩa, không làm thí nghiệm.
 
 **Chỗ dễ tự lừa mình.** Có người sẽ bảo: "Bạn không thấy vì nó nằm trong vô thức". Câu này cãi kiểu gì cũng thua, nên không kiểm tra được. Đừng dùng nó để ép người khác nhận điều họ không thấy.
 
@@ -180,7 +180,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Con khỉ đột trong ảnh phổi.** Hình ấy to gấp 48 lần một đốm trung bình. Người không có chuyên môn còn thua hơn: cả 24 người đều không thấy [S3]. Khi được chỉ lại, ai cũng thấy ngay. Vậy đây là chuyện chú ý, không phải chuyện mắt kém.
 
-**Thí nghiệm hai khuôn mặt.** Thí nghiệm gốc có từ năm 2005. Bài này đọc nó qua lời kể trong một nghiên cứu năm 2021. Nghiên cứu ấy là thí nghiệm thứ hai trong bài, với 30 người. Máy đọc tín hiệu não để đoán họ chọn gì, rồi có lúc cố ý báo sai. Họ được dặn trước là máy có thể sai. Dù vậy, khoảng 40% số lần báo sai vẫn không bị nhận ra. Và những lần tin nhầm máy, họ thấy chắc hơn những lần tự nói đúng [S4].
+**Thí nghiệm hai khuôn mặt.** Thí nghiệm gốc có từ năm 2005. Bài này đọc nó qua lời kể trong một nghiên cứu năm 2021. Phần được kể ở đây có 30 người tham gia. Máy đọc tín hiệu não để đoán họ chọn gì, rồi có lúc cố ý báo sai. Họ được dặn trước là máy có thể sai. Dù vậy, khoảng 40% số lần báo sai vẫn không bị nhận ra [S4].
 
 **Đo sự tự tin thế nào?** Các nhà nghiên cứu tách hai chuyện. Một là bạn thường tự tin nhiều hay ít. Hai là khi bạn chắc, bạn có hay đúng hơn khi bạn ngờ không [S6]. Người rất tự tin vẫn có thể kém ở chuyện thứ hai. Phép đo này không phải là phép đo cái tôi.
 

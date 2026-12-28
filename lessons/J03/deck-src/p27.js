@@ -1,3 +1,3 @@
 Q(27,5,'#E8F3EC','Hay nổi giận không kìm được? Hãy tìm người giúp','Bài này để học, không phải lời khuyên y tế, không thay chăm sóc chuyên môn');
 [[190,'#DDE3FA','Hay quên tới mức ảnh hưởng\nviệc hằng ngày?','Đi khám'],[430,'#FFF3B8','Thường xuyên nổi giận, hoặc\nthấy mình như người lạ?','Gặp bác sĩ hoặc\nchuyên gia tâm lý'],[670,'#FAD4D0','Có ý nghĩ làm hại mình\nhay người khác?','Gọi cấp cứu hoặc nhờ\nngười thân giúp ngay']].forEach(([y,c,a,b])=>{R(560,y,1264,216,c,{r:26,sh:8});Z(596,y+10,620,196,a,42);AR(1216,y+108,1256,y+108,I,14);Z(1306,y+10,510,196,b,42,y>600?'#A1243B':I)});
-D(70,196,460,230,'Đừng dùng\n“căn nhà tối” để\nchẩn đoán ai',46,X[5]);lo(210,930,1.2,{m:3,g:8});ng(420,930,1.2,'#7D8FA8',{q:1,m:0,g:-8,l:[-88,-226]});
+D(70,196,460,230,'Đừng dùng\n“căn nhà tối” để\nchẩn đoán ai',46,X[5]);lo(210,930,1.2,{m:3,g:8});ng(420,930,1.2,'#7D8FA8',{q:1,m:0,g:-8,l:[-122,-226]});

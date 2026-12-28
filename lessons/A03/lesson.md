@@ -62,7 +62,7 @@ Adler cũng nhìn ra điều này. Ông viết rằng người lớn hay đòi t
 
 ## Đọc: cái vạch nói gì về mình
 
-Kệ hàng còn dở chỉ là một cái vạch, của một buổi sáng. Nặng hay nhẹ, phần lớn là do ta đọc.
+Kệ hàng còn dở chỉ là một cái vạch, của một buổi sáng.
 
 Cùng một buổi sáng ở kho, Bình có thể đọc theo hai cách:
 
@@ -71,7 +71,7 @@ Cùng một buổi sáng ở kho, Bình có thể đọc theo hai cách:
 
 Câu đầu nói về một việc, ở một ngày. Câu sau nói về cả con người, và nói cho cả đời.
 
-Theo Adler, thua kém thật nhiều hay ít không cho biết ta sẽ thấy nặng nề tới đâu. Phần lớn là do ta hiểu nó thế nào [S1]. Vì vậy, có người giỏi mà lúc nào cũng thấy mình kém.
+Theo Adler, thua ít vẫn có thể thấy rất nặng. Phần lớn là do ta hiểu nó thế nào [S1]. Vì vậy, có người giỏi mà lúc nào cũng thấy mình kém.
 
 **Vậy chỉ cần nghĩ khác đi là xong?** Không. Bình đọc lại cái vạch cho đúng thì đỡ nặng lòng. Nhưng máy vẫn báo đỏ. Bình vẫn cần người chỉ, và cần thời gian để tập.
 
@@ -125,9 +125,9 @@ Ta mới chỉ đoán, phải hỏi Thu mới biết. Và giá nhà cao thì kh�
 
 Phần dễ đồng ý là: so sánh làm ta vui hay buồn, tùy ta nhìn thế nào. Còn nếu nói mọi cố gắng đều do thua kém thì chưa ai chứng minh được.
 
-**Cách nhìn có làm thay đổi tác động của so sánh không?** Có vài bằng chứng. Một nhóm nghiên cứu cho người ta so mình với một người chăm vận động hơn hoặc ít hơn [S3]. Ai tìm chỗ **giống** thì nhìn người chăm hơn lại thấy mình khá lên. Ai tìm chỗ **khác** thì nhìn người chăm hơn lại thấy mình kém đi. Nghiên cứu này chỉ nói về vận động.
+**Cách nhìn có làm thay đổi tác động của so sánh không?** Có vài bằng chứng. Một nhóm nghiên cứu cho người ta so mình với một người chăm vận động hơn hoặc ít hơn [S3]. Cùng nhìn người chăm hơn: ai tìm chỗ **giống** thì thấy mình khá lên, ai tìm chỗ **khác** thì thấy mình kém đi. Nghiên cứu này chỉ nói về vận động.
 
-**Cố tránh thua kém có hại không?** Một khảo sát 491 người lớn ở Nhật cho thấy một mối liên hệ. Ai càng phải ganh đua vì sợ bị bỏ lại thì càng hay buồn, lo và căng thẳng [S4]. Nhưng khảo sát này chỉ hỏi một lần. Nó không cho biết cái nào gây ra cái nào.
+**Cố tránh thua kém có hại không?** Trong một khảo sát 491 người lớn ở Nhật, ai càng phải ganh đua vì sợ bị bỏ lại thì càng hay buồn, lo và căng thẳng [S4]. Nhưng khảo sát này chỉ hỏi một lần. Nó không cho biết cái nào gây ra cái nào.
 
 **Chỗ yếu của Adler.** Người chăm chỉ thì ta bảo "vì thấy thua kém". Người lười cũng bảo "vì thấy thua kém". Nói kiểu ấy thì ai cũng khớp, nên chẳng kiểm tra được gì. Người ta còn học vì tò mò, vì thích, vì thương con.
 

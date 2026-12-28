@@ -52,6 +52,7 @@
    "tone": "light",
    "sources": [],
    "bullets": [
+    "Theo Carl Jung, bác sĩ tâm thần người Thụy Sĩ.",
     "ĐÈN: Ta chỉ thấy vùng đang được rọi sáng.",
     "TÔI: Người cầm đèn: cái “tôi” quen thuộc.",
     "NHÀ: Cả căn nhà, rộng hơn vùng sáng nhiều."
@@ -70,7 +71,7 @@
    "bullets": [
     "Trước khi hỏi: chân vẫn ở đó, không để ý",
     "Khi vừa hỏi: “À, mát!”",
-    "Ý thức: những gì ta đang nhận ra là của mình [S1]."
+    "Ý thức: điều ta đang nhận ra. Vô thức: điều ta chưa nhận ra [S1]."
    ],
    "notes": "Thử ngay nhé: chân bạn đang chạm vào cái gì? Trước khi nghe câu hỏi, có lẽ bạn không để ý. Giờ thì bạn thấy rõ: sàn mát, hay đôi tất hơi chật. Chân vẫn ở đó từ nãy, chỉ là đèn vừa rọi tới. Vùng đang sáng ấy, Jung gọi là ý thức: những gì ta đang nhận ra là của mình. Phần ta chưa nhận ra, ông gọi là vô thức. Như vậy trong chuyện cái chân, vô thức không có gì bí hiểm cả."
   },
@@ -84,7 +85,7 @@
     "S3"
    ],
    "bullets": [
-    "Việc: tìm đốm lạ trong phổi. 20 người không thấy",
+    "Việc: tìm đốm lạ trong phổi. 20 người không thấy, 4 người thấy",
     "12 người trong số ấy đã nhìn thẳng vào đúng chỗ [S3].",
     "Đèn dồn vào một việc, chỗ khác tối đi."
    ],
@@ -98,7 +99,7 @@
    "tone": "dark",
    "sources": [],
    "bullets": [
-    "Trong vùng sáng: “nến đâu rồi?”",
+    "Trong vùng sáng: chuyện tìm nến",
     "Ngoài vùng sáng: đang vội, sắp cáu",
     "Loan không nhận ra mình đang vội, và sắp cáu."
    ],
@@ -146,12 +147,12 @@
     "S1"
    ],
    "bullets": [
-    "Cái tôi chỉ là trung tâm của vùng sáng [S1].",
+    "Cái tôi chỉ đứng giữa vùng sáng [S1].",
     "Cả căn nhà là toàn bộ tâm trí (psyche) [S1].",
     "Phần tối không hẳn là phần xấu. Chỉ là chưa rọi.",
     "Các phòng: quên, chưa để ý, chưa nhận là của mình, một tài lẻ, cơn giận"
    ],
-   "notes": "Người cầm đèn sống trong nhà, nhưng không phải là cả căn nhà. Jung viết khá thẳng: cái tôi chỉ là trung tâm của vùng sáng, không phải toàn bộ tâm trí. Trong nhà còn nhiều phòng khác: điều ta quên, điều chưa để ý, điều chưa nhận là của mình. Phần tối có phải là phần xấu không? Không hẳn. Tối chỉ có nghĩa là chưa được rọi. Trong đó có thể có cơn giận, và cũng có thể có một tài lẻ mà ta chưa biết."
+   "notes": "Người cầm đèn sống trong nhà, nhưng không phải là cả căn nhà. Jung viết khá thẳng: cái tôi chỉ đứng giữa vùng sáng, không phải toàn bộ tâm trí. Trong nhà còn nhiều phòng khác: điều ta quên, điều chưa để ý, điều chưa nhận là của mình. Phần tối có phải là phần xấu không? Không hẳn. Tối chỉ có nghĩa là chưa được rọi. Trong đó có thể có cơn giận, và cũng có thể có một tài lẻ mà ta chưa biết."
   },
   {
    "title": "Sống trong cơ thể mỗi ngày, đâu biết bên trong ra sao",
@@ -273,14 +274,14 @@
    ],
    "bullets": [
     "Vùng để ý khá hẹp [S3]. Tự tin mà vẫn sai [S4].",
-    "Người quen có lúc đoán đúng hơn [S5]",
+    "Người quen có lúc đoán đúng hơn ta [S5]",
     "Đừng vội nghi ngờ mọi điều mình nghĩ. Nhiều khi ta vẫn hiểu khá đúng lý do của mình [S4].",
     "Đèn của ta nhỏ, chứ không hỏng."
    ],
    "notes": "Phần khá vững là ta không thấy hết mình. Chuyện khỉ đột cho thấy vùng ta để ý khá hẹp. Chuyện hai khuôn mặt cho thấy ta có thể tự tin mà sai. Người khác cũng thấy ta hơi khác với điều ta tự kể; có việc, chẳng hạn làm tốt công việc hay không, người quen còn đoán đúng hơn. Nhưng đừng vội nghi ngờ mọi điều mình nghĩ. Trong nhiều trường hợp, người ta vẫn hiểu khá đúng lý do của mình. Đèn nhỏ, chứ không hỏng."
   },
   {
-   "title": "Phần chưa chứng minh: có đúng một “căn nhà” không?",
+   "title": "Chưa chứng minh: tâm trí có giống căn nhà ấy?",
    "section": "Cách nghĩ này đứng vững tới đâu",
    "chapter": "Đứng vững tới đâu",
    "layout": "two-column-comparison",
@@ -353,7 +354,7 @@
     "2. Người cầm đèn: Phần trong ta nói “tôi đây”, hôm qua cũng như hôm nay.",
     "3. Không nói dối: Câu ấy chỉ chưa đủ: Loan chưa thấy những lúc vội.",
     "4. Chắc khác đúng: Có người giải thích cho mặt mình không hề chọn [S4].",
-    "5. Chưa: Chỉ thấy sự chú ý có hạn, không thử mô hình của Jung."
+    "5. Chưa: Các nghiên cứu ấy không thử lý thuyết của Jung."
    ],
    "notes": "Câu một: vùng sáng là ý thức, những gì ta đang nhận ra. Câu hai: cái tôi là người cầm đèn, phần trong ta nói “tôi đây”. Câu ba: không phải nói dối, vì Loan kiên nhẫn thật ở hiệu thuốc; câu ấy chỉ chưa đủ. Câu bốn: chắc và đúng là hai chuyện, có người còn giải thích trôi chảy cho một lựa chọn mà mình không hề chọn. Câu năm: chưa, các nghiên cứu chỉ cho thấy sự chú ý và hiểu biết của ta có hạn."
   },
@@ -386,7 +387,7 @@
    "bullets": [
     "Lúc thấy chắc: Chắc, và đúng / Chắc, mà sai",
     "Lúc thấy ngờ: Ngờ, mà đúng / Ngờ, và sai",
-    "Biết mình giỏi là khi chắc thì hay đúng, ngờ thì hay sai. Người rất tự tin vẫn có thể kém ở chuyện này [S6]."
+    "Tự biết rõ là: lúc chắc thì hay đúng, lúc ngờ thì hay sai. Người rất tự tin vẫn có thể kém ở chuyện này [S6]."
    ],
    "notes": "Các nhà nghiên cứu đo sự tự tin thế nào? Họ tách hai chuyện. Một là bạn thường tự tin nhiều hay ít. Hai là khi bạn chắc, bạn có hay đúng hơn khi bạn ngờ không. Hai ô xanh trong bảng là những lúc cảm giác chắc hay ngờ khớp với kết quả. Người biết mình giỏi có nhiều lần rơi vào hai ô ấy. Người rất tự tin vẫn có thể kém ở chuyện này. Phép đo này không phải là phép đo cái tôi của Jung."
   },

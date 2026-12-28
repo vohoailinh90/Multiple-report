@@ -1,4 +1,4 @@
-Q(3,1,1,'Khoa xong trong năm phút, Bình hai mươi phút vẫn dở','Bình và Khoa là do bài đặt ra');
+Q(3,1,1,'Khoa 5 phút là xong, Bình mới vào 20 phút vẫn dở','Bình và Khoa là do bài đặt ra');
 ke(96,300,420,560,9);kh(690,860,1.2,{m:2,g:-8,l:[-96,-210],r:[76,-126]});cm(575,608,1.2,1.05,1);
 R(560,206,300,110,W,{r:28,sh:6});D(560,206,300,110,'5 phút',60,XL);
 L(935,220,935,850,'#8FA6C6',5,{d:1});

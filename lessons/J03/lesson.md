@@ -180,7 +180,9 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Con khỉ đột trong ảnh phổi.** Hình ấy to gấp 48 lần một đốm trung bình. Người không có chuyên môn còn thua hơn: cả 24 người đều không thấy [S3]. Khi được chỉ lại, ai cũng thấy ngay. Vậy đây là chuyện chú ý, không phải chuyện mắt kém.
 
-**Thí nghiệm hai khuôn mặt.** Thí nghiệm gốc có từ năm 2005. Bài này đọc nó qua lời kể trong một nghiên cứu năm 2021. Phần được kể ở đây có 30 người tham gia. Máy đọc tín hiệu não để đoán họ chọn gì, rồi có lúc cố ý báo sai. Họ được dặn trước là máy có thể sai. Dù vậy, khoảng 40% số lần báo sai vẫn không bị nhận ra [S4].
+**Hai thí nghiệm khác nhau về lựa chọn.** Thí nghiệm hai khuôn mặt có từ năm 2005. Bài này đọc nó qua lời kể trong một nghiên cứu năm 2021 [S4].
+
+Nghiên cứu năm 2021 thì làm một thí nghiệm khác, với 30 người. Trên màn hình, một khuôn mặt và một hình xoắn ốc nằm chồng lên nhau. Mỗi người tự chọn nhìn vào một trong hai. Máy đọc tín hiệu não để đoán họ chọn gì, rồi có lúc cố ý báo sai. Sau đó họ nói mình đã chọn hình nào và chắc tới đâu, chứ không phải giải thích vì sao. Họ được dặn trước là máy có thể sai. Dù vậy, khoảng 40% số lần báo sai vẫn không bị nhận ra [S4].
 
 **Đo sự tự tin thế nào?** Các nhà nghiên cứu tách hai chuyện. Một là bạn thường tự tin nhiều hay ít. Hai là khi bạn chắc, bạn có hay đúng hơn khi bạn ngờ không [S6]. Người rất tự tin vẫn có thể kém ở chuyện thứ hai. Phép đo này không phải là phép đo cái tôi.
 

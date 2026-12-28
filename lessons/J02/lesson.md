@@ -1,6 +1,6 @@
 ---
 id: J02
-title: "Tâm lý học phân tích của Jung: phần bị bỏ quên lên tiếng"
+title: Tâm lý học phân tích của Jung: phần bị bỏ quên lên tiếng
 topic: khac
 date: 2026-12-28
 ---

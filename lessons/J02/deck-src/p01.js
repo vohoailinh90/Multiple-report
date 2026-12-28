@@ -1,0 +1,10 @@
+P='PAGE';update(P,{background:DE});san(840,SA);
+T(96,56,900,44,'Tâm lý học · Bài J02',32,NH,{b:1});
+T(96,104,1728,190,'Tâm lý học phân tích của Jung:\nphần bị bỏ quên lên tiếng',74,W,{f:1});
+T(96,316,760,150,'Vì sao miệng nói “không sao”,\nmà trong lòng lại thấy có sao?',40,W);
+BC.forEach(([a,c],i)=>{const y=510+i*104;R(96,y,520,84,c,{r:42});T(130,y,220,84,a,38,I,{b:1});T(330,y,270,84,['về một phía','điều bị quên','cho rõ'][i],34)});
+ng(800,900,1,KH[0],{z:GO,m:2,g:6});ng(985,900,1,KH[1],{z:GO,m:2,k:3,h:'#6B4A3A',g:6});
+vy(1240,930,1.3,{t:1,m:3,g:9});
+gh(1510,920,1.5,{d:NH});D(1430,570,160,220,'?',130,NH);
+ng(1740,900,1,KH[2],{z:GO,m:2,g:-6});
+T(96,980,1400,40,'Tài liệu để học, không phải lời khuyên y tế.',26,W);

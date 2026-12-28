@@ -1,6 +1,6 @@
 ---
 id: A02
-title: "Tâm lý học cá nhân của Adler: nhìn cả con người"
+title: Tâm lý học cá nhân của Adler: nhìn cả con người
 topic: khac
 date: 2026-12-28
 ---

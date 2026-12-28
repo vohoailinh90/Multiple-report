@@ -36,6 +36,15 @@ class Readability(unittest.TestCase):
         m = r.measure("## A\n\n" + "từ " * 26 + ".\n")
         self.assertEqual(len(m["long"]), 1)
 
+    def test_soft_wrapped_lines_are_one_sentence(self):
+        half = "từ " * 14
+        self.assertEqual(len(r.measure(f"## A\n\n{half}\n{half}.\n")["long"]), 1)
+        self.assertEqual(r.sentences("một\n\nhai\n- ba\n  bốn\n- năm"), ["một", "hai", "ba bốn", "năm"])
+
+    def test_profile_card_facts_count(self):
+        deck = {"slides": [{"title": "Một", "bullets": [], "facts": [{"label": "Hai", "text": "ba bốn"}]}]}
+        self.assertEqual(r.slide_words(deck), [(2, 4)])
+
     def test_slide_numbers_count_the_cover_and_skip_references(self):
         deck = {"slides": [{"title": "Mục lục", "bullets": ["a b [S1]"], "layout": "contents"},
                            {"title": "N", "bullets": [], "layout": "references"}]}

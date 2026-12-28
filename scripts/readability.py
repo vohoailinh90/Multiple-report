@@ -24,18 +24,28 @@ def sections(markdown):
     return [(h.strip(), b) for h, b in zip(parts[1::2], parts[2::2])]
 
 
+def blocks(text):
+    """Paragraphs and list items, each with its soft-wrapped lines joined; headings, tables and images left out."""
+    out, fresh = [], True
+    for line in text.splitlines():
+        line = re.sub(r"^\s*(?:>\s?)+", "", line)
+        item = re.match(r"\s*(?:[-*+]|\d+[.)])\s+", line)
+        if not line.strip() or re.match(r"\s*(#|\||!\[|---+\s*$)", line):
+            fresh = True
+        elif item or fresh:
+            out.append(line[item.end():] if item else line.strip())
+            fresh = False
+        else:
+            out[-1] += " " + line.strip()
+    return out
+
+
 def sentences(text):
     out = []
-    text = re.sub(r"\[S\d+\]", "", text)
-    for line in text.splitlines():
-        if re.match(r"\s*(#|\||!\[)", line):
-            continue
-        line = re.sub(r"^\s*(?:[-*]|\d+\.)\s+", "", line)
-        line = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", line).replace("*", "").replace("`", "")
+    for block in blocks(re.sub(r"\s*\[S\d+\]", "", text)):
+        block = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", block).replace("*", "").replace("`", "")
         # a closing quote or bracket belongs to the sentence it ends
-        for s in re.split(r"(?<=[.!?…])[\"”’')\]]*\s+", line):
-            if tokens(s):
-                out.append(s.strip())
+        out += [s.strip() for s in re.split(r"(?<=[.!?…])[\"”’')\]]*\s+", block) if tokens(s)]
     return out
 
 
@@ -58,12 +68,13 @@ def measure(markdown):
 
 
 def slide_words(deck):
-    """[(slide number in the deck, words of title and bullets)], reference slides left out."""
+    """[(slide number in the deck, words of title, bullets, body and facts)], reference slides left out."""
     out = []
     for n, s in enumerate(deck["slides"], 2):
         if s.get("layout") == "references":
             continue
-        text = " ".join([s["title"], *s.get("bullets", []), s.get("body") or ""])
+        text = " ".join([s["title"], *s.get("bullets", []), s.get("body") or "",
+                         *(f"{f['label']} {f['text']}" for f in s.get("facts") or [])])
         out.append((n, len(tokens(re.sub(r"\[S\d+\]", "", text)))))
     return out
 

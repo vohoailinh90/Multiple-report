@@ -1,0 +1,11 @@
+P='PAGE';update(P,{background:DE});
+san(880);cua(560,560);
+T(96,64,700,44,'Tâm lý học · Bài F03',32,VG,{b:1});
+T(96,120,900,200,'Id, ego và superego\ntheo Freud',78,W,{f:1});
+T(96,336,820,100,'Đêm khuya, trước tủ lạnh:\nai đang nói trong đầu ta?',38,W);
+tl(1460,920,1,{q:1,k:1,f:1});ng(1190,920,1.12,XA,{g:8,r:[90,-170]});
+bb(770,390,300,130,CA,'Ăn đi!',48,{p:[1150,560]});
+bb(1010,196,330,140,OL,'Của em mà.',42,{p:[1215,500]});
+bb(800,590,270,150,TI,'Khoan.\nCòn gói mì.',38,{p:[1150,610]});
+[[CA,'ID','muốn ngay'],[TI,'EGO','dàn xếp'],[OL,'SUPEREGO','phải, không được']].forEach(([c,a,b],i)=>{const y=530+i*112;R(96,y,400,92,c,{r:46});T(112,y+4,368,48,a,36,I,{b:1,c:1});T(112,y+46,368,40,b,30,I,{c:1})});
+T(96,980,1400,40,'Tài liệu để học, không phải lời khuyên y tế.',26,W);

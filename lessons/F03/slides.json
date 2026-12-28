@@ -1,0 +1,456 @@
+{
+  "title": "Id, ego và superego theo Freud",
+  "subtitle": "Đêm khuya, trước tủ lạnh: ai đang nói trong đầu ta?",
+  "slides": [
+    {
+      "title": "Mục lục",
+      "section": "Tóm tắt",
+      "chapter": "Mục lục",
+      "layout": "contents",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Chuyện ở tủ lạnh: ba câu nói trong đầu Tú",
+        "Ba tiếng nói: id, superego và ego",
+        "Khi giằng co: ai lấn, ai trả giá?",
+        "Đứng vững tới đâu: phần nào còn tranh cãi",
+        "Nhìn lại: nhớ, tự thử, đọc thêm"
+      ],
+      "notes": "Bài này đi theo một chuyện rất nhỏ: một người đói, một chiếc tủ lạnh và một miếng bánh không phải của mình. Chương một kể chuyện ấy. Chương hai đặt tên cho ba tiếng nói trong đầu: id, superego và ego. Chương ba xem chuyện gì xảy ra khi một tiếng nói lấn quá, và khi ta không biết mình đang tự che. Chương bốn hỏi mô hình này đáng tin tới đâu. Chương năm gom lại điều cần nhớ, vài câu để bạn tự thử, và phần đọc thêm cho ai muốn đi sâu. Bạn cứ đi lần lượt từng ngăn, từ trên xuống dưới."
+    },
+    {
+      "title": "11 giờ đêm, Tú đói cồn cào",
+      "section": "Tóm tắt",
+      "chapter": "Chuyện ở tủ lạnh",
+      "layout": "one-highlighted-sentence",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "Mảnh giấy trên hộp bánh: “Phần của em Na”",
+        "Tú, Na và căn bếp: chuyện do bài đặt ra."
+      ],
+      "notes": "Tú tan ca lúc 11 giờ đêm. Về tới nhà, bụng đói cồn cào. Tú mở tủ lạnh. Trong đó còn một miếng bánh kem, trên hộp có mảnh giấy ghi: “Phần của em Na”. Bạn thử đứng vào chỗ của Tú một chút. Bạn sẽ nghĩ gì trong mấy giây đầu tiên? Có khi chiếc tủ lạnh của bạn là một món hàng giảm giá, một tin nhắn đang gõ dở, hay nút “xem tập tiếp theo”. Ai cũng từng đứng trước một chiếc tủ lạnh như thế. Nhân vật trong chuyện là do bài đặt ra, Freud không kể chuyện này."
+    },
+    {
+      "title": "Ba tiếng nói vang lên cùng lúc",
+      "section": "Tóm tắt",
+      "chapter": "Chuyện ở tủ lạnh",
+      "layout": "connection-diagram",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "“Ăn đi! Đói lắm rồi.”",
+        "“Của em mà. Ăn là xấu tính.”",
+        "“Khoan. Trên kệ còn gói mì. Mai xin Na một miếng.”"
+      ],
+      "notes": "Trong đầu Tú, ba câu vang lên gần như cùng lúc. Câu thứ nhất chỉ biết đòi: ăn đi, đói lắm rồi. Câu thứ hai nhắc và trách: của em mà, ăn là xấu tính. Câu thứ ba dừng lại để tính: trên kệ còn gói mì, sáng mai xin Na một miếng. Đừng vội chọn câu nào đúng. Hãy nhớ giọng của từng câu, vì cả bài sẽ xoay quanh ba giọng này. Trong hình, mỗi giọng có một màu: cam là giọng đòi, xanh ô liu là giọng nhắc và trách, tím nhạt là giọng tính toán. Ba màu này giữ nguyên tới trang cuối."
+    },
+    {
+      "title": "Freud đặt tên cho ba tiếng nói",
+      "section": "Tóm tắt",
+      "chapter": "Chuyện ở tủ lạnh",
+      "layout": "card-grid",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "ID (cái nó): muốn ngay",
+        "SUPEREGO (cái siêu tôi): nhắc điều phải làm và điều bị cấm",
+        "EGO (cái tôi): đứng giữa, dàn xếp với đời thật"
+      ],
+      "notes": "Freud là bác sĩ người Áo, người lập ra phân tâm học. Ông đặt tên cho ba tiếng nói ấy. Id, dịch là cái nó, là phần muốn ngay. Superego, dịch là cái siêu tôi, là phần nhắc điều phải làm và điều bị cấm. Ego, dịch là cái tôi, là phần đứng giữa, tìm cách dàn xếp với đời thật. Bạn chỉ cần nhớ ba cái tên này là đủ để đi hết bài. Đây là cách Freud hình dung về tâm trí. Gần cuối bài, ta sẽ xem phần nào còn tranh cãi. Bây giờ, ta gặp từng tiếng nói một."
+    },
+    {
+      "title": "Id là phần muốn ngay",
+      "section": "Id: muốn ngay",
+      "chapter": "Ba tiếng nói",
+      "layout": "one-highlighted-sentence",
+      "tone": "light",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "bullets": [
+        "ID · cái nó: MUỐN!",
+        "Đòi được thỏa mãn ở đây và bây giờ.",
+        "Bị từ chối, nó gào lên như em bé đòi kẹo [S3]."
+      ],
+      "notes": "Hãy tua chậm lại đêm ấy. Giây đầu tiên, Tú chỉ thấy miếng bánh, chưa đọc mảnh giấy. Mùi kem bay ra, bụng réo. Trong Tú chỉ có một điều: muốn. Đó là id. Nó đòi được thỏa mãn ở đây và bây giờ, bất kể hậu quả. Bị từ chối thì nó gào lên như em bé đòi kẹo. Freud viết rằng id chứa những đam mê, còn ego đại diện cho lý trí và sự tỉnh táo. Theo ông, ta không nhận ra trực tiếp id. Tú chỉ thấy mình thèm. Câu nói trong bong bóng cam là lời bài đặt vào miệng id cho dễ hình dung."
+    },
+    {
+      "title": "Id giống cơn đói, không phải con quỷ",
+      "section": "Id: muốn ngay",
+      "chapter": "Ba tiếng nói",
+      "layout": "flow",
+      "tone": "light",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "bullets": [
+        "Bụng réo: ọc ọc",
+        "“Tự nhiên thèm quá!” “Nó” tự bật lên, nên gọi là cái nó",
+        "Nhờ biết đói, Tú mới ăn tối"
+      ],
+      "notes": "Vì sao lại gọi là cái nó? Có khi ta nói: tự nhiên thèm quá, tự nhiên nổi nóng. Cứ như có một thứ gì đó trong mình tự bật lên. Trong tiếng Đức, Freud dùng chữ Es, nghĩa là nó. Id có xấu không? Không. Nó giống cơn đói: chỉ biết đòi. Trong phim ngắn của Bảo tàng Freud ở London, một người giảng nói rằng id là những ham muốn bình thường như của trẻ nhỏ, và đừng vẽ nó thành con quỷ. Nhờ biết đói, Tú mới chịu ăn tối. Chỗ khó không nằm ở việc muốn, mà ở việc làm gì với cái muốn ấy."
+    },
+    {
+      "title": "Chưa ăn miếng nào, đã thấy có lỗi",
+      "section": "Superego: phải và không được",
+      "chapter": "Ba tiếng nói",
+      "layout": "connection-diagram",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "“Của em mà.”",
+        "SUPEREGO · cái siêu tôi: “Ăn của em là đồ xấu tính!”",
+        "Superego: phần nhắc ta “phải thế này” và “không được thế kia”."
+      ],
+      "notes": "Rồi Tú đọc thấy mảnh giấy. Ngay lập tức có tiếng nói khác: của em mà. Rồi một câu nặng hơn: ăn của em là đồ xấu tính. Để ý nhé, miếng bánh vẫn còn nguyên. Tú chưa ăn miếng nào mà trong lòng đã thấy có lỗi. Đó là superego, phần nhắc ta phải thế này và không được thế kia. Theo Freud, khi việc mình làm không đạt mức nó đòi, ta thấy có lỗi. Trong hình, bong bóng xanh ô liu to lên vì lúc này nó nói to nhất. Câu nhắc đầu tiên khá hợp lý. Câu thứ hai thì đã bắt đầu quá tay."
+    },
+    {
+      "title": "Superego nói hai loại câu",
+      "section": "Superego: phải và không được",
+      "chapter": "Ba tiếng nói",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "“Con PHẢI giống thế này.”: tấm gương để noi theo",
+        "“Con KHÔNG ĐƯỢC làm thế kia.”: điều cấm"
+      ],
+      "notes": "Theo Freud, superego nói hai loại câu. Loại thứ nhất: con phải giống như thế này. Đây là một tấm gương để noi theo. Trong gương, Tú thấy một người anh để phần bánh cho em. Loại thứ hai: con không được làm thế kia. Đây là một điều cấm, giống tấm biển cấm lấy bánh. Vì vậy superego không chỉ biết cấm. Nó còn đưa ra một hình mẫu và đo ta theo hình mẫu ấy. Khi việc mình làm không đạt mức nó đòi, ta thấy có lỗi. Lần tới khi thấy áy náy, bạn thử hỏi: mình đang chạm vào điều cấm, hay đang thua một tấm gương?"
+    },
+    {
+      "title": "Lời mẹ dặn đã đi vào trong",
+      "section": "Superego: phải và không được",
+      "chapter": "Ba tiếng nói",
+      "layout": "timeline",
+      "tone": "light",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Hồi nhỏ, mẹ nhắc: “Đồ của em thì để phần em.”",
+        "Rồi thầy cô nói thêm",
+        "Lớn lên, tự nghe bên trong: “Để phần em.”"
+      ],
+      "notes": "Tiếng nói ấy từ đâu ra? Hồi nhỏ, Tú nghe mẹ dặn: đồ của em thì để phần em. Khi ấy lời nhắc đến từ bên ngoài. Lớn lên, mẹ không đứng cạnh tủ lạnh nữa mà lời nhắc vẫn vang lên. Theo Freud, tiếng nói của cha mẹ đã được đưa vào trong. Sau này, thầy cô và những người có uy tín nói thêm vào. Tiếng nói bên trong có luôn đúng không? Không. Đừng lấy đồ của em là lời nhắc hợp lý. Mình là đồ bỏ đi thì quá tay. Freud nhận thấy superego có thể rất nghiêm khắc, tới mức làm người ta khổ."
+    },
+    {
+      "title": "Ego chen một nhịp nghĩ vào giữa",
+      "section": "Ego: người dàn xếp",
+      "chapter": "Ba tiếng nói",
+      "layout": "flow",
+      "tone": "light",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "MUỐN: “Bánh kìa!”",
+        "EGO · cái tôi: “Khoan. Bếp còn gì?” Mì và trứng. Na đang ngủ.",
+        "Ego: phần nhìn đời thật rồi dàn xếp",
+        "LÀM: nấu mì. Mai xin Na một miếng."
+      ],
+      "notes": "Tú đứng im vài giây rồi nhìn quanh bếp. Trên kệ có gói mì, trong tủ có quả trứng. Na đang ngủ, sáng mai mới hỏi được. Thế là có một cách: nấu mì ăn cho đỡ đói, mai xin Na một miếng bánh. Đó là ego. Nó nhìn xem đời thật đang có gì. Nó chen một nhịp suy nghĩ vào giữa muốn và làm. Rồi nó quyết định tay chân sẽ làm gì. Đừng nhầm với câu chê ai đó có cái tôi to, tức là kiêu. Ego của Freud chỉ là phần đang xoay xở trong mỗi người. Người khiêm tốn nhất cũng có ego."
+    },
+    {
+      "title": "Ngựa khỏe hơn người cưỡi",
+      "section": "Ego: người dàn xếp",
+      "chapter": "Ba tiếng nói",
+      "layout": "connection-diagram",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "ID: con ngựa, rất khỏe",
+        "EGO: người cưỡi, yếu hơn. “Mình đang cầm cương mà!”",
+        "Ngựa đi lối nó thích. Người đành theo mà cứ tưởng đó là ý mình."
+      ],
+      "notes": "Người cưỡi ngựa là hình ảnh của chính Freud. Id giống con ngựa: rất khỏe. Ego giống người ngồi trên lưng ngựa: yếu hơn, nhưng phải cầm cương. Rồi ông thêm một chi tiết thú vị. Có khi ngựa cứ đi về hướng nó thích. Người cưỡi không muốn ngã nên đành đi theo. Ego cũng vậy: nó hay làm theo ý id mà cứ tưởng đó là ý mình. Miếng bánh trong hình là bài thêm vào cho dễ nhớ. Bạn giữ hình này trong đầu nhé, vì lát nữa ta sẽ thấy Tú bị ngựa kéo đi đúng như thế."
+    },
+    {
+      "title": "Cùng một đêm, ba cái kết",
+      "section": "Khi ba bên giằng co",
+      "chapter": "Khi giằng co",
+      "layout": "lookup-table",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Ăn sạch miếng bánh: ID lấn. Sáng hôm sau no bụng, nhưng áy náy",
+        "Nhịn đói, tự phạt mình: SUPEREGO lấn. Sáng hôm sau mệt, vẫn thấy mình tệ",
+        "Nấu mì, mai xin Na: EGO dàn xếp. Đỡ đói, phần của em còn nguyên"
+      ],
+      "notes": "Cùng một đêm, cùng một miếng bánh, chuyện có thể đi theo ba hướng. Hướng thứ nhất, id lấn: Tú ăn sạch, no bụng nhưng áy náy khi Na mở tủ. Hướng thứ hai, superego lấn: Tú không ăn gì cả, tự phạt mình vì đã định lấy bánh của em, sáng ra mệt và vẫn thấy mình tệ. Hướng thứ ba, ego dàn xếp được: Tú nấu mì, sáng xin Na một miếng. Không phải đêm nào cũng có kết cục đẹp. Có đêm nhà hết mì, có hôm Na không cho. Ego chỉ tìm được cách tốt nhất trong điều kiện đang có."
+    },
+    {
+      "title": "Ego phải hầu ba ông chủ",
+      "section": "Khi ba bên giằng co",
+      "chapter": "Khi giằng co",
+      "layout": "connection-diagram",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "ID đòi: “Bánh! Ngay!”",
+        "SUPEREGO chê trách: “Xấu tính!”",
+        "ĐỜI THẬT đặt điều kiện: “Bếp có gì? Mấy giờ rồi?”",
+        "Ông chủ nào ép quá, ta cũng thấy lo [S1]."
+      ],
+      "notes": "Giờ hãy đứng ở chỗ của ego. Freud ví nó như một người làm phải hầu ba ông chủ. Id thì đòi. Superego thì chê trách. Đời thật thì đặt điều kiện: trong bếp có gì, mấy giờ rồi, em có giận không. Ba ông chủ hiếm khi cùng vui một lúc. Khi một ông chủ ép quá, ta thấy lo. Có khi ta lo hậu quả bên ngoài. Có khi ta lo ham muốn của mình quá mạnh, hoặc lo bị chính mình trách. Ego làm tốt nhất khi nghe đủ cả ba. Đời thật có màu xanh da trời, vì nó không phải là một tiếng nói trong đầu."
+    },
+    {
+      "title": "Đêm khác, Tú ăn hết miếng bánh",
+      "section": "Có lúc ta không biết mình đang dàn xếp",
+      "chapter": "Khi giằng co",
+      "layout": "one-highlighted-sentence",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "“Để tới mai kem cũng hỏng. Ăn là đỡ phí.”",
+        "Nghe rất có lý. Tú tin thật.",
+        "Nhưng đời thật thì: Tủ lạnh vẫn chạy tốt. Bánh mới mua chiều nay."
+      ],
+      "notes": "Hãy đổi câu chuyện một chút. Đêm đó Tú ăn hết miếng bánh. Vừa ăn, Tú vừa nghĩ: để tới mai thì kem cũng hỏng, mình ăn là đỡ phí. Nghe rất có lý, và Tú tin thật. Nhưng bạn nhìn quanh bếp mà xem. Tủ lạnh vẫn chạy tốt. Bánh mới mua chiều nay. Lý do của Tú không khớp với đời thật. Vậy câu ấy từ đâu ra, và nó giúp Tú việc gì? Bạn thử tự trả lời trước khi sang trang sau. Gợi ý: hãy nhớ lại người cưỡi ngựa cứ tưởng mình đang cầm cương."
+    },
+    {
+      "title": "Lý lẽ dễ nghe che đi cơn thèm",
+      "section": "Có lúc ta không biết mình đang dàn xếp",
+      "chapter": "Khi giằng co",
+      "layout": "layers",
+      "tone": "light",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "“Ăn cho đỡ phí.”: Tú nghe thấy câu này",
+        "“Thèm quá!”: dưới đó là thứ bị che",
+        "PHÒNG VỆ: Cách tự che mà ta không hay. Tú không cố ý nói dối."
+      ],
+      "notes": "Theo cách nhìn của Freud, câu đỡ phí giúp Tú được ăn mà đỡ thấy có lỗi. Ông viết rằng ego hay phủ lên đòi hỏi của id một lớp lý lẽ dễ nghe. Khi id cãi lại đời thật, ego còn tìm cách che chuyện đó đi. Những cách tự che như vậy gọi là phòng vệ, tiếng Anh là defense. Trong hình, bong bóng tím nằm trên, che mất một phần bong bóng cam. Tú chỉ nghe thấy câu ở trên. Tú không cố ý nói dối. Tú bị ngựa kéo đi mà cứ tưởng mình đang cầm cương."
+    },
+    {
+      "title": "Có phần của ego ta không nhận ra",
+      "section": "Có lúc ta không biết mình đang dàn xếp",
+      "chapter": "Khi giằng co",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "bullets": [
+        "TA NHẬN RA. EGO, đêm nấu mì: biết mình đang tính",
+        "VÔ THỨC: ta không nhận ra. EGO, đêm ăn bánh: không biết mình tự che",
+        "Superego cũng có hai phần",
+        "Id: ta không nhận ra trực tiếp"
+      ],
+      "notes": "Hãy so hai đêm của Tú. Đêm nấu mì, ego đang làm việc và Tú biết mình đang tính. Đêm ăn bánh, cũng là ego, nhưng Tú không biết mình đang tự che. Phần nằm ngoài tầm nhận ra ấy, Freud gọi là vô thức. Trong hình, ánh tủ lạnh soi tới đâu thì ta biết tới đó. Ego nằm vắt qua hai vùng, superego cũng thế. Còn id thì ta không nhận ra trực tiếp. Vì vậy, tiếng nào đang nói và ta có nhận ra không là hai câu hỏi khác nhau. Bài này trả lời câu đầu, bài F02 trả lời câu sau."
+    },
+    {
+      "title": "Hà nhắn từ sáng, tới tối bạn chỉ đáp “Ừ”",
+      "section": "Thử với một chuyện khác",
+      "chapter": "Khi giằng co",
+      "layout": "connection-diagram",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "Hà gõ: “Thôi khỏi nói chuyện nữa”",
+        "ID đang nói gì? SUPEREGO đang nói gì?",
+        "EGO tìm ra cách nào?",
+        "Bạn thử điền, rồi hãy sang trang."
+      ],
+      "notes": "Tạm gác miếng bánh. Đây là một chuyện khác, cũng do bài đặt ra. Hà nhắn cho bạn thân từ sáng. Tới tối, bạn chỉ trả lời một chữ: Ừ. Hà tức. Ngón tay đã gõ xong câu: thôi khỏi nói chuyện nữa. Tin nhắn chưa gửi. Bây giờ tới lượt bạn. Id của Hà đang nói gì? Superego đang nói gì? Ego có thể tìm ra cách nào? Bạn thử nói thành tiếng, hoặc viết ra giấy ba câu, mỗi câu một dòng. Nhớ lại giọng của từng bên: một bên đòi ngay, một bên nhắc và trách, một bên nhìn đời thật rồi tính. Xong rồi hãy sang trang."
+    },
+    {
+      "title": "Một cách trả lời cho chuyện của Hà",
+      "section": "Thử với một chuyện khác",
+      "chapter": "Khi giằng co",
+      "layout": "card-grid",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "ID: “Gửi luôn! Cho biết tay.”",
+        "SUPEREGO: “Bạn bè ai nói thế. Mình nhỏ nhen quá.”",
+        "EGO: “Hay bạn ấy bận? Để mai gọi hỏi thử.”",
+        "Ta mới chỉ đoán. Có thể Hà cáu vì cả ngày chưa ăn. Muốn biết thật, phải hỏi Hà."
+      ],
+      "notes": "Đây là một cách trả lời. Id nói: gửi luôn, cho biết tay. Superego nói: bạn bè ai lại nói thế, mình nhỏ nhen quá. Ego nói: hay là bạn ấy bận cả ngày, để mai gọi hỏi thử. Câu trả lời của bạn có thể khác, vì không có đáp án duy nhất. Điều đáng tập là nghe ra ba tiếng nói, thay vì chỉ nghe tiếng to nhất. Và nhớ rằng ta mới chỉ đoán. Có thể Hà cáu vì cả ngày chưa ăn. Muốn biết thật, phải hỏi Hà. Ta sẽ gặp lại lời dặn này ở chương sau."
+    },
+    {
+      "title": "Đặt tên chưa phải là giải thích",
+      "section": "Mô hình này đứng vững tới đâu",
+      "chapter": "Đứng vững tới đâu",
+      "layout": "flow",
+      "tone": "light",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "“Vì sao Tú nấu mì?”",
+        "“Vì ego bảo thế.”",
+        "“Vì sao ego chọn mì?” → ?",
+        "Dễ biến ego thành người tí hon trong đầu [S4]"
+      ],
+      "notes": "Có một phần dễ đồng ý: con người có lúc mâu thuẫn với chính mình, và ba cái tên giúp ta gọi chuyện ấy ra cho dễ. Nhưng đặt tên chưa phải là giải thích. Nói Tú nấu mì vì ego bảo thế nghe như đã xong. Nhưng vì sao ego lại chọn mì? Mở chiếc hộp có dán chữ ego ra, ta vẫn chỉ thấy dấu hỏi. Một số tác giả phê bình mô hình ở đúng điểm này: nó dễ biến thành ba người tí hon sống trong đầu. Chính Freud cũng dặn đừng vẽ ranh giới sắc nét giữa ba phần."
+    },
+    {
+      "title": "Chưa ai tìm ra ego trong não",
+      "section": "Mô hình này đứng vững tới đâu",
+      "chapter": "Đứng vững tới đâu",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "sources": [
+        "S5"
+      ],
+      "bullets": [
+        "Một mạng lưới trong não … ? … việc Freud giao cho EGO",
+        "Năm 2010, hai nhà nghiên cứu cho rằng: một mạng lưới não làm việc khá giống ego. Đó là ý tưởng cần kiểm tra tiếp [S5]."
+      ],
+      "notes": "Ba tiếng nói không phải ba vùng não. Năm 2010, hai nhà nghiên cứu nêu ý kiến: một mạng lưới trong não làm những việc khá giống những việc Freud giao cho ego. Đó là một ý tưởng để kiểm tra tiếp. Nó chưa cho thấy ego nằm ở đó, nên trong hình đường nối chỉ là nét đứt với một dấu hỏi. Còn một chỗ dè chừng nữa: chuyện nghe hợp lý chưa phải bằng chứng. Ta kể chuyện Tú bằng ba tiếng nói rất trơn tru. Nhưng cũng có thể kể khác: Tú kiệt sức sau ca làm nên khó cưỡng lại đồ ngọt. Cả hai đều nghe xuôi tai."
+    },
+    {
+      "title": "Ba câu hay bị hiểu lầm",
+      "section": "Những hiểu lầm thường gặp",
+      "chapter": "Đứng vững tới đâu",
+      "layout": "numbered-rows",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "“Ego là ý thức.” Ego cũng có phần ta không nhận ra [S1].",
+        "“Superego luôn đúng.” Nó có thể đòi quá mức. Hãy xem lại lời nó.",
+        "“Anh ấy vậy vì superego mạnh.” Một việc chưa nói lên lòng người. Hãy hỏi họ."
+      ],
+      "notes": "Câu thứ nhất: ego là ý thức, id là vô thức. Câu này chỉ đúng một nửa. Ego và superego cũng có phần ta không nhận ra, như đêm Tú ăn bánh cho đỡ phí. Câu thứ hai: superego chính là lương tâm nên luôn đúng. Không phải. Nó giống nút âm lượng, có lúc vặn quá to. Lời nhắc của nó cũng cần được xem lại. Câu thứ ba: anh ấy cư xử vậy vì superego quá mạnh. Ta không đoán được lòng người khác chỉ từ một việc họ làm. Hãy hỏi họ. Hãy dùng ba cái tên này để hỏi chính mình, đừng dùng để phán xét ai."
+    },
+    {
+      "title": "Lần tới, thử hỏi: “Ai đang nói vậy?”",
+      "section": "Điều cần nhớ",
+      "chapter": "Nhìn lại",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "ID, muốn ngay: “Ăn đi!”",
+        "SUPEREGO, phải và không được: “Của em mà.”",
+        "EGO, dàn xếp với đời thật: “Còn gói mì. Mai xin em.”",
+        "Một cách hình dung, chưa phải sự thật đã chứng minh."
+      ],
+      "notes": "Ta quay lại căn bếp lần cuối. Id là phần muốn ngay: ăn đi. Superego là phần nói phải và không được: của em mà. Ego là phần dàn xếp với đời thật: còn gói mì, mai xin em. Có lúc ta không nhận ra mình đang nghe tiếng nào. Và nhớ rằng đây là một cách hình dung, chưa phải sự thật đã được chứng minh. Lần tới, khi đứng trước chiếc tủ lạnh của mình, có thể là một món đồ giảm giá hay một tin nhắn gõ dở, bạn thử dừng một nhịp và hỏi: ai đang nói vậy?"
+    },
+    {
+      "title": "Tự kiểm tra: năm mảnh giấy trên tủ lạnh",
+      "section": "Tự kiểm tra",
+      "chapter": "Nhìn lại",
+      "layout": "numbered-rows",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "1. “Khoan, xem bếp còn gì đã.” Tiếng của ai?",
+        "2. Hà chưa gửi tin, đã thấy mình nhỏ nhen. Tiếng ai?",
+        "3. Trong hình cưỡi ngựa, ai là ngựa? Vì sao khó lái?",
+        "4. “Ego là ý thức.” Sai ở đâu?",
+        "5. “Khoa học tìm ra ego trong não rồi.” Bạn đáp sao?"
+      ],
+      "notes": "Năm mảnh giấy, năm câu hỏi. Bạn trả lời lần lượt, đừng lật trang vội. Câu một và câu hai hỏi tiếng nào đang nói: hãy nghe giọng của câu ấy, nó đòi, nó trách, hay nó tính? Câu ba nhắc lại hình người cưỡi ngựa của Freud. Câu bốn quay về hai đêm của Tú, một đêm biết và một đêm không biết. Câu năm là câu bạn có thể gặp khi trò chuyện với người khác. Nếu quên, bạn lật lại các trang có hình tương ứng rồi thử lần nữa. Nhớ sai một câu cũng không sao. Đáp án nằm ngay ở trang sau."
+    },
+    {
+      "title": "Đáp án: bạn nghe đúng mấy tiếng?",
+      "section": "Tự kiểm tra",
+      "chapter": "Nhìn lại",
+      "layout": "lookup-table",
+      "tone": "light",
+      "sources": [
+        "S1",
+        "S5"
+      ],
+      "bullets": [
+        "1. Ego: Nó nhìn đời thật và hoãn lại trước khi làm.",
+        "2. Superego: Nó chê trách cả khi ta mới chỉ nghĩ.",
+        "3. Ngựa là id: Ngựa khỏe hơn, có khi người đành đi theo [S1].",
+        "4. Ego có phần khuất: Tú nói “ăn cho đỡ phí” mà không biết mình tự che.",
+        "5. Chưa ai tìm ra: Đó mới là ý tưởng cần kiểm tra thêm [S5]."
+      ],
+      "notes": "Câu một là ego: nó nhìn vào đời thật và hoãn lại trước khi làm. Câu hai là superego: nó có thể chê trách cả khi ta mới chỉ nghĩ. Câu ba: ngựa là id. Ngựa khỏe hơn, nên có khi người cưỡi đành để nó đi theo hướng nó muốn. Câu bốn: theo Freud, một phần của ego làm việc mà ta không nhận ra. Câu ăn cho đỡ phí của Tú là một ví dụ. Câu năm: hai nhà nghiên cứu cho rằng một mạng lưới trong não làm những việc khá giống ego. Đó là ý tưởng cần kiểm tra thêm. Chưa ai tìm ra ego trong não."
+    },
+    {
+      "title": "Đọc thêm: ba cái tên vốn rất đời thường",
+      "section": "Đọc thêm",
+      "chapter": "Nhìn lại",
+      "layout": "one-big-number",
+      "tone": "light",
+      "sources": [
+        "S2"
+      ],
+      "bullets": [
+        "1923: Das Ich und das Es, Cái tôi và cái nó, Sigmund Freud [S2]",
+        "Tiếng Đức: Es “nó”, Ich “tôi”, Über-Ich “cái ở trên tôi”",
+        "Bản tiếng Anh: id, ego, superego"
+      ],
+      "notes": "Phần này dành cho ai muốn đi sâu, bỏ qua cũng không sao. Ba cái tên ra đời năm 1923, trong cuốn Das Ich und das Es, nghĩa là Cái tôi và cái nó. Chữ gốc tiếng Đức rất đời thường: Es là nó, Ich là tôi, Über-Ich là cái ở trên tôi. Bản dịch tiếng Anh dùng tiếng Latinh: id, ego, superego. Vì thế nghe mới xa lạ. Freud lấy chữ nó từ Georg Groddeck. Ông này hay nói rằng ta được sống bởi những sức mạnh mà ta không biết và không điều khiển được. Trong bài học còn vài mẩu đọc thêm khác."
+    },
+    {
+      "title": "Đọc thêm: hai kiểu tự trách",
+      "section": "Đọc thêm",
+      "chapter": "Nhìn lại",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "sources": [
+        "S6"
+      ],
+      "bullets": [
+        "“Mình lấy bánh của em là sai.” Có lỗi: thường đi cùng xin lỗi, sửa sai",
+        "“Mình là đồ tồi.” Xấu hổ: thường đi cùng muốn trốn đi"
+      ],
+      "notes": "Tú có thể tự trách theo hai kiểu. Kiểu một nói về việc mình làm: mình lấy bánh của em là sai. Kiểu hai nói về cả con người mình: mình là đồ tồi. Một bài tổng quan năm 2007 gọi kiểu một là cảm giác có lỗi, kiểu hai là xấu hổ. Kiểu một thường đi cùng việc xin lỗi và sửa sai. Kiểu hai thường đi cùng việc muốn trốn đi. Người hay rơi vào kiểu hai cũng hay gặp khó khăn tâm lý hơn. Nghiên cứu này nói về cảm xúc, không chứng minh superego có thật. Bài học còn kể thêm về thí nghiệm kẹo dẻo và việc chờ đợi."
+    },
+    {
+      "title": "Đừng dán nhãn, hãy hỏi thăm",
+      "section": "Lưu ý",
+      "chapter": "Nhìn lại",
+      "layout": "one-highlighted-sentence",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Đừng dùng ba tên này để chẩn đoán mình hay người khác.",
+        "Tự trách, lo âu kéo dài, khó ăn, khó ngủ, khó đi làm? Gặp bác sĩ hoặc chuyên gia tâm lý.",
+        "Có ý nghĩ tự làm hại mình? Gọi cấp cứu hoặc nhờ người thân giúp ngay.",
+        "Bài này để học, không phải lời khuyên y tế"
+      ],
+      "notes": "Bài này để học, không phải lời khuyên y tế và không thay thế chăm sóc chuyên môn. Đừng dùng id, ego, superego để chẩn đoán mình hay dán nhãn người khác. Trong hình, tấm biển ghi chữ superego không nên đeo lên cổ ai cả. Có khi việc tự trách hoặc lo âu kéo dài, làm bạn khó ăn, khó ngủ, khó đi làm. Khi đó hãy gặp bác sĩ hoặc chuyên gia tâm lý. Nếu bạn có ý nghĩ tự làm hại mình, hãy gọi cấp cứu hoặc nhờ người thân giúp ngay, đừng chờ đọc xong bài. Nếu lo cho một người quen, hãy hỏi thăm họ thay vì đoán."
+    },
+    {
+      "title": "Nguồn tham khảo",
+      "section": "Nguồn tham khảo",
+      "chapter": "Nguồn tham khảo",
+      "layout": "references",
+      "tone": "dark",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "bullets": [
+        "S1: Freud, The Ego and the Id, 1923 (bản dịch 1927)",
+        "S2: Library of Congress, bản thảo The Ego and the Id",
+        "S3: Freud Museum London, phim về ego, id và superego",
+        "S4: Boag, bài về ego, 2014",
+        "S5: Carhart-Harris và Friston, ý kiến về não và ego, 2010",
+        "S6: Tangney và cộng sự, có lỗi và xấu hổ, 2007",
+        "S7: Watts và cộng sự, xem lại thí nghiệm kẹo dẻo, 2018"
+      ],
+      "notes": "Bấm vào tên nguồn để mở trang gốc. S1 là chính cuốn sách của Freud, trong đó có người cưỡi ngựa và ba ông chủ. S2 giới thiệu bản thảo của cuốn ấy. S3 là phim ngắn dễ xem nhất, hợp để bắt đầu. Ba nguồn đầu cho biết Freud nghĩ gì, chứ không tự chứng minh điều ông nghĩ là đúng. S4 bàn về chỗ yếu của mô hình. S5 là ý kiến về não và ego. S6 nói về cảm giác có lỗi và xấu hổ. S7 xem lại thí nghiệm kẹo dẻo, được kể trong phần Đọc thêm của bài học."
+    }
+  ]
+}

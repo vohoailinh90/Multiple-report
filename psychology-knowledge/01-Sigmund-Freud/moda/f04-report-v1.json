@@ -931,8 +931,8 @@
   },
   "exports": {
     "pptx": {
-      "url": "https://github.com/vohoailinh90/Multiple-report/raw/refs/heads/main/psychology-knowledge/01-Sigmund-Freud/visuals/f04.pptx",
-      "path": "../visuals/f04.pptx",
+      "url": "https://github.com/vohoailinh90/Multiple-report/raw/refs/heads/main/psychology-knowledge/01-Sigmund-Freud/visuals/F04_Pleasure%20Principle%20v%C3%A0%20Reality%20Principle.pptx",
+      "path": "../visuals/F04_Pleasure Principle và Reality Principle.pptx",
       "format": "pptx",
       "status": "native-rebuilt",
       "producer": "Moda PPTX export of a rebuilt canvas (markup from this report), then font names set to Arial and embedded fonts removed",
@@ -981,7 +981,7 @@
     },
     "pptx_image_edition_replaced": {
       "url": "https://github.com/vohoailinh90/Multiple-report/raw/refs/heads/psychology/lesson-f04/psychology-knowledge/01-Sigmund-Freud/visuals/f04.pptx",
-      "path": "../visuals/f04.pptx",
+      "path": "../visuals/F04_Pleasure Principle và Reality Principle.pptx",
       "format": "pptx",
       "status": "compatibility-built",
       "producer": "local packaging of genuine Moda page captures; not native Moda PPTX exporter",

@@ -26,7 +26,7 @@
  "construction": "canvas_create (không brand kit) rồi canvas_edit dựng từng trang bằng chương trình; trang 2 là mục lục, mỗi trang có nhãn chương; trang nguồn dựng bằng canvas_apply_markup với liên kết bấm được",
  "exports": {
   "pptx": {
-   "path": "../visuals/f07.pptx",
+   "path": "../visuals/F07_Phát triển tâm – tính dục (psychosexual development).pptx",
    "format": "pptx",
    "page_count": 33,
    "sha256": "275c5f719ea71bc90fc27e86aa5b89ba63ec790715926158b320bcd20a0e4220",

@@ -26,7 +26,7 @@
  "construction": "canvas_create (không brand kit) rồi canvas_edit dựng từng trang bằng chương trình; trang 2 là mục lục, mỗi trang có nhãn chương; trang nguồn dựng bằng canvas_apply_markup với liên kết bấm được",
  "exports": {
   "pptx": {
-   "path": "../visuals/j06.pptx",
+   "path": "../visuals/J06_Archetypes — nguyên mẫu, hình ảnh và bối cảnh.pptx",
    "format": "pptx",
    "page_count": 35,
    "sha256": "a40e1e10cc09ecf843bfe9d6ba28219bb261b201e6426dcf0e4da105403276a0",

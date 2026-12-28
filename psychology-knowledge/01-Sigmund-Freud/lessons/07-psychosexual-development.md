@@ -171,7 +171,7 @@ Bảng phân biệt "cách gọi phổ biến" với "văn bản đã đọc":
 
 ## I. Visual Explanation — Lộ trình và cột giới hạn
 
-**Trạng thái: exported.** Đã dựng [canvas Moda 33 trang](https://moda.app/canvas/b6143f88-0303-4dcf-b80a-3c669db5c32a?source=agent) và lưu bản [PowerPoint](../visuals/f07.pptx) (chữ sửa được). [Kịch bản slide](../moda/f07-slides.json) · [Metadata và giới hạn](../moda/f07-report-v1.json).
+**Trạng thái: exported.** Đã dựng [canvas Moda 33 trang](https://moda.app/canvas/b6143f88-0303-4dcf-b80a-3c669db5c32a?source=agent) và lưu bản [PowerPoint](../visuals/F07_Ph%C3%A1t%20tri%E1%BB%83n%20t%C3%A2m%20%E2%80%93%20t%C3%ADnh%20d%E1%BB%A5c%20%28psychosexual%20development%29.pptx) (chữ sửa được). [Kịch bản slide](../moda/f07-slides.json) · [Metadata và giới hạn](../moda/f07-report-v1.json).
 
 **Brief cho hình chính:** bảng ba cột. Cột 1 "Văn bản đã đọc": miệng → sadistic-anal → tiềm ẩn (khoảng 6–8 tuổi, có thể vắng) → ưu thế sinh dục, nối bằng mũi tên đứt nhãn "giả thuyết". Cột 2 "Có thể quan sát": hành vi của trẻ đa dạng và giảm theo tuổi (báo cáo của mẹ); thí nghiệm khỉ non (tiếp xúc êm ái). Cột 3 "Giới hạn": suy ngược từ người lớn; pha và cố định chưa kiểm trực tiếp. Phía dưới: "Cố định ≠ chẩn đoán tính cách".
 

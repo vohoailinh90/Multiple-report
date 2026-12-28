@@ -150,7 +150,7 @@ Kịch bản: [a03-slides.json](../moda/a03-slides.json). Canvas: [A03 — 36 sl
 Thử tải PPTX đúng một lần bị chặn: `URLError: <urlopen error [Errno 1] Operation not permitted>`. Không thử lại hoặc xin nâng quyền; không có binary giả, không lưu PDF. Phiên điều phối có thể tải từ URL thật để đưa vào `visuals/a03.pptx`. Trạng thái visual `exported` nói về bản xuất trên Moda, không nhận đã kiểm file bằng PowerPoint cục bộ. Nguồn và phạm vi được kiểm ở [research](../references/a03-research.md).
 
 
-**Bản bàn giao thay thế sau phản biện:** [PPTX tương thích](../visuals/a03.pptx). Mỗi trang là một ảnh Moda đã được reviewer độc lập xem; 36 slide của file thật đã mở/render bằng LibreOffice và kiểm ảnh nhúng. Chữ không chỉnh sửa/chọn được; ảnh 1000×562. Chưa kiểm trực tiếp trên iPhone hoặc Microsoft PowerPoint. Bản PPTX native cũ chưa được nghiệm thu; không dùng cảnh báo exporter rỗng làm bằng chứng đạt. Chi tiết và giới hạn trong report.
+**Bản bàn giao thay thế sau phản biện:** [PPTX tương thích](../visuals/A03_Inferiority%20Feelings%20%E2%80%94%20C%E1%BA%A3m%20gi%C3%A1c%20thi%E1%BA%BFu%20h%E1%BB%A5t%20v%C3%A0%20gi%C3%A1%20tr%E1%BB%8B%20b%E1%BA%A3n%20th%C3%A2n.pptx). Mỗi trang là một ảnh Moda đã được reviewer độc lập xem; 36 slide của file thật đã mở/render bằng LibreOffice và kiểm ảnh nhúng. Chữ không chỉnh sửa/chọn được; ảnh 1000×562. Chưa kiểm trực tiếp trên iPhone hoặc Microsoft PowerPoint. Bản PPTX native cũ chưa được nghiệm thu; không dùng cảnh báo exporter rỗng làm bằng chứng đạt. Chi tiết và giới hạn trong report.
 
 ## J. Key Takeaways — Tám điểm ghi nhớ
 

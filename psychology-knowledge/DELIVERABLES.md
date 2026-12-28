@@ -19,10 +19,10 @@ Bốn file PPTX dưới đây được tải từ đúng link xuất Moda của 
 
 | Bài | File trong repo | Slide trong file | Dung lượng | SHA-256 |
 |---|---|---:|---:|---|
-| F01 | [f01.pptx](01-Sigmund-Freud/visuals/f01.pptx) | 35 | 9,7 MB | `a9d9ace04060e0005b857545d0631edb268fcda153c2c8be2bb28c1b3065346c` |
-| F02 | [f02.pptx](01-Sigmund-Freud/visuals/f02.pptx) | 37 | 5,8 MB | `314158908684a4837e900d164b4f3474fa2fc7715630a598ae623dac21045e4b` |
-| A01 | [a01.pptx](02-Alfred-Adler/visuals/a01.pptx) | 38 | 6,4 MB | `0f48cce014591e61ca6d1bc90c959a31e2f8f1254dfe1554822207ea4fb2ce8d` |
-| J01 | [j01.pptx](03-Carl-Gustav-Jung/visuals/j01.pptx) | 40 | 10,1 MB | `54a56b4557e6a39ac65d059cdfa2e5596377f6df6c2c91f65973c582fa6f6a4f` |
+| F01 | [F01_Cuộc đời Freud và lịch sử ra đời phân tâm học.pptx](01-Sigmund-Freud/visuals/F01_Cu%E1%BB%99c%20%C4%91%E1%BB%9Di%20Freud%20v%C3%A0%20l%E1%BB%8Bch%20s%E1%BB%AD%20ra%20%C4%91%E1%BB%9Di%20ph%C3%A2n%20t%C3%A2m%20h%E1%BB%8Dc.pptx) | 35 | 9,7 MB | `a9d9ace04060e0005b857545d0631edb268fcda153c2c8be2bb28c1b3065346c` |
+| F02 | [F02_Conscious, Preconscious và Unconscious.pptx](01-Sigmund-Freud/visuals/F02_Conscious%2C%20Preconscious%20v%C3%A0%20Unconscious.pptx) | 37 | 5,8 MB | `314158908684a4837e900d164b4f3474fa2fc7715630a598ae623dac21045e4b` |
+| A01 | [A01_Cuộc đời Adler và sự khác biệt với Freud.pptx](02-Alfred-Adler/visuals/A01_Cu%E1%BB%99c%20%C4%91%E1%BB%9Di%20Adler%20v%C3%A0%20s%E1%BB%B1%20kh%C3%A1c%20bi%E1%BB%87t%20v%E1%BB%9Bi%20Freud.pptx) | 38 | 6,4 MB | `0f48cce014591e61ca6d1bc90c959a31e2f8f1254dfe1554822207ea4fb2ce8d` |
+| J01 | [J01_Cuộc đời Jung và mối quan hệ với Freud.pptx](03-Carl-Gustav-Jung/visuals/J01_Cu%E1%BB%99c%20%C4%91%E1%BB%9Di%20Jung%20v%C3%A0%20m%E1%BB%91i%20quan%20h%E1%BB%87%20v%E1%BB%9Bi%20Freud.pptx) | 40 | 10,1 MB | `54a56b4557e6a39ac65d059cdfa2e5596377f6df6c2c91f65973c582fa6f6a4f` |
 
 **PDF không lưu vào repo.** Bản PDF xuất từ Moda là bản ảnh, nặng 25–28 MB mỗi bài (khoảng 107 MB cho bốn bài), sẽ làm lịch sử git nặng vĩnh viễn. Chúng vẫn mở được qua link xuất ở bảng phía trên và trong metadata; đã kiểm số trang: F01 35, F02 37, A01 38, J01 40. Link xuất có hạn; khi hết hạn, xuất lại từ đúng canvas ghi ở `COORDINATION.md`. Nếu chủ repo muốn PDF trong repo, nên xuất bản có chữ chọn được (`flatten=false`) nhẹ hơn rồi mới lưu.
 

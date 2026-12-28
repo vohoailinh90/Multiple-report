@@ -149,7 +149,7 @@ Dưới đây là chuỗi *giả thuyết* theo Adler (không phải chuỗi đ�
 
 ## I. Visual Explanation — Nhiều đáp ứng cho một khó khăn
 
-**Trạng thái: exported.** Đã dựng [canvas Moda 35 trang](https://moda.app/canvas/09987564-e2dc-4fb5-a72e-5b184095054a?source=agent) và lưu bản [PowerPoint](../visuals/a06.pptx) (chữ sửa được). [Kịch bản slide](../moda/a06-slides.json) · [Metadata và giới hạn](../moda/a06-report-v1.json).
+**Trạng thái: exported.** Đã dựng [canvas Moda 35 trang](https://moda.app/canvas/09987564-e2dc-4fb5-a72e-5b184095054a?source=agent) và lưu bản [PowerPoint](../visuals/A06_Compensation%20v%C3%A0%20Overcompensation%20%E2%80%94%20b%C3%B9%20tr%E1%BB%AB%20v%C3%A0%20b%C3%B9%20tr%E1%BB%AB%20qu%C3%A1%20m%E1%BB%A9c.pptx) (chữ sửa được). [Kịch bản slide](../moda/a06-slides.json) · [Metadata và giới hạn](../moda/a06-report-v1.json).
 
 **Brief cho hình chính:** từ trái sang phải. Ô "Một khó khăn (thiếu hụt thật hoặc hiểu là thiếu hụt)" đi vào ô "Cách hiểu của người trong cuộc (hằng số tự đánh giá)". Từ đó chia ba nhánh nét đứt gắn nhãn "giả thuyết": nhánh trên "Bù trừ linh hoạt (vừa mục tiêu, có người khác)", nhánh giữa "Bù trừ quá mức (vượt mức, vội, bỏ qua người khác)", nhánh dưới "Nản chí / né tránh". Một dải dưới đáy: "Cùng một hành vi bên ngoài có thể đến từ nhiều đường (hộp: giải thích thay thế: áp lực, sở thích, hoàn cảnh)". Chú giải: đường liền là quan hệ trong văn bản, đường đứt là giả thuyết.
 

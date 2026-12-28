@@ -143,7 +143,7 @@ Dưới đây là chuỗi *lập luận* của Jung trong văn bản, không ph�
 
 ## I. Visual Explanation — Từ "không có nền cá nhân" đến hai giải thích
 
-**Trạng thái: exported.** Đã dựng [canvas Moda 30 trang](https://moda.app/canvas/1819ab5b-56b7-450f-abcc-5337b65181e5?source=agent) và lưu bản [PowerPoint](../visuals/j05.pptx) (chữ sửa được). [Kịch bản slide](../moda/j05-slides.json) · [Metadata và giới hạn](../moda/j05-report-v1.json).
+**Trạng thái: exported.** Đã dựng [canvas Moda 30 trang](https://moda.app/canvas/1819ab5b-56b7-450f-abcc-5337b65181e5?source=agent) và lưu bản [PowerPoint](../visuals/J05_Collective%20Unconscious%20%E2%80%94%20v%C3%B4%20th%E1%BB%A9c%20t%E1%BA%ADp%20th%E1%BB%83%2C%20gi%E1%BA%A3%20thuy%E1%BA%BFt%20v%C3%A0%20gi%E1%BB%9Bi%20h%E1%BA%A1n.pptx) (chữ sửa được). [Kịch bản slide](../moda/j05-slides.json) · [Metadata và giới hạn](../moda/j05-report-v1.json).
 
 **Brief cho hình chính:** từ trái sang phải. Ô "Mô-típ giống nhau ở nhiều nơi (quan sát)" đi vào hai nhánh nét đứt gắn nhãn "giả thuyết": nhánh trên "Tiềm năng thừa kế hình dung (Jung, tr. 410)", nhánh dưới "Truyền văn hóa, hoàn cảnh chung, thiên lệch nhận thức". Bên dưới, một dải ghi: "Chưa phân biệt được bằng quan sát duy nhất".
 

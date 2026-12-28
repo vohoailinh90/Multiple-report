@@ -26,7 +26,7 @@
  "construction": "canvas_create (không brand kit) rồi canvas_edit dựng từng trang bằng chương trình; trang 2 là mục lục, mỗi trang có nhãn chương",
  "exports": {
   "pptx": {
-   "path": "../visuals/j05.pptx",
+   "path": "../visuals/J05_Collective Unconscious — vô thức tập thể, giả thuyết và giới hạn.pptx",
    "format": "pptx",
    "page_count": 30,
    "sha256": "07819e4acabfb5af92a7ed6d34c31a635d251175f7ea918f3fd28c72d8c03426",

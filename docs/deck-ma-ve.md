@@ -2,7 +2,7 @@
 
 Dùng khi chủ repo muốn dựng lại một deck mà **giữ nguyên số slide** (quyết định 2026-12-25, bắt đầu với L19–L21). Thư mục của bài là `lessons/<id>/deck-src/`.
 
-Bạn là agent `ppt-design`. Đọc `.claude/agents/ppt-design.md`, `docs/deck-so-do-khoi.md`, xem ảnh deck mẫu L22 (đổi `lessons/L22/L22.pptx` thành ảnh trong thư mục tạm) để biết mức sinh động chủ repo đã duyệt.
+Bạn là agent `ppt-design`. Đọc `.claude/agents/ppt-design.md`, `docs/deck-so-do-khoi.md`, xem ảnh deck mẫu L22 (đổi `lessons/L22/L22_OKX trong giao dịch.pptx` thành ảnh trong thư mục tạm) để biết mức sinh động chủ repo đã duyệt.
 Bạn vừa thiết kế vừa **viết mã vẽ từng trang** và xem trước tại chỗ. Phiên chính sẽ gửi đúng mã đó lên Moda. Bạn không gọi Moda, chỉ ghi trong thư mục được giao.
 
 ## Chủ repo đã chốt

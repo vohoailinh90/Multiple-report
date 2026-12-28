@@ -375,6 +375,7 @@ class ScopeTests(Sessions):
         self.cli(a, "claim", "L02")
         (a / "lessons" / "L02").mkdir()
         (a / "lessons" / "L02" / "lesson.md").write_text("x\n", encoding="utf-8")
+        (a / "lessons" / "L02" / "L02_Cảm giác thua kém.pptx").write_text("x\n", encoding="utf-8")  # git quotes such names by default
         run(a, "add", "-A")
         run(a, "commit", "-q", "-m", "x")
         self.assertEqual(self.cli(a, "scope", "L02")[0], 0)

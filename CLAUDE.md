@@ -44,7 +44,7 @@ lessons/<id>.expected.json   các kiểm tra của gate (Claude viết khi thi�
 lessons/<id>.claim.json      khoá của phiên đang viết bài (scripts/claims.py; chỉ trên nhánh của phiên đó, vào main khi đã `finish`)
 lessons/<id>/lesson.md       bài học
 lessons/<id>/slides.json     dàn ý slide đã duyệt
-lessons/<id>/<id>.pptx       deck Moda (chỉ PPTX; không PNG, không PDF)
+lessons/<id>/<id>_<tên bài>.pptx  deck Moda (chỉ PPTX; không PNG, không PDF)
 lessons/<id>/deck.json       hash của slides.json mà deck được dựng từ đó (scripts/decks.py record)
 lessons/README.md            mục lục, sinh bởi scripts/decks.py index
 ```
@@ -69,6 +69,10 @@ thêm hai trường tuỳ chọn:
   Chỉ dùng cho layout `explainer` (bắt buộc ở đó) và `annotated-figure` (40–70 chữ).
 - `facts`: mảng 3–6 cặp `{"label", "text"}` (nhãn ≤ 40, chữ ≤ 160 ký tự) cho layout `profile-card` (thẻ hồ sơ của một bộ phận,
   chất dẫn truyền hay cảm xúc).
+
+**Tên file nói nội dung (chủ repo, 2026-12-28):** file giao cho người đọc (PPTX, PDF) đặt tên `<id>_<tên bài>`, ví dụ
+`A03_Cảm giác thua kém theo Adler.pptx`: tên bài là `title` trong `lesson.md`, lấy phần trước dấu `: `. Không gửi file chỉ có mã bài.
+`finish_deck.py` tự đặt tên này cho cả PPTX lẫn PDF. Các file `lesson.md`, `slides.json`, `deck.json` giữ tên.
 
 **Trang mục lục (chủ repo, 2026-11-08):** trang 2 của mọi deck, ngay sau bìa, là slide mục lục để người xem nắm khái quát các chương lớn của bài.
 Trong `slides.json` đó là slide đầu tiên: `layout` `contents`, `title` đúng `Mục lục`, `section` là mục `##` đầu tiên của bài, `sources` rỗng,
@@ -98,7 +102,7 @@ lấy từ deck System Design của tool-marketing-studio. `scripts/deckgen/gen.
 1. `git pull`, rồi `python3 scripts/decks.py todo`: danh sách bài thiếu deck hoặc deck cũ. Làm tất cả.
 2. Mỗi bài: đọc `slides.json` (không thêm ý mới). Một canvas, bìa tối rồi mỗi phần tử một slide theo đúng `layout` và
    `tone` của nó; nguồn `[S1]` ở chân slide. Logo Moda trên slide là chấp nhận được. Slide nguồn: mỗi thẻ là liên kết bấm được tới URL của nguồn.
-3. Xuất **PPTX** (không PNG), tải về `lessons/<id>/<id>.pptx`, chạy `finish_deck.py`, xem ảnh mọi slide và sửa,
+3. Xuất **PPTX** (không PNG), tải về `lessons/<id>/<id>.pptx`, chạy `finish_deck.py` (script đổi tên file theo tên bài), xem ảnh mọi slide và sửa,
    rồi `python3 scripts/decks.py record <id> --canvas <URL>`.
 4. Hết bài: `python3 scripts/decks.py todo` không in gì; `python3 scripts/decks.py index`; commit
    (`decks: <ids>`) và push; báo link canvas của từng bài.
@@ -134,7 +138,7 @@ Exceptions in this repository, which replace the matching rule above:
 - Current process (set by the owner, temporary): Claude designs and writes the code or the lesson in the main session, Codex critiques every pull request (`@codex review` on each head, as the review step above says).
 - Claude scores the requirement with scripts/route.py of the template repo and keeps to the agent budget of its tier; Codex never designs or edits here, it only reviews, and a finding is checked against the code before it is fixed or answered.
 - Claude writes lessons/<id>.expected.json itself when it designs a lesson (the tester that used to write it is not running), from its own outline and sources and before writing lesson.md; after that it is not edited to make the gate pass. Claude then runs the structure gate by hand: `python3 <template>/scripts/team/lesson/lesson_gates.py lessons/<id> --expect lessons/<id>.expected.json` (lesson_gates.py is in the template repo, scripts/team/lesson/).
-- The deck (lessons/<id>/<id>.pptx) is built by Claude with Moda in the main session, never by a subagent; record it with `python3 scripts/decks.py record`.
+- The deck (lessons/<id>/<id>_<title>.pptx) is built by Claude with Moda in the main session, never by a subagent; record it with `python3 scripts/decks.py record`.
 - A new or changed lesson (lesson.md, slides.json, expected.json) goes through the pull-request process above like any other change. Only deck commits (`decks: <ids>`, the pptx and its deck.json) are pushed straight to the branch, as CLAUDE.md "Lam viec tu chu" allows; the pull-request process also covers scripts/, tests/, docs/ and the agent files.
 
 Where this repository documents its own rule for one of these steps elsewhere (who merges, what gates a merge, how the review is requested, a cap on rounds), that rule governs that step; this process covers whatever the repository leaves unsaid.

@@ -28,6 +28,12 @@ def pages(pptx):
 
 
 class DeckContents(unittest.TestCase):
+    def test_every_deck_file_is_named_after_its_lesson(self):
+        for lesson in decks.lesson_ids(ROOT):
+            folder = ROOT / "lessons" / lesson
+            for deck in decks.deck_files(folder):
+                self.assertEqual(deck.name, decks.deck_name(folder), "run finish_deck.py, it renames the deck")
+
     def test_contents_page_and_chapter_labels(self):
         checked = 0
         for lesson in decks.lesson_ids(ROOT):
@@ -38,7 +44,7 @@ class DeckContents(unittest.TestCase):
                 continue
             checked += 1
             with self.subTest(lesson=lesson):
-                text = list(pages(folder / f"{lesson}.pptx"))
+                text = list(pages(decks.deck_path(folder)))
                 self.assertIn("Mục lục", text[1])
                 chapters = [b.split(": ", 1)[0] for b in entries[0]["bullets"]]
                 for number, (entry, page) in enumerate(zip(entries[1:], text[2:]), 3):

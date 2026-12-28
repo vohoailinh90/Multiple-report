@@ -2,7 +2,7 @@
 
 Cách dựng mọi deck mới và mọi deck dựng lại (chủ repo duyệt, 2026-12-25, sau khi chê deck toàn thẻ và gạch đầu dòng là đơn điệu, khó nhớ).
 
-- Deck mẫu: [L22](https://moda.app/canvas/d7142979-4a3f-4121-9b6a-f4380c207ab4) (`lessons/L22/L22.pptx`) và
+- Deck mẫu: [L22](https://moda.app/canvas/d7142979-4a3f-4121-9b6a-f4380c207ab4) (`lessons/L22/L22_OKX trong giao dịch.pptx`) và
   [Founder skill](https://moda.app/canvas/c3bc8d30-983f-4054-aace-dcc730195d1b).
 - Bản thiết kế mẫu: [`mau/L22-ban-thiet-ke.md`](mau/L22-ban-thiet-ke.md).
 - Quy tắc thiết kế và thông số (khung, cỡ chữ, màu, viền, chỗ trống cho logo): `.claude/agents/ppt-design.md`. Không chép lại ở đây.
@@ -39,7 +39,8 @@ việc đó theo đúng file agent và nói rõ trong báo cáo là agent chưa 
    python3 scripts/finish_deck.py <id> --cover-note "<lời giảng cho bìa>" --render <thư mục tạm>
    ```
 
-   Script đổi mọi font về Arial, gắn ghi chú từ `slides.json`, kiểm số trang, font và liên kết nguồn, rồi xuất ảnh từng trang cùng `sheet.png`.
+   Script đổi mọi font về Arial, gắn ghi chú từ `slides.json`, kiểm số trang, font và liên kết nguồn, đổi tên file thành
+   `<id>_<tên bài>.pptx` (thay deck cũ), rồi xuất PDF cùng tên, ảnh từng trang và `sheet.png`. Gửi chủ repo đúng file PDF ấy.
    Lần đầu cần `pip install python-pptx`.
 5. **Soi.** Gọi `ppt-design` việc 2 trên ảnh đó, và một `document-expert` mới để chấm (cách giao việc và ngưỡng `ĐẠT`:
    [`viet-de-hieu.md`](viet-de-hieu.md)). Kiểm từng góp ý với bài học rồi mới sửa. Sửa trên canvas, xuất lại, chạy lại

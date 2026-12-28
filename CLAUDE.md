@@ -29,6 +29,14 @@ Tối đa **3 phiên viết** chạy cùng lúc (chủ repo, 2026-10-24; trướ
   `touch --publish` mỗi vài giờ, `scope <id>` rồi `finish <id> --publish` khi xong. Chỉ ghi trong `lessons/<id>/`.
 - Phiên phản biện chỉ đọc (nhánh `claude/review-<id>-a|b`), không cần khoá. Moda: phiên điều phối dùng tuần tự; phiên viết được điều phối giao dựng lại deck thì tự dựng deck của bài mình giữ (chủ repo, 2026-12-25; luật 8).
 
+## Viết cho người phổ thông
+
+Chủ repo (2026-12-28): bài được `document-expert` chấm 9/10 mà người đọc phổ thông vẫn thấy khó. Trước khi viết spec, viết bài hoặc gọi agent chấm, đọc **`docs/viet-de-hieu.md`**. Bắt buộc:
+
+- chuyện đời thường trước, tên gọi sau; giải thích xong mới phản biện; phần khó xuống `Đọc thêm`. Bài mẫu: F03;
+- chấm hai lần, mỗi lần một `document-expert` **mới**: bản nháp trước khi làm deck, rồi bản cuối. Không gọi lại agent cũ, không cho nó biết điểm cũ hay danh sách đã sửa;
+- chỉ gộp khi agent kết luận `ĐẠT` (kể lại đúng các ý chính, Dễ hiểu từ 4/5). Điểm cao không thay được ý kiến của chủ repo.
+
 ## Cấu trúc một bài
 
 ```text

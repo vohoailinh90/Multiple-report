@@ -12,7 +12,7 @@ Tài liệu này là luật và bảng giữ bài; công cụ là `scripts/claim
 
 1. **Chỉ điều phối cấp số hiệu.** Số bài mới lấy bằng `python3 scripts/claims.py next`; điều phối tạo `lessons/<id>.spec.md` và
    `lessons/<id>.expected.json`, đưa lên `main` bằng PR, **rồi** mới giao cho phiên viết. Phiên viết không tự chọn số. (Lần `L01` bị hai phiên
-   dùng cho hai bài khác nhau, 2026-10-20, là lỗi mà luật này chặn.)
+   dùng cho hai bài khác nhau, 2026-10-20, là lỗi mà luật này chặn.) Khuôn cho người phổ thông theo cỡ của F03, không chép khuôn F01/F02: `docs/viet-de-hieu.md`.
 2. **Claim trước khi viết.** Phiên viết tạo nhánh `claude/lesson-<id>` từ `main` mới nhất, chạy `claims.py claim <id> --publish`. Bị từ chối (thoát 1) thì
    **dừng và báo điều phối**, không đổi sang cách khác để lách. Thoát 2 là không đọc được remote: sửa mạng, không đoán.
 3. **Một bài một nhánh một chủ.** Tên nhánh là chủ khoá. Nhánh: `claude/lesson-<id>` (viết, sửa), `claude/review-<id>-a` và `-b` (phản biện, chỉ đọc),

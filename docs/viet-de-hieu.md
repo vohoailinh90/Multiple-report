@@ -18,6 +18,36 @@ Câu văn không dài (trung bình 13–16 tiếng). Cái khó nằm ở chỗ k
 7. **So sánh chồng so sánh**, và hình của bài khác hình của deck.
 8. **Slide quá nhiều chữ** (trung bình 86–113 tiếng), chữ nhỏ.
 
+## Vì sao F02 được chấm 9/10 mà vẫn khó
+
+Chủ repo hỏi câu này ngày 2026-12-28. Trả lời theo nhật ký phiên viết, PR #88 và lịch sử file:
+
+| Lượt chấm F02 | Giao việc thế nào | Kết quả |
+|---|---|---|
+| Bản nháp, 2026-12-26 | Chấm bài, có đối chiếu nguồn | 8/10 (Dễ hiểu 4/5) |
+| Sau khi sửa, 2026-12-26 | Gọi lại đúng agent ấy: "bài đã sửa theo nhận xét của bạn", xin 12 nhận xét từng câu | 9/10 |
+| Đọc lại từ đầu, 2026-12-28 | Đóng vai người học hết lớp 9, tìm chỗ khựng và chỗ bỏ cuộc | **Dễ hiểu 2/5** |
+
+Bài gần như không đổi giữa hai lần chấm sau. Cái đổi là câu hỏi. Các lỗi của quy trình:
+
+1. **Agent soát lỗi thay vì đọc thử.** Hai góp ý nặng nhất ở lượt đầu là khớp nguồn (trạm kiểm duyệt thứ hai, con số 95%). Không lượt nào bắt agent kể lại bài.
+2. **Agent đã biết quá nhiều khi chấm.** Nó đọc nguồn của Freud trước hoặc cùng lúc với bài, nên không còn là người mới.
+3. **Sửa từng câu, không ai hỏi về cả bài.** Câu của F02 không dài (trung bình 13,3 tiếng). Cái khó là bốn bộ ba trong khoảng 800 chữ đầu và 38% số câu có "không", "chưa", "chẳng", "đừng". Góp ý từng câu không thấy được điều đó.
+4. **Mỗi góp ý làm bài dày thêm.** Sau lượt sửa, bài tăng từ 5.573 lên 5.766 chữ: thêm định nghĩa, thêm lời rào, thêm chi tiết thí nghiệm.
+5. **Agent chấm lại việc sửa của chính mình.** Điểm tăng vì 12 góp ý đã được làm, không phải vì bài dễ hơn.
+6. **Khuôn đề đã khó sẵn.** `F02.expected.json` đòi ít nhất 3.500 chữ, 30 slide, 20 trích dẫn và 14 mục. Phiên viết không thể viết ngắn dù muốn.
+7. **Điểm không có nghĩa rõ ràng.** Không có thang mô tả và không có ngưỡng đạt, nên "9/10" được hiểu là "đã dễ". Phiên điều phối chép điểm vào PR và gộp.
+
+**Cách làm từ nay** (quy trình chấm nằm trong `.claude/agents/document-expert.md`):
+
+- **Khuôn đề:** điều phối viết spec và `expected.json` cho bài phổ thông theo cỡ của F03 (2.300–4.500 chữ, 22–30 slide, `section_min_slides` 2), không chép khuôn F01/F02. Bài cũ viết lại cũng phải chốt khuôn mới trước.
+- **Chấm hai lần, mỗi lần một agent mới:** một lần trên bản nháp trước khi làm deck, một lần trên bản cuối gồm bài và ảnh slide. Không gọi tiếp agent cũ bằng `SendMessage` để chấm lại.
+- **Lời giao việc chỉ có:** id bài, đường dẫn ảnh slide, "làm đúng thứ tự trong file agent của bạn". Không đưa nguồn, điểm lần trước, danh sách đã sửa, hay số nhận xét muốn nhận.
+- **Kiểm nguồn là việc khác**, giao riêng hoặc phiên chính tự làm.
+- **Ngưỡng:** `ĐẠT` mới gộp, tức kể lại đúng các ý chính và Dễ hiểu từ 4/5. `CHƯA ĐẠT` vì cấu trúc thì dựng lại dàn ý, không vá câu.
+- **Sau mỗi lượt sửa, chạy lại `readability.py`.** Phần chính dài hơn trước thì cắt bù.
+- **Báo cho chủ repo** đoạn kể lại, chỗ còn khó và điểm. Điểm của agent chỉ là ước lượng; chủ repo thấy khó thì bài khó, dù điểm cao.
+
 ## Mười quy tắc
 
 Đo bằng `python3 scripts/readability.py <id>`. "Tiếng" là một cụm chữ cách nhau bởi dấu cách. Con số là mục tiêu; lệch thì phải có lý do.
@@ -44,4 +74,4 @@ Chủ repo từng chê slide "sơ sài", nên không chỉ cắt ngắn. Bài ch
 
 ## Thử trước khi giao
 
-Gọi `document-expert` đọc bản nháp với vai người học hết lớp 9, yêu cầu **kể lại** các ý chính bằng lời của mình trước khi chấm. Kể sai chỗ nào thì viết lại chỗ đó.
+Gọi `document-expert` (agent mới) trên bản nháp, trước khi làm deck; rồi một agent mới khác trên bản cuối. Cách giao việc và ngưỡng đạt: mục "Cách làm từ nay" ở trên. Kể sai chỗ nào thì viết lại chỗ đó.

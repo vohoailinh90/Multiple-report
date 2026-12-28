@@ -24,7 +24,7 @@ Vinh đang đứng cao nhất tổ, mà thấy chông chênh.
 
 Alfred Adler là bác sĩ người Áo. Ông cho rằng ai cũng muốn đi lên, và gọi đó là **nỗ lực vươn lên** (striving for superiority) [S1]. Bài này hỏi về cái thang của mỗi người bằng ba chữ:
 
-- **Leo:** mình đang muốn lên khỏi điều gì?
+- **Leo:** mình đang thấy thiếu điều gì?
 - **Kê:** thang đang dựa vào đâu?
 - **Kéo:** mình lên thì ai được lên cùng?
 
@@ -50,11 +50,7 @@ Leo thì ai cũng leo. Chuyện đáng hỏi là cái thang.
 
 Hai người cùng leo, nhưng thang của họ có thể dựa vào hai chỗ rất khác nhau.
 
-Adler có một chuyện vui về cái thang. Ông bảo học trò tưởng tượng: ông vác thang vào lớp, trèo lên, rồi ngồi chễm chệ trên nóc bảng đen [S1].
-
-Ai cũng sẽ nghĩ thầy có vấn đề. Nhưng giả sử ta biết ông tin điều này: "Mình phải ngồi cao hơn mọi người thì mới yên tâm". Lúc ấy việc trèo thang lại rất hợp lý. Ông leo giỏi. Ông chỉ hiểu lầm một điều: thế nào là "cao" [S1].
-
-Vinh cũng vậy. Có hai câu nghe gần giống nhau:
+Hãy nghe hai câu gần giống nhau trong đầu Vinh:
 
 - "Mình muốn sơn **đẹp hơn**."
 - "Mình muốn **hơn thằng Nam**."
@@ -63,7 +59,7 @@ Với câu đầu, thang dựa vào bức tường. Nam sơn đẹp thì Vinh c�
 
 Với câu sau, thang dựa vào vai Nam. Nam giỏi lên một chút là thang của Vinh rung.
 
-**Làm sao biết thang mình dựa vào đâu?** Khó đấy. Theo Adler, không ai tự kể được trọn vẹn mục tiêu của mình [S1]. Nhưng có một câu hỏi giúp ta đoán: *khi người bên cạnh giỏi lên, mình được thêm hay thấy mất đi?*
+**Làm sao biết thang mình dựa vào đâu?** Hơi khó. Theo Adler, không ai tự kể được trọn vẹn mục tiêu của mình [S1]. Nhưng có một câu hỏi giúp ta đoán: *khi người bên cạnh giỏi lên, mình được thêm hay thấy mất đi?*
 
 ## Kéo: ai được lên cùng
 
@@ -73,12 +69,12 @@ Theo ông, người giải được việc đời là người đi lên theo cá
 
 Cái gốc của lối ấy là **cảm thức cộng đồng** (social feeling). Đó là khi ta thấy mình thuộc về mọi người, và quan tâm tới họ. Có nó đi cùng, nỗ lực vươn lên nằm ở phía có ích của đời sống [S2].
 
-Hãy thử hai tuần khác nhau của tổ sơn:
+Giả sử từ hôm ấy, tổ sơn đi theo một trong hai lối:
 
-- **Tuần không kéo.** Vinh giấu cách pha màu. Nam pha sai, phải sơn lại một phòng. Cả tổ về muộn. Từ đó Nam thôi hỏi, và thôi giữ thang.
-- **Tuần có kéo.** Vinh chỉ cách pha màu. Nam làm đều tay. Vinh có thì giờ lo mảng khó sát mái, và có người giữ thang.
+- **Lối không kéo.** Vinh giấu cách pha màu. Nam pha sai, cả tổ về muộn. Nam thôi hỏi, thôi giữ thang.
+- **Lối có kéo.** Vinh chỉ cách pha màu. Nam làm đều tay. Vinh có thì giờ lo mảng khó sát mái, và có người giữ thang.
 
-Ở tuần thứ hai, Vinh lên cao hơn thật. Cả tổ cũng lên.
+Ở lối thứ hai, Vinh lên cao hơn thật. Cả tổ cũng lên.
 
 **Vậy phải quên mình đi sao?** Đâu cần thế. Vinh vẫn được muốn làm thợ giỏi, vẫn được vui khi có người khen. Adler viết rằng mỗi người giỏi một kiểu, và cuộc sống chung cần nhiều cái giỏi khác nhau [S1].
 
@@ -95,7 +91,7 @@ Adler lấy nghề dạy học làm ví dụ [S1]. Hai thầy cùng đứng lớ
 
 Lòng tốt cũng thế. Adler nhận xét rằng người hay giúp đỡ có thể thật lòng muốn giúp. Cũng có thể họ chủ yếu muốn khoe [S2].
 
-Ông nói gọn lại: hai người trông như làm cùng một việc, mà thật ra đang làm hai việc khác nhau [S3].
+Nhìn thì giống nhau, mà bên trong là hai chuyện khác nhau [S3].
 
 **Vậy ta làm gì với ý này?** Dùng nó để bớt vội. Thấy Vinh giấu nghề, Nam có thể nghĩ: "Anh ấy ghét mình". Nhưng có khi Vinh đang sợ mất chỗ. Cũng có khi Vinh chỉ mệt, vì hôm ấy phải chạy hai công trình.
 
@@ -105,11 +101,15 @@ Muốn biết thì phải hỏi. Còn với chính mình, ta có thể hỏi nga
 
 Muốn đổi một thói quen xấu, hãy hỏi nó đang giúp mình leo lên đâu.
 
-Quay lại chuyện Adler ngồi trên nóc bảng. Giả sử ai đó lấy mất cái thang. Ông bảo: ông sẽ trèo bằng ghế. Lấy ghế đi, ông sẽ nhảy, sẽ bám, sẽ đu người lên [S1].
+Adler có một chuyện vui. Ông bảo học trò tưởng tượng: ông vác thang vào lớp, trèo lên, rồi ngồi chễm chệ trên nóc bảng đen [S1].
 
-Vì ông vẫn tin là phải ngồi cao hơn mọi người. Mục tiêu còn đó thì cách leo này mất, cách khác lại mọc ra. Khi mục tiêu đổi, thói quen mới đổi theo [S1].
+Ai cũng nghĩ thầy có vấn đề. Nhưng giả sử ta biết ông tin điều này: "Mình phải ngồi cao hơn mọi người thì mới yên tâm". Lúc ấy, việc trèo lên bảng lại rất hợp lý.
 
-Vậy bảo Vinh "đừng ghen với thằng bé nữa" thì ít ích gì. Phải tìm cho Vinh một chỗ kê thang khác.
+Bây giờ, ai đó lấy mất cái thang. Ông bảo: ông sẽ trèo bằng ghế. Lấy ghế đi, ông sẽ nhảy, sẽ bám, sẽ đu người lên [S1].
+
+Thang hay ghế chỉ là cách leo. Điều ông tin về chữ "cao" mới là chỗ dựa. Chỗ dựa còn đó thì mất cách này lại mọc ra cách khác. Khi nó đổi, thói quen mới đổi theo [S1].
+
+Vậy bảo Vinh "đừng ghen với thằng bé nữa" thì ít ích gì. Vinh cần một chỗ kê thang khác.
 
 Trưa thứ Năm, Vinh ngồi uống trà với chú Bảy, thợ già nhất tổ. Vinh kể cả chuyện cái thang rung. Chú Bảy hỏi: "Mày muốn khách nhớ thợ Vinh sơn đẹp, hay nhớ **tổ** của Vinh sơn đẹp?".
 
@@ -131,27 +131,27 @@ Con gái chị Lan học lớp 7. Hôm nay, bé khoe được 9 điểm Văn. La
 
 Bạn thử trả lời ba câu trước khi đọc tiếp:
 
-1. **Leo:** Lan đang muốn lên khỏi điều gì?
+1. **Leo:** Lan đang thấy thiếu điều gì?
 2. **Kê:** thang đang dựa vào đâu?
 3. **Kéo:** ai được lên cùng?
 
 **Một cách trả lời:**
 
-- *Leo:* Lan muốn con khá hơn. Có thể Lan còn sợ mình là người mẹ kém.
+- *Leo:* Lan thấy con chưa đủ giỏi. Có thể Lan còn sợ mình là người mẹ kém.
 - *Kê:* thang dựa vào bạn Minh. Vì thế điểm 9 không làm ai vui.
 - *Kéo:* lúc này thì chưa ai. Con bắt đầu giấu bài, nên Lan càng khó giúp.
 
 Lan có thể kê lại thang bằng một câu khác: "Bài này con thích đoạn nào nhất?".
 
-Ta mới chỉ đoán. Biết đâu Lan đang lo suất vào trường cấp ba, hoặc vừa bị họ hàng đem ra so. Phải hỏi Lan mới biết. Và nơi nào chỉ khen người đứng nhất thì nơi ấy cũng cần sửa.
+Ta mới chỉ đoán. Biết đâu Lan đang lo suất vào trường cấp ba, hoặc vừa bị họ hàng đem ra so. Phải hỏi Lan mới biết.
 
 ## Cách nhìn này đứng vững tới đâu
 
 Có vài mảnh khớp với nghiên cứu hôm nay. Còn ý "mọi việc ta làm đều là vươn lên" thì bài chưa tìm thấy nghiên cứu nào kiểm được.
 
-**Đè người khác xuống thì có lên được không?** Có khi được, và ta nên nói thật điều này. Một nghiên cứu ở Anh hỏi 30 nhóm bạn, đội nhóm quen nhau. Người được nể trọng và người hay áp đảo đều được xem là có ảnh hưởng. Nhưng người được nể trọng thì hay được quý mến, còn người hay áp đảo thì ít được quý mến hơn [S4].
+**Đè người khác xuống thì có lên được không?** Có khi được, và ta nên nói thật điều này. Một nghiên cứu ở Anh hỏi 30 nhóm bạn, đội nhóm quen nhau. Người được nể và người hay lấn át đều được xem là có ảnh hưởng trong nhóm. Nhưng người hay lấn át thì ít được quý hơn [S4].
 
-**Muốn giúp hay muốn được nhìn đẹp, có khác gì không?** Có vẻ khác. Một nhóm nghiên cứu theo dõi sinh viên năm nhất ở Mỹ trong 12 tuần. Ai hay nhắm tới việc giúp bạn thì về sau bớt lo buồn. Ai hay nhắm tới việc giữ hình ảnh của mình thì lo buồn tăng lên [S6]. Nhưng chiều ngược lại cũng có: người đang lo buồn thì về sau bớt nghĩ tới việc giúp bạn [S6]. Vậy chưa thể nói chắc cái nào gây ra cái nào.
+**Muốn giúp hay muốn được nhìn đẹp, có khác gì không?** Có vẻ khác. Một nhóm nghiên cứu theo dõi sinh viên năm nhất ở Mỹ trong 12 tuần. Ai hay nhắm tới việc giúp bạn thì về sau bớt lo buồn. Ai hay nhắm tới việc giữ hình ảnh của mình thì lo buồn tăng lên [S6]. Nhưng người đang lo buồn cũng hay bớt nghĩ tới bạn. Vậy chưa chắc cái nào gây ra cái nào [S6].
 
 **Chỗ yếu của Adler.** Vinh giấu nghề, ta nói "vì muốn vươn lên". Vinh chỉ nghề, ta cũng nói "vì muốn vươn lên". Lời giải thích nào cũng khớp thì khó mà kiểm tra. Người ta còn làm việc vì thích, vì thương nhau, vì tháng này phải đóng tiền nhà.
 
@@ -184,7 +184,7 @@ Từ chỗ thấy mình còn thiếu. Cảm giác thua kém và nỗ lực vươ
 
 **3. Adler ngồi trên nóc bảng đen. Lấy cái thang đi thì ông có thôi không?**
 
-Ông nói là không. Ông sẽ trèo bằng ghế, rồi sẽ nhảy và bám. Phải đổi điều ông tin về "đứng cao" thì cách làm mới đổi.
+Ông nói là không. Ông sẽ trèo bằng ghế, rồi sẽ nhảy và bám. Phải đổi điều ông tin về chữ "cao" thì cách làm mới đổi.
 
 **4. Anh Tâm hay giúp cả xóm, và hay kể về chuyện mình giúp. Anh ấy muốn giúp hay muốn khoe?**
 
@@ -192,7 +192,7 @@ Nhìn thôi thì chưa biết. Có thể là một trong hai, cũng có thể l�
 
 **5. Có người nói: "Cứ đè người khác là mất hết". Nghiên cứu có nói vậy không?**
 
-Chưa hẳn. Người hay áp đảo vẫn có thể có ảnh hưởng. Họ chỉ thường ít được quý hơn.
+Chưa hẳn. Người hay lấn át vẫn có thể có ảnh hưởng. Nhưng họ thường ít được quý hơn.
 
 ## Đọc thêm
 
@@ -208,7 +208,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Khi muốn đứng trên quá mức.** Adler tả những người nâng mình lên bằng cách hạ người xung quanh xuống. Theo ông, lối ấy làm người khác khó chịu, và chính họ cũng chẳng thấy vui [S3].
 
-**Nghiên cứu ở Anh làm thế nào?** Có 150 người ở vùng Cornwall, chia thành 30 nhóm đã quen nhau từ trước. Họ cùng trả lời câu đố, rồi kín đáo chấm điểm nhau [S4]. Đây là điểm do người trong nhóm cho nhau, và chỉ một buổi. Một bài tổng quan khác cũng kết luận rằng áp đảo vẫn là một lối leo có hiệu quả trong nhiều hoàn cảnh [S5].
+**Nghiên cứu ở Anh làm thế nào?** Có 150 người ở vùng Cornwall, chia thành 30 nhóm đã quen nhau từ trước. Họ cùng trả lời câu đố, rồi kín đáo chấm điểm nhau [S4]. Đây là điểm do người trong nhóm cho nhau, và chỉ một buổi. Một bài tổng quan khác cũng kết luận rằng lấn át vẫn là một lối leo có hiệu quả trong nhiều hoàn cảnh [S5].
 
 **Các nhà nghiên cứu còn cãi nhau.** Một nhóm khác hỏi người ở 14 nước xem điều gì làm một người được nể. Khả năng đem lại lợi ích cho người khác nổi lên rất rõ. Khả năng gây hại thì gần như không thêm gì [S7]. Nhưng bài tổng quan kể trên không đồng ý. Theo họ, chữ dùng trong bảng hỏi đã nghiêng sẵn về phía "được nể" [S5].
 

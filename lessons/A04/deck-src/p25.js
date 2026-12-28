@@ -1,0 +1,4 @@
+Q(25,6,1,0,'Hai nghiên cứu, hai điều cần dè dặt','Nguồn: [S6], [S8]. Đọc tiếp: bài A03, A02, A01');
+[['674 em gốc\nMexico ở Mỹ','Thấy mình ít giá trị lúc 10 tuổi:\ndễ trầm cảm hơn lúc 12 tuổi [S6].','Đo lòng tự trọng, không đo mặc cảm.'],['Người khỏe mạnh,\nmột nửa được khen\nlà giỏi đối phó','Lời khen là bịa,\ncuối buổi được nói rõ [S8].','Không khuyên ta khen dối.']].forEach(([a,b,c],i)=>{const y=190+i*385;R(96,y,1728,360,W,{r:28});R(96,y,500,360,['#C9D6E2',RA][i],{r:28});D(106,y,480,360,a,46);Z(640,y+40,860,160,b,46);Z(640,y+230,860,80,c,42,DO)});
+be(1560,480,.95,'#58A7A0',{m:3});be(1715,480,1.2,'#58A7A0',{m:3});D(1490,488,140,48,'10 tuổi',32);D(1645,488,140,48,'12 tuổi',32);
+R(1480,750,130,130,'#C9D6E2',{r:6,w:8});E(1514,784,62,62,W);ng(1720,915,.72,'#E08A3C',{m:0,g:-8});pil(1470,610,210,64,'được khen',32,RA);

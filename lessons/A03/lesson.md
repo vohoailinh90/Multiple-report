@@ -137,7 +137,7 @@ Vậy hãy dùng ba bước để hỏi chính mình. Đừng dùng chúng để
 
 - **"Thấy thua kém là yếu đuối."** Theo Adler, ai cũng bắt đầu cuộc đời với cảm giác ấy [S1].
 - **"Thua kém thì phải cố gấp đôi."** Trước hết hãy xem lại thước. Có khi ta cần người chỉ, hoặc cần được đối xử công bằng.
-- **"Cảm giác thua kém chính là mặc cảm tự ti."** Người ta hay lẫn hai chữ này. Trong bài, **mặc cảm tự ti** là khi cảm giác ấy nặng và kéo dài, tới mức ta tin mình không làm nổi. Có [một bài riêng](../../psychology-knowledge/02-Alfred-Adler/lessons/04-inferiority-complex.md) về nó.
+- **"Cảm giác thua kém chính là mặc cảm tự ti."** Người ta hay lẫn hai chữ này. Trong bài, **mặc cảm tự ti** là khi cảm giác ấy nặng và kéo dài, tới mức ta tin mình không làm nổi. Có [một bài riêng](../A04/lesson.md) về nó.
 
 ## Điều cần nhớ
 

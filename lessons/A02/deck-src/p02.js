@@ -1,6 +1,6 @@
 S('PAGE',2,KE,'MỤC LỤC',I,'Mục lục','','');
 R(96,190,1728,750,W,{r:14,w:7,sh:8});
-[['ghép một buổi tối của Dũng'],['nối, hướng, cảnh'],['khi chỗ trốn thành ngõ cụt'],['chỗ dễ đồng ý, chỗ yếu'],['nhớ, tự thử, đọc thêm']].forEach(([b],i)=>{const y=265+i*150;if(i)xe(96,y-75,1824,y-75,0);SO(180,y,i+1,X[i+1],42,W);T(256,y-44,680,88,TC[i+1],46,X[i+1],{b:1});T(950,y-44,560,88,b,36)});
+[['ghép một buổi tối của Dũng'],['nối, hướng, cảnh'],['khi chỗ trốn thành ngõ cụt'],['hỏi thì hay, chỗ nào yếu'],['nhớ, tự thử, đọc thêm']].forEach(([b],i)=>{const y=265+i*150;if(i)xe(96,y-75,1824,y-75,0);SO(180,y,i+1,X[i+1],42,W);T(256,y-44,680,88,TC[i+1],46,X[i+1],{b:1});T(950,y-44,560,88,b,36)});
 [0,1,2,3].forEach(i=>R(1560+i%2*78+(i%2?6:0),218+(i>1?50:0),72,44,P4[i],{r:4,w:4,a:[-6,5,4,-5][i]}));
 BU.forEach((b,i)=>E(1548+i*66,384,60,60,b[1]));
 PL([1560,596,1640,596,1640,540,1720,540],HU,14,{a:1,z:40});

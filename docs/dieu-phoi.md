@@ -70,8 +70,8 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | A01 | viết | `claude/lesson-A01` | session_01CcCX9rkQ… | xong | 2026-12-26 |
 | J01 | viết | `claude/lesson-J01` | session_01CcCX9rkQ… | xong | 2026-12-26 |
 | F03 | viết | `claude/inspiring-pasteur-dbcrcc` | session_01CcCX9rbu… (điều phối) | xong | 2026-12-28 |
-| J02 | viết | `claude/inspiring-pasteur-dbcrcc` | session_01CcCX9rbu… (điều phối) | đang làm | 2026-12-28 |
-| A02 | viết | `claude/inspiring-pasteur-dbcrcc` | session_01CcCX9rbu… (điều phối) | đang làm | 2026-12-28 |
+| J02 | viết | `claude/inspiring-pasteur-dbcrcc` | session_01CcCX9rbu… (điều phối) | xong | 2026-12-28 |
+| A02 | viết | `claude/inspiring-pasteur-dbcrcc` | session_01CcCX9rbu… (điều phối) | xong | 2026-12-28 |
 
 Ghi chú: L11–L14 do phiên điều phối giao viết và phản biện (hai phiên phản biện chỉ đọc mỗi bài, không cần khoá); chưa có file khoá vì chúng viết trước khi có công cụ này.
 Mỗi bài đi qua một PR riêng, lần lượt L11 → L14; sau khi gộp mới dựng deck.

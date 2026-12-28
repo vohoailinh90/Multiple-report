@@ -10,7 +10,7 @@ date: 2026-12-28
 
 Vì sao có người không bận gì mà vẫn nhắn "Mình bận rồi"?
 
-Chiều thứ Sáu, nhóm chat của phòng rủ nhau đi hát karaoke. Dũng nhìn tin nhắn một lúc, rồi gõ: "Mình bận rồi, mọi người đi vui nhé".
+Chiều thứ Sáu, nhóm chat ở chỗ làm rủ nhau đi hát karaoke. Dũng nhìn tin nhắn một lúc, rồi gõ: "Mình bận rồi, mọi người đi vui nhé".
 
 Dũng không bận gì cả.
 
@@ -46,36 +46,38 @@ Ghép ảnh xong, ta thấy một người. Nhưng ảnh thì đứng yên. Mu�
 
 Adler nhìn mỗi việc làm như một bước đi: từ một chỗ, tới một chỗ khác.
 
-Ông đưa ra một mẹo. Gặp một hành vi khó hiểu, hãy rút nó lại thành một chuyển động đơn giản. Người ấy đang rời khỏi điều gì? Đang tới gần điều gì? [S1]
+Ông đưa ra một mẹo. Gặp một việc làm khó hiểu, hãy xem nó như một bước đi. Người ấy đang rời khỏi điều gì? Đang tới gần điều gì? [S1]
 
 Thử với Dũng:
 
 - Rời khỏi: phòng karaoke, nơi mọi người nhìn mình.
 - Tới gần: căn phòng của mình, nơi không ai nhìn.
 
-Vậy Dũng đang tránh ánh mắt mọi người. Nhưng vì sao? Phải nhìn thêm cảnh mới biết.
+Vậy có lẽ Dũng đang tránh ánh mắt mọi người.
 
-Cách nhìn này gọi là **hướng đích**: xem mỗi việc làm đang nhắm tới đâu. Theo Adler, ai cũng muốn tới một chỗ thấy an toàn, thấy mình vượt qua được khó khăn. Chỉ có điều, mỗi người chọn một lối để tới đó [S1].
+Cách nhìn này gọi là **hướng đích**: xem mỗi việc làm đang nhắm tới đâu. Theo Adler, ai cũng muốn tới chỗ thấy an toàn và vượt qua được khó khăn. Mỗi người chọn một lối để tới đó [S1].
 
 **Vậy Dũng cố tình à?** Chưa chắc. Theo Adler, mục tiêu có thể dẫn đường mà ta không nhận ra [S2]. Dũng không ngồi tính: "Mình sẽ đau bụng để khỏi đi". Dũng chỉ thấy nhẹ người khi gõ xong tin nhắn.
+
+Nhưng vì sao Dũng tránh ánh mắt mọi người? Phải nhìn thêm cảnh mới biết.
 
 ## Cảnh: xung quanh đang có gì
 
 Cùng một người, đặt vào chỗ khác, có thể cư xử khác hẳn.
 
-Hãy lùi ra xa thêm một chút. Tết năm ngoái, phòng cũng đi hát. Dũng hát lạc giọng. Có người quay lại, gửi vào nhóm chat kèm hàng mặt cười. Cả tuần sau, ai gặp Dũng cũng nhại lại câu hát ấy.
+Hãy lùi ra xa thêm một chút. Tết năm ngoái, nhóm cũng đi hát. Dũng hát lạc giọng. Có người quay lại, gửi vào nhóm chat kèm hàng mặt cười. Cả tuần sau, ai gặp Dũng cũng nhại lại câu hát ấy.
 
 Giờ bốn mảnh có thể khớp nhau: Dũng **tránh bị cười lần nữa**.
 
 - Tin nhắn "Mình bận rồi" giúp Dũng khỏi phải tới.
-- Nỗi lo làm bụng đau, và làm Dũng dễ cáu.
+- Nỗi lo có thể làm bụng đau, và làm Dũng dễ cáu.
 - Còn thức khuya xem ảnh? Có lẽ Dũng vẫn muốn có mặt ở đó.
 
 Dũng không ghét mọi người. Với hai người bạn thân, Dũng vẫn hát ầm ĩ trên xe máy.
 
 Adler dặn phải tìm hiểu hoàn cảnh của một người trước khi xét họ [S1]. Theo ông, môi trường góp phần làm nên con người [S2].
 
-Nhìn cả cảnh thì lời giải cũng khác đi. Nếu chỉ nhìn Dũng, ta khuyên: "Tự tin lên!". Nhìn cả phòng, ta thấy thêm một việc phải sửa: đừng quay phim người khác rồi đem ra cười.
+Nhìn cả cảnh thì lời giải cũng khác đi. Nếu chỉ nhìn Dũng, ta khuyên: "Tự tin lên!". Nhìn cả nhóm, ta thấy thêm một việc phải sửa: đừng quay phim người khác rồi đem ra cười.
 
 ## Khi lối đi an toàn thành ngõ cụt
 
@@ -83,7 +85,7 @@ Nhìn cả cảnh thì lời giải cũng khác đi. Nếu chỉ nhìn Dũng, ta
 
 Tối thứ Sáu, ở nhà làm Dũng nhẹ người. Nhưng thứ Hai, mọi người kể chuyện vui, Dũng không có gì để góp. Lần rủ sau, Dũng lại càng ngại.
 
-Muốn an toàn thì không sai. Theo Adler, cái sai thường ở lối đi: ta chọn nó vì tưởng nó có lợi nhất cho mình [S1].
+Muốn an toàn thì không sai. Theo Adler, cái sai thường ở lối đi: ta tưởng lối ấy có lợi nhất [S1].
 
 Nghiên cứu về chứng sợ giao tiếp cũng nói điều tương tự: càng né, nỗi lo càng dễ ở lại [S4]. (Dũng chỉ là ví dụ, ta không chẩn đoán Dũng.)
 
@@ -147,7 +149,7 @@ Lần tới, khi ai đó nhắn "Mình bận rồi", bạn thử hỏi thăm m�
 
 Là một con người trọn vẹn, không chia cắt. Nó không có nghĩa là sống cho riêng mình.
 
-**2. Rút việc "nhắn là mình bận" thành một chuyển động, ta được gì?**
+**2. Xem tin nhắn "Mình bận rồi" như một bước đi, ta thấy gì?**
 
 Dũng rời khỏi nơi mọi người nhìn mình, tới gần nơi không ai nhìn. Biết chuyện đoạn phim, ta đoán thêm được: Dũng tránh bị cười.
 
@@ -159,9 +161,9 @@ Chưa đủ căn cứ. Có thể Dũng không nhận ra điều gì đang dẫn 
 
 Vì cảnh cho biết nỗi sợ từ đâu ra và chỗ nào cần sửa. Ở đây, nhóm cần thôi quay phim nhau để cười.
 
-**5. Trị liệu theo Adler giúp một số học sinh khá hơn. Vậy Adler đúng hết chưa?**
+**5. Đi hết ba bước, ta có một lời đoán. Còn phải làm gì nữa?**
 
-Chưa. Kết quả ấy nói về một cách chữa, ở một nhóm trẻ [S5][S6]. Nó chưa kiểm tra ý "mọi việc đều có mục tiêu".
+Đem hỏi lại chính người ấy, và sẵn lòng bỏ lời đoán nếu sai. Bé Na đeo kính xong mà mọi chuyện ổn thì ta bỏ lời đoán cũ.
 
 ## Đọc thêm
 
@@ -169,7 +171,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Vì sao Adler nói nhiều về chuyển động?** Ông so người với cái cây. Cây có rễ, đứng yên một chỗ. Dù cây biết trước có người sắp giẫm lên mình, nó cũng không tránh được. Người thì đi lại được, nên cần một tâm trí để tính trước hướng đi [S1]. Đây là một lập luận của năm 1931, không phải kết quả thí nghiệm.
 
-**Ví dụ của chính Adler.** Ông lấy chuyện ăn cắp. Rút thành chuyển động: lấy đồ của người khác về phía mình. Điểm đích là có nhiều hơn để thấy yên tâm hơn. Vậy điểm xuất phát là cảm giác nghèo và thiếu. Bước tiếp theo là xem hoàn cảnh nào khiến người ấy thấy thiếu [S1]. Cách hỏi này giúp ta hiểu. Nó không làm cho việc ăn cắp thành đúng.
+**Ví dụ của chính Adler.** Ông lấy chuyện ăn cắp. Xem như một bước đi: lấy đồ của người khác về phía mình. Điểm đích là có nhiều hơn để thấy yên tâm hơn. Vậy điểm xuất phát là cảm giác nghèo và thiếu. Bước tiếp theo là xem hoàn cảnh nào khiến người ấy thấy thiếu [S1]. Cách hỏi này giúp ta hiểu. Nó không làm cho việc ăn cắp thành đúng.
 
 **Câu hỏi nổi tiếng của Adler.** Ông hay hỏi người bệnh: "Nếu không có chứng bệnh này, bạn sẽ làm gì?". Ông tin câu trả lời cho thấy điều người ấy đang muốn tránh [S2]. Câu hỏi này gợi chuyện rất hay. Nhưng nó không thay được việc khám bệnh.
 

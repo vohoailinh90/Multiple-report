@@ -13,7 +13,7 @@
     "Bốn chuyện rời nhau: ghép một buổi tối của Dũng",
     "Ba bước nhìn một người: nối, hướng, cảnh",
     "Tìm lối khác: khi chỗ trốn thành ngõ cụt",
-    "Đứng vững tới đâu: chỗ dễ đồng ý, chỗ yếu",
+    "Đứng vững tới đâu: hỏi thì hay, chỗ nào yếu",
     "Nhìn lại: nhớ, tự thử, đọc thêm"
    ],
    "notes": "Bài này đi theo một tấm ảnh bị xé làm bốn mảnh. Mỗi mảnh là một chuyện nhỏ trong cùng một buổi tối của Dũng. Chương một kể bốn chuyện ấy. Chương hai ghép các mảnh lại, xem Dũng đang đi về đâu, rồi lùi ra xa để thấy cả khung cảnh. Chương ba tìm một lối khác cho Dũng, và cho bạn thử với chuyện của một bé gái. Chương bốn hỏi cách nhìn này đáng tin tới đâu. Chương năm gom lại điều cần nhớ, có năm câu hỏi kèm đáp án và phần đọc thêm. Bạn có thể đọc thẳng một mạch, hoặc mở đúng chương mình cần."
@@ -109,7 +109,7 @@
     "Tới gần: căn phòng không ai nhìn",
     "HƯỚNG ĐÍCH: xem mỗi việc làm đang nhắm tới đâu"
    ],
-   "notes": "Adler nhìn mỗi việc làm như một bước đi: từ một chỗ, tới một chỗ khác. Ông đưa ra một mẹo. Gặp một hành vi khó hiểu, hãy rút nó lại thành một chuyển động đơn giản. Người ấy đang rời khỏi điều gì? Đang tới gần điều gì [S1]? Thử với Dũng: rời khỏi phòng karaoke, nơi mọi người nhìn mình; tới gần căn phòng của mình, nơi không ai nhìn. Vậy Dũng đang tránh ánh mắt mọi người. Cách nhìn này gọi là hướng đích: xem mỗi việc làm đang nhắm tới đâu. Theo Adler, ai cũng muốn tới một chỗ thấy an toàn, nhưng mỗi người chọn một lối [S1]. Còn vì sao Dũng tránh, phải nhìn thêm cảnh mới biết."
+   "notes": "Adler nhìn mỗi việc làm như một bước đi: từ một chỗ, tới một chỗ khác. Ông đưa ra một mẹo. Gặp một việc làm khó hiểu, hãy xem nó như một bước đi. Người ấy đang rời khỏi điều gì? Đang tới gần điều gì [S1]? Thử với Dũng: rời khỏi phòng karaoke, nơi mọi người nhìn mình; tới gần căn phòng của mình, nơi không ai nhìn. Vậy Dũng đang tránh ánh mắt mọi người. Cách nhìn này gọi là hướng đích: xem mỗi việc làm đang nhắm tới đâu. Theo Adler, ai cũng muốn tới một chỗ thấy an toàn, nhưng mỗi người chọn một lối [S1]. Còn vì sao Dũng tránh, phải nhìn thêm cảnh mới biết."
   },
   {
    "title": "Có hướng chưa chắc là cố tình",
@@ -135,11 +135,11 @@
    "tone": "dark",
    "sources": [],
    "bullets": [
-    "CẢNH. Tết năm ngoái, phòng cũng đi hát.",
+    "CẢNH. Tết năm ngoái, nhóm cũng đi hát.",
     "Dũng hát lạc giọng",
     "Nhóm chat: Cả tuần sau, ai gặp cũng nhại lại câu hát."
    ],
-   "notes": "Hãy lùi ra xa thêm một chút để thấy cả căn phòng. Tết năm ngoái, phòng cũng đi hát. Dũng hát lạc giọng. Có người quay lại, gửi vào nhóm chat kèm hàng mặt cười. Cả tuần sau, ai gặp Dũng cũng nhại lại câu hát ấy. Giờ bạn hiểu thêm vì sao một lời rủ đi hát lại làm Dũng ngại tới vậy. Nếu chỉ nhìn tấm ảnh chụp riêng Dũng, ta không bao giờ thấy chiếc điện thoại đang giơ lên ở góc phòng. Đó là lý do phải có bước thứ ba. Cùng một người, đặt vào chỗ khác, có thể cư xử khác hẳn."
+   "notes": "Hãy lùi ra xa thêm một chút để thấy cả căn phòng. Tết năm ngoái, nhóm cũng đi hát. Dũng hát lạc giọng. Có người quay lại, gửi vào nhóm chat kèm hàng mặt cười. Cả tuần sau, ai gặp Dũng cũng nhại lại câu hát ấy. Giờ bạn hiểu thêm vì sao một lời rủ đi hát lại làm Dũng ngại tới vậy. Nếu chỉ nhìn tấm ảnh chụp riêng Dũng, ta không bao giờ thấy chiếc điện thoại đang giơ lên ở góc phòng. Đó là lý do phải có bước thứ ba. Cùng một người, đặt vào chỗ khác, có thể cư xử khác hẳn."
   },
   {
    "title": "Bốn mảnh có thể khớp nhau",
@@ -151,10 +151,10 @@
    "bullets": [
     "Dũng tránh bị cười lần nữa",
     "“Mình bận rồi”: khỏi phải tới",
-    "Đau bụng: nỗi lo làm bụng đau. Cáu với em: lo thì dễ cáu",
+    "Đau bụng: có thể do lo. Cáu với em: lo thì dễ cáu",
     "Thức khuya xem ảnh: có lẽ vẫn muốn có mặt ở đó"
    ],
-   "notes": "Biết chuyện đoạn phim rồi, bốn mảnh có thể khớp nhau: Dũng tránh bị cười lần nữa. Tin nhắn “Mình bận rồi” giúp Dũng khỏi phải tới. Nỗi lo làm bụng đau, và làm Dũng dễ cáu với em. Còn thức khuya xem ảnh? Có lẽ Dũng vẫn muốn có mặt ở đó. Mảnh cuối này đáng chú ý nhất. Nếu Dũng ghét mọi người, Dũng đã chẳng nằm xem ảnh tới khuya. Nhưng nhớ rằng đây mới là một lời đoán. Nó nghe xuôi tai, và lời đoán xuôi tai vẫn có thể sai. Muốn biết chắc, phải hỏi chính Dũng."
+   "notes": "Biết chuyện đoạn phim rồi, bốn mảnh có thể khớp nhau: Dũng tránh bị cười lần nữa. Tin nhắn “Mình bận rồi” giúp Dũng khỏi phải tới. Nỗi lo có thể làm bụng đau, và làm Dũng dễ cáu với em. Còn thức khuya xem ảnh? Có lẽ Dũng vẫn muốn có mặt ở đó. Mảnh cuối này đáng chú ý nhất. Nếu Dũng ghét mọi người, Dũng đã chẳng nằm xem ảnh tới khuya. Nhưng nhớ rằng đây mới là một lời đoán. Nó nghe xuôi tai, và lời đoán xuôi tai vẫn có thể sai. Muốn biết chắc, phải hỏi chính Dũng."
   },
   {
    "title": "Với hai bạn thân, Dũng vẫn hát ầm ĩ",
@@ -213,13 +213,13 @@
    ],
    "bullets": [
     "Ở nhà mãi: ngõ cụt. Dễ nghĩ tới, nhưng có cái giá",
-    "1. Bạn thân hỏi riêng: “Có chuyện gì không?”",
+    "1. Đồng nghiệp hỏi riêng: “Có chuyện gì không?”",
     "2. Dũng kể vụ đoạn phim",
     "3. Nhóm hẹn đi ăn, không quay phim",
     "Chỗ thấy an toàn [S1]",
     "Dũng tới, và về sớm. Thế cũng được."
    ],
-   "notes": "Muốn an toàn thì không sai. Theo Adler, cái sai thường ở lối đi: ta chọn nó vì tưởng nó có lợi nhất cho mình [S1]. Vậy câu hỏi có ích là: còn lối nào khác để tới cùng chỗ đó không? Một đồng nghiệp thân hỏi riêng Dũng: “Hôm trước ông không đi, có chuyện gì không?”. Dũng ngập ngừng rồi kể vụ đoạn phim. Lần sau, cả nhóm hẹn đi ăn, không quay phim. Dũng tới, và về sớm. Thế cũng được. Lối mới này không bắt Dũng phải dũng cảm hơn ngay lập tức. Người bạn đổi cách hỏi, cả nhóm đổi cách chơi, còn Dũng bước một bước nhỏ."
+   "notes": "Muốn an toàn thì không sai. Theo Adler, cái sai thường ở lối đi: ta tưởng lối ấy có lợi nhất [S1]. Vậy câu hỏi có ích là: còn lối nào khác để tới cùng chỗ đó không? Một đồng nghiệp thân hỏi riêng Dũng: “Hôm trước ông không đi, có chuyện gì không?”. Dũng ngập ngừng rồi kể vụ đoạn phim. Lần sau, cả nhóm hẹn đi ăn, không quay phim. Dũng tới, và về sớm. Thế cũng được. Lối mới này không bắt Dũng phải dũng cảm hơn ngay lập tức. Người đồng nghiệp chịu hỏi riêng, cả nhóm đổi cách chơi, còn Dũng bước một bước nhỏ."
   },
   {
    "title": "Sáng nào đi học, bé Na cũng kêu đau đầu",
@@ -263,7 +263,7 @@
     "Dũng không đi: “Để khỏi bị cười.”",
     "Dũng đi: “Để chứng tỏ mình không sợ.”",
     "KHỚP! nên chưa biết thêm gì",
-    "Hãy nói trước: thấy điều gì thì mình sẽ bỏ lời đoán này?"
+    "Cách hỏi này hay, nhưng chưa phải định luật. Hãy nói trước: thấy điều gì thì mình bỏ lời đoán này?"
    ],
    "notes": "Đây là một cách đặt câu hỏi tốt. Nó chưa phải một định luật đã được chứng minh. Phần dễ đồng ý là: xem một người trong hoàn cảnh của họ thì công bằng hơn dán nhãn từ một việc làm. Còn chỗ yếu thứ nhất là lời giải thích nào cũng khớp. Dũng không đi, ta nói “để khỏi bị cười”. Dũng mà đi, ta lại nói “để chứng tỏ mình không sợ”. Kiểu nào cũng nói được, nên ta chưa biết thêm gì. Muốn khỏi tự lừa mình, hãy nói trước: thấy điều gì thì mình sẽ bỏ lời đoán này? Với bé Na, điều đó là đeo kính xong mọi chuyện ổn."
   },
@@ -284,7 +284,7 @@
    "notes": "Chỗ yếu thứ hai: có mảnh không thuộc bức ảnh. Khi đã thích một lời giải thích, ta dễ nhét mọi thứ vào đó. Nhưng đau bụng có khi chỉ vì bữa trưa. Adler từng đi khá xa: ông coi cả chuyện trẻ tè dầm là cách đòi chú ý [S1]. Đừng làm theo chỗ này. Có dấu hiệu ở cơ thể thì đi khám trước đã. Tin rằng cơ thể và tâm trí gắn với nhau không có nghĩa là mọi cơn đau đều do trong lòng. Khám xong, nếu bác sĩ không thấy gì, ta vẫn có thể hỏi tiếp câu chuyện quanh người ấy."
   },
   {
-   "title": "Ba câu hay bị hiểu lầm",
+   "title": "Ba điều hay hiểu lầm",
    "section": "Những hiểu lầm thường gặp",
    "chapter": "Đứng vững tới đâu",
    "layout": "numbered-rows",
@@ -327,9 +327,9 @@
     "2. Nhắn “Mình bận rồi”: Dũng rời đâu, tới đâu?",
     "3. “Dũng đau bụng để khỏi đi.” Đúng không?",
     "4. Biết hướng rồi, sao còn phải nhìn cảnh?",
-    "5. Chữa theo Adler có ích. Vậy Adler đúng hết chưa?"
+    "5. Đoán xong rồi, còn phải làm gì nữa?"
    ],
-   "notes": "Bạn hãy tự trả lời trước khi sang trang. Không cần nhớ đúng từng chữ, nói lại bằng lời của mình là được. Câu một hỏi nghĩa của chữ “cá nhân” trong tên tâm lý học cá nhân. Câu hai xin bạn rút tin nhắn thành một chuyển động. Câu ba là một câu nói nghe rất quen, bạn xem nó đủ căn cứ chưa. Câu bốn hỏi vì sao phải đi thêm bước thứ ba. Câu năm nói về một cách chữa mang tên Adler: nó giúp một số học sinh khá hơn, vậy điều đó chứng minh được những gì? Màu của mỗi tấm ảnh gợi ý câu hỏi thuộc bước nào."
+   "notes": "Bạn hãy tự trả lời trước khi sang trang. Không cần nhớ đúng từng chữ, nói lại bằng lời của mình là được. Câu một hỏi nghĩa của chữ “cá nhân” trong tên tâm lý học cá nhân. Câu hai xin bạn xem tin nhắn như một bước đi. Câu ba là một câu nói nghe rất quen, bạn xem nó đủ căn cứ chưa. Câu bốn hỏi vì sao phải đi thêm bước thứ ba. Câu năm hỏi về việc sau ba bước: ta có một lời đoán trong tay, rồi sao nữa? Màu của mỗi tấm ảnh gợi ý câu hỏi thuộc bước nào."
   },
   {
    "title": "Đáp án: ba bước cho ta câu hỏi hay",
@@ -337,18 +337,15 @@
    "chapter": "Nhìn lại",
    "layout": "lookup-table",
    "tone": "light",
-   "sources": [
-    "S5",
-    "S6"
-   ],
+   "sources": [],
    "bullets": [
     "1. Người trọn vẹn: Không chia cắt. Không phải sống cho riêng mình.",
     "2. Rời ánh mắt: Tới nơi không ai nhìn. Dũng tránh bị cười.",
     "3. Chưa đủ căn cứ: Có thể Dũng không nhận ra. Cũng có thể do bữa trưa.",
     "4. Cảnh chỉ chỗ sửa: Nhóm cần thôi quay phim nhau để cười.",
-    "5. Chưa: Mới nói về một cách chữa, ở một nhóm trẻ [S5][S6]."
+    "5. Đem hỏi lại: Hỏi chính người ấy. Đoán sai thì bỏ."
    ],
-   "notes": "Câu một: “cá nhân” là một con người trọn vẹn, không chia cắt. Câu hai: Dũng rời khỏi nơi mọi người nhìn mình, tới gần nơi không ai nhìn. Biết chuyện đoạn phim, ta đoán thêm được là Dũng tránh bị cười. Câu ba: chưa đủ căn cứ. Có thể Dũng không nhận ra điều gì đang dẫn đường. Cũng có thể Dũng đau bụng vì bữa trưa. Câu bốn: cảnh cho biết nỗi sợ từ đâu ra và chỗ nào cần sửa. Câu năm: chưa. Kết quả ấy nói về một cách chữa, ở một nhóm trẻ [S5][S6]. Nó chưa kiểm tra ý “mọi việc đều có mục tiêu”."
+   "notes": "Câu một: “cá nhân” là một con người trọn vẹn, không chia cắt. Câu hai: Dũng rời khỏi nơi mọi người nhìn mình, tới gần nơi không ai nhìn. Biết chuyện đoạn phim, ta đoán thêm được là Dũng tránh bị cười. Câu ba: chưa đủ căn cứ. Có thể Dũng không nhận ra điều gì đang dẫn đường. Cũng có thể Dũng đau bụng vì bữa trưa. Câu bốn: cảnh cho biết nỗi sợ từ đâu ra và chỗ nào cần sửa. Câu năm: đem hỏi lại chính người ấy, và sẵn lòng bỏ lời đoán nếu sai. Bé Na đeo kính xong mà mọi chuyện ổn thì ta bỏ lời đoán cũ."
   },
   {
    "title": "Đọc thêm: câu Adler hay hỏi người bệnh",
@@ -421,7 +418,7 @@
     "S5: Meany-Walen và cộng sự, trò chơi trị liệu, 2014 (trả phí)",
     "S6: Owen và cộng sự, trò chơi trị liệu theo nhóm, 2026 (trả phí)"
    ],
-   "notes": "Bấm vào tên nguồn để mở trang gốc. S1 là chính sách của Adler, trong đó có mẹo rút hành vi thành chuyển động và lời dặn tìm hiểu hoàn cảnh. S2 là bài viết năm 2021 giới thiệu lại Adler. S3 giới thiệu ngắn về phân tâm học, có nhắc nghĩa của chữ “cá nhân”. S4 nói về điều khiến chứng sợ giao tiếp kéo dài. S5 và S6 là hai nghiên cứu về trị liệu bằng trò chơi ở trẻ em. Hai nguồn này trả phí, bài chỉ đọc được phần tóm tắt."
+   "notes": "Bấm vào tên nguồn để mở trang gốc. S1 là sách của chính Adler, trong đó có mẹo xem mỗi việc làm như một bước đi và lời dặn tìm hiểu hoàn cảnh. S2 là bài viết năm 2021 giới thiệu lại Adler. S3 giới thiệu ngắn về phân tâm học, có nhắc nghĩa của chữ “cá nhân”. S4 nói về điều khiến chứng sợ giao tiếp kéo dài. S5 và S6 là hai nghiên cứu về trị liệu bằng trò chơi ở trẻ em. Hai nguồn này trả phí, bài chỉ đọc được phần tóm tắt."
   }
  ]
 }

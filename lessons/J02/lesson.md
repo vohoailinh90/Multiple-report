@@ -42,7 +42,7 @@ Vậy nên khi Vy nói "em ổn", Vy không nói dối. Vy chỉ chưa nhìn th�
 
 Khi ta nghiêng quá, phía bị bỏ quên góp phần kéo lại cho cân.
 
-Jung gọi việc kéo lại ấy là **bù trừ** (compensation). Càng dồn về một phía, sức kéo từ phía kia càng tăng. Tới một lúc, nó lên tiếng qua giấc mơ, hoặc qua những hình ảnh tự nhiên hiện ra [S2].
+Jung gọi việc kéo lại ấy là **bù trừ** (compensation). Càng dồn về một phía, sức kéo từ phía kia càng tăng. Tới một lúc, nó lên tiếng, chẳng hạn qua giấc mơ [S2].
 
 Ban ngày, Vy lo cho mọi người có chỗ ngồi. Ban đêm, giấc mơ thêm vào điều còn thiếu: người bưng trà không có ghế.
 
@@ -66,7 +66,7 @@ Hãy so hai chiếc ghế:
 - Ở quán ăn, có tấm biển "Ghế đã đặt". Ai đọc cũng hiểu, và hiểu giống nhau. Đó là **dấu hiệu** (sign).
 - Trong giấc mơ của Vy, không có ghế nào trống. Hình ấy gợi ra một điều Vy chưa nói được thành lời. Đó là **biểu tượng** (symbol).
 
-Theo Jung, dấu hiệu chỉ vào một điều ta đã biết. Biểu tượng gợi ra một điều ta còn chưa biết rõ, và lúc này chưa có cách nào nói hay hơn [S2].
+Theo Jung, dấu hiệu chỉ một điều ta đã biết. Biểu tượng gợi một điều ta còn chưa rõ [S2].
 
 Vì thế, không thể mở sổ ra tra: "mơ thấy ghế nghĩa là...". Phải hỏi chính người nằm mơ.
 
@@ -83,7 +83,7 @@ Với chuyện của Vy, hai câu hỏi cho ra hai loại câu trả lời:
 1. **Từ đâu tới?** Tuần này Vy ôm thêm việc của hai người. Tối qua nhà lại có khách.
 2. **Gợi đi đâu?** Có lẽ Vy có thể giữ cho mình một chỗ. Chẳng hạn, thay "Dạ, để em" bằng "Để em xem lịch đã".
 
-Jung cho rằng chỉ hỏi câu đầu là chưa đủ, vì con người còn sống vì những điều mình muốn đạt tới [S1].
+Jung cho rằng chỉ hỏi câu đầu là chưa đủ: con người còn sống cho những điều mình muốn đạt tới [S1].
 
 **"Gợi đi đâu" có phải là báo trước tương lai không?** Không. Giấc mơ không cho Vy biết ngày mai sẽ có chuyện gì. Nó chỉ gợi một hướng để thử.
 
@@ -117,7 +117,7 @@ Có phần được nghiên cứu ủng hộ, có phần vẫn còn tranh cãi.
 
 **Phần khá vững: giấc mơ dính với đời thường.** Một nhóm nghiên cứu cho máy tính đọc 24.000 bản kể giấc mơ. Họ thấy bằng chứng rằng giấc mơ nối tiếp chuyện ban ngày [S3]. Vậy hỏi "dạo này bạn sao rồi?" khi nghe một giấc mơ là hợp lý.
 
-**Phần còn tranh cãi: giấc mơ có thật sự "bù" không?** Nối tiếp ban ngày thì chưa phải là bù. Ngay những người theo Jung hôm nay cũng dè chừng. Một người viết rằng giấc mơ không phải lúc nào cũng bù trừ, nhưng hỏi "nó đang bù cho điều gì?" thì vẫn thường có ích [S5]. Người khác cho rằng giấc mơ có lẽ chỉ cho ta thấy tình trạng thật của mình [S4].
+**Phần còn tranh cãi: giấc mơ có thật sự "bù" không?** Nhà có khách, đêm mơ thấy khách: đó là nối tiếp. Mơ thêm điều ban ngày bỏ quên: đó mới là bù. Ngay những người theo Jung hôm nay cũng dè chừng. Giấc mơ không phải lúc nào cũng bù [S5]. Có lẽ nó chỉ cho ta thấy tình trạng thật của mình [S4].
 
 **Chỗ dễ tự lừa mình.** Mơ giống ban ngày thì bảo "nối tiếp". Mơ khác ban ngày thì bảo "bù trừ". Nói kiểu đó thì giấc mơ nào cũng giải thích được, nên chẳng kiểm tra được gì.
 
@@ -161,7 +161,7 @@ Một hướng để thử ngay bây giờ: giữ cho mình một chỗ, chẳng
 
 **5. Nghiên cứu thấy giấc mơ nối tiếp chuyện ban ngày. Vậy đã chứng minh được bù trừ chưa?**
 
-Chưa. Nối tiếp và bù trừ là hai chuyện khác nhau. Phần bù trừ vẫn còn tranh cãi [S4][S5].
+Chưa. Mơ lại chuyện ban ngày là nối tiếp. Mơ thêm điều còn thiếu mới là bù trừ. Phần bù trừ vẫn còn tranh cãi [S4][S5].
 
 ## Đọc thêm
 

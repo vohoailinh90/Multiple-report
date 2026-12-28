@@ -1,0 +1,56 @@
+{
+  "id": "J02",
+  "title": "Tâm lý học phân tích của Jung: phần bị bỏ quên lên tiếng",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Nghiêng: ta chỉ nhìn một phía",
+    "Nhắc: phía kia lên tiếng",
+    "Hỏi: hình ảnh này nói gì với Vy",
+    "Hỏi hai chiều: từ đâu tới, gợi đi đâu",
+    "Thử với một chuyện khác",
+    "Cách nghĩ này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.gutenberg.org/files/48225/48225-h/48225-h.htm",
+    "https://www.gutenberg.org/files/61543/61543-h/61543-h.htm",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12517111/"
+  ],
+  "key_terms": [
+    "tâm lý học phân tích",
+    "vô thức",
+    "bù trừ",
+    "dấu hiệu",
+    "biểu tượng"
+  ],
+  "min_words": 2000,
+  "max_words": 3500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Thử với một chuyện khác",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 22,
+    "max": 28
+  }
+}

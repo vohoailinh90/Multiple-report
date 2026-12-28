@@ -16,7 +16,7 @@ r(-54,-252,108,o.n?252:148,f,34);if(o.v){r(-54,-190,108,18,'#FFF3B0',2,1)}
 [[-40,o.l||[-72,-124]],[40,o.r||[72,-124]]].forEach(([p,[c,d]])=>{L(x+p*u,y-222*u,x+c*u,y+d*u,I,34*u);L(x+p*u,y-222*u,x+c*u,y+d*u,f,24*u);e(c-17,d-17,34,34,DA)});
 if(o.k==3)e(-27,-398,54,54,h);e(-52,-366,104,106,h);e(-46,o.k==4?-362:-350,92,o.k==4?110:98,DA);if(o.k!=4)e(-42,-360,84,42,h,1);
 if(o.q)[-32,2].forEach(p=>e(p+g/2,-320,30,30,W));e(-22+g,-312,11,14,I,1);e(11+g,-312,11,14,I,1);if(o.u)r(-24+g,-287,48,12,h,6,1);
-if(o.m==1)e(-10+g,-284,22,20,'#7A2B2B',1);else if(o.m>1)A(x+g*u,y+(o.m==2?-288:-264)*u,15*u,o.m==2?20:200,o.m==2?160:340,'#7A2B2B',5*u);else r(-10+g,o.u?-267:-274,20,6,'#7A2B2B',3,1)};
+if(o.m==1)e(-10+g,o.u?-273:-284,22,o.u?15:20,'#7A2B2B',1);else if(o.m>1)A(x+g*u,y+(o.m==2?(o.u?-276:-288):(o.u?-256:-264))*u,15*u,o.m==2?20:200,o.m==2?160:340,'#7A2B2B',5*u);else r(-10+g,o.u?-267:-274,20,6,'#7A2B2B',3,1)};
 const bi=(x,y,u,o={})=>ng(x,y,u,CA,Object.assign({u:1,v:1},o)),kh=(x,y,u,o={})=>ng(x,y,u,TI,Object.assign({h:'#5A3A22'},o));
 // em bé cao 210u: đầu to
 const be=(x,y,u,f,o={})=>{const [r,e]=U(x,y,u),h=o.h||TO;[-30,4].forEach(p=>{r(p,-60,26,56,'#3D3A55',6);r(p-4,-16,34,16,I,8,1)});r(-40,-122,80,76,f,24);
@@ -27,6 +27,7 @@ const bb=(x,y,w,h,f,t,z=40,o={})=>{let go=()=>{};if(o.p){const [a,b]=o.p,q=Math.
 R(x,y,w,h,f,{r:Math.min(h/2,50),sh:o.sh});go(f,11);D(x+22,y+8,w-44,h-16,t,z)};
 // máy quét: màn hình đỏ hay xanh
 const mq=(x,y,u,k)=>{const [r]=U(x,y,u);r(-16,0,32,60,'#4A5568',8);r(-34,-52,68,70,'#4A5568',12);r(-24,-42,48,46,k?'#7DE08A':'#FF6B6B',6,1);k?PL([x-14*u,y-20*u,x-4*u,y-8*u,x+16*u,y-34*u],XL,8*u):(L(x-12*u,y-32*u,x+12*u,y-8*u,W,8*u),L(x+12*u,y-32*u,x-12*u,y-8*u,W,8*u))};
+const cm=(x,y,u,v,k)=>{mq(x,y-40*u,v,k);E(x-17*u,y-17*u,34*u,34*u,DA,{w:5*u})};
 // kệ hàng 3 x 3, n thùng đã quét
 const ke=(x,y,w,h,n)=>{[0,w-22].forEach(p=>R(x+p,y,22,h,'#5B6B86',{r:4}));for(let i=0;i<3;i++){const b=y+h/3*(i+1)-26;R(x,b,w,18,'#7C8DA8',{r:4});for(let j=0;j<3;j++){const q=(w-60)/3,a=x+30+j*q,k=i*3+j<n;R(a,b-h/3+46,q-12,h/3-46,k?'#CFEFC9':'#D9A86C',{r:6,w:4});k?V2(a+q/2-6,b-h/6+24,22):0}}};
 // trụ cửa có vạch: v = [[y, chữ, màu]]

@@ -79,7 +79,7 @@ Thế là có một cách: nấu mì ăn cho đỡ đói, mai xin Na một miế
 
 ## Khi ba bên giằng co
 
-Khi một bên lấn quá, ta trả giá theo một kiểu khác nhau.
+Bên nào lấn quá, ta cũng phải trả giá.
 
 Cùng một đêm, cùng một miếng bánh, chuyện có thể đi theo ba hướng.
 
@@ -107,7 +107,9 @@ Hãy đổi câu chuyện một chút. Đêm đó Tú ăn hết miếng bánh. V
 
 Nghe rất có lý. Tú tin thật. Nhưng tủ lạnh vẫn chạy tốt, và bánh mới mua chiều nay.
 
-Theo cách nhìn của Freud, câu "đỡ phí" giúp Tú được ăn mà đỡ thấy có lỗi. Ông viết rằng ego hay phủ lên đòi hỏi của id một lớp lý lẽ dễ nghe [S1]. Ở đây, đời thật nói bánh còn tươi, còn id vẫn đòi ăn ngay. Câu "đỡ phí" che đi chỗ vênh ấy.
+Theo cách nhìn của Freud, câu "đỡ phí" giúp Tú được ăn mà đỡ thấy có lỗi. Ông viết rằng ego hay phủ lên đòi hỏi của id một lớp lý lẽ dễ nghe [S1]. Đời thật là bánh còn tươi. Tú ăn vì thèm. Câu "đỡ phí" che đi lý do thật ấy.
+
+Đêm ấy id vẫn thắng. Nhưng lần này ego tìm cho nó một cái cớ.
 
 Những cách tự che như vậy gọi là **phòng vệ** (defense). Tú không cố ý nói dối. Tú bị ngựa kéo đi mà cứ tưởng mình đang cầm cương.
 
@@ -124,7 +126,7 @@ Vậy ego có phần ta nhận ra, có phần không. Superego cũng thế [S1][
 
 Tạm gác miếng bánh. Đây là một chuyện khác, cũng do bài đặt ra.
 
-Hà nhắn cho bạn thân từ sáng. Tới tối, bạn chỉ trả lời một chữ: "Ừ". Hà tức. Ngón tay đã gõ xong: "Thôi khỏi nói chuyện nữa".
+Hà nhắn cho bạn thân từ sáng. Tới tối, bạn ấy chỉ trả lời một chữ: "Ừ". Hà tức. Ngón tay đã gõ xong: "Thôi khỏi nói chuyện nữa".
 
 Bạn thử điền ba câu trước khi đọc tiếp:
 
@@ -158,7 +160,7 @@ Vậy nên dùng mô hình này để đặt câu hỏi cho chính mình. Đừn
 
 ## Những hiểu lầm thường gặp
 
-- **"Ego là ý thức, id là vô thức."** Đúng một nửa. Ego và superego cũng có phần ta không nhận ra [S1].
+- **"Ego là ý thức (phần ta nhận ra), id là vô thức."** Đúng một nửa. Ego và superego cũng có phần ta không nhận ra [S1].
 - **"Superego chính là lương tâm, nên luôn đúng."** Nó có thể đòi quá mức. Lời nhắc của nó cũng cần được xem lại.
 - **"Anh ấy cư xử vậy vì superego quá mạnh."** Ta không đoán được lòng người khác chỉ từ một việc họ làm. Hãy hỏi họ.
 

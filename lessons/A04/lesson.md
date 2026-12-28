@@ -216,6 +216,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 **Kỹ hơn về thí nghiệm khen.** Người tham gia đều khỏe mạnh. Họ học cách sợ một tấm hình, vì hình ấy đi kèm một cú kích điện khó chịu nhưng không đau. Sau đó, một nửa được khen là giỏi đối phó. Lời khen ấy là bịa, và cuối buổi họ được cho biết sự thật [S8]. Vậy nghiên cứu này không khuyên ta khen dối.
 
 **Đọc tiếp:**
+- [Nỗ lực vươn lên theo Adler](../A05/lesson.md)
 
 - [Cảm giác thua kém theo Adler](../A03/lesson.md)
 - [Tâm lý học cá nhân của Adler](../A02/lesson.md)

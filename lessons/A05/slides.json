@@ -77,11 +77,11 @@
    "bullets": [
     "Adler: cả đời là một đường đi lên, từ thiếu tới đủ [S1].",
     "Đứa bé: ngã, rồi lại đứng lên",
-    "Bà cụ: bảy mươi tuổi, học gọi có hình",
     "Vinh: mười tám tuổi, tối tối tập kéo cọ",
+    "Bà cụ: bảy mươi tuổi, học gọi có hình",
     "Mọi việc xong cả thì đời rất chán: mai chẳng còn gì để mong [S1]."
    ],
-   "notes": "Muốn khá hơn là chuyện rất thường của con người. Đứa bé tập đi, ngã, rồi lại đứng lên. Bà cụ bảy mươi học gọi điện có hình để nhìn mặt cháu. Vinh hồi mười tám tuổi sơn lem cả ra cửa sổ, tối về vẫn tập kéo cọ trên miếng gỗ. Adler tả cả đời người như một đường đi lên, từ thiếu tới đủ. Có bậc cuối cùng không? Theo ông là không, và thế lại hay. Nếu mọi việc đều xong cả rồi, đời sẽ rất chán, vì ngày mai chẳng còn gì để mong. Khối nét đứt trong hình là phần chưa tới."
+   "notes": "Muốn khá hơn là chuyện rất thường của con người. Đứa bé tập đi, ngã, rồi lại đứng lên. Vinh hồi mười tám tuổi sơn lem cả ra cửa sổ, tối về vẫn tập kéo cọ trên miếng gỗ. Bà cụ bảy mươi học gọi điện có hình để nhìn mặt cháu. Adler tả cả đời người như một đường đi lên, từ thiếu tới đủ. Có bậc cuối cùng không? Theo ông là không, và thế lại hay. Nếu mọi việc đều xong cả rồi, đời sẽ rất chán, vì ngày mai chẳng còn gì để mong. Khối nét đứt trong hình là phần chưa tới."
   },
   {
    "title": "Sức leo ở đâu ra? Từ chỗ thấy mình thiếu",
@@ -210,7 +210,7 @@
    ],
    "bullets": [
     "“Mình phải ngồi cao hơn mọi người thì mới yên tâm.”",
-    "Adler bảo học trò tưởng tượng chuyện này [S1].",
+    "Adler bảo học trò: tưởng tượng thầy Adler ngồi trên đó [S1].",
     "Ai cũng nghĩ thầy có vấn đề.",
     "Biết điều thầy tin thì việc ấy lại rất hợp lý."
    ],
@@ -229,10 +229,10 @@
     "Lấy mất thang?",
     "Thầy trèo bằng ghế.",
     "Lấy ghế đi? Thầy nhảy, bám, đu người lên [S1].",
-    "“Phải cao hơn mọi người thì mới yên tâm”: đây mới là chỗ dựa",
-    "Chỗ dựa đổi, thói quen mới đổi theo [S1]."
+    "Thầy vẫn tin: “Phải cao hơn mọi người thì mới yên tâm”",
+    "Đổi điều thầy tin, thói quen mới đổi theo [S1]."
    ],
-   "notes": "Bây giờ, ai đó lấy mất cái thang. Adler bảo ông sẽ trèo bằng ghế. Lấy ghế đi, ông sẽ nhảy, sẽ bám, sẽ đu người lên. Thang hay ghế chỉ là cách leo. Điều ông tin về chữ “cao” mới là chỗ dựa. Trong hình, khối xanh ở dưới đẩy lên cả ba cách leo. Chỗ dựa còn đó thì mất cách này lại mọc ra cách khác. Khi chỗ dựa đổi, thói quen mới đổi theo. Vì vậy, chỉ cấm một thói quen thì ít khi đủ. Hãy hỏi thói quen ấy đang giúp mình leo lên đâu."
+   "notes": "Bây giờ, ai đó lấy mất cái thang. Adler bảo ông sẽ trèo bằng ghế. Lấy ghế đi, ông sẽ nhảy, sẽ bám, sẽ đu người lên. Thang hay ghế chỉ là cách leo. Trong hình, khối xanh ở dưới là điều ông tin, và nó đẩy lên cả ba cách leo. Ông còn tin mình phải ngồi cao mới yên tâm, thì mất cách này sẽ có cách khác. Đổi điều ông tin, thói quen mới đổi theo. Vì vậy, chỉ cấm một thói quen thì ít khi đủ. Hãy hỏi thói quen ấy đang giúp mình leo lên đâu."
   },
   {
    "title": "Khách nhớ thợ Vinh, hay nhớ tổ của Vinh?",
@@ -308,7 +308,7 @@
    ],
    "bullets": [
     "Đè người khác có lên được không? Có khi được.",
-    "30 nhóm quen nhau ở Anh: hay lấn át thì vẫn có ảnh hưởng, nhưng ít được quý hơn [S4].",
+    "Hay lấn át thì vẫn có ảnh hưởng, nhưng ít được quý hơn (30 nhóm ở Anh) [S4].",
     "Giúp bạn: lo buồn bớt. Giữ hình ảnh: lo buồn tăng. Chưa chắc cái nào gây ra cái nào.",
     "Sinh viên năm nhất ở Mỹ, theo dõi 12 tuần [S6]."
    ],
@@ -376,10 +376,10 @@
     "Sức leo ở đâu ra? Từ chỗ thấy mình còn thiếu [S2].",
     "“Đẹp hơn” khác “hơn Nam”? Khác chỗ kê: việc mình làm, hay vai Nam.",
     "Lấy thang đi, Adler thôi trèo? Không. Phải đổi điều ông tin về chữ “cao” [S1].",
-    "Anh Tâm muốn giúp xóm hay muốn khoe? Nhìn thôi chưa biết. Có thể cả hai.",
-    "Đè người khác là mất hết? Chưa hẳn, có khi vẫn có ảnh hưởng, mà ít được quý hơn [S4]."
+    "Người hay giúp xóm: thật lòng, hay khoe? Nhìn thôi chưa biết. Có thể cả hai.",
+    "Đè người khác là mất hết? Có khi vẫn có ảnh hưởng, mà ít được quý hơn [S4]."
    ],
-   "notes": "Lấy tay che nửa bên phải rồi thử trả lời từng câu. Câu một: cảm giác thua kém và nỗ lực vươn lên đi thành một cặp. Câu hai: khi thang dựa vào Nam thì Nam giỏi lên là Vinh thấy mất đi. Câu ba: Adler nói ông sẽ trèo bằng ghế, rồi sẽ nhảy và bám, nên lấy thang đi chưa đủ. Câu bốn: anh Tâm hay giúp cả xóm và hay kể về chuyện mình giúp. Nhìn thôi thì chưa biết, dù sao xóm vẫn được giúp. Câu năm: người hay lấn át vẫn có thể có ảnh hưởng, nhưng thường ít được quý hơn. Sai câu nào thì xem lại hình của câu ấy."
+   "notes": "Lấy tay che nửa bên phải rồi thử trả lời từng câu. Câu một: cảm giác thua kém và nỗ lực vươn lên đi thành một cặp. Câu hai: khi thang dựa vào Nam thì Nam giỏi lên là Vinh thấy mất đi. Câu ba: Adler nói ông sẽ trèo bằng ghế, rồi sẽ nhảy và bám, nên lấy thang đi chưa đủ. Câu bốn: anh Tâm, một người do bài đặt ra, hay giúp cả xóm và hay kể về chuyện mình giúp. Nhìn thôi thì chưa biết, dù sao xóm vẫn được giúp. Câu năm: người hay lấn át vẫn có thể có ảnh hưởng, nhưng thường ít được quý hơn. Sai câu nào thì xem lại hình của câu ấy."
   },
   {
    "title": "Đọc thêm: một cậu bé và một hình tam giác",

@@ -67,7 +67,7 @@ Leo thế nào thì gọi là leo tốt? Adler nhìn vào người xung quanh.
 
 Theo ông, người giải được việc đời là người đi lên theo cách làm cho người khác cũng được lợi [S1].
 
-Cái gốc của lối ấy là **cảm thức cộng đồng** (social feeling). Đó là khi ta thấy mình thuộc về mọi người, và quan tâm tới họ. Có nó đi cùng, nỗ lực vươn lên nằm ở phía có ích của đời sống [S2].
+Cái gốc của lối ấy là **cảm thức cộng đồng** (social feeling). Đó là khi ta thấy mình thuộc về mọi người, và quan tâm tới họ. Có nó đi cùng, sức vươn lên mới thành có ích [S2].
 
 Giả sử từ hôm ấy, tổ sơn đi theo một trong hai lối:
 
@@ -107,7 +107,7 @@ Ai cũng nghĩ thầy có vấn đề. Nhưng giả sử ta biết ông tin đi�
 
 Bây giờ, ai đó lấy mất cái thang. Ông bảo: ông sẽ trèo bằng ghế. Lấy ghế đi, ông sẽ nhảy, sẽ bám, sẽ đu người lên [S1].
 
-Thang hay ghế chỉ là cách leo. Điều ông tin về chữ "cao" mới là chỗ dựa. Chỗ dựa còn đó thì mất cách này lại mọc ra cách khác. Khi nó đổi, thói quen mới đổi theo [S1].
+Thang hay ghế chỉ là cách leo. Ông còn tin mình phải ngồi cao mới yên tâm, thì mất cách này sẽ có cách khác. Đổi điều ông tin, thói quen mới đổi theo [S1].
 
 Vậy bảo Vinh "đừng ghen với thằng bé nữa" thì ít ích gì. Vinh cần một chỗ kê thang khác.
 
@@ -149,7 +149,7 @@ Ta mới chỉ đoán. Biết đâu Lan đang lo suất vào trường cấp ba,
 
 Có vài mảnh khớp với nghiên cứu hôm nay. Còn ý "mọi việc ta làm đều là vươn lên" thì bài chưa tìm thấy nghiên cứu nào kiểm được.
 
-**Đè người khác xuống thì có lên được không?** Có khi được, và ta nên nói thật điều này. Một nghiên cứu ở Anh hỏi 30 nhóm bạn, đội nhóm quen nhau. Người được nể và người hay lấn át đều được xem là có ảnh hưởng trong nhóm. Nhưng người hay lấn át thì ít được quý hơn [S4].
+**Đè người khác xuống thì có lên được không?** Có khi được, và ta nên nói thật điều này. Một nghiên cứu ở Anh hỏi 30 nhóm bạn, đội nhóm quen nhau. Người hay lấn át vẫn có ảnh hưởng trong nhóm, giống như người được nể. Nhưng họ ít được quý hơn [S4].
 
 **Muốn giúp hay muốn được nhìn đẹp, có khác gì không?** Có vẻ khác. Một nhóm nghiên cứu theo dõi sinh viên năm nhất ở Mỹ trong 12 tuần. Ai hay nhắm tới việc giúp bạn thì về sau bớt lo buồn. Ai hay nhắm tới việc giữ hình ảnh của mình thì lo buồn tăng lên [S6]. Nhưng người đang lo buồn cũng hay bớt nghĩ tới bạn. Vậy chưa chắc cái nào gây ra cái nào [S6].
 

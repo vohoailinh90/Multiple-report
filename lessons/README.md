@@ -13,6 +13,7 @@
 | Khác | 2026-12-28 | [A02](A02/lesson.md) | Tâm lý học cá nhân của Adler: nhìn cả con người | [A02_Tâm lý học cá nhân của Adler.pptx](A02/A02_T%C3%A2m%20l%C3%BD%20h%E1%BB%8Dc%20c%C3%A1%20nh%C3%A2n%20c%E1%BB%A7a%20Adler.pptx) |
 | Khác | 2026-12-28 | [A03](A03/lesson.md) | Cảm giác thua kém theo Adler: cái vạch trên khung cửa | [A03_Cảm giác thua kém theo Adler.pptx](A03/A03_C%E1%BA%A3m%20gi%C3%A1c%20thua%20k%C3%A9m%20theo%20Adler.pptx) |
 | Khác | 2026-12-28 | [A04](A04/lesson.md) | Mặc cảm tự ti theo Adler: vòng phấn quanh chân | [A04_Mặc cảm tự ti theo Adler.pptx](A04/A04_M%E1%BA%B7c%20c%E1%BA%A3m%20t%E1%BB%B1%20ti%20theo%20Adler.pptx) |
+| Khác | 2026-12-28 | [A05](A05/lesson.md) | Nỗ lực vươn lên theo Adler: cái thang kê vào đâu | [A05_Nỗ lực vươn lên theo Adler.pptx](A05/A05_N%E1%BB%97%20l%E1%BB%B1c%20v%C6%B0%C6%A1n%20l%C3%AAn%20theo%20Adler.pptx) |
 | Khác | 2026-12-28 | [F03](F03/lesson.md) | Id, ego và superego theo Freud | [F03_Id, ego và superego theo Freud.pptx](F03/F03_Id%2C%20ego%20v%C3%A0%20superego%20theo%20Freud.pptx) |
 | Khác | 2026-12-28 | [J02](J02/lesson.md) | Tâm lý học phân tích của Jung: phần bị bỏ quên lên tiếng | [J02_Tâm lý học phân tích của Jung.pptx](J02/J02_T%C3%A2m%20l%C3%BD%20h%E1%BB%8Dc%20ph%C3%A2n%20t%C3%ADch%20c%E1%BB%A7a%20Jung.pptx) |
 | Khác | 2026-12-28 | [J03](J03/lesson.md) | Cái tôi theo Jung: người cầm đèn trong căn nhà tối | [J03_Cái tôi theo Jung.pptx](J03/J03_C%C3%A1i%20t%C3%B4i%20theo%20Jung.pptx) |

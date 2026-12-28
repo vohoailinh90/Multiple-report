@@ -11,10 +11,10 @@
 | Khác | 2026-12-26 | [F02](F02/lesson.md) | Ý thức, tiền ý thức và vô thức theo Freud | [F02.pptx](F02/F02.pptx) |
 | Khác | 2026-12-26 | [J01](J01/lesson.md) | Cuộc đời Jung và mối quan hệ với Freud | [J01.pptx](J01/J01.pptx) |
 | Khác | 2026-12-28 | [A02](A02/lesson.md) | Tâm lý học cá nhân của Adler: nhìn cả con người | [A02.pptx](A02/A02.pptx) |
-| Khác | 2026-12-28 | [A03](A03/lesson.md) | Cảm giác thua kém theo Adler: cái vạch trên khung cửa | [A03.pptx](A03/A03.pptx) |
+| Khác | 2026-12-28 | [A03](A03/lesson.md) | Cảm giác thua kém theo Adler: cái vạch trên khung cửa | [A03_Cảm giác thua kém theo Adler.pptx](A03/A03_C%E1%BA%A3m%20gi%C3%A1c%20thua%20k%C3%A9m%20theo%20Adler.pptx) |
 | Khác | 2026-12-28 | [F03](F03/lesson.md) | Id, ego và superego theo Freud | [F03.pptx](F03/F03.pptx) |
 | Khác | 2026-12-28 | [J02](J02/lesson.md) | Tâm lý học phân tích của Jung: phần bị bỏ quên lên tiếng | [J02.pptx](J02/J02.pptx) |
-| Khác | 2026-12-28 | [J03](J03/lesson.md) | Cái tôi theo Jung: người cầm đèn trong căn nhà tối | [J03.pptx](J03/J03.pptx) |
+| Khác | 2026-12-28 | [J03](J03/lesson.md) | Cái tôi theo Jung: người cầm đèn trong căn nhà tối | [J03_Cái tôi theo Jung.pptx](J03/J03_C%C3%A1i%20t%C3%B4i%20theo%20Jung.pptx) |
 | Kỹ thuật | 2026-10-21 | [L16](L16/lesson.md) | Grok Bot: đội agent AI chạy trên máy tính đám mây | [L16.pptx](L16/L16.pptx) |
 | Kỹ thuật | 2026-10-27 | [L17](L17/lesson.md) | Urea trong AdBlue khi nóng lên: từ biuret đến cặn | [L17.pptx](L17/L17.pptx) |
 | Kỹ thuật | 2026-10-27 | [L18](L18/lesson.md) | AdBlue từ lạnh đến nóng: các pha và biến đổi từ -5°C đến 450°C | [L18.pptx](L18/L18.pptx) |

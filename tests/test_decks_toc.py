@@ -38,7 +38,7 @@ class DeckContents(unittest.TestCase):
                 continue
             checked += 1
             with self.subTest(lesson=lesson):
-                text = list(pages(folder / f"{lesson}.pptx"))
+                text = list(pages(decks.deck_path(folder)))
                 self.assertIn("Mục lục", text[1])
                 chapters = [b.split(": ", 1)[0] for b in entries[0]["bullets"]]
                 for number, (entry, page) in enumerate(zip(entries[1:], text[2:]), 3):

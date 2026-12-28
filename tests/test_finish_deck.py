@@ -43,6 +43,16 @@ class FinishDeckTests(unittest.TestCase):
         self.assertIn("S2 is not a link", found)
         self.assertNotIn("S1", found)
 
+    def test_a_finished_export_replaces_the_deck_and_takes_the_lesson_title(self):
+        folder = Path(tempfile.mkdtemp()) / "A03"
+        folder.mkdir()
+        (folder / "lesson.md").write_text("---\ntitle: Tên mới: phụ\n---\n", encoding="utf-8")
+        (folder / "A03.pptx").write_bytes(b"new")
+        (folder / "A03_Tên cũ.pptx").write_bytes(b"old")
+        self.assertEqual(fd.rename(folder / "A03.pptx").name, "A03_Tên mới.pptx")
+        self.assertEqual([p.read_bytes() for p in folder.glob("*.pptx")], [b"new"])
+        self.assertEqual(fd.rename(folder / "A03_Tên mới.pptx").read_bytes(), b"new")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -2,12 +2,13 @@
 """Which lessons still need a PowerPoint deck, and the record of each deck made.
 
 Every lesson in lessons/<id>/ has a slides.json (the approved outline). Its deck is
-lessons/<id>/<id>.pptx, built with Moda by Claude, and lessons/<id>/deck.json records the
+lessons/<id>/<id>_<short title>.pptx (deck_name; decks made before 2026-12-28 are <id>.pptx),
+built with Moda by Claude, and lessons/<id>/deck.json records the
 sha256 of the slides.json it was built from. Whether a deck is missing or stale is a
 computable question, so this script answers it rather than a model.
 
     python3 scripts/decks.py todo                     # ids whose deck is missing or older than slides.json
-    python3 scripts/decks.py record L01 --canvas cvs_...   # after saving lessons/L01/L01.pptx
+    python3 scripts/decks.py record L01 --canvas cvs_...   # after finish_deck.py
     python3 scripts/decks.py index                    # rewrite lessons/README.md (the table of lessons)
     python3 scripts/decks.py index --check            # exit 1 if lessons/README.md is out of date
 """
@@ -20,8 +21,10 @@ import hashlib
 import json
 import re
 import sys
+import unicodedata
 import zipfile
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 TOPICS = {
@@ -64,12 +67,33 @@ def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def deck_name(folder: Path) -> str:
+    """The file name that says what the deck is about: `<id>_<title up to its colon>.pptx`."""
+    title = unicodedata.normalize("NFC", front_matter(folder / "lesson.md").get("title", ""))
+    short = re.sub(r'[\\/:*?"<>|\x00-\x1f]+', " ", title.split(": ", 1)[0])
+    short = " ".join(short.split()).rstrip(". ")
+    return f"{folder.name}_{short}.pptx" if short else f"{folder.name}.pptx"
+
+
+def deck_files(folder: Path) -> list[Path]:
+    """The lesson's decks on disk: the plain `<id>.pptx` (a fresh export, or an older lesson), then the named one."""
+    plain = folder / f"{folder.name}.pptx"
+    return ([plain] if plain.is_file() else []) + sorted(folder.glob(f"{folder.name}_*.pptx"))
+
+
+def deck_path(folder: Path) -> Path:
+    """The lesson's deck, or where it would be when there is none."""
+    return next(iter(deck_files(folder)), folder / deck_name(folder))
+
+
 def deck_problem(root: Path, lesson: str) -> str | None:
     """Why this lesson's deck must be (re)built, or None when it is current."""
     folder = lessons_dir(root) / lesson
-    pptx, record = folder / f"{lesson}.pptx", folder / "deck.json"
+    pptx, record = deck_path(folder), folder / "deck.json"
     if not pptx.is_file():
         return "no .pptx"
+    if len(deck_files(folder)) > 1:
+        return "more than one .pptx: run finish_deck.py, or delete the old one"
     if pptx.read_bytes()[:4] != PPTX_MAGIC:
         return ".pptx is not a PowerPoint file"
     if not record.is_file():
@@ -101,7 +125,8 @@ def render_index(root: Path) -> str:
     rows = []
     for lesson in lesson_ids(root):
         meta = front_matter(lessons_dir(root) / lesson / "lesson.md")
-        deck = f"[{lesson}.pptx]({lesson}/{lesson}.pptx)" if deck_problem(root, lesson) is None else "chưa có"
+        name = deck_path(lessons_dir(root) / lesson).name
+        deck = f"[{name}]({lesson}/{quote(name)})" if deck_problem(root, lesson) is None else "chưa có"
         rows.append((TOPICS.get(meta.get("topic", ""), meta.get("topic", "?")), meta.get("date", ""), lesson,
                      meta.get("title", lesson), deck))
     rows.sort()
@@ -127,7 +152,9 @@ def cmd_record(root: Path, args) -> int:
     folder = lessons_dir(root) / args.id
     if not (folder / "slides.json").is_file():
         raise SystemExit(f"{folder}/slides.json not found")
-    pptx = folder / f"{args.id}.pptx"
+    pptx = deck_path(folder)
+    if len(deck_files(folder)) > 1:
+        raise SystemExit(f"{folder} has more than one .pptx: run finish_deck.py, or delete the old one")
     if not pptx.is_file() or pptx.read_bytes()[:4] != PPTX_MAGIC:
         raise SystemExit(f"{pptx} is missing or not a PowerPoint file: export the deck as PPTX first")
     outline = json.loads((folder / "slides.json").read_text(encoding="utf-8"))["slides"]

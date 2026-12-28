@@ -3,7 +3,7 @@
 
 usage: add_toc.py <lesson-id> [<lesson-id> ...]   (cần python-pptx)
 
-Deck dựng trước 2026-11-08 thiếu slide mục lục mà slides.json đã có. Script này sửa thẳng lessons/<id>/<id>.pptx:
+Deck dựng trước 2026-11-08 thiếu slide mục lục mà slides.json đã có. Script này sửa thẳng deck của bài (decks.deck_path):
 chèn slide mục lục ở trang 2 (cùng markup với gen.py), thêm nhãn 'CHƯƠNG k · tên' cho từng slide, đánh lại chân trang,
 đổi Be Vietnam Pro sang Arial, gắn liên kết cho slide nguồn, rồi ghi lại deck.json. Canvas Moda cũ không đổi theo.
 """
@@ -195,7 +195,7 @@ def set_link_theme(prs):
 
 def add_toc(lid):
     folder = ROOT / "lessons" / lid
-    pptx = folder / f"{lid}.pptx"
+    pptx = decks.deck_path(folder)
     data = json.loads((folder / "slides.json").read_text(encoding="utf-8"))
     entries, n = data["slides"], int(lid[1:])
     record = json.loads((folder / "deck.json").read_text(encoding="utf-8"))

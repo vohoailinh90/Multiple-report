@@ -50,6 +50,28 @@ class DeckTests(unittest.TestCase):
                 archive.writestr(f"ppt/slides/slide{n}.xml", "<s/>")
                 archive.writestr(f"ppt/slides/_rels/slide{n}.xml.rels", "<r/>")
 
+    def test_the_deck_name_says_what_the_lesson_is_about(self):
+        self.assertEqual(decks.deck_name(self.folder), "L01_Dopamine và động lực.pptx")
+        for title, name in (("Cảm giác thua kém theo Adler: cái vạch", "L01_Cảm giác thua kém theo Adler.pptx"),
+                            ("Vào/ra: 5", "L01_Vào ra.pptx"), ("", "L01.pptx")):
+            (self.folder / "lesson.md").write_text(f"---\ntitle: {title}\n---\n", encoding="utf-8")
+            self.assertEqual(decks.deck_name(self.folder), name)
+
+    def test_a_named_deck_is_recorded_and_linked(self):
+        self.save_pptx()
+        (self.folder / "L01.pptx").rename(self.folder / decks.deck_name(self.folder))
+        self.assertEqual(self.run_main("record", "L01", "--canvas", "cvs_1")[0], 0)
+        self.assertEqual(self.run_main("todo")[1], "")
+        self.run_main("index")
+        self.assertIn("[L01_Dopamine và động lực.pptx](L01/L01_Dopamine%20v%C3%A0%20%C4%91%E1%BB%99ng%20l%E1%BB%B1c.pptx)",
+                      (self.root / "lessons" / "README.md").read_text(encoding="utf-8"))
+
+    def test_two_decks_are_refused(self):
+        self.save_pptx()
+        shutil.copy(self.folder / "L01.pptx", self.folder / decks.deck_name(self.folder))
+        self.assertIn("more than one .pptx", self.run_main("todo")[1])
+        self.assertEqual(self.run_main("record", "L01", "--canvas", "cvs_1")[0], 1)
+
     def test_a_lesson_without_a_deck_is_listed(self):
         self.assertEqual(self.run_main("todo")[1], "L01\tno .pptx\n")
 

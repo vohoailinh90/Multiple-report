@@ -3,11 +3,12 @@
 
 usage: finish_deck.py <lesson-id> [--root DIR] [--cover-note TEXT] [--render DIR]
 
-Works in place on lessons/<id>/<id>.pptx:
+Works on the export saved as lessons/<id>/<id>.pptx (or, when there is none, on the deck already finished):
 1. body font back to Arial (scripts/pptx_fonts.py) and titles from Bricolage Grotesque to Arial bold;
 2. speaker notes from slides.json (page 1 is the cover: --cover-note, else its note is left alone);
 3. checks the page count, the fonts left and that every source of lesson.md is a link;
-4. --render: one PNG per page and sheet.png in DIR (needs soffice, pdftoppm, montage). Keep DIR outside the repo.
+4. renames it to <id>_<short title>.pptx (decks.deck_name), replacing the previous deck;
+5. --render: a PDF of the same name, one PNG per page and sheet.png in DIR (needs soffice, pdftoppm, montage). Keep DIR outside the repo.
 
 Needs python-pptx for step 2 only.
 """
@@ -21,6 +22,7 @@ import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import decks  # noqa: E402
 import pptx_fonts  # noqa: E402
 
 SLIDE = re.compile(r"ppt/slides/slide\d+\.xml")
@@ -79,6 +81,16 @@ def add_notes(path, outline, cover_note):
     deck.save(str(path))
 
 
+def rename(path):
+    """Give the finished deck the name that says what it is about, and drop the deck it replaces."""
+    target = path.with_name(decks.deck_name(path.parent))
+    path.replace(target)
+    for old in decks.deck_files(target.parent):
+        if old != target:
+            old.unlink()
+    return target
+
+
 def render(path, out):
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("s-*.png"):
@@ -98,7 +110,7 @@ def main(argv=None):
     parser.add_argument("--render", type=Path)
     args = parser.parse_args(argv)
     folder = args.root / "lessons" / args.lesson
-    path = folder / f"{args.lesson}.pptx"
+    path = decks.deck_path(folder)
     outline = json.loads((folder / "slides.json").read_text(encoding="utf-8"))
     pptx_fonts.patch(str(path))
     titles_to_arial(path)
@@ -107,6 +119,7 @@ def main(argv=None):
         print(f"{args.lesson}: " + "; ".join(found), file=sys.stderr)
         return 1
     add_notes(path, outline, args.cover_note)
+    path = rename(path)
     if args.render:
         render(path, args.render)
     print(f"{args.lesson}: finished {path}")

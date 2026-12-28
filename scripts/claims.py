@@ -69,7 +69,7 @@ def parse_stamp(value: object) -> _dt.datetime | None:
 
 
 def git(root: Path, *args: str, check: bool = True, data: bytes | None = None) -> subprocess.CompletedProcess:
-    done = subprocess.run(["git", "-C", str(root), *args], input=data, capture_output=True)
+    done = subprocess.run(["git", "-c", "core.quotePath=false", "-C", str(root), *args], input=data, capture_output=True)
     if check and done.returncode:
         raise ClaimsError(f"git {' '.join(args)} failed: {done.stderr.decode(errors='replace').strip()}")
     return done

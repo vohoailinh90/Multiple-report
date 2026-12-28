@@ -39,7 +39,8 @@ việc đó theo đúng file agent và nói rõ trong báo cáo là agent chưa 
    python3 scripts/finish_deck.py <id> --cover-note "<lời giảng cho bìa>" --render <thư mục tạm>
    ```
 
-   Script đổi mọi font về Arial, gắn ghi chú từ `slides.json`, kiểm số trang, font và liên kết nguồn, rồi xuất ảnh từng trang cùng `sheet.png`.
+   Script đổi mọi font về Arial, gắn ghi chú từ `slides.json`, kiểm số trang, font và liên kết nguồn, đổi tên file thành
+   `<id>_<tên bài>.pptx` (thay deck cũ), rồi xuất PDF cùng tên, ảnh từng trang và `sheet.png`. Gửi chủ repo đúng file PDF ấy.
    Lần đầu cần `pip install python-pptx`.
 5. **Soi.** Gọi `ppt-design` việc 2 trên ảnh đó, và một `document-expert` mới để chấm (cách giao việc và ngưỡng `ĐẠT`:
    [`viet-de-hieu.md`](viet-de-hieu.md)). Kiểm từng góp ý với bài học rồi mới sửa. Sửa trên canvas, xuất lại, chạy lại

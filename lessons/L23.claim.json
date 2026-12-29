@@ -1,7 +1,8 @@
 {
   "claimed_at": "2026-12-29T15:47:39Z",
-  "heartbeat_at": "2026-12-29T15:51:07Z",
+  "done_at": "2026-12-29T16:24:40Z",
+  "heartbeat_at": "2026-12-29T16:24:40Z",
   "id": "L23",
   "owner": "claude/cool-lovelace-ibj24x",
-  "status": "doing"
+  "status": "done"
 }

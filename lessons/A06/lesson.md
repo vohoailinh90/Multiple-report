@@ -34,7 +34,7 @@ Mọi chuyện bắt đầu ở đĩa thứ nhất: chỗ mình thấy thiếu.
 
 Với Thảo, đó là tính nhẩm. Với người khác, đó có thể là chiều cao, giọng nói, tấm bằng, hay chuyện nhà nghèo.
 
-Thấy mình thiếu như thế, Adler gọi là **cảm giác thua kém** (feeling of inferiority). Ai cũng từng có.
+Thấy mình thiếu như thế, Adler gọi là **cảm giác thua kém** (feeling of inferiority). Theo ông, ai cũng có ít nhiều [S1].
 
 **Thiếu bao nhiêu thì thấy thiếu bấy nhiêu chăng?** Theo Adler thì chưa chắc. Cảm giác ấy nặng hay nhẹ phần lớn tùy ở cách ta hiểu chỗ thiếu của mình [S2].
 
@@ -234,7 +234,7 @@ Có khi bạn tập, làm hay học tới kiệt sức, bỏ ăn, mất ngủ nh
 
 ## Nguồn tham khảo
 
-- [S1] [Alfred Adler, What Life Should Mean to You, 1931 (bản in 1933), chương II tr. 35–37 và chương III tr. 56, 58–59, Internet Archive](https://archive.org/stream/in.ernet.dli.2015.221693/2015.221693.What-Life_djvu.txt)
+- [S1] [Alfred Adler, What Life Should Mean to You, 1931 (bản in 1933), chương II tr. 35–37 và chương III tr. 51, 56, 58–59, Internet Archive](https://archive.org/stream/in.ernet.dli.2015.221693/2015.221693.What-Life_djvu.txt)
 - [S2] [Alfred Adler, Understanding Human Nature, bản dịch của W. B. Wolfe, 1927, tr. 35 và 74–76, Internet Archive](https://archive.org/stream/understandinghum00adlerich/understandinghum00adlerich_djvu.txt)
 - [S3] [Alfred Adler, The Science of Living, 1929, tr. 33, 216 và 218, Internet Archive](https://archive.org/stream/scienceofliving029053mbp/scienceofliving029053mbp_djvu.txt)
 - [S4] [Alfred Adler, Study of Organ Inferiority and Its Psychical Compensation, 1907, bản dịch của S. E. Jelliffe, 1917, tr. 22 và 56–57, Internet Archive](https://archive.org/stream/studyoforganinfe00adleuoft/studyoforganinfe00adleuoft_djvu.txt)

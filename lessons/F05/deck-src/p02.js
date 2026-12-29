@@ -1,0 +1,2 @@
+S('PAGE',2,NE,'MỤC LỤC',I,'Mục lục','','');
+['hai điều kéo ngược nhau','cất vào tủ mà không hay','tay áo thò ra ngoài','cất tạm, rồi nói ra','khớp với nghiên cứu?','nhớ, tự hỏi'].forEach((b,i)=>{const x=96+i%3*600,y=212+Math.floor(i/3)*376;R(x,y,528,330,'#D79B62',{r:20,sh:8});R(x+18,y+18,492,294,W,{r:12});E(x+476,y+150,30,30,CA,{w:4});E(x+38,y+36,100,100,[GI,CH,LO,MO,XA,TI][i]);D(x+38,y+36,100,100,''+(i+1),58);Z(x+38,y+150,450,74,TC[i+1],46,X[i+1]);Z(x+38,y+224,450,70,b,36)});

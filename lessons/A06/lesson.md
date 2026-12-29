@@ -34,9 +34,9 @@ Mọi chuyện bắt đầu ở đĩa thứ nhất: chỗ mình thấy thiếu.
 
 Với Thảo, đó là tính nhẩm. Với người khác, đó có thể là chiều cao, giọng nói, tấm bằng, hay chuyện nhà nghèo.
 
-Thấy mình thiếu như thế, Adler gọi là **cảm giác thua kém** (feeling of inferiority). Theo ông, ai cũng có ít nhiều [S1].
+Adler gọi đó là **cảm giác thua kém** (feeling of inferiority). Theo ông, ai cũng có ít nhiều [S1].
 
-**Thiếu bao nhiêu thì thấy thiếu bấy nhiêu chăng?** Theo Adler thì chưa chắc. Cảm giác ấy nặng hay nhẹ phần lớn tùy ở cách ta hiểu chỗ thiếu của mình [S2].
+**Thiếu ít thì có thấy thiếu ít không?** Theo Adler thì chưa chắc. Cảm giác ấy nặng hay nhẹ phần lớn tùy ở cách ta hiểu chỗ thiếu của mình [S2].
 
 Hãy tách hai thứ trong lòng Thảo:
 
@@ -108,7 +108,7 @@ Hai câu hỏi ấy để dành cho chính mình.
 
 ## Nhấc bớt một quả cân
 
-Lỡ lố rồi thì làm gì? Đừng ép mình thôi cố. Hãy đưa mắt trở lại việc cần làm.
+Lỡ lố rồi thì làm gì? Bạn vẫn cứ cố, nhưng đưa mắt trở lại việc cần làm.
 
 Chiều hôm đó, lần đầu sau mấy tuần, chị Sáu lại sang. Tay chị bưng rổ cam nhặt dưới gầm sạp. Thảo ngượng: "Em cộng sai chị ạ. Sai to". Chị Sáu cười: "Chị sai suốt. Thế mới phải cộng hai lần".
 
@@ -152,7 +152,7 @@ Có vài mảnh khớp với nghiên cứu hôm nay. Riêng "bù quá mức" the
 
 **Cơ thể có biết bù không?** Có, trong một số trường hợp. Người khiếm thị, nhất là từ nhỏ, có khi sờ và nghe tinh hơn người sáng mắt. Nhưng mỗi người mỗi khác, và có thay đổi lại gây bất tiện [S5].
 
-**Đổi cách, nhờ người có ích không?** Có dấu hiệu là có. Một khảo sát ở Đan Mạch hỏi hơn mười ngàn người đi làm từ 50 tuổi. Ở một số nghề, ai hay đổi cách làm hoặc nhờ đồng nghiệp thì thấy mình còn làm việc tốt hơn. Nhưng chưa biết cái nào sinh ra cái nào [S6].
+**Đổi cách, nhờ người có ích không?** Có dấu hiệu là có. Có một khảo sát ở Đan Mạch với người đi làm lớn tuổi. Ở một số nghề, ai hay đổi cách làm hoặc nhờ đồng nghiệp thì thấy mình còn làm việc tốt hơn. Nhưng chưa rõ nhờ đổi cách mà làm tốt, hay còn làm tốt nên mới đổi cách được [S6].
 
 **Bị thua thì có muốn bù bằng vẻ ngoài không?** Có thể. Một thí nghiệm nhỏ ở Trung Quốc cho 34 sinh viên chơi một trò đã sắp sẵn kết quả. Người bị thua muốn mua đồ hơn người hòa, rõ nhất là những món nói lên mình là ai [S7]. Nhưng đó mới là *muốn mua*, trong một buổi.
 
@@ -213,7 +213,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Kỹ hơn về người khiếm thị.** Các tác giả nhắc rằng nhiều nghiên cứu chọn những nhóm rất riêng, như người khiếm thị bẩm sinh. Khó tách phần nào do mất thị giác, phần nào do tập luyện lâu năm. Có cái giá nữa: người đọc chữ nổi giỏi bằng nhiều ngón tay đôi khi nhầm ngón nào vừa bị chạm [S5].
 
-**Kỹ hơn về khảo sát Đan Mạch.** Mối liên hệ ấy rõ ở người làm văn phòng và người làm việc với con người. Ở nhóm sản xuất, tự mình đổi cách hay nhờ người thì chưa thấy liên hệ rõ. Khảo sát chỉ hỏi một lần, và người trả lời tự chấm sức làm việc của mình [S6].
+**Kỹ hơn về khảo sát Đan Mạch.** Khảo sát này hỏi hơn mười ngàn người từ 50 tuổi. Mối liên hệ ấy rõ ở người làm văn phòng và người làm việc với con người. Ở nhóm sản xuất, tự mình đổi cách hay nhờ người thì chưa thấy liên hệ rõ. Khảo sát chỉ hỏi một lần, và người trả lời tự chấm sức làm việc của mình [S6].
 
 **Khi kết quả lúc có lúc không.** Một thí nghiệm ở Mỹ cho 168 đàn ông làm bài kiểm tra, rồi báo kết quả giả. Ai bị báo là "thiếu nam tính" thì sau đó thích súng hơn, dù kết quả còn tùy cách lọc dữ liệu. Nhóm nghiên cứu làm lại trên mạng với 580 người thì không thấy gì rõ rệt. Họ ngờ rằng người tham gia lần sau đã quen với các thí nghiệm nên không tin kết quả giả [S8]. Vậy chuyện "bị chạm tự ái thì bù bằng vẻ mạnh mẽ" còn phải kiểm thêm.
 

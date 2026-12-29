@@ -44,7 +44,8 @@
         "Tối nào cũng tập cộng",
         "Nửa năm sau",
         "Chị Sáu đang cộng, Thảo chen vào đọc",
-        "Thảo: “Khỏi. Tôi có sai bao giờ đâu.”"
+        "Thảo: “Khỏi. Tôi có sai bao giờ đâu.”",
+        "Một sáng đông khách, Thảo thêm quả cân thứ ba. Cân đổ, cam lăn."
       ],
       "notes": "Từ hôm bị chê, tối nào Thảo cũng tập cộng. Nửa năm sau, Thảo tính nhanh nhất dãy. Chỗ yếu coi như đã bù được. Vậy mà lòng vẫn chưa yên. Chị Sáu sạp bên đang cộng, Thảo chen vào đọc số trước. Khách đưa máy tính, Thảo gạt đi: “Khỏi. Tôi có sai bao giờ đâu”. Một sáng đông khách, Thảo vừa đọc số vừa đặt quả cân: một quả, hai quả, rồi ba quả. Cái cân nghiêng hẳn. Đĩa cam đổ, cam lăn khắp lối đi. Đó là hình ở trang bìa."
     },
@@ -59,7 +60,7 @@
       ],
       "bullets": [
         "Bác sĩ Alfred Adler cũng dùng hình này [S2].",
-        "Đĩa này: chỗ mình thấy thiếu. Đĩa kia: những gì mình thêm vào.",
+        "Cam: chỗ mình thấy thiếu. Quả cân: thứ mình thêm vào.",
         "HỤT: mình thấy thiếu một chỗ",
         "BÙ: mình thêm vào cho cân",
         "LỐ: cân rồi vẫn thêm, tới khi đổ"
@@ -160,13 +161,13 @@
         "S2"
       ],
       "bullets": [
-        "“Mình không bao giờ được sai.” Ai làm nổi?",
-        "“Mình phải tính nhanh nhất dãy.”",
         "“Mình phải trả đúng tiền.” Làm được",
+        "“Mình phải tính nhanh nhất dãy.”",
+        "“Mình không bao giờ được sai.” Ai làm nổi?",
         "Bù quá mức (overcompensation)",
         "Adler: sợ chẳng bao giờ bù nổi, nên đòi cán cân nghiêng hẳn về phía mình [S2]."
       ],
-      "notes": "Đọc ba câu từ dưới lên. Lúc đầu, Thảo tự nhủ phải trả đúng tiền. Câu này làm được. Rồi Thảo đòi mình phải tính nhanh nhất dãy. Rồi tới câu “mình không bao giờ được sai”. Câu này thì ai làm nổi? Adler tả đúng chỗ ấy: có người thấy mình kém tới mức sợ rằng sẽ chẳng bao giờ bù nổi. Với họ, cân bằng là chưa đủ, cán cân phải nghiêng hẳn về phía mình. Ông gọi đó là bù quá mức. Trong bài, ta gọi tắt là lố."
+      "notes": "Đọc ba câu từ trên xuống. Lúc đầu, Thảo tự nhủ phải trả đúng tiền. Câu này làm được. Rồi Thảo đòi mình phải tính nhanh nhất dãy. Rồi tới câu “mình không bao giờ được sai”. Câu này thì ai làm nổi? Adler tả đúng chỗ ấy: có người thấy mình kém tới mức sợ rằng sẽ chẳng bao giờ bù nổi. Với họ, cân bằng là chưa đủ, cán cân phải nghiêng hẳn về phía mình. Ông gọi đó là bù quá mức. Trong bài, ta gọi tắt là lố."
     },
     {
       "title": "Không chịu bấm máy, Thảo mất gì?",
@@ -182,7 +183,7 @@
         "Thảo: “Hai trăm tám. Khỏi bấm.”",
         "Đúng ra 320 ngàn.",
         "Dấu hiệu Adler kể [S2]: gắng sức khác thường, vội, thiếu kiên nhẫn, chẳng để ý tới ai",
-        "Cái giá: mất 40 ngàn, một rổ cam dập, chị Sáu thôi sang chơi"
+        "Cái giá: mất 40 ngàn; cân đổ, dập cả rổ cam, chị Sáu thôi sang chơi"
       ],
       "notes": "Sáng hôm đổ cam, có chị khách mua một lúc sáu món. Chị chìa điện thoại hỏi có cần bấm máy không. Thảo đáp ngay: “Hai trăm tám. Khỏi bấm”. Về nhà cộng lại, đúng ra là ba trăm hai. Thảo mất bốn mươi ngàn và một rổ cam dập. Còn chị Sáu, từ hôm bị chen vào đọc số, đã thôi sang chơi. Thảo tính đã đủ giỏi để bán hàng từ lâu. Nhưng Thảo vẫn đặt thêm quả cân cho chỗ hụt mình thấy, nên thêm bao nhiêu cũng chưa yên."
     },
@@ -291,7 +292,7 @@
         "BÙ: Ngồi gần, nhờ nói chậm.",
         "LỐ: Nói át cả bàn, mất luôn chuyện của con cháu.",
         "Ta mới chỉ đoán. Phải hỏi ông mới biết. Tai kém thì nên đi khám trước.",
-        "“Bố nghe không rõ, con nói lại đi.”"
+        "Ông có thể thử nói: “Bố nghe không rõ, con nói lại đi.”"
       ],
       "notes": "Đây là một cách trả lời. Hụt: tai nghe kém là thật, còn “tụi nó coi mình lẩm cẩm” là điều ông có thể đang nghĩ. Bù: ngồi gần và nhờ nói chậm đều giúp ông nghe được. Lố: nói mãi thì khỏi phải nghe, nên khỏi lộ, nhưng cũng mất luôn câu chuyện của con cháu. Quả cân cần nhấc ra có lẽ là câu “không được để lộ”. Ông có thể thử nói câu trong bong bóng xanh. Nhưng ta mới chỉ đoán. Phải hỏi ông mới biết, và tai kém thì nên đi khám trước."
     },
@@ -308,7 +309,7 @@
       ],
       "bullets": [
         "Cơ thể có biết bù không? Có khi được. Người khiếm thị có khi sờ, nghe tinh hơn. Mỗi người mỗi khác [S5].",
-        "Đổi cách, nhờ người có ích không? Có dấu hiệu. Khảo sát Đan Mạch: có, ở vài nghề. Chưa biết cái nào sinh ra cái nào [S6].",
+        "Đổi cách, nhờ người có ích không? Có dấu hiệu. Khảo sát Đan Mạch: có, ở vài nghề. Chưa rõ vì sao [S6].",
         "Thua thì muốn bù bằng vẻ ngoài? Có thể. 34 sinh viên: thua thì muốn mua đồ hơn. Mới chỉ là “muốn” [S7]."
       ],
       "notes": "Người khiếm thị, nhất là từ nhỏ, có khi sờ và nghe tinh hơn người sáng mắt. Nhưng mỗi người mỗi khác, và có thay đổi lại gây bất tiện. Khảo sát ở Đan Mạch hỏi hơn mười ngàn người đi làm từ 50 tuổi. Ở một số nghề, ai hay đổi cách làm hoặc nhờ đồng nghiệp thì thấy mình còn làm việc tốt hơn. Thí nghiệm ở Trung Quốc cho 34 sinh viên chơi một trò đã sắp sẵn kết quả. Người bị thua muốn mua đồ hơn người hòa, nhưng đó mới là muốn mua, trong một buổi."
@@ -371,7 +372,7 @@
         "Nhờ chị Sáu cộng lại có là bù? Phải. Đổi cách cũng vậy.",
         "Sao có người bù mãi vẫn chưa đủ? Vì sợ chẳng bao giờ bù nổi.",
         "Học ngoại ngữ ngày ba tiếng là lố? Chưa biết. Hỏi xem có dừng được không.",
-        "Đã chứng minh “bù quá mức” chưa? Chưa. Mới chạm từng mảnh."
+        "Đã chứng minh “bù quá mức” chưa? Chưa. Chưa thấy ai đo thẳng."
       ],
       "notes": "Lấy tay che cột bên phải, tự trả lời, rồi mở ra so. Trả lời khác chữ mà đúng ý là được. Câu một: nhớ quả cam nhỏ và quả cam to. Câu hai: bù đâu chỉ là tập cho giỏi. Câu ba: nhớ cái cân nghiêng hẳn về một phía. Câu bốn dễ sai nhất, vì ta hay đoán theo số giờ. Có khi anh Lâm chỉ thích học. Câu năm: cả chuỗi Hụt, Bù, Lố là cách bài sắp xếp ý của Adler. Câu nào quên, hãy lật lại đúng trang có hình đó."
     },

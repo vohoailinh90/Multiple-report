@@ -1,0 +1,61 @@
+{
+  "id": "F06",
+  "title": "Dồn nén và ký ức theo Freud: vị khách bị đẩy ra cửa",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Đẩy: mời khách ra khỏi phòng",
+    "Giữ: phải có người canh cửa",
+    "Gõ: khách chưa chịu về",
+    "Bốn kiểu không nhớ",
+    "Ký ức không phải cuộn phim",
+    "Thử với một chuyện khác",
+    "Cách nhìn này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.freudedition.net/werke/die-verdrangung/druckschrift",
+    "https://psychclassics.yorku.ca/Freud/Origin/origin2.htm",
+    "https://doi.org/10.1038/35066572",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6826861/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5248593/"
+  ],
+  "key_terms": [
+    "dồn nén",
+    "chống cự",
+    "vật thay thế",
+    "ký ức sai"
+  ],
+  "min_words": 2000,
+  "max_words": 3500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Đẩy: mời khách ra khỏi phòng",
+    "Giữ: phải có người canh cửa",
+    "Bốn kiểu không nhớ",
+    "Thử với một chuyện khác",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 22,
+    "max": 28
+  }
+}

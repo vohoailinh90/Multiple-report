@@ -1,7 +1,8 @@
 {
   "claimed_at": "2026-12-29T21:29:40Z",
-  "heartbeat_at": "2026-12-29T21:29:40Z",
+  "done_at": "2026-12-29T21:47:32Z",
+  "heartbeat_at": "2026-12-29T21:47:32Z",
   "id": "F10",
   "owner": "claude/adoring-einstein-gcvk8v",
-  "status": "doing"
+  "status": "done"
 }

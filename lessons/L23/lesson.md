@@ -21,7 +21,7 @@ Bài này trả lời bằng bốn việc, và bạn sẽ tự tay làm cả b�
 - **Nếm:** xem từng bản, chọn một.
 - **Gộp:** đưa bản được chọn vào trang chính.
 
-Orca là ứng dụng giúp làm bốn việc ấy trong một cửa sổ. Muốn làm theo, bạn cần một máy tính có mạng và một gói Claude trả phí, hoặc trợ lý AI khác mà bạn đã có. Chỉ đọc cho biết cũng được. Lan và quán chè là do bài đặt ra.
+Orca là ứng dụng giúp làm bốn việc ấy trong một cửa sổ. Muốn làm theo, bạn cần một máy tính có mạng và một gói Claude trả phí. Người đăng ký phải từ 18 tuổi [S17], nên bạn nhỏ hơn thì cần người lớn làm cùng. Chỉ đọc cho biết cũng được. Lan và quán chè là do bài đặt ra.
 
 ## Hai người nêm một nồi chè
 
@@ -40,7 +40,7 @@ Chỗ làm riêng ấy có tên là **worktree**. Đó là một thư mục khá
 Worktree là tính năng của Git. Git là phần mềm miễn phí, ghi nhớ các lần sửa của một dự án. Bạn cần biết thêm hai từ của Git:
 
 - **Commit:** một lần bấm lưu có ghi chú, như chụp ảnh nồi chè lúc này.
-- **Nhánh** (branch): tên của một bản đang làm. Mỗi bếp có một nhánh.
+- **Nhánh** (branch): tên của bản đang nấu trong bếp. Worktree là căn bếp, nhánh là tên gọi của bản ấy.
 
 Bản chính của trang nằm ở nhánh chính, thường tên là `main`.
 
@@ -63,11 +63,11 @@ Orca miễn phí và có mã nguồn mở, chạy trên macOS, Windows và Linux
 
 ## Chuẩn bị đồ nghề
 
-Từ đây bạn làm thật. Hãy mở bài này **trên máy tính** để chép được các dòng lệnh. Tên nút trong bài lấy từ tài liệu và mã nguồn Orca ngày 29/12/2026. Người viết chưa bấm thử trên ứng dụng. Nút trên máy bạn khác tên thì tìm nút có nghĩa gần nhất.
+Từ đây bạn làm thật. Hãy mở bài này **trên máy tính** để chép được các dòng lệnh. Tên nút trong bài lấy từ tài liệu và mã nguồn Orca ngày 29/12/2026, người viết chưa bấm thử. Nút trên máy bạn khác tên thì tìm nút có nghĩa gần nhất.
 
 Bài dùng Claude Code làm agent.
 
-**1. Có tài khoản Claude.** Claude Code cần gói trả phí [S11]. Đăng ký trước tại [claude.com/pricing](https://claude.com/pricing). Gói rẻ nhất có Claude Code là đủ để tập. Hai agent cùng chạy thì hao lượt dùng hơn một agent [S12].
+**1. Có tài khoản Claude.** Claude Code cần gói trả phí [S11]. Gói rẻ nhất có Claude Code là đủ để tập: [claude.com/pricing](https://claude.com/pricing). **Người đăng ký phải từ 18 tuổi** [S17]. Bạn chưa đủ tuổi thì nhờ người lớn đứng máy bằng tài khoản của họ. Bạn ngồi cạnh, cùng ra đề và cùng nếm. Hai agent cùng chạy thì hao lượt dùng hơn một agent [S12].
 
 **2. Mở terminal.** Terminal là cửa sổ để gõ lệnh cho máy. Trên Windows, bấm nút Start, gõ `PowerShell`, bấm Enter. Trên Mac, bấm `Cmd` + phím cách, gõ `Terminal`, bấm Enter. *Thấy con trỏ nhấp nháy là được.*
 
@@ -77,7 +77,7 @@ Bài dùng Claude Code làm agent.
 git --version
 ```
 
-*Hiện một số phiên bản là được.* Trên Mac, nếu chưa có Git, máy sẽ hỏi bạn có muốn cài không [S10].
+*Hiện một số phiên bản là được.* Trên Mac, nếu chưa có Git, máy sẽ hỏi có cài không [S10]. Đồng ý, chờ cài xong, rồi gõ lại lệnh trên.
 
 Cho Git biết tên bạn. Gõ từng dòng, thay chữ trong dấu nháy:
 
@@ -132,7 +132,7 @@ Mở `Settings` ở cột trái, chọn `Agents`, tìm mục `Permissions`. Ch�
 Tạo một tệp index.html: trang giới thiệu quán chè Cô Ba. Có tên quán, địa chỉ và giờ mở cửa, bịa cũng được. Chỉ dùng một tệp, chữ tiếng Việt có dấu.
 ```
 
-5. Agent dừng lại hỏi. Nó xin tạo hay sửa `index.html` thì bấm `Allow` (cho phép). Nó xin xóa, hay đụng tệp khác, thì bấm `Deny` (từ chối) rồi hỏi nó vì sao. Đừng bấm `Allow for this session`, vì từ đó nó thôi hỏi. *Làm xong, cột phải có tệp index.html.*
+5. Agent dừng lại hỏi. Nó xin tạo hay sửa `index.html` thì bấm `Allow` (cho phép). Nó xin xóa, hay đụng tệp khác, thì bấm `Deny` (từ chối) rồi hỏi nó vì sao. Gặp lệnh bạn không hiểu cũng bấm `Deny`, rồi hỏi lệnh ấy làm gì. Đừng bấm `Allow for this session`, vì từ đó nó thôi hỏi. *Làm xong, cột phải có tệp index.html.*
 6. Bấm chuột phải vào tệp ấy, chọn `Open in Orca Browser`. *Trang của quán hiện ra.*
 7. Commit để các bếp mới có trang này. Mở `Source Control` (nơi quản lý các lần sửa) ở cột phải. Bấm `Stage All` để chọn mọi tệp vừa sửa. Gõ ghi chú "Trang đầu tiên", bấm `Commit` [S7]. *Danh sách thay đổi trống trở lại.*
 
@@ -157,7 +157,7 @@ Thêm bảng giá 5 món chè vào index.html, giá bịa cũng được. Chữ 
 
 Đề giống nhau thì mới so được. Một đề tốt nói rõ ba điều: làm gì, làm ở tệp nào, và không được đụng vào đâu.
 
-Giờ nhìn cột trái. Vòng xoay là đang làm. Thấy dấu hỏi vàng thì bấm vào, đọc câu hỏi và trả lời. Khi cả hai cùng có chấm xanh, bạn sang bước 3.
+Giờ nhìn cột trái. Vòng xoay là đang làm. Thấy dấu hỏi vàng thì bấm vào, trả lời như lúc dựng trang gốc: sửa `index.html` thì `Allow`. Khi cả hai cùng có chấm xanh, bạn sang bước 3.
 
 ## Bước 3: Nếm rồi chọn
 
@@ -195,7 +195,7 @@ Máy hiện ra danh sách kiểu như sau:
 * main
 ```
 
-Dấu `*` chỉ nơi bạn đang đứng. *Nó phải nằm cạnh `main` hoặc `master`.* Hãy tìm tên có chữ `bang-gia-2`. Có máy hiện thêm tên bạn ở trước, như `lan/`. Dấu `+` ở đầu dòng không thuộc về tên.
+Tìm tên có chữ `bang-gia-2`. Chép cả phần đứng trước, như `lan/`, nhưng bỏ dấu `+`. Dấu `*` chỉ nơi bạn đang đứng. *Nó phải nằm cạnh `main` hoặc `master`.*
 
 4. Gõ lệnh gộp. Thay chữ `TEN-NHANH` bằng cái tên vừa thấy:
 
@@ -207,7 +207,7 @@ Với danh sách ở trên, Lan gõ `git merge lan/bang-gia-2`. *Máy hiện ch�
 
 5. Mở lại `index.html` ở bếp chính. *Bảng giá đã nằm trong trang của quán.* Xong việc!
 
-**Dọn bếp.** Bấm chuột phải vào `bang-gia-1`, chọn mục xóa (`Delete`). Bếp này chưa commit, nên Orca báo phần chưa commit sẽ mất (`will be lost`). Chắc chắn bỏ thì đồng ý xóa. Làm tương tự với `bang-gia-2`. *Cột trái chỉ còn bếp chính.* Phần đã gộp vẫn nằm yên trong đó.
+**Dọn bếp.** Bấm chuột phải vào `bang-gia-1`, chọn mục xóa (`Delete`). Bếp này chưa commit, nên Orca báo phần chưa commit sẽ mất (`will be lost`). Chắc chắn bỏ thì đồng ý xóa. Làm tương tự với `bang-gia-2`, bếp này có thể không hiện lời báo ấy. *Cột trái chỉ còn bếp chính.* Phần đã gộp vẫn nằm yên trong đó.
 
 Trang này mới ở trên máy bạn. Đưa lên mạng cho khách xem là một việc khác.
 
@@ -215,13 +215,14 @@ Trang này mới ở trên máy bạn. Đưa lên mạng cho khách xem là mộ
 
 | Bạn thấy | Thử làm |
 |---|---|
-| Gõ `claude`, máy báo không nhận ra lệnh | Đóng terminal, mở cái mới, gõ lại. Vẫn lỗi thì xem mục gỡ lỗi của [trang hướng dẫn](https://code.claude.com/docs/en/terminal-guide) [S16] |
-| Gõ `git`, máy báo không nhận ra lệnh | Đóng terminal, mở cái mới. Vẫn lỗi thì cài lại Git |
+| Gõ `claude` hay `git`, máy báo không nhận ra lệnh | Đóng terminal, mở cái mới, gõ lại. Vẫn lỗi thì cài lại Git, hoặc xem [trang hướng dẫn](https://code.claude.com/docs/en/terminal-guide) của Claude Code [S16] |
 | Orca không hiện Claude Code | Vào `Settings` → `Agents`, bấm `Refresh` [S1] |
 | Tạo dự án báo thiếu tên tác giả (`Git author identity`) | Làm lại hai lệnh `git config` ở phần chuẩn bị |
 | Bếp mới không có `index.html` | Trang gốc chưa commit. Về bếp chính, commit, rồi tạo bếp mới |
+| Dấu `*` không nằm cạnh `main` hay `master` | Bấm lại vào dòng có hình ngôi nhà, mở `New Terminal` mới |
 | Lệnh gộp báo `not something we can merge` | Sai tên nhánh. Gõ `git branch`, chép lại cho đúng |
 | Lệnh gộp báo `Already up to date` | Bếp được chọn chưa commit. Vào đó commit rồi gộp lại |
+| Agent báo hết lượt dùng | Chờ đến giờ nó báo, rồi làm tiếp |
 
 Vẫn kẹt? Hãy chép nguyên câu báo lỗi, dán cho agent và hỏi: "Lỗi này nghĩa là gì?".
 
@@ -308,3 +309,4 @@ Muốn xóa thì dùng `git worktree remove ../bang-gia-3`. Claude Code cũng t�
 - [S14] [Orca, Race three agents on the same task, tài liệu chính thức, 2026](https://orca.dev/docs/recipes/parallel-agents)
 - [S15] [Orca, Privacy & Telemetry, tài liệu chính thức, 2026](https://orca.dev/docs/telemetry)
 - [S16] [Anthropic, Terminal guide for new users, 2026](https://code.claude.com/docs/en/terminal-guide)
+- [S17] [Anthropic, Consumer Terms of Service, mục Minimum age](https://www.anthropic.com/legal/consumer-terms)

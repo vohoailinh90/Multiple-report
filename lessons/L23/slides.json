@@ -108,16 +108,17 @@
       "tone": "light",
       "sources": [
         "S11",
-        "S12"
+        "S12",
+        "S17"
       ],
       "bullets": [
         "1. Gói Claude trả phí: claude.com/pricing",
-        "Gói rẻ nhất có Claude Code là đủ. Hai agent hao lượt hơn một agent [S12].",
+        "Phải từ 18 tuổi [S17]. Nhỏ hơn thì nhờ người lớn đứng máy. Gói rẻ nhất có Claude Code là đủ. Hai agent hao lượt hơn [S12].",
         "2. Terminal: cửa sổ để gõ lệnh",
         "Windows: Start, gõ PowerShell, Enter. Mac: Cmd + phím cách, gõ Terminal, Enter",
         "Thấy gì là đúng: con trỏ nhấp nháy"
       ],
-      "notes": "Từ đây bạn làm thật, nên hãy mở bài trên máy tính để chép được các dòng lệnh. Bài dùng Claude Code làm agent, và Claude Code cần gói trả phí [S11]. Đăng ký tài khoản trước rồi hãy đi tiếp. Nếu đã có trợ lý AI khác, bạn vẫn dùng được, nhưng phần cài sẽ khác. Terminal nghe lạ nhưng chỉ là một cửa sổ để gõ chữ: bạn gõ một dòng, bấm Enter, máy làm theo. Mở thử một lần cho quen, thấy con trỏ nhấp nháy là được. Cứ để cửa sổ ấy mở, trang sau sẽ dùng."
+      "notes": "Từ đây bạn làm thật, nên hãy mở bài trên máy tính để chép được các dòng lệnh. Bài dùng Claude Code làm agent, và Claude Code cần gói trả phí [S11]. Người đăng ký phải từ 18 tuổi [S17]. Bạn chưa đủ tuổi thì nhờ người lớn đứng máy bằng tài khoản của họ, còn bạn ngồi cạnh, cùng ra đề và cùng nếm. Terminal nghe lạ nhưng chỉ là một cửa sổ để gõ chữ: bạn gõ một dòng, bấm Enter, máy làm theo. Mở thử một lần cho quen, thấy con trỏ nhấp nháy là được. Cứ để cửa sổ ấy mở, trang sau sẽ dùng."
     },
     {
       "title": "Cài Git, rồi cho Git biết tên bạn",
@@ -137,7 +138,7 @@
         "git config --global user.email \"lan@example.com\"",
         "Thấy gì là đúng: không hiện gì cả"
       ],
-      "notes": "Trên Windows, tải bộ cài có chữ Setup ở đầu trang của Git. Mở ra, không cần đổi lựa chọn nào, cứ bấm nút đi tiếp cho đến hết [S16]. Trên Mac, nếu chưa có Git, máy sẽ hỏi bạn có muốn cài không [S10]. Cài xong phải đóng terminal rồi mở lại, vì cửa sổ cũ chưa biết có Git. Hai dòng ở bước 3 cho Git biết tên và email để ghi vào mỗi lần commit. Giữ nguyên dấu nháy, chỉ thay chữ bên trong. Không hiện gì cả nghĩa là máy đã nhận, không phải là hỏng."
+      "notes": "Trên Windows, tải bộ cài có chữ Setup ở đầu trang của Git. Mở ra, không cần đổi lựa chọn nào, cứ bấm nút đi tiếp cho đến hết [S16]. Trên Mac, nếu chưa có Git, máy sẽ hỏi có cài không [S10]; đồng ý, chờ cài xong rồi gõ lại lệnh. Cài xong phải đóng terminal rồi mở lại, vì cửa sổ cũ chưa biết có Git. Hai dòng ở bước 3 cho Git biết tên và email để ghi vào mỗi lần commit. Giữ nguyên dấu nháy, chỉ thay chữ bên trong. Không hiện gì cả nghĩa là máy đã nhận, không phải là hỏng."
     },
     {
       "title": "Cài Claude Code rồi đăng nhập",
@@ -151,7 +152,7 @@
       "bullets": [
         "1. Dán dòng của máy bạn, bấm Enter. Windows: irm https://claude.ai/install.ps1 | iex",
         "Mac, Linux: curl -fsSL https://claude.ai/install.sh | bash",
-        "Thấy gì là đúng: hiện “Claude Code successfully installed!”",
+        "Thấy gì là đúng: chờ một lúc, hiện “Claude Code successfully installed!”",
         "2. Mở terminal mới, gõ: claude. 3. Đăng nhập",
         "Thấy gì là đúng: có ô để gõ câu hỏi. Gõ /exit để thoát."
       ],
@@ -170,9 +171,9 @@
         "1. Tải và cài: orca.dev/download",
         "2. Chọn agent: Claude Code",
         "3. Chọn kiểu: Chat",
-        "4. Yolo mode: tắt (làm mà không hỏi)",
+        "4. Tắt Yolo mode. Yolo: làm mà không hỏi",
         "Thấy gì là đúng: có nút Add project",
-        "Tên nút lấy từ tài liệu ngày 29/12/2026, người viết chưa bấm thử trên ứng dụng."
+        "Tên nút theo tài liệu ngày 29/12/2026, người viết chưa bấm thử. Khác tên? Tìm nút có nghĩa gần nhất."
       ],
       "notes": "Vào trang tải của Orca, chọn bản cho máy của bạn, mở tệp vừa tải và cài. Lần đầu mở, Orca hỏi bạn dùng agent nào. Chọn Claude Code, kiểu Chat, để nói chuyện với agent như nhắn tin. Thấy Yolo mode thì tắt đi, vì đó là chế độ cho agent làm mà không hỏi. Các cửa sổ trong bài đều là hình phác, không phải ảnh chụp. Tên nút lấy từ tài liệu và mã nguồn Orca ngày 29/12/2026, người viết chưa bấm thử. Nút trên máy bạn khác tên thì tìm nút có nghĩa gần nhất."
     },
@@ -219,7 +220,7 @@
       "bullets": [
         "1. Bếp chính. 2. Dấu +. 3. Claude Code",
         "4. Tạo một tệp index.html: trang giới thiệu quán chè Cô Ba. Có tên quán, địa chỉ và giờ mở cửa, bịa cũng được. Chỉ dùng một tệp, chữ tiếng Việt có dấu.",
-        "5. Enter",
+        "5. Phím Enter",
         "Thấy gì là đúng: agent dừng lại hỏi bạn"
       ],
       "notes": "Cửa sổ Orca có ba phần. Cột trái là các bếp, ở giữa là chỗ nói chuyện với agent, cột phải là các tệp. Bấm vào bếp chính trước, để agent làm đúng chỗ. Dấu cộng nằm trên thanh thẻ ở giữa; bấm vào đó rồi chọn Claude Code. Chép nguyên văn đề trong khung xanh, dán vào ô chat rồi bấm Enter. Địa chỉ và giờ mở cửa cho agent bịa cũng được, vì đây chỉ là trang để tập. Agent sẽ dừng lại hỏi trước khi tạo tệp; trang sau nói cách trả lời."
@@ -233,11 +234,11 @@
       "sources": [],
       "bullets": [
         "Tạo hay sửa index.html: Allow, cho phép",
-        "Xóa, hay đụng tệp khác: Deny, từ chối, rồi hỏi nó vì sao",
+        "Xóa, đụng tệp khác, lệnh bạn không hiểu: Deny, từ chối, rồi hỏi nó vì sao",
         "Đừng bấm Allow for this session. Từ đó nó thôi hỏi bạn.",
         "Thấy gì là đúng: cột phải có tệp index.html"
       ],
-      "notes": "Mỗi lần agent dừng lại hỏi, hãy nhìn xem nó muốn làm gì với tệp nào. Đề của ta chỉ cần một tệp index.html, nên nó xin tạo hay sửa tệp ấy thì bấm Allow. Nó xin xóa, hay đụng tới tệp khác, thì bấm Deny rồi gõ hỏi nó vì sao cần làm vậy. Có một nút dễ bấm nhầm là Allow for this session. Bấm nút đó thì agent thôi hỏi trong suốt lần làm việc này. Làm xong, cột bên phải có tệp index.html. Cách chọn này dùng lại y nguyên ở các bước sau."
+      "notes": "Mỗi lần agent dừng lại hỏi, hãy nhìn xem nó muốn làm gì với tệp nào. Đề của ta chỉ cần một tệp index.html, nên nó xin tạo hay sửa tệp ấy thì bấm Allow. Nó xin xóa, hay đụng tới tệp khác, thì bấm Deny rồi gõ hỏi nó vì sao cần làm vậy. Gặp lệnh bạn không hiểu cũng bấm Deny, rồi hỏi lệnh ấy làm gì. Có một nút dễ bấm nhầm là Allow for this session. Bấm nút đó thì agent thôi hỏi trong suốt lần làm việc này. Làm xong, cột bên phải có tệp index.html. Cách chọn này dùng lại y nguyên ở các bước sau."
     },
     {
       "title": "Commit để bếp mới có trang này",
@@ -253,7 +254,7 @@
         "2. Source Control. 3. Stage All: chọn hết",
         "4. Ghi chú “Trang đầu tiên”",
         "5. Commit",
-        "Thấy gì là đúng: danh sách thay đổi trống trở lại"
+        "Thấy gì là đúng: trang quán hiện ra. Commit xong, danh sách trống"
       ],
       "notes": "Trước hết xem trang vừa làm: bấm chuột phải vào index.html ở cột phải, chọn Open in Orca Browser, trang của quán sẽ hiện ra. Sau đó commit, tức là chụp ảnh nồi chè. Source Control ở cột phải là nơi quản lý các lần sửa. Stage All là chọn mọi tệp vừa sửa. Gõ ghi chú Trang đầu tiên rồi bấm Commit. Danh sách thay đổi trống trở lại nghĩa là đã lưu xong. Đừng bỏ qua trang này: chưa commit thì hai bếp mới ở bước sau sẽ không có index.html."
     },
@@ -334,7 +335,7 @@
         "2. Ghi chú “Thêm bảng giá”. 3. Commit",
         "4. Bếp chính",
         "5. Dấu +. 6. New Terminal",
-        "Thấy gì là đúng: danh sách thay đổi trống trở lại"
+        "Thấy gì là đúng: sau nút 3, danh sách trống. Sau nút 6, có chỗ gõ lệnh"
       ],
       "notes": "Gộp, tiếng Anh là merge, là đưa bản được chọn vào trang chính. Muốn gộp, bản ấy phải được commit trước. Vào bếp bang-gia-2, mở Source Control, bấm Stage All, gõ ghi chú Thêm bảng giá, rồi bấm Commit. Danh sách thay đổi trống trở lại là được. Sau đó bấm về bếp chính, dòng có hình ngôi nhà. Bấm dấu cộng trên thanh thẻ, lần này chọn New Terminal thay vì Claude Code. Một ô gõ lệnh hiện ra ngay trong Orca. Nếu bạn chọn bản kia, hãy đổi số 2 thành số 1 ở mọi chỗ."
     },
@@ -347,7 +348,7 @@
       "sources": [],
       "bullets": [
         "1. git branch",
-        "Dấu + không thuộc về tên. Tìm tên có chữ bang-gia-2: + lan/bang-gia-2",
+        "Dấu + không thuộc về tên. Tìm bang-gia-2, chép cả phần lan/ ở trước: lan/bang-gia-2",
         "Dấu * chỉ nơi bạn đứng: phải là main hoặc master",
         "2. git merge TEN-NHANH. Thay TEN-NHANH bằng tên ấy",
         "Lan gõ: git merge lan/bang-gia-2",
@@ -363,8 +364,8 @@
       "tone": "dark",
       "sources": [],
       "bullets": [
-        "1. Bấm chuột phải: Delete",
-        "2. Đồng ý xóa",
+        "1. Bếp chính có bảng giá chưa?",
+        "2. Bấm chuột phải vào tên bếp. 3. Delete rồi đồng ý xóa",
         "Báo will be lost: phần chưa commit sẽ mất.",
         "Bếp chính: đã có bảng giá",
         "Thấy gì là đúng: cột trái chỉ còn bếp chính"
@@ -384,12 +385,12 @@
       "bullets": [
         "claude, git không nhận ra lệnh: mở terminal mới, gõ lại",
         "Orca không hiện Claude Code: Settings → Agents → Refresh [S1]",
-        "Git author identity: làm lại hai lệnh git config",
-        "Bếp mới không có index.html: về bếp chính commit, tạo bếp mới",
+        "Git author identity: làm lại hai lệnh git config. Agent báo hết lượt dùng: chờ đến giờ nó báo, làm tiếp",
+        "Bếp mới không có index.html: về bếp chính commit, tạo bếp mới. Dấu * không cạnh main, master: bấm lại hình ngôi nhà, New Terminal",
         "not something we can merge: chép lại tên từ git branch. Already up to date: commit ở bếp được chọn, gộp lại",
         "Vẫn kẹt? Dán nguyên câu lỗi, hỏi agent."
       ],
-      "notes": "Báo lỗi trông đáng sợ, nhưng thường chỉ cần tìm đúng vài chữ quen. So câu trên máy bạn với cột trái, rồi làm theo cột phải. Mở terminal mới mà gõ claude vẫn lỗi thì xem mục gỡ lỗi trong trang hướng dẫn của Anthropic [S16]. Gõ git vẫn lỗi thì cài lại Git. Chẳng hạn hỏi: lỗi này nghĩa là gì? Hai câu tiếng Anh cuối hay gặp ở lệnh gộp: câu thứ nhất là sai tên nhánh, câu thứ hai là bếp được chọn chưa commit. Lỗi không có trong bảng thì chép nguyên câu, dán cho agent và nhờ nó giải thích."
+      "notes": "Báo lỗi trông đáng sợ, nhưng thường chỉ cần tìm đúng vài chữ quen. So câu trên máy bạn với cột trái, rồi làm theo cột phải. Mở terminal mới mà gõ claude vẫn lỗi thì xem mục gỡ lỗi trong trang hướng dẫn của Anthropic [S16]. Gõ git vẫn lỗi thì cài lại Git. Chẳng hạn hỏi: lỗi này nghĩa là gì? Hai câu tiếng Anh về gộp hay gặp ở lệnh gộp: câu thứ nhất là sai tên nhánh, câu thứ hai là bếp được chọn chưa commit. Lỗi không có trong bảng thì chép nguyên câu, dán cho agent và nhờ nó giải thích."
     },
     {
       "title": "Khi nào nên dùng nhiều agent?",
@@ -479,7 +480,8 @@
         "S13",
         "S14",
         "S15",
-        "S16"
+        "S16",
+        "S17"
       ],
       "bullets": [
         "S1: Orca, Your first 3-agent session, 2026",
@@ -497,7 +499,8 @@
         "S13: Anthropic, Run parallel sessions, 2026",
         "S14: Orca, Race three agents, 2026",
         "S15: Orca, Privacy & Telemetry, 2026",
-        "S16: Anthropic, Terminal guide, 2026"
+        "S16: Anthropic, Terminal guide, 2026",
+        "S17: Anthropic, Consumer Terms: Minimum age"
       ],
       "notes": "Bấm vào tên nguồn để mở trang gốc và tự kiểm lại. Màu của ô số cho biết nguồn từ đâu. Màu cát là tài liệu và mã nguồn của Orca. Màu xám là tài liệu về Git. Màu tím là tài liệu của Anthropic, công ty làm Claude Code. Phần lớn các trang viết bằng tiếng Anh. Phần về Orca lấy từ chính nhóm làm Orca, nên hãy đọc như lời giới thiệu của người bán hàng: hữu ích, nhưng không phải đánh giá độc lập. Ứng dụng thay đổi nhanh, nên nội dung trang có thể khác lúc bài được viết."
     }

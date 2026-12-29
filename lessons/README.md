@@ -25,6 +25,7 @@
 | Kỹ thuật | 2026-10-28 | [L19](L19/lesson.md) | Transistor cho người mới: hình dạng, ký hiệu và dòng điện | [L19_Transistor cho người mới.pptx](L19/L19_Transistor%20cho%20ng%C6%B0%E1%BB%9Di%20m%E1%BB%9Bi.pptx) |
 | Kỹ thuật | 2026-11-04 | [L20](L20/lesson.md) | Chiplet là gì: những mảnh chip nhỏ ghép thành một bộ xử lý lớn | [L20_Chiplet là gì.pptx](L20/L20_Chiplet%20l%C3%A0%20g%C3%AC.pptx) |
 | Kỹ thuật | 2026-11-05 | [L21](L21/lesson.md) | Bản đồ ổ đĩa và bộ nhớ máy tính: HDD, SSD, RAM, HBM và hơn thế nữa | [L21_Bản đồ ổ đĩa và bộ nhớ máy tính.pptx](L21/L21_B%E1%BA%A3n%20%C4%91%E1%BB%93%20%E1%BB%95%20%C4%91%C4%A9a%20v%C3%A0%20b%E1%BB%99%20nh%E1%BB%9B%20m%C3%A1y%20t%C3%ADnh.pptx) |
+| Kỹ thuật | 2026-12-29 | [L23](L23/lesson.md) | Orca: chạy nhiều agent coding song song, mỗi agent một worktree | [L23_Orca.pptx](L23/L23_Orca.pptx) |
 | Não bộ | 2026-10-20 | [L01](L01/lesson.md) | Bản đồ não: các bộ phận lớn làm gì | [L01_Bản đồ não.pptx](L01/L01_B%E1%BA%A3n%20%C4%91%E1%BB%93%20n%C3%A3o.pptx) |
 | Não bộ | 2026-10-20 | [L07](L07/lesson.md) | Hệ viền và các nhân nằm sâu của não | [L07_Hệ viền và các nhân nằm sâu của não.pptx](L07/L07_H%E1%BB%87%20vi%E1%BB%81n%20v%C3%A0%20c%C3%A1c%20nh%C3%A2n%20n%E1%BA%B1m%20s%C3%A2u%20c%E1%BB%A7a%20n%C3%A3o.pptx) |
 | Não bộ | 2026-10-21 | [L02](L02/lesson.md) | Nơron và synapse: não truyền tin thế nào | [L02_Nơron và synapse.pptx](L02/L02_N%C6%A1ron%20v%C3%A0%20synapse.pptx) |

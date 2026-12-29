@@ -5,5 +5,5 @@ R(436,240,1388,84,'#DCE4EC',{r:0,w:4});NT(456,254,74,58,'+',46,W);SG(406,324,1);
 RB(560,790,.98,A1,{r:[100,-180],g:6});
 R(710,384,1074,330,'#D8E9FA',{r:26});SG(716,390,4);
 Z(750,394,1000,310,'Tạo một tệp index.html: trang giới thiệu quán\nchè Cô Ba. Có tên quán, địa chỉ và giờ mở\ncửa, bịa cũng được. Chỉ dùng một tệp, chữ\ntiếng Việt có dấu.',44);
-NT(1564,734,220,62,'Enter',36,SA);SG(1564,740,5);
+NT(1504,734,280,62,'phím Enter',36,SA);SG(1504,765,5);
 OK(96,852,1560,92,'Agent dừng lại hỏi bạn',42);

@@ -2,7 +2,7 @@ const ID='L23',N=29;
 const CH='#FF8F66',GI='#6DB9F2',NE='#FFCB45',GO='#7FD077',SA='#E8C08A',XA='#C4CEDA',TI='#CDB4F0',CR='#FFF5E1',DK='#1F2D3D',DP='#33475C',MI='#D3F5EA',TE='#0B5F57',HO='#C9174F',GOI='#C98B55',A1='#45BDB5',A2='#E68ABB',TM0='#10171E',DO='#C62F2F',LO='#8C2F5B';
 const V=['',SA,XA,CH,GI,NE,GO,TI],X=['','#7A5230','#4A5568','#A63C17','#1B5E94','#7A5200','#2F6B2C','#6A3FA0'],TC=['','Nồi chè chung','Đồ nghề','Chia','Giao','Nếm','Gộp','Nhìn lại'];
 const D=(x,y,w,h,t,z=36,c=I)=>T(x,y,w,h,t,z,c,{b:1,c:1}),Z=(x,y,w,h,t,z=36,c=I)=>T(x,y,w,h,t,z,c,{b:1});
-const AR=(a,b,c,d,k=I,w=14)=>L(a,b,c,d,k,w,{a:1,z:w*2.8});
+const AR=(a,b,c,d,k=I,w=14)=>{w=Math.min(w,Math.hypot(c-a,d-b)*.2);L(a,b,c,d,k,w,{a:1,z:w*3})};
 const X2=(x,y,s,w=14)=>{L(x-s,y-s,x+s,y+s,DO,w);L(x+s,y-s,x-s,y+s,DO,w)};
 const Q=(n,c,t,f,s)=>{const k=n%2;S('PAGE',n,k?DK:CR,'CHƯƠNG '+c+' · '+TC[c],X[c],t,s||'',f?'Nguồn: '+f:'',{k})};
 // số chỗ bấm
@@ -30,7 +30,7 @@ e(-50,-314,100,118,h);e(-44,-296,88,98,k);e(-38,-304,76,36,h,1);e(-22,-256,11,15
 // trang web: k 0 chưa có giá, 1 giá xếp hàng, 2 giá xếp ô
 const TR=(x,y,w,k=0,h=w*1.25)=>{R(x,y,w,h,W,{r:12,w:4});R(x,y,w,w*.22,LO,{r:12,w:4});if(w>=140)D(x,y,w,w*.22,w<230?'Cô Ba':'Quán chè Cô Ba',w<230?w*.158:w*.098,W);[.3,.38].forEach(b=>L(x+w*.1,y+w*b,x+w*(b<.35?.8:.6),y+w*b,'#9AA5B1',w*.03));for(let i=0;i<(k==1?5:k?6:0);i++){if(k==1){const b=y+w*(.52+i*.14);L(x+w*.1,b,x+w*.56,b,'#6B4A3A',w*.05);E(x+w*.76,b-w*.05,w*.1,w*.1,NE,{w:3})}else if(i<5){const a=x+w*(.08+i%2*.44),b=y+w*(.46+Math.floor(i/2)*.25);R(a,b,w*.4,w*.21,'#FFE9A8',{r:8,w:3});L(a+w*.06,b+w*.1,a+w*.2,b+w*.1,'#6B4A3A',w*.05);E(a+w*.25,b+w*.05,w*.1,w*.1,NE,{w:3})}}};
 // một gian bếp: t tên, f màu bảng tên, c màu robot ('' là không có), o.p nồi
-const KI=(x,y,w,h,t,f,c,o={})=>{const u=h/430,z=o.z||h*.1;R(x,y,w,h,'#FFE6BF',{r:18});if(c)RB(Math.max(x+w*.32,x+w*.7-h*.5),y+h-h*.08,u*.9,c,Object.assign({r:[110,-130]},o));R(x,y+h*.76,w,h*.24,GOI,{r:14});NO(x+w*(c?.7:.5),y+h*.79,h*.36,o.p);const q=Math.max(h*.17,52);R(x,y,w,q,f,{r:18});D(x,y,w,q,t,z)};
+const KI=(x,y,w,h,t,f,c,o={})=>{const u=h/430,z=o.z||h*.1;R(x,y,w,h,'#FFE6BF',{r:18});if(c)RB(Math.max(x+w*.32,x+w*.7-h*.5),y+h-h*.08,u*(o.u||.9),c,Object.assign({r:[110,-130]},o));R(x,y+h*.76,w,h*.24,GOI,{r:14});NO(x+w*(c?.7:.5),y+h*.79,h*.36,o.p);const q=Math.max(h*.17,52);R(x,y,w,q,f,{r:18});D(x,y,w,q,t,z)};
 const MA=(x,y,s)=>{R(x-s*.3,y-s*.44,s*.6,s*.2,I,{r:6});R(x-s/2,y-s*.32,s,s*.66,'#5A6673',{r:s*.1});E(x-s*.24,y-s*.23,s*.48,s*.48,'#BDF0FF',{w:7});E(x+s*.31,y-s*.24,s*.1,s*.1,NE,{s:0})};
 const BB=(x,y,w,h,t,z,a,b,f=W)=>{const m=Math.max(x+60,Math.min(x+w-60,a)),n=b>y?y+h-12:y+12,go=(c,g)=>[-14,-4,4,14].forEach(j=>L(m+j,n,a,b-(c==I?0:10)*(b>y?1:-1),c,g));go(I,18);R(x,y,w,h,f,{r:Math.min(h/2,44)});go(f,9);D(x+16,y+6,w-32,h-12,t,z)};
 const tok=(x,y,k)=>{const q=k?W:I;const n=Math.round((x-116)/380*(N-1))+1,c=n<8?SA:n<17?XA:n<18?CH:n<19?GI:n<21?NE:n<24?GO:TI;L(x-26,y,x+26,y,q,8);R(x-18,y-10,36,28,c,{r:7,w:4});L(x-20,y-12,x+20,y-12,q,6);E(x-5,y-23,10,10,q,{s:0})};

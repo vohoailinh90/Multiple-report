@@ -1,4 +1,4 @@
-Q(19,5,'Bước 3: “Xong” rồi vẫn phải nếm','','Hai trang bên dưới là hình phác');
+Q(19,5,'Bước 3: “Xong” rồi vẫn phải nếm','','Làm ở từng bếp. Hai trang bên dưới là hình phác');
 [[96,'bang-gia-1',A1,1],[560,'bang-gia-2',A2,2]].forEach(([x,t,c,k])=>{R(x,214,424,560,DP,{r:24,s:NE,w:5});D(x,222,424,60,t,42,NE);TR(x+52,296,320,k,456)});
 [96,560].forEach((x,i)=>{RB(x+376,770,.5,[A1,A2][i],{m:2})});
 LA(1120,770,1.15,{r:[110,-200],l:[-110,-200],m:0});L(994,540,930,500,'#DCE4EC',14);E(886,470,60,44,'#DCE4EC');

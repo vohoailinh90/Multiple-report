@@ -1,0 +1,13 @@
+// pack.js <id> <out> [pages]: như bundle.js nhưng bỏ hàm không dùng ở đầu gói, để gói ngắn
+const fs=require('fs'),path=require('path');const [id,out,spec]=process.argv.slice(2),root='/home/user/Multiple-report/',dir=root+'lessons/'+id+'/deck-src/';
+const kit=fs.readFileSync(root+'scripts/deckgen/blocks/kit.js','utf8'),pre=fs.readFileSync(dir+'prelude.js','utf8');
+const pid=n=>{let s='';while(n>0){n--;s=String.fromCharCode(97+n%26)+s;n=Math.floor(n/26)}return 'p_'+s};
+// tách khai báo cấp cao nhất
+const parse=src=>{src=src.replace(/^\/\/.*$/gm,'');const r=[];let dep=0,q=null,st=0;for(let i=0;i<src.length;i++){const c=src[i];if(q){if(c=='\\')i++;else if(c==q)q=null;continue}if('\'"`'.includes(c)){q=c;continue}if('([{'.includes(c))dep++;if(')]}'.includes(c))dep--;if(c==';'&&!dep){r.push(src.slice(st,i).trim());st=i+1}}const t=src.slice(st).trim();if(t)r.push(t);return r};
+const decl=[];for(const s of [...parse(kit),...parse(pre)]){const m=s.match(/^(const|let)\s+([\s\S]*)$/);if(!m){decl.push({n:null,s});continue}const b=m[2];let dep=0,q=null,st=0;const ps=[];for(let i=0;i<b.length;i++){const c=b[i];if(q){if(c=='\\')i++;else if(c==q)q=null;continue}if('\'"`'.includes(c)){q=c;continue}if('([{'.includes(c))dep++;if(')]}'.includes(c))dep--;if(c==','&&!dep){ps.push(b.slice(st,i));st=i+1}}ps.push(b.slice(st));for(const p of ps)decl.push({n:p.trim().match(/^[A-Za-z_$][\w$]*/)[0],s:p.trim(),k:m[1]})}
+const head=code=>{const use=new Set(),go=t=>{for(const d of decl)if(d.n&&!use.has(d)&&new RegExp('(?<![\\w$.\'])'+d.n.replace('$','\\$')+(/^[MHGATBELRCK]$/.test(d.n)?'\\(':'(?![\\w$])')).test(t)){use.add(d);go(d.s)}};go(code);return 'let $PAGE;'+['const','let'].map(k=>{const a=decl.filter(d=>use.has(d)&&d.k==k);return a.length?k+' '+a.map(d=>d.s).join(',\n')+';\n':''}).join('').split("'PAGE'").join('$PAGE')};
+const want=spec&&new Set(spec.split(',').flatMap(r=>{const [a,b=a]=r.split('-').map(Number);return Array.from({length:b-a+1},(_,i)=>a+i)}));
+const count=c=>{let n=0;new Function('create','update',c)(()=>{n++;return 'x'},()=>{});return n};
+let cur='',ns=[],k=0;fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});
+const flush=()=>{if(!cur)return;const c=head(cur)+cur;fs.writeFileSync(`${out}/send-${++k}.js`,c);console.log(`send-${k}: ${ns} ${c.length} chars ${count(c)} nodes`);cur='';ns=[]};
+for(const f of fs.readdirSync(dir).filter(f=>/^p\d+\.js$/.test(f)).sort()){const n=+f.slice(1,3);if(want&&!want.has(n))continue;const c=`{$PAGE='${pid(n)}';${fs.readFileSync(dir+f,'utf8').trim().split("'PAGE'").join(`'${pid(n)}'`)}\n}\n`;const t=head(cur+c)+cur+c;if(cur&&(t.length>15900||count(t)>480))flush();cur+=c;ns.push(n)}flush();

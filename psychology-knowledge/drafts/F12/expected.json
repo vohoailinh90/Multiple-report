@@ -1,0 +1,66 @@
+{
+  "id": "F12",
+  "title": "Chuyển di và chuyển di ngược theo Freud: tấm áo cũ trên người mới",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Cũ: tấm áo từ đâu ra",
+    "Mới: khoác lên người vừa gặp",
+    "Trong phòng khám của Freud",
+    "Hỏi: áo này của ai",
+    "Người nghe cũng có áo",
+    "Ranh giới: điều người chữa không được làm",
+    "Thử với một câu chuyện khác",
+    "Cách nhìn này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.gutenberg.org/ebooks/79872.html.images",
+    "https://www.gutenberg.org/ebooks/75810.html.images",
+    "https://doi.org/10.1037/a0029116",
+    "https://doi.org/10.1176/ajp.2006.163.10.1739",
+    "https://doi.org/10.1037/pst0000189"
+  ],
+  "key_terms": [
+    "chuyển di",
+    "chuyển di ngược",
+    "Cũ",
+    "Mới",
+    "Hỏi"
+  ],
+  "min_words": 2000,
+  "max_words": 3500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Cũ: tấm áo từ đâu ra",
+    "Mới: khoác lên người vừa gặp",
+    "Trong phòng khám của Freud",
+    "Hỏi: áo này của ai",
+    "Người nghe cũng có áo",
+    "Ranh giới: điều người chữa không được làm",
+    "Thử với một câu chuyện khác",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 22,
+    "max": 28
+  }
+}

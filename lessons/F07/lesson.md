@@ -36,7 +36,7 @@ Sao không gọi đơn giản là "niềm vui của cơ thể"? Freud **chọn**
 
 ## Đi: năm trạm trên đường
 
-Freud cho rằng niềm vui của cơ thể không đứng yên một chỗ. Đứa trẻ lớn lên, nó đi qua từng chặng. Ngày nay, sách thường kể năm trạm:
+Freud cho rằng niềm vui của cơ thể không đứng yên một chỗ. Đứa trẻ lớn lên thì niềm vui ấy cũng đi qua từng chặng. Ngày nay, sách thường kể năm trạm:
 
 | Trạm | Điều đứa trẻ thấy vui hoặc để tâm |
 |---|---|
@@ -50,7 +50,7 @@ Bạn không cần thuộc cả năm. Chỉ cần nhớ: có nhiều trạm, đi
 
 Trạm thứ tư có tên là thời kỳ **tiềm ẩn** (latency), nghĩa là còn đó mà nằm im. Freud nói nó bắt đầu quãng sáu tới tám tuổi, và có trẻ không có thời kỳ này [S1].
 
-**Các trạm có rõ ràng như ga tàu không?** Không. Freud nói đó là một dòng chảy liền. Chính ông chia nó ra từng khúc cho dễ nói [S1].
+**Các trạm có ranh giới rõ không?** Không. Freud nói trẻ lớn lên liền một mạch. Chính ông chia ra từng khúc cho dễ nói [S1].
 
 Theo bản đồ này, bé Na năm tuổi đã qua trạm Miệng từ lâu. Vậy sao Na lại đòi bình sữa?
 
@@ -62,7 +62,7 @@ Freud cho rằng lớn lên cũng vậy. Phần lớn đi tới, nhưng **một 
 
 Hãy để ý chữ "một phần". Cố định không có nghĩa là cả con người bị kẹt. Bé Na vẫn đi học, vẫn đếm tới một trăm. Chỉ có một góc nhỏ trong Na còn thương cái bình sữa.
 
-Người lớn cũng có những góc như thế. Có người giữ mãi cái gối ôm từ hồi nhỏ.
+Người lớn cũng có những góc như thế. Có người giữ mãi cái gối ôm từ hồi nhỏ. Có góc như vậy không có nghĩa là bệnh.
 
 ## Lùi: gặp khó thì quay về
 
@@ -76,7 +76,7 @@ Giờ ta đọc chuyện của Na bằng ba chữ:
 - **Ở:** một góc trong Na vẫn thương lúc được bế và bú bình.
 - **Lùi:** em bé ra đời, mẹ bận suốt. Phía trước khó quá, Na quay về chỗ từng thấy êm.
 
-Đọc như vậy, Na không hư, cũng không giả vờ. Na đang tìm một chỗ dễ chịu quen thuộc.
+Đọc như vậy, Na không hư, cũng không giả vờ. Na đang tìm một chỗ dễ chịu quen thuộc. Riêng chuyện tè dầm lại, chị Mai vẫn nên hỏi bác sĩ, vì có khi đó là bệnh.
 
 **Lùi có phải là hỏng không?** Theo hình của Freud thì không hẳn. Đoàn người lùi về trạm để trú. Hết giặc, họ có thể đi tiếp.
 
@@ -104,7 +104,7 @@ Câu thứ tư quan trọng ngang ba câu đầu. Nó dẫn tới việc giúp �
 
 ## Cách nhìn này đứng vững tới đâu
 
-Tới đây ta đã hiểu cách Freud hình dung. Giờ hỏi: có đúng vậy không? Phải tách ra ba câu.
+Tới đây ta đã hiểu cách Freud hình dung. Giờ hỏi ba câu xem có đúng không.
 
 **Câu 1. Trẻ nào cũng đi qua các trạm ấy sao?** Chưa ai chứng minh được. Freud không ngồi theo dõi hàng trăm đứa trẻ. Ông nghe người bệnh kể rồi suy ngược về tuổi thơ. Chính ông viết rằng các trạm sớm "chỉ là những thứ dựng lên bằng lý thuyết", dù ông thấy chúng có ích khi chữa bệnh [S1].
 
@@ -152,7 +152,7 @@ Không. Ông suy ngược từ việc chữa bệnh, và tự gọi chúng là t
 
 **5. Chú của Na bảo: "Kẹt giai đoạn miệng, lớn lên khó tính". Nên trả lời sao?**
 
-Chưa có bằng chứng cho câu ấy. Có em thì mỗi bé phản ứng một kiểu, và đa số không khủng hoảng [S8].
+Chưa có bằng chứng cho câu ấy. Còn chuyện có em thì mỗi bé phản ứng một kiểu, và đa số không khủng hoảng [S8].
 
 ## Đọc thêm
 
@@ -171,8 +171,6 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 **Freud thấy hình của mình có chỗ yếu.** Kể xong chuyện đoàn người, ông nói ngay rằng các phép so sánh ấy có điểm yếu [S1]. Con người không phải một đoàn quân. Hình chỉ để dễ nhớ.
 
 **Đứa trẻ cần sữa hay cần ôm?** Freud coi việc bú là nơi tình thương đầu tiên bắt đầu [S1]. Năm 1958, một nhà nghiên cứu Mỹ thử với khỉ con. Ông làm hai "khỉ mẹ" giả: một bằng lưới sắt có bình sữa, một bọc vải mềm mà không có sữa. Khỉ con bám mẹ vải lâu hơn hẳn, kể cả những con bú sữa ở mẹ sắt [S7]. Khỉ không phải người, nên chưa thể suy thẳng sang trẻ nhỏ. Nhưng nó gợi ý rằng được ôm quan trọng không kém được no.
-
-**Trẻ khác nhau vì đâu?** Bài tổng hợp về trẻ có em nói tới nhiều thứ cùng tác động. Đó là chính đứa bé, cha mẹ, và hoàn cảnh trong nhà [S8]. Không có một "trạm" nào quyết định hết.
 
 **Người viết đã đọc tới đâu?** Với S6 và S8, người viết bài này chỉ đọc phần tóm tắt. S5 là bài viết phổ biến kiến thức của một giáo sư tâm lý từng nghiên cứu chuyện này. S3 và S4 đọc bản tiếng Đức.
 

@@ -13,7 +13,7 @@
         "Đường thẳng: muốn là phải có ngay",
         "Đường vòng: vẫn muốn, đổi lối đi",
         "Khu vườn: chỗ để mơ",
-        "Nhìn đường cho kỹ: khi nào nên nhận ngay",
+        "Nhìn đường cho kỹ: nhận ngay hay chờ?",
         "Đứng vững tới đâu: khớp với nghiên cứu?",
         "Nhìn lại: nhớ, tự hỏi"
       ],
@@ -60,10 +60,10 @@
       "bullets": [
         "Nguyên tắc khoái cảm [S1]",
         "Tìm sướng: ký giấy, cầm máy về",
-        "Né khó chịu: tắt cuộc gọi của chủ nhà",
+        "Né khó chịu: không nghĩ tới tiền nhà",
         "Có lúc ta chẳng vui gì, chỉ đang né."
       ],
-      "notes": "Freud gọi lực kéo về cái dễ chịu là nguyên tắc khoái cảm, tiếng Anh là pleasure principle. Nó có hai mặt. Mặt thứ nhất ai cũng thấy: tìm cái sướng. Mặt thứ hai hay bị quên: né cái khó chịu. Khoa tắt cuộc gọi của chủ nhà, để mai tính. Lúc ấy Khoa chẳng vui gì, chỉ đỡ phải nghe. Đường thẳng không xấu. Đói thì ăn, mệt thì nghỉ. Nó chỉ có một điểm yếu là không nhìn xem phía trước có hố hay không."
+      "notes": "Freud gọi lực kéo về cái dễ chịu là nguyên tắc khoái cảm, tiếng Anh là pleasure principle. Nó có hai mặt. Mặt thứ nhất ai cũng thấy: tìm cái sướng. Mặt thứ hai hay bị quên: né cái khó chịu. Khoa không dám nghĩ tới tiền nhà, để mai tính. Lúc ấy Khoa chẳng vui gì, chỉ đỡ bứt rứt. Đường thẳng không xấu. Đói thì ăn, mệt thì nghỉ. Nó chỉ có một điểm yếu là không nhìn xem phía trước có hố hay không."
     },
     {
       "title": "“Khoái cảm” ở đây là nhẹ người",
@@ -222,10 +222,10 @@
       "tone": "light",
       "sources": [],
       "bullets": [
-        "Cuối tháng: 4 triệu. “Đợi đi mà...”",
-        "Hôm nay: 3 triệu",
+        "Lấy hôm nay: 3 triệu",
+        "Đợi cuối tháng: 4 triệu? “Đợi đi mà...”",
         "Chủ thầu đã hai lần quỵt tiền thợ",
-        "Khoa đã nhìn đường rồi mới lấy: vẫn là thực tại. Cái chính không phải nhanh hay chậm."
+        "Khoa nhìn đường rồi mới lấy ngay. Vậy là đúng nguyên tắc thực tại."
       ],
       "notes": "Đừng hiểu rằng cứ chờ là khôn. Giả sử chủ thầu bảo: lấy tiền công hôm nay thì ba triệu, đợi cuối tháng thì bốn triệu. Ông này đã hai lần quỵt tiền thợ. Khoa lấy ba triệu ngay. Khoa không nóng vội, vì đã nhìn đường rồi mới lấy. Đợi thêm có thể chẳng được đồng nào. Vậy đây vẫn là theo nguyên tắc thực tại. Cái chính là có nhìn đường hay không, chứ không phải nhanh hay chậm."
     },
@@ -239,9 +239,10 @@
         "S4"
       ],
       "bullets": [
-        "Người lớn giữ lời: khoảng 12 phút",
-        "Người lớn thất hứa: khoảng 3 phút",
-        "Lòng tin ảnh hưởng tới việc chờ. Thấy ai không chờ, hãy hỏi: đã ai thất hứa với họ chưa?"
+        "Có một viên kẹo. Ráng chờ, chưa ăn, thì được thêm viên nữa.",
+        "Hứa cho bút màu, có đem: trung bình khoảng 12 phút",
+        "Hứa cho bút màu, không đem: trung bình khoảng 3 phút",
+        "Tin người hứa thì mới chờ được lâu. Thấy ai không chờ, hãy hỏi: đã ai thất hứa với họ chưa?"
       ],
       "notes": "Thí nghiệm năm 2013 có 28 em bé, chia hai nhóm. Nhóm trên gặp người lớn hứa đem bút màu đẹp và đem thật. Nhóm dưới gặp người lớn thất hứa. Sau đó, em nào cũng được một viên kẹo dẻo; ráng chờ thì được thêm. Nhóm gặp người giữ lời chờ trung bình khoảng 12 phút, nhóm kia khoảng 3 phút. Chênh lệch rất rõ, nhưng mới có 28 em, trong một buổi. Nó cho thấy lòng tin quan trọng, chứ không bảo rằng tự chủ là vô ích."
     },
@@ -305,7 +306,7 @@
       ],
       "bullets": [
         "4 tuổi tới 15 tuổi: chờ lâu hơn thì học khá hơn một chút.",
-        "Tính thêm hoàn cảnh nhà và năng lực sẵn có: giảm hai phần ba",
+        "Khi chưa tính gì thêm: ba phần. Tính thêm hoàn cảnh nhà và năng lực sẵn có: giảm hai phần ba",
         "Đừng đoán tương lai một đứa trẻ từ một viên kẹo."
       ],
       "notes": "Có câu chuyện nổi tiếng: em nào chờ được viên kẹo thì lớn lên thành công. Một nghiên cứu năm 2018 xem lại chuyện này, theo dõi trẻ từ 4 tuổi tới 15 tuổi, chủ yếu là trẻ có mẹ chưa học xong đại học. Trẻ chờ lâu hơn thì học khá hơn một chút. Nhưng khi tính thêm hoàn cảnh gia đình và năng lực sẵn có, mối liên hệ ấy giảm hai phần ba. Nghiên cứu chỉ quan sát, nên cũng chưa cho biết tập chờ có giúp gì không."
@@ -389,7 +390,7 @@
         "S2"
       ],
       "bullets": [
-        "Người từng gặp tai nạn cứ mơ đi mơ lại đúng chuyện ấy [S2].",
+        "Có người từng gặp tai nạn cứ mơ đi mơ lại đúng tai nạn ấy [S2].",
         "Freud thấy lạ. Câu hỏi này mở ra bài F13.",
         "Chính Freud viết: nói “khoái cảm cai trị mọi thứ” thì không đúng hẳn [S2]."
       ],

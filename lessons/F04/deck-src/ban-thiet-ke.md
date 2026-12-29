@@ -8,7 +8,7 @@ Cái hố luôn là cái giá không nhìn thấy trước. Chân trang có mộ
 | cam san hô `#FF8A66` | Thẳng, nguyên tắc khoái cảm |
 | xanh dương `#6DB6F2` | Vòng, nguyên tắc thực tại |
 | xanh lá `#86D06F` | Vườn, tưởng tượng |
-| vàng `#FFC94D` | dải kết luận, mũi tên |
+| vàng `#FFC94D` | chương 4, dải kết luận, mũi tên |
 | xanh đêm `#1C2A4A`, xanh nhạt `#EAF3F7` | nền tối, nền sáng |
 | áo vàng, mũ vàng | Khoa |
 | áo tím, tóc dài | Ngân |
@@ -16,7 +16,7 @@ Cái hố luôn là cái giá không nhìn thấy trước. Chân trang có mộ
 | Trang | Hình để nhớ |
 |---|---|
 | 1 | hai con đường, hố, khu vườn, chiếc điện thoại |
-| 2 | sáu biển chương dọc con đường |
+| 2 | sáu thẻ chương nối nhau bằng một con đường |
 | 3–4 | tiệm điện thoại và tờ lịch tiền nhà; bản đồ Thẳng, Vòng, Vườn |
 | 5–7 | một lực hai mặt; quả bóng căng rồi dịu; em bé mơ bình sữa mà bụng vẫn đói |
 | 8–10 | hai lối trên bản đồ; tên trộm nấp chờ; ba lối đi thử trong đầu |
@@ -24,7 +24,7 @@ Cái hố luôn là cái giá không nhìn thấy trước. Chân trang có mộ
 | 13–14 | khu bảo tồn giữa ruộng và đường sá; cổng vườn |
 | 15–16 | lối vòng cụt "đợi đi mà"; 12 phút và 3 phút |
 | 17–18 | Ngân trước bảng số lúc khuya; ba câu trả lời và hóa đơn sáng mai |
-| 19–21 | đồng hồ đo được, dấu hỏi chưa đo được; 4 tuổi và 15 tuổi; ba hiểu lầm |
+| 19–21 | đồng hồ đo được, quả bóng căng mang dấu hỏi chưa đo được; 4 tuổi và 15 tuổi; ba hiểu lầm |
 | 22–23 | hai con đường với cái hố; tự kiểm tra có đáp án trên trang |
 | 24–26 | bốn mốc năm; giấc mơ tai nạn; khi nào nhờ người giúp |
 | 27 | sáu nguồn, bấm được |

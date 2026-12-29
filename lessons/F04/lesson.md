@@ -18,7 +18,7 @@ Khoa nhớ ra: năm ngày nữa phải đóng tiền nhà.
 
 Trước mặt Khoa lúc này có hai con đường. Cả hai đều dẫn tới chiếc máy mới. Một đường đi thẳng. Một đường đi vòng.
 
-Freud là bác sĩ người Áo lập ra phân tâm học. Ông cũng nghĩ về hai lối đi ấy. Bài này gói cách nghĩ của ông vào ba chữ:
+Freud là một bác sĩ người Áo, sống cách đây hơn trăm năm. Ông cũng nghĩ về hai lối đi ấy. Bài này gói cách nghĩ của ông vào ba chữ:
 
 - **Thẳng:** muốn là phải có ngay.
 - **Vòng:** vẫn muốn, nhưng chọn lối đi tới nơi được.
@@ -39,7 +39,7 @@ Freud gọi lực kéo ấy là **nguyên tắc khoái cảm** (pleasure princip
 Vậy đường thẳng có hai mặt:
 
 - **Tìm sướng:** ký giấy, cầm máy về.
-- **Né khó chịu:** tắt cuộc gọi của chủ nhà, để mai tính.
+- **Né khó chịu:** không dám nghĩ tới tiền nhà, để mai tính.
 
 Mặt thứ hai hay bị quên. Có lúc ta chẳng vui gì, chỉ đang né một chuyện khó chịu.
 
@@ -51,9 +51,7 @@ Vì sao ta không đi thẳng mãi? Theo Freud, vì có lần ta bị hụt.
 
 Ông hình dung một em bé đang đói. Mẹ chưa tới. Có lẽ em "thấy" mình đang được bú, giống như người lớn nằm mơ. Nhưng mơ xong thì bụng vẫn đói. Em khóc thét lên [S1].
 
-Theo Freud, chính cú hụt ấy buộc tâm trí phải ngó ra ngoài. Chuyện gì đang **có thật**, kể cả khi nó khó chịu [S1]?
-
-Freud nhận đây chỉ là cách kể cho gọn [S1].
+Theo Freud, chính cú hụt ấy buộc tâm trí phải ngó ra ngoài, xem cái gì đang **có thật**, dù nó khó chịu [S1].
 
 Khoa cũng từng bị hụt. Năm ngoái, Khoa mua trả góp một cái loa, cứ nghĩ rồi sẽ xoay được. Tới ngày đóng tiền nhà, chẳng xoay được đồng nào. Khoa phải đi vay.
 
@@ -61,7 +59,7 @@ Khoa cũng từng bị hụt. Năm ngoái, Khoa mua trả góp một cái loa, c
 
 Sau cú hụt, ta học một lối đi khác: vẫn tới chỗ mình muốn, nhưng nhìn đường trước.
 
-Freud gọi đó là **nguyên tắc thực tại** (reality principle). Theo nguyên tắc này, ta chịu hoãn lại, và chịu khó chịu một lúc. Ông gọi đó là con **đường vòng** dài để đi tới khoái cảm [S2].
+Freud gọi đó là **nguyên tắc thực tại** (reality principle). Theo nguyên tắc này, ta hoãn lại và ráng bứt rứt một lúc. Ông gọi đó là con **đường vòng** dài để đi tới khoái cảm [S2].
 
 Khoa đặt chiếc máy xuống: "Để em về tính đã". Ra khỏi tiệm, tay vẫn còn bứt rứt.
 
@@ -94,7 +92,7 @@ Giờ hãy đặt hai đường cạnh nhau:
 | Phải chịu gì? | Lo tiền nhà | Bứt rứt một thời gian |
 | Đích đến | Máy mới | Máy mới |
 
-Theo Freud, nhờ biết nghĩ mà ta chịu nổi cảm giác bứt rứt trong lúc chờ [S1]. Nghĩ chen vào giữa "muốn" và "làm".
+Theo Freud, nhờ biết nghĩ mà ta chịu nổi cảm giác bứt rứt trong lúc chờ [S1].
 
 **Có phải cứ lớn là đi vòng được?** Freud bảo không. Việc đổi đường không xảy ra một lần là xong, cũng không đều khắp mọi chuyện [S1]. Khoa rất tỉnh khi mua đồ nghề, mà cứ thấy đồ điện tử là ngứa tay. Có lúc đường thẳng vẫn thắng, dù ta chịu thiệt [S2].
 
@@ -116,9 +114,9 @@ Khoa có thể tự hỏi: "Mình đang mơ cho vui, hay đang tin là có rồi
 
 Giả sử chủ thầu nói với Khoa: "Lấy tiền công hôm nay thì ba triệu. Đợi cuối tháng, tôi trả bốn triệu". Ông này đã hai lần quỵt tiền thợ. Khoa lấy ba triệu ngay.
 
-Khoa không nóng vội. Khoa đã nhìn đường rồi mới lấy: đợi thêm có thể chẳng được đồng nào. Vậy vẫn là theo nguyên tắc thực tại. Cái chính là **có nhìn đường**, không phải nhanh hay chậm.
+Khoa không nóng vội. Đợi thêm có thể chẳng được đồng nào. Lấy ngay mà vẫn đúng nguyên tắc thực tại, vì Khoa **đã nhìn đường**. Nhanh hay chậm không quan trọng.
 
-Một thí nghiệm năm 2013 cho thấy trẻ con cũng biết tính như vậy. Có 28 em bé, chia hai nhóm. Nhóm một gặp người lớn giữ lời: hứa đem bút màu đẹp, và đem thật. Nhóm hai gặp người lớn thất hứa. Sau đó, em nào cũng được một viên kẹo dẻo. Ráng chờ, chưa ăn, thì được thêm viên nữa.
+Một thí nghiệm năm 2013 cho thấy trẻ con cũng biết tính như vậy. Có 28 em bé, chia hai nhóm. Người lớn hứa đem bút màu đẹp. Nhóm một được bút thật. Nhóm hai thì không. Sau đó, mỗi em có một viên kẹo dẻo: ráng chờ thì được thêm viên nữa.
 
 - Nhóm gặp người **giữ lời**: chờ trung bình khoảng 12 phút.
 - Nhóm gặp người **thất hứa**: chờ trung bình khoảng 3 phút [S4].
@@ -155,7 +153,7 @@ Hai con đường là một cách kể dễ hiểu. Nó chưa phải một quy l
 
 **Chỗ dè chừng thứ nhất: chưa ai cân được "chỗ căng".** Freud nói khoái cảm là lúc sự căng giảm xuống. Nhưng ông không đưa ra cách đo. Chính ông cũng nhận đây là vùng tối nhất của đời sống tâm trí [S2].
 
-**Chỗ thứ hai: chờ lâu không nói lên nhiều về một người.** Có người chờ được vì no bụng, hay vì tin người hứa. Một nghiên cứu năm 2018 theo dõi trẻ từ 4 tuổi tới 15 tuổi. Trẻ chờ lâu hơn thì về sau học khá hơn một chút. Nhưng phần lớn chênh lệch ấy đi cùng hoàn cảnh gia đình và năng lực sẵn có của trẻ [S5].
+**Chỗ thứ hai: chờ lâu không nói lên nhiều về một người.** Có người chờ được vì no bụng, hay vì tin người hứa. Một nghiên cứu năm 2018 theo dõi trẻ từ 4 tuổi tới 15 tuổi. Trẻ chờ lâu hơn thì về sau học khá hơn một chút. Nhưng nếu so các em có hoàn cảnh nhà và năng lực gần nhau, phần hơn ấy còn rất ít [S5].
 
 Vả lại, thí nghiệm kẹo dẻo đo số phút chờ. Nó không đo hai nguyên tắc của Freud.
 
@@ -206,6 +204,8 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 **Hai nguyên tắc ra đời khi nào?** Freud trình bày chúng trong một bài viết ngắn năm 1911 [S1]. Ông trở lại với chúng trong các bài giảng in năm 1916–1917 [S3] và trong cuốn sách năm 1920 [S2]. Từ "id" và "ego" theo nghĩa ở bài F03 tới năm 1923 mới có. Vì vậy, đừng vội bảo "id là khoái cảm, ego là thực tại". Freud viết rằng nguyên tắc khoái cảm cũng có lúc thắng ngay trong ego [S2].
 
 **Vì sao không dịch là "đau"?** Freud dùng chữ *Unlust*, nghĩa là không dễ chịu. Tiếng Đức có chữ riêng cho cái đau của cơ thể. Bản tiếng Anh năm 1922 dịch *Unlust* là "pain" và phải đặt trong dấu nháy để khỏi lẫn [S2]. Bài này dùng chữ "khó chịu".
+
+**Em bé mơ thấy no có thật không?** Freud tự nhận đây là một cách kể cho gọn, không phải điều ông quan sát được [S1].
 
 **Khu vườn và khoản đền bù.** Freud nghĩ rằng người ta rất khó bỏ hẳn một thú vui. Bỏ cái này thì phải có gì đó bù lại, và tưởng tượng làm việc ấy [S3]. Trong bài viết năm 1911, ông nêu luôn tên một công viên có thật: Yellowstone ở Mỹ [S1].
 

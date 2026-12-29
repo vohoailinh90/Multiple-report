@@ -1,0 +1,438 @@
+{
+  "title": "Khoái cảm và thực tại theo Freud: đường thẳng và đường vòng",
+  "subtitle": "Chờ là từ bỏ điều mình muốn, hay là một cách khác để có nó?",
+  "slides": [
+    {
+      "title": "Mục lục",
+      "section": "Tóm tắt",
+      "chapter": "Mục lục",
+      "layout": "contents",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Đường thẳng: muốn là phải có ngay",
+        "Đường vòng: vẫn muốn, đổi lối đi",
+        "Khu vườn: chỗ để mơ",
+        "Nhìn đường cho kỹ: khi nào nên nhận ngay",
+        "Đứng vững tới đâu: khớp với nghiên cứu?",
+        "Nhìn lại: nhớ, tự hỏi"
+      ],
+      "notes": "Bài có sáu chương, và cứ hình dung như một chuyến đi. Hai chương đầu là hai con đường: đường thẳng và đường vòng. Chương ba là khu vườn, nơi ta được phép mơ. Chương bốn hỏi khi nào nên nhận ngay, rồi cho bạn thử với chuyện của Ngân. Chương năm xem cách nghĩ này khớp với nghiên cứu tới đâu. Chương cuối gom lại điều cần nhớ, có câu tự kiểm tra và phần đọc thêm cho ai muốn đi sâu."
+    },
+    {
+      "title": "Muốn máy mới, mà sắp tới ngày đóng tiền nhà",
+      "section": "Tóm tắt",
+      "chapter": "Đường thẳng",
+      "layout": "flow",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "Khoa 26 tuổi, thợ lắp máy lạnh. Chiều nay lương vừa về.",
+        "“Máy cũ nứt màn mấy tháng rồi...”",
+        "“Trả góp nhé. Ký là cầm về ngay.”",
+        "5 ngày nữa: tiền nhà"
+      ],
+      "notes": "Khoa và tiệm điện thoại là chuyện do bài đặt ra, Freud không kể chuyện này. Chiều thứ sáu, lương vừa về. Khoa cầm thử chiếc máy mới, màn hình sáng choang, tay cầm nhẹ tênh. Anh bán hàng mời ký giấy trả góp là cầm về ngay. Nhưng năm ngày nữa Khoa phải đóng tiền nhà. Ai cũng từng đứng ở chỗ này: trước món hàng giảm giá, một tập phim nữa, hay một món ăn khuya. Câu hỏi của cả bài: chờ có phải là từ bỏ không?"
+    },
+    {
+      "title": "Hai con đường, một khu vườn",
+      "section": "Tóm tắt",
+      "chapter": "Đường thẳng",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "THẲNG: muốn là phải có ngay",
+        "VÒNG: chọn lối tới nơi được",
+        "VƯỜN: chỗ mơ"
+      ],
+      "notes": "Đây là hình của cả bài, hãy nhìn nó thật lâu. Hai con đường cùng dẫn tới chiếc máy mới. Đường thẳng thì ngắn, nhưng giữa đường có hố. Đường vòng dài hơn, mà tới nơi được. Bên đường có một khu vườn, nơi ta cứ việc mơ. Ba chữ Thẳng, Vòng, Vườn là cách bài gói lại ý của Freud cho dễ nhớ. Hình đường vòng và hình khu bảo tồn thì chính Freud đã dùng. Các trang sau đi từng chữ một."
+    },
+    {
+      "title": "Một lực kéo có hai mặt: tìm sướng và né khó chịu",
+      "section": "Đường thẳng: sướng ngay, né khó chịu",
+      "chapter": "Đường thẳng",
+      "layout": "card-grid",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Nguyên tắc khoái cảm [S1]",
+        "Tìm sướng: ký giấy, cầm máy về",
+        "Né khó chịu: tắt cuộc gọi của chủ nhà",
+        "Có lúc ta chẳng vui gì, chỉ đang né."
+      ],
+      "notes": "Freud gọi lực kéo về cái dễ chịu là nguyên tắc khoái cảm, tiếng Anh là pleasure principle. Nó có hai mặt. Mặt thứ nhất ai cũng thấy: tìm cái sướng. Mặt thứ hai hay bị quên: né cái khó chịu. Khoa tắt cuộc gọi của chủ nhà, để mai tính. Lúc ấy Khoa chẳng vui gì, chỉ đỡ phải nghe. Đường thẳng không xấu. Đói thì ăn, mệt thì nghỉ. Nó chỉ có một điểm yếu là không nhìn xem phía trước có hố hay không."
+    },
+    {
+      "title": "“Khoái cảm” ở đây là nhẹ người",
+      "section": "Đường thẳng: sướng ngay, né khó chịu",
+      "chapter": "Đường thẳng",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "sources": [
+        "S2"
+      ],
+      "bullets": [
+        "Muốn mà chưa được: trong lòng căng lên",
+        "Được rồi: chỗ căng dịu xuống",
+        "Gãi đúng chỗ ngứa cũng là khoái cảm theo nghĩa này."
+      ],
+      "notes": "Chữ khoái cảm dễ làm người ta nghĩ tới hưởng thụ. Freud dùng nó theo nghĩa rộng hơn nhiều. Muốn mà chưa được thì trong lòng căng lên, giống như ngứa mà chưa gãi. Được rồi thì chỗ căng ấy dịu xuống, ta thấy nhẹ người. Vì vậy, uống ngụm nước khi khát hay trả xong một món nợ cũng là khoái cảm theo nghĩa này. Vòng tròn to và nhỏ trên hình chỉ để dễ hình dung, chưa ai đo được chỗ căng ấy."
+    },
+    {
+      "title": "Mơ thấy no mà bụng vẫn đói",
+      "section": "Cú hụt: mơ thấy no mà bụng vẫn đói",
+      "chapter": "Đường thẳng",
+      "layout": "flow",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "1. Đói",
+        "2. Hụt: mơ xong, bụng vẫn đói",
+        "3. Ngó ra ngoài: cái gì đang có thật?",
+        "Năm ngoái Khoa cũng bị hụt: mua góp cái loa, tới ngày đóng tiền nhà thì phải đi vay."
+      ],
+      "notes": "Vì sao ta không đi thẳng mãi? Freud hình dung một em bé đói. Mẹ chưa tới, có lẽ em thấy mình đang được bú, giống người lớn nằm mơ. Nhưng mơ xong thì bụng vẫn đói. Chính cú hụt ấy buộc tâm trí phải ngó ra ngoài, xem cái gì đang có thật, kể cả khi nó khó chịu. Freud tự nhận đây là cách kể cho gọn, chứ ông không đo ở trẻ con. Khoa cũng từng hụt như vậy: tưởng xoay được tiền góp cái loa, mà rồi phải đi vay."
+    },
+    {
+      "title": "Đi vòng không phải là thôi muốn",
+      "section": "Đường vòng: chậm hơn mà chắc hơn",
+      "chapter": "Đường vòng",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "bullets": [
+        "Ký ngay: hố, thiếu tiền nhà",
+        "Hoãn lại, bứt rứt một lúc",
+        "Nguyên tắc thực tại: giữ cái sướng cho chắc, không dẹp nó. Bỏ cái bấp bênh, lấy cái chắc hơn [S1]."
+      ],
+      "notes": "Đây là ý quan trọng nhất của bài. Khoa đặt chiếc máy xuống và xin về tính đã. Khoa vẫn muốn máy mới. Hãy nhìn hình: hai con đường cùng tới một chỗ. Freud gọi cách đi thứ hai là nguyên tắc thực tại, tiếng Anh là reality principle. Theo nguyên tắc này, ta chịu hoãn và chịu khó chịu một lúc. Chính ông gọi đó là con đường vòng dài để đi tới khoái cảm. Chỗ dễ nhầm: nhiều người tưởng thực tại là dẹp ham muốn, trong khi nó chỉ đổi lối đi."
+    },
+    {
+      "title": "Biết nhìn đường chưa chắc đã là ngoan",
+      "section": "Đường vòng: chậm hơn mà chắc hơn",
+      "chapter": "Đường vòng",
+      "layout": "one-highlighted-sentence",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "“Chờ họ ngủ say đã...”",
+        "Tên trộm này cũng đang đi đường vòng.",
+        "Biết nhìn đường là một chuyện. Đi đâu là chuyện khác."
+      ],
+      "notes": "Nghe tới chờ đợi, ta dễ nghĩ người biết chờ là người ngoan. Tên trộm này cũng biết chờ. Hắn nhịn, hắn tính, hắn đợi chủ nhà ngủ say. Theo cách nói của bài, hắn cũng đang đi đường vòng. Chữ thực tại ở đây chỉ có nghĩa là biết nhìn đường. Còn đi tới đâu, có hại ai không, đó là một câu hỏi khác hẳn. Vì vậy, đừng lấy chuyện biết chờ để khen hay chê nhân cách của một người."
+    },
+    {
+      "title": "Đi thử trong đầu, ngã không đau",
+      "section": "Nghĩ là đi thử",
+      "chapter": "Đường vòng",
+      "layout": "numbered-rows",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Ký ngay: trừ góp, trừ tiền nhà, không đủ ăn",
+        "Vay bạn: tháng sau trả, lại thiếu",
+        "Thay màn: tốn ít, máy dùng tiếp được",
+        "Freud: suy nghĩ là hành động thử, tốn ít sức [S1]."
+      ],
+      "notes": "Làm sao biết đường nào có hố khi chưa đi? Tối đó, ở quán nước, Khoa lấy tờ giấy ra và thử từng lối. Ký ngay thì trừ tiền góp, trừ tiền nhà, còn lại không đủ ăn. Vay bạn thì tháng sau phải trả, lại thiếu. Thay màn hình thì tốn ít mà dùng tiếp được. Chưa mất đồng nào, Khoa đã biết hai lối có hố. Freud viết rằng suy nghĩ là một cách hành động thử, và nhờ nó mà ta chịu nổi cảm giác bứt rứt trong lúc chờ."
+    },
+    {
+      "title": "Cùng một đích, hai cái giá khác nhau",
+      "section": "Nghĩ là đi thử",
+      "chapter": "Đường vòng",
+      "layout": "lookup-table",
+      "tone": "dark",
+      "sources": [
+        "S3"
+      ],
+      "bullets": [
+        "Làm gì? Ký ngay | Thay màn, để dành dần",
+        "Được gì? Sướng liền tối nay | Có máy khi đủ tiền",
+        "Phải chịu gì? Lo tiền nhà | Bứt rứt một thời gian",
+        "Đích đến: máy mới",
+        "Freud nói thật: đi vòng thì cái sướng có khi tới muộn và ít đi [S3]."
+      ],
+      "notes": "Khoa chọn lối thứ ba: thay màn trước, để dành dần, đủ thì mua. Bảng này đặt hai đường cạnh nhau. Dòng cuối quan trọng nhất: đích của hai đường giống hệt nhau. Khác nhau là cái giá. Đi thẳng thì sướng liền tối nay rồi lo tiền nhà. Đi vòng thì bứt rứt một thời gian. Freud cũng không tô hồng đường vòng. Ông viết rằng cái sướng tới muộn hơn và ít đi, đổi lại nó chắc hơn."
+    },
+    {
+      "title": "Rất tỉnh ở chỗ này, vẫn ngứa tay ở chỗ kia",
+      "section": "Nghĩ là đi thử",
+      "chapter": "Đường vòng",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "bullets": [
+        "Mua đồ nghề: so giá, hỏi kỹ",
+        "Mua đồ điện tử: “Lấy luôn!”",
+        "Đổi đường không xảy ra một lần là xong, cũng không đều khắp mọi chuyện [S1]. Có lúc đường thẳng vẫn thắng [S2]."
+      ],
+      "notes": "Có phải cứ lớn là tự khắc biết đi vòng? Freud bảo không. Việc đổi đường không xảy ra một lần là xong, và cũng không đều ở mọi chuyện. Khoa mua đồ nghề thì so giá, hỏi kỹ, rất tỉnh. Nhưng thấy đồ điện tử là ngứa tay. Freud còn viết rằng có lúc đường thẳng vẫn thắng, dù ta phải chịu thiệt. Bạn thử nghĩ xem mình rất tỉnh ở chuyện gì, và hay ngứa tay ở chuyện gì."
+    },
+    {
+      "title": "Tâm trí giữ lại một khu vườn để mơ",
+      "section": "Khu vườn giữ lại",
+      "chapter": "Khu vườn",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "bullets": [
+        "Ruộng, đường sá, nhà cửa ở xung quanh",
+        "Freud ví tưởng tượng với khu bảo tồn thiên nhiên: xung quanh đã đổi hết, riêng ở đây cây cỏ mọc tự do [S3]."
+      ],
+      "notes": "Đi đường vòng mãi thì mệt. Trưa hôm sau, Khoa ngồi nghỉ ở công trình, tưởng tượng mình chụp ảnh con gái bằng máy mới. Khoa thấy vui, và biết rõ mình chưa có máy. Freud gọi chỗ ấy là tưởng tượng, tiếng Anh là phantasy. Ông ví nó với khu bảo tồn thiên nhiên. Xung quanh, đất đã thành ruộng, thành đường sá. Riêng trong khu ấy, cây cỏ được mọc tự do. Ở đó, ta khỏi phải hỏi: có thật không?"
+    },
+    {
+      "title": "Vào vườn chơi được, nhớ lối ra",
+      "section": "Khu vườn giữ lại",
+      "chapter": "Khu vườn",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "bullets": [
+        "Biết mình đang mơ",
+        "Tưởng là có rồi: đặt cọc!",
+        "Trẻ con vào bằng trò chơi, người lớn vào bằng mơ mộng [S1]. Hỏi mình: “Đang mơ cho vui, hay đang tin là có rồi?”"
+      ],
+      "notes": "Mơ mộng có hại không? Freud cho rằng nó đem lại thỏa mãn thật, trong lúc ta vẫn biết đó chưa phải sự thật. Hãy nhớ em bé lúc nãy: em bị hụt vì tưởng mơ là thật. Khoa thì biết mình đang mơ, nên mơ xong lại đi làm tiếp. Bên phải là lúc mang khu vườn ra đường cái: mơ xong là đặt cọc luôn. Trẻ con vào vườn bằng trò chơi, người lớn vào bằng mơ mộng giữa ngày."
+    },
+    {
+      "title": "Lối vòng có khi chẳng tới đâu",
+      "section": "Khi đường vòng không đáng đi",
+      "chapter": "Nhìn đường cho kỹ",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Cuối tháng: 4 triệu. “Đợi đi mà...”",
+        "Hôm nay: 3 triệu",
+        "Chủ thầu đã hai lần quỵt tiền thợ",
+        "Khoa đã nhìn đường rồi mới lấy: vẫn là thực tại. Cái chính không phải nhanh hay chậm."
+      ],
+      "notes": "Đừng hiểu rằng cứ chờ là khôn. Giả sử chủ thầu bảo: lấy tiền công hôm nay thì ba triệu, đợi cuối tháng thì bốn triệu. Ông này đã hai lần quỵt tiền thợ. Khoa lấy ba triệu ngay. Khoa không nóng vội, vì đã nhìn đường rồi mới lấy. Đợi thêm có thể chẳng được đồng nào. Vậy đây vẫn là theo nguyên tắc thực tại. Cái chính là có nhìn đường hay không, chứ không phải nhanh hay chậm."
+    },
+    {
+      "title": "Bị thất hứa rồi, ai còn muốn chờ?",
+      "section": "Khi đường vòng không đáng đi",
+      "chapter": "Nhìn đường cho kỹ",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "Người lớn giữ lời: khoảng 12 phút",
+        "Người lớn thất hứa: khoảng 3 phút",
+        "Lòng tin ảnh hưởng tới việc chờ. Thấy ai không chờ, hãy hỏi: đã ai thất hứa với họ chưa?"
+      ],
+      "notes": "Thí nghiệm năm 2013 có 28 em bé, chia hai nhóm. Nhóm trên gặp người lớn hứa đem bút màu đẹp và đem thật. Nhóm dưới gặp người lớn thất hứa. Sau đó, em nào cũng được một viên kẹo dẻo; ráng chờ thì được thêm. Nhóm gặp người giữ lời chờ trung bình khoảng 12 phút, nhóm kia khoảng 3 phút. Chênh lệch rất rõ, nhưng mới có 28 em, trong một buổi. Nó cho thấy lòng tin quan trọng, chứ không bảo rằng tự chủ là vô ích."
+    },
+    {
+      "title": "Video hết vui rồi, sao Ngân vẫn lướt?",
+      "section": "Thử với một chuyện khác",
+      "chapter": "Nhìn đường cho kỹ",
+      "layout": "card-grid",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Ngân mở máy, thấy bảng số không khớp, thở dài, rồi lướt điện thoại. Một tiếng sau, lướt tiếp.",
+        "THẲNG: Tìm sướng hay né khó chịu?",
+        "VÒNG: Lối nào chịu khó một chút mà tới?",
+        "VƯỜN: Ngân có thể đang mơ điều gì?"
+      ],
+      "notes": "Tạm gác Khoa lại, giờ tới lượt bạn thử. Ngân cũng là nhân vật do bài đặt ra. Sáng mai Ngân phải nộp báo cáo. Mở máy ra, Ngân thấy một bảng số không khớp. Ngân thở dài rồi cầm điện thoại lướt. Một tiếng sau vẫn lướt, dù video chẳng còn gì vui. Bạn hãy dừng ở trang này và trả lời ba câu bên dưới. Gợi ý cho câu đầu: đường thẳng có hai mặt, đừng quên mặt thứ hai. Trang sau có một cách trả lời."
+    },
+    {
+      "title": "Né bảng số hôm nay, mai mình trả giá",
+      "section": "Thử với một chuyện khác",
+      "chapter": "Nhìn đường cho kỹ",
+      "layout": "numbered-rows",
+      "tone": "dark",
+      "sources": [
+        "S6"
+      ],
+      "bullets": [
+        "THẲNG: Né khó chịu. Video che được bảng số.",
+        "VÒNG: Hỏi đồng nghiệp một câu, viết phần dễ trước.",
+        "VƯỜN: “Biết đâu mai sếp cho dời hạn.”",
+        "Theo hai nhà nghiên cứu, ta hoãn việc phần nhiều để đỡ khó chịu [S6].",
+        "Ta mới chỉ đoán: có thể Ngân đã kiệt sức. Phải hỏi mới biết."
+      ],
+      "notes": "Đây là một cách trả lời, không phải đáp án duy nhất. Video đã hết vui, nhưng nó che được bảng số, nên Ngân đang né khó chịu. Lối vòng là nhắn hỏi đồng nghiệp đúng một câu, rồi viết phần dễ trước. Hai nhà nghiên cứu về thói trì hoãn cũng nghĩ gần như vậy: ta hoãn việc phần nhiều để đỡ khó chịu ngay lúc này, còn cái giá để cho mình của ngày mai trả. Nhưng với Ngân, ta mới chỉ đoán. Có thể Ngân đã kiệt sức sau một tuần dài."
+    },
+    {
+      "title": "Đo được số phút chờ, chưa đo được hai nguyên tắc",
+      "section": "Cách nhìn này đứng vững tới đâu",
+      "chapter": "Đứng vững tới đâu",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "sources": [
+        "S2"
+      ],
+      "bullets": [
+        "Đo được: số phút chờ",
+        "Chưa đo được: “chỗ căng” trong lòng",
+        "Freud không đưa ra cách đo. Ông nhận đây là vùng tối nhất của đời sống tâm trí [S2]."
+      ],
+      "notes": "Tới lúc hỏi: cách nghĩ này đứng vững tới đâu? Phần dễ đồng ý là ta hay bị kéo về cái dễ chịu trước mắt, và ta học được cách hoãn. Phần khó hơn là chỗ căng trong lòng. Freud nói khoái cảm là lúc sự căng giảm xuống, nhưng ông không đưa ra cách đo. Chính ông nhận đây là vùng tối nhất của đời sống tâm trí. Các thí nghiệm hôm nay đo được số phút một đứa trẻ chờ. Chúng không đo hai nguyên tắc của Freud."
+    },
+    {
+      "title": "Chờ giỏi lúc nhỏ, lớn lên có thành công?",
+      "section": "Cách nhìn này đứng vững tới đâu",
+      "chapter": "Đứng vững tới đâu",
+      "layout": "one-big-number",
+      "tone": "dark",
+      "sources": [
+        "S5"
+      ],
+      "bullets": [
+        "4 tuổi tới 15 tuổi: chờ lâu hơn thì học khá hơn một chút.",
+        "Tính thêm hoàn cảnh nhà và năng lực sẵn có: giảm hai phần ba",
+        "Đừng đoán tương lai một đứa trẻ từ một viên kẹo."
+      ],
+      "notes": "Có câu chuyện nổi tiếng: em nào chờ được viên kẹo thì lớn lên thành công. Một nghiên cứu năm 2018 xem lại chuyện này, theo dõi trẻ từ 4 tuổi tới 15 tuổi, chủ yếu là trẻ có mẹ chưa học xong đại học. Trẻ chờ lâu hơn thì học khá hơn một chút. Nhưng khi tính thêm hoàn cảnh gia đình và năng lực sẵn có, mối liên hệ ấy giảm hai phần ba. Nghiên cứu chỉ quan sát, nên cũng chưa cho biết tập chờ có giúp gì không."
+    },
+    {
+      "title": "Ba điều hay hiểu lầm",
+      "section": "Những hiểu lầm thường gặp",
+      "chapter": "Đứng vững tới đâu",
+      "layout": "numbered-rows",
+      "tone": "light",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "“Khoái cảm là sống để hưởng thụ.” Gồm cả né khó chịu. Trốn việc mà chẳng vui.",
+        "“Thực tại là dẹp ham muốn.” Đích vẫn là khoái cảm, chỉ đổi con đường [S1].",
+        "“Đi vòng là ngoan, đi thẳng là hư.” Đói thì ăn ngay là phải. Trộm nằm chờ vẫn là trộm."
+      ],
+      "notes": "Ba câu bên trái đều hay gặp, và đều sai một phần. Câu đầu quên mất mặt né khó chịu: người trốn việc cũng đi đường thẳng mà chẳng vui. Câu thứ hai làm ta tưởng thực tại là kẻ thù của ham muốn, trong khi theo Freud, đích vẫn vậy, chỉ đổi con đường. Câu thứ ba biến hai nguyên tắc thành điểm hạnh kiểm. Đói thì ăn ngay là phải, còn tên trộm biết chờ thì vẫn là tên trộm."
+    },
+    {
+      "title": "Chờ không phải là từ bỏ. Chờ là đi đường khác",
+      "section": "Điều cần nhớ",
+      "chapter": "Nhìn lại",
+      "layout": "connection-diagram",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "THẲNG: sướng ngay, né khó chịu. Nhanh, mà không nhìn hố.",
+        "VÒNG: nhìn đường rồi mới đi.",
+        "VƯỜN: vào chơi, nhớ lối ra.",
+        "“Phía trước có hố không?”"
+      ],
+      "notes": "Nếu chỉ nhớ một trang, hãy nhớ trang này. Đường thẳng là sướng ngay và né khó chịu; nó nhanh, nhưng không nhìn hố. Đường vòng là vẫn muốn điều ấy, nhưng nhìn đường rồi mới đi. Khu vườn là chỗ để mơ, vào chơi được, chỉ cần nhớ lối ra. Lần tới, khi tay sắp bấm nút mua ngay, bạn thử dừng một nhịp và hỏi: đường này phía trước có hố không? Có khi câu trả lời là không, và bạn cứ việc đi thẳng."
+    },
+    {
+      "title": "Tự kiểm tra: che bên phải",
+      "section": "Tự kiểm tra",
+      "chapter": "Nhìn lại",
+      "layout": "numbered-rows",
+      "tone": "light",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "bullets": [
+        "Khoa để dành dần. Có bỏ điều mình muốn? Không. Đích vẫn là chiếc máy.",
+        "Ngân lướt mà chẳng vui. Sao vẫn là đường thẳng? Vì đang né khó chịu.",
+        "“Nghĩ là hành động thử” là sao? Đi thử trong đầu, thấy hố mà chưa ngã [S1].",
+        "Em bé ăn kẹo ngay. Thiếu ý chí? Chưa chắc. Có thể em vừa gặp người thất hứa [S4].",
+        "Đã chứng minh hai nguyên tắc chưa? Chưa. Mới đo việc chờ và trì hoãn."
+      ],
+      "notes": "Hãy lấy tay che nửa bên phải, đọc câu hỏi rồi tự trả lời trước. Hình nhỏ ở cuối mỗi hàng là gợi ý. Nếu vướng câu một, xem lại trang hai con đường cùng tới một đích. Vướng câu hai, xem lại trang lực kéo có hai mặt. Vướng câu ba, xem lại tờ giấy của Khoa. Vướng câu bốn, xem lại thí nghiệm giữ lời và thất hứa. Câu năm là câu dễ nói quá tay nhất: đo được việc chờ chưa phải là chứng minh Freud đúng."
+    },
+    {
+      "title": "Đọc thêm: hai nguyên tắc có trước id và ego",
+      "section": "Đọc thêm",
+      "chapter": "Nhìn lại",
+      "layout": "timeline",
+      "tone": "dark",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "bullets": [
+        "1911: Bài viết ngắn, hai nguyên tắc ra đời [S1]",
+        "1916–17: Bài giảng, ví tưởng tượng với khu bảo tồn [S3]",
+        "1920: Sách, “đường vòng”, và tự nghi ngờ mình [S2]",
+        "1923: Tên id và ego theo nghĩa ở bài F03"
+      ],
+      "notes": "Phần đọc thêm dành cho ai muốn đi sâu, bỏ qua cũng không sao. Freud trình bày hai nguyên tắc trong một bài viết ngắn năm 1911. Ông nói lại trong các bài giảng in năm 1916 và 1917, rồi trong cuốn sách năm 1920. Tên id và ego theo nghĩa ở bài F03 tới năm 1923 mới có. Vì vậy, đừng vội ghép id với khoái cảm, ego với thực tại. Freud viết rằng nguyên tắc khoái cảm cũng có lúc thắng ngay trong ego."
+    },
+    {
+      "title": "Đọc thêm: giấc mơ này có gì sướng đâu?",
+      "section": "Đọc thêm",
+      "chapter": "Nhìn lại",
+      "layout": "one-highlighted-sentence",
+      "tone": "light",
+      "sources": [
+        "S2"
+      ],
+      "bullets": [
+        "Người từng gặp tai nạn cứ mơ đi mơ lại đúng chuyện ấy [S2].",
+        "Freud thấy lạ. Câu hỏi này mở ra bài F13.",
+        "Chính Freud viết: nói “khoái cảm cai trị mọi thứ” thì không đúng hẳn [S2]."
+      ],
+      "notes": "Năm 1920, Freud tự nghi ngờ ý của mình. Ông viết rằng nếu khoái cảm cai trị mọi thứ, thì phần lớn chuyện trong đầu ta phải dễ chịu, mà kinh nghiệm hằng ngày cho thấy ngược lại. Ông còn để ý một chuyện lạ: có người từng gặp tai nạn cứ mơ đi mơ lại đúng tai nạn ấy. Giấc mơ như thế thì sướng ở chỗ nào? Câu hỏi này dẫn ông tới ý lặp lại, là chủ đề của bài F13 trong giáo trình."
+    },
+    {
+      "title": "Khi nào nên nhờ người giúp?",
+      "section": "Lưu ý",
+      "chapter": "Nhìn lại",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "Vượt khỏi tầm tay: mua sắm, chơi game, ăn uống, trì hoãn, và làm hỏng cuộc sống",
+        "Gặp người có chuyên môn: bác sĩ, nhà tâm lý",
+        "Có ý nghĩ tự hại mình: gọi cấp cứu hoặc nhờ người thân ngay.",
+        "Đừng dùng bài này để chê ai thiếu ý chí."
+      ],
+      "notes": "Bài này để học, không phải lời khuyên y tế, cũng không phải lời khuyên tài chính. Ai cũng có lúc mua vội hay hoãn việc, đó là chuyện thường. Nhưng có khi việc mua sắm, chơi game, ăn uống hay trì hoãn đã vượt khỏi tầm tay và làm hỏng cuộc sống. Khi đó hãy gặp bác sĩ hoặc chuyên gia tâm lý. Nếu có ý nghĩ tự làm hại mình, hãy gọi cấp cứu hoặc nhờ người thân giúp ngay. Và đừng dùng hai nguyên tắc này để chê người khác thiếu ý chí."
+    },
+    {
+      "title": "Nguồn tham khảo",
+      "section": "Nguồn tham khảo",
+      "chapter": "Nguồn tham khảo",
+      "layout": "references",
+      "tone": "dark",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "bullets": [
+        "S1: Freud, Hai nguyên tắc của đời sống tâm trí, 1911 (tiếng Đức)",
+        "S2: Freud, Beyond the Pleasure Principle, 1920 (bản dịch 1922)",
+        "S3: Freud, Introductory Lectures, bài giảng 22 và 23, 1916–1917",
+        "S4: Kidd và nhóm, trẻ chờ kẹo và lòng tin, 2013",
+        "S5: Watts và nhóm, xem lại thí nghiệm kẹo dẻo, 2018",
+        "S6: Sirois và Pychyl, trì hoãn và tâm trạng, 2013"
+      ],
+      "notes": "Ba nguồn đầu là sách và bài viết của chính Freud, đọc được miễn phí. Nguồn đầu tiên là nguyên văn tiếng Đức, hai nguồn sau là bản dịch tiếng Anh cũ. Hình khu bảo tồn nằm ở nguồn thứ ba, hình đường vòng ở nguồn thứ hai. Ba nguồn còn lại là nghiên cứu và bài tổng quan gần đây về việc chờ đợi và trì hoãn, cũng mở miễn phí. Bấm vào tên để mở trang gốc và tự kiểm lại điều bài đã nói."
+    }
+  ]
+}

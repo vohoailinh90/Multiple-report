@@ -221,7 +221,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 - [Id, ego và superego theo Freud](../F03/lesson.md)
 - [Ý thức, tiền ý thức và vô thức theo Freud](../F02/lesson.md)
-- [Các kiểu phòng vệ](../../psychology-knowledge/01-Sigmund-Freud/lessons/05-conflict-defense-mechanisms.md)
+- [Các kiểu phòng vệ](../F05/lesson.md)
 
 ## Lưu ý
 

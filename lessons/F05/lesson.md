@@ -216,7 +216,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 - [Khoái cảm và thực tại theo Freud: đường thẳng và đường vòng](../F04/lesson.md)
 - [Id, ego và superego theo Freud](../F03/lesson.md)
-- [Dồn nén và ký ức](../../psychology-knowledge/01-Sigmund-Freud/lessons/06-repression-va-ky-uc.md)
+- [Dồn nén và ký ức](../F06/lesson.md)
 
 ## Lưu ý
 

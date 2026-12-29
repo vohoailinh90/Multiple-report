@@ -1,0 +1,62 @@
+{
+  "id": "F09",
+  "title": "Giấc mơ theo Freud: chiếc vali đóng trong đêm",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Vì sao Freud bỏ cuốn sổ giải mộng",
+    "Gộp: nhiều người thành một",
+    "Dời: chuyện lớn nấp sau món nhỏ",
+    "Hỏi: chỉ chủ vali mới biết",
+    "Thử với một giấc mơ khác",
+    "Cách nhìn này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.gutenberg.org/ebooks/75810.html.images",
+    "https://www.gutenberg.org/ebooks/66048.html.images",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5636081/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6168631/",
+    "https://doi.org/10.1111/j.0963-7214.2004.00657.x"
+  ],
+  "key_terms": [
+    "cảnh mơ",
+    "ý ngầm",
+    "Gộp",
+    "Dời",
+    "Hỏi"
+  ],
+  "min_words": 2000,
+  "max_words": 3500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Vì sao Freud bỏ cuốn sổ giải mộng",
+    "Gộp: nhiều người thành một",
+    "Dời: chuyện lớn nấp sau món nhỏ",
+    "Hỏi: chỉ chủ vali mới biết",
+    "Thử với một giấc mơ khác",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 22,
+    "max": 28
+  }
+}

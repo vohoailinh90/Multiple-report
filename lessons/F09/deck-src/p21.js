@@ -1,0 +1,3 @@
+Q(21,5,1,'Ba điều hay hiểu lầm','[S1]');
+[['“Giấc mơ báo trước\ntương lai.”','Với Freud, nó kể chuyện đã qua\nvà điều ta mong.'],['“Freud có cuốn\ntừ điển giấc mơ.”','Ông tin một số hình có nghĩa chung,\nnhưng hỏi người mơ vẫn là chính [S1].'],['“Mơ thấy điều xấu\nlà mình muốn điều xấu.”','Cảnh mơ chỉ là lớp đồ nằm trên.\nĐiều mong nằm ở lớp dưới.']].forEach(([a,b],i)=>{const y=190+i*250;R(96,y,800,230,'#FFE0D6',{r:28});X2(170,y+115,28,12);Z(230,y,650,230,a,46);AR(902,y+115,955,y+115,W,12);R(976,y,848,230,W,{r:28});Z(1006,y,680,230,b,36)});
+E(1700,255,100,100,'#EFECF5');L(1750,305,1750,272,I,8);L(1750,305,1772,318,I,8);ngan(1752,662,.5,{m:1});va(1700,762,104,70);

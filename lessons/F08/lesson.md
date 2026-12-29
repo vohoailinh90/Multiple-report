@@ -162,6 +162,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Đọc tiếp:**
 
+- [Giấc mơ theo Freud: chiếc vali đóng trong đêm](../F09/lesson.md)
 - [Các giai đoạn tâm tính dục theo Freud: đoàn người và những trạm dừng](../F07/lesson.md)
 - [Dồn nén và ký ức theo Freud: vị khách bị đẩy ra cửa](../F06/lesson.md)
 

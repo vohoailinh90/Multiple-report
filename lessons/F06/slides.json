@@ -1,0 +1,474 @@
+{
+  "title": "Dồn nén và ký ức theo Freud: vị khách bị đẩy ra cửa",
+  "subtitle": "Cả lớp đều nhớ. Sao riêng mình quên sạch?",
+  "slides": [
+    {
+      "title": "Mục lục",
+      "section": "Tóm tắt",
+      "chapter": "Mục lục",
+      "layout": "contents",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Đẩy: mời khách ra khỏi phòng",
+        "Giữ: phải có người canh cửa",
+        "Gõ: khách chưa chịu về",
+        "Nhớ và quên: ký ức được dựng lại",
+        "Đứng vững tới đâu: thí nghiệm nói gì?",
+        "Nhìn lại: nhớ, tự hỏi"
+      ],
+      "notes": "Bài có sáu chương, và mỗi chương là một cánh cửa. Ba chương đầu đi theo ba chữ cần nhớ. Đẩy là lúc một điều khó chịu bị mời ra khỏi phòng. Giữ là lúc phải có người canh cửa. Gõ là lúc nó quay lại bằng cách khác. Chương bốn hỏi: không nhớ có phải lúc nào cũng là dồn nén, và ký ức có đáng tin không. Chương năm xem các thí nghiệm nói gì. Chương cuối gom lại điều cần nhớ."
+    },
+    {
+      "title": "Cả lớp đều nhớ, riêng Phúc quên sạch",
+      "section": "Tóm tắt",
+      "chapter": "Đẩy",
+      "layout": "flow",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "Lan: “Còn nhớ vụ tiền quỹ hồi lớp 9 không?”",
+        "Phúc: “Tiền quỹ nào?”",
+        "Lan kể: Phúc làm mất, rồi nói là Bình lấy.",
+        "Phúc không chối cho qua. Phúc không nhớ thật."
+      ],
+      "notes": "Phúc 48 tuổi, chủ một tiệm sửa xe. Tối ấy lớp cũ họp mặt, ai cũng vui. Lan hỏi về vụ tiền quỹ hồi lớp 9, và Phúc ngơ ngác. Lan kể: năm ấy Phúc giữ quỹ lớp, làm mất tiền, sợ quá nên nói là Bình lấy. Bình bị mắng trước lớp, ít lâu sau thì chuyển trường. Cả bàn gật đầu. Phúc lạnh người, vì Phúc không nhớ gì thật. Phúc, Lan và Bình là do bài đặt ra. Câu hỏi của cả bài: sao có chuyện ai cũng nhớ, riêng mình thì quên sạch?"
+    },
+    {
+      "title": "Đẩy, Giữ, Gõ: chuyện một vị khách",
+      "section": "Tóm tắt",
+      "chapter": "Đẩy",
+      "layout": "card-grid",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "ĐẨY: điều khó chịu bị đẩy ra khỏi phòng",
+        "GIỮ: phải có người canh cửa",
+        "GÕ: nó chưa chịu về, nó gõ cửa"
+      ],
+      "notes": "Freud là bác sĩ người Áo sống cách đây hơn trăm năm. Ông có một cách hình dung rất đời thường. Hãy tưởng tượng nhà bạn đang tiếp khách, có một vị khách gây phiền quá, bạn đẩy ông ta ra ngoài. Đẩy rồi thì phải có người canh cửa, để ông ta khỏi quay vào. Mà ông ta chưa chịu về, cứ đứng ngoài gõ. Bài gói lại thành ba chữ: Đẩy, Giữ, Gõ. Từ đây tới cuối, cục màu đỏ cau có là điều khó chịu bị đẩy ra."
+    },
+    {
+      "title": "Năm lớp 9: “Mình hèn quá”",
+      "section": "Đẩy: mời khách ra khỏi phòng",
+      "chapter": "Đẩy",
+      "layout": "connection-diagram",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Phúc nghĩ: “Mình hèn quá...”",
+        "Bình bị mắng trước lớp",
+        "Cả chuyện tiền quỹ bị đẩy ra theo",
+        "Dồn nén: gạt đi, không cho quay lại trong đầu. Lý do duy nhất: để khỏi khó chịu [S1]."
+      ],
+      "notes": "Hãy quay về năm lớp 9. Bình đứng trước lớp, mặt đỏ bừng. Phúc ngồi dưới, và một ý nghĩ hiện ra: mình hèn quá. Phúc vẫn muốn thấy mình là đứa tử tế, mà nhớ tới chuyện tiền quỹ là thấy mình hèn. Vậy là cả chuyện ấy bị đẩy ra theo. Freud gọi việc này là dồn nén, tiếng Anh là repression. Ông nói rõ mục đích duy nhất của nó là tránh cái khó chịu. Nó không nhằm lừa ai."
+    },
+    {
+      "title": "Gạt đi thì biết, dồn nén thì không hay",
+      "section": "Đẩy: mời khách ra khỏi phòng",
+      "chapter": "Đẩy",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "sources": [
+        "S3"
+      ],
+      "bullets": [
+        "GẠT ĐI: “Tôi biết mình vừa gạt nó đi.”",
+        "DỒN NÉN: không hay mình đẩy, cũng không còn nhớ",
+        "Vì vậy khi hỏi “tiền quỹ nào?”, Phúc không nói dối [S3]."
+      ],
+      "notes": "Đây là điểm quan trọng nhất của bài. Freud so sánh hai trường hợp. Bên trái, ta nghĩ kỹ rồi gạt một ý muốn đi: ta biết mình vừa gạt, và vẫn nhớ nó. Bên phải là dồn nén: ta không hay việc đẩy, và cũng không còn nhớ. Vì vậy khi Phúc hỏi tiền quỹ nào, Phúc không nói dối. Người ta hay nhầm dồn nén với cố quên. Cố quên thì mình biết mình đang cố, còn dồn nén thì không."
+    },
+    {
+      "title": "Đẩy xong chưa hết chuyện: phải canh cửa",
+      "section": "Giữ: phải có người canh cửa",
+      "chapter": "Giữ",
+      "layout": "timeline",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Ngày 1, năm 1, năm 33: vẫn phải canh",
+        "Khách vẫn đứng ngay ngoài cửa",
+        "Freud: dồn nén không phải làm một lần là xong. Nó tốn sức liên tục [S1]."
+      ],
+      "notes": "Đẩy khách ra rồi, có xong chuyện không? Theo Freud thì chưa. Vị khách vẫn đứng ngay ngoài cửa, chỉ cần không ai canh là xông vào. Ông viết rằng dồn nén không giống việc giết một con vật, giết một lần là xong. Nó đòi hỏi sức lực liên tục, ngày này qua ngày khác. Trong chuyện của Phúc, đó là ba mươi ba năm. Bạn thử tưởng tượng phải tựa lưng giữ một cánh cửa suốt chừng ấy năm. Mệt mà không biết vì sao mình mệt."
+    },
+    {
+      "title": "Ba mươi ba năm né một cái tên",
+      "section": "Giữ: phải có người canh cửa",
+      "chapter": "Giữ",
+      "layout": "flow",
+      "tone": "light",
+      "sources": [
+        "S3"
+      ],
+      "bullets": [
+        "Nhắc tên Bình: “Ờ... mưa to ha!”",
+        "Lớp mời họp mặt: “Tôi bận rồi.”",
+        "Người bệnh của Freud, tới gần chỗ đau: “Tôi chẳng nghĩ ra gì.”",
+        "Chống cự: tới gần chỗ đau là lảng đi. Từ đó, Freud đoán rằng có điều bị dồn nén [S3]."
+      ],
+      "notes": "Phúc có vài thói quen mà chính Phúc cũng không để ý. Ai nhắc tới Bình, Phúc lái sang chuyện khác. Lớp mời họp mặt, Phúc bận. Freud gặp chuyện tương tự ở phòng khám: người bệnh muốn khỏi bệnh, vậy mà cứ tới gần chỗ đau là họ lảng đi. Ông gọi sức cản ấy là chống cự, tiếng Anh là resistance. Rồi ông suy ngược lại: có người canh cửa, chắc là có khách bị đuổi. Hãy nhớ chữ đoán ở dưới, vì chương năm sẽ quay lại chỗ này."
+    },
+    {
+      "title": "Người bị đuổi còn gõ to hơn lúc ngồi trong nhà",
+      "section": "Gõ: khách chưa chịu về",
+      "chapter": "Gõ",
+      "layout": "sequence-diagram",
+      "tone": "dark",
+      "sources": [
+        "S2"
+      ],
+      "bullets": [
+        "Cứ tưởng yên rồi: “Yên ghê!”",
+        "Vẫn còn đó: tức, chưa chịu về",
+        "RẦM! RẦM! RẦM!",
+        "Theo Freud, điều bị dồn nén cũng vậy: nó vẫn còn, và tìm cách quay vào [S2]."
+      ],
+      "notes": "Người bị đuổi thì tức. Ông ta đứng ngoài đấm cửa thình thình, có khi còn ồn hơn lúc ngồi trong nhà. Theo Freud, điều bị dồn nén cũng vậy. Nó không biến mất, nó vẫn còn đó và tìm cách quay vào. Đây là hình do chính ông kể, trong một bài nói năm 1909 ở Mỹ. Ông ví với một người cười nói ầm ĩ trong giảng đường, bị mấy anh khỏe mạnh lôi ra ngoài rồi vẫn la hét, đấm cửa."
+    },
+    {
+      "title": "Nó quay lại bằng một khuôn mặt khác",
+      "section": "Gõ: khách chưa chịu về",
+      "chapter": "Gõ",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "sources": [
+        "S2"
+      ],
+      "bullets": [
+        "Khuôn mặt cũ: “Mình hèn quá”, bị chặn lại",
+        "Vật thay thế: khó chịu y như cũ, lọt vào",
+        "Điều bị đẩy vẫn còn đó. Nó đổi dạng để quay vào, trông khác hẳn, mà khó chịu y như cũ [S2]."
+      ],
+      "notes": "Vào bằng khuôn mặt cũ thì sẽ bị người canh cửa nhận ra. Vì vậy, theo Freud, điều bị đẩy gửi vào một vật thay thế, tiếng Anh là substitute. Trông nó khác hẳn, như cục màu đỏ đội mũ, đeo kính, dán râu ở bên phải. Nhưng cái khó chịu nó mang theo thì y như cũ. Freud dùng ý này để giải thích triệu chứng của người bệnh: họ khổ vì một chuyện trông chẳng liên quan gì. Trang sau là vật thay thế trong chuyện của Phúc."
+    },
+    {
+      "title": "Ông chủ xe rất hiền, mà Phúc cứ thấy bực",
+      "section": "Gõ: khách chưa chịu về",
+      "chapter": "Gõ",
+      "layout": "one-highlighted-sentence",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "Phúc: “Bực...”, đếm tiền ba lần",
+        "Vợ Phúc: “Ông ấy có làm gì đâu?”",
+        "Ông chủ xe tên là Bình.",
+        "Sự việc thì quên. Cái khó chịu vẫn sống, và nó bám vào một cái tên."
+      ],
+      "notes": "Có một ông chủ xe hay ghé tiệm, tính hiền, trả tiền sòng phẳng. Vậy mà cứ gặp ông ấy là Phúc bực, và tiền ông đưa thì Phúc đếm đi đếm lại ba lần. Vợ hỏi ông ấy có làm gì đâu, Phúc cũng không hiểu. Ông chủ xe ấy tên là Bình. Nếu Freud nghe chuyện này, có lẽ ông sẽ chỉ vào đó: sự việc thì quên, còn cái khó chịu bám vào một cái tên và vào những tờ tiền. Nhớ rằng đây là chuyện do bài đặt ra để dễ hình dung."
+    },
+    {
+      "title": "Không phá cửa, mà nói chuyện với kẻ gõ cửa",
+      "section": "Gõ: khách chưa chịu về",
+      "chapter": "Gõ",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "sources": [
+        "S2"
+      ],
+      "bullets": [
+        "Lúc trước: đuổi đi, rồi canh mãi",
+        "Bây giờ: nhìn thẳng, nói cho ra lẽ",
+        "“Vào đi, miễn là ngồi yên.”",
+        "Trong chuyện Freud kể, có người đứng ra hòa giải. Ông ví việc của thầy thuốc với việc ấy [S2]."
+      ],
+      "notes": "Vậy phải làm sao với kẻ đang gõ cửa? Trong câu chuyện của Freud, có một người đứng ra hòa giải. Người ấy ra ngoài nói chuyện, rồi xin cho kẻ kia vào lại, miễn là chịu ngồi yên. Freud ví công việc của thầy thuốc với việc ấy: giúp người bệnh nhìn thẳng vào chuyện khó chịu, thay vì cứ đuổi nó đi. Điều này không có nghĩa là bạn nên tự mình đào bới ký ức. Vì sao thì chương sau sẽ nói."
+    },
+    {
+      "title": "Bốn kiểu không nhớ, nhìn ngoài khó phân biệt",
+      "section": "Bốn kiểu không nhớ",
+      "chapter": "Nhớ và quên",
+      "layout": "lookup-table",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "Quên thường: lâu quá, phai dần. “Hơn ba chục năm rồi!”",
+        "Chưa từng ghi: lúc ấy không để ý. “Hồi đó tôi lo thi.”",
+        "Nhớ mà tránh: vẫn nhớ, ngại nói. “Thôi, chuyện cũ mà.”",
+        "Dồn nén: bị đẩy đi mà không hay. “Tiền quỹ nào?”",
+        "Ba kiểu đầu gặp hằng ngày. Hãy nghĩ tới chúng trước. Quên chưa phải là bằng chứng của dồn nén."
+      ],
+      "notes": "Nghe tới đây, bạn có thể nghĩ quên tức là đang dồn nén. Khoan đã. Có ít nhất bốn kiểu không nhớ. Có khi chuyện lâu quá nên phai dần. Có khi lúc ấy mình không để ý, nên chẳng có gì để nhớ. Có khi vẫn nhớ mà ngại nói. Và có khi là dồn nén, theo cách hiểu của Freud. Nhìn từ ngoài thì rất khó phân biệt. Ba kiểu đầu gặp hằng ngày, nên hãy nghĩ tới chúng trước khi nghĩ tới kiểu thứ tư."
+    },
+    {
+      "title": "“Tôi thấy rõ mồn một!” Nhưng sổ ghi khác",
+      "section": "Ký ức không phải cuộn phim",
+      "chapter": "Nhớ và quên",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Phúc nhớ: hộp bánh màu xanh",
+        "Sổ quỹ lớp ghi: “Tiền để trong phong bì, Phúc giữ.”",
+        "Phúc không bịa. Cái hộp là do bạn bè nhắc ở bàn tiệc, rồi trí nhớ lấp nó vào chỗ trống."
+      ],
+      "notes": "Chuyện của Phúc còn một đoạn nữa. Tuần sau, Phúc gọi cho Lan, mừng rỡ: tôi nhớ ra rồi, tiền để trong cái hộp bánh màu xanh, tôi thấy rõ mồn một. Lan lục được cuốn sổ quỹ cũ, và trong sổ ghi là phong bì. Không có hộp bánh nào cả. Phúc không bịa, Phúc thấy cái hộp ấy trong đầu thật. Chỉ là ở bàn tiệc có người nhắc tới hộp bánh màu xanh, rồi trí nhớ của Phúc lấy nó lấp vào chỗ trống."
+    },
+    {
+      "title": "Nhớ lại giống nấu lại một món theo trí nhớ",
+      "section": "Ký ức không phải cuộn phim",
+      "chapter": "Nhớ và quên",
+      "layout": "connection-diagram",
+      "tone": "dark",
+      "sources": [
+        "S9"
+      ],
+      "bullets": [
+        "Không phải cuộn phim: cất trong kho, chiếu lại",
+        "Mà là nấu lại: thiếu gì, lấy đại thứ có sẵn trong bếp",
+        "Chi tiết người khác kể cũng lọt vào nồi",
+        "Mỗi lần nhớ là một lần dựng lại, và khi dựng lại thì có thể sai [S9]."
+      ],
+      "notes": "Ta hay nghĩ ký ức là cuộn phim, cất trong kho, lúc cần thì chiếu lại. Các nhà nghiên cứu thấy không phải vậy. Mỗi lần nhớ là một lần dựng lại, giống như nấu lại một món ăn theo trí nhớ. Thiếu gia vị nào, ta lấy đại thứ có sẵn trong bếp. Phúc thiếu một chi tiết, và câu nói của bạn bè đã lấp vào. Món ăn vẫn ngon, vẫn quen, nhưng không chắc giống hệt món năm xưa. Nấu ăn là cách ví của bài này."
+    },
+    {
+      "title": "Khoảng 15 trong 100 người “nhớ” chuyện không có",
+      "section": "Ký ức không phải cuộn phim",
+      "chapter": "Nhớ và quên",
+      "layout": "one-big-number",
+      "tone": "light",
+      "sources": [
+        "S8"
+      ],
+      "bullets": [
+        "15 trong 100: mỗi chấm là một người, tính gộp nhiều thí nghiệm",
+        "Cách thử: kể một việc hồi nhỏ chưa từng có, để họ thử nhớ lại, có người thấy như thật",
+        "Rõ mồn một vẫn có thể sai. Nhưng phần lớn không mắc [S8]."
+      ],
+      "notes": "Người ta kể cho người tham gia nghe một việc hồi nhỏ mà thật ra chưa từng xảy ra, rồi để họ thử nhớ lại. Gộp các thí nghiệm, khoảng 15 trong 100 người về sau có vẻ nhớ nó đầy đủ, như chuyện thật. Đó gọi là ký ức sai, tiếng Anh là false memory. Con số ấy nói hai điều. Rõ mồn một vẫn có thể sai. Nhưng phần lớn người tham gia không mắc, nên đừng vội bảo ai nhớ lại muộn cũng là tưởng tượng."
+    },
+    {
+      "title": "Chị Thảo cứ quên hẹn cà phê",
+      "section": "Thử với một chuyện khác",
+      "chapter": "Nhớ và quên",
+      "layout": "card-grid",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "Hà: “Mai cà phê nha!” Quên lần một, lần hai. Lần ba thấy mệt ngang, úp điện thoại. Quên hẳn món nợ hai triệu.",
+        "ĐẨY: Điều gì bị đẩy ra? · GIỮ: Ai đang canh cửa?",
+        "GÕ: Nó quay lại kiểu nào?",
+        "HAY LÀ...: Có cách nào đơn giản hơn?"
+      ],
+      "notes": "Tạm gác Phúc lại, giờ tới lượt bạn thử. Chị Thảo cũng là nhân vật do bài đặt ra. Nhóm bạn hẹn cà phê, chị quên, hẹn lại chị lại quên. Lần thứ ba, thấy tin nhắn của Hà là chị mệt ngang, úp điện thoại xuống. Tối đó chồng chị hỏi đã trả Hà hai triệu mượn hồi Tết chưa. Chị sững người, vì chị quên hẳn món nợ ấy. Hãy dừng ở đây và trả lời bốn câu, nhất là câu cuối. Trang sau có một cách trả lời."
+    },
+    {
+      "title": "Dù vì sao thì cũng mở điện thoại ra xem",
+      "section": "Thử với một chuyện khác",
+      "chapter": "Nhớ và quên",
+      "layout": "numbered-rows",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "ĐẨY: Món nợ, và cảm giác mắc cỡ vì chưa trả.",
+        "GIỮ: Thấy tên Hà là mệt, úp điện thoại xuống.",
+        "GÕ: Quên hẹn tới hai lần.",
+        "HAY LÀ...: Tết nhiều khoản tiền, nhớ sót là thường.",
+        "“Tao quên, xin lỗi nha. Mai tao trả.”",
+        "Câu “hay là” quan trọng ngang ba câu đầu. Tìm dấu vết bên ngoài, rồi làm việc nên làm."
+      ],
+      "notes": "Đây là một cách trả lời. Bạn xếp hơi khác cũng được: quên hẹn có thể coi là né, tức là Giữ. Riêng câu hay là thì đừng bỏ. Tết nhiều khoản tiền, nhớ sót một khoản là chuyện thường. Dù cách giải thích nào đúng, việc nên làm vẫn là một. Chị mở lịch sử chuyển khoản ra xem, rồi nhắn cho Hà. Đó là dấu vết bên ngoài, giống như cuốn sổ quỹ của Lan. Nó chắc chắn hơn là ngồi đoán trong đầu."
+    },
+    {
+      "title": "Cố không nghĩ tới thì có khó nhớ hơn không?",
+      "section": "Cách nhìn này đứng vững tới đâu",
+      "chapter": "Đứng vững tới đâu",
+      "layout": "timeline",
+      "tone": "dark",
+      "sources": [
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "bullets": [
+        "2001, có: từ bị tránh khó nhớ lại hơn [S4]",
+        "2021, một chút: gộp 25 nghiên cứu, nhỏ đến vừa, có thể bị thổi lên [S5]",
+        "2023, không: làm lại với 150 người, không thấy [S6]",
+        "Đây là cố ý tránh những từ rời rạc. Nó chưa chạm tới điều Freud nói."
+      ],
+      "notes": "Người ta đã thử với các cặp từ học thuộc: thấy từ này thì cố đừng nghĩ tới từ kia. Năm 2001, từ bị tránh khó nhớ lại hơn. Hai mươi năm sau, gộp 25 nghiên cứu thì ở người khỏe mạnh, tác dụng từ nhỏ đến vừa, và có thể đã bị thổi lên. Năm 2023, làm lại qua mạng với 150 người thì không thấy. Quan trọng hơn: đây là cố ý tránh những từ rời rạc. Phúc thì không hay mình tránh, và chuyện của Phúc là chuyện đời."
+    },
+    {
+      "title": "Chuyện kinh khủng có hay bị quên sạch không?",
+      "section": "Cách nhìn này đứng vững tới đâu",
+      "chapter": "Đứng vững tới đâu",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "sources": [
+        "S7"
+      ],
+      "bullets": [
+        "Phía nghi ngờ: quên sạch thì hiếm. Thường nhớ khá rõ phần chính. Nhiều người muốn quên mà không được.",
+        "Phía bên kia: vẫn có nhà nghiên cứu cho rằng quên kiểu ấy là có thật.",
+        "Hai bên còn đang cãi nhau. Bài [S7] mà ta đọc là của phía nghi ngờ."
+      ],
+      "notes": "Phim ảnh hay kể chuyện một người quên sạch một biến cố kinh khủng, rồi nhiều năm sau bỗng nhớ lại. Một nhóm nhà nghiên cứu trí nhớ xem lại các bằng chứng và nói: hiếm. Người trải qua chuyện kinh khủng thường nhớ khá rõ phần chính, có người còn khổ vì nó cứ hiện ra. Nhóm này thuộc phía nghi ngờ. Phía bên kia vẫn có những nhà nghiên cứu cho rằng quên kiểu ấy là có thật. Hai bên còn đang cãi nhau, và bài học này không phân xử thay họ."
+    },
+    {
+      "title": "Khó kiểm: kể ra được thì đâu còn bị cất",
+      "section": "Cách nhìn này đứng vững tới đâu",
+      "chapter": "Đứng vững tới đâu",
+      "layout": "flow",
+      "tone": "dark",
+      "sources": [
+        "S3",
+        "S7"
+      ],
+      "bullets": [
+        "Ký ức có bị cất đi không? Còn bị cất thì không ai kể được. Kể được rồi thì đâu còn bị cất [S7].",
+        "Freud thấy có người canh cửa, nên đoán là có khách [S3].",
+        "Nhưng người ta còn lảng vì mệt, vì ngại, vì câu hỏi vô duyên.",
+        "Tránh né: có thật. Ký ức bị nhào nặn: có thật. Ký ức bị nhốt nguyên vẹn: chưa được chứng minh."
+      ],
+      "notes": "Đây là chỗ khó nhất. Còn bị cất thì không ai kể được, mà kể được rồi thì đâu còn bị cất. Vậy lấy gì để kiểm? Freud thì thấy có người canh cửa, nên đoán là có khách. Nhưng người ta lảng chuyện còn vì mệt, vì ngại, vì thấy câu hỏi vô duyên. Tóm lại có ba điều nên tách ra. Tránh né là có thật. Ký ức bị nhào nặn cũng có thật. Còn chuyện một ký ức bị nhốt nguyên vẹn nhiều năm rồi được thả ra thì chưa được chứng minh."
+    },
+    {
+      "title": "Ba điều hay hiểu lầm",
+      "section": "Những hiểu lầm thường gặp",
+      "chapter": "Đứng vững tới đâu",
+      "layout": "numbered-rows",
+      "tone": "light",
+      "sources": [
+        "S3"
+      ],
+      "bullets": [
+        "“Không nhớ tức là có chuyện gì ghê lắm.” Không nhớ chỉ cho biết là không nhớ. Nghĩ tới quên thường trước.",
+        "“Dồn nén là cố quên đi.” Cố quên thì ta biết mình đang cố. Dồn nén thì không hay [S3].",
+        "“Cứ đào sâu là ra sự thật.” Đào kèm gợi ý, có khi lại ra cái hộp bánh màu xanh."
+      ],
+      "notes": "Ba câu bên trái rất hay gặp. Câu thứ nhất làm người ta sợ vô ích: không nhớ chỉ cho biết là không nhớ, thế thôi. Câu thứ hai nhầm dồn nén với cố quên, trong khi cố quên thì mình biết mình đang cố. Câu thứ ba nguy hiểm nhất. Càng đào, càng có người gợi ý, thì trí nhớ càng dễ lấp thêm những chi tiết không có thật. Hãy nhớ cái hộp bánh màu xanh: Phúc thấy nó rất rõ, mà nó chưa từng có."
+    },
+    {
+      "title": "Đẩy, Giữ, Gõ, và cuốn sổ quỹ",
+      "section": "Điều cần nhớ",
+      "chapter": "Nhìn lại",
+      "layout": "lookup-table",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "ĐẨY: Điều khó chịu bị gạt khỏi ý thức, mà ta không hay.",
+        "GIỮ: Tốn sức canh cửa. Dấu hiệu là lảng, là né.",
+        "GÕ: Điều bị đẩy quay lại dưới một dạng khác.",
+        "Đó là cách Freud hình dung. Còn ký ức thì dựng lại mỗi lần nhớ, nên cần dấu vết bên ngoài để kiểm."
+      ],
+      "notes": "Nếu chỉ nhớ một trang, hãy nhớ trang này. Đẩy là điều khó chịu bị gạt khỏi ý thức mà ta không hay. Giữ là phải tốn sức canh cửa, và dấu hiệu là lảng, là né. Gõ là điều bị đẩy quay lại dưới một dạng khác. Đó là cách Freud hình dung, chưa phải điều đã được chứng minh. Thanh dưới cùng là điều khoa học ngày nay nói chắc hơn: ký ức được dựng lại mỗi lần nhớ, nên muốn kiểm thì tìm cuốn sổ, tấm ảnh, người từng có mặt."
+    },
+    {
+      "title": "Xin lỗi thì không cần nhớ rõ mới làm được",
+      "section": "Điều cần nhớ",
+      "chapter": "Nhìn lại",
+      "layout": "one-highlighted-sentence",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "“Bình hả? Phúc đây. Chuyện tiền quỹ hồi lớp 9, tôi xin lỗi ông.”",
+        "Ba mươi ba năm",
+        "Phúc không bao giờ nhớ lại được buổi sáng ấy. Nhưng cuốn sổ còn đó, và cả bàn tiệc đều nhớ."
+      ],
+      "notes": "Chuyện của Phúc kết thúc thế này. Phúc không bao giờ nhớ lại được buổi sáng năm lớp 9 ấy. Nhưng cuốn sổ còn đó, và cả bàn tiệc đều nhớ. Phúc xin số của Bình, gọi một cuộc, xin lỗi. Điều đáng để ý là Phúc không cần đào cho ra ký ức mới làm được việc nên làm. Có khi ta cứ mải hỏi vì sao mình quên, mà quên mất người ở đầu dây bên kia. Xin lỗi thì không cần nhớ rõ mới làm được."
+    },
+    {
+      "title": "Tự kiểm tra: che bên phải",
+      "section": "Tự kiểm tra",
+      "chapter": "Nhìn lại",
+      "layout": "numbered-rows",
+      "tone": "dark",
+      "sources": [
+        "S1",
+        "S5",
+        "S6"
+      ],
+      "bullets": [
+        "“Tiền quỹ nào?” Phúc có nói dối không? Không. Theo Freud, điều ấy nằm ngoài tầm hay biết.",
+        "Vì sao dồn nén tốn sức? Khách cứ muốn vào, nên phải canh cửa liên tục [S1].",
+        "Thấy rõ hộp xanh, vậy chắc chắn có hộp? Không. Rõ chưa chắc đúng. Sổ ghi là phong bì.",
+        "Thí nghiệm cặp từ chứng minh Freud đúng? Chưa. Kết quả nhỏ, có lần làm lại không thấy [S5], [S6]."
+      ],
+      "notes": "Hãy lấy tay che nửa bên phải, đọc câu hỏi rồi tự trả lời trước. Vướng câu một thì xem lại trang gạt đi và dồn nén. Vướng câu hai thì xem lại trang canh cửa. Vướng câu ba thì xem lại cái hộp bánh và chiếc phong bì. Vướng câu bốn thì xem lại trang có ba mốc 2001, 2021 và 2023. Với câu bốn, đừng chỉ nhớ chữ chưa. Hãy nhớ cả lý do: thí nghiệm đo việc cố ý tránh, còn Freud nói về việc không hay mình tránh."
+    },
+    {
+      "title": "Đọc thêm: ý nghĩ biến mất, cảm xúc còn lại",
+      "section": "Đọc thêm",
+      "chapter": "Nhìn lại",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Điều bị dồn nén gồm hai phần",
+        "Ý nghĩ: biến mất, “Tiền quỹ nào?”",
+        "Cảm xúc: vẫn còn, hoặc đổi thành lo âu [S1]",
+        "Giấu được ý nghĩ mà vẫn khó chịu thì Freud coi là thất bại [S1]. Cơn bực đáng để ý hơn chỗ quên."
+      ],
+      "notes": "Phần đọc thêm dành cho ai muốn đi sâu, bỏ qua cũng không sao. Freud tách một điều bị dồn nén thành hai phần: ý nghĩ, và sức nặng cảm xúc đi kèm. Ý nghĩ có thể biến mất mà cảm xúc vẫn còn, hoặc đổi thành lo âu. Mục đích của dồn nén là để khỏi khó chịu, nên nếu vẫn khó chịu thì ông gọi là dồn nén thất bại, dù ý nghĩ đã được giấu kỹ. Vì vậy, trong chuyện của Phúc, cơn bực với ông chủ xe đáng để ý hơn chỗ trống trong trí nhớ."
+    },
+    {
+      "title": "Đọc thêm: nhiều người tin chưa phải là đúng",
+      "section": "Đọc thêm",
+      "chapter": "Nhìn lại",
+      "layout": "one-big-number",
+      "tone": "dark",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "bullets": [
+        "58% người trả lời khảo sát tin ở mức nào đó vào ký ức bị dồn nén [S7]",
+        "Thử cấy ký ức sai: khoảng 47% có chút cảm giác nhớ, khoảng 15% có vẻ nhớ đầy đủ [S8]",
+        "Hai tác giả kết luận: khó bị cấy ký ức hơn nhiều người tưởng [S8]."
+      ],
+      "notes": "Gộp nhiều khảo sát, khoảng 58 phần trăm người trả lời tin ở mức nào đó rằng ký ức có thể bị dồn nén. Nhiều người tin thì chưa phải là đúng. Bên phải là chi tiết của các thí nghiệm ký ức sai. Khoảng 47 phần trăm có ít nhất một chút cảm giác nhớ, nhưng chỉ khoảng 15 phần trăm có vẻ nhớ đầy đủ. Hai tác giả kết luận rằng người ta khó bị cấy ký ức hơn nhiều người tưởng. Với nguồn này, người viết bài chỉ đọc phần tóm tắt."
+    },
+    {
+      "title": "Khi nào nên nhờ người giúp?",
+      "section": "Lưu ý",
+      "chapter": "Nhìn lại",
+      "layout": "card-grid",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Khổ vì một ký ức: đi khám",
+        "Tự nhiên quên nhiều: có thể do bệnh, đi khám",
+        "Có người kể bị hại: lắng nghe, đừng gạt đi",
+        "Dè chừng ai hứa “đào lại ký ức bị chôn”. Đừng dùng bài này để đoán ai đó “đang dồn nén”."
+      ],
+      "notes": "Bài này để học, không phải lời khuyên y tế. Nếu bạn khổ vì một ký ức thì hãy đi khám. Nếu tự nhiên quên nhiều thì cũng nên khám, vì có thể do bệnh của cơ thể. Nếu có người kể với bạn rằng họ từng bị hại, hãy lắng nghe, và giúp họ tìm bác sĩ, nhà tâm lý hoặc cơ quan bảo vệ. Chuyện ký ức có thể sai không cho ta lý do để gạt lời họ đi. Và hãy dè chừng ai hứa sẽ đào lại ký ức bị chôn cho bạn."
+    },
+    {
+      "title": "Nguồn tham khảo",
+      "section": "Nguồn tham khảo",
+      "chapter": "Nguồn tham khảo",
+      "layout": "references",
+      "tone": "dark",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ],
+      "bullets": [
+        "S1: Freud, Die Verdrängung (Dồn nén), 1915, tiếng Đức",
+        "S2: Freud, bài giảng 2 ở Mỹ, 1909",
+        "S3: Freud, Introductory Lectures, bài giảng 19",
+        "S4: Anderson và Green, 2001 (trả phí)",
+        "S5: Stramaccia và nhóm, 2021 (trả phí)",
+        "S6: Wiechert và nhóm, 2023 (trả phí)",
+        "S7: Otgaar và nhóm, 2019",
+        "S8: Brewin và Andrews, 2017",
+        "S9: Schacter, 2012"
+      ],
+      "notes": "Ba nguồn đầu là của chính Freud, đọc được miễn phí. Hình vị khách và người canh cửa nằm ở nguồn thứ nhất, bằng tiếng Đức. Chuyện người bị đuổi đấm cửa nằm ở nguồn thứ hai. Nguồn bốn, năm, sáu là các thí nghiệm cặp từ; toàn văn phải trả phí, phần tóm tắt thì mở. Ba nguồn cuối nói về tranh cãi và ký ức sai, mở miễn phí. Bấm vào tên để mở trang gốc và tự kiểm lại."
+    }
+  ]
+}

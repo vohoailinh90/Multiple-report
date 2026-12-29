@@ -32,7 +32,7 @@ Chị Lan và bé Bo là do bài đặt ra. Nửa đầu bài kể cách Freud n
 
 Bụng đói thì ta đi tìm cơm. Không ai phải dạy. Có một sức đẩy từ bên trong.
 
-Freud thấy chuyện yêu cũng vậy. Ta thèm một người, một cái ôm, một giọng nói. Cũng có một sức đẩy từ bên trong. Nhưng tiếng nói thường ngày không có sẵn một chữ, như chữ "đói" cho cái bụng. Nên ông mượn một chữ của khoa học: **libido** [S1].
+Freud thấy chuyện yêu cũng vậy. Ta thèm một người, một cái ôm, một giọng nói. Cũng có một sức đẩy từ bên trong. Đói cơm thì có chữ "đói". Đói yêu thì chưa có chữ. Nên ông mượn một chữ của khoa học: **libido** [S1].
 
 Ông nói gọn: libido đối với yêu cũng như cơn đói đối với ăn [S2].
 
@@ -63,7 +63,9 @@ Năm 1920, ông đưa ra câu trả lời mới. Hai phe mới là **Gắn** và
 
 Trưa nay, chị Lan gọi cả nhà ngoại sang ăn cơm. Bàn thì nhỏ, người thì đông. Chị vẫn kéo thêm ghế.
 
-Freud gọi sức kéo ấy là **Eros**. Cơn đói yêu ở trên giờ là một phần của nó. Eros là tên thần tình yêu của người Hy Lạp xưa. Ông lấy tên ấy vì nghĩ tới một sức giữ cho mọi vật sống dính lại với nhau [S3].
+Freud gọi sức kéo ấy là **Eros**. Eros là tên thần tình yêu của người Hy Lạp xưa. Ông lấy tên ấy vì nghĩ tới một sức giữ cho mọi vật sống dính lại với nhau [S3].
+
+Vậy **Đói** giờ nằm trong **Gắn**.
 
 Eros rộng hơn chuyện tình dục nhiều. Nó gồm cả yêu mình, cả giữ cho mình sống. Chuyện tình dục chỉ là một phần [S3].
 
@@ -84,7 +86,7 @@ Cái tên nghe đáng sợ. Nhưng xin nhớ hai điều:
 - **Đây không phải ý muốn chết.** Freud nói về một sức kéo ngầm trong mọi vật sống. Ông không nói ai cũng thèm chết.
 - **Nó lặng lẽ.** Ông viết rằng sức này làm việc êm, khó nhìn thấy [S3].
 
-Vậy sao biết là có? Freud đoán: sức gỡ có thể quay ra ngoài. Khi ấy ta không gỡ mình, mà đi phá thứ khác [S3].
+Vậy sao biết là có? Freud đoán: sức này có khi quay ra ngoài. Khi ấy ta đi phá thứ khác [S3].
 
 Theo cách nghĩ ấy, cú vung tay của bé Bo là **Gỡ** quay ra ngoài. Tháp đổ, gỗ nằm yên trên sàn.
 
@@ -110,9 +112,9 @@ Bạn thử trả lời trước khi đọc tiếp:
 - *Đói:* thèm có người bên cạnh.
 - *Gỡ:* xoá ảnh, dọn quà, tắt máy.
 - *Gắn:* nhắn bạn đi đá bóng.
-- *Đơn giản hơn:* nhìn ảnh thì đau nên anh xoá. Mệt thì anh ngủ. Khoẻ lại thì anh rủ bạn. Không cần tới một "sức gỡ" bí ẩn nào.
+- *Đơn giản hơn:* nhìn ảnh thì đau nên anh xoá. Mệt thì anh ngủ. Khoẻ lại thì anh rủ bạn. Không cần tới một "sức gỡ" nào.
 
-Hãy giữ câu trả lời thứ tư. Ta sẽ cần tới nó ngay.
+Hãy giữ câu trả lời thứ tư. Lát nữa ta dùng nó cho bé Bo.
 
 ## Cách nhìn này đứng vững tới đâu
 
@@ -124,7 +126,7 @@ Một bài khác gộp 148 nghiên cứu, hơn ba trăm nghìn người. Trong t
 
 **Câu 2. Có xung năng chết thật không?** Tới nay chưa có bằng chứng. Chính Freud cũng dè dặt. Ông gọi phần này là suy đoán, nhiều khi đi quá xa. Có người hỏi ông tin tới đâu, ông viết: tôi không biết mình tin tới đâu [S3].
 
-Hồi ấy, phần lớn giới phân tâm cũng gạt ý này đi [S6].
+Hồi ấy, phần lớn người theo nghề của ông cũng gạt ý này đi [S6].
 
 **Câu 3. Giận thì cứ đấm phá cho hả, đúng không?** Nhiều người nghĩ vậy: có sức phá trong người thì phải cho nó ra. Một bài gộp 154 nghiên cứu đã thử. Đấm bao cát, chạy cho mệt: tính chung, cơn giận không giảm. Thở chậm, thư giãn thì giảm [S7]. Vậy đấm phá cho hả không phải là cách tốt.
 

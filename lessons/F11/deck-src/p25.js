@@ -1,3 +1,3 @@
 Q(25,6,1,'Tự kiểm tra: che bên phải','[S2], [S3], [S7]');
 [['Freud ví libido\nvới cái gì?','Với cơn đói. Đói tìm cơm,\nlibido tìm người để yêu [S2].'],['Vì sao ông bỏ\nhai phe cũ?','Vì ta cũng yêu chính mình: giữ\nmình thuộc về phe yêu [S3].'],['Eros là gì?','Sức gắn mọi thứ lại,\nrộng hơn chuyện tình dục.'],['Xung năng chết là\ný muốn chết à?','Không. Đó là lời đoán về sức kéo\nvề chỗ yên, chưa có bằng chứng.'],['Đang giận, đấm gối\ncó hết giận không?','Thường thì không.\nThở chậm giúp hơn [S7].']].forEach(([a,b],i)=>{const y=184+i*152;R(96,y,800,138,W,{r:24});E(116,y+29,80,80,TI);D(116,y+29,80,80,''+(i+1),44);Z(222,y,664,138,a,38);R(920,y,904,138,TI,{r:24});Z(950,y,720,138,b,38)});
-bat(1730,250,86);tim(1740,408,70);thap(1740,604,62,3);cay(1740,770,120);khoa(1740,924,.33,{m:2});
+bat(1730,268,70);tim(1740,408,66);thap(1740,602,52,3);da(1735,740,80);khoa(1740,918,.3,{m:2});

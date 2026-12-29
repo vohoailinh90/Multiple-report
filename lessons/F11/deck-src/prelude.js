@@ -32,7 +32,7 @@ const san=(x,y,w,h,f='#E8D3B0')=>{R(x,y,w,h,f,{r:28});R(x+3,y,w-6,h-30,f,{r:0,s:
 
 const may=(x,y,w,h,f=W)=>{const b=[[0,.28,.38,.5],[.16,.02,.4,.62],[.44,0,.36,.55],[.64,.2,.36,.56],[.12,.42,.42,.54],[.44,.44,.42,.54]];b.forEach(([a,c,d,e])=>E(x+a*w,y+c*h,d*w,e*h,f,{w:10}));b.forEach(([a,c,d,e])=>E(x+a*w+3,y+c*h+3,d*w-6,e*h-6,f,{s:0}));R(x+w*.2,y+h*.25,w*.6,h*.5,f,{s:0,r:30})};
 // giường có người ngủ: góc trái dưới x,y
-const gi=(x,y,w,o={})=>{[x+10,x+w-34].forEach(a=>R(a,y-30,24,30,NAU,{r:4,w:4}));R(x-14,y-210,36,190,NAU,{r:10});R(x,y-96,w,72,'#7C95B8',{r:14});R(x+34,y-150,170,64,W,{r:28});E(x+62,y-222,128,128,o.h||TO);if(o.k)R(x+66,y-160,60,70,TO,{r:24});E(x+80,y-208,106,106,DA);[104,144].forEach(a=>o.w?E(x+a+2,y-170,15,20,I,{s:0}):L(x+a,y-158,x+a+20,y-158,I,6));A(x+136,y-(o.m?122:140),12,o.m?200:20,o.m?340:160,'#7A2B2B',5);R(x+176,y-168,w-196,108,o.f||'#8FB8F0',{r:44})};
+const gi=(x,y,w,o={})=>{[x+10,x+w-34].forEach(a=>R(a,y-30,24,30,NAU,{r:4,w:4}));R(x-14,y-210,36,190,NAU,{r:10});R(x,y-96,w,72,'#7C95B8',{r:14});R(x+34,y-150,170,64,W,{r:28});o.n?E(x+66,y-230,116,112,TO):E(x+62,y-222,128,128,o.h||TO);if(o.k)R(x+66,y-160,60,70,TO,{r:24});E(x+80,y-208,106,106,DA);[104,144].forEach(a=>o.w?E(x+a+2,y-170,15,20,I,{s:0}):L(x+a,y-158,x+a+20,y-158,I,6));A(x+136,y-(o.m?122:140),12,o.m?200:20,o.m?340:160,'#7A2B2B',5);R(x+176,y-168,w-196,108,o.f||'#8FB8F0',{r:44})};
 const zz=(x,y,c)=>{D(x,y,60,60,'z',44,c);D(x+44,y-44,70,70,'z',58,c)};
 const but=(x,y,l,a,w=22)=>{const c=Math.cos(a),s=Math.sin(a);L(x,y,x+c*l,y+s*l,I,w+10);L(x+c*5,y+s*5,x+c*(l-5),y+s*(l-5),DO,w);L(x+c*l,y+s*l,x+c*(l+w),y+s*(l+w),I,w*.45);L(x+c*l*.72,y+s*l*.72,x+c*l*.78,y+s*l*.78,W,w)};
 // khối gỗ: tháp n khối đáy giữa x,y, khối rộng s cao .62s, k độ nghiêng; đống gỗ đổ
@@ -49,3 +49,5 @@ const da=(x,y,s,c='#A8A3B5')=>{E(x-s*.7,y-s*.5,s*.8,s*.52,c);E(x-s*.1,y-s*.72,s*
 const cay=(x,y,s)=>{L(x,y,x,y-s*.7,'#3B7A3B',12);E(x-s*.42,y-s*.62,s*.42,s*.24,'#7CC47A');E(x,y-s*.78,s*.42,s*.24,'#7CC47A');E(x-s*.17,y-s*1.02,s*.34,s*.34,'#FF9DB5')};
 const lup=(x,y,s)=>{L(x+s*.32,y+s*.32,x+s*.72,y+s*.72,I,s*.16);E(x-s*.45,y-s*.45,s*.9,s*.9,W)};
 const ghi=(x,y,w,h,t,z=38)=>D(x,y,w,h,t,z);
+
+const ong=mk('#8A9A5B',{h:'#A7A2AD'}),di=mk('#C77DA8',{k:1}),ban2=mk('#D9A441',{h:'#8A5A32'});

@@ -1,7 +1,8 @@
 Q(16,4,0,'Thử với chuyện anh Khoa vừa chia tay','','Anh Khoa 28 tuổi, do bài đặt ra. Trả lời rồi sang trang');
-[['xoá ảnh chụp chung',96],['gom quà cũ ra cửa',534],['tắt máy, ngủ tới trưa',972],['nhắn bạn: “Đá bóng không?”',1410]].forEach(([t,x],i)=>{R(x,212,414,440,TR,{r:28});D(x+4,560,406,86,t,i==3?30:36);if(i<3)AR(x+416,400,x+438,400,I,12)});
+R(96,212,1728,420,TR,{r:28});
+[['1. xoá ảnh chung',96],['2. gom quà cũ ra cửa',530],['3. tắt máy, ngủ tới trưa',964],['4. rủ bạn đá bóng',1398]].forEach(([t,x],i)=>{D(x,552,426,76,t,36);if(i<3)AR(x+400,300,x+452,300,I,14)});
 khoa(220,550,.78,{m:3,g:8,r:[96,-180]});dt(350,420,150);X2(350,420,36,12);
 khoa(650,550,.78,{m:3,g:8,r:[86,-120]});R(740,450,170,100,'#C99A6B',{r:8});tim(800,436,40);R(840,410,44,44,'#F27BA5',{r:6});
-gi(1000,540,370,{m:0});
+gi(990,540,370,{m:3,n:1});
 khoa(1530,550,.78,{m:1,g:8,r:[86,-190]});dt(1602,400,64);E(1690,470,80,80,W);G(1714,494,32,32,5,I,{s:0});
-[['ĐÓI','Anh đang\nthèm gì?',O2],['GỠ','Việc nào là\ngỡ ra?',GB],['GẮN','Việc nào là\ngắn lại?',HG],['HAY LÀ...','Có cách nào\nđơn giản hơn?',XA]].forEach(([a,b,f],i)=>{const x=96+i*438;R(x,684,414,240,f,{r:28,sh:8});D(x,692,414,76,a,48);D(x,772,414,140,b,42)});
+[['ĐÓI','Anh đang thèm gì?',O2],['GỠ','Việc nào là gỡ ra?',GB],['GẮN','Việc nào là gắn lại?',HG],['HAY LÀ...','Có cách nào\nđơn giản hơn?',XA]].forEach(([a,b,f],i)=>{const x=96+i%2*876,y=656+(i>>1)*140;R(x,y,852,126,W,{r:24});R(x,y,280,126,f,{r:24});D(x,y,280,126,a,46);Z(x+310,y,530,126,b,42)});

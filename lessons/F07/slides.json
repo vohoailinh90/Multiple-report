@@ -1,0 +1,463 @@
+{
+  "title": "Các giai đoạn tâm tính dục theo Freud: đoàn người và những trạm dừng",
+  "subtitle": "Con năm tuổi, có em xong lại đòi bú bình. Nó bị làm sao?",
+  "slides": [
+    {
+      "title": "Mục lục",
+      "section": "Tóm tắt",
+      "chapter": "Mục lục",
+      "layout": "contents",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Đoàn người: Freud nghĩ gì về trẻ nhỏ?",
+        "Đi: năm trạm trên đường",
+        "Ở: một nhóm dừng lại",
+        "Lùi: gặp khó thì quay về",
+        "Đứng vững tới đâu: nghiên cứu nói gì?",
+        "Nhìn lại: nhớ, tự hỏi"
+      ],
+      "notes": "Bài có sáu chương, và mỗi chương là một chiếc lều bên đường. Chương một kể chuyện bé Na và giới thiệu hình đoàn người của Freud. Ba chương tiếp đi theo ba chữ cần nhớ. Đi là lớn lên qua từng trạm. Ở là một nhóm dừng lại. Lùi là gặp khó thì quay về. Chương năm hỏi xem các nghiên cứu nói gì về cách nghĩ ấy. Chương cuối gom lại điều cần nhớ, có câu tự kiểm tra và phần đọc thêm."
+    },
+    {
+      "title": "Có em xong, bé Na đòi bú bình",
+      "section": "Tóm tắt",
+      "chapter": "Đoàn người",
+      "layout": "one-highlighted-sentence",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "“Mẹ ơi, bế!”",
+        "Nói ngọng, đòi bế, đêm tè dầm",
+        "Na năm tuổi, tự ăn, tự ngủ, hết tè dầm hơn một năm.",
+        "Em trai ra đời được hai tuần thì vậy đó."
+      ],
+      "notes": "Bé Na năm tuổi, đang rất giỏi: tự ăn, tự ngủ, hết tè dầm đã hơn một năm. Rồi mẹ Na là chị Mai sinh em trai, cả nhà xúm quanh em bé. Hai tuần sau, Na đòi bú bình. Na nói ngọng, đòi bế, đêm lại tè dầm. Bé Na và chị Mai là do bài đặt ra. Nhưng chuyện như vậy có lẽ nhiều nhà đã gặp. Câu hỏi của cả bài: sao một đứa trẻ đang lớn lại quay về làm em bé?"
+    },
+    {
+      "title": "Mỗi người nói một kiểu, mẹ nghe mà lo",
+      "section": "Tóm tắt",
+      "chapter": "Đoàn người",
+      "layout": "card-grid",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Bà ngoại: “Nó làm nũng đó.”",
+        "Chú của Na: “Kẹt giai đoạn miệng rồi!”",
+        "Chị Mai: “Lớn lên con mình có sao không?”",
+        "“Giai đoạn miệng” là chữ của Freud, bác sĩ người Áo."
+      ],
+      "notes": "Bà ngoại cười, bảo Na làm nũng. Chú của Na thì đọc trên mạng, nói chắc nịch: nó kẹt giai đoạn miệng rồi, lớn lên khó tính lắm. Chị Mai nghe mà lo. Chữ giai đoạn miệng ấy là của Freud, bác sĩ người Áo sống cách đây hơn trăm năm. Nhiều người dùng chữ này mà chưa biết ông thật sự nói gì. Vậy ta sẽ nghe ông nói trước, rồi mới xét xem câu của ông chú có đúng không."
+    },
+    {
+      "title": "Đi, Ở, Lùi: chuyện một đoàn người",
+      "section": "Tóm tắt",
+      "chapter": "Đoàn người",
+      "layout": "flow",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "ĐI: đi qua từng trạm",
+        "Ở: một nhóm dừng lại",
+        "LÙI: khó quá, lùi về trạm cũ"
+      ],
+      "notes": "Freud có một hình rất dễ nhớ. Hãy tưởng tượng một đoàn người bỏ quê đi tìm đất mới. Họ đi qua từng trạm, đó là chữ Đi. Ở mỗi trạm, có thể có một nhóm thấy ổn nên dừng lại, đó là chữ Ở. Phía trước gặp chuyện khó quá, đoàn lùi về trạm cũ, nơi có người quen đang ở, đó là chữ Lùi. Hình đoàn người là của chính Freud. Ba chữ Đi, Ở, Lùi là do bài gói lại cho dễ nhớ."
+    },
+    {
+      "title": "Không có sữa, sao bé vẫn mút tay?",
+      "section": "Chữ “tính dục” rộng hơn ta tưởng",
+      "chapter": "Đoàn người",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "bullets": [
+        "Bú no rồi, vẫn mút: “Dễ chịu ghê!”",
+        "“Tính dục” theo Freud: niềm vui của cơ thể, từ lúc mới sinh",
+        "Phần trong: chuyện nam nữ, sinh con",
+        "Ông không nói em bé nghĩ chuyện người lớn."
+      ],
+      "notes": "Nghe chữ tính dục đi với trẻ con, ai cũng giật mình. Hãy nhìn em trai của Na: bú no rồi vẫn mút tay, vì mút thì dễ chịu. Freud xếp những niềm vui của cơ thể như thế vào chung một chữ là tính dục. Vòng lớn bên phải là nghĩa của ông, vòng nhỏ bên trong là nghĩa ta hay dùng. Ông không nói em bé nghĩ chuyện người lớn. Ông chọn nới rộng chữ, và ta có quyền không theo cách đặt tên ấy."
+    },
+    {
+      "title": "Năm trạm trên một con đường",
+      "section": "Đi: năm trạm trên đường",
+      "chapter": "Đi",
+      "layout": "timeline",
+      "tone": "light",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "bullets": [
+        "1. Miệng: bú, mút, cho đồ vào miệng",
+        "2. Hậu môn: ngồi bô, giữ hay thả là do mình",
+        "3. Dương vật: tò mò, trai gái khác nhau?",
+        "4. Tiềm ẩn: những chuyện trên lắng xuống",
+        "5. Sinh dục: từ dậy thì, tình yêu người lớn"
+      ],
+      "notes": "Freud cho rằng niềm vui của cơ thể không đứng yên một chỗ. Đứa trẻ lớn lên, nó đi qua từng chặng. Ngày nay, sách thường kể năm trạm như trên hình. Bạn không cần thuộc cả năm, chỉ cần nhớ là có nhiều trạm và đi lần lượt. Theo bản đồ này, bé Na năm tuổi đã qua trạm Miệng từ lâu. Vậy sao Na lại đòi bình sữa? Muốn trả lời, ta cần thêm hai chữ nữa là Ở và Lùi."
+    },
+    {
+      "title": "Tiềm ẩn: còn đó mà nằm im",
+      "section": "Đi: năm trạm trên đường",
+      "chapter": "Đi",
+      "layout": "card-grid",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Bắt đầu quãng 6 tới 8 tuổi",
+        "Có trẻ không có thời kỳ này",
+        "Latency: những chuyện của các trạm trước lắng xuống cho tới tuổi dậy thì."
+      ],
+      "notes": "Trạm thứ tư có cái tên hơi lạ: thời kỳ tiềm ẩn, tiếng Anh là latency. Tiềm ẩn nghĩa là còn đó mà nằm im, giống như đang ngủ. Freud nói nó bắt đầu quãng sáu tới tám tuổi. Ông cũng nói có trẻ không có thời kỳ này. Vì vậy đừng lấy con số ấy để soi con mình. Đây chỉ là cách ông mô tả, không phải bảng kiểm tra xem một đứa trẻ lớn đúng hay sai."
+    },
+    {
+      "title": "Không phải ga tàu, mà là một dòng sông",
+      "section": "Đi: năm trạm trên đường",
+      "chapter": "Đi",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "DỄ HIỂU LẦM: hết ga này mới tới ga kia",
+        "FREUD NÓI: chảy liền, ông tự chia khúc cho dễ nói",
+        "Đừng tìm ranh giới rõ ở một đứa trẻ thật."
+      ],
+      "notes": "Nghe chữ trạm, ta dễ nghĩ tới ga tàu: hết ga này mới tới ga kia, có biển tên hẳn hoi. Freud không nói vậy. Ông nói đó là một dòng chảy liền, và chính ông chia nó ra từng khúc cho dễ nói. Dòng sông trong hình là cách bài vẽ lại ý ấy. Vì thế, đừng nhìn một đứa trẻ thật rồi cố đoán xem hôm nay bé sang trạm mới chưa. Các trạm chỉ là cách kể cho gọn."
+    },
+    {
+      "title": "“Thôi, tôi ở lại đây”",
+      "section": "Ở: một nhóm dừng lại",
+      "chapter": "Ở",
+      "layout": "connection-diagram",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "“Ở đây mát quá!”",
+        "Số đông đi tiếp",
+        "Cố định (fixation): một phần có thể ở lại một trạm sớm [S1]."
+      ],
+      "notes": "Hãy nhìn lại đoàn người. Đường dài, trạm nghỉ thì có nước, có bóng mát. Thế nào cũng có một nhóm nói: thôi, tôi ở lại đây. Số đông vẫn đi tiếp. Freud cho rằng lớn lên cũng vậy. Phần lớn đi tới, nhưng một phần có thể ở lại một trạm sớm. Ông gọi đó là cố định, tiếng Anh là fixation. Từ khoá ở đây là chữ một phần. Không ai nói cả đoàn người đều dừng lại ở đó."
+    },
+    {
+      "title": "Chỉ một góc nhỏ ở lại, không phải cả người",
+      "section": "Ở: một nhóm dừng lại",
+      "chapter": "Ở",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "BÉ NA: đi học, đếm tới một trăm",
+        "Góc nhỏ còn thương cái bình sữa",
+        "NGƯỜI LỚN: giữ mãi cái gối ôm từ hồi nhỏ",
+        "Có góc như thế không có nghĩa là bệnh."
+      ],
+      "notes": "Cố định không có nghĩa là cả con người bị kẹt. Bé Na vẫn đi học, vẫn đếm tới một trăm. Chỉ có một góc nhỏ trong Na còn thương cái bình sữa. Người lớn cũng có những góc như thế, ví dụ có người giữ mãi cái gối ôm từ hồi nhỏ. Có góc như vậy không có nghĩa là bệnh. Bạn thử nghĩ xem mình có món đồ cũ nào mà cầm vào là thấy dễ chịu không."
+    },
+    {
+      "title": "Gặp giặc mạnh, đoàn lùi về trạm cũ",
+      "section": "Lùi: gặp khó thì quay về",
+      "chapter": "Lùi",
+      "layout": "flow",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Trở ngại lớn phía trước",
+        "“Lùi thôi!”",
+        "Hồi quy (regression): khó quá thì quay về chặng cũ.",
+        "Trạm nào nhiều người ở, dễ lùi về trạm đó [S1]."
+      ],
+      "notes": "Đoàn người đi tiếp, rồi gặp một toán giặc mạnh ở phía trước. Họ lùi về trạm cũ, nơi có người quen đang ở. Freud gọi sự quay về ấy là hồi quy, tiếng Anh là regression. Có hai điều cần nhớ. Một là phải có trở ngại lớn thì mới lùi. Hai là người ở lại trạm nào càng đông, đoàn càng dễ lùi về trạm đó. Lùi cũng chưa hẳn là hỏng: về trạm để trú, hết giặc thì có thể đi tiếp."
+    },
+    {
+      "title": "Đọc chuyện của Na bằng ba chữ",
+      "section": "Lùi: gặp khó thì quay về",
+      "chapter": "Lùi",
+      "layout": "layers",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "ĐI: Na đã tự ăn, tự ngủ",
+        "Ở: một góc vẫn thương lúc được bế, được bú bình",
+        "LÙI: em ra đời, mẹ bận suốt, Na quay về chỗ từng thấy êm",
+        "Na không hư, cũng không giả vờ."
+      ],
+      "notes": "Giờ ta ghép ba chữ vào chuyện của Na. Đi: Na đã tự ăn, tự ngủ. Ở: một góc trong Na vẫn thương lúc được bế và bú bình. Lùi: em bé ra đời, mẹ bận suốt, phía trước khó quá nên Na quay về chỗ từng thấy êm. Đọc như vậy, Na không hư, cũng không giả vờ. Na đang tìm một chỗ dễ chịu quen thuộc. Hãy nhớ đây là cách đọc theo Freud, và lát nữa ta sẽ hỏi nó đúng tới đâu."
+    },
+    {
+      "title": "Anh Kiên mất việc, về nhà mẹ",
+      "section": "Thử với một chuyện khác",
+      "chapter": "Lùi",
+      "layout": "card-grid",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "ĐI: Anh đã đi tới đâu rồi?",
+        "Ở: Điều cũ nào còn thương?",
+        "LÙI: Trở ngại nào khiến anh lùi?",
+        "HAY LÀ...: Có cách nào đơn giản hơn?"
+      ],
+      "notes": "Tạm gác bé Na lại, đây là chuyện của một người lớn, cũng do bài đặt ra. Anh Kiên 30 tuổi, sống riêng đã tám năm. Công ty đóng cửa, anh mất việc, dọn về nhà mẹ. Cả tuần anh nằm xem lại phim hoạt hình hồi nhỏ, đòi mẹ nấu món cháo ngày xưa. Mẹ hỏi chuyện xin việc, anh quay mặt vào tường. Bạn thử trả lời bốn câu bên dưới trước khi sang trang. Đừng bỏ qua câu cuối, vì nó quan trọng ngang ba câu đầu."
+    },
+    {
+      "title": "Không cần biết anh “kẹt” ở trạm nào",
+      "section": "Thử với một chuyện khác",
+      "chapter": "Lùi",
+      "layout": "lookup-table",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "ĐI: tự lập, sống riêng tám năm",
+        "Ở: cháo của mẹ, phim cũ, được lo cho",
+        "LÙI: mất việc",
+        "HAY LÀ: hết tiền thuê nhà, và đang mệt"
+      ],
+      "notes": "Đây là một cách trả lời, không phải đáp án duy nhất. Anh đã đi tới chỗ tự lập, sống riêng tám năm. Điều cũ còn thương là món cháo của mẹ, phim hoạt hình, cảm giác được lo cho. Trở ngại là mất việc. Còn cách đơn giản hơn: anh hết tiền thuê nhà, và đang mệt. Câu này dẫn tới việc giúp được ngay: cho anh nghỉ ít hôm, rồi cùng anh ngồi viết đơn xin việc. Không cần biết anh kẹt ở trạm nào."
+    },
+    {
+      "title": "Freud suy ngược, ông không ngồi theo dõi trẻ",
+      "section": "Cách nhìn này đứng vững tới đâu",
+      "chapter": "Đứng vững tới đâu",
+      "layout": "flow",
+      "tone": "light",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Người bệnh lớn tuổi kể",
+        "Freud đoán về tuổi thơ",
+        "Đứa trẻ năm xưa: ?",
+        "Chính ông viết: các trạm sớm “chỉ là những thứ dựng lên bằng lý thuyết” [S1]."
+      ],
+      "notes": "Câu hỏi thứ nhất: trẻ nào cũng đi qua các trạm ấy sao? Chưa ai chứng minh được. Freud không ngồi theo dõi hàng trăm đứa trẻ. Ông nghe người bệnh kể rồi suy ngược về tuổi thơ. Vì vậy đứa trẻ trong khung nét đứt là đứa trẻ do ông dựng lại. Chính ông nói thẳng điều này: các trạm sớm chỉ là những thứ dựng lên bằng lý thuyết. Ông vẫn giữ chúng, vì ông thấy có ích khi chữa bệnh."
+    },
+    {
+      "title": "Ngăn nắp vì hồi nhỏ ngồi bô? Không thấy",
+      "section": "Cách nhìn này đứng vững tới đâu",
+      "chapter": "Đứng vững tới đâu",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "sources": [
+        "S3",
+        "S5"
+      ],
+      "bullets": [
+        "Freud, 1908 [S3]: gốc ở chuyện hồi nhỏ ngồi bô",
+        "Ba nét hay đi cùng nhau: ngăn nắp, tằn tiện, bướng",
+        "Tìm nhiều lần, không thấy nối [S5]",
+        "Ba nét ấy có thật. Gốc từ cái bô thì không có bằng chứng."
+      ],
+      "notes": "Câu hỏi thứ hai: kẹt một trạm thì lớn lên thành tính nết xấu? Đây là chỗ yếu nhất. Năm 1908, Freud tả một kiểu người vừa ngăn nắp, vừa tằn tiện, vừa bướng, và cho rằng gốc nằm ở chuyện đi vệ sinh hồi nhỏ. Về sau, các nhà nghiên cứu đi kiểm. Ba nét ấy đúng là hay đi cùng nhau. Nhưng họ tìm nhiều lần mà không thấy chúng dính tới việc tập ngồi bô. Vậy là ông tả đúng kiểu người, còn nguyên nhân thì không có bằng chứng."
+    },
+    {
+      "title": "Có em: mỗi bé một kiểu",
+      "section": "Cách nhìn này đứng vững tới đâu",
+      "chapter": "Đứng vững tới đâu",
+      "layout": "card-grid",
+      "tone": "dark",
+      "sources": [
+        "S8"
+      ],
+      "bullets": [
+        "Xáo trộn: “Con cũng muốn bế!”",
+        "Lớn hẳn lên: “Để con lấy tã.”",
+        "Chẳng đổi gì: “Con đi chơi nha.”",
+        "Với đa số bé, có em không phải là một cơn khủng hoảng [S8]."
+      ],
+      "notes": "Câu hỏi thứ ba: có em thì trẻ hay lùi, đúng không? Có bé lùi, nhưng không phải bé nào cũng vậy. Một bài tổng hợp xem 30 nghiên cứu về trẻ khi nhà có thêm em, và kết quả rất khác nhau. Có bé xáo trộn, có bé lại lớn hẳn lên, có bé chẳng đổi gì. Với đa số, đó không phải là một cơn khủng hoảng. Ba câu nói trên hình là do bài đặt ra để minh hoạ, không phải lời của trẻ trong nghiên cứu."
+    },
+    {
+      "title": "Ba điều hay hiểu lầm",
+      "section": "Những hiểu lầm thường gặp",
+      "chapter": "Đứng vững tới đâu",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "sources": [
+        "S5"
+      ],
+      "bullets": [
+        "“Freud nói trẻ con nghĩ chuyện người lớn.” → Chữ “tính dục” của ông rất rộng.",
+        "“Nhai kẹo, cắn bút là kẹt giai đoạn miệng.” → Một thói quen có nhiều lý do.",
+        "“Tập ngồi bô nghiêm quá thì con keo kiệt.” → Tìm nhiều lần mà không thấy [S5]."
+      ],
+      "notes": "Ba câu bên trái rất hay gặp trên mạng. Câu đầu sai vì Freud dùng chữ tính dục rất rộng, gồm cả việc mút tay cho dễ chịu. Câu thứ hai sai vì một thói quen có nhiều lý do. Không ai nhìn bạn nhai kẹo mà biết được tuổi thơ của bạn. Câu thứ ba thì người ta đã tìm nhiều lần mà không thấy. Dù vậy, cứ nhẹ nhàng với con thì tốt hơn, và điều đó không cần tới Freud mới biết."
+    },
+    {
+      "title": "Đi, Ở, Lùi",
+      "section": "Điều cần nhớ",
+      "chapter": "Nhìn lại",
+      "layout": "layers",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "ĐI: Theo Freud, lớn lên là đi qua từng trạm.",
+        "Ở: Một phần có thể ở lại trạm sớm: cố định.",
+        "LÙI: Gặp khó thì quay về trạm ấy: hồi quy.",
+        "Đây là một cách hình dung, chưa phải sự thật đã đo được."
+      ],
+      "notes": "Nếu chỉ nhớ một trang, hãy nhớ trang này. Đi: theo Freud, lớn lên là đi qua từng trạm. Ở: một phần có thể ở lại trạm sớm, đó là cố định. Lùi: gặp khó thì quay về trạm ấy, đó là hồi quy. Hãy nhớ kèm câu cuối: đây là một cách hình dung, chưa phải sự thật đã đo được. Nó giúp ta nhìn một người đang khó bằng con mắt dịu hơn, chứ không phải để dán nhãn ai."
+    },
+    {
+      "title": "Cái bình nằm quên dưới gầm giường",
+      "section": "Điều cần nhớ",
+      "chapter": "Nhìn lại",
+      "layout": "one-highlighted-sentence",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "“Lại đây mẹ bế.”",
+        "“Nhạt quá!”",
+        "Mấy tuần sau: cái bình nằm dưới gầm giường",
+        "Chị Mai không hỏi Na kẹt ở trạm nào nữa. Chị bế Na một lúc."
+      ],
+      "notes": "Quay lại nhà chị Mai. Chị không hỏi Na kẹt ở trạm nào nữa. Tối đó, chờ em ngủ, chị bế Na vào lòng và hỏi: con thích làm em bé một chút hả? Na ôm bình sữa, bú hai hơi rồi chê nhạt quá. Mấy tuần sau, cái bình nằm quên dưới gầm giường. Đây là chuyện do bài đặt ra, không phải bằng chứng rằng cứ bế là hết. Nhưng nó cho thấy một cách đáp lại không cần tới nhãn nào."
+    },
+    {
+      "title": "Tự kiểm tra: che bên phải",
+      "section": "Tự kiểm tra",
+      "chapter": "Nhìn lại",
+      "layout": "lookup-table",
+      "tone": "dark",
+      "sources": [
+        "S1",
+        "S8"
+      ],
+      "bullets": [
+        "1. Em bé mút tay → niềm vui của cơ thể, có từ lúc mới sinh",
+        "2. “Cố định” → nhóm ở lại một trạm sớm, số đông vẫn đi",
+        "3. Na đòi bú bình → chữ Lùi: hồi quy",
+        "4. Freud theo dõi tận mắt? → Không, suy ngược từ việc chữa bệnh [S1]",
+        "5. “Kẹt giai đoạn miệng, lớn lên khó tính”? → Chưa có bằng chứng [S8]"
+      ],
+      "notes": "Lấy tay che cột bên phải rồi tự trả lời từng câu. Câu một hỏi chữ tính dục theo nghĩa của Freud. Câu hai và câu ba hỏi về Ở và Lùi. Câu bốn hỏi ông lấy các trạm từ đâu. Câu năm là câu của ông chú trên mạng, và là câu đáng nhớ nhất. Nếu vướng câu nào, quay lại chương có cùng tên. Thử kể chuyện đoàn người cho một người khác nghe, đó là cách kiểm tra tốt nhất."
+    },
+    {
+      "title": "Đọc thêm: danh sách lớn dần",
+      "section": "Đọc thêm",
+      "chapter": "Nhìn lại",
+      "layout": "timeline",
+      "tone": "light",
+      "sources": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "bullets": [
+        "1905: ba bài viết đầu tiên về tính dục",
+        "1917: trạm Miệng, Hậu môn, Tiềm ẩn, Sinh dục [S1]",
+        "1923: thêm trạm Dương vật, nhận là đã bỏ sót [S4]",
+        "Tiềm ẩn bắt đầu: 1908 nói hết 4 tuổi [S3]; 1917 nói quãng 6–8 tuổi [S1]"
+      ],
+      "notes": "Phần này dành cho ai muốn đi sâu. Freud không nghĩ ra cả năm trạm một lúc. Ông in ba bài viết đầu tiên năm 1905, rồi thêm dần. Tới năm 1923 ông mới thêm trạm Dương vật, và nhận là trước đó mình đã bỏ sót. Mốc tuổi cũng xê dịch: năm 1908 ông cho thời kỳ tiềm ẩn bắt đầu từ hết bốn tuổi, về sau lại nói quãng sáu tới tám. Vậy nên hãy dè chừng những bảng tuổi chính xác trên mạng."
+    },
+    {
+      "title": "Đọc thêm: quay về khác với đẩy đi",
+      "section": "Đọc thêm",
+      "chapter": "Nhìn lại",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "HỒI QUY: quay về một chặng cũ",
+        "DỒN NÉN: đẩy một điều ra khỏi tầm hay biết (bài F06)",
+        "Freud dặn: đừng lẫn hai chữ này [S1]."
+      ],
+      "notes": "Ai đã đọc bài F06 có thể hỏi: hồi quy có giống dồn nén không? Không. Freud dặn đừng lẫn hai chữ này. Dồn nén là đẩy một điều khó chịu ra khỏi tầm hay biết, như đẩy vị khách phiền ra ngoài cửa. Hồi quy là quay về một chặng cũ, như đoàn người lùi về trạm. Một bên nói về chuyện biết hay không biết. Một bên nói về chuyện tiến hay lùi trên đường lớn lên. Hai việc ấy có thể xảy ra cùng nhau, nhưng vẫn là hai việc."
+    },
+    {
+      "title": "Đọc thêm: trẻ lớn ít nghịch hơn, vì sao?",
+      "section": "Đọc thêm",
+      "chapter": "Nhìn lại",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "sources": [
+        "S6"
+      ],
+      "bullets": [
+        "880 trẻ, do mẹ của các em trả lời: trẻ lớn ít tò mò về cơ thể hơn trẻ nhỏ [S6]",
+        "Chuyện ấy lắng xuống thật?",
+        "Hay các em đã học được cách giấu?",
+        "Khảo sát này không phân biệt được hai cách đó."
+      ],
+      "notes": "Thời kỳ tiềm ẩn có thật không? Một khảo sát hỏi mẹ của 880 trẻ. Trẻ lớn ít tò mò và nghịch ngợm về cơ thể hơn trẻ nhỏ. Nghe thì giống ý của Freud. Nhưng có một cách giải thích khác: các em đã học được phép lịch sự và biết giấu đi. Khảo sát này không phân biệt được hai cách đó. Người viết bài chỉ đọc phần tóm tắt của nghiên cứu, và đây là câu trả lời của mẹ, không phải của chính các em."
+    },
+    {
+      "title": "Đọc thêm: cần sữa hay cần ôm?",
+      "section": "Đọc thêm",
+      "chapter": "Nhìn lại",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "sources": [
+        "S7"
+      ],
+      "bullets": [
+        "MẸ LƯỚI SẮT, CÓ SỮA: chỉ ghé ngắn",
+        "MẸ BỌC VẢI MỀM: bám lâu hơn hẳn",
+        "Kể cả khỉ con bú ở mẹ sắt vẫn bám mẹ vải hơn [S7].",
+        "Khỉ không phải người: đây chỉ là gợi ý."
+      ],
+      "notes": "Freud coi việc bú là nơi tình thương đầu tiên bắt đầu. Năm 1958, một nhà nghiên cứu Mỹ thử với khỉ con. Ông làm hai khỉ mẹ giả: một bằng lưới sắt, một bọc vải mềm. Kể cả những con bú sữa ở mẹ sắt cũng bám mẹ vải lâu hơn hẳn. Khỉ không phải người, nên chưa thể suy thẳng sang trẻ nhỏ. Nhưng thí nghiệm gợi ý rằng được ôm quan trọng không kém được no. Bé Na đòi bế cũng dễ hiểu."
+    },
+    {
+      "title": "Khi nào nên hỏi bác sĩ?",
+      "section": "Lưu ý",
+      "chapter": "Nhìn lại",
+      "layout": "card-grid",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Tè dầm lại: có khi là bệnh, như nhiễm trùng tiểu",
+        "Mất dần điều đã biết, như nói, đi: cần đi khám sớm",
+        "Lo trẻ bị hại: hỏi bác sĩ nhi hoặc cơ quan bảo vệ trẻ em",
+        "Đừng nói ai đó “kẹt giai đoạn”, nhất là một đứa trẻ."
+      ],
+      "notes": "Bài này để học, không phải lời khuyên y tế. Trẻ đang khô ráo mà tè dầm lại, hãy hỏi bác sĩ, vì có khi đó là bệnh như nhiễm trùng tiểu. Trẻ mất dần những điều đã biết, như nói hay đi, thì cần đi khám sớm. Nếu bạn lo rằng một đứa trẻ đang bị hại, đừng tự đoán qua sách vở, hãy hỏi bác sĩ nhi hoặc cơ quan bảo vệ trẻ em. Và đừng dùng bài này để nói ai đó kẹt giai đoạn."
+    },
+    {
+      "title": "Nguồn tham khảo",
+      "section": "Nguồn tham khảo",
+      "chapter": "Nguồn tham khảo",
+      "layout": "references",
+      "tone": "dark",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "bullets": [
+        "S1: Freud, Introductory Lectures, bài giảng 20–22, 1916–1917",
+        "S2: Freud, Three Contributions, bản dịch Brill, in lại 1920",
+        "S3: Freud, Charakter und Analerotik, 1908, tiếng Đức",
+        "S4: Freud, Die infantile Genitalorganisation, 1923, tiếng Đức",
+        "S5: Haslam, 2017",
+        "S6: Friedrich và nhóm, 1991 (trả phí)",
+        "S7: Harlow, 1958",
+        "S8: Volling, 2012"
+      ],
+      "notes": "Bốn nguồn đầu là của chính Freud, đọc được miễn phí. Hình đoàn người nằm ở nguồn thứ nhất, bài giảng 22. Trạm Dương vật nằm ở nguồn thứ tư, bằng tiếng Đức. Nguồn thứ năm là bài viết phổ biến của một giáo sư tâm lý từng nghiên cứu ba nét tính cách kia. Nguồn sáu phải trả phí, phần tóm tắt thì mở. Hai nguồn cuối nói về khỉ con và về trẻ có em. Bấm vào tên để mở trang gốc và tự kiểm lại."
+    }
+  ]
+}

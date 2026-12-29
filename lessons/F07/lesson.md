@@ -8,11 +8,9 @@ date: 2026-12-30
 
 ## Tóm tắt
 
-Con năm tuổi, đang giỏi, có em xong lại đòi bú bình. Nó bị làm sao?
-
 Bé Na năm tuổi, tự ăn, tự ngủ, hết tè dầm đã hơn một năm. Rồi mẹ Na là chị Mai sinh em trai. Cả nhà xúm quanh em bé.
 
-Hai tuần sau, Na đòi bú bình. Na nói ngọng, đòi bế, đêm lại tè dầm.
+Hai tuần sau, Na đòi bú bình. Na nói ngọng, đòi bế, đêm lại tè dầm. Na bị làm sao?
 
 Bà ngoại cười: "Nó làm nũng đó". Chú của Na thì đọc trên mạng, bảo: "Nó kẹt giai đoạn miệng rồi, lớn lên khó tính lắm". Chị Mai nghe mà lo.
 
@@ -32,9 +30,9 @@ Em trai của Na bú no rồi vẫn mút tay. Không có sữa, sao bé vẫn m�
 
 Freud để ý những niềm vui của cơ thể như thế [S2]. Ông xếp chúng vào chung một chữ là **tính dục** (sexuality). Với ông, chữ này gồm cả niềm vui từ thân thể có từ lúc mới sinh, chứ không riêng chuyện nam nữ và sinh con [S1].
 
-Như vậy, ông **không** nói trẻ sơ sinh nghĩ tới chuyện người lớn. Ông nói hai thứ ấy chung một gốc. Ông ví với hạt mới nảy mầm: cây táo và cây đậu lúc còn hai lá mầm trông y như nhau [S1].
+Như vậy, ông **không** nói trẻ sơ sinh nghĩ tới chuyện người lớn. Ông nói niềm vui của em bé và chuyện yêu đương của người lớn chung một gốc [S1].
 
-Có người hỏi ông: sao không gọi đơn giản là "niềm vui của cơ thể"? Freud nhận rằng chưa ai có cách phân biệt chắc chắn. Ông **chọn** nới rộng chữ [S1]. Đó là một cách đặt tên, và ta có quyền không theo.
+Sao không gọi đơn giản là "niềm vui của cơ thể"? Freud **chọn** nới rộng chữ "tính dục" [S1]. Đó là một cách đặt tên, và ta có quyền không theo.
 
 ## Đi: năm trạm trên đường
 
@@ -43,16 +41,16 @@ Freud cho rằng niềm vui của cơ thể không đứng yên một chỗ. Đ�
 | Trạm | Điều đứa trẻ thấy vui hoặc để tâm |
 |---|---|
 | 1. Miệng | bú, mút, cho đồ vào miệng [S2] |
-| 2. Hậu môn | giữ hay thả khi ngồi bô, và muốn làm chủ [S1] |
+| 2. Hậu môn | ngồi bô: giữ hay thả là do mình [S1] |
 | 3. Dương vật | tò mò về cơ thể, con trai con gái khác nhau ra sao [S4] |
 | 4. Tiềm ẩn | những chuyện trên lắng xuống [S1] |
 | 5. Sinh dục | từ tuổi dậy thì, hướng tới tình yêu của người lớn [S1] |
 
+Bạn không cần thuộc cả năm. Chỉ cần nhớ: có nhiều trạm, đi lần lượt.
+
 Trạm thứ tư có tên là thời kỳ **tiềm ẩn** (latency), nghĩa là còn đó mà nằm im. Freud nói nó bắt đầu quãng sáu tới tám tuổi, và có trẻ không có thời kỳ này [S1].
 
 **Các trạm có rõ ràng như ga tàu không?** Không. Freud nói đó là một dòng chảy liền. Chính ông chia nó ra từng khúc cho dễ nói [S1].
-
-**Có phải ông nghĩ ra cả năm trạm một lúc không?** Cũng không. Ông thêm dần qua nhiều năm. Trạm thứ ba tới năm 1923 ông mới viết ra, và nhận là trước đó mình đã bỏ sót [S4].
 
 Theo bản đồ này, bé Na năm tuổi đã qua trạm Miệng từ lâu. Vậy sao Na lại đòi bình sữa?
 
@@ -64,7 +62,7 @@ Freud cho rằng lớn lên cũng vậy. Phần lớn đi tới, nhưng **một 
 
 Hãy để ý chữ "một phần". Cố định không có nghĩa là cả con người bị kẹt. Bé Na vẫn đi học, vẫn đếm tới một trăm. Chỉ có một góc nhỏ trong Na còn thương cái bình sữa.
 
-Người lớn cũng có những góc như thế. Có người lúc lo thì nhai kẹo liên tục. Có người giữ mãi cái gối ôm từ hồi nhỏ.
+Người lớn cũng có những góc như thế. Có người giữ mãi cái gối ôm từ hồi nhỏ.
 
 ## Lùi: gặp khó thì quay về
 
@@ -81,8 +79,6 @@ Giờ ta đọc chuyện của Na bằng ba chữ:
 Đọc như vậy, Na không hư, cũng không giả vờ. Na đang tìm một chỗ dễ chịu quen thuộc.
 
 **Lùi có phải là hỏng không?** Theo hình của Freud thì không hẳn. Đoàn người lùi về trạm để trú. Hết giặc, họ có thể đi tiếp.
-
-**Hồi quy có giống dồn nén không?** Không. Freud dặn đừng lẫn hai chữ này [S1]. Dồn nén là đẩy một điều ra khỏi tầm hay biết, như trong bài [F06](../F06/lesson.md). Hồi quy là quay về một chặng cũ.
 
 ## Thử với một chuyện khác
 
@@ -112,11 +108,9 @@ Tới đây ta đã hiểu cách Freud hình dung. Giờ hỏi: có đúng vậy
 
 **Câu 1. Trẻ nào cũng đi qua các trạm ấy sao?** Chưa ai chứng minh được. Freud không ngồi theo dõi hàng trăm đứa trẻ. Ông nghe người bệnh kể rồi suy ngược về tuổi thơ. Chính ông viết rằng các trạm sớm "chỉ là những thứ dựng lên bằng lý thuyết", dù ông thấy chúng có ích khi chữa bệnh [S1].
 
-Có một điểm nghe hơi giống trạm Tiềm ẩn. Một khảo sát hỏi mẹ của 880 trẻ. Trẻ lớn ít tò mò và nghịch ngợm về cơ thể hơn trẻ nhỏ [S6]. Nhưng có thể chuyện ấy lắng xuống thật. Cũng có thể các em đã học được phép lịch sự và biết giấu đi.
-
 **Câu 2. Kẹt một trạm thì lớn lên thành tính nết xấu?** Đây là chỗ yếu nhất. Năm 1908, Freud tả một kiểu người vừa ngăn nắp, vừa tằn tiện, vừa bướng. Ông cho rằng gốc của nó nằm ở chuyện đi vệ sinh hồi nhỏ [S3].
 
-Về sau, các nhà nghiên cứu đi kiểm. Ba nét ấy đúng là hay đi cùng nhau. Nhưng họ tìm nhiều lần mà **không thấy** nó dính tới việc hồi nhỏ tập ngồi bô ra sao [S5]. Người ngăn nắp là người ngăn nắp, thế thôi.
+Về sau, các nhà nghiên cứu đi kiểm. Ba nét ấy đúng là hay đi cùng nhau. Nhưng họ tìm nhiều lần mà **không thấy** ba nét ấy dính tới việc tập ngồi bô [S5].
 
 **Câu 3. Có em thì trẻ hay lùi, đúng không?** Có bé lùi, nhưng không phải bé nào cũng vậy. Một bài tổng hợp xem 30 nghiên cứu về trẻ khi nhà có thêm em. Kết quả rất khác nhau: có bé xáo trộn, có bé lại lớn hẳn lên, có bé chẳng đổi gì. Với đa số, đó không phải là một cơn khủng hoảng [S8].
 
@@ -164,11 +158,15 @@ Chưa có bằng chứng cho câu ấy. Có em thì mỗi bé phản ứng một
 
 Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
-**Danh sách lớn dần.** Năm 1905, Freud in ba bài viết về tính dục. Về sau ông thêm vào nhiều lần thay vì viết lại. Ông nhận rằng đoạn cũ và đoạn mới có chỗ không khớp nhau [S4]. Bài giảng năm 1917 kể trạm Miệng, trạm Hậu môn, thời kỳ tiềm ẩn và chặng sinh dục [S1]. Năm 1923 ông mới thêm trạm Dương vật. Ở đó ông viết rằng mình chỉ tả được bé trai, còn với bé gái thì chưa hiểu [S4]. Chỗ này về sau bị phê bình nhiều. Bài sau, về Oedipus, sẽ kể tiếp.
+**Danh sách lớn dần.** Năm 1905, Freud in ba bài viết về tính dục. Về sau ông thêm vào nhiều lần thay vì viết lại. Ông nhận rằng đoạn cũ và đoạn mới có chỗ không khớp nhau [S4]. Bài giảng năm 1917 kể trạm Miệng, trạm Hậu môn, thời kỳ tiềm ẩn và chặng sinh dục [S1]. Năm 1923 ông mới thêm trạm Dương vật, và nhận là trước đó mình đã bỏ sót. Ở đó ông viết rằng mình chỉ tả được bé trai, còn với bé gái thì chưa hiểu [S4]. Chỗ này về sau bị phê bình nhiều. Bài sau, về Oedipus, sẽ kể tiếp.
 
 **Mốc tuổi không cố định.** Năm 1908, Freud cho thời kỳ tiềm ẩn bắt đầu từ hết bốn tuổi [S3]. Trong bài giảng năm 1917, ông nói quãng sáu tới tám tuổi [S1]. Nhiều bảng trên mạng ghi tuổi chính xác cho cả năm trạm. Trong các bài của Freud mà bài này đọc, không có bảng nào như thế.
 
 **Hồi quy theo nghĩa hẹp.** Freud dùng chữ này để giải thích các chứng bệnh tâm lý. Thứ quay về là những xung động tính dục theo nghĩa rộng của ông [S1]. Ngày nay người ta dùng chữ ấy thoáng hơn, cho cả chuyện trẻ tè dầm trở lại. Bài này dùng nghĩa thoáng cho dễ hình dung.
+
+**Hồi quy có giống dồn nén không?** Không. Freud dặn đừng lẫn hai chữ này [S1]. Dồn nén là đẩy một điều ra khỏi tầm hay biết, như trong bài [F06](../F06/lesson.md). Hồi quy là quay về một chặng cũ.
+
+**Thời kỳ tiềm ẩn có thật không?** Một khảo sát hỏi mẹ của 880 trẻ. Trẻ lớn ít tò mò và nghịch ngợm về cơ thể hơn trẻ nhỏ [S6]. Nghe thì giống ý của Freud. Nhưng cũng có thể các em đã học được phép lịch sự và biết giấu đi. Khảo sát này không phân biệt được hai cách đó.
 
 **Freud thấy hình của mình có chỗ yếu.** Kể xong chuyện đoàn người, ông nói ngay rằng các phép so sánh ấy có điểm yếu [S1]. Con người không phải một đoàn quân. Hình chỉ để dễ nhớ.
 

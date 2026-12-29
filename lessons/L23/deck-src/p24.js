@@ -1,0 +1,4 @@
+Q(24,7,'Bị kẹt? Tìm ở đây','[S1], [S16]','Vẫn không nhận ra lệnh: cài lại Git, hoặc xem trang hướng dẫn của Claude Code [S16]');
+R(96,206,1728,48,DP,{r:14});Z(126,206,700,48,'Bạn thấy',34,W);Z(906,206,800,48,'Thử làm',34,W);
+[['claude, git: không nhận ra lệnh','Mở terminal mới, gõ lại','>_'],['Orca không hiện Claude Code','Settings → Agents → Refresh [S1]','?'],['Git author identity','Làm lại hai lệnh git config','@'],['Bếp mới không có index.html','Về bếp chính commit, tạo bếp mới','0'],['not something we can merge','Chép lại tên từ git branch','≠'],['Already up to date','Commit ở bếp được chọn, gộp lại','=']].forEach(([a,b,k],i)=>{const y=266+i*95;R(96,y,760,84,'#FFD9CC',{r:16,w:4});R(906,y,918,84,'#DDF3D8',{r:16,w:4});E(112,y+10,64,64,W,{w:4,s:DO});D(108,y+10,72,64,k,32,DO);Z(196,y,650,84,a,40);Z(940,y,870,84,b,42);AR(860,y+42,890,y+42,I,9)});
+B(96,848,1560,96,TI,'Vẫn kẹt? Dán nguyên câu lỗi, hỏi agent.',44,I,{r:24});

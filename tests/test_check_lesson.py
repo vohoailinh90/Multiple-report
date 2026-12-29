@@ -620,6 +620,13 @@ class GateTests(unittest.TestCase):
         (self.root / "lessons" / "L99" / "slides.json").write_text("{", encoding="utf-8")
         self.assertTrue(gate.check(self.root, "L99")[0][0].startswith("slides.json is not valid JSON"))
 
+    def test_a_long_title_shrinks_to_fit_the_cover(self):
+        g = gate.gen()
+        deck = {"title": "Các giai đoạn tâm tính dục theo Freud: đoàn người và những trạm dừng", "subtitle": "Một câu hỏi"}
+        draw = lambda title: "<page>" + "".join(g.cover("L99", {**deck, "title": title}, {}, 5)) + "</page>"
+        self.assertEqual(g.overflows(draw(deck["title"])), [])
+        self.assertIn('font-size="108"', draw("Tên ngắn"))
+
     def test_the_cover_must_be_drawable(self):
         d = {"title": "Bài thử", "slides": SLIDES}  # no subtitle
         (self.root / "lessons" / "L99" / "lesson.md").write_text(LESSON, encoding="utf-8")

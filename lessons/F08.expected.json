@@ -1,0 +1,61 @@
+{
+  "id": "F08",
+  "title": "Phức cảm Oedipus theo Freud: chiếc ghế cạnh mẹ",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Vì sao lại tên là Oedipus",
+    "Thương: người đầu tiên của đời ta",
+    "Giành: có người ngồi mất chỗ",
+    "Buông: đứng dậy khỏi chiếc ghế",
+    "Thử với một chuyện khác",
+    "Cách nhìn này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.gutenberg.org/ebooks/75810.html.images",
+    "https://www.gutenberg.org/ebooks/66048.html.images",
+    "https://www.freudedition.net/werke/der-untergang-des-odipuskomplexes/druckschrift",
+    "https://archive.org/details/sexrepressionins00mali",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5302134/"
+  ],
+  "key_terms": [
+    "phức cảm Oedipus",
+    "Thương",
+    "Giành",
+    "Buông"
+  ],
+  "min_words": 2000,
+  "max_words": 3500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Vì sao lại tên là Oedipus",
+    "Thương: người đầu tiên của đời ta",
+    "Giành: có người ngồi mất chỗ",
+    "Buông: đứng dậy khỏi chiếc ghế",
+    "Thử với một chuyện khác",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 22,
+    "max": 28
+  }
+}

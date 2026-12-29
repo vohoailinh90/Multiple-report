@@ -1,0 +1,3 @@
+Q(13,4,1,'Bốn kiểu không nhớ, nhìn ngoài khó phân biệt','');
+[['Quên thường','Lâu quá, phai dần','“Hơn ba chục năm rồi!”',W],['Chưa từng ghi','Lúc ấy không để ý','“Hồi đó tôi lo thi.”',W],['Nhớ mà tránh','Vẫn nhớ, ngại nói','“Thôi, chuyện cũ mà.”',W],['Dồn nén','Bị đẩy đi mà không hay','“Tiền quỹ nào?”',GI]].forEach(([a,b,c,f],i)=>{const y=190+i*146;R(96,y,1728,134,f,{r:24});phu(170,y+128,.31,{m:0,l:[-50,-250],r:[50,-250]});Z(250,y,400,134,a,46);Z(660,y,540,134,b,42);Z(1210,y,600,134,c,42,i==3?I:X[2])});
+TB('Ba kiểu đầu gặp hằng ngày. Hãy nghĩ tới chúng trước.\nQuên chưa phải là bằng chứng của dồn nén.',MO,46);

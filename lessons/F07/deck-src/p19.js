@@ -1,0 +1,3 @@
+Q(19,5,0,'Ba điều hay hiểu lầm','[S5]');
+[['“Freud nói trẻ con nghĩ chuyện người lớn.”','Chữ “tính dục” của ông rất rộng,\ngồm cả mút tay cho dễ chịu.'],['“Nhai kẹo là kẹt giai đoạn miệng, lớn lên khó tính.”','Chưa có bằng chứng.\nMột thói quen có nhiều lý do.'],['“Tập ngồi bô nghiêm quá thì con keo kiệt.”','Tìm nhiều lần mà không thấy [S5].\nCứ nhẹ nhàng với con.']].forEach(([a,b],i)=>{const y=190+i*250;R(96,y,800,230,'#FFE0D6',{r:28});X2(170,y+115,28,12);Z(230,y,650,230,a,46);AR(898,y+115,972,y+115,I,12);R(976,y,848,230,W,{r:28});Z(1006,y,660,230,b,36)});
+em(1738,310,120);R(1690,520,90,66,C1,{r:16});L(1660,553,1690,553,I,8);L(1780,553,1810,553,I,8);R(1668,752,98,70,W,{r:24});R(1652,810,130,70,W,{r:26});E(1640,788,154,48,'#8FB9C6');

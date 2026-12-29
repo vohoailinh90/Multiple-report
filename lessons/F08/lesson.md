@@ -1,6 +1,6 @@
 ---
 id: F08
-title: "Phức cảm Oedipus theo Freud: chiếc ghế cạnh mẹ"
+title: Phức cảm Oedipus theo Freud: chiếc ghế cạnh mẹ
 topic: khac
 date: 2026-12-30
 ---

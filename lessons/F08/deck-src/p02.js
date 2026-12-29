@@ -1,0 +1,2 @@
+S('PAGE',2,NE,'MỤC LỤC',I,'Mục lục','','');
+['tên gọi từ đâu ra?','người đầu tiên của đời ta','có người ngồi mất chỗ','đứng dậy khỏi ghế','có đúng vậy không?','nhớ, tự hỏi'].forEach((b,i)=>{const r=i>2,x=96+(i%3)*592,y=212+(r?376:0),c=CM[i+1];R(x,y,544,330,W,{r:28,sh:8});ghe(x+440,y+160,96,c);E(x+36,y+36,100,100,c);D(x+36,y+36,100,100,''+(i+1),58);Z(x+36,y+166,490,74,TC[i+1],46,X[i+1]);Z(x+36,y+238,490,70,b,36)});

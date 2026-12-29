@@ -1,0 +1,3 @@
+Q(20,5,0,'Ba điều hay hiểu lầm','');
+[['“Con đòi cưới mẹ\nlà có vấn đề.”','Trẻ bốn tuổi nói “cưới”\ntheo nghĩa của trẻ bốn tuổi.'],['“Freud bảo đứa trẻ\nbiết rõ mình muốn gì.”','Ông nói phần lớn chuyện này\nbị đẩy khỏi tầm hay biết.'],['“Con trai thương mẹ quá\nlà bị Oedipus.”','Thương mẹ không phải là bệnh.\nHãy hỏi: có tự sống được không?']].forEach(([a,b],i)=>{const y=190+i*250;R(96,y,800,230,'#FFE0D6',{r:28});X2(170,y+115,28,12);Z(230,y,650,230,a,46);AR(898,y+115,972,y+115,I,12);R(976,y,848,230,W,{r:28});Z(1006,y,660,230,b,38)});
+bin(1745,400,.62,{m:2});E(1690,500,110,110,XA);D(1690,500,110,110,'?',70);tim(1745,795,100);

@@ -15,7 +15,7 @@
         "Giành: có người ngồi mất chỗ",
         "Buông: đứng dậy khỏi ghế",
         "Đứng vững tới đâu: có đúng vậy không?",
-        "Nhìn lại: nhớ, tự hỏi"
+        "Nhìn lại: nhớ, tự hỏi, đọc thêm"
       ],
       "notes": "Bài có sáu chương, mỗi chương là một chiếc ghế. Chương một kể chuyện bé Bin giành ghế và truyện Oedipus của Hy Lạp. Ba chương sau đi theo ba chữ cần nhớ là Thương, Giành, Buông. Ở ba chương ấy ta chỉ nghe Freud nói, chưa cãi vội. Chương năm mới hỏi: có đúng vậy không? Chương cuối gom lại điều cần nhớ, có câu tự kiểm tra và phần đọc thêm cho những ai muốn đi sâu hơn."
     },
@@ -57,6 +57,7 @@
       "tone": "dark",
       "sources": [],
       "bullets": [
+        "Ý của Freud, bác sĩ người Áo sống cách đây hơn trăm năm",
         "THƯƠNG: muốn có mẹ cho riêng mình",
         "GIÀNH: bố cũng muốn ngồi cạnh mẹ",
         "BUÔNG: rời ghế, đi tìm chỗ của mình"
@@ -91,9 +92,9 @@
         "S2"
       ],
       "bullets": [
-        "Người xem đời nào cũng rúng động.",
-        "Freud đoán: truyện chạm vào điều ta từng muốn rồi quên mất [S2].",
-        "Phức cảm: một mớ tình cảm quấn vào nhau (thương, giận, sợ, muốn giữ)"
+        "Freud đoán: truyện chạm vào điều ta từng muốn hồi nhỏ rồi quên [S2].",
+        "Ông gọi điều ấy là phức cảm Oedipus.",
+        "Phức cảm: mớ tình cảm quấn vào nhau (thương, giận, sợ, muốn giữ)"
       ],
       "notes": "Freud để ý rằng vở kịch này đã rất xưa mà người xem vẫn rúng động. Ông đoán truyện chạm vào một điều ta từng muốn hồi rất nhỏ rồi quên mất. Vì thế ông lấy tên nhân vật đặt cho điều ấy: phức cảm Oedipus, tiếng Anh là Oedipus complex. Chữ phức cảm nghĩa là một mớ tình cảm quấn vào nhau, như cuộn dây trong hình: có thương, có giận, có sợ, có muốn giữ. Đây là lời đoán của ông, chưa phải điều đã đo được."
     },
@@ -158,8 +159,7 @@
         "S1"
       ],
       "bullets": [
-        "Tối qua: “Bố ra kia!”",
-        "Chiều nay: “Bố cõng con!”",
+        "“Bố ra kia!” rồi “Bố cõng con!”: cùng một Bin, vừa giận vừa thương",
         "Trẻ nhỏ vừa thương vừa giận cùng một người được.",
         "Hai điều nằm cạnh nhau rất lâu [S1]."
       ],
@@ -177,9 +177,9 @@
       "bullets": [
         "Tới lúc thì rụng, nhường chỗ cho răng mới",
         "Bin muốn giống bố: đi giày của bố, cạo râu bằng cái lược",
-        "Freud coi việc bắt chước cha mẹ ấy là một bước lớn [S3]."
+        "Chờ mãi không được, lại sợ bố phạt, bé thôi giành và quay sang bắt chước bố [S3]."
       ],
-      "notes": "Chuyện giành ghế rồi kết thúc ra sao? Freud nói có hai lần buông. Lần một là hồi nhỏ. Đứa trẻ chờ mãi không được, có nhà lại thêm em bé. Bé trai còn sợ bị bố phạt. Ông ví chuyện này như răng sữa: tới lúc thì rụng, nhường chỗ cho răng mới. Bin sẽ thôi đòi cưới mẹ, và thay vào đó muốn giống bố, đi giày của bố, cạo râu bằng cái lược. Freud coi việc bắt chước ấy là một bước lớn."
+      "notes": "Chuyện giành ghế rồi kết thúc ra sao? Freud nói có hai lần buông. Lần một là hồi nhỏ. Đứa trẻ chờ mãi mà không được. Theo ông, bé trai còn sợ bị bố phạt. Ông ví chuyện này như răng sữa: tới lúc thì rụng, nhường chỗ cho răng mới. Bin sẽ thôi đòi cưới mẹ, và thay vào đó muốn giống bố, đi giày của bố, cạo râu bằng cái lược. Freud coi việc bắt chước ấy là một bước lớn."
     },
     {
       "title": "Buông lần hai: tuổi dậy thì",
@@ -258,7 +258,7 @@
         "CHA: người bạn hiền, bế và chơi",
         "CẬU: người la rầy; con trai bực với cậu, không phải cha",
         "Nhà khác nhau, chuyện giành cũng khác nhau [S4].",
-        "Phe Freud cãi: giận cha vẫn đó, chỉ bị giấu đi."
+        "Nhưng đây mới là một vùng, một người kể."
       ],
       "notes": "Câu hai: nhà nào cũng vậy sao? Có lẽ không. Malinowski từng tới sống với người dân đảo Trobriand, ở Thái Bình Dương. Ở đó, cha là người bạn hiền, chỉ bế và chơi. Người có quyền la rầy là cậu. Và ông thấy bực bội của con trai hướng về cậu, không phải về cha. Người theo Freud cãi rằng cơn giận cha vẫn ở đó, chỉ bị giấu đi. Đây là một nhà nghiên cứu, ở một vùng, nên ta chỉ coi là một ví dụ ngược."
     },
@@ -274,9 +274,9 @@
       "bullets": [
         "Freud đọc: thương mẹ, sợ bố. Ngựa thay cho bố.",
         "Người đọc lại: có em gái nhỏ, sợ em chiếm mất mẹ [S6].",
-        "Cách hiểu sau hợp lý không kém [S6]."
+        "Cách hiểu sau cũng hợp lý [S6]. Vậy ca này chưa phải bằng chứng chắc chắn."
       ],
-      "notes": "Câu ba: có bằng chứng trực tiếp không? Chưa có cái nào chắc chắn. Freud dựa nhiều vào bé Hans, gần năm tuổi, sợ ngựa. Theo ông, con ngựa đứng thay cho bố: Hans thương mẹ nên sợ bố. Về sau có người đọc lại một đoạn trong hồ sơ và thấy cách hiểu khác cũng hợp lý. Hans có em gái nhỏ, và sợ em chiếm mất mẹ. Cùng một chuyện mà đọc được hai cách thì chưa thể coi là bằng chứng."
+      "notes": "Câu ba: có bằng chứng trực tiếp không? Chưa có cái nào chắc chắn. Freud dựa nhiều vào bé Hans, gần năm tuổi, sợ ngựa. Theo ông, con ngựa đứng thay cho bố: Hans thương mẹ nên sợ bố. Về sau có người đọc lại chuyện này và thấy cách hiểu khác cũng hợp lý. Hans có em gái nhỏ, và sợ em chiếm mất mẹ. Cùng một chuyện mà đọc được hai cách thì chưa thể coi là bằng chứng."
     },
     {
       "title": "Vậy còn lại gì?",
@@ -307,7 +307,7 @@
       "notes": "Ba câu bên trái rất hay gặp. Câu một: con đòi cưới mẹ là có vấn đề. Không, trẻ bốn tuổi nói cưới theo nghĩa của trẻ bốn tuổi. Câu hai: Freud bảo đứa trẻ biết rõ mình muốn gì. Không, ông nói phần lớn chuyện này rồi bị đẩy khỏi tầm hay biết. Câu ba: con trai thương mẹ quá là bị Oedipus. Thương mẹ không phải là bệnh. Chuyện đáng hỏi là người ấy có tự sống đời mình được không."
     },
     {
-      "title": "Thương, Giành, Buông",
+      "title": "Ba chữ cần nhớ: Thương, Giành, Buông",
       "section": "Điều cần nhớ",
       "chapter": "Nhìn lại",
       "layout": "layers",
@@ -387,7 +387,7 @@
       ],
       "bullets": [
         "1917: cũng vậy, chỉ đảo lại; quấn bố, thấy mẹ vướng [S1]",
-        "1924: khác hẳn bé trai; ông coi cơ thể con gái là thiếu [S3]",
+        "1924: khác hẳn bé trai; coi cơ thể con gái là thiếu [S3]: bị cãi nhiều",
         "Chính ông nhận: hiểu biết của mình “không thoả mãn, còn lỗ hổng và mờ tối” [S3]."
       ],
       "notes": "Freud đổi ý về bé gái. Năm 1917 ông nói chuyện cũng giống bé trai, chỉ đảo lại: bé quấn bố và thấy mẹ vướng. Năm 1924 ông nói con đường của bé gái khác hẳn. Phần này bị cãi nhiều, vì ông coi cơ thể con gái là thiếu so với con trai. Chính ông cũng nhận hiểu biết của mình ở đây không thoả mãn, còn lỗ hổng và mờ tối. Câu trích này do bài dịch từ bản tiếng Đức."
@@ -417,7 +417,7 @@
       "sources": [],
       "bullets": [
         "Giành mẹ, ghen với bố: chuyện thường, không phải bệnh",
-        "Sợ hãi, mất ngủ kéo dài: hỏi bác sĩ nhi",
+        "Sợ hãi, mất ngủ kéo dài hay đổi tính: hỏi bác sĩ nhi",
         "Lo trẻ bị hại: báo bác sĩ hoặc cơ quan bảo vệ trẻ em",
         "Đừng dùng bài này để đoán bụng dạ một đứa trẻ, hay để trách cha mẹ."
       ],
@@ -444,9 +444,9 @@
         "S2: Freud, The Interpretation of Dreams, chương 5, bản dịch Brill, 1913",
         "S3: Freud, Der Untergang des Ödipuskomplexes, 1924, tiếng Đức",
         "S4: Malinowski, Sex and Repression in Savage Society, 1927",
-        "S5: Hart, 2016",
-        "S6: Wakefield, 2007 (trả phí)",
-        "S7: Türkarslan, 2022 (trả phí)",
+        "S5: Hart, Proximal Foundations of Jealousy, 2016",
+        "S6: Wakefield, Attachment and sibling rivalry in Little Hans, 2007 (trả phí)",
+        "S7: Türkarslan, Children’s affectionate and assertive attitudes, 2022 (trả phí)",
         "S8: Sophocles, Oedipus, King of Thebes, bản dịch Gilbert Murray"
       ],
       "notes": "Ba nguồn đầu là của chính Freud, đọc được miễn phí. Phần kể về bé trai, bé gái và việc tách khỏi cha mẹ nằm ở nguồn thứ nhất, bài giảng 21. Hình răng sữa nằm ở nguồn thứ ba, bằng tiếng Đức. Nguồn bốn là sách của Malinowski về đảo Trobriand. Nguồn năm nói về trẻ dưới một tuổi. Nguồn sáu và bảy phải trả phí, người viết chỉ đọc phần tóm tắt. Nguồn tám là vở kịch Oedipus. Bấm vào tên để mở trang gốc."

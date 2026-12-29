@@ -1,3 +1,3 @@
 Q(23,6,1,'Tự kiểm tra: che bên phải','[S1], [S4]');
 [['Oedipus có cố ý\ncưới mẹ không?','Không. Chàng không biết,\nvà còn cố tránh.'],['Bin đẩy bố ra, rồi lại đòi\nbố cõng. Sao vậy?','Trẻ nhỏ vừa thương vừa giận\nmột người được [S1].'],['“Buông” có phải là\nhết thương cha mẹ?','Không. Là tách ra\nđể có đời riêng.'],['Malinowski thấy gì\nở đảo Trobriand?','Con trai bực với cậu,\nkhông phải với cha [S4].'],['“Bin bị Oedipus,\ncoi chừng.” Trả lời sao?','Giành mẹ ở tuổi này rất thường.\nĐó không phải tên một bệnh.']].forEach(([a,b],i)=>{const y=184+i*152;R(96,y,800,138,W,{r:24});E(116,y+29,80,80,TI);D(116,y+29,80,80,''+(i+1),44);Z(222,y,664,138,a,40);R(920,y,904,138,TI,{r:24});Z(950,y,690,138,b,40)});
-vm(1735,280,90);bin(1735,466,.42,{m:2,l:[-70,-170],r:[70,-170]});ghe(1735,612,96,DI);ng(1735,770,.33,'#C46A3A',{m:1});tim(1735,850,80);
+vm(1735,280,90);bin(1735,462,.4,{m:2,l:[-70,-170],r:[70,-170]});ghe(1735,608,84,DI);ng(1735,766,.3,'#C46A3A',{m:1});tim(1735,865,80);

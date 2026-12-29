@@ -178,7 +178,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 - [Dồn nén và ký ức theo Freud: vị khách bị đẩy ra cửa](../F06/lesson.md)
 - [Xung đột nội tâm và phòng vệ theo Freud: chiếc tủ và tay áo](../F05/lesson.md)
-- [Phức cảm Oedipus và tranh luận](../../psychology-knowledge/01-Sigmund-Freud/lessons/08-oedipus-complex-va-tranh-luan.md)
+- [Phức cảm Oedipus theo Freud: chiếc ghế cạnh mẹ](../F08/lesson.md)
 
 ## Lưu ý
 

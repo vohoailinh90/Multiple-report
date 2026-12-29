@@ -58,7 +58,7 @@ Cả hai. Freud nói trẻ nhỏ có thể vừa thương vừa giận một ng�
 
 Chuyện giành ghế rồi kết thúc ra sao? Freud nói có hai lần buông.
 
-**Lần một, hồi nhỏ.** Đứa trẻ chờ mãi mà không được. Có nhà lại thêm em bé, mẹ càng bận. Theo Freud, bé trai còn **sợ bị bố phạt** [S3]. Ông ví chuyện này như răng sữa: tới lúc thì rụng, nhường chỗ cho răng mới [S3]. Bin sẽ thôi đòi cưới mẹ. Thay vào đó, Bin muốn **giống bố**: đi giày của bố, cạo râu bằng cái lược. Freud coi việc bắt chước cha mẹ ấy là một bước lớn [S3].
+**Lần một, hồi nhỏ.** Đứa trẻ chờ mãi mà không được. Theo Freud, bé trai còn **sợ bị bố phạt** [S3]. Ông ví chuyện này như răng sữa: tới lúc thì rụng, nhường chỗ cho răng mới [S3]. Bin sẽ thôi đòi cưới mẹ. Thay vào đó, Bin muốn **giống bố**: đi giày của bố, cạo râu bằng cái lược. Freud coi việc bắt chước cha mẹ ấy là một bước lớn [S3].
 
 **Lần hai, tuổi dậy thì.** Lần này khó hơn. Người trẻ phải tách mình ra khỏi cha mẹ: thương người ngoài nhà, và làm hoà với cha [S1]. Tách ra không phải là hết thương.
 
@@ -96,7 +96,7 @@ Giờ ta hỏi ba câu xem có đúng không.
 
 Người theo Freud cãi lại rằng cơn giận cha vẫn ở đó, chỉ bị giấu đi [S4]. Bài này không phân xử được.
 
-**Câu 3. Có bằng chứng trực tiếp không?** Chưa có cái nào chắc chắn. Freud dựa nhiều vào bé Hans, gần năm tuổi, sợ ngựa. Theo ông, con ngựa đứng thay cho bố: Hans thương mẹ nên sợ bố. Về sau, có người đọc lại một đoạn trong hồ sơ. Người này thấy cách hiểu khác cũng hợp lý: Hans sợ em gái chiếm mất mẹ [S6].
+**Câu 3. Có bằng chứng trực tiếp không?** Chưa có cái nào chắc chắn. Freud dựa nhiều vào bé Hans, gần năm tuổi, sợ ngựa. Theo ông, con ngựa đứng thay cho bố: Hans thương mẹ nên sợ bố. Về sau, có người đọc lại chuyện này và thấy cách hiểu khác cũng hợp lý: Hans sợ em gái chiếm mất mẹ [S6].
 
 Vậy còn lại gì? Trẻ thương, trẻ giành, lớn lên phải tách ra: những điều đó dễ thấy quanh ta. Nhưng chưa ai chứng minh được rằng **mọi** đứa trẻ đều muốn cưới mẹ và thay cha. Cũng chưa ai chứng minh được đó là gốc của bệnh.
 
@@ -114,7 +114,7 @@ Vậy còn lại gì? Trẻ thương, trẻ giành, lớn lên phải tách ra: 
 
 Đó là một cách đọc chuyện gia đình. Nó chưa phải là luật cho mọi nhà.
 
-Tối đó, Bin lại đẩy bố ra. Chị Lan không la, cũng không lo nữa. Chị kéo thêm một chiếc ghế: "Mẹ có hai bên mà. Con bên này, bố bên kia". Bin nghĩ một lúc rồi gật. Vài tháng sau, Bin bảo: "Con ngồi cạnh bố, bố gắp cá cho con".
+Tối hôm nghe câu "coi chừng" ấy, Bin lại đẩy bố ra. Chị Lan không la, cũng không lo nữa. Chị kéo thêm một chiếc ghế: "Mẹ có hai bên mà. Con bên này, bố bên kia". Bin nghĩ một lúc rồi gật. Vài tháng sau, Bin bảo: "Con ngồi cạnh bố, bố gắp cá cho con".
 
 ## Tự kiểm tra
 
@@ -128,7 +128,7 @@ Trẻ nhỏ có thể vừa thương vừa giận một người. Hai điều n�
 
 **3. "Buông" lúc lớn lên nghĩa là gì? Có phải hết thương cha mẹ không?**
 
-Không. Đó là tách ra để có đời riêng, và làm hoà với cha mẹ.
+Không. Đó là tách ra để có đời riêng, và làm hoà với cha.
 
 **4. Malinowski thấy gì ở đảo Trobriand?**
 

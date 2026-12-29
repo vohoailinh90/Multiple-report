@@ -12,7 +12,7 @@ if(o.k==1)r(-60,-354,120,168,h,48);r(-54,-252,108,148,f,34);[-1,1].forEach(s=>ta
 if(o.k==3)e(-27,-400,54,54,h);e(-52,-366,104,106,h);e(-46,o.k==4?-362:-350,92,o.k==4?110:98,DA);if(o.k!=4)e(-42,-360,84,42,h,1);
 e(-22+g,-312,11,14,I,1);e(11+g,-312,11,14,I,1);if(o.m==1)e(-10+g,-284,22,20,'#7A2B2B',1);else if(o.m>1)A(x+g*u,y+(o.m==2?-288:-264)*u,15*u,o.m==2?20:200,o.m==2?160:340,'#7A2B2B',5*u);else r(-10+g,-274,20,6,'#7A2B2B',3,1)};
 const mk=(f,d)=>(x,y,u,o={})=>ng(x,y,u,f,Object.assign({},d,o));
-const bb=(x,y,w,h,f,t,z=40,o={})=>{let go=()=>{};if(o.p){const [a,b]=o.p,m=Math.max(x+70,Math.min(x+w-70,a)),n=b>y?y+h-14:y+14;if(o.i)[.3,.6,.88].forEach((s,i)=>{const r=17-4*i;E(m+(a-m)*s-r,n+(b-n)*s-r,2*r,2*r,f,{w:4})});else{const q=c=>c==I?0:5/Math.hypot(a-m,b-n);go=(c,g)=>[-16,-5,5,16].forEach(j=>L(m+j,n,a+(m-a)*q(c),b+(n-b)*q(c),c,g));go(I,20)}}
+const bb=(x,y,w,h,f,t,z=40,o={})=>{let go=()=>{};if(o.p){const [a,b]=o.p,m=Math.max(x+70,Math.min(x+w-70,a)),n=b>y?y+h-14:y+14;if(o.i)[.3,.6,.88].forEach((s,i)=>{const r=17-4*i;E(m+(a-m)*s-r,n+(b-n)*s-r,2*r,2*r,f,{w:4})});else{const q=c=>0;go=(c,g)=>[-16,-5,5,16].forEach(j=>L(m+j,n,a+(m-a)*q(c),b+(n-b)*q(c),c,g));go(I,20)}}
 R(x,y,w,h,f,{r:Math.min(h/2,50)});go(f,11);if(t)D(x+20,y+8,w-40,h-16,t,z)};
 const lan=mk('#F2A93B',{k:1}),bo=mk('#5B8DEF',{}),co=mk('#A98BD0',{k:3}),hung=mk('#6FA8A0',{}),vo=mk('#F27BA5',{k:3}),meH=mk('#A98BD0',{k:3,h:'#A7A2AD'}),bin=(x,y,u,o)=>be(x,y,u,'#5DBB8A',o);
 // bé cao 280u: k bím tóc, m g l r như ng
@@ -34,3 +34,4 @@ const vm=(x,y,s)=>{[-.5,-.17,.16].forEach(k=>G(x+k*s,y-s*.62,s*.34,s*.6,3,O2,{w:
 const TB=(t,f,z=48,c=I)=>B(96,784,1728,150,f,t,z,c,{r:28});
 const TH2=(x,y,w,h,f,t,z=50)=>{R(x,y,w,h,W,{r:28});R(x,y,w,90,f,{r:28});D(x,y,w,90,t,z)};
 const tok=(x,y,k)=>{const n=Math.round((x-116)/380*(N-1))+1,c=CM[n<8?1:n<10?2:n<12?3:n<16?4:n<21?5:6];E(x-20,y-20,40,40,c,{w:4});L(x-7,y-12,x-7,y+12,I,4);L(x-7,y+1,x+8,y+1,I,4);L(x+7,y+1,x+7,y+12,I,4)};
+const san=(x,y,w,h,f='#E8D3B0')=>{R(x,y,w,h,f,{r:28});R(x+3,y,w-6,h-30,f,{r:0,s:0});L(x,y,x+w,y,I,5)};

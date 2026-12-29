@@ -45,7 +45,7 @@ Cô giáo của chị Ngân là một người mà như ba người. Mặt của
 
 Chị Ngân nghĩ một lúc. Cả ba đều từng chấm điểm chị.
 
-Vì có gộp nên giấc mơ rất ngắn mà nói ra thì rất dài. Freud bảo cảnh mơ chép đầy nửa trang, còn ý bên dưới có khi dài gấp sáu tới mười hai lần [S2].
+Vì có gộp nên giấc mơ rất ngắn mà nói ra thì rất dài. Kể thì vài câu, mà lần theo từng mảnh thì cả buổi chưa hết [S2].
 
 ## Dời: chuyện lớn nấp sau món nhỏ
 
@@ -100,11 +100,11 @@ Dù theo cách nào, anh cũng có việc để làm: tối nay về sớm, mua 
 
 Giờ ta hỏi ba câu xem có đúng không.
 
-**Câu 1. Chuyện ban ngày có vào giấc mơ không?** Có. Một nhóm nghiên cứu ở Pháp nhờ 40 người ghi lại giấc mơ và những chuyện thật liên quan. Trong những chuyện nhớ được ngày, khoảng bốn phần mười xảy ra ngay hôm trước. Phần nhiều chuyện hôm trước ấy là chuyện vặt [S3].
+**Câu 1. Chuyện ban ngày có vào giấc mơ không?** Có. Một nhóm nghiên cứu ở Pháp nhờ 40 người ghi lại giấc mơ và những chuyện thật liên quan. Khi họ nhớ được chuyện ấy xảy ra hôm nào, thì khoảng bốn phần mười là ngay hôm trước. Phần nhiều là chuyện vặt [S3].
 
 **Câu 2. Điều ta gạt đi có quay lại trong mơ không?** Có dấu hiệu như vậy. Trong một thí nghiệm, có người được dặn **đừng nghĩ** tới một ai đó trong năm phút trước khi ngủ. Họ lại mơ thấy người ấy nhiều hơn [S4]. Điều này khá gần ý của Freud. Nhưng nó chưa cho thấy giấc mơ biết cải trang.
 
-**Câu 3. Có chứng minh được nghĩa giấu kín không?** Chưa. Khi chị Ngân nói "à, bút đỏ", ta biết chị *nhớ tới* điều gì. Ta không biết điều đó có *tạo ra* giấc mơ không. Người khác hỏi, chị có thể nhớ tới chuyện khác. Ý "giấc mơ nào cũng là một điều mong" cũng khó kiểm, vì ác mộng thì mong gì? Freud có cách giải thích, nhưng khó tìm ra cách nào để kiểm nó đúng hay sai.
+**Câu 3. Có chứng minh được nghĩa giấu kín không?** Chưa. Khi chị Ngân nói "à, bút đỏ", ta biết chị *nhớ tới* điều gì. Ta không biết điều đó có *tạo ra* giấc mơ không. Người khác hỏi, chị có thể nhớ tới chuyện khác. Ý "giấc mơ nào cũng là một điều mong" cũng khó kiểm, vì ác mộng thì mong gì?
 
 **Còn răng rụng?** Một nhóm nghiên cứu hỏi 210 sinh viên. Ai hay mơ rụng răng thì cũng hay thấy căng ở răng, lợi hoặc hàm lúc ngủ dậy. Họ không thấy mối liên quan nào với khổ tâm [S5]. Có thể chị Ngân nghiến răng khi ngủ. Đây mới là một nghiên cứu, nên chỉ nói được là "có thể".
 
@@ -114,7 +114,7 @@ Vậy còn lại gì? Giấc mơ có dùng chuyện của ta. Hỏi người mơ
 
 - **"Giấc mơ báo trước tương lai."** Freud không nghĩ vậy. Với ông, giấc mơ kể chuyện đã qua và điều ta mong.
 - **"Freud có một cuốn từ điển giấc mơ."** Không. Ông tin một số hình có nghĩa chung, nhưng chỉ coi đó là phần phụ. Hỏi người mơ vẫn là chính [S1].
-- **"Mơ thấy điều xấu là mình muốn điều xấu."** Không. Cảnh mơ chỉ là lớp đồ nằm trên. Bài này cũng không coi giấc mơ là lời khai.
+- **"Mơ thấy điều xấu là mình muốn điều xấu."** Không. Cảnh mơ chỉ là lớp đồ nằm trên. Điều mong, theo Freud, nằm ở lớp dưới.
 
 ## Điều cần nhớ
 

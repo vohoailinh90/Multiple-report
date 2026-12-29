@@ -217,7 +217,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 **Đọc tiếp:**
 
 - [Ý thức, tiền ý thức và vô thức theo Freud](../F02/lesson.md)
-- [Hai nguyên tắc: khoái cảm và thực tại](../../psychology-knowledge/01-Sigmund-Freud/lessons/04-pleasure-reality-principles.md)
+- [Khoái cảm và thực tại theo Freud: đường thẳng và đường vòng](../F04/lesson.md)
 - [Các kiểu phòng vệ](../../psychology-knowledge/01-Sigmund-Freud/lessons/05-conflict-defense-mechanisms.md)
 - [So sánh Freud, Adler và Jung](../L15/lesson.md)
 

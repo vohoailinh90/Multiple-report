@@ -1,0 +1,3 @@
+Q(21,5,0,'Ba điều hay hiểu lầm','[S1]');
+[['“Khoái cảm là sống\nđể hưởng thụ.”','Gồm cả né khó chịu.\nTrốn việc mà chẳng vui.'],['“Thực tại là\ndẹp ham muốn.”','Đích vẫn là khoái cảm,\nchỉ đổi con đường [S1].'],['“Đi vòng là ngoan,\nđi thẳng là hư.”','Đói thì ăn ngay là phải.\nTrộm nằm chờ vẫn là trộm.']].forEach(([a,b],i)=>{const y=190+i*252;R(96,y,1728,230,W,{r:28});R(96,y,800,230,'#FFE0D6',{r:28});X2(166,y+115,30);Z(226,y,660,230,a,50);AR(904,y+115,990,y+115,I,12);Z(1016,y,590,230,b,44)});
+nga(1710,406,.52,{m:3});dt(1764,330,.4);RD([1640,600,1690,520,1750,520],24,VO);dt(1768,520,.65);ng(1712,906,.54,'#3A3A46',{h:'#111'});R(1690,736,46,16,I,{r:4,s:0});

@@ -77,6 +77,7 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | A04 | viết | `claude/inspiring-pasteur-dbcrcc` | session_01CcCX9rbu… (điều phối) | xong | 2026-12-28 |
 | A05 | viết | `claude/inspiring-pasteur-dbcrcc` | session_01CcCX9rbu… (điều phối) | xong | 2026-12-28 |
 | A06 | viết | `claude/eager-volta-t1di75` | session_01CcCX9nUx… | xong | 2026-12-29 |
+| F04 | viết | `claude/adoring-einstein-gcvk8v` | session_01CcCX9nEw… | xong | 2026-12-29 |
 
 Ghi chú: L11–L14 do phiên điều phối giao viết và phản biện (hai phiên phản biện chỉ đọc mỗi bài, không cần khoá); chưa có file khoá vì chúng viết trước khi có công cụ này.
 Mỗi bài đi qua một PR riêng, lần lượt L11 → L14; sau khi gộp mới dựng deck.

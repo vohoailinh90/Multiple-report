@@ -18,6 +18,7 @@
 | Khác | 2026-12-28 | [J02](J02/lesson.md) | Tâm lý học phân tích của Jung: phần bị bỏ quên lên tiếng | [J02_Tâm lý học phân tích của Jung.pptx](J02/J02_T%C3%A2m%20l%C3%BD%20h%E1%BB%8Dc%20ph%C3%A2n%20t%C3%ADch%20c%E1%BB%A7a%20Jung.pptx) |
 | Khác | 2026-12-28 | [J03](J03/lesson.md) | Cái tôi theo Jung: người cầm đèn trong căn nhà tối | [J03_Cái tôi theo Jung.pptx](J03/J03_C%C3%A1i%20t%C3%B4i%20theo%20Jung.pptx) |
 | Khác | 2026-12-29 | [A06](A06/lesson.md) | Bù đắp theo Adler: hai đĩa của cái cân | [A06_Bù đắp theo Adler.pptx](A06/A06_B%C3%B9%20%C4%91%E1%BA%AFp%20theo%20Adler.pptx) |
+| Khác | 2026-12-29 | [F04](F04/lesson.md) | Khoái cảm và thực tại theo Freud: đường thẳng và đường vòng | [F04_Khoái cảm và thực tại theo Freud.pptx](F04/F04_Kho%C3%A1i%20c%E1%BA%A3m%20v%C3%A0%20th%E1%BB%B1c%20t%E1%BA%A1i%20theo%20Freud.pptx) |
 | Kỹ thuật | 2026-10-21 | [L16](L16/lesson.md) | Grok Bot: đội agent AI chạy trên máy tính đám mây | [L16_Grok Bot.pptx](L16/L16_Grok%20Bot.pptx) |
 | Kỹ thuật | 2026-10-27 | [L17](L17/lesson.md) | Urea trong AdBlue khi nóng lên: từ biuret đến cặn | [L17_Urea trong AdBlue khi nóng lên.pptx](L17/L17_Urea%20trong%20AdBlue%20khi%20n%C3%B3ng%20l%C3%AAn.pptx) |
 | Kỹ thuật | 2026-10-27 | [L18](L18/lesson.md) | AdBlue từ lạnh đến nóng: các pha và biến đổi từ -5°C đến 450°C | [L18_AdBlue từ lạnh đến nóng.pptx](L18/L18_AdBlue%20t%E1%BB%AB%20l%E1%BA%A1nh%20%C4%91%E1%BA%BFn%20n%C3%B3ng.pptx) |

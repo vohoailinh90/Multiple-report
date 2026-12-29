@@ -1,0 +1,2 @@
+S('PAGE',2,KM,'MỤC LỤC',I,'Mục lục','','');
+['giỏi rồi vẫn chưa yên','ba bước của cái cân','vì việc hay vì mặt mũi','nghe kém, nói át cả bàn','khớp với nghiên cứu?','nhớ, tự hỏi'].forEach((b,i)=>{const x=96+i%2*880,y=186+Math.floor(i/2)*256;R(x,y,848,228,GO,{r:10});R(x+22,y+22,804,184,['#FFE3BF','#E6DDFC','#DBF0CB','#CFE8F4','#DDE2EA','#F8D9E4'][i],{r:6,w:4});[[8,8],[826,8],[8,206],[826,206]].forEach(([a,d])=>E(x+a,y+d,14,14,I,{s:0}));QC(x+116,y+190,124,106,i+1,64,X[i+1]);Z(x+206,y+40,600,70,TC[i+1],50,X[i+1]);Z(x+206,y+112,600,60,b,40)});

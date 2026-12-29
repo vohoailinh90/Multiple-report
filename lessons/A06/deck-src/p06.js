@@ -1,0 +1,3 @@
+Q(6,2,0,800,'Ai cũng từng thấy mình thiếu một chỗ','Nguồn: [S1]',[1]);
+[['tính nhẩm',ta,1.3,{m:3}],['chiều cao',mk('#D88BA8',{k:1}),.82,{m:0,g:0}],['giọng nói',mk('#6FA8C9',{h:'#3A2A20'}),1.25,{m:3}],['tấm bằng',mk('#C9A15C',{k:0}),1.35,{m:0}],['nhà nghèo',mk('#8FA36B',{k:3,h:'#4A2C20'}),1.15,{m:3}]].forEach(([t,f,u,o],i)=>{const x=250+i*355,y=800-318*u-(i==0||i==4?40:0);R(x-140,y-150,280,92,HU,{r:18});D(x-140,y-150,280,92,t,44);[-18,0,18].forEach(d=>L(x+d,y-58,x,y-22,I,4));f(x,800,u*.86,o)});
+R(320,824,1280,112,W,{r:28});D(340,824,1240,112,'Adler gọi đó là cảm giác thua kém\n(feeling of inferiority) [S1].',42);

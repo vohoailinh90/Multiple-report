@@ -216,6 +216,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Đọc tiếp:**
 
+- [Bù đắp theo Adler](../A06/lesson.md)
 - [Mặc cảm tự ti theo Adler](../A04/lesson.md)
 - [Cảm giác thua kém theo Adler](../A03/lesson.md)
 - [Tâm lý học cá nhân của Adler](../A02/lesson.md)

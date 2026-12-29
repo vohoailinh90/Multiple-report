@@ -1,0 +1,57 @@
+{
+  "id": "A06",
+  "title": "Bù đắp theo Adler: hai đĩa của cái cân",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Hụt: chỗ mình thấy thiếu",
+    "Bù: thêm vào cho cân",
+    "Lố: thêm mãi tới khi đổ",
+    "Bù cho việc hay bù cho mặt mũi",
+    "Nhấc bớt một quả cân",
+    "Thử với một chuyện khác",
+    "Cách nhìn này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://archive.org/stream/in.ernet.dli.2015.221693/2015.221693.What-Life_djvu.txt",
+    "https://archive.org/stream/understandinghum00adlerich/understandinghum00adlerich_djvu.txt",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3898172/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7225264/"
+  ],
+  "key_terms": [
+    "bù đắp",
+    "bù quá mức",
+    "cảm giác thua kém",
+    "cái cân"
+  ],
+  "min_words": 2000,
+  "max_words": 3500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Thử với một chuyện khác",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 22,
+    "max": 28
+  }
+}

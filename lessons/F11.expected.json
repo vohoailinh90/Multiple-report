@@ -1,0 +1,63 @@
+{
+  "id": "F11",
+  "title": "Libido, Eros và xung năng chết theo Freud: gắn lại và gỡ ra",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Đói: libido là gì",
+    "Vì sao Freud đổi ý",
+    "Gắn: Eros kéo mọi thứ lại",
+    "Gỡ: sức kéo về chỗ yên",
+    "Thử với một câu chuyện khác",
+    "Cách nhìn này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.gutenberg.org/ebooks/76031.html.images",
+    "https://www.gutenberg.org/ebooks/75810.html.images",
+    "https://doi.org/10.1037/0033-2909.117.3.497",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2910600/",
+    "https://doi.org/10.1016/j.cpr.2024.102414"
+  ],
+  "key_terms": [
+    "libido",
+    "Eros",
+    "xung năng chết",
+    "Đói",
+    "Gắn",
+    "Gỡ"
+  ],
+  "min_words": 2000,
+  "max_words": 3500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Đói: libido là gì",
+    "Vì sao Freud đổi ý",
+    "Gắn: Eros kéo mọi thứ lại",
+    "Gỡ: sức kéo về chỗ yên",
+    "Thử với một câu chuyện khác",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 22,
+    "max": 28
+  }
+}

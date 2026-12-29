@@ -24,6 +24,7 @@
 | Khác | 2026-12-30 | [F07](F07/lesson.md) | Các giai đoạn tâm tính dục theo Freud: đoàn người và những trạm dừng | [F07_Các giai đoạn tâm tính dục theo Freud.pptx](F07/F07_C%C3%A1c%20giai%20%C4%91o%E1%BA%A1n%20t%C3%A2m%20t%C3%ADnh%20d%E1%BB%A5c%20theo%20Freud.pptx) |
 | Khác | 2026-12-30 | [F08](F08/lesson.md) | Phức cảm Oedipus theo Freud: chiếc ghế cạnh mẹ | [F08_Phức cảm Oedipus theo Freud.pptx](F08/F08_Ph%E1%BB%A9c%20c%E1%BA%A3m%20Oedipus%20theo%20Freud.pptx) |
 | Khác | 2026-12-30 | [F09](F09/lesson.md) | Giấc mơ theo Freud: chiếc vali đóng trong đêm | [F09_Giấc mơ theo Freud.pptx](F09/F09_Gi%E1%BA%A5c%20m%C6%A1%20theo%20Freud.pptx) |
+| Khác | 2026-12-30 | [F10](F10/lesson.md) | Liên tưởng tự do theo Freud: ngồi cạnh cửa sổ tàu | [F10_Liên tưởng tự do theo Freud.pptx](F10/F10_Li%C3%AAn%20t%C6%B0%E1%BB%9Fng%20t%E1%BB%B1%20do%20theo%20Freud.pptx) |
 | Kỹ thuật | 2026-10-21 | [L16](L16/lesson.md) | Grok Bot: đội agent AI chạy trên máy tính đám mây | [L16_Grok Bot.pptx](L16/L16_Grok%20Bot.pptx) |
 | Kỹ thuật | 2026-10-27 | [L17](L17/lesson.md) | Urea trong AdBlue khi nóng lên: từ biuret đến cặn | [L17_Urea trong AdBlue khi nóng lên.pptx](L17/L17_Urea%20trong%20AdBlue%20khi%20n%C3%B3ng%20l%C3%AAn.pptx) |
 | Kỹ thuật | 2026-10-27 | [L18](L18/lesson.md) | AdBlue từ lạnh đến nóng: các pha và biến đổi từ -5°C đến 450°C | [L18_AdBlue từ lạnh đến nóng.pptx](L18/L18_AdBlue%20t%E1%BB%AB%20l%E1%BA%A1nh%20%C4%91%E1%BA%BFn%20n%C3%B3ng.pptx) |

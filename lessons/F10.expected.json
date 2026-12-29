@@ -1,0 +1,62 @@
+{
+  "id": "F10",
+  "title": "Liên tưởng tự do theo Freud: ngồi cạnh cửa sổ tàu",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Vì sao Freud thôi miên rồi lại thôi",
+    "Nói: thấy gì kể nấy",
+    "Khựng: chỗ câu chuyện dừng lại",
+    "Đoán: người nghe cũng có thể sai",
+    "Thử với một câu chuyện khác",
+    "Cách nhìn này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.gutenberg.org/ebooks/79872.html.images",
+    "https://www.gutenberg.org/ebooks/75810.html.images",
+    "https://doi.org/10.1080/09515070.2015.1085365",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3640070/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3446893/"
+  ],
+  "key_terms": [
+    "liên tưởng tự do",
+    "kháng cự",
+    "Nói",
+    "Khựng",
+    "Đoán"
+  ],
+  "min_words": 2000,
+  "max_words": 3500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Vì sao Freud thôi miên rồi lại thôi",
+    "Nói: thấy gì kể nấy",
+    "Khựng: chỗ câu chuyện dừng lại",
+    "Đoán: người nghe cũng có thể sai",
+    "Thử với một câu chuyện khác",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 22,
+    "max": 28
+  }
+}

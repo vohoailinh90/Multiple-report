@@ -1,0 +1,4 @@
+Q(4,1,'Chung một nồi thì hỏng nồi','','So sánh: index.html chứa cả trang web, nó là nồi chè; agent là đầu bếp');
+[0,1].forEach(i=>{const x=96+i*880;R(x,214,848,530,i?'#E2F4DC':'#FFDCD0',{r:28});D(x,226,848,70,i?'Mỗi agent một bếp':'Cùng sửa index.html',50);if(!i){RB(x+190,690,1.05,A1,{m:1,r:[150,-190],g:6});RB(x+658,690,1.05,A2,{m:1,l:[-150,-190],g:-6});R(x+20,640,808,84,GOI,{r:14});NO(x+424,664,280,'#4A2A22','index.html');D(x+314,396,220,60,'hỏng!',50,DO)}
+else{[[210,A1,'#8E3B46'],[620,A2,'#5E8C3A']].forEach(([a,c,f])=>{RB(x+a-70,690,1.05,c,{m:2,r:[120,-150]});});R(x+20,640,808,84,GOI,{r:14});NO(x+290,664,170);NO(x+700,664,170,'#5E8C3A');L(x+424,310,x+424,724,I,8)}});
+R(96,776,1728,164,SA,{r:26,sh:8});RB(200,926,.42,'#B7C3CF',{m:2});D(300,784,1500,148,'Agent: chương trình AI biết tự đọc tệp, sửa tệp\nvà chạy lệnh trên máy của bạn.',46);

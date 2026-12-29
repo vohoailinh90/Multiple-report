@@ -1,0 +1,53 @@
+{
+  "id": "L23",
+  "title": "Orca: chạy nhiều agent coding song song, mỗi agent một worktree",
+  "topic": "ky-thuat",
+  "sections": [
+    "Tóm tắt",
+    "Hai người nêm một nồi chè",
+    "Mỗi agent một bếp riêng",
+    "Orca là người trông bếp",
+    "Chuẩn bị đồ nghề",
+    "Dựng trang gốc",
+    "Bước 1: Chia bếp",
+    "Bước 2: Giao cùng một đề",
+    "Bước 3: Nếm rồi chọn",
+    "Bước 4: Gộp rồi dọn",
+    "Khi bị kẹt",
+    "Khi nào nên dùng",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://orca.dev/docs/first-session",
+    "https://orca.dev/docs/model/worktrees",
+    "https://orca.dev/docs/agents/supported",
+    "https://github.com/stablyai/orca"
+  ],
+  "key_terms": ["agent", "worktree", "nhánh", "commit", "terminal"],
+  "min_words": 2000,
+  "max_words": 3800,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Hai người nêm một nồi chè",
+    "Orca là người trông bếp",
+    "Dựng trang gốc",
+    "Bước 1: Chia bếp",
+    "Bước 2: Giao cùng một đề",
+    "Khi bị kẹt",
+    "Khi nào nên dùng",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [80, 200],
+  "language": "vi",
+  "slides": {"min": 22, "max": 28}
+}

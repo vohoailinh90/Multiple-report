@@ -71,7 +71,7 @@ Bài dùng Claude Code làm agent.
 
 **2. Mở terminal.** Terminal là cửa sổ để gõ lệnh cho máy. Trên Windows, bấm nút Start, gõ `PowerShell`, bấm Enter. Trên Mac, bấm `Cmd` + phím cách, gõ `Terminal`, bấm Enter. *Thấy con trỏ nhấp nháy là được.*
 
-**3. Cài Git.** Trên Windows, tải bộ cài (Setup) ở đầu trang [git-scm.com](https://git-scm.com/downloads/win). Mở ra, giữ nguyên mọi lựa chọn, bấm nút đi tiếp cho đến hết [S16]. Cài xong, đóng terminal, mở lại rồi gõ:
+**3. Cài Git.** Trên Windows, tải bộ cài (Setup) ở đầu trang [git-scm.com](https://git-scm.com/install/windows). Mở ra, giữ nguyên mọi lựa chọn, bấm nút đi tiếp cho đến hết [S16]. Cài xong, đóng terminal, mở lại rồi gõ:
 
 ```bash
 git --version

@@ -1,0 +1,3 @@
+Q(24,6,0,'Tự kiểm tra: che bên phải','[S1], [S4]');
+[['Thương thật khác\n“làm ngược” chỗ nào?',CH,'Làm ngược thì quá đà,\nkhông dừng được [S1].'],['Bạn mất việc mà kể\ngiọng tỉnh bơ?',CH,'Có thể là cô lập. Cũng có thể\nbạn ấy đã nguôi thật.'],['Bánh và câu “thức ba\nđêm” là thỏa hiệp?',LO,'Phần thương được làm bánh.\nPhần ức được than.'],['Nghiên cứu ủng hộ\nhết các kiểu?',XA,'Không. Có kiểu khá rõ,\ncó kiểu bằng chứng yếu [S4].']].forEach(([a,c,b],i)=>{const y=190+i*190;E(96,y+38,96,96,c);D(96,y+38,96,96,''+(i+1),52);R(212,y,1612,172,W,{r:26});R(212,y,640,172,c,{r:26});Z(240,y,600,172,a,44);Z(880,y,740,172,b,42)});
+han(1730,350,.4,{m:2});ban(1730,540,.4,{m:0});BA(1730,730,110);T(1680,770,100,150,'?',90,DO,{b:1,c:1});

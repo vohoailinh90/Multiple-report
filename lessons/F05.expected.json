@@ -1,0 +1,62 @@
+{
+  "id": "F05",
+  "title": "Xung đột nội tâm và phòng vệ theo Freud: chiếc tủ và tay áo",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Giằng: vừa thương vừa ức",
+    "Che: nhét vào tủ, đóng cửa lại",
+    "Ba kiểu che hay gặp",
+    "Ló: tay áo thò ra ngoài",
+    "Che cũng có lúc được việc",
+    "Mở hé cánh tủ",
+    "Thử với một chuyện khác",
+    "Cách nhìn này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.gutenberg.org/cache/epub/79835/pg79835-images.html",
+    "https://www.freudedition.net/werke/defence-neuro-psychoses/druckschrift",
+    "https://doi.org/10.1111/1467-6494.00043",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3182012/"
+  ],
+  "key_terms": [
+    "phòng vệ",
+    "hình thành phản ứng",
+    "cô lập",
+    "xóa bỏ",
+    "thỏa hiệp"
+  ],
+  "min_words": 2000,
+  "max_words": 3500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Giằng: vừa thương vừa ức",
+    "Che cũng có lúc được việc",
+    "Mở hé cánh tủ",
+    "Thử với một chuyện khác",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 22,
+    "max": 28
+  }
+}

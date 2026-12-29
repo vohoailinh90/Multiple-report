@@ -1,0 +1,10 @@
+Q(10,2,'Cài Claude Code rồi đăng nhập','[S16]','Ở bước 2, claude hỏi vài câu (màu giao diện, có tin thư mục này không): giữ lựa chọn có sẵn, bấm Enter');
+SG(126,242,1);Z(172,210,1600,64,'Dán dòng của máy bạn, bấm Enter',44);
+TM(96,286,1728,244);
+[['Windows','irm https://claude.ai/install.ps1 | iex'],['Mac, Linux','curl -fsSL https://claude.ai/install.sh | bash']].forEach(([a,b],i)=>{const y=350+i*86;R(126,y,250,68,XA,{r:14});D(126,y,250,68,a,36);CM(410,y,1390,b,48)});
+OK(96,580,1728,104,'Chờ một lúc, hiện “Claude Code successfully installed!”',46);
+SG(126,752,2);Z(172,712,560,80,'Mở terminal mới, gõ:',42);TM(96,804,520,138);CM(126,864,460,'claude',46);
+AR(632,870,734,870,I,12);
+SG(772,752,3);Z(818,712,330,80,'Đăng nhập',42);CS(742,804,400,138,'Trình duyệt',W);NT(802,872,280,56,'Đăng nhập',34,SA);
+AR(1158,870,1254,870,I,12);
+OK(1262,752,562,188,'Có ô để gõ câu hỏi.\nGõ /exit để thoát.',42);

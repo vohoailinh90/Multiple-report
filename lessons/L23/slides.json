@@ -1,0 +1,508 @@
+{
+  "title": "Orca: chạy nhiều agent coding song song, mỗi agent một worktree",
+  "subtitle": "Làm sao cho nhiều trợ lý AI cùng làm một việc mà không hỏng nồi?",
+  "slides": [
+    {
+      "title": "Mục lục",
+      "section": "Tóm tắt",
+      "chapter": "Mục lục",
+      "layout": "contents",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Nồi chè chung: nêm chung thì hỏng",
+        "Đồ nghề: cài đủ, dựng trang gốc",
+        "Chia: mỗi agent một bếp",
+        "Giao: cùng một đề",
+        "Nếm: xem từng bản, chọn một",
+        "Gộp: đưa vào trang chính",
+        "Nhìn lại: gỡ kẹt, ghi nhớ, tự hỏi"
+      ],
+      "notes": "Bài có bảy chương. Chương đầu kể vì sao hai trợ lý cùng sửa một chỗ thì rối, và làm quen vài từ sẽ dùng mãi về sau. Chương hai cài đủ đồ nghề rồi dựng một trang web nhỏ để tập. Bốn chương ở giữa là bốn việc bạn sẽ tự tay làm: Chia, Giao, Nếm, Gộp. Bốn màu của bốn chữ ấy giữ nguyên suốt bài. Chương cuối giúp khi bị kẹt, gom lại điều cần nhớ, và cho bạn tự kiểm tra. Chỉ muốn đọc cho biết thì bỏ qua các trang cài đặt cũng được."
+    },
+    {
+      "title": "Hai trợ lý cùng sửa một trang thì rối",
+      "section": "Tóm tắt",
+      "chapter": "Nồi chè chung",
+      "layout": "flow",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "Dì nhắn: “Thêm bảng giá nhé”. Nhờ hai trợ lý, chọn bản đẹp",
+        "Tôi vừa viết xong!",
+        "Tôi vừa xóa để viết lại!",
+        "Làm sao cho cả hai cùng làm mà không giẫm chân nhau?"
+      ],
+      "notes": "Lan đang làm trang web cho quán chè của dì. Lan nhờ trợ lý AI trên máy tính viết giúp. Tối nay dì dặn thêm bảng giá. Lan nảy ra một ý: nhờ hai trợ lý cùng làm, rồi chọn bản đẹp hơn. Nhưng hai trợ lý cùng sửa một trang, người này vừa viết xong thì người kia xóa mất. Lan và quán chè là do bài đặt ra. Câu hỏi ở cuối trang là câu hỏi của cả bài. Bài trả lời bằng bốn việc: chia, giao, nếm, gộp. Orca là ứng dụng giúp làm bốn việc ấy trong một cửa sổ."
+    },
+    {
+      "title": "Chung một nồi thì hỏng nồi",
+      "section": "Hai người nêm một nồi chè",
+      "chapter": "Nồi chè chung",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Cùng sửa index.html: hỏng!",
+        "Mỗi agent một bếp",
+        "Agent: chương trình AI biết tự đọc tệp, sửa tệp và chạy lệnh trên máy của bạn."
+      ],
+      "notes": "Hãy hình dung hai đầu bếp đứng chung một nồi chè. Người thứ nhất cho thêm đường. Người thứ hai không biết, cũng cho thêm đường. Nồi chè hỏng, mà chẳng ai làm sai. Trang web của Lan cũng vậy: cả trang nằm trong một tệp tên index.html, và tệp ấy là nồi chè. Trợ lý mà Lan nhờ gọi là agent. Claude Code và Codex là hai agent viết mã quen tên. Cách gỡ rất đời thường: cho mỗi đầu bếp một nồi riêng. Nấu xong, ta nếm cả hai rồi mới bưng một nồi ra quán."
+    },
+    {
+      "title": "Bếp riêng ấy có tên là worktree",
+      "section": "Mỗi agent một bếp riêng",
+      "chapter": "Nồi chè chung",
+      "layout": "connection-diagram",
+      "tone": "dark",
+      "sources": [
+        "S9"
+      ],
+      "bullets": [
+        "Dự án quan-che, nhánh chính: main",
+        "Worktree 1: nhánh bang-gia-1. Worktree 2: nhánh bang-gia-2",
+        "Worktree: một thư mục khác trên máy, chứa một bản của dự án [S9]",
+        "Nhánh (branch): tên của một bản đang làm"
+      ],
+      "notes": "Nhìn hình từ trái sang phải. Bên trái là dự án của Lan. Từ đó tách ra hai thư mục, mỗi thư mục là một bếp có một agent riêng. Agent ở bếp này sửa tệp của bếp này, còn tệp ở bếp kia vẫn nguyên. Tên gọi của bếp riêng là worktree. Mỗi bếp có một nhánh, tức là một cái tên cho bản đang làm. Bản chính của trang nằm ở nhánh chính, thường tên là main. Đừng lo phải nhớ hết các từ này ngay, vì các trang sau sẽ dùng lại nhiều lần."
+    },
+    {
+      "title": "Bếp mới chỉ nhận những gì đã commit",
+      "section": "Mỗi agent một bếp riêng",
+      "chapter": "Nồi chè chung",
+      "layout": "flow",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Đã commit. Mới sửa, chưa commit",
+        "Bếp mới: chỉ có phần đã commit",
+        "Commit: một lần bấm lưu có ghi chú, như chụp ảnh nồi chè lúc này"
+      ],
+      "notes": "Worktree là tính năng của Git. Git là phần mềm miễn phí, ghi nhớ các lần sửa của một dự án. Mỗi lần commit giống như chụp một tấm ảnh nồi chè lúc này, kèm vài chữ ghi chú. Khi mở bếp mới, Git đưa tấm ảnh ấy sang. Bạn sửa mà chưa commit thì chưa có ảnh, nên bếp mới không có phần đó. Đây là chỗ người mới hay vấp nhất: tạo bếp mới rồi ngạc nhiên vì thiếu tệp. Vì vậy, ở phần thực hành, ta sẽ commit trang gốc trước rồi mới chia bếp."
+    },
+    {
+      "title": "Orca là người trông bếp",
+      "section": "Orca là người trông bếp",
+      "chapter": "Nồi chè chung",
+      "layout": "lookup-table",
+      "tone": "dark",
+      "sources": [
+        "S1",
+        "S3",
+        "S8"
+      ],
+      "bullets": [
+        "Vòng xoay: đang nấu, chờ",
+        "Dấu hỏi vàng: agent đang hỏi, bấm vào, trả lời",
+        "Chấm xanh: xong, vào nếm",
+        "Chấm đỏ: bị kẹt, vào xem báo lỗi",
+        "Orca miễn phí [S8], nhưng không kèm sẵn AI [S1]."
+      ],
+      "notes": "Không có Orca, bạn vẫn chia bếp được bằng cách gõ lệnh Git. Nhưng bạn phải mở nhiều cửa sổ và tự nhớ ai đang làm gì. Orca gom tất cả vào một cửa sổ. Cột bên trái của ứng dụng liệt kê các bếp, cạnh mỗi bếp có một dấu nhỏ. Bốn dấu trên trang này cho biết bếp nào đang chạy và bếp nào cần bạn. Orca miễn phí, có mã nguồn mở, chạy trên macOS, Windows và Linux. Nó không kèm sẵn AI, nên bạn phải dùng agent và tài khoản của chính mình."
+    },
+    {
+      "title": "Cần một gói Claude và cửa sổ terminal",
+      "section": "Chuẩn bị đồ nghề",
+      "chapter": "Đồ nghề",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "sources": [
+        "S11",
+        "S12",
+        "S17"
+      ],
+      "bullets": [
+        "1. Gói Claude trả phí: claude.com/pricing",
+        "Phải từ 18 tuổi [S17]. Nhỏ hơn thì nhờ người lớn đứng máy. Gói rẻ nhất có Claude Code là đủ. Hai agent hao lượt hơn [S12].",
+        "2. Terminal: cửa sổ để gõ lệnh",
+        "Windows: Start, gõ PowerShell, Enter. Mac: Cmd + phím cách, gõ Terminal, Enter",
+        "Thấy gì là đúng: con trỏ nhấp nháy"
+      ],
+      "notes": "Từ đây bạn làm thật, nên hãy mở bài trên máy tính để chép được các dòng lệnh. Bài dùng Claude Code làm agent, và Claude Code cần gói trả phí [S11]. Người đăng ký phải từ 18 tuổi [S17]. Bạn chưa đủ tuổi thì nhờ người lớn đứng máy bằng tài khoản của họ, còn bạn ngồi cạnh, cùng ra đề và cùng nếm. Terminal nghe lạ nhưng chỉ là một cửa sổ để gõ chữ: bạn gõ một dòng, bấm Enter, máy làm theo. Mở thử một lần cho quen, thấy con trỏ nhấp nháy là được. Cứ để cửa sổ ấy mở, trang sau sẽ dùng."
+    },
+    {
+      "title": "Cài Git, rồi cho Git biết tên bạn",
+      "section": "Chuẩn bị đồ nghề",
+      "chapter": "Đồ nghề",
+      "layout": "numbered-rows",
+      "tone": "dark",
+      "sources": [
+        "S10",
+        "S16"
+      ],
+      "bullets": [
+        "1. Windows: tải Setup ở git-scm.com/install/windows, mở ra, bấm tiếp cho đến hết, giữ nguyên mọi lựa chọn",
+        "2. Mở lại terminal, gõ: git --version",
+        "Thấy gì là đúng: hiện một số phiên bản",
+        "3. Gõ từng dòng, thay chữ trong dấu nháy: git config --global user.name \"Lan\"",
+        "git config --global user.email \"lan@example.com\"",
+        "Thấy gì là đúng: không hiện gì cả"
+      ],
+      "notes": "Trên Windows, tải bộ cài có chữ Setup ở đầu trang của Git. Mở ra, không cần đổi lựa chọn nào, cứ bấm nút đi tiếp cho đến hết [S16]. Trên Mac, nếu chưa có Git, máy sẽ hỏi có cài không [S10]; đồng ý, chờ cài xong rồi gõ lại lệnh. Cài xong phải đóng terminal rồi mở lại, vì cửa sổ cũ chưa biết có Git. Hai dòng ở bước 3 cho Git biết tên và email để ghi vào mỗi lần commit. Giữ nguyên dấu nháy, chỉ thay chữ bên trong. Không hiện gì cả nghĩa là máy đã nhận, không phải là hỏng."
+    },
+    {
+      "title": "Cài Claude Code rồi đăng nhập",
+      "section": "Chuẩn bị đồ nghề",
+      "chapter": "Đồ nghề",
+      "layout": "flow",
+      "tone": "light",
+      "sources": [
+        "S16"
+      ],
+      "bullets": [
+        "1. Dán dòng của máy bạn, bấm Enter. Windows: irm https://claude.ai/install.ps1 | iex",
+        "Mac, Linux: curl -fsSL https://claude.ai/install.sh | bash",
+        "Thấy gì là đúng: chờ một lúc, hiện “Claude Code successfully installed!”",
+        "2. Mở terminal mới, gõ: claude. 3. Đăng nhập",
+        "Thấy gì là đúng: có ô để gõ câu hỏi. Gõ /exit để thoát."
+      ],
+      "notes": "Chỉ dán một trong hai dòng, tùy máy bạn là Windows hay Mac. Trên Windows, dán vào PowerShell. Bấm Enter xong, máy im lặng một lúc, cứ chờ. Hiện câu báo cài thành công là xong. Sau đó mở terminal mới và gõ claude. Máy có thể hỏi vài câu, như màu giao diện hay có tin thư mục này không; cứ giữ lựa chọn có sẵn và bấm Enter. Rồi trình duyệt mở ra để bạn đăng nhập bằng tài khoản đã tạo. Thấy ô để gõ câu hỏi là agent đã sẵn sàng. Máy báo không nhận ra lệnh claude thì xem ghi chú ở trang “Bị kẹt? Tìm ở đây”."
+    },
+    {
+      "title": "Cài Orca rồi chọn Claude Code",
+      "section": "Chuẩn bị đồ nghề",
+      "chapter": "Đồ nghề",
+      "layout": "numbered-rows",
+      "tone": "dark",
+      "sources": [
+        "S5"
+      ],
+      "bullets": [
+        "1. Tải và cài: orca.dev/download",
+        "2. Chọn agent: Claude Code",
+        "3. Chọn kiểu: Chat",
+        "4. Tắt Yolo mode. Yolo: làm mà không hỏi",
+        "Thấy gì là đúng: có nút Add project",
+        "Tên nút theo tài liệu ngày 29/12/2026, người viết chưa bấm thử. Khác tên? Tìm nút có nghĩa gần nhất."
+      ],
+      "notes": "Vào trang tải của Orca, chọn bản cho máy của bạn, mở tệp vừa tải và cài. Lần đầu mở, Orca hỏi bạn dùng agent nào. Chọn Claude Code, kiểu Chat, để nói chuyện với agent như nhắn tin. Thấy Yolo mode thì tắt đi, vì đó là chế độ cho agent làm mà không hỏi. Các cửa sổ trong bài đều là hình phác, không phải ảnh chụp. Tên nút lấy từ tài liệu và mã nguồn Orca ngày 29/12/2026, người viết chưa bấm thử. Nút trên máy bạn khác tên thì tìm nút có nghĩa gần nhất."
+    },
+    {
+      "title": "Bắt agent phải hỏi bạn trước",
+      "section": "Dựng trang gốc",
+      "chapter": "Đồ nghề",
+      "layout": "one-highlighted-sentence",
+      "tone": "light",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "1. Settings → 2. Agents → Permissions → 3. Ask for approval, hỏi tôi trước",
+        "Bản Orca cũ ghi là Manual.",
+        "Thấy gì là đúng: hiện đúng chữ vừa chọn",
+        "Mới cài, agent chạy lệnh không cần hỏi, và với tới được tệp khác trên máy [S4]."
+      ],
+      "notes": "Đây là bước an toàn quan trọng nhất, nên làm trước khi nhờ agent bất cứ việc gì. Lúc mới cài, Orca cho agent chạy lệnh mà không cần hỏi. Bếp riêng chỉ tách các bản sửa, còn agent vẫn với tới được tệp khác trên máy. Mở Settings ở cột trái, chọn Agents, tìm mục Permissions rồi chọn Ask for approval. Từ đó, agent muốn sửa tệp hay chạy lệnh đều dừng lại hỏi bạn. Hơi mất công bấm, nhưng bạn biết nó đang làm gì. Bản Orca cũ hơn dùng chữ Manual cho cùng ý này."
+    },
+    {
+      "title": "Tạo dự án mới tên là quan-che",
+      "section": "Dựng trang gốc",
+      "chapter": "Đồ nghề",
+      "layout": "flow",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "1. Add project",
+        "2. Create new project",
+        "3. Name: quan-che. Git repository (giữ nguyên)",
+        "4. Create project",
+        "Thấy gì là đúng: cột trái có quan-che. Dòng có ngôi nhà là bếp chính (primary)."
+      ],
+      "notes": "Bạn chưa có trang web như Lan, nên ta làm một trang mới. Nút Add project nằm ở đầu cột trái. Bấm vào đó, chọn Create new project, rồi gõ tên quan-che, viết liền không dấu. Mục Git repository để nguyên, vì ta cần Git để chia bếp. Bấm Create project, cột trái sẽ hiện quan-che. Bên dưới có một dòng mang hình ngôi nhà, hoặc chữ primary. Ta gọi dòng ấy là bếp chính, và sẽ quay lại đó khi gộp. Máy báo thiếu Git author identity thì làm lại hai lệnh git config ở phần chuẩn bị."
+    },
+    {
+      "title": "Dán đề đầu tiên cho agent",
+      "section": "Dựng trang gốc",
+      "chapter": "Đồ nghề",
+      "layout": "numbered-rows",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "1. Bếp chính. 2. Dấu +. 3. Claude Code",
+        "4. Tạo một tệp index.html: trang giới thiệu quán chè Cô Ba. Có tên quán, địa chỉ và giờ mở cửa, bịa cũng được. Chỉ dùng một tệp, chữ tiếng Việt có dấu.",
+        "5. Phím Enter",
+        "Thấy gì là đúng: agent dừng lại hỏi bạn"
+      ],
+      "notes": "Cửa sổ Orca có ba phần. Cột trái là các bếp, ở giữa là chỗ nói chuyện với agent, cột phải là các tệp. Bấm vào bếp chính trước, để agent làm đúng chỗ. Dấu cộng nằm trên thanh thẻ ở giữa; bấm vào đó rồi chọn Claude Code. Chép nguyên văn đề trong khung xanh, dán vào ô chat rồi bấm Enter. Địa chỉ và giờ mở cửa cho agent bịa cũng được, vì đây chỉ là trang để tập. Agent sẽ dừng lại hỏi trước khi tạo tệp; trang sau nói cách trả lời."
+    },
+    {
+      "title": "Agent hỏi: Allow hay Deny?",
+      "section": "Dựng trang gốc",
+      "chapter": "Đồ nghề",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "Tạo hay sửa index.html: Allow, cho phép",
+        "Xóa, đụng tệp khác, lệnh bạn không hiểu: Deny, từ chối, hỏi vì sao; ổn thì cho làm lại",
+        "Đừng bấm Allow for this session. Từ đó nó thôi hỏi bạn.",
+        "Thấy gì là đúng: cột phải có tệp index.html"
+      ],
+      "notes": "Mỗi lần agent dừng lại hỏi, hãy nhìn xem nó muốn làm gì với tệp nào. Đề của ta chỉ cần một tệp index.html, nên nó xin tạo hay sửa tệp ấy thì bấm Allow. Nó xin xóa, hay đụng tới tệp khác, thì bấm Deny rồi gõ hỏi nó vì sao cần làm vậy. Gặp lệnh bạn không hiểu cũng bấm Deny, rồi hỏi lệnh ấy làm gì; nghe ổn thì bảo nó làm lại và bấm Allow. Có một nút dễ bấm nhầm là Allow for this session. Bấm nút đó thì agent thôi hỏi trong suốt lần làm việc này. Làm xong, cột bên phải có tệp index.html. Cách chọn này dùng lại y nguyên ở các bước sau."
+    },
+    {
+      "title": "Commit để bếp mới có trang này",
+      "section": "Dựng trang gốc",
+      "chapter": "Đồ nghề",
+      "layout": "flow",
+      "tone": "light",
+      "sources": [
+        "S7"
+      ],
+      "bullets": [
+        "1. Cột phải: Explorer. Bấm chuột phải vào tệp index.html để xem trang: Open in Orca Browser",
+        "2. Source Control. 3. Stage All: chọn hết",
+        "4. Ghi chú “Trang đầu tiên”",
+        "5. Commit",
+        "Thấy gì là đúng: trang quán hiện ra. Commit xong, danh sách trống"
+      ],
+      "notes": "Trước hết xem trang vừa làm: bấm chuột phải vào index.html ở cột phải, chọn Open in Orca Browser, trang của quán sẽ hiện ra. Sau đó commit, tức là chụp ảnh nồi chè. Các tệp nằm ở mục Explorer của cột phải. Source Control ở cột phải là nơi quản lý các lần sửa. Stage All là chọn mọi tệp vừa sửa. Gõ ghi chú Trang đầu tiên rồi bấm Commit. Danh sách thay đổi trống trở lại nghĩa là đã lưu xong. Đừng bỏ qua trang này: chưa commit thì hai bếp mới ở bước sau sẽ không có index.html."
+    },
+    {
+      "title": "Bước 1: Chia thành hai bếp",
+      "section": "Bước 1: Chia bếp",
+      "chapter": "Chia",
+      "layout": "numbered-rows",
+      "tone": "dark",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "1. Dấu + cạnh tên quan-che",
+        "2. Tên bếp: bang-gia-1",
+        "3. Claude Code",
+        "4. Create",
+        "Làm lại với bang-gia-2",
+        "Thấy gì là đúng: bấm dòng mới, mở Explorer: có index.html"
+      ],
+      "notes": "Bắt đầu bốn bước chính. Lần này bấm dấu cộng cạnh tên quan-che ở cột trái, không phải dấu cộng trên thanh thẻ ở giữa. Gõ tên bếp, chọn agent là Claude Code, bấm Create. Làm lại y như vậy cho bếp thứ hai, chỉ đổi số 1 thành số 2. Cột trái giờ có thêm hai dòng. Mỗi dòng là một bếp, có thư mục riêng và nhánh riêng, và cả hai đều bắt đầu từ trang gốc bạn vừa commit. Bấm vào từng dòng, rồi bấm Explorer ở cột phải để thấy các tệp. Cột phải đang mở Source Control thì chưa thấy tệp. Thiếu index.html thì về bếp chính commit rồi tạo lại bếp."
+    },
+    {
+      "title": "Bước 2: Giao cùng một đề",
+      "section": "Bước 2: Giao cùng một đề",
+      "chapter": "Giao",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Đề bài, dán y hệt vào hai bếp: làm gì, ở tệp nào, không đụng vào đâu",
+        "Thêm bảng giá 5 món chè vào index.html, giá bịa cũng được. Chữ to, dễ đọc trên điện thoại. Không sửa các phần khác. Đừng commit, để tôi xem trước.",
+        "Vòng xoay: chờ. Dấu hỏi vàng, sửa index.html: bấm Allow",
+        "Thấy gì là đúng: cả hai có chấm xanh: sang bước 3"
+      ],
+      "notes": "Bấm vào bang-gia-1, dán đề, bấm Enter. Rồi bấm vào bang-gia-2 và dán đúng đề ấy. Đề giống nhau thì mới so được hai bản. Một đề tốt nói rõ ba điều: làm gì, làm ở tệp nào, và không được đụng vào đâu. Câu cuối dặn agent đừng commit, để bạn nếm trước. Trong lúc chờ, nhìn cột trái. Vòng xoay là đang làm. Dấu hỏi vàng là agent cần bạn: bấm vào, đọc câu hỏi, rồi chọn Allow hay Deny như đã học. Khi cả hai cùng có chấm xanh, bạn sang bước 3."
+    },
+    {
+      "title": "Bước 3: “Xong” rồi vẫn phải nếm",
+      "section": "Bước 3: Nếm rồi chọn",
+      "chapter": "Nếm",
+      "layout": "flow",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "1. Mở Explorer, bấm chuột phải vào index.html, chọn Open in Orca Browser",
+        "2. Kéo khung hẹp lại: cỡ điện thoại",
+        "Chưa vừa miệng? Bấm thẻ Claude Code, gõ “chữ to hơn nữa”. Chờ chấm xanh, rồi nếm lại."
+      ],
+      "notes": "Agent nói xong chưa có nghĩa là làm đúng. Vào từng bếp, mở index.html bằng Open in Orca Browser và nhìn thật kỹ. Kéo khung xem cho hẹp lại để thử cỡ màn hình điện thoại, vì đề bài dặn phải dễ đọc trên điện thoại. Hai trang trong hình chỉ minh họa hai kiểu trình bày khác nhau: một bản xếp hàng, một bản xếp ô. Bản trên máy bạn sẽ khác. Chưa vừa miệng thì vẫn ở đúng bếp ấy, bấm lại thẻ Claude Code ở giữa rồi gõ, chờ chấm xanh rồi nếm lại. Nhờ sửa mấy lần cũng được."
+    },
+    {
+      "title": "Nếm chỗ đã sửa bằng ba câu hỏi",
+      "section": "Bước 3: Nếm rồi chọn",
+      "chapter": "Nếm",
+      "layout": "numbered-rows",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Source Control → View all",
+        "+ dòng thêm, − dòng bị bỏ",
+        "Đủ 5 món và giá không?",
+        "Có phần nào bị sửa ngoài ý muốn không?",
+        "Có tệp lạ nào không?",
+        "Xem ở cả hai bếp. Không cần hiểu từng dòng."
+      ],
+      "notes": "Nhìn trang bằng mắt chưa đủ, vì agent có thể đã sửa chỗ khác mà bạn không để ý. Mở Source Control, bấm View all, nghĩa là xem tất cả. Orca cho thấy dòng nào được thêm và dòng nào bị bỏ. Đừng sợ các dòng mã lạ, bạn chỉ cần hỏi ba câu trên trang này. Ví dụ, địa chỉ quán tự nhiên bị đổi là một chỗ bị sửa ngoài ý muốn. Làm như vậy cho cả hai bếp rồi chọn một bản. Trong bài, giả sử Lan thích bản ở bang-gia-2."
+    },
+    {
+      "title": "Bước 4: Commit bản chọn, về bếp chính",
+      "section": "Bước 4: Gộp rồi dọn",
+      "chapter": "Gộp",
+      "layout": "flow",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "Bếp bang-gia-2: mở Source Control, 1. Stage All",
+        "2. Ghi chú “Thêm bảng giá”. 3. Commit",
+        "4. Bếp chính",
+        "5. Dấu +. 6. New Terminal",
+        "Thấy gì là đúng: sau nút 3, danh sách trống. Sau nút 6, có chỗ gõ lệnh"
+      ],
+      "notes": "Gộp, tiếng Anh là merge, là đưa bản được chọn vào trang chính. Muốn gộp, bản ấy phải được commit trước. Vào bếp bang-gia-2, mở Source Control, bấm Stage All, gõ ghi chú Thêm bảng giá, rồi bấm Commit. Danh sách thay đổi trống trở lại là được. Sau đó bấm về bếp chính, dòng có hình ngôi nhà. Bấm dấu cộng trên thanh thẻ, lần này chọn New Terminal thay vì Claude Code. Một ô gõ lệnh hiện ra ngay trong Orca. Nếu bạn chọn bản kia, hãy đổi số 2 thành số 1 ở mọi chỗ."
+    },
+    {
+      "title": "Gộp: tìm tên nhánh, rồi gõ lệnh",
+      "section": "Bước 4: Gộp rồi dọn",
+      "chapter": "Gộp",
+      "layout": "layers",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "1. git branch",
+        "Dấu + không thuộc về tên. Tìm bang-gia-2, chép cả phần lan/ ở trước: lan/bang-gia-2",
+        "Dấu * chỉ nơi bạn đứng: phải là main hoặc master",
+        "2. git merge TEN-NHANH. Thay TEN-NHANH bằng tên ấy",
+        "Lan gõ: git merge lan/bang-gia-2",
+        "Thấy gì là đúng: hiện Fast-forward và index.html"
+      ],
+      "notes": "Gõ lệnh git branch trước, máy hiện danh sách tên các nhánh. Dấu sao chỉ nơi bạn đang đứng, và nó phải nằm cạnh main hoặc master. Nếu không, bạn đang ở nhầm bếp, hãy bấm về bếp chính rồi mở lại terminal. Tiếp theo, tìm tên có chữ bang-gia-2. Có máy hiện thêm tên bạn ở trước, như lan rồi dấu gạch chéo; chép cả phần đó. Dấu cộng ở đầu dòng thì không chép. Cuối cùng gõ git merge, một dấu cách, rồi tên nhánh. Mở lại index.html ở bếp chính, bảng giá đã nằm trong trang của quán."
+    },
+    {
+      "title": "Dọn bếp: xóa hai bếp phụ",
+      "section": "Bước 4: Gộp rồi dọn",
+      "chapter": "Gộp",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "1. Bếp chính: mở index.html, có giá?",
+        "2. Bấm chuột phải vào tên bếp. 3. Delete rồi đồng ý xóa",
+        "Báo will be lost: phần chưa commit sẽ mất.",
+        "Bếp chính: đã có bảng giá",
+        "Thấy gì là đúng: cột trái chỉ còn bếp chính"
+      ],
+      "notes": "Chỉ dọn khi đã mở lại trang ở bếp chính và thấy bảng giá. Bấm chuột phải vào bang-gia-1, chọn mục xóa. Bếp này chưa commit, nên Orca báo phần chưa commit sẽ mất. Bạn chắc chắn bỏ bản ấy thì đồng ý xóa. Làm tương tự với bang-gia-2. Phần đã gộp vẫn nằm yên trong bếp chính, xóa bếp phụ không làm mất nó. Vậy là xong một vòng: chia, giao, nếm, gộp. Trang này mới ở trên máy bạn. Đưa lên mạng cho khách xem là một việc khác, bài này không làm."
+    },
+    {
+      "title": "Bị kẹt? Tìm ở đây",
+      "section": "Khi bị kẹt",
+      "chapter": "Nhìn lại",
+      "layout": "lookup-table",
+      "tone": "light",
+      "sources": [
+        "S1",
+        "S16"
+      ],
+      "bullets": [
+        "claude, git không nhận ra lệnh: mở terminal mới, gõ lại. Vẫn lỗi: git thì cài lại, claude thì chép lệnh sửa ở ghi chú trang này [S16]",
+        "Orca không hiện Claude Code: Settings → Agents → Refresh [S1]",
+        "Git author identity: làm lại hai lệnh git config. Agent báo hết lượt dùng: chờ đến giờ nó báo, làm tiếp",
+        "Bếp mới không có index.html: mở Explorer, vẫn thiếu thì commit, chia lại. Dấu * không cạnh main, master: bấm lại hình ngôi nhà, New Terminal",
+        "not something we can merge: chép lại tên từ git branch. Already up to date: commit ở bếp được chọn, gộp lại",
+        "Vẫn kẹt? Dán nguyên câu lỗi, hỏi agent hoặc claude.ai."
+      ],
+      "notes": "Báo lỗi trông đáng sợ, nhưng thường chỉ cần tìm đúng vài chữ quen. So câu trên máy bạn với cột trái, rồi làm theo cột phải. Lỗi không có trong bảng thì chép nguyên câu, dán cho agent và hỏi nghĩa là gì.\n\nGõ claude vẫn lỗi dù đã mở terminal mới: máy chưa biết tìm claude ở đâu. Dán lệnh dưới đây, bấm Enter, đóng terminal, mở cái mới, gõ claude. Máy không hiện gì cả là bình thường [S16].\n\nWindows, dán cả hai dòng vào PowerShell:\n$currentPath = [Environment]::GetEnvironmentVariable('PATH', 'User')\n[Environment]::SetEnvironmentVariable('PATH', (\"$currentPath;$env:USERPROFILE\\.local\\bin\" -replace ';+', ';').TrimStart(';'), 'User')\n\nMac:\necho 'export PATH=\"$HOME/.local/bin:$PATH\"' >> ~/.zshrc"
+    },
+    {
+      "title": "Khi nào nên dùng nhiều agent?",
+      "section": "Khi nào nên dùng",
+      "chapter": "Nhìn lại",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "sources": [],
+      "bullets": [
+        "Nên dùng: muốn có vài bản để chọn. Có nhiều việc tách rời nhau",
+        "Đừng dùng: việc quá nhỏ (chữ sai). Việc sau phải chờ việc trước",
+        "Ba nồi, một người nếm",
+        "Bắt đầu với hai agent. Thêm agent: hao lượt, nếm nhiều hơn."
+      ],
+      "notes": "Nên dùng khi bạn muốn có vài bản để chọn, như bảng giá của Lan. Cũng nên dùng khi có nhiều việc tách rời nhau, ví dụ một agent làm trang thực đơn, một agent làm trang bản đồ. Đừng dùng khi việc quá nhỏ, như sửa một chữ sai. Cũng đừng dùng khi việc sau phải chờ việc trước. Bắt đầu với hai agent là vừa. Thêm agent thì hao thêm lượt dùng. Ba agent nấu cùng lúc, nhưng người nếm vẫn chỉ có một mình bạn."
+    },
+    {
+      "title": "Bốn chữ cần nhớ",
+      "section": "Điều cần nhớ",
+      "chapter": "Nhìn lại",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "sources": [],
+      "bullets": [
+        "Chia: mỗi agent một worktree. Giao: cùng một đề, nói rõ chỗ không được đụng",
+        "Nếm: tự xem, vì “xong” chưa chắc đã đúng",
+        "Gộp: commit bản chọn, gộp, rồi dọn",
+        "Luôn để agent hỏi trước khi làm. Bếp riêng không phải két sắt."
+      ],
+      "notes": "Che phần chữ nhỏ lại và thử kể bốn chữ theo hình. Chia: mỗi agent một worktree, và nhớ commit trang gốc trước, nếu không bếp mới sẽ thiếu tệp. Giao: cùng một đề cho cả hai, nói rõ chỗ không được đụng. Nếm: agent nói xong chưa chắc đã đúng, nên tự mình xem. Gộp: commit bản được chọn, gộp vào nhánh chính, rồi dọn bếp. Dải màu hồng là lời dặn đi kèm cả bốn bước: luôn để agent hỏi trước khi làm. Bếp riêng chỉ tách các bản sửa, chứ không khóa được tệp khác trên máy."
+    },
+    {
+      "title": "Tự kiểm tra: che cột phải lại",
+      "section": "Tự kiểm tra",
+      "chapter": "Nhìn lại",
+      "layout": "numbered-rows",
+      "tone": "dark",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "Vì sao hai agent không nên làm chung thư mục? Chúng sửa cùng một tệp, dễ đè lên nhau.",
+        "Quên commit, bếp mới có phần vừa sửa không? Không. Chỉ nhận phần đã commit.",
+        "Có worktree rồi, để agent tự do chạy lệnh nhé? Chưa. Nó vẫn với tới tệp khác [S4].",
+        "Thử thách: làm lại bốn bước, không nhìn bài. Đề: “Thêm nút gọi điện cho quán”."
+      ],
+      "notes": "Dùng tay hoặc một tờ giấy che cột bên phải, đọc từng câu hỏi rồi tự trả lời. Câu một nhớ lại hai người nêm chung một nồi chè. Câu hai nhớ lại tấm ảnh: chưa chụp thì không có gì để đưa sang bếp mới. Câu ba nhớ lại két sắt: worktree chỉ tách các bản sửa. Trả lời sai câu nào thì mở lại trang ấy, không sao cả. Thử thách ở cuối mới là bài kiểm tra thật. Làm được một lần không nhìn bài là bạn đã nắm bốn bước."
+    },
+    {
+      "title": "Đọc thêm: dùng lâu sẽ gặp",
+      "section": "Đọc thêm",
+      "chapter": "Nhìn lại",
+      "layout": "card-grid",
+      "tone": "light",
+      "sources": [
+        "S2",
+        "S9",
+        "S15"
+      ],
+      "bullets": [
+        "Lệnh gộp báo CONFLICT: hai bản sửa cùng một chỗ. Quay lại: git merge --abort",
+        "Chia bếp không cần Orca: gõ trong thư mục dự án [S9]: git worktree add ../bang-gia-3",
+        "Tệp mật khẩu .env: không tự sang bếp mới. Ghi tên vào tệp .worktreeinclude [S2]",
+        "Dữ liệu sử dụng: Orca có thu thập cách dùng [S15]. Tắt: Settings → Privacy & security"
+      ],
+      "notes": "Trang này dành cho ai muốn đi sâu, bỏ qua cũng không sao. CONFLICT nghĩa là hai bản sửa cùng một chỗ; lệnh trên thẻ đưa bạn về lúc trước khi gộp. Lệnh git worktree add tạo một thư mục cạnh dự án, kèm một nhánh cùng tên. Tệp .env ở dự án thật thường chứa mật khẩu và được dặn Git bỏ qua, nên bếp mới sẽ thiếu nó. Về dữ liệu, nhóm làm Orca nói là không lấy nội dung tệp hay câu bạn gõ. Bài viết còn nói thêm về GitHub, xem từ điện thoại, góp ý từng dòng và cách trả tiền theo lượng dùng."
+    },
+    {
+      "title": "Nguồn tham khảo",
+      "section": "Nguồn tham khảo",
+      "chapter": "Nguồn tham khảo",
+      "layout": "references",
+      "tone": "dark",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "bullets": [
+        "S1: Orca, Your first 3-agent session, 2026",
+        "S2: Orca, Worktrees, 2026",
+        "S3: Orca, Agents & sessions, 2026",
+        "S4: Orca, Supported agents, 2026",
+        "S5: Orca, Install, 2026",
+        "S6: Orca, Annotate AI Diff, 2026",
+        "S7: Orca, Commit & push from Orca, 2026",
+        "S8: stablyai, Orca trên GitHub, 2026",
+        "S9: Git, git-worktree, tài liệu chính thức",
+        "S10: Chacon và Straub, Pro Git: cài Git",
+        "S11: Anthropic, Claude Code Quickstart, 2026",
+        "S12: Anthropic, Manage costs, 2026",
+        "S13: Anthropic, Run parallel sessions, 2026",
+        "S14: Orca, Race three agents, 2026",
+        "S15: Orca, Privacy & Telemetry, 2026",
+        "S16: Anthropic, Terminal guide, 2026",
+        "S17: Anthropic, Consumer Terms: Minimum age"
+      ],
+      "notes": "Bấm vào tên nguồn để mở trang gốc và tự kiểm lại. Màu của ô số cho biết nguồn từ đâu. Màu cát là tài liệu và mã nguồn của Orca. Màu xám là tài liệu về Git. Màu tím là tài liệu của Anthropic, công ty làm Claude Code. Phần lớn các trang viết bằng tiếng Anh. Phần về Orca lấy từ chính nhóm làm Orca, nên hãy đọc như lời giới thiệu của người bán hàng: hữu ích, nhưng không phải đánh giá độc lập. Ứng dụng thay đổi nhanh, nên nội dung trang có thể khác lúc bài được viết."
+    }
+  ]
+}

@@ -78,6 +78,7 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | A05 | viết | `claude/inspiring-pasteur-dbcrcc` | session_01CcCX9rbu… (điều phối) | xong | 2026-12-28 |
 | A06 | viết | `claude/eager-volta-t1di75` | session_01CcCX9nUx… | xong | 2026-12-29 |
 | F04 | viết | `claude/adoring-einstein-gcvk8v` | session_01CcCX9nEw… | xong | 2026-12-29 |
+| L23 | viết | `claude/cool-lovelace-ibj24x` | session_01CcCX9o6v… | xong | 2026-12-29 |
 | F05 | viết | `claude/adoring-einstein-gcvk8v` | session_01CcCX9nEw… | xong | 2026-12-29 |
 | F06 | viết | `claude/adoring-einstein-gcvk8v` | session_01CcCX9nEw… | xong | 2026-12-30 |
 | F07 | viết | `claude/adoring-einstein-gcvk8v` | session_01CcCX9nEw… | xong | 2026-12-30 |

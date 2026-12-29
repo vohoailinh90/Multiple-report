@@ -1,0 +1,10 @@
+P='PAGE';update(P,{background:DK});
+Z(96,70,800,44,'Kỹ thuật · Bài L23',32,NE);
+T(96,126,980,290,'Orca: chạy nhiều agent\ncoding song song, mỗi\nagent một worktree',74,W,{f:1});
+Z(96,446,960,190,'Hai người cùng nêm một nồi chè\nthì hỏng nồi. Vậy làm sao cho\nnhiều trợ lý AI cùng làm một việc?',46,NE);
+[['CHIA',CH],['GIAO',GI],['NẾM',NE],['GỘP',GO]].forEach(([t,c],i)=>B(96+i*236,700,212,110,c,t,50,I,{r:16,sh:8,sc:'#0A121A'}));
+T(96,850,1000,90,'Cho người chưa từng viết mã. Muốn làm theo, cần máy tính\ncó mạng và một gói Claude trả phí (đăng ký từ 18 tuổi).',32,W);
+KI(1130,90,330,400,'Bếp 1',CH,A1,{m:2});KI(1494,90,330,400,'Bếp 2',CH,A2,{m:2,p:'#5E8C3A'});
+AR(1295,506,1390,586,GO,16);AR(1659,506,1564,586,GO,16);
+R(1130,612,694,320,'#FFE6BF');LA(1300,930,.72,{r:[126,-170]});L(1391,808,1480,790,'#B9C3CE',12);R(1130,852,694,80,GOI,{r:14});NO(1550,866,190,'#8E3B46');
+R(1130,612,694,62,GO,{r:14});D(1130,612,694,62,'Bếp chính',36);

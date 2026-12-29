@@ -1,0 +1,3 @@
+Q(22,5,0,'Ba điều hay hiểu lầm','[S8]');
+[['“Libido chỉ là\nham muốn tình dục.”','Lúc đầu gần như vậy. Về sau gồm\ncả yêu mình và gắn bó nói chung.'],['“Freud nói ai cũng\nmuốn chết.”','Ông đoán về một sức kéo ngầm\nvề chỗ yên, không về ý muốn chết.'],['“Freud gọi nó\nlà Thanatos.”','Người khác đưa vào. Ông chỉ nói khi\ntrò chuyện, không dùng khi viết [S8].']].forEach(([a,b],i)=>{const y=190+i*250;R(96,y,800,230,'#FFE0D6',{r:28});X2(170,y+115,28,12);Z(230,y,650,230,a,46);AR(902,y+115,955,y+115,I,12);R(976,y,848,230,W,{r:28});Z(1006,y,660,230,b,36)});
+tim(1750,306,90);da(1725,590,80);fr(1752,910,.5,{});

@@ -190,6 +190,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Đọc tiếp:**
 
+- [Libido, Eros và xung năng chết theo Freud: gắn lại và gỡ ra](../F11/lesson.md)
 - [Giấc mơ theo Freud: chiếc vali đóng trong đêm](../F09/lesson.md)
 - [Dồn nén và ký ức theo Freud: vị khách bị đẩy ra cửa](../F06/lesson.md)
 

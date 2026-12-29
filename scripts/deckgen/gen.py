@@ -592,7 +592,7 @@ def cover(lid, d, o, total):
     elif mot == "feed":
         out.append('<repeat count="5" as="i"><rectangle x="{1250+i*24}" y="{90+i*130}" width="540" height="100" corner-radius="24" fill="#1E212B" stroke="#2C3040" stroke-width="3" opacity="0.55"/></repeat>')
     out.append(f'<text x="{M}" y="96" width="1200" height="40" font-weight="700" font-size="28" letter-spacing="6" color="{p["sub"]}" max-lines="1">{x(o.get("topic_label", d["subtitle"]).upper())}</text>')
-    out.append(f'<text x="{M}" y="170" width="1500" height="400" font-family="Bricolage Grotesque" font-weight="800" font-size="108" color="{p["ink"]}" line-height="1.04" max-lines="4" vertical-align="top">{x(d["title"])}</text>')
+    out.append(f'<text x="{M}" y="170" width="1500" height="400" font-family="Bricolage Grotesque" font-weight="800" font-size="{fit(d["title"], 1500, 400, 108, 1.04, 72, 0.58)}" color="{p["ink"]}" line-height="1.04" max-lines="4" vertical-align="top">{x(d["title"])}</text>')
     if o.get("question"):
         out.append(f'<text x="{M}" y="590" width="1400" height="120" font-weight="600" font-size="44" color="{p["acc"][(n) % 4]}" line-height="1.2" max-lines="2">{x(o["question"])}</text>')
     cards = o.get("cards", [])

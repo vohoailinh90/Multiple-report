@@ -209,7 +209,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 - [Xung đột nội tâm và phòng vệ theo Freud: chiếc tủ và tay áo](../F05/lesson.md)
 - [Ý thức, tiền ý thức và vô thức](../F02/lesson.md)
-- [Các giai đoạn phát triển tâm tính dục](../../psychology-knowledge/01-Sigmund-Freud/lessons/07-psychosexual-development.md)
+- [Các giai đoạn tâm tính dục theo Freud: đoàn người và những trạm dừng](../F07/lesson.md)
 
 ## Lưu ý
 

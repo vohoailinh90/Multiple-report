@@ -1,0 +1,48 @@
+{
+  "id": "F04",
+  "title": "Khoái cảm và thực tại theo Freud: đường thẳng và đường vòng",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Đường thẳng: sướng ngay, né khó chịu",
+    "Cú hụt: mơ thấy no mà bụng vẫn đói",
+    "Đường vòng: chậm hơn mà chắc hơn",
+    "Nghĩ là đi thử",
+    "Khu vườn giữ lại",
+    "Khi đường vòng không đáng đi",
+    "Thử với một chuyện khác",
+    "Cách nhìn này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.freudedition.net/node/41559",
+    "https://www.gutenberg.org/files/76031/76031-h/76031-h.htm",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730121/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6050075/"
+  ],
+  "key_terms": ["nguyên tắc khoái cảm", "nguyên tắc thực tại", "đường vòng", "tưởng tượng"],
+  "min_words": 2000,
+  "max_words": 3500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Cú hụt: mơ thấy no mà bụng vẫn đói",
+    "Thử với một chuyện khác",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [80, 200],
+  "language": "vi",
+  "slides": {"min": 22, "max": 28}
+}

@@ -10,7 +10,7 @@ date: 2026-12-29
 
 Lan đang làm trang web cho quán chè của dì. Lan không rành viết mã. Lan nhờ trợ lý AI trên máy tính viết giúp.
 
-Tối nay dì dặn: "Thêm bảng giá nhé". Lan nảy ra một ý: nhờ hai trợ lý cùng làm, rồi chọn bản đẹp hơn. Nhưng hai trợ lý cùng sửa một trang. Người này vừa viết xong, người kia xóa mất.
+Tối nay dì dặn: "Thêm bảng giá nhé". Lan nảy ra một ý: nhờ hai trợ lý cùng làm, rồi chọn bản đẹp hơn. Nhưng hai trợ lý cùng sửa một trang. Người này vừa viết xong, người kia xóa mất. (Lan và quán chè là do bài đặt ra.)
 
 Làm sao cho cả hai cùng làm mà không giẫm chân nhau?
 
@@ -21,7 +21,7 @@ Bài này trả lời bằng bốn việc, và bạn sẽ tự tay làm cả b�
 - **Nếm:** xem từng bản, chọn một.
 - **Gộp:** đưa bản được chọn vào trang chính.
 
-Orca là ứng dụng giúp làm bốn việc ấy trong một cửa sổ. Muốn làm theo, bạn cần một máy tính có mạng và một gói Claude trả phí. Người đăng ký phải từ 18 tuổi [S17], nên bạn nhỏ hơn thì cần người lớn làm cùng. Chỉ đọc cho biết cũng được. Lan và quán chè là do bài đặt ra.
+Orca là ứng dụng giúp làm bốn việc ấy trong một cửa sổ. Muốn làm theo, bạn cần một máy tính có mạng và một gói Claude trả phí. Người đăng ký phải từ 18 tuổi [S17], nên bạn nhỏ hơn thì cần người lớn làm cùng. Chỉ đọc cho biết cũng được.
 
 ## Hai người nêm một nồi chè
 
@@ -40,7 +40,7 @@ Chỗ làm riêng ấy có tên là **worktree**. Đó là một thư mục khá
 Worktree là tính năng của Git. Git là phần mềm miễn phí, ghi nhớ các lần sửa của một dự án. Bạn cần biết thêm hai từ của Git:
 
 - **Commit:** một lần bấm lưu có ghi chú, như chụp ảnh nồi chè lúc này.
-- **Nhánh** (branch): tên của bản đang nấu trong bếp. Worktree là căn bếp, nhánh là tên gọi của bản ấy.
+- **Nhánh** (branch): tên của bản đang làm trong một bếp. Lúc gộp, bạn gọi đúng tên này.
 
 Bản chính của trang nằm ở nhánh chính, thường tên là `main`.
 
@@ -65,9 +65,9 @@ Orca miễn phí và có mã nguồn mở, chạy trên macOS, Windows và Linux
 
 Từ đây bạn làm thật. Hãy mở bài này **trên máy tính** để chép được các dòng lệnh. Tên nút trong bài lấy từ tài liệu và mã nguồn Orca ngày 29/12/2026, người viết chưa bấm thử. Nút trên máy bạn khác tên thì tìm nút có nghĩa gần nhất.
 
-Bài dùng Claude Code làm agent.
+Chỉ đọc cho biết thì nhảy tới "Bước 1".
 
-**1. Có tài khoản Claude.** Claude Code cần gói trả phí [S11]. Gói rẻ nhất có Claude Code là đủ để tập: [claude.com/pricing](https://claude.com/pricing). **Người đăng ký phải từ 18 tuổi** [S17]. Bạn chưa đủ tuổi thì nhờ người lớn đứng máy bằng tài khoản của họ. Bạn ngồi cạnh, cùng ra đề và cùng nếm. Hai agent cùng chạy thì hao lượt dùng hơn một agent [S12].
+**1. Có tài khoản Claude.** Claude Code cần gói trả phí [S11]. Gói rẻ nhất có Claude Code là đủ để tập: [claude.com/pricing](https://claude.com/pricing). **Bạn chưa đủ 18 tuổi** thì nhờ người lớn đứng máy bằng tài khoản của họ [S17]. Bạn ngồi cạnh, cùng ra đề và cùng nếm. Hai agent cùng chạy thì hao lượt dùng hơn một agent [S12].
 
 **2. Mở terminal.** Terminal là cửa sổ để gõ lệnh cho máy. Trên Windows, bấm nút Start, gõ `PowerShell`, bấm Enter. Trên Mac, bấm `Cmd` + phím cách, gõ `Terminal`, bấm Enter. *Thấy con trỏ nhấp nháy là được.*
 
@@ -103,9 +103,9 @@ Trên Mac hoặc Linux, dán dòng này [S16]:
 curl -fsSL https://claude.ai/install.sh | bash
 ```
 
-Máy im lặng một lúc, cứ chờ. *Hiện "Claude Code successfully installed!" là xong.* Mở terminal mới, gõ `claude`. Máy có thể hỏi vài câu, như màu giao diện; cứ giữ lựa chọn có sẵn, bấm Enter. Rồi trình duyệt mở ra để bạn đăng nhập. *Thấy ô để gõ câu hỏi là được.* Gõ `/exit` để thoát.
+Máy im lặng một lúc, cứ chờ. *Hiện "Claude Code successfully installed!" là xong.* Mở terminal mới, gõ `claude`. Máy có thể hỏi vài câu, như màu giao diện hay có tin thư mục này không; cứ giữ lựa chọn có sẵn, bấm Enter. Rồi trình duyệt mở ra để bạn đăng nhập. Xong thì quay lại terminal, máy bảo bấm Enter thì bấm. *Thấy ô để gõ câu hỏi là được.* Gõ `/exit` để thoát. Máy báo không nhận ra lệnh `claude` thì xem cách sửa ở phần "Khi bị kẹt".
 
-**5. Cài Orca.** Vào [orca.dev/download](https://orca.dev/download), chọn bản cho máy của bạn, mở tệp vừa tải và cài [S5]. Lần đầu mở, Orca hỏi bạn dùng agent nào. Chọn Claude Code, kiểu `Chat`. Thấy `Yolo mode` (cho agent làm mà không hỏi) thì tắt đi. *Thấy nút `Add project` là xong.*
+**5. Cài Orca.** Vào [orca.dev/download](https://orca.dev/download), chọn bản cho máy của bạn, mở tệp vừa tải và cài [S5]. Máy Mac có hai bản: bấm hình quả táo ở góc màn hình, chọn `About This Mac`. Thấy chữ Apple thì lấy bản `Apple Silicon`, thấy Intel thì lấy bản `Intel`. Lần đầu mở, Orca hỏi bạn dùng agent nào. Chọn Claude Code, kiểu `Chat`. Thấy `Yolo mode` (cho agent làm mà không hỏi) thì tắt đi. *Thấy nút `Add project` là xong.*
 
 ## Dựng trang gốc
 
@@ -132,9 +132,14 @@ Mở `Settings` ở cột trái, chọn `Agents`, tìm mục `Permissions`. Ch�
 Tạo một tệp index.html: trang giới thiệu quán chè Cô Ba. Có tên quán, địa chỉ và giờ mở cửa, bịa cũng được. Chỉ dùng một tệp, chữ tiếng Việt có dấu.
 ```
 
-5. Agent dừng lại hỏi. Nó xin tạo hay sửa `index.html` thì bấm `Allow` (cho phép). Nó xin xóa, hay đụng tệp khác, thì bấm `Deny` (từ chối) rồi hỏi nó vì sao. Gặp lệnh bạn không hiểu cũng bấm `Deny`, rồi hỏi lệnh ấy làm gì. Đừng bấm `Allow for this session`, vì từ đó nó thôi hỏi. *Làm xong, cột phải có tệp index.html.*
+5. Agent dừng lại hỏi:
+   - Nó xin tạo hay sửa `index.html`: bấm `Allow` (cho phép).
+   - Nó xin xóa, đụng tệp khác, hay chạy lệnh bạn không hiểu: bấm `Deny` (từ chối), hỏi nó vì sao. Nghe ổn thì bảo nó làm lại.
+   - Đừng bấm `Allow for this session`, vì từ đó nó thôi hỏi.
+
+   *Làm xong, cột phải có tệp index.html.*
 6. Bấm chuột phải vào tệp ấy, chọn `Open in Orca Browser`. *Trang của quán hiện ra.*
-7. Commit để các bếp mới có trang này. Mở `Source Control` (nơi quản lý các lần sửa) ở cột phải. Bấm `Stage All` để chọn mọi tệp vừa sửa. Gõ ghi chú "Trang đầu tiên", bấm `Commit` [S7]. *Danh sách thay đổi trống trở lại.*
+7. Commit để các bếp mới có trang này. Mở `Source Control` (nơi quản lý các lần sửa) ở cột phải. Bấm `Stage All` để chọn mọi tệp vừa sửa. Gõ ghi chú "Trang đầu tiên", bấm `Commit` [S7]. *Danh sách thay đổi trống trở lại.* Muốn thấy lại các tệp, bấm biểu tượng `Explorer` ở cột phải.
 
 ## Bước 1: Chia bếp
 
@@ -145,11 +150,11 @@ Tạo một tệp index.html: trang giới thiệu quán chè Cô Ba. Có tên q
 
 *Cột trái giờ có thêm hai dòng: bang-gia-1 và bang-gia-2.* Mỗi dòng là một bếp, có thư mục riêng và nhánh riêng. Cả hai đều bắt đầu từ trang gốc bạn vừa commit [S1].
 
-Bấm vào từng dòng để sang bếp ấy. *Cột phải có `index.html` là đúng.*
+Bấm vào từng dòng để sang bếp ấy, rồi bấm `Explorer` ở cột phải. *Có `index.html` là đúng.*
 
 ## Bước 2: Giao cùng một đề
 
-Bấm vào `bang-gia-1`, dán đề dưới đây, bấm Enter. Rồi bấm vào `bang-gia-2`, dán **đúng đề ấy**:
+Bấm vào `bang-gia-1`, dán đề dưới đây, bấm Enter. Rồi bấm vào `bang-gia-2`, dán **đúng đề ấy**. Không thấy ô để gõ thì bấm `+` trên thanh thẻ, chọn Claude Code.
 
 ```text
 Thêm bảng giá 5 món chè vào index.html, giá bịa cũng được. Chữ to, dễ đọc trên điện thoại. Không sửa các phần khác. Đừng commit, để tôi xem trước.
@@ -163,7 +168,7 @@ Giờ nhìn cột trái. Vòng xoay là đang làm. Thấy dấu hỏi vàng th�
 
 Agent nói "xong" chưa có nghĩa là làm đúng. Bạn phải nếm.
 
-**Nếm bằng mắt.** Vào từng bếp, bấm chuột phải vào `index.html`, chọn `Open in Orca Browser`. Kéo khung xem cho hẹp lại, để thử cỡ màn hình điện thoại.
+**Nếm bằng mắt.** Vào từng bếp, mở `Explorer`, bấm chuột phải vào `index.html`, chọn `Open in Orca Browser`. Kéo khung xem cho hẹp lại, để thử cỡ màn hình điện thoại.
 
 **Nếm chỗ đã sửa.** Mở `Source Control`, bấm `View all` (xem tất cả). Orca cho thấy dòng nào được thêm, dòng nào bị bỏ. Bạn không cần hiểu từng dòng. Hãy hỏi ba câu:
 
@@ -171,13 +176,13 @@ Agent nói "xong" chưa có nghĩa là làm đúng. Bạn phải nếm.
 2. Có phần nào bị sửa ngoài ý muốn không, như địa chỉ quán?
 3. Có tệp lạ nào mới xuất hiện không?
 
-**Chưa vừa miệng thì nhờ sửa.** Gõ thẳng cho agent ở bếp ấy, ví dụ "chữ to hơn nữa". Chờ chấm xanh, rồi nếm lại.
+**Chưa vừa miệng thì nhờ sửa.** Vẫn ở bếp ấy, bấm lại thẻ Claude Code ở giữa, gõ "chữ to hơn nữa". Chờ chấm xanh, rồi nếm lại.
 
-Giả sử Lan thích bản ở `bang-gia-2`. Nếu bạn chọn bản kia, hãy đổi số 2 thành số 1 ở bước sau.
+Giả sử Lan thích bản ở `bang-gia-2`.
 
 ## Bước 4: Gộp rồi dọn
 
-**Gộp** (merge) là đưa bản được chọn vào trang chính.
+**Gộp** (merge) là đưa bản được chọn vào trang chính. Dưới đây Lan chọn `bang-gia-2`. Bạn chọn bản kia thì đổi số 2 thành số 1.
 
 1. Vào bếp `bang-gia-2`. Mở `Source Control`, bấm `Stage All`, gõ ghi chú "Thêm bảng giá", bấm `Commit`. *Danh sách thay đổi trống trở lại.*
 2. Bấm về bếp chính, dòng có hình ngôi nhà. Bấm dấu `+` trên thanh thẻ, chọn `New Terminal`.
@@ -195,7 +200,7 @@ Máy hiện ra danh sách kiểu như sau:
 * main
 ```
 
-Tìm tên có chữ `bang-gia-2`. Chép cả phần đứng trước, như `lan/`, nhưng bỏ dấu `+`. Dấu `*` chỉ nơi bạn đang đứng. *Nó phải nằm cạnh `main` hoặc `master`.*
+Tìm tên có chữ `bang-gia-2`. Chép nguyên tên, ví dụ `lan/bang-gia-2`. Dấu `+` không thuộc về tên. Dấu `*` chỉ nơi bạn đang đứng. *Nó phải nằm cạnh `main` hoặc `master`.*
 
 4. Gõ lệnh gộp. Thay chữ `TEN-NHANH` bằng cái tên vừa thấy:
 
@@ -205,9 +210,9 @@ git merge TEN-NHANH
 
 Với danh sách ở trên, Lan gõ `git merge lan/bang-gia-2`. *Máy hiện chữ `Fast-forward` và `index.html` là đã gộp.*
 
-5. Mở lại `index.html` ở bếp chính. *Bảng giá đã nằm trong trang của quán.* Xong việc!
+5. Mở `Explorer`, xem lại `index.html` ở bếp chính. *Bảng giá đã nằm trong trang của quán.* Xong việc!
 
-**Dọn bếp.** Bấm chuột phải vào `bang-gia-1`, chọn mục xóa (`Delete`). Bếp này chưa commit, nên Orca báo phần chưa commit sẽ mất (`will be lost`). Chắc chắn bỏ thì đồng ý xóa. Làm tương tự với `bang-gia-2`, bếp này có thể không hiện lời báo ấy. *Cột trái chỉ còn bếp chính.* Phần đã gộp vẫn nằm yên trong đó.
+**Dọn bếp.** Bấm chuột phải vào `bang-gia-1`, chọn mục xóa (`Delete`). Bếp này chưa commit, nên Orca báo phần chưa commit sẽ mất (`will be lost`). Chắc chắn bỏ thì đồng ý xóa. Xóa tiếp `bang-gia-2`. Lần này có thể không có lời báo. *Cột trái chỉ còn bếp chính.* Phần đã gộp vẫn nằm yên trong đó.
 
 Trang này mới ở trên máy bạn. Đưa lên mạng cho khách xem là một việc khác.
 
@@ -215,16 +220,32 @@ Trang này mới ở trên máy bạn. Đưa lên mạng cho khách xem là mộ
 
 | Bạn thấy | Thử làm |
 |---|---|
-| Gõ `claude` hay `git`, máy báo không nhận ra lệnh | Đóng terminal, mở cái mới, gõ lại. Vẫn lỗi thì cài lại Git, hoặc xem [trang hướng dẫn](https://code.claude.com/docs/en/terminal-guide) của Claude Code [S16] |
+| Gõ `git`, máy báo không nhận ra lệnh | Đóng terminal, mở cái mới, gõ lại. Vẫn lỗi thì cài lại Git |
+| Gõ `claude`, máy báo không nhận ra lệnh | Mở terminal mới, gõ lại. Vẫn lỗi thì dán lệnh sửa ở ngay dưới bảng |
 | Orca không hiện Claude Code | Vào `Settings` → `Agents`, bấm `Refresh` [S1] |
 | Tạo dự án báo thiếu tên tác giả (`Git author identity`) | Làm lại hai lệnh `git config` ở phần chuẩn bị |
-| Bếp mới không có `index.html` | Trang gốc chưa commit. Về bếp chính, commit, rồi tạo bếp mới |
+| Bếp mới không có `index.html` | Bấm `Explorer` ở cột phải. Vẫn không có thì về bếp chính commit, rồi tạo bếp mới |
 | Dấu `*` không nằm cạnh `main` hay `master` | Bấm lại vào dòng có hình ngôi nhà, mở `New Terminal` mới |
 | Lệnh gộp báo `not something we can merge` | Sai tên nhánh. Gõ `git branch`, chép lại cho đúng |
 | Lệnh gộp báo `Already up to date` | Bếp được chọn chưa commit. Vào đó commit rồi gộp lại |
 | Agent báo hết lượt dùng | Chờ đến giờ nó báo, rồi làm tiếp |
 
-Vẫn kẹt? Hãy chép nguyên câu báo lỗi, dán cho agent và hỏi: "Lỗi này nghĩa là gì?".
+**Sửa lỗi không nhận ra lệnh `claude`.** Máy đã cài, nhưng chưa biết tìm ở đâu. Lệnh dưới đây chỉ chỗ cho nó [S16]. Trên Windows, dán cả hai dòng vào PowerShell, bấm Enter:
+
+```powershell
+$currentPath = [Environment]::GetEnvironmentVariable('PATH', 'User')
+[Environment]::SetEnvironmentVariable('PATH', ("$currentPath;$env:USERPROFILE\.local\bin" -replace ';+', ';').TrimStart(';'), 'User')
+```
+
+Trên Mac, dán dòng này, bấm Enter:
+
+```bash
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc
+```
+
+Máy không hiện gì cả là bình thường. Đóng terminal, mở cái mới, gõ `claude`. *Thấy ô để gõ câu hỏi là được.*
+
+**Vẫn kẹt?** Hãy chép nguyên câu báo lỗi, dán cho agent và hỏi: "Lỗi này nghĩa là gì?". Agent chưa chạy được thì hỏi ở [claude.ai](https://claude.ai).
 
 ## Khi nào nên dùng
 
@@ -287,7 +308,7 @@ Muốn xóa thì dùng `git worktree remove ../bang-gia-3`. Claude Code cũng t�
 
 **Orca còn làm được gì?** Một agent có thể chia việc cho các agent khác. Agent cũng chạy được trên một máy ở xa [S8].
 
-**Vì sao chỗ các bản khác nhau đáng xem kỹ?** Tài liệu Orca có một mẹo hay. Các agent làm giống nhau thì chỗ đó thường đơn giản. Chúng làm khác nhau thì đó là chỗ nên kiểm kỹ [S14]. Đây là kinh nghiệm của nhóm làm Orca, chưa phải kết quả nghiên cứu.
+**Vì sao chỗ các bản khác nhau đáng xem kỹ?** Tài liệu Orca có một mẹo hay. Chỗ nào các agent làm khác nhau thì nên kiểm kỹ [S14]. Đây là kinh nghiệm của nhóm làm Orca, chưa phải kết quả nghiên cứu.
 
 **Dữ liệu sử dụng.** Orca có thu thập thông tin về cách bạn dùng ứng dụng. Nhóm làm Orca nói là không lấy nội dung tệp hay câu bạn gõ. Bạn tắt được trong `Settings` → `Privacy & security` [S15].
 

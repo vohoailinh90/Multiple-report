@@ -6,4 +6,4 @@ NT(500,430,370,84,'Claude Code',44,'#D8E9FA');SG(870,430,3);NT(500,554,370,92,'C
 D(480,660,420,110,'Làm lại với\nbang-gia-2',38);
 AR(936,480,1032,480,W,16);
 KI(1040,186,784,284,'bang-gia-1',CH,A1,{m:2,z:40});KI(1040,502,784,284,'bang-gia-2',CH,A2,{m:2,z:40,p:'#5E8C3A'});
-OK(96,836,1560,108,'Bấm vào từng dòng mới: cột phải có index.html',46);
+OK(96,836,1560,108,'Bấm dòng mới, mở Explorer: có index.html',46);

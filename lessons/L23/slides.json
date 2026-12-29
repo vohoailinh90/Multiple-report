@@ -28,7 +28,7 @@
       "tone": "dark",
       "sources": [],
       "bullets": [
-        "Dì: “Thêm bảng giá nhé”. Lan không rành viết mã.",
+        "Dì nhắn: “Thêm bảng giá nhé”. Nhờ hai trợ lý, chọn bản đẹp",
         "Tôi vừa viết xong!",
         "Tôi vừa xóa để viết lại!",
         "Làm sao cho cả hai cùng làm mà không giẫm chân nhau?"
@@ -156,7 +156,7 @@
         "2. Mở terminal mới, gõ: claude. 3. Đăng nhập",
         "Thấy gì là đúng: có ô để gõ câu hỏi. Gõ /exit để thoát."
       ],
-      "notes": "Chỉ dán một trong hai dòng, tùy máy bạn là Windows hay Mac. Trên Windows, dán vào PowerShell. Bấm Enter xong, máy im lặng một lúc, cứ chờ. Hiện câu báo cài thành công là xong. Sau đó mở terminal mới và gõ claude. Máy có thể hỏi vài câu, như màu giao diện; cứ giữ lựa chọn có sẵn và bấm Enter. Rồi trình duyệt mở ra để bạn đăng nhập bằng tài khoản đã tạo. Thấy ô để gõ câu hỏi là agent đã sẵn sàng. Máy báo không nhận ra lệnh thì xem trang gỡ kẹt ở cuối."
+      "notes": "Chỉ dán một trong hai dòng, tùy máy bạn là Windows hay Mac. Trên Windows, dán vào PowerShell. Bấm Enter xong, máy im lặng một lúc, cứ chờ. Hiện câu báo cài thành công là xong. Sau đó mở terminal mới và gõ claude. Máy có thể hỏi vài câu, như màu giao diện hay có tin thư mục này không; cứ giữ lựa chọn có sẵn và bấm Enter. Rồi trình duyệt mở ra để bạn đăng nhập bằng tài khoản đã tạo. Thấy ô để gõ câu hỏi là agent đã sẵn sàng. Máy báo không nhận ra lệnh claude thì xem ghi chú ở trang “Bị kẹt? Tìm ở đây”."
     },
     {
       "title": "Cài Orca rồi chọn Claude Code",
@@ -234,11 +234,11 @@
       "sources": [],
       "bullets": [
         "Tạo hay sửa index.html: Allow, cho phép",
-        "Xóa, đụng tệp khác, lệnh bạn không hiểu: Deny, từ chối, rồi hỏi nó vì sao",
+        "Xóa, đụng tệp khác, lệnh bạn không hiểu: Deny, từ chối, hỏi vì sao; ổn thì cho làm lại",
         "Đừng bấm Allow for this session. Từ đó nó thôi hỏi bạn.",
         "Thấy gì là đúng: cột phải có tệp index.html"
       ],
-      "notes": "Mỗi lần agent dừng lại hỏi, hãy nhìn xem nó muốn làm gì với tệp nào. Đề của ta chỉ cần một tệp index.html, nên nó xin tạo hay sửa tệp ấy thì bấm Allow. Nó xin xóa, hay đụng tới tệp khác, thì bấm Deny rồi gõ hỏi nó vì sao cần làm vậy. Gặp lệnh bạn không hiểu cũng bấm Deny, rồi hỏi lệnh ấy làm gì. Có một nút dễ bấm nhầm là Allow for this session. Bấm nút đó thì agent thôi hỏi trong suốt lần làm việc này. Làm xong, cột bên phải có tệp index.html. Cách chọn này dùng lại y nguyên ở các bước sau."
+      "notes": "Mỗi lần agent dừng lại hỏi, hãy nhìn xem nó muốn làm gì với tệp nào. Đề của ta chỉ cần một tệp index.html, nên nó xin tạo hay sửa tệp ấy thì bấm Allow. Nó xin xóa, hay đụng tới tệp khác, thì bấm Deny rồi gõ hỏi nó vì sao cần làm vậy. Gặp lệnh bạn không hiểu cũng bấm Deny, rồi hỏi lệnh ấy làm gì; nghe ổn thì bảo nó làm lại và bấm Allow. Có một nút dễ bấm nhầm là Allow for this session. Bấm nút đó thì agent thôi hỏi trong suốt lần làm việc này. Làm xong, cột bên phải có tệp index.html. Cách chọn này dùng lại y nguyên ở các bước sau."
     },
     {
       "title": "Commit để bếp mới có trang này",
@@ -250,13 +250,13 @@
         "S7"
       ],
       "bullets": [
-        "1. Bấm chuột phải vào tệp index.html để xem trang: Open in Orca Browser",
+        "1. Cột phải, Explorer: bấm chuột phải vào tệp index.html để xem trang: Open in Orca Browser",
         "2. Source Control. 3. Stage All: chọn hết",
         "4. Ghi chú “Trang đầu tiên”",
         "5. Commit",
         "Thấy gì là đúng: trang quán hiện ra. Commit xong, danh sách trống"
       ],
-      "notes": "Trước hết xem trang vừa làm: bấm chuột phải vào index.html ở cột phải, chọn Open in Orca Browser, trang của quán sẽ hiện ra. Sau đó commit, tức là chụp ảnh nồi chè. Source Control ở cột phải là nơi quản lý các lần sửa. Stage All là chọn mọi tệp vừa sửa. Gõ ghi chú Trang đầu tiên rồi bấm Commit. Danh sách thay đổi trống trở lại nghĩa là đã lưu xong. Đừng bỏ qua trang này: chưa commit thì hai bếp mới ở bước sau sẽ không có index.html."
+      "notes": "Trước hết xem trang vừa làm: bấm chuột phải vào index.html ở cột phải, chọn Open in Orca Browser, trang của quán sẽ hiện ra. Sau đó commit, tức là chụp ảnh nồi chè. Các tệp nằm ở mục Explorer của cột phải. Source Control ở cột phải là nơi quản lý các lần sửa. Stage All là chọn mọi tệp vừa sửa. Gõ ghi chú Trang đầu tiên rồi bấm Commit. Danh sách thay đổi trống trở lại nghĩa là đã lưu xong. Đừng bỏ qua trang này: chưa commit thì hai bếp mới ở bước sau sẽ không có index.html."
     },
     {
       "title": "Bước 1: Chia thành hai bếp",
@@ -273,9 +273,9 @@
         "3. Claude Code",
         "4. Create",
         "Làm lại với bang-gia-2",
-        "Thấy gì là đúng: bấm vào từng dòng mới: cột phải có index.html"
+        "Thấy gì là đúng: bấm dòng mới, mở Explorer: có index.html"
       ],
-      "notes": "Bắt đầu bốn bước chính. Lần này bấm dấu cộng cạnh tên quan-che ở cột trái, không phải dấu cộng trên thanh thẻ ở giữa. Gõ tên bếp, chọn agent là Claude Code, bấm Create. Làm lại y như vậy cho bếp thứ hai, chỉ đổi số 1 thành số 2. Cột trái giờ có thêm hai dòng. Mỗi dòng là một bếp, có thư mục riêng và nhánh riêng, và cả hai đều bắt đầu từ trang gốc bạn vừa commit. Bấm vào từng dòng để kiểm tra. Thiếu index.html thì về bếp chính commit rồi tạo lại bếp."
+      "notes": "Bắt đầu bốn bước chính. Lần này bấm dấu cộng cạnh tên quan-che ở cột trái, không phải dấu cộng trên thanh thẻ ở giữa. Gõ tên bếp, chọn agent là Claude Code, bấm Create. Làm lại y như vậy cho bếp thứ hai, chỉ đổi số 1 thành số 2. Cột trái giờ có thêm hai dòng. Mỗi dòng là một bếp, có thư mục riêng và nhánh riêng, và cả hai đều bắt đầu từ trang gốc bạn vừa commit. Bấm vào từng dòng, rồi bấm Explorer ở cột phải để thấy các tệp. Cột phải đang mở Source Control thì chưa thấy tệp. Thiếu index.html thì về bếp chính commit rồi tạo lại bếp."
     },
     {
       "title": "Bước 2: Giao cùng một đề",
@@ -287,7 +287,7 @@
       "bullets": [
         "Đề bài, dán y hệt vào hai bếp: làm gì, ở tệp nào, không đụng vào đâu",
         "Thêm bảng giá 5 món chè vào index.html, giá bịa cũng được. Chữ to, dễ đọc trên điện thoại. Không sửa các phần khác. Đừng commit, để tôi xem trước.",
-        "Vòng xoay: chờ. Dấu hỏi vàng: bấm vào, trả lời",
+        "Vòng xoay: chờ. Dấu hỏi vàng, sửa index.html: bấm Allow",
         "Thấy gì là đúng: cả hai có chấm xanh: sang bước 3"
       ],
       "notes": "Bấm vào bang-gia-1, dán đề, bấm Enter. Rồi bấm vào bang-gia-2 và dán đúng đề ấy. Đề giống nhau thì mới so được hai bản. Một đề tốt nói rõ ba điều: làm gì, làm ở tệp nào, và không được đụng vào đâu. Câu cuối dặn agent đừng commit, để bạn nếm trước. Trong lúc chờ, nhìn cột trái. Vòng xoay là đang làm. Dấu hỏi vàng là agent cần bạn: bấm vào, đọc câu hỏi, rồi chọn Allow hay Deny như đã học. Khi cả hai cùng có chấm xanh, bạn sang bước 3."
@@ -300,11 +300,11 @@
       "tone": "dark",
       "sources": [],
       "bullets": [
-        "1. Bấm chuột phải vào index.html, chọn Open in Orca Browser",
+        "1. Mở Explorer, bấm chuột phải vào index.html, chọn Open in Orca Browser",
         "2. Kéo khung hẹp lại: cỡ điện thoại",
-        "Chưa vừa miệng? Gõ cho agent: “chữ to hơn nữa”. Chờ chấm xanh, rồi nếm lại."
+        "Chưa vừa miệng? Bấm thẻ Claude Code, gõ “chữ to hơn nữa”. Chờ chấm xanh, rồi nếm lại."
       ],
-      "notes": "Agent nói xong chưa có nghĩa là làm đúng. Vào từng bếp, mở index.html bằng Open in Orca Browser và nhìn thật kỹ. Kéo khung xem cho hẹp lại để thử cỡ màn hình điện thoại, vì đề bài dặn phải dễ đọc trên điện thoại. Hai trang trong hình chỉ minh họa hai kiểu trình bày khác nhau: một bản xếp hàng, một bản xếp ô. Bản trên máy bạn sẽ khác. Chưa vừa miệng thì gõ thẳng cho agent ở đúng bếp ấy, chờ chấm xanh rồi nếm lại. Nhờ sửa mấy lần cũng được."
+      "notes": "Agent nói xong chưa có nghĩa là làm đúng. Vào từng bếp, mở index.html bằng Open in Orca Browser và nhìn thật kỹ. Kéo khung xem cho hẹp lại để thử cỡ màn hình điện thoại, vì đề bài dặn phải dễ đọc trên điện thoại. Hai trang trong hình chỉ minh họa hai kiểu trình bày khác nhau: một bản xếp hàng, một bản xếp ô. Bản trên máy bạn sẽ khác. Chưa vừa miệng thì vẫn ở đúng bếp ấy, bấm lại thẻ Claude Code ở giữa rồi gõ, chờ chấm xanh rồi nếm lại. Nhờ sửa mấy lần cũng được."
     },
     {
       "title": "Nếm chỗ đã sửa bằng ba câu hỏi",
@@ -319,7 +319,7 @@
         "Đủ 5 món và giá không?",
         "Có phần nào bị sửa ngoài ý muốn không?",
         "Có tệp lạ nào không?",
-        "Bạn không cần hiểu từng dòng."
+        "Xem ở cả hai bếp. Không cần hiểu từng dòng."
       ],
       "notes": "Nhìn trang bằng mắt chưa đủ, vì agent có thể đã sửa chỗ khác mà bạn không để ý. Mở Source Control, bấm View all, nghĩa là xem tất cả. Orca cho thấy dòng nào được thêm và dòng nào bị bỏ. Đừng sợ các dòng mã lạ, bạn chỉ cần hỏi ba câu trên trang này. Ví dụ, địa chỉ quán tự nhiên bị đổi là một chỗ bị sửa ngoài ý muốn. Làm như vậy cho cả hai bếp rồi chọn một bản. Trong bài, giả sử Lan thích bản ở bang-gia-2."
     },
@@ -364,7 +364,7 @@
       "tone": "dark",
       "sources": [],
       "bullets": [
-        "1. Bếp chính có bảng giá chưa?",
+        "1. Bếp chính: mở index.html, có giá?",
         "2. Bấm chuột phải vào tên bếp. 3. Delete rồi đồng ý xóa",
         "Báo will be lost: phần chưa commit sẽ mất.",
         "Bếp chính: đã có bảng giá",
@@ -383,14 +383,14 @@
         "S16"
       ],
       "bullets": [
-        "claude, git không nhận ra lệnh: mở terminal mới, gõ lại",
+        "claude, git không nhận ra lệnh: mở terminal mới, gõ lại. Vẫn lỗi: git thì cài lại, claude thì chép lệnh sửa ở ghi chú trang này [S16]",
         "Orca không hiện Claude Code: Settings → Agents → Refresh [S1]",
         "Git author identity: làm lại hai lệnh git config. Agent báo hết lượt dùng: chờ đến giờ nó báo, làm tiếp",
-        "Bếp mới không có index.html: về bếp chính commit, tạo bếp mới. Dấu * không cạnh main, master: bấm lại hình ngôi nhà, New Terminal",
+        "Bếp mới không có index.html: mở Explorer, vẫn thiếu thì commit, chia lại. Dấu * không cạnh main, master: bấm lại hình ngôi nhà, New Terminal",
         "not something we can merge: chép lại tên từ git branch. Already up to date: commit ở bếp được chọn, gộp lại",
-        "Vẫn kẹt? Dán nguyên câu lỗi, hỏi agent."
+        "Vẫn kẹt? Dán nguyên câu lỗi, hỏi agent hoặc claude.ai."
       ],
-      "notes": "Báo lỗi trông đáng sợ, nhưng thường chỉ cần tìm đúng vài chữ quen. So câu trên máy bạn với cột trái, rồi làm theo cột phải. Mở terminal mới mà gõ claude vẫn lỗi thì xem mục gỡ lỗi trong trang hướng dẫn của Anthropic [S16]. Gõ git vẫn lỗi thì cài lại Git. Chẳng hạn hỏi: lỗi này nghĩa là gì? Hai câu tiếng Anh về gộp hay gặp ở lệnh gộp: câu thứ nhất là sai tên nhánh, câu thứ hai là bếp được chọn chưa commit. Lỗi không có trong bảng thì chép nguyên câu, dán cho agent và nhờ nó giải thích."
+      "notes": "Báo lỗi trông đáng sợ, nhưng thường chỉ cần tìm đúng vài chữ quen. So câu trên máy bạn với cột trái, rồi làm theo cột phải. Lỗi không có trong bảng thì chép nguyên câu, dán cho agent và hỏi nghĩa là gì.\n\nGõ claude vẫn lỗi dù đã mở terminal mới: máy chưa biết tìm claude ở đâu. Dán lệnh dưới đây, bấm Enter, đóng terminal, mở cái mới, gõ claude. Máy không hiện gì cả là bình thường [S16].\n\nWindows, dán cả hai dòng vào PowerShell:\n$currentPath = [Environment]::GetEnvironmentVariable('PATH', 'User')\n[Environment]::SetEnvironmentVariable('PATH', (\"$currentPath;$env:USERPROFILE\\.local\\bin\" -replace ';+', ';').TrimStart(';'), 'User')\n\nMac:\necho 'export PATH=\"$HOME/.local/bin:$PATH\"' >> ~/.zshrc"
     },
     {
       "title": "Khi nào nên dùng nhiều agent?",

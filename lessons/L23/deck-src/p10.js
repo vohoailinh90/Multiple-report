@@ -1,4 +1,4 @@
-Q(10,2,'Cài Claude Code rồi đăng nhập','[S16]','Ở bước 2, claude hỏi vài câu như màu giao diện thì giữ lựa chọn có sẵn, bấm Enter');
+Q(10,2,'Cài Claude Code rồi đăng nhập','[S16]','Ở bước 2, claude hỏi vài câu (màu giao diện, có tin thư mục này không): giữ lựa chọn có sẵn, bấm Enter');
 SG(126,242,1);Z(172,210,1600,64,'Dán dòng của máy bạn, bấm Enter',44);
 TM(96,286,1728,244);
 [['Windows','irm https://claude.ai/install.ps1 | iex'],['Mac, Linux','curl -fsSL https://claude.ai/install.sh | bash']].forEach(([a,b],i)=>{const y=350+i*86;R(126,y,250,68,XA,{r:14});D(126,y,250,68,a,36);CM(410,y,1390,b,48)});

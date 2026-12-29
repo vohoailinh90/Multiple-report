@@ -32,7 +32,7 @@ Hãy quay về năm lớp 9. Bình đứng trước lớp, mặt đỏ bừng. P
 
 Phúc vẫn muốn thấy mình là đứa tử tế. Nhớ tới chuyện tiền quỹ là thấy mình hèn. Vậy là cả chuyện tiền quỹ bị đẩy ra theo.
 
-Theo Freud, tâm trí có thể giải quyết bằng cách đẩy điều khó chịu ra ngoài tầm hay biết. Ông gọi đó là **dồn nén** (repression). Nói gọn: gạt một điều đi, và không cho nó quay lại trong đầu [S1].
+Theo Freud, tâm trí có thể giải quyết bằng cách đẩy điều khó chịu ra ngoài tầm hay biết. Ông gọi đó là **dồn nén** (repression). Nói gọn: đẩy một điều đi, và không cho nó quay lại [S1].
 
 **Đẩy đi để làm gì?** Để khỏi khó chịu. Freud nói rõ: tránh cái khó chịu là lý do duy nhất của dồn nén [S1].
 
@@ -63,13 +63,13 @@ Người bị đuổi thì tức. Ông ta đứng ngoài đấm cửa thình th�
 
 Theo Freud, điều bị dồn nén cũng vậy. Nó **vẫn còn đó**, và nó tìm cách quay vào. Nhưng vào bằng khuôn mặt cũ thì sẽ bị nhận ra. Vì vậy nó gửi vào một **vật thay thế** (substitute): trông khác hẳn, mà khó chịu y như cũ [S2].
 
-Chuyện của Phúc có một chi tiết như thế. Có một ông chủ xe hay ghé tiệm, tính hiền, trả tiền sòng phẳng. Vậy mà cứ gặp ông ấy là Phúc bực. Tiền ông đưa, Phúc đếm đi đếm lại ba lần. Vợ hỏi: "Ông ấy có làm gì đâu?". Phúc cũng không hiểu.
+Chuyện của Phúc có một chi tiết như thế. Có một ông chủ xe hay ghé tiệm, tính hiền, trả tiền sòng phẳng. Vậy mà cứ gặp ông ấy là Phúc bực. Tiền ông đưa, Phúc đếm đi đếm lại ba lần. Vợ hỏi: "Ông ấy có làm gì đâu?".
 
-Ông chủ xe ấy tên là Bình.
+Ông chủ xe ấy tên là Bình. Chỉ **trùng tên** với bạn cũ thôi.
 
 Nếu Freud nghe chuyện này, có lẽ ông sẽ chỉ vào đó. Sự việc thì quên. Còn cái khó chịu thì vẫn sống, và nó bám vào một cái tên, vào những tờ tiền.
 
-**Vậy phải làm sao với kẻ đang gõ cửa?** Freud kể có một người đứng ra hòa giải. Người ấy ra ngoài nói chuyện, rồi xin cho kẻ kia vào lại, miễn là chịu ngồi yên [S2]. Lần này chuyện khó chịu được nhìn thẳng, thay vì bị đuổi.
+**Vậy phải làm sao với kẻ đang gõ cửa?** Freud ví thầy thuốc với một người hòa giải. Người ấy ra ngoài nói chuyện, rồi cho khách vào lại, miễn là chịu ngồi yên [S2]. Lần này chuyện khó chịu được nhìn thẳng, thay vì bị đuổi.
 
 ## Bốn kiểu không nhớ
 
@@ -135,13 +135,13 @@ Riêng câu thứ tư thì đừng bỏ, nó quan trọng ngang ba câu đầu. 
 
 Tới đây ta đã hiểu cách Freud hình dung. Giờ hỏi: nó có đúng không? Phải tách ra ba câu.
 
-**Câu 1. Cố không nghĩ tới một điều thì có làm nó khó nhớ hơn không?** Có thể, một chút. Người ta đã thử với các cặp từ học thuộc: thấy từ này thì cố đừng nghĩ tới từ kia [S4]. Gộp nhiều nghiên cứu lại thì tác dụng không lớn [S5]. Có lần làm lại thì không thấy gì [S6].
+**Câu 1. Cố không nghĩ tới một điều thì có làm nó khó nhớ hơn không?** Có thể, một chút. Người ta đã thử với các cặp từ học thuộc [S4]. Tác dụng không lớn [S5], và có lần làm lại thì không thấy gì [S6].
 
-Mà đó là **cố ý** tránh những **từ rời rạc**. Phúc thì không hay mình tránh, và chuyện của Phúc là chuyện đời. Thí nghiệm này chưa chạm tới điều Freud nói.
+Nhưng đó là **cố ý** tránh vài từ rời rạc. Phúc thì không hay mình tránh. Vậy thí nghiệm chưa chạm tới điều Freud nói.
 
 **Câu 2. Chuyện thật kinh khủng có hay bị quên sạch không?** Một nhóm nhà nghiên cứu trí nhớ xem lại các bằng chứng và nói: hiếm. Người trải qua chuyện kinh khủng thường nhớ khá rõ phần chính. Nhiều người còn khổ vì nó cứ hiện ra, muốn quên mà không được [S7]. Nhóm này thuộc phía nghi ngờ dồn nén. Phía bên kia vẫn có những nhà nghiên cứu cho rằng quên kiểu ấy là có thật, và hai bên còn đang cãi nhau [S7].
 
-**Câu 3. Có cách nào kiểm được không?** Đây là chỗ khó nhất. Còn bị cất thì không ai kể được. Kể được rồi thì đâu còn bị cất [S7]. Freud thì thấy có người canh cửa, nên đoán là có khách. Mà người ta lảng chuyện còn vì mệt, vì ngại, vì thấy câu hỏi vô duyên.
+**Câu 3. Có cách nào kiểm được không?** Đây là chỗ khó nhất. Ký ức còn bị giấu thì không ai kể ra để kiểm. Kể ra được thì nó hết bị giấu rồi [S7]. Freud thì thấy có người canh cửa, nên đoán là có khách. Mà người ta lảng chuyện còn vì mệt, vì ngại, vì thấy câu hỏi vô duyên.
 
 Tóm lại: tránh né thì có thật. Ký ức bị nhào nặn cũng có thật. Còn chuyện một ký ức bị nhốt nguyên vẹn nhiều năm rồi được thả ra thì **chưa được chứng minh**.
 
@@ -153,7 +153,7 @@ Tóm lại: tránh né thì có thật. Ký ức bị nhào nặn cũng có th�
 
 ## Điều cần nhớ
 
-- **Đẩy:** điều khó chịu bị gạt khỏi ý thức, mà ta không hay.
+- **Đẩy:** điều khó chịu bị đẩy đi, mà ta không hay.
 - **Giữ:** phải tốn sức canh cửa. Dấu hiệu là lảng, là né.
 - **Gõ:** điều bị đẩy quay lại dưới một dạng khác.
 
@@ -199,7 +199,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **"Ký ức bị dồn nén" vẫn được tin nhiều.** Gộp nhiều khảo sát, khoảng 58% người trả lời tin ở mức nào đó [S7]. Nhiều người tin thì chưa phải là đúng. Ngày nay chuyện này hay được bàn dưới tên **quên do phân ly** (dissociative amnesia). Tên ấy vẫn có trong sổ tay chẩn đoán của ngành tâm thần Mỹ. Nhóm viết bài [S7] cho rằng đó là tên mới của ý cũ.
 
-**Kỹ hơn về thí nghiệm cặp từ.** Bài đầu tiên in năm 2001 [S4]. Hai mươi năm sau, một nhóm gộp 25 nghiên cứu. Ở người khỏe mạnh, tác dụng từ nhỏ đến vừa, và có thể đã bị thổi lên [S5]. Năm 2023, một nhóm làm lại với 150 người qua mạng và không thấy tác dụng [S6].
+**Kỹ hơn về thí nghiệm cặp từ.** Người tham gia học thuộc các cặp từ. Sau đó, thấy từ này thì phải cố đừng nghĩ tới từ kia. Bài đầu tiên in năm 2001 [S4]. Hai mươi năm sau, một nhóm gộp 25 nghiên cứu. Ở người khỏe mạnh, tác dụng từ nhỏ đến vừa, và có thể đã bị thổi lên [S5]. Năm 2023, một nhóm làm lại với 150 người qua mạng và không thấy tác dụng [S6].
 
 **Hai con số trong thí nghiệm ký ức sai.** Khoảng 47% người tham gia có ít nhất một chút cảm giác nhớ. Chỉ khoảng 15% có vẻ nhớ đầy đủ. Hai tác giả kết luận rằng người ta khó bị cấy ký ức hơn nhiều người tưởng [S8].
 

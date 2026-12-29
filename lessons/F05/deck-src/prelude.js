@@ -27,9 +27,9 @@ const AO=(x,y,s,f=GI)=>{L(x-s*.3,y-s*.3,x-s*.75,y+s*.1,I,s*.36);L(x+s*.3,y-s*.3,
 const TU=(x,y,w,h,o={})=>{R(x+w*.08,y+h-6,w*.12,h*.07,'#7E4E2C',{r:4});R(x+w*.8,y+h-6,w*.12,h*.07,'#7E4E2C',{r:4});R(x,y,w,h,GO,{r:14,w:7});R(x-w*.05,y-h*.04,w*1.1,h*.08,'#D79B62',{r:8});
 if(o.m){R(x+w*.08,y+h*.1,w*.84,h*.82,'#4A2E1E',{r:8});L(x+w*.1,y+h*.18,x+w*.9,y+h*.18,'#C9C2D3',8);[GI,CH,MO].slice(0,o.n===undefined?3:o.n).forEach((f,i)=>AO(x+w*(.26+i*.24),y+h*.42,w*.2,f));R(x-w*.36,y+h*.06,w*.36,h*.9,'#D79B62',{r:8});R(x+w,y+h*.06,w*.36,h*.9,'#D79B62',{r:8})}
 else{[.07,.52].forEach(k=>R(x+w*k,y+h*.09,w*.41,h*.84,'#D79B62',{r:8}));if(o.a){const s=o.a,c=x+w*.5,b=y+h*.55;L(c,b,c+s,b+s*.42,I,s*.44);L(c+3,b+1,c+s*.97,b+s*.41,GI,s*.33);E(c+s*.86,b+s*.26,s*.34,s*.34,W,{w:4})}[.41,.55].forEach(k=>E(x+w*k,y+h*.46,w*.05,w*.05,CA,{w:3}))}};
-const TM=(x,y,s,f='#F0607F')=>{const d=(g,c)=>{E(x-s*.5-g,y-s*.45-g,s*.55+2*g,s*.55+2*g,c,{s:0});E(x-s*.05-g,y-s*.45-g,s*.55+2*g,s*.55+2*g,c,{s:0})};d(6,I);L(x-s*.42,y+s*.02,x,y+s*.46,I,s*.2+12);L(x+s*.42,y+s*.02,x,y+s*.46,I,s*.2+12);d(0,f);L(x-s*.38,y,x,y+s*.42,f,s*.24);L(x+s*.38,y,x,y+s*.42,f,s*.24);E(x-s*.25,y-s*.25,s*.5,s*.5,f,{s:0})};
+const TM=(x,y,s,f='#F0607F')=>[[6,I],[0,f]].forEach(([g,c])=>{const q=s*.39+g*1.4,r=s*.275+g;G(x-q,y+s*.04-q,2*q,2*q,4,c,{s:0});[-1,1].forEach(k=>E(x+k*s*.194-r,y-s*.154-r,2*r,2*r,c,{s:0}))});
 // tia sét: ức
-const ST=(x,y,s,c=CA)=>{const p=[x+s*.2,y-s*.5,x-s*.18,y+s*.05,x+s*.16,y-s*.03,x-s*.16,y+s*.5];PL(p,I,s*.26);PL(p,c,s*.14)};
+const ST=(x,y,s,c=CA)=>{const p=[x+s*.2,y-s*.5,x-s*.18,y+s*.05,x+s*.16,y-s*.03,x-s*.16,y+s*.5];[[I,s*.26],[c,s*.14]].forEach(([k,w])=>{PL(p,k,w);for(let i=0;i<8;i+=2)E(p[i]-w/2,p[i+1]-w/2,w,w,k,{s:0})})};
 const BA=(x,y,s)=>{[[1,.36],[.72,.32],[.44,.28]].reduce((b,[w,h],i)=>{R(x-s*w/2,b-s*h,s*w,s*h,['#FFF6E8','#FFD3DF','#FFF6E8'][i],{r:s*.05});R(x-s*w/2,b-s*h,s*w,s*.09,'#F27BA5',{r:s*.04,w:4});return b-s*h},y);E(x-s*.07,y-s*1.09,s*.14,s*.14,DO,{w:4})};
 const HQ=(x,y,s,f=CH)=>{R(x-s*.5,y-s*.7,s,s*.7,f,{r:8});R(x-s*.08,y-s*.7,s*.16,s*.7,CA,{r:0,w:4});E(x-s*.3,y-s*.95,s*.3,s*.26,CA,{w:4});E(x,y-s*.95,s*.3,s*.26,CA,{w:4})};
 const tok=(x,y,k)=>{const n=Math.round((x-116)/380*(N-1))+1,c=n<7?GI:n<13?CH:n<16?LO:n<20?MO:n<23?XA:TI;E(x-20,y-20,40,40,c,{w:4});L(x-9,y,x+5,y,I,5,{a:1,z:13})};

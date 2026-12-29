@@ -95,7 +95,7 @@ Hãy nhìn kỹ câu nói ấy. Nó làm được hai việc cùng lúc:
 
 Freud gọi kết quả như thế là **thỏa hiệp** (compromise). Hai bên giằng nhau, không bên nào thắng hẳn. Mỗi bên được một phần [S3].
 
-Ông thấy điều này ở những chuyện nhỏ như **lỡ lời**: điều định giấu vừa bị chặn lại, vừa lọt ra được một ít [S3]. Ông cũng thấy nó ở nhiều **triệu chứng** của người bệnh. Vì được cả hai phía chống đỡ, triệu chứng rất khó bỏ [S3].
+Ông thấy điều này ở những chuyện nhỏ như **lỡ lời**: điều định giấu vừa bị chặn lại, vừa lọt ra được một ít [S3]. Ông cũng thấy nó ở nhiều **triệu chứng** của người bệnh [S3].
 
 **Vậy cứ lỡ lời là có điều giấu trong tủ?** Đừng vội. Có lúc ta lỡ lời chỉ vì mệt. Có lúc người ta kể thức ba đêm chỉ vì đau lưng thật. Tay áo thò ra là một lý do để hỏi thêm. Nó chưa phải là bằng chứng.
 
@@ -151,7 +151,7 @@ Bạn thử trả lời trước khi đọc tiếp:
 
 Chuyện chiếc tủ nghe rất quen. Nhưng nghe quen chưa phải là đúng.
 
-**Phần khá vững.** Năm 1998, ba nhà tâm lý học xem lại nhiều nghiên cứu trên người bình thường. Họ thấy kiểu làm ngược và kiểu cô lập xuất hiện khá rõ. Người ta quả có dùng chúng để đỡ bị chạm tự ái [S4].
+**Phần khá vững.** Năm 1998, ba nhà tâm lý học xem lại nhiều nghiên cứu trên người bình thường. Họ thấy kiểu làm ngược và kiểu cô lập xuất hiện khá rõ [S4]. Kiểu phủi đi thì phức tạp hơn, xem `Đọc thêm`.
 
 **Phần không khớp.** Cũng các tác giả ấy thấy có kiểu hay được nhắc tới mà bằng chứng lại yếu. Ví dụ là "giận cá chém thớt", tức trút giận sang người khác [S4]. Vậy danh sách phòng vệ không phải kiểu nào cũng đứng vững như nhau.
 

@@ -250,7 +250,7 @@
         "S7"
       ],
       "bullets": [
-        "1. Cột phải, Explorer: bấm chuột phải vào tệp index.html để xem trang: Open in Orca Browser",
+        "1. Cột phải: Explorer. Bấm chuột phải vào tệp index.html để xem trang: Open in Orca Browser",
         "2. Source Control. 3. Stage All: chọn hết",
         "4. Ghi chú “Trang đầu tiên”",
         "5. Commit",

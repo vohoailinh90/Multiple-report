@@ -83,6 +83,7 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | F07 | viết | `claude/adoring-einstein-gcvk8v` | session_01CcCX9nEw… | xong | 2026-12-30 |
 | F08 | viết | `claude/adoring-einstein-gcvk8v` | session_01CcCX9nEw… | xong | 2026-12-30 |
 | F09 | viết | `claude/adoring-einstein-gcvk8v` | session_01CcCX9nEw… | xong | 2026-12-30 |
+| F10 | viết | `claude/adoring-einstein-gcvk8v` | session_01CcCX9nEw… | đang viết | 2026-12-30 |
 
 Ghi chú: L11–L14 do phiên điều phối giao viết và phản biện (hai phiên phản biện chỉ đọc mỗi bài, không cần khoá); chưa có file khoá vì chúng viết trước khi có công cụ này.
 Mỗi bài đi qua một PR riêng, lần lượt L11 → L14; sau khi gộp mới dựng deck.

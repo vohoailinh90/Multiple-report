@@ -1,6 +1,6 @@
 Q(18,5,0,'Chỗ khựng có nghĩa gì không? Có thể có','[S5]');
 R(96,190,1728,90,XA,{r:28});D(96,190,1728,90,'Nghe một câu, nói điều đầu tiên nghĩ tới',46);
-[['Câu bình thường',310,HG,300,'nhanh',45],['Câu chạm chỗ khó',540,O2,520,'chậm hơn',65]].forEach(([t,y,f,w,s,q])=>{R(96,y,1728,210,W,{r:28});R(96,y,430,210,f,{r:28});D(96,y,430,210,t,44);
-E(570,y+45,110,110,NE);L(625,y+100,625,y+62,I,7);L(625,y+100,w>400?650:645,w>400?y+128:y+86,I,7);D(690,y+60,260,90,s,46);
-Z(980,y+20,780,60,'quên câu trả lời của mình',36);R(980,y+92,780,70,'#EFECF5',{r:14});R(980,y+92,780*q/100,70,'#8F87A8',{r:14});D(980,y+92,780*q/100,70,q+' trên 100',38,W)});
-TB('Mới hơn hai mươi người. Và người ta có thể khựng\nvì mệt, vì đói, vì đang tìm chữ [S5].',XA);
+[['Câu bình thường',304,TR,'trả lời nhanh',700],['Câu về chuyện khó',540,O2,'trả lời chậm hơn',840]].forEach(([t,y,f,s,q],i)=>{R(96,y,1728,220,W,{r:28});R(96,y,430,220,f,{r:28});D(96,y,430,220,t,44);
+ai(610,y+210,.5,{m:1});AR(680,y+62,q+60,y+62,GO,16);bb(q+90,y+22,110,76,NE,'...',40,{p:[q+110,y+118]});Z(690,y+120,460,80,s,44);
+L(1180,y+30,1180,y+190,'#CFC8DA',6);Z(1220,y,580,220,i?'sau đó quên câu trả lời\nnhiều hơn':'sau đó quên câu trả lời\nít hơn',42)});
+TB('Chỉ thử trên hơn hai mươi người [S5].\nVà người ta có thể khựng vì mệt, vì đang tìm chữ.',XA);

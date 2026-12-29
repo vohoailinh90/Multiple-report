@@ -174,6 +174,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Đọc tiếp:**
 
+- [Liên tưởng tự do theo Freud: ngồi cạnh cửa sổ tàu](../F10/lesson.md)
 - [Phức cảm Oedipus theo Freud: chiếc ghế cạnh mẹ](../F08/lesson.md)
 - [Dồn nén và ký ức theo Freud: vị khách bị đẩy ra cửa](../F06/lesson.md)
 

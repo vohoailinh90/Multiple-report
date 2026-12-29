@@ -14,7 +14,7 @@ e(-22+g,-312,11,14,I,1);e(11+g,-312,11,14,I,1);if(o.m==1)e(-10+g,-284,22,20,'#7A
 const mk=(f,d)=>(x,y,u,o={})=>ng(x,y,u,f,Object.assign({},d,o));
 const bb=(x,y,w,h,f,t,z=40,o={})=>{let go=()=>{};if(o.p){const [a,b]=o.p,m=Math.max(x+70,Math.min(x+w-70,a)),n=b>y?y+h-14:y+14;if(o.i)[.3,.6,.88].forEach((s,i)=>{const r=17-4*i;E(m+(a-m)*s-r,n+(b-n)*s-r,2*r,2*r,f,{w:4})});else{const q=c=>0;go=(c,g)=>[-16,-5,5,16].forEach(j=>L(m+j,n,a+(m-a)*q(c),b+(n-b)*q(c),c,g));go(I,20)}}
 R(x,y,w,h,f,{r:Math.min(h/2,50)});go(f,11);if(t)D(x+20,y+8,w-40,h-16,t,z)};
-const tung=mk('#4F78B8',{}),ha=mk('#5DAA7A',{k:3}),bo=mk('#C98A5E',{h:'#A7A2AD'}),hoa=mk('#D77FB4',{k:1}),ai=mk('#8E86B8',{}),fr=(x,y,u,o={})=>{ng(x,y,u,'#6E6A7C',Object.assign({h:'#A7A2AD',m:0},o));const g=o.g||0;E(x+(g-30)*u,y-292*u,60*u,54*u,'#E6E2EC',{w:4*u});R(x+(g-11)*u,y-280*u,22*u,6*u,'#7A2B2B',{r:3,s:0})};
+const tung=mk('#4F78B8',{}),ha=mk('#5DAA7A',{k:3}),bo=mk('#C98A5E',{h:'#A7A2AD'}),hoa=mk('#D77FB4',{k:1}),ai=mk('#8E86B8',{}),bs=mk('#E3E8EF',{h:'#8A5A32'}),fr=(x,y,u,o={})=>{ng(x,y,u,'#6E6A7C',Object.assign({h:'#A7A2AD',m:0},o));const g=o.g||0;E(x+(g-30)*u,y-292*u,60*u,54*u,'#E6E2EC',{w:4*u});R(x+(g-11)*u,y-280*u,22*u,6*u,'#7A2B2B',{r:3,s:0})};
 // bé cao 280u: k bím tóc, m g l r như ng
 const be=(x,y,u,f,o={})=>{const [r,e]=U(x,y,u),h=o.h||TO,g=o.g||0;[-32,6].forEach(p=>{r(p,-66,26,56,'#6B7FA8',8);r(p-4,-18,32,18,I,8,1)});if(o.k)[-98,54].forEach(p=>e(p,-250,46,56,h));r(-44,-156,88,104,f,32);
 [-1,1].forEach(s=>{const q=(s<0?o.l:o.r)||[s*66,-76];L(x+s*30*u,y-130*u,x+q[0]*u,y+q[1]*u,I,30*u);L(x+s*30*u,y-130*u,x+q[0]*u,y+q[1]*u,f,20*u);E(x+q[0]*u-15*u,y+q[1]*u-15*u,30*u,30*u,DA,{w:5*u})});
@@ -32,7 +32,7 @@ const san=(x,y,w,h,f='#E8D3B0')=>{R(x,y,w,h,f,{r:28});R(x+3,y,w-6,h-30,f,{r:0,s:
 
 const may=(x,y,w,h,f=W)=>{const b=[[0,.28,.38,.5],[.16,.02,.4,.62],[.44,0,.36,.55],[.64,.2,.36,.56],[.12,.42,.42,.54],[.44,.44,.42,.54]];b.forEach(([a,c,d,e])=>E(x+a*w,y+c*h,d*w,e*h,f,{w:10}));b.forEach(([a,c,d,e])=>E(x+a*w+3,y+c*h+3,d*w-6,e*h-6,f,{s:0}));R(x+w*.2,y+h*.25,w*.6,h*.5,f,{s:0,r:30})};
 // giường có người ngủ: góc trái dưới x,y
-const gi=(x,y,w,o={})=>{[x+10,x+w-34].forEach(a=>R(a,y-30,24,30,NAU,{r:4,w:4}));R(x-14,y-210,36,190,NAU,{r:10});R(x,y-96,w,72,'#7C95B8',{r:14});R(x+34,y-150,170,64,W,{r:28});E(x+62,y-222,128,128,o.h||TO);if(o.k)R(x+66,y-160,60,70,TO,{r:24});E(x+80,y-208,106,106,DA);[104,144].forEach(a=>L(x+a,y-158,x+a+20,y-158,I,6));A(x+136,y-(o.m?122:140),12,o.m?200:20,o.m?340:160,'#7A2B2B',5);R(x+176,y-168,w-196,108,o.f||'#8FB8F0',{r:44})};
+const gi=(x,y,w,o={})=>{[x+10,x+w-34].forEach(a=>R(a,y-30,24,30,NAU,{r:4,w:4}));R(x-14,y-210,36,190,NAU,{r:10});R(x,y-96,w,72,'#7C95B8',{r:14});R(x+34,y-150,170,64,W,{r:28});E(x+62,y-222,128,128,o.h||TO);if(o.k)R(x+66,y-160,60,70,TO,{r:24});E(x+80,y-208,106,106,DA);[104,144].forEach(a=>o.w?E(x+a+2,y-170,15,20,I,{s:0}):L(x+a,y-158,x+a+20,y-158,I,6));A(x+136,y-(o.m?122:140),12,o.m?200:20,o.m?340:160,'#7A2B2B',5);R(x+176,y-168,w-196,108,o.f||'#8FB8F0',{r:44})};
 const zz=(x,y,c)=>{D(x,y,60,60,'z',44,c);D(x+44,y-44,70,70,'z',58,c)};
 // cửa sổ tàu; rèm; toa tàu nhìn ngoài (ps: hàm vẽ người trong từng ô); lưng ghế; đồng hồ quả lắc
 const win=(x,y,w,h)=>{R(x,y,w,h,'#E9EDF7',{r:36});R(x+18,y+18,w-36,h-36,'#BFE6F7',{r:22});E(x+w*.66,y+h*.14,h*.18,h*.18,'#FFD84D');E(x+w*.14,y+h*.42,w*.34,h*.4,'#8FCB8A');E(x+w*.44,y+h*.5,w*.38,h*.32,'#A9DB9B');R(x+18,y+h*.68,w-36,h*.32-18,'#6FB878',{r:22});[.24,.76].forEach(k=>{R(x+w*k-5,y+h*.58,10,h*.16,NAU,{r:2,w:3});E(x+w*k-h*.08,y+h*.4,h*.16,h*.22,'#4E9C63',{w:4})})};
@@ -42,3 +42,5 @@ const lung=(x,y,w,h,f='#7C95B8')=>{R(x,y,w,h,f,{r:28});L(x+24,y+30,x+w-24,y+30,W
 const lac=(x,y,s)=>{A(x,y,s,60,120,'#8A8590',5,{d:0});L(x,y,x+s*.5,y+s*.87,I,6);E(x+s*.5-s*.2,y+s*.87-s*.2,s*.4,s*.4,DI);L(x+s*.5,y+s*.87,x+s*.5,y+s*.75,I,5)};
 const quat=(x,y,s)=>{L(x,y-s*.6,x,y,I,8);[-1,1].forEach(k=>R(k<0?x-s:x,y-s*.09,s,s*.18,'#A9C4DE',{r:s*.09}));E(x-s*.18,y-s*.18,s*.36,s*.36,W)};
 const but=(x,y,l,a,w=22)=>{const c=Math.cos(a),s=Math.sin(a);L(x,y,x+c*l,y+s*l,I,w+10);L(x+c*5,y+s*5,x+c*(l-5),y+s*(l-5),DO,w);L(x+c*l,y+s*l,x+c*(l+w),y+s*(l+w),I,w*.45);L(x+c*l*.72,y+s*l*.72,x+c*l*.78,y+s*l*.78,W,w)};
+// người ngồi ghế
+const ngoi=(x,y,u,ve,f='#7C95B8')=>{lung(x-125*u,y-300*u,250*u,220*u,f);ve();R(x-140*u,y-102*u,280*u,102*u,f,{r:20*u})};

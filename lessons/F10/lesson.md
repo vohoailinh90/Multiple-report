@@ -32,7 +32,7 @@ Rồi ông thử cách khác. Khi người bệnh bảo "tôi không biết", ô
 
 Có người nhớ ra thật. Nhưng ở cách ấy, thầy thuốc vẫn là người lái tàu. Thầy hỏi, thầy ép, thầy chọn đường.
 
-Vì sao ông bỏ thôi miên? Có người không vào giấc thôi miên được [S3]. Có người khỏi rồi lại đau. Về sau ông còn thấy một điều: thôi miên che mất chỗ người ta không muốn nói. Mà chỗ ấy lại đáng xem nhất [S2].
+Vì sao ông bỏ thôi miên? Có người không vào giấc thôi miên được [S3]. Có người khỏi rồi lại đau. Và người đang bị thôi miên thì không để lộ chỗ họ ngại nói [S2].
 
 Rồi ông bỏ cả việc ấn trán. Ông ngồi ra sau, im lặng, để người bệnh nhìn ra cửa sổ của chính họ. Cách này gọi là **liên tưởng tự do** (free association): nghĩ tới đâu, nói tới đó.
 
@@ -71,7 +71,7 @@ Khựng có nhiều kiểu [S2]:
 
 Người khựng có bướng bỉnh không? Freud bảo không nên trách họ. Ông ví: ta đau răng, tự chạy tới nha sĩ. Vậy mà thấy cái kìm, ta vẫn đẩy tay nha sĩ ra [S2].
 
-Với ông, giúp người ta vượt qua chỗ khựng chính là phần việc quan trọng nhất [S2]. Tấm rèm báo rằng ngoài kia có thể có cảnh đáng nhìn.
+Với ông, giúp người ta vượt qua chỗ khựng chính là phần việc quan trọng nhất [S2]. Tấm rèm báo rằng ngoài kia có thể có cảnh đáng nhìn. Theo ông, rèm mở ra thì cảnh tự hiện [S1]. Người ta thấy được điều mình vẫn tránh.
 
 ## Đoán: người nghe cũng có thể sai
 
@@ -122,11 +122,11 @@ Giờ ta hỏi ba câu, mỗi câu cho một chữ.
 
 **Câu 1. Người ta có nói hết không?** Không. Một khảo sát hỏi 547 người từng đi trị liệu. Cứ 100 người thì 93 người nhận là đã có lúc nói dối nhà trị liệu. Lý do hay gặp: muốn lịch sự, sợ người ta buồn, chuyện ấy khó nói [S4]. Vậy "nói hết" là một cái đích. Hiếm ai tới được.
 
-**Câu 2. Chỗ khựng có nghĩa gì không?** Có thể có. Trong một thí nghiệm ở Đức, người ta nghe từng câu, rồi nói ra điều đầu tiên nghĩ tới. Có câu bình thường. Có câu chạm vào chuyện khó nói. Gặp câu chạm chỗ khó, họ trả lời chậm hơn. Sau đó họ cũng quên câu trả lời của mình nhiều hơn [S5].
+**Câu 2. Chỗ khựng có nghĩa gì không?** Có thể có. Trong một thí nghiệm ở Đức, người ta nghe từng câu, rồi nói ra điều đầu tiên nghĩ tới. Gặp câu nói về chuyện khó trong đời mình, họ trả lời chậm hơn. Sau đó họ cũng quên câu trả lời của mình nhiều hơn [S5].
 
 Nhưng thí nghiệm này chỉ có hơn hai mươi người. Và chậm lại không cho biết *vì sao* chậm. Người ta có thể khựng vì mệt, vì đói, vì đang tìm chữ.
 
-**Câu 3. Người nói gật đầu thì lời đoán có đúng không?** Chưa chắc. Một nhóm nghiên cứu ở Thụy Điển phát cho 160 người một tờ hỏi ý kiến. Rồi nhóm ấy lén đổi vài câu trả lời thành ý ngược lại, và đưa tờ giấy cho người ta xem lại. Cứ 10 người thì 7 người để lọt ít nhất một chỗ đổi. Nhiều người còn hăng hái bênh vực cái ý vốn không phải của mình [S6].
+**Câu 3. Người nói gật đầu thì lời đoán có đúng không?** Chưa chắc. Một nhóm nghiên cứu ở Thụy Điển phát cho 160 người một tờ hỏi ý kiến. Rồi nhóm ấy lén đổi vài câu thành ý ngược lại, và đưa cho họ xem. Cứ 10 người thì 7 người để lọt ít nhất một chỗ đổi. Nhiều người còn hăng hái bênh vực cái ý vốn không phải của mình [S6].
 
 Chuyện này cũng có thể xảy ra trong phòng trị liệu. Nghe đoán "chắc anh giận bố", ta có thể tin theo, dù không phải vậy. Gật hay lắc đều chưa đủ để biết.
 
@@ -136,7 +136,7 @@ Chuyện này cũng có thể xảy ra trong phòng trị liệu. Nghe đoán "c
 
 - **"Nói tự do là nói cho sướng miệng."** Không. Nó khó, vì phải nói cả điều mình ngượng.
 - **"Khựng lại nghĩa là đang giấu một bí mật ghê gớm."** Không. Có khi chỉ là mệt. Chỗ khựng là một câu hỏi, chưa phải câu trả lời.
-- **"Anh chối, vậy là tôi đoán trúng."** Không. Nếu gật là đúng mà lắc cũng là đúng, thì lời đoán ấy chẳng bao giờ sai được. Đó là chỗ phải coi chừng.
+- **"Anh chối, vậy là tôi đoán trúng."** Không. Nếu gật là đúng mà lắc cũng là đúng, thì lời đoán ấy chẳng bao giờ sai được.
 
 ## Điều cần nhớ
 

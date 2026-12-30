@@ -1,7 +1,8 @@
 {
   "claimed_at": "2026-12-30T01:30:24Z",
-  "heartbeat_at": "2026-12-30T01:39:49Z",
+  "done_at": "2026-12-30T01:51:44Z",
+  "heartbeat_at": "2026-12-30T01:51:44Z",
   "id": "F12",
   "owner": "claude/funny-brahmagupta-akadb1",
-  "status": "doing"
+  "status": "done"
 }

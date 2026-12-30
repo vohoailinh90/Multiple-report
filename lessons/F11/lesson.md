@@ -199,6 +199,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 **Đọc tiếp:**
 
 - [Liên tưởng tự do theo Freud: ngồi cạnh cửa sổ tàu](../F10/lesson.md)
+- [Chuyển cảm và phản chuyển cảm theo Freud: tấm ảnh cũ trên gương mặt mới](../F12/lesson.md)
 
 ## Lưu ý
 

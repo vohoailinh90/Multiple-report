@@ -1,5 +1,5 @@
 const ID='F12',N=29;
-const DA='#F3CDA9',TO='#2B1B22',NE='#FBF3E4',DE='#1F3A4D',TR='#DDE8F3',GO='#E8B98A',DO='#C8243A',C1='#CDBDF7',GB='#AFC6FF',HG='#8FD8D2',O2='#FFB27A',DI='#FFE066',XA='#D3CEDD',TI='#B5DE98',HO='#F9BBD0',NAU='#6B4A2E',SP='#EBCF9C',LA='#A9C4EE';
+const DA='#F3CDA9',TO='#2B1B22',NE='#FBF3E4',DE='#1F3A4D',TR='#DDE8F3',GO='#E8B98A',DO='#C8243A',C1='#CDBDF7',GB='#AFC6FF',HG='#8FD8D2',O2='#FFB27A',DI='#FFE066',XA='#D3CEDD',TI='#B5DE98',HO='#F9BBD0',NAU='#6B4A2E',SP='#EBCF9C',LA='#B8CCD6';
 const X=['','#5A3FA0','#9A430C','#0F6B66','#2F4E9E','#A0305E','#5F5A75','#3B6B1F'],TC=['','Tiếng gõ bàn','Cất','Dán','Nhìn','Phía người giúp','Thử và kiểm lại','Nhớ và đọc thêm'],CM=['',C1,O2,HG,GB,HO,XA,TI];
 const D=(x,y,w,h,t,z=36,c=I)=>T(x,y,w,h,t,z,c,{b:1,c:1}),Z=(x,y,w,h,t,z=36,c=I)=>T(x,y,w,h,t,z,c,{b:1});
 const AR=(a,b,c,d,k=I,w=14)=>L(a,b,c,d,k,w,{a:1,z:w*2.8});

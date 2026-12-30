@@ -3,4 +3,4 @@ R(96,190,1728,570,TR,{r:28});san(96,690,1728,70,'#D9C7A8');
 dung(760,745,1.25,{m:2,g:10,r:[100,-190]});vo(1160,745,1.25,{m:2,g:-10,l:[-100,-190]});tim(960,400,130);
 pf(500,340,170,PA);pf(1420,340,170,{m:2,c:SP});AR(600,440,680,440,I,12);AR(1320,440,1240,440,I,12);
 D(120,560,440,110,'nét cũ của anh',42);D(1360,560,440,110,'nét cũ của chị',42);
-TB('Freud viết: tình yêu nào cũng lặp lại những nét\nthời thơ ấu. Vậy nó vẫn là tình yêu thật [S3].',TI,46);
+TB('Freud viết: tình yêu nào cũng lặp lại nét thơ ấu.\nTình cảm trong phòng khám chỉ kém tự do hơn chút [S3].',TI,46);

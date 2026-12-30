@@ -59,9 +59,9 @@ Cả hai đều là chuyển cảm.
 
 ## Nhìn: vật cản thành chìa khoá
 
-Chị Hạnh mất ngủ cả tháng. Chị tìm tới cô Vân, một nhà trị liệu tâm lý. Đó là người giúp ta gỡ chuyện trong lòng bằng cách trò chuyện.
+Nỗi sợ kéo dài. Chị Hạnh mất ngủ cả tháng. Chị tìm tới cô Vân, một nhà trị liệu tâm lý. Đó là người giúp ta gỡ chuyện trong lòng bằng cách trò chuyện.
 
-Mấy buổi đầu rất ổn. Tới buổi thứ sáu, cô Vân im lặng để nghĩ, tay vô tình gõ bút xuống bàn. Cộc, cộc. Chị Hạnh bỗng nói: "Cô chán em rồi, phải không? Cô sắp mắng em".
+Tới lần gặp thứ 6, cô Vân im lặng để nghĩ, tay vô tình gõ bút xuống bàn. Cộc, cộc. Chị Hạnh bỗng nói: "Cô chán em rồi, phải không? Cô sắp mắng em".
 
 Ảnh bố vừa dán lên cô Vân.
 
@@ -84,7 +84,7 @@ Cô Vân cũng là người. Cô cũng có ảnh cất trong lòng.
 
 Chị Hạnh có nụ cười rất giống em gái cô. Thế là cô hay cho chị ngồi thêm mười phút. Cô cứ muốn khuyên: "Chị nghỉ việc quách đi!"
 
-Lần này, ảnh dán theo chiều ngược lại: từ người giúp sang người được giúp. Freud gọi nó là **phản chuyển cảm** (countertransference).
+Lần này, ảnh dán theo chiều ngược lại: từ người giúp sang người được giúp. Người bệnh chạm vào điều cất sẵn trong lòng người chữa. Freud gọi đó là **phản chuyển cảm** (countertransference) [S3].
 
 Năm 1910, ông viết rằng người chữa phải nhận ra nó trong chính mình và vượt qua nó [S3].
 
@@ -134,14 +134,14 @@ Giờ ta hỏi ba câu.
 
 **Câu 1. Ngoài đời có chuyện dán ảnh cũ thật không?** Có, và đã được thử nhiều lần. Người ta gặp một người lạ có một nét giống người thân của mình. Rồi họ tự điền nốt phần còn lại. Ví dụ, chị gái bạn hay đan len và rất tự tin. Gặp người lạ cũng đan len, bạn dễ nhớ nhầm rằng người ấy cũng tự tin [S4]. Chỉ cần gương mặt hao hao cũng đủ [S5].
 
-Có cả một thí nghiệm về tuyển người. Hồ sơ đầy đủ nằm ngay trước mắt. Vậy mà ai trông giống nhân viên giỏi ngày trước vẫn được chấm cao hơn [S6].
+Có cả một thí nghiệm về tuyển người. Dù có hồ sơ đầy đủ, ai trông giống nhân viên giỏi ngày trước vẫn được chấm cao hơn [S6].
 
-**Câu 2. Vậy Freud đúng hết à?** Không. Các thí nghiệm ấy cho thấy trí nhớ về người cũ lẫn vào cách nhìn người mới. Freud còn nói gốc của nó là ham muốn từ thời thơ ấu. Các thí nghiệm này không chứng minh điều đó.
+**Câu 2. Vậy Freud đúng hết à?** Không. Các thí nghiệm ấy cho thấy trí nhớ về người cũ lẫn vào cách nhìn người mới. Còn vì sao ta dán? Freud nói gốc là ham muốn từ thời thơ ấu. Các thí nghiệm này không chứng minh điều đó.
 
 **Câu 3. Nói về tấm ảnh trong lúc trị liệu có giúp không?** Có khi có, có khi không. Một bài điểm lại hơn 30 nghiên cứu cho thấy ba điều [S7]:
 
-- với triệu chứng, cách này và các cách khác giúp ngang nhau;
-- với chuyện cư xử với người khác, cách này có vẻ giúp nhiều hơn;
+- với triệu chứng, nói về tấm ảnh và các cách khác giúp ngang nhau;
+- với chuyện cư xử với người khác, nói về tấm ảnh có vẻ giúp nhiều hơn;
 - nói về tấm ảnh quá nhiều thì có thể gây hại.
 
 **Một chỗ phải cẩn thận.** Không phải cảm giác nào cũng là ảnh cũ. Có khi sếp khó tính thật. Có khi người trị liệu làm sai thật. Đừng để ai gạt lời bạn đi bằng câu "đó chỉ là chuyển cảm thôi".
@@ -198,7 +198,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Tình yêu nào chẳng có ảnh cũ?** Freud tự hỏi: nếu tình cảm trong phòng khám là chuyện cũ in lại, thì nó có thật không? Ông trả lời: tình yêu nào cũng lặp lại những nét thời thơ ấu. Tình cảm ấy chỉ kém tự do hơn một chút [S3].
 
-**Hai nghĩa của "phản chuyển cảm".** Nghĩa hẹp: phản ứng không tự biết của người chữa trước điều người bệnh đặt lên mình. Nghĩa rộng: mọi phản ứng của người chữa, đến từ cả người bệnh lẫn chính họ. Nhà phân tâm Paula Heimann là một trong những người mở rộng khái niệm này, từ năm 1950 [S9].
+**Hai nghĩa của "phản chuyển cảm".** Nghĩa hẹp: cảm xúc không tự biết của người chữa, do người bệnh khơi lên. Nghĩa rộng: mọi phản ứng của người chữa, đến từ cả người bệnh lẫn chính họ. Nhà phân tâm Paula Heimann là một trong những người mở rộng khái niệm này, từ năm 1950 [S9].
 
 **Người chữa phải tự xem lại mình.** Freud viết rằng người chữa chỉ đi được tới chỗ mà lòng mình cho phép. Vì thế ông đòi họ phải tự xem lại mình, và làm đều đặn [S3].
 

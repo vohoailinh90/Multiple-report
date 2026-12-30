@@ -30,6 +30,6 @@ const pf=(x,y,w,o={})=>{const u=w/120,e=(a,b,c,d,f,z)=>E(x+a*u,y+b*u,c*u,d*u,f,{
 if(o.k)R(x-36*u,y+30*u,72*u,76*u,TO,{r:24*u,s:0});e(-34,22,68,68,o.h||TO);e(-29,32,58,62,DA);if(o.n){R(x-36*u,y+22*u,72*u,20*u,'#5E8C4A',{r:9*u,w:3});}else e(-26,26,52,22,o.h||TO,1);
 if(o.b){L(x-20*u,y+50*u,x-6*u,y+57*u,I,5*u);L(x+20*u,y+50*u,x+6*u,y+57*u,I,5*u);R(x-13*u,y+73*u,26*u,7*u,TO,{r:3*u,s:0})}e(-16,59,8,10,I,1);e(8,59,8,10,I,1);A(x,y+(o.m==2?74:91)*u,9*u,o.m==2?20:200,o.m==2?160:340,'#7A2B2B',4*u);if(o.t)R(x-24*u,y-9*u,48*u,20*u,DI,{r:3,w:3})};
 const PB={b:1,c:LA},PA={k:1,m:2,c:SP};
-const coc=(x,y,t='Cộc, cộc, cộc',z=40,c=I)=>{[22,42].forEach(r=>A(x,y,r,200,340,c,6));T(x-220,y-112,440,60,t,z,c,{b:1,c:1})};
+const coc=(x,y,t='Cộc, cộc, cộc',z=40,c=I)=>{[22,42].forEach(r=>A(x,y,r,200,340,c,6));if(t)T(x-220,y-112,440,60,t,z,c,{b:1,c:1})};
 const vv=(x,y,s,c='#2E7D32',w=16)=>PL([x-s,y,x-s*.3,y+s*.7,x+s,y-s*.8],c,w);
 const tok=(x,y,k)=>{const n=Math.round((x-116)/380*(N-1))+1,c=CM[n<6?1:n<7?2:n<10?3:n<14?4:n<17?5:n<24?6:7];R(x-17,y-22,34,42,W,{r:4,w:4});R(x-12,y-17,24,28,c,{r:2,s:0});E(x-6,y-12,12,12,I,{s:0});E(x-9,y+1,18,10,I,{s:0})};

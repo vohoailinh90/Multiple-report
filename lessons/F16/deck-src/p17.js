@@ -1,0 +1,3 @@
+Q(17,5,1,'Một cách trả lời cho Minh','','Chỉ là có thể, chứ chưa chắc');
+R(96,212,360,722,'#2B3E5C',{r:28});E(330,240,80,80,DI);E(306,230,76,76,'#2B3E5C',{s:0});minh(276,900,1.25,{m:3,g:8});
+[['CHUÔNG','kêu lúc sắp ngủ; có thể em giận bố,\nvà sợ bố lại đi',O2],['NÉ','kiểm tra khoá. Khoá thì em giữ được,\nbố thì không',HG],['GIÁ','mất ngủ, và số lần cứ tăng',GB],['CÁCH\nKHÁC?','có thể khu nhà vừa có trộm,\nhoặc em đã quen tay',XA]].forEach(([a,b,f],i)=>{const y=212+i*184;R(490,y,1334,170,W,{r:24});R(490,y,280,170,f,{r:24});D(490,y,280,170,a,46);Z(800,y+4,840,162,b,42);[()=>ch(1735,y+85,36,O2,1),()=>ok(1735,y+94,.75),()=>D(1626,y+20,190,130,'gần\n1 giờ sáng',30,X[4]),()=>ok(1735,y+94,.75,XA)][i]()});

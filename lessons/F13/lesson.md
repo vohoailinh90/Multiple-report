@@ -139,7 +139,7 @@ Giờ ta hỏi ba câu.
 
 **Câu 3. Vòng cũ có nới ra được không?** Có dấu hiệu, nhưng mới trong phòng chữa. Một nghiên cứu nhỏ xem 39 người đang chữa tâm lý, vốn rất khổ trong chuyện quan hệ. Người ta so một buổi đầu với một buổi cuối. Ở buổi sau, kiểu quan hệ cũ bớt hiện ra [S7]. Còn ngoài đời họ có đổi không thì nghiên cứu này chưa cho biết.
 
-**Một chỗ phải thật cẩn thận.** Người từng bị xâm hại hồi bé có nguy cơ bị hại lần nữa cao hơn người khác [S8]. Đó là *nguy cơ*, không phải *ý muốn*. Đừng bao giờ nói họ "tự tìm tới". Lỗi luôn ở người gây hại.
+**Một chỗ phải thật cẩn thận.** Người từng bị xâm hại tình dục hồi bé có nguy cơ bị xâm hại lần nữa cao hơn người khác [S8]. Đó là *nguy cơ*, không phải *ý muốn*. Đừng bao giờ nói họ "tự tìm tới". Lỗi luôn ở người gây hại.
 
 ## Những hiểu lầm thường gặp
 
@@ -197,11 +197,11 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Con số của thí nghiệm khen chê.** Người đang trầm cảm: 82% chọn đọc lời chê. Người nghĩ kém về mình: 64%. Người nghĩ tốt về mình: 25% [S4]. Thí nghiệm chỉ có vài chục người.
 
-**Khi căng thẳng.** Một bác sĩ chuyên về sang chấn viết rằng lúc quá căng, người ta dễ quay về lối quen, kể cả lối gây đau [S9].
+**Khi căng thẳng.** Một bác sĩ chuyên về sang chấn viết rằng lúc quá căng, người từng bị sang chấn dễ quay về lối quen, kể cả lối gây đau [S9].
 
-**Con số về nguy cơ bị hại lại.** Một bài gộp 80 nghiên cứu, hơn mười hai nghìn người từng bị xâm hại hồi bé. Tính trung bình, gần một nửa bị hại thêm lần nữa về sau [S8]. Con số này để người quanh họ biết mà che chở. Nó không phải số phận: khoảng một nửa không gặp lại chuyện ấy.
+**Con số về nguy cơ bị hại lại.** Một bài gộp 80 nghiên cứu, hơn mười hai nghìn người từng bị xâm hại tình dục hồi bé. Tính trung bình, gần một nửa về sau lại bị xâm hại tình dục [S8]. Con số này để người quanh họ biết mà che chở. Nó không phải số phận: khoảng một nửa không gặp lại chuyện ấy.
 
-**Giấc mơ lặp lại sau tai nạn chữa được không?** Có cách tập riêng: ban ngày viết lại giấc mơ với một cái kết khác, rồi tập nghĩ tới nó. Nhiều nghiên cứu thấy cách này giúp bớt ác mộng [S10].
+**Giấc mơ lặp lại sau tai nạn chữa được không?** Có cách tập riêng: ban ngày viết lại giấc mơ với một cái kết khác, rồi tập nghĩ tới nó. Một bài gộp 13 nghiên cứu thấy người tập bớt ác mộng hẳn. Nhưng trong nghiên cứu duy nhất so với một cách chữa khác, phần hơn chỉ nhỏ [S10].
 
 **Về nguồn.** Với S5, S7, S8 và S9, người viết chỉ đọc phần tóm tắt. S3, S4, S6 đọc những phần dùng ở đây. Nhóm 39 người trong S7 được chẩn đoán rối loạn nhân cách ranh giới, một bệnh làm quan hệ hay sóng gió. Hai sách của Freud đọc bản dịch tiếng Anh, chỉ những phần dùng ở đây. Có sách tiếng Việt gọi khái niệm này là "cưỡng bức lặp lại" hoặc "xung lực lặp lại".
 

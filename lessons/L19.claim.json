@@ -1,8 +1,7 @@
 {
-  "claimed_at": "2026-10-28T07:41:17Z",
-  "done_at": "2026-10-28T10:01:38Z",
-  "heartbeat_at": "2026-10-28T10:01:38Z",
+  "claimed_at": "2026-12-31T08:34:02Z",
+  "heartbeat_at": "2026-12-31T08:34:02Z",
   "id": "L19",
-  "owner": "claude/trusting-maxwell-8f85od",
-  "status": "done"
+  "owner": "claude/trusting-ride-fxcs5z",
+  "status": "doing"
 }

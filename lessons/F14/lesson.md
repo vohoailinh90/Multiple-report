@@ -80,7 +80,7 @@ Vậy họ mơ gì? Họ mơ mình bị bỏ rơi, bị từ chối, làm gì c�
 
 Beck nghĩ: có lẽ không cần đào sâu hơn. Chính cách họ nhìn mình đã làm họ buồn. Trong đầu họ hay vụt qua những câu như "mình vô dụng". Ông giúp họ bắt lấy câu ấy, rồi hỏi lại: có đúng thế không? [S3]
 
-Từ đó mọc ra trị liệu **nhận thức hành vi** (cognitive behavioral therapy, hay CBT). "Nhận thức" là cách nghĩ. "Hành vi" là việc làm. Ta soi lại cách nghĩ, rồi thử làm khác đi.
+Cách chữa ấy là trị liệu nhận thức. Về sau, nhiều người ghép nó với cách chữa bằng việc làm. Kiểu ghép có tên là trị liệu **nhận thức hành vi** (cognitive behavioral therapy, hay CBT) [S3]. "Nhận thức" là cách nghĩ. "Hành vi" là việc làm. Ta soi lại cách nghĩ, rồi thử làm khác đi.
 
 Nếu chị Nga gặp một người chữa theo cành này, buổi hẹn sẽ khác. Người ấy có thể đưa chị tờ giấy: "Lúc khách chê, câu gì vụt qua đầu chị?" Chị viết: "Mình may dở". Rồi hai người cùng đếm: tháng này bao nhiêu áo, bao nhiêu áo bị chê?
 

@@ -183,6 +183,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 - [Freud và trị liệu tâm lý ngày nay: gốc cũ, cành mới](../F14/lesson.md)
 - [Dồn nén và ký ức theo Freud: vị khách bị đẩy ra cửa](../F06/lesson.md)
 - [Giấc mơ theo Freud: chiếc vali đóng trong đêm](../F09/lesson.md)
+- [Lo âu và triệu chứng theo Freud: chuông báo khói trong nhà](../F16/lesson.md)
 
 ## Lưu ý
 

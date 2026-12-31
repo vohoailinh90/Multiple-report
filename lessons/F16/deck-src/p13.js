@@ -1,0 +1,3 @@
+Q(13,4,1,'Né thì êm, nhưng đường đi hẹp dần','');
+[['Tháng đầu','né thang máy ở công ty',500],['Tháng thứ hai','né luôn thang ở siêu thị',370],['Tháng thứ ba','bạn mời cưới ở tầng 12,\nchị báo bận',250]].forEach(([a,b,h],i)=>{const x=96+i*576,y=290+(400-h*.8)/2;R(x,212,576,548,'#4F6396',{r:0});R(x,y,576,h*.8,'#EAF0FF',{r:0,s:0});L(x,y,x+576,y,I,6);L(x,y+h*.8,x+576,y+h*.8,I,6);D(x,218,576,64,a,46,W);const u=h/560,f=y+h*.8-4;tm(x+390,f,u*.98,['9','','12'][i]);X2(x+390,f-150*u,60*u,14);oanh(x+180,f,u*.95,{m:[0,3,3][i],g:8});D(x+4,[694,662,630][i],568,[62,80,120][i],b,38,W)});
+TB('Đầu gối đau. Còn chuyện với sếp thì y nguyên.',GB,52);

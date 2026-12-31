@@ -1,0 +1,3 @@
+Q(24,6,0,'Tự kiểm tra: che bên phải','[S1], [S2]');
+[['Freud ví nỗi lo\nvới gì trong y tế?','Mũi tiêm phòng: đau một chút\nđể tránh trận ốm lớn [S1].'],['Vì sao triệu chứng là\nmột thoả hiệp?','Hai bên trong lòng\nđều được một phần [S2].'],['Vì sao né tránh làm\nnỗi sợ ở lại?','Ta không có dịp thấy\nthứ ấy không nguy.'],['Có người sợ thang máy:\nnên đẩy họ vào không?','Không. Từng bước, họ tự\nquyết, có người biết cách.']].forEach(([a,b],i)=>{const y=212+i*184;R(96,y,800,160,W,{r:24});E(116,y+40,80,80,TI);D(116,y+40,80,80,''+(i+1),44);Z(222,y,664,160,a,40);R(920,y,904,160,TI,{r:24});Z(950,y,700,160,b,40)});
+kim(1738,292,.52);ng(1712,544,.33,'#E0705A',{m:2});ng(1766,544,.33,'#6F87AD',{h:'#8A5A32',m:2});st(1680,720,120,100,4,HG);tm(1738,914,.36,'2',1);

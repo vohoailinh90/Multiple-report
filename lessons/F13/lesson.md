@@ -32,7 +32,7 @@ Chị Thoa và mọi người quanh chị là do bài đặt ra. Nửa đầu k�
 
 Ba người yêu của chị Thoa chẳng giống gì nhau. Người đầu lái xe tải. Người thứ hai chơi đàn. Anh Hải thì sửa máy tính.
 
-Vậy mà lần nào chuyện cũng đi đúng bốn bước:
+Vậy mà hai lần trước, chuyện đi đúng bốn bước. Lần này đang ở bước hai:
 
 1. Anh ấy trễ hẹn. Chị ngồi chờ.
 2. Chị nói: "Không sao đâu".
@@ -84,7 +84,7 @@ Giống như lái xe ra khỏi rãnh. Giật tay lái một cái thì bánh lạ
 Chị Thoa thử ba việc nhỏ:
 
 - **Thấy:** "À, mình lại đang ngồi ở bậc cửa".
-- **Dừng:** chưa vội bấm "không sao đâu".
+- **Dừng:** chưa bấm "không sao đâu" thêm lần nữa.
 - **Thử một câu khác:** "Em chờ lâu nên em buồn. Mấy giờ anh tới được?"
 
 Chị gõ câu mới, rồi xoá. Khó thật.
@@ -123,7 +123,7 @@ Freud nghĩ tới một sức thúc bí ẩn. Ngày nay, người ta có những
 
 **2. Khớp với điều mình vẫn tin.** Trong một thí nghiệm khác, mỗi người được chọn: đọc lời khen hay lời chê về mình. Người nghĩ tốt về mình phần lớn chọn lời khen. Người vốn nghĩ kém về mình lại hay chọn lời chê [S4]. Lời chê thì đau, nhưng nghe quen, nghe "đúng là mình".
 
-**3. Nếp từ bé.** Nếp gắn bó với bố mẹ theo ta một thời gian, ở mức vừa phải, rồi phai dần. Sau hơn 15 năm thì khó thấy dấu [S5].
+**3. Nếp từ bé.** Nếp gắn bó với bố mẹ có theo ta lớn lên, ở mức vừa phải. Rồi nó phai dần. Sau hơn 15 năm thì khó thấy dấu [S5]. Vậy với người đã lớn, đây là lý do yếu.
 
 **4. Hoàn cảnh.** Ta sống ở đâu, làm nghề gì, gặp những ai: các thứ ấy cũng lặp lại. Và có khi người kia xử tệ thật.
 
@@ -133,7 +133,7 @@ Có bốn lý do này, ta chưa cần tới sức thúc bí ẩn của Freud.
 
 Giờ ta hỏi ba câu.
 
-**Câu 1. Người ta có lặp lại chuyện cũ thật không?** Có, ở mức nào đó. Một nghiên cứu ở Đức theo dõi nhiều người trong chín năm. Người yêu mới của họ có tính nết hơi giống người yêu cũ. Giống nhiều hơn mức tình cờ [S6]. Nghiên cứu này chỉ so tính nết. Nó chưa xem *chuyện* có lặp lại như của chị Thoa hay không.
+**Câu 1. Người ta có lặp lại chuyện cũ thật không?** Mới thấy một phần. Một nghiên cứu ở Đức theo dõi nhiều người trong chín năm. Người yêu mới của họ có tính nết hơi giống người yêu cũ. Giống nhiều hơn mức tình cờ [S6]. Nghiên cứu này chỉ so tính nết. Nó chưa xem *chuyện* có lặp lại như của chị Thoa hay không.
 
 **Câu 2. Có một sức thúc riêng bắt ta lặp lại không?** Người viết chưa thấy nghiên cứu nào chứng minh. Chính Freud cũng dè dặt. Ông nhận rằng trò cuộn chỉ có thể hiểu cách khác. Ông cũng nhận rằng nhiều chuyện "số phận" có thể giải thích bằng lý lẽ thường [S2].
 
@@ -189,7 +189,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Bà cụ bỏ nhà.** Freud kể về một bà cụ hay bỏ nhà, bỏ chồng mà đi, không hiểu vì sao. Bà tới chữa và quý ông rất nhanh. Đúng một tuần sau, bà bỏ ông mà đi. Ông chưa kịp nói gì [S1]. Chuyện cũ lặp lại ngay với người chữa.
 
-**Một cái sân chơi.** Theo Freud, phòng khám giống một sân chơi có rào. Ở đó chuyện cũ được phép diễn lại, để cả hai cùng nhìn [S1]. Khi chuyện cũ diễn lại với chính người chữa, đó là chuyển cảm. Bài F12 kể kỹ.
+**Một cái sân chơi.** Theo Freud, phòng khám giống một sân chơi. Ở đó chuyện cũ được phép diễn lại, để cả hai cùng nhìn [S1]. Khi chuyện cũ diễn lại với chính người chữa, đó là chuyển cảm. Bài F12 kể kỹ.
 
 **Khoan quyết việc lớn.** Freud khuyên người đang chữa khoan quyết những việc lớn như chọn nghề hay chọn bạn đời. Ông sợ họ làm lại chuyện cũ ngoài đời, trước khi kịp hiểu nó [S1].
 
@@ -216,7 +216,7 @@ Bài này để học, không phải lời khuyên y tế. Đừng dùng nó đ�
 
 Nếu một chuyện buồn cứ lặp lại làm bạn khổ, bạn có thể tìm nhà trị liệu tâm lý. Nếu bạn hay mơ lại một chuyện kinh hoàng, hãy gặp bác sĩ.
 
-Nếu bạn đang bị đánh, bị ép hay bị doạ, việc đầu tiên không phải là tìm "rãnh" của mình. Việc đầu tiên là được an toàn. Hãy tới chỗ người bạn tin, hoặc gọi công an ở số 113.
+Nếu bạn đang bị đánh, bị ép hay bị doạ, việc đầu tiên không phải là tìm "rãnh" của mình. Việc đầu tiên là được an toàn. Hãy tới chỗ người mà bạn tin, hoặc gọi công an ở số 113.
 
 ## Nguồn tham khảo
 

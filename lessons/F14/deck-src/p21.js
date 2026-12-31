@@ -1,0 +1,6 @@
+Q(21,6,1,'Còn ba chỗ cần dè dặt','[S3], [S5]');
+const t=[['Beck bác được Freud?','Ông kiểm một ý,\nvề người trầm cảm.\nCác ý khác phải\nkiểm riêng.'],['Con số chắc không?','Vừa phải. So với viên\nthuốc không có chất\nchữa bệnh, tâm động\nhọc chưa hơn rõ.'],['Hình cái cây đủ chưa?','Chưa. Không phải kiểu\nnào cũng mọc từ Freud.\nCó cây khác, mọc\ntừ gốc khác.']];
+o3((x,i)=>{TH2(x,212,544,718,XA,t[i][0],42);D(x+8,670,528,250,t[i][1],42);
+if(i==0){giay(x+140,330,264,320,9);[0,1,2,3].forEach(k=>{const y=374+k*70;R(x+166,y-26,56,52,W,{r:8,w:4});k?D(x+166,y-26,56,52,'?',36,X[6]):X2(x+194,y,15,9);R(x+240,y-8,130,16,k?'#C9CED6':DO,{r:8,s:0})})}
+if(i==1){L(x+272,370,x+272,630,I,12);L(x+100,400,x+444,400,I,12);R(x+202,622,140,24,NAU,{r:8});[100,444].forEach(d=>{L(x+d,400,x+d-60,520,I,5);L(x+d,400,x+d+60,520,I,5);R(x+d-74,514,148,26,'#C9CED6',{r:12})});qua(x+100,478,34);R(x+404,480,80,34,W,{r:17,w:4});R(x+404,480,42,34,'#BFD3E6',{r:17,w:4});D(x+222,300,100,80,'?',60,X[6])}
+if(i==2){san(x,590,544,100,DAT);R(x+3,646,538,50,W,{s:0,r:0});L(x,646,x+544,646,I,5);cay(x+165,592,.5);[0,1].forEach(k=>{const a=x+410,c=k?'#5F6E9E':I;L(a,590,a,430,c,k?26:36);L(a,600,a-40,628,c,k?12:20);L(a,600,a+40,628,c,k?12:20)});[[-60,0],[60,0],[0,0]].forEach(([d],k)=>G(x+410-110+k*0,330+k*62,220,190,3,'#B5CBFA'))}});

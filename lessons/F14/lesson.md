@@ -90,7 +90,7 @@ Chị Nga hỏi thẳng: "Thế có đỡ thật không cô?"
 
 Câu trả lời ngắn: thường là có. Và phần lớn các kiểu cho kết quả gần nhau.
 
-**Quả của cành gần.** Một nhóm nghiên cứu gom nhiều kết quả lại. Người được chữa kiểu tâm động học đỡ hơn nhóm so sánh. Điều này thấy ở trầm cảm, lo âu và vài chứng khác. Mức đỡ có vẻ ngang với các cách chữa khác [S4].
+**Quả của cành gần.** Một nhóm nghiên cứu gom nhiều kết quả lại. Người được chữa kiểu tâm động học đỡ hơn nhóm đem ra so, tức những người không được chữa kiểu này. Mức đỡ có vẻ ngang với các cách chữa khác [S4].
 
 **So các cành với nhau.** Một nghiên cứu rất lớn so tám kiểu trị liệu cho người trầm cảm, có cả hai cành trên. Kiểu nào cũng tốt hơn là để người ta chờ. Phần lớn các kiểu không hơn kém nhau rõ rệt [S5].
 
@@ -122,7 +122,7 @@ Giờ ta hỏi ba câu.
 
 **Câu 2. Beck đã chứng minh Freud sai?** Cũng chưa. Ông kiểm *một* ý, về người trầm cảm. Ý ấy không khớp. Các ý khác phải kiểm riêng từng cái.
 
-**Câu 3. Các con số ấy có chắc không?** Chắc vừa phải. Bài khen tâm động học có nhiều người theo hướng ấy cùng viết, nên cần đọc dè dặt. Nghiên cứu lớn kia còn so với thuốc giả, tức viên thuốc không có chất chữa bệnh. Phần lớn các kiểu hơn thuốc giả rõ rệt. Riêng tâm động học thì chưa thấy rõ [S5].
+**Câu 3. Các con số ấy có chắc không?** Chắc vừa phải. Nhóm khen tâm động học có nhiều người theo chính hướng ấy, nên cần đọc dè dặt. Nghiên cứu lớn kia cũng chưa thấy rõ tâm động học hơn thuốc giả, tức viên thuốc không có chất chữa bệnh [S5].
 
 Hình cái cây cũng có chỗ chưa đúng. Không phải kiểu trị liệu nào cũng mọc từ Freud. Có những cây khác mọc từ gốc khác.
 
@@ -178,7 +178,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 **Con số của phân tâm học cổ điển.** Bài tổng hợp gom 14 nghiên cứu, 603 người. Chỉ một nghiên cứu có nhóm so sánh. Phần lớn chỉ tính người theo tới cùng, nên người bỏ dở không được đếm [S6].
 
-**Hai con số.** Nghiên cứu lớn về trầm cảm gom 331 thí nghiệm, hơn 34 nghìn người [S5]. Bài về sự hợp nhau gom 295 nghiên cứu [S7].
+**Hai con số.** Nghiên cứu lớn về trầm cảm gom 331 thí nghiệm, hơn 34 nghìn người. Phần lớn các kiểu hơn thuốc giả rõ rệt, riêng tâm động học thì chưa thấy rõ [S5]. Bài về sự hợp nhau gom 295 nghiên cứu [S7].
 
 **Hợp nhau quan trọng tới đâu?** Mối liên hệ ở mức vừa phải, và thấy ở nhiều nước, nhiều kiểu trị liệu. Nhưng nó chưa cho biết cái nào có trước. Có khi người ta thấy đỡ rồi mới quý người chữa [S7].
 

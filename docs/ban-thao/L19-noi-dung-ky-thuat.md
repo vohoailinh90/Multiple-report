@@ -342,7 +342,7 @@ Mỗi mạch trình bày bốn khung: *khóa → vừa bật → đang mở → 
 Nguồn 5 V; LED đỏ rơi 2,0 V [Ví dụ]; R_LED 220 Ω; 2N3904; R_Base 2,2 kΩ; tín hiệu 0/5 V.
 - Tắt: Base 0 V. Không dòng nào. LED tắt, chân Collector gần 5 V.
 - Bật: dòng Base = (5 − 0,85) / 2200 = 1,9 mA (0,85 V là V_BE(sat) lớn nhất ở 10 mA). Dòng LED = (5 − 2,0 − 0,2) / 220 = **12,7 mA**.
-- Đủ đẩy không? 12,7 / 1,9 ≈ 6,7 lần, nhỏ hơn tỉ lệ 10 lần mà datasheet dùng để bảo đảm V_CE(sat) ≤ 0,2 V ở 10 mA [2N3904] → mở hết.
+- Đủ đẩy không? 12,7 / 1,9 ≈ 6,7 lần. Datasheet bảo đảm V_CE(sat) ≤ 0,2 V ở 10 mA khi dòng Base bằng 1/10 dòng Collector [2N3904]; ở đây dòng Base còn dư hơn mức ấy → mở hết.
 - Tín hiệu 3,3 V: 1,1 mA, tỉ lệ ~11 lần: vẫn được, vì β tối thiểu ở 10 mA là 100, chỉ là sát mức thử 10 lần.
 - Sai thì sao: bỏ R_Base → dòng Base chỉ bị chân bo mạch chặn, hỏng một trong hai. Bỏ R_LED → LED cháy.
 - Công suất van: 0,0127 × 0,2 ≈ 2,5 mW.
@@ -370,7 +370,7 @@ FQP30N06L; điện trở Gate 220 Ω; điện trở kéo Gate–Source 100 kΩ; 
 Nguồn 12 V, tải 2 A nối Drain–đất. FQP27P06; R1 = 10 kΩ từ Gate lên Source; R2 = 1 kΩ từ Gate xuống Collector của 2N3904; R_Base 10 kΩ; 100 kΩ Base–đất.
 - **Vì sao không nối thẳng bo 5 V vào Gate?** Muốn tắt, Gate phải lên 12 V. Bo chỉ lên 5 V → V_GS = −7 V → **van vẫn mở**. (Cái bẫy 12 V/5 V của SparkFun [SF].)
 - Tín hiệu 0: NPN khóa, R1 kéo Gate lên 12 V, V_GS = 0 → tắt.
-- Tín hiệu 5 V: dòng Base (5 − 0,85)/10.000 = 0,4 mA; NPN mở; dòng qua R1, R2 = 12/11.000 = 1,1 mA; V_GS = −12 × 10/11 = **−10,9 V** → vượt mức −10 V mà datasheet ghi 0,07 Ω → sụt 0,14 V, 0,28 W, nóng thêm ~18 °C.
+- Tín hiệu 5 V: dòng Base (5 − 0,85)/10.000 = 0,4 mA; NPN mở; dòng qua R1, R2 = 12/11.000 = 1,1 mA; V_GS = −12 × 10/11 = **−10,9 V** (bỏ qua sụt áp ~0,2 V của NPN; tính cả thì ~−10,7 V) → vượt mức −10 V mà datasheet ghi 0,07 Ω → sụt 0,14 V, 0,28 W, nóng thêm ~18 °C.
 - Giới hạn Gate ±25 V [FQP27]: ở 12 V an toàn. Trên ô tô, đường nguồn có xung điện áp cao, phải thêm đi-ốt Zener Gate–Source. [Zener: thực hành, chưa có nguồn riêng]
 - Tắt chậm: R1 phải xả ~43 nC → cỡ 100 µs [Tính thô]. TI nói thẳng kiểu mạch này không hợp với đóng ngắt nhanh [SLUA]. Dùng làm công tắc nguồn, không dùng PWM nhanh.
 - Mạch này không đảo: tín hiệu cao thì tải chạy.
@@ -407,7 +407,7 @@ Lúc yên [Tính, có kể dòng Base, V_BE = 0,65 V]:
 
 **Méo:** Collector chỉ nằm trong khoảng từ ~1 V đến 9 V. Vào quá khoảng ±0,8 V thì đỉnh bị cắt bằng.
 
-**Đọc thêm:** thêm tụ song song R_E → khuếch đại khoảng 150 lần nhưng méo và đổi theo nhiệt [Tính: I_C × R_C / 25 mV]. Trở kháng vào ~7,6 kΩ; với tụ 10 µF, tần số thấp nhất ~2 Hz. Tải nối sau phải lớn hơn nhiều so với 4,7 kΩ, nếu không độ khuếch đại tụt: **không nối thẳng loa 8 Ω**.
+**Đọc thêm:** thêm tụ song song R_E → khuếch đại khoảng 150 lần nhưng méo và đổi theo nhiệt [Tính: I_C × R_C / 25 mV]. **Trở kháng vào** [Tính, hệ số khuếch đại dòng 100]: khi chưa có tụ song song R_E là ~7,6 kΩ, với tụ vào 10 µF thì tần số thấp nhất ~2 Hz; khi có tụ ấy chỉ còn ~2 kΩ, tần số thấp nhất tăng lên ~8 Hz. Tải nối sau phải lớn hơn nhiều so với 4,7 kΩ, nếu không độ khuếch đại tụt: **không nối thẳng loa 8 Ω**.
 
 **Hình 15.** Ba dải sóng thẳng hàng theo thời gian: Base (nhấp nhô quanh 1,5 V), dòng (quanh 0,85 mA), Collector (quanh 5 V, lật ngược, cao 4,6 lần). Cạnh đó là sơ đồ mạch, đánh số 1–4.
 
@@ -435,7 +435,7 @@ Bộ so sánh nhìn điện áp ra, thấp thì mở van thêm. 12 V xuống 5 V
 | **mở** | **mở** | – | – | **CẤM: nguồn chập đất** |
 
 - Động cơ 2 A: sụt 2 × (0,07 + 0,045) = 0,23 V, nhiệt tổng 0,46 W; động cơ còn ~11,8 V.
-- **Chập thẳng (shoot-through):** 12 V / (0,07 + 0,035) ≈ 114 A trên lý thuyết; thực tế nguồn và dây hạn chế bớt, nhưng đủ phá van trong chớp mắt.
+- **Chập thẳng (shoot-through):** 12 V / (0,07 + 0,045) ≈ 104 A trên lý thuyết (van N mở bằng 5 V); thực tế nguồn và dây hạn chế bớt, nhưng đủ phá van trong chớp mắt.
 - **Vì sao hay xảy ra dù lập trình đúng?** Van tắt chậm hơn bật. Nên phải chờ: **thời gian chết** (dead time). DRV8871 tự chèn 220 ns [DRV].
 - **Trong thời gian chết dòng động cơ đi đâu?** Qua đi-ốt thân: từ đất → đi-ốt Q2 → động cơ → đi-ốt Q3 → nguồn. Dòng quay ngược về nguồn, nên nguồn phải có tụ lớn.
 - **Đảo chiều đột ngột** khi đang quay: hãm trước rồi mới đảo.
@@ -473,7 +473,7 @@ Số của TI, tài liệu LM1949 [LM1949]: kim phun 1 Ω, 2 mH; ắc quy 14 V; 
 3. Hết lệnh: van khóa, dòng chạy qua Zener.
 - **Vì sao hai mức?** Nhấc kim cần dòng gấp nhiều lần giữ kim. Giữ bằng dòng nhỏ thì đỡ nóng và tắt nhanh hơn.
 - **Van làm cả hai kiểu trong một xung:** bước 1 là công tắc, bước 2 là *mở hé* để giữ dòng. Lúc giữ nó nóng: (14 − 0,94 × 1,1) × 0,94 ≈ **12 W** [Tính]. Ví dụ hay nhất trong bài cho câu hỏi số 1 của chủ repo.
-- **Vì sao Zener 33 V mà không phải đi-ốt như relay?** Kim phải đóng nhanh. Từ 0,94 A xuống 0,3 A (mức kim đóng): đi-ốt ~0,85 ms, Zener ~0,065 ms, **nhanh hơn khoảng 13 lần** [Tính: đi-ốt 0,9 V; cuộn dây xả với 33 − 14 = 19 V]. TI cũng nêu thời gian xả dài là một lý do không dùng đi-ốt.
+- **Vì sao Zener 33 V mà không phải đi-ốt như relay?** Kim phải đóng nhanh. Từ 0,94 A xuống 0,3 A (mức kim đóng): đi-ốt ~0,82 ms, Zener ~0,065 ms, **nhanh hơn khoảng 13 lần** [Tính: qua đi-ốt, vòng xả có 0,9 V của đi-ốt và 1,1 Ω của cuộn dây cùng điện trở đo; qua Zener, cuộn dây xả với 33 − 14 = 19 V]. TI cũng nêu thời gian xả dài là một lý do không dùng đi-ốt.
 - Chip này có từ 1995: dùng để *hiểu nguyên lý*, không nói ECU đời mới dùng đúng nó. Động cơ phun trực tiếp dùng điện áp cao hơn [Chưa có nguồn, đề nghị bỏ].
 
 ### C12d. Đánh lửa: IGBT

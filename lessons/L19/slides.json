@@ -174,7 +174,7 @@
     "Tấm kim loại và miếng nhôm tản nhiệt: nóng thoát nhanh",
     "Đọc mã trên thân, tra datasheet: tờ thông số của hãng"
    ],
-   "notes": "Vì sao có con phải to? Vì nhiệt. Dòng điện chạy qua làm transistor nóng lên. Con lớn có tấm kim loại, bắt được vào miếng nhôm tản nhiệt, nên thoát nhiệt nhanh hơn và thường chịu được dòng lớn hơn. Ảnh bên trái là bốn cỡ vỏ chụp cạnh nhau; ảnh bên phải là hai con loại dán lớn bên que diêm. Hai ảnh không cùng tỷ lệ. Muốn biết con trong tay mình chịu được bao nhiêu thì đừng đoán theo cỡ: đọc mã in trên thân rồi tìm datasheet của đúng mã đó. Datasheet là tờ thông số do hãng làm ra công bố.",
+   "notes": "Vì sao có con phải to? Vì nhiệt. Dòng điện chạy qua làm transistor nóng lên. Con lớn có tấm kim loại, bắt được vào miếng nhôm tản nhiệt, nên thoát nhiệt nhanh hơn và thường chịu được dòng lớn hơn. Cẩn thận: tấm này thường có điện, nên đừng để nó chạm vào kim loại khác; khi cần thì lót miếng cách điện. Ảnh bên trái là bốn cỡ vỏ chụp cạnh nhau; ảnh bên phải là hai con loại dán lớn bên que diêm. Hai ảnh không cùng tỷ lệ. Muốn biết con trong tay mình chịu được bao nhiêu thì đừng đoán theo cỡ: đọc mã in trên thân rồi tìm datasheet của đúng mã đó. Datasheet là tờ thông số do hãng làm ra công bố.",
    "layout": "figure",
    "tone": "dark",
    "chapter": "Vật liệu và kích thước",
@@ -205,7 +205,7 @@
     "Điện trở 1.000 Ω cản bớt dòng, kẻo cháy",
     "Cực âm bo nối cực âm pin"
    ],
-   "notes": "Minh thử trước với một bóng đèn LED nhỏ có sẵn điện trở bảo vệ. Transistor thuộc loại NPN, mã 2N3904. Mạch có hai đường điện. Đường lớn màu xanh dương: từ cực dương của pin, qua đèn, vào chân vào, ra chân ra, rồi về cực âm của pin. Đường ra hiệu màu cam: từ bo mạch, qua điện trở, tới chân điều khiển. Cực âm của bo mạch cũng nối về cực âm của pin để dòng ra hiệu có đường quay về. Điện trở cản bớt dòng vào chân điều khiển; thiếu nó, dòng vào quá lớn và transistor có thể cháy. Thứ tự ba chân ngoài thật phải xem datasheet.",
+   "notes": "Minh thử trước với một bóng đèn nhỏ có sẵn điện trở bảo vệ. Transistor thuộc loại NPN, mã 2N3904. Mạch có hai đường điện. Đường lớn màu xanh dương: từ cực dương của pin, qua đèn, vào chân vào, ra chân ra, rồi về cực âm của pin. Đường ra hiệu màu cam: từ bo mạch, qua điện trở, tới chân điều khiển. Cực âm của bo mạch cũng nối về cực âm của pin để dòng ra hiệu có đường quay về. Điện trở cản bớt dòng vào chân điều khiển; thiếu nó, dòng vào quá lớn và transistor có thể cháy. Thứ tự ba chân ngoài thật phải xem datasheet.",
    "layout": "connection-diagram",
    "tone": "light",
    "chapter": "Điều khiển"

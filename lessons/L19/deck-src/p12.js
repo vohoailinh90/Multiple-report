@@ -1,4 +1,4 @@
-Q(12,3,0,'Mạch của Minh: một đường lớn, một đường ra hiệu','Minh thử trước với một bóng đèn LED nhỏ, có sẵn điện trở bảo vệ.','[S4]');
+Q(12,3,0,'Mạch của Minh: một đường lớn, một đường ra hiệu','Minh thử trước với một bóng đèn nhỏ, có sẵn điện trở bảo vệ.','[S4]');
 R(96,212,1728,720,W,{sh:8});
 PL([1660,420,1660,280,980,280,980,320],BL,18);PL([980,440,980,860,1660,860,1660,740],BL,18);
 L(1420,280,1300,280,BL,18,{a:1,z:52});L(1230,860,1350,860,BL,18,{a:1,z:52});

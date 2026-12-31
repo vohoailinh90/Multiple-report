@@ -97,7 +97,7 @@ Mỗi dòng là số của một con cụ thể, không phải của mọi con c
 
 Muốn mở van, ta cho một dòng điện nhỏ chảy vào chân điều khiển.
 
-Minh thử trước với một bóng đèn LED nhỏ. Con transistor thuộc loại **NPN**, mã 2N3904. Mạch có hai đường điện:
+Minh thử trước với một bóng đèn nhỏ. Con transistor thuộc loại **NPN**, mã 2N3904. Mạch có hai đường điện:
 
 - **Đường lớn:** cực dương của pin → đèn → chân vào → chân ra → cực âm của pin.
 - **Đường ra hiệu:** bo mạch → điện trở → chân điều khiển.
@@ -231,6 +231,8 @@ Phần này dành cho người muốn đi sâu. Bỏ qua vẫn hiểu bài, như
 
 **Thứ tự chân.** Nhìn vào mặt phẳng của vỏ TO-92, loại 2N thường xếp Emitter, Base, Collector. Nhiều loại BC lại xếp Collector, Base, Emitter [S12].
 
+**Đèn LED.** Bóng đèn của Minh là đèn LED có sẵn điện trở bảo vệ. LED rời thì phải mắc thêm điện trở, nếu không dễ cháy.
+
 **Tính điện trở ở Base.** Base cao hơn Emitter khoảng 0,6 V thì NPN bắt đầu mở [S4]. Bo mạch đưa ra 5 V. Điện trở chịu phần điện áp còn lại: 5 − 0,6 = 4,4 V. Chia cho 1.000 Ω, dòng vào Base là 4,4 mA. Chừng ấy đủ cho đèn LED, nhưng quá ít cho máy bơm. Con số khoảng 100 lần chỉ đúng khi dòng còn nhỏ. Ở 100 mA, datasheet của 2N3904 chỉ bảo đảm ít nhất 30 lần [S6]; ở 400 mA thì đã vượt sức nó. Vì thế máy bơm quay ì ạch, và transistor nóng lên vì chỉ mở một phần.
 
 **Kiểm tra NPN đầy đủ.** Ở nấc đi-ốt, NPN trông giống hai đi-ốt ghép lại [S4].
@@ -277,6 +279,7 @@ Một trong hai dòng đầu hiện OL thì con đó đã đứt bên trong. B�
 - Đừng mở đồ đang cắm điện nhà. Điện 220 V có thể gây chết người. Bên trong một số thiết bị vẫn còn điện sau khi rút phích.
 - Thấy nóng, khói hay mùi khét thì ngắt nguồn trước, xem xét sau.
 - Đừng nối thẳng động cơ vào chân tín hiệu như Minh lúc đầu. Bo mạch có thể hỏng.
+- Tấm kim loại của transistor lớn thường nối với mạch điện bên trong. Đừng để nó chạm vào kim loại khác. Nếu miếng tản nhiệt chạm vào chỗ khác hoặc dùng chung cho nhiều con, hãy lót miếng cách điện ở giữa [S13].
 - Khi làm thật: **đọc datasheet trước, cắm điện sau**. Mạch của Minh chỉ là ví dụ để hiểu.
 
 ## Nguồn tham khảo

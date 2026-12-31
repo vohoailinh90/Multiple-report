@@ -1,0 +1,36 @@
+const ID='F13',N=29;
+const DA='#F3CDA9',TO='#2B1B22',NE='#FBF3E4',DE='#1F3A4D',TR='#DDE8F3',GO='#E8B98A',DO='#C8243A',C1='#CDBDF7',GB='#AFC6FF',HG='#8FD8D2',O2='#FFB27A',DI='#FFE066',XA='#D3CEDD',TI='#B5DE98',HO='#F9BBD0',NAU='#6B4A2E',SP='#EBCF9C',LA='#B8CCD6';
+const X=['','#5A3FA0','#0F6B66','#9A430C','#A0305E','#2F4E9E','#5F5A75','#3B6B1F'],TC=['','Chiếc ghế trống','Vòng','Rãnh','Câu đố','Lái','Thử và kiểm lại','Nhớ và đọc thêm'],CM=['',C1,HG,O2,HO,GB,XA,TI];
+const D=(x,y,w,h,t,z=36,c=I)=>T(x,y,w,h,t,z,c,{b:1,c:1}),Z=(x,y,w,h,t,z=36,c=I)=>T(x,y,w,h,t,z,c,{b:1});
+const AR=(a,b,c,d,k=I,w=14)=>L(a,b,c,d,k,w,{a:1,z:w*2.8});
+const X2=(x,y,s,w=14)=>{L(x-s,y-s,x+s,y+s,DO,w);L(x+s,y-s,x-s,y+s,DO,w)};
+const Q=(n,c,k,t,f,s)=>S('PAGE',n,k?DE:NE,'CHƯƠNG '+c+' · '+TC[c],X[c],t,s||'',f?'Nguồn: '+f:'',{k});
+const U=(x,y,u)=>[(a,b,w,h,f,q=10,z)=>R(x+a*u,y+b*u,w*u,h*u,f,{r:q*u,w:5*u,s:z?0:I}),(a,b,w,h,f,z)=>E(x+a*u,y+b*u,w*u,h*u,f,{w:5*u,s:z?0:I})];
+const tay=(x,y,u,f,s,o)=>{const p=s*40,g=s<0?o.l:o.r,q=g||[s*72,-124],c=x+q[0]*u,e=y+q[1]*u;L(x+p*u,y-222*u,c,e,I,34*u);L(x+p*u,y-222*u,c,e,f,24*u);E(c-17*u,e-17*u,34*u,34*u,DA,{w:5*u})};
+const ng=(x,y,u,f,o={})=>{const [r,e]=U(x,y,u),h=o.h||TO,g=o.g||0;[-38,4].forEach(p=>{r(p,-120,34,112,'#8A86A0',8);r(p-6,-22,42,22,I,8,1)});
+if(o.k==1)r(-60,-354,120,168,h,48);r(-54,-252,108,148,f,34);[-1,1].forEach(s=>tay(x,y,u,f,s,o));
+if(o.k==3)e(-27,-400,54,54,h);e(-52,-366,104,106,h);e(-46,o.k==4?-362:-350,92,o.k==4?110:98,DA);if(o.k!=4)e(-42,-360,84,42,h,1);
+e(-22+g,-312,11,14,I,1);e(11+g,-312,11,14,I,1);if(o.m==1)e(-10+g,-284,22,20,'#7A2B2B',1);else if(o.m>1)A(x+g*u,y+(o.m==2?-288:-264)*u,15*u,o.m==2?20:200,o.m==2?160:340,'#7A2B2B',5*u);else r(-10+g,-274,20,6,'#7A2B2B',3,1)};
+const mk=(f,d)=>(x,y,u,o={})=>ng(x,y,u,f,Object.assign({},d,o));
+const bb=(x,y,w,h,f,t,z=40,o={})=>{let go=()=>{};if(o.p){const [a,b]=o.p,m=Math.max(x+70,Math.min(x+w-70,a)),n=b>y?y+h-14:y+14;if(o.i)[.3,.6,.88].forEach((s,i)=>{const r=17-4*i;E(m+(a-m)*s-r,n+(b-n)*s-r,2*r,2*r,f,{w:4})});else{const q=c=>0;go=(c,g)=>[-16,-5,5,16].forEach(j=>L(m+j,n,a+(m-a)*q(c),b+(n-b)*q(c),c,g));go(I,20)}}
+R(x,y,w,h,f,{r:Math.min(h/2,50)});go(f,11);if(t)D(x+20,y+8,w-40,h-16,t,z)};
+const thoa=mk('#D25F8D',{k:3}),hai=mk('#4F7FB5',{}),phong=mk('#D9793D',{}),sep=mk('#7C95B8',{h:'#A7A2AD'}),ban2=mk('#3F9B78',{k:1}),vo=mk('#B56BB0',{k:1}),bs=mk('#E3E8EF',{h:'#8A5A32'}),kh=mk('#8E86B8',{}),bt=(x,y,u,o)=>be(x,y,u,'#D25F8D',Object.assign({k:1},o)),bc=(x,y,u,o)=>be(x,y,u,'#4F7FB5',o);
+const fr=(x,y,u,o={})=>{ng(x,y,u,'#6E6A7C',Object.assign({h:'#A7A2AD',m:0},o));const g=o.g||0;E(x+(g-30)*u,y-292*u,60*u,54*u,'#E6E2EC',{w:4*u});R(x+(g-11)*u,y-280*u,22*u,6*u,'#7A2B2B',{r:3,s:0})};
+const be=(x,y,u,f,o={})=>{const [r,e]=U(x,y,u),h=o.h||TO,g=o.g||0;[-32,6].forEach(p=>{r(p,-66,26,56,'#6B7FA8',8);r(p-4,-18,32,18,I,8,1)});if(o.k)[-98,54].forEach(p=>e(p,-250,46,56,h));r(-44,-156,88,104,f,32);
+[-1,1].forEach(s=>{const q=(s<0?o.l:o.r)||[s*66,-76];L(x+s*30*u,y-130*u,x+q[0]*u,y+q[1]*u,I,30*u);L(x+s*30*u,y-130*u,x+q[0]*u,y+q[1]*u,f,20*u);E(x+q[0]*u-15*u,y+q[1]*u-15*u,30*u,30*u,DA,{w:5*u})});
+e(-66,-284,132,122,h);e(-59,-266,118,112,DA);e(-52,-278,104,44,h,1);e(-28+g,-216,12,16,I,1);e(16+g,-216,12,16,I,1);if(o.m==1)e(-12+g,-190,24,22,'#7A2B2B',1);else A(x+g*u,y+(o.m==2?-194:-168)*u,16*u,o.m==2?20:200,o.m==2?160:340,'#7A2B2B',5*u)};
+const tim=(x,y,s,c=DO)=>{const d=s*.5;G(x-d,y-d,2*d,2*d,4,c,{s:0});[-1,1].forEach(k=>E(x+k*d/2-d*.707,y-d/2-d*.707,d*1.414,d*1.414,c,{s:0}))};
+const TB=(t,f,z=48,c=I)=>B(96,784,1728,150,f,t,z,c,{r:28});
+const TH2=(x,y,w,h,f,t,z=50)=>{R(x,y,w,h,W,{r:28});R(x,y,w,90,f,{r:28});D(x,y,w,90,t,z)};
+const ban=(x,y,w,h=150)=>{[x+30,x+w-54].forEach(a=>R(a,y,24,h,NAU,{r:4}));R(x,y-26,w,34,'#B47A48',{r:10})};
+const vv=(x,y,s,c='#2E7D32',w=16)=>PL([x-s,y,x-s*.3,y+s*.7,x+s,y-s*.8],c,w);
+// bánh xe tâm x,y bán kính r; rn: mặt đường cắt ngang có rãnh, nền f (màu nền trang), rãnh giữa x, rộng g, sâu d
+const bx=(x,y,r,c=GO)=>{E(x-r,y-r,2*r,2*r,'#4A4552',{w:5});E(x-r*.72,y-r*.72,r*1.44,r*1.44,c,{w:4});[0,60,120].forEach(a=>{const t=a*Math.PI/180;L(x-r*.7*Math.cos(t),y-r*.7*Math.sin(t),x+r*.7*Math.cos(t),y+r*.7*Math.sin(t),I,r*.09)});E(x-r*.18,y-r*.18,r*.36,r*.36,I,{s:0})};
+const rn=(x,y,w,h,g,d,f,p=.5)=>{const c=x+w*p;R(x,y,w,h,'#B98A5A',{r:18});R(c-g/2,y-6,g,d+6,f,{r:0,s:0});L(c-g/2,y-1,c-g/2,y+d,I,5);L(c+g/2,y-1,c+g/2,y+d,I,5);L(c-g/2,y+d,c+g/2,y+d,I,5)};
+const ghe=(x,y,u,c='#B47A48')=>{R(x-50*u,y-230*u,22*u,230*u,c,{r:6*u,w:4});R(x+34*u,y-104*u,20*u,104*u,c,{r:6*u,w:4});R(x-50*u,y-120*u,110*u,24*u,c,{r:6*u,w:4});R(x-50*u,y-232*u,22*u,60*u,c,{r:6*u,w:4})};
+const noi=(x,y,u)=>{[-1,1].forEach(k=>E(x+k*78*u-20*u,y-66*u,40*u,28*u,'#8A8F98',{w:4}));R(x-80*u,y-80*u,160*u,74*u,'#C9CED6',{r:16*u});[-40,0,40].forEach((d,i)=>A(x+d*u,y-(116+i%2*14)*u,14*u,90,270,'#9FB6BC',5*u))};
+const cuon=(x,y,u)=>{R(x-34*u,y-30*u,68*u,60*u,'#E0705A',{r:4,w:4*u});[-14,0,14].forEach(d=>L(x-32*u,y+d*u,x+32*u,y+(d+8)*u,'#8C2F22',4*u));[-1,1].forEach(k=>R(x+k*42*u-11*u,y-46*u,22*u,92*u,SP,{r:6*u,w:4*u}))};
+const vl=(x,y,r)=>{E(x-r,y-r,2*r,2*r,'#4A4552');E(x-r*.78,y-r*.78,r*1.56,r*1.56,W,{w:4});[[-1,0],[1,0],[0,1]].forEach(([a,b])=>L(x,y,x+a*r*.8,y+b*r*.8,'#4A4552',r*.2));E(x-r*.24,y-r*.24,r*.48,r*.48,DI,{w:4})};
+const tok=(x,y,k)=>{const n=Math.round((x-116)/380*(N-1))+1,c=CM[n<6?1:n<8?2:n<10?3:n<14?4:n<16?5:n<24?6:7];L(x-30,y+22,x-14,y+22,k?W:I,5);L(x+14,y+22,x+30,y+22,k?W:I,5);bx(x,y+2,20,c)};
+const bo=(x,y,u,o)=>{ng(x,y,u,'#8C6A4A',o);R(x+((o&&o.g||0)-20)*u,y-290*u,40*u,9*u,TO,{r:4,s:0})};
+const bap=(x,y,u,c)=>{[-34,0,34].forEach((d,i)=>E(x+(d-22)*u,y-(150+i%2*18)*u,44*u,44*u,c,{w:3}));R(x-56*u,y-120*u,112*u,120*u,W,{r:6,w:5});[-34,6].forEach(d=>R(x+d*u,y-118*u,24*u,116*u,DO,{s:0,r:0}))};

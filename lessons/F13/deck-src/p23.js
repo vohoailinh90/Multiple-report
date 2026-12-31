@@ -1,0 +1,2 @@
+Q(23,6,1,'Ba điều hay hiểu lầm','');
+[['“Là do số.”','Có phần mình góp vào.\nCũng có khi chỉ là xui.'],['“Là do thích khổ.”','Chị Thoa đâu thích ngồi chờ.\nChị chỉ rơi vào lối quen.'],['“Biết rồi là hết.”','Biết mới là bước đầu.\nBánh xe còn trượt lại vài lần.']].forEach(([a,b],i)=>{const y=212+i*242;R(96,y,700,222,'#FFC9BC',{r:28});X2(170,y+111,30,13);D(220,y+10,560,202,a,48);AR(810,y+111,850,y+111,W,14);R(880,y,944,222,'#D6EFCB',{r:28});vv(960,y+106,34);Z(1030,y+10,780,202,b,46)});

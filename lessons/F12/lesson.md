@@ -212,6 +212,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 - [Libido, Eros và xung năng chết theo Freud: gắn lại và gỡ ra](../F11/lesson.md)
 - [Liên tưởng tự do theo Freud: ngồi cạnh cửa sổ tàu](../F10/lesson.md)
+- [Cưỡng chế lặp lại theo Freud: bánh xe trong rãnh cũ](../F13/lesson.md)
 
 ## Lưu ý
 

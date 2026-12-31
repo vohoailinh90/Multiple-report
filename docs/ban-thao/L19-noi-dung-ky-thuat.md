@@ -424,7 +424,7 @@ Bộ so sánh nhìn điện áp ra, thấp thì mở van thêm. 12 V xuống 5 V
 
 **Câu hỏi:** bốn van làm sao đảo chiều động cơ, và nguy hiểm nằm ở đâu?
 
-**Mạch rời để giải thích:** 12 V; trên trái Q1 và trên phải Q3 là FQP27P06; dưới trái Q2 và dưới phải Q4 là FQP30N06L; động cơ nối giữa hai điểm giữa. Mỗi con P có mạch đẩy như C9d. Đi-ốt thân của bốn con vẽ rõ, cathode về phía +.
+**Mạch rời để giải thích:** 12 V; trên trái Q1 và trên phải Q3 là FQP27P06; dưới trái Q2 và dưới phải Q4 là FQP30N06L; động cơ nối giữa hai điểm giữa. Mỗi con P có mạch đẩy như C9d. Đi-ốt thân của bốn con vẽ rõ, mỗi con một chiều: hai con trên (kênh P) có anode ở điểm giữa, cathode ở +12 V; hai con dưới (kênh N) có anode ở đất, cathode ở điểm giữa.
 
 | Q1 trên trái | Q2 dưới trái | Q3 trên phải | Q4 dưới phải | Kết quả |
 |---|---|---|---|---|

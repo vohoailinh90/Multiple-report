@@ -137,7 +137,7 @@ Mở đầu: bìa và mục lục (2 trang).
 5. Làm thật thì dùng cầu H đóng gói sẵn
 6. Nửa cầu H chính là cổng đảo CMOS
 7. Bốn van biết quyết định: cổng NAND
-8. Thang ghép: 1 → 2 → 4 → 6 → hàng tỉ van
+8. Thang ghép: 1 van (công tắc) → 2 (cổng đảo) → 4 (NAND) → 6 (nhớ 1 bit) → hàng tỉ (chip)
 9. Van trong chip khác van trên bàn chỗ nào; "3 nm" nghĩa là gì
 10. ★ Chốt chương
 

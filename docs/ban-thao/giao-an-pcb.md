@@ -204,6 +204,8 @@ flowchart LR
 
 **Phép thử nhanh** (tự tính): bơm chạy 2 A qua 0,05 Ω thì có 0,1 V. Nhân 10 thành 1 V. Bơm kẹt, dòng lên 5 A thì thành 2,5 V. Vi điều khiển thấy con số nhảy lên, biết bơm kẹt và ngắt.
 
+**Hai giới hạn phải nhớ** (tự tính): lúc kẹt 5 A, điện trở đo dòng nóng 1,25 W nên phải là loại 2 W trở lên. LM358 chạy nguồn 5 V chỉ đưa ra được khoảng 3,5 V, nên mạch này đo đúng đến khoảng 7 A; ngưỡng báo kẹt phải đặt thấp hơn mức đó.
+
 ### Bo lớn dần thế nào
 
 | Sau bài | Bo có thêm |
@@ -250,7 +252,7 @@ Mỗi bài ghi: **Mục chính** (điểm riêng, ngoài khuôn chung ở mục 
 
 - **Trả lời:** cố ý cản dòng để làm gì? Chọn trị số và công suất ra sao?
 - **Mục chính:** màng than, màng kim loại, dây quấn, loại dán (mặt cắt); vạch màu và mã in; sai số, công suất, trôi theo nhiệt; bốn việc: hạn dòng, chia áp, kéo lên/kéo xuống, đo dòng; biến trở; loại đổi theo nhiệt và theo ánh sáng (nhận mặt); điện trở 0 Ω.
-- **Mạch mẫu:** đèn LED 2 V ở 5 V với 330 Ω: khoảng 9 mA. Mạch đo dòng 0,05 Ω của bơm: 2 A sinh ra 0,2 W.
+- **Mạch mẫu:** đèn LED 2 V ở 5 V với 330 Ω: khoảng 9 mA. Mạch đo dòng 0,05 Ω của bơm: 2 A sinh ra 0,2 W, nhưng bơm kẹt 5 A thì 1,25 W. Loại 1/4 W sẽ cháy; chọn loại 2 W trở lên.
 - **Hỏng, an toàn:** cháy đen, đứt, trị số tăng; điện trở công suất rất nóng.
 - **Không nói:** dùng làm cảm biến (P08); kéo lên trong I2C (K02).
 - **Nguồn khởi đầu:** SparkFun [Resistors](https://learn.sparkfun.com/tutorials/resistors), [Voltage Dividers](https://learn.sparkfun.com/tutorials/voltage-dividers), [Pull-up Resistors](https://learn.sparkfun.com/tutorials/pull-up-resistors).
@@ -260,7 +262,7 @@ Mỗi bài ghi: **Mục chính** (điểm riêng, ngoài khuôn chung ở mục 
 - **Trả lời:** vì sao tụ chặn điện một chiều mà cho tín hiệu thay đổi đi qua? Vì sao cạnh mỗi chip có một con?
 - **Mục chính:** hai bản cực và lớp cách điện (mặt cắt gốm nhiều lớp, nhôm hóa, tantalum, màng, siêu tụ); nạp và xả qua điện trở; năm việc: dự trữ, lọc, tách nguồn cho chip, chặn một chiều, định thời; phân cực; điện trở ngầm bên trong (ESR); tụ gốm mất bớt điện dung khi đặt điện áp; tuổi thọ tụ hóa.
 - **Mạch mẫu:** 10 kΩ với 100 nF: thời hằng 1 ms, vẽ đường nạp từng mốc. Cặp tụ to và tụ nhỏ cạnh chip.
-- **An toàn:** tụ hóa lắp ngược có thể phồng, nổ. **Tụ trong nguồn cắm điện lưới còn giữ điện sau khi rút phích. Không mở.**
+- **An toàn:** tụ hóa lắp ngược có thể phồng, nổ. **Tụ có thể còn giữ điện sau khi ngắt nguồn: nguồn cắm điện lưới, đèn flash máy ảnh, lò vi sóng. Không mở, không chạm.**
 - **Không nói:** mỗi chip trên bo cần bao nhiêu tụ (K01); tụ trong ô DRAM (L21).
 - **Nguồn khởi đầu:** [SparkFun, Capacitors](https://learn.sparkfun.com/tutorials/capacitors), [Wikipedia, Decoupling capacitor](https://en.wikipedia.org/wiki/Decoupling_capacitor). Cần thêm nguồn về mất điện dung theo điện áp và tuổi thọ.
 
@@ -311,7 +313,7 @@ Dàn ý riêng: [`chip-dan-y.md`](chip-dan-y.md).
 #### P08. Cảm biến, op-amp và ADC (42 trang)
 
 - **Trả lời:** từ đất khô, trời nóng, bơm kẹt đến con số trong chip, đi qua mấy bước?
-- **Mục chính:** bốn chặng: vật thật → điện yếu → làm mạnh và lọc → con số. Cảm biến đổi điện trở, đổi điện áp, đổi điện dung, và loại trả thẳng con số. Op-amp: hai quy tắc, so sánh, đệm, nhân lên; giới hạn sát nguồn. ADC: thước đo có 1.024 vạch nghĩa là gì; lấy mẫu nhanh chậm; nhiễu; hiệu chuẩn.
+- **Mục chính:** bốn chặng: vật thật → điện yếu → làm mạnh và lọc → con số. Cảm biến đổi điện trở, đổi điện áp, đổi điện dung, và loại trả thẳng con số. Op-amp: hai quy tắc, so sánh, đệm, nhân lên; giới hạn sát nguồn (LM358 ở 5 V chỉ ra được khoảng 3,5 V). ADC: thước đo có 1.024 vạch nghĩa là gì; lấy mẫu nhanh chậm; nhiễu; hiệu chuẩn.
 - **Mạch mẫu:** đo dòng bơm bằng LM358 nhân 10. Với ADC 10 bit ở 5 V, 1 V thành con số khoảng 205 (tự tính).
 - **Hỏng, đo thử:** dây đứt cho con số "đẹp mà sai"; que đo ẩm loại hở kim loại bị ăn mòn.
 - **Không nói:** transistor khuếch đại (L19); đường I2C (K02); xử lý kết quả (K04).
@@ -324,7 +326,7 @@ Dàn ý riêng: [`chip-dan-y.md`](chip-dan-y.md).
 - **Mạch mẫu:** mạch tối thiểu để chip sống: nguồn, tụ, chân khởi động lại, chân nạp, một đèn LED.
 - **Hỏng:** cắm tải thẳng vào chân; điện áp vào chân cao hơn nguồn; quên tụ.
 - **Không nói:** vòng lấy lệnh–làm–ghi (CHIP, chỉ nhắc một trang); viết chương trình (K03); I2C, SPI (K02).
-- **Nguồn khởi đầu:** [Wikipedia, Microcontroller](https://en.wikipedia.org/wiki/Microcontroller), [SparkFun, What is an Arduino](https://learn.sparkfun.com/tutorials/what-is-an-arduino), [TI MSP430G2553](https://www.ti.com/lit/ds/symlink/msp430g2553.pdf) (một datasheet mở được, làm ví dụ đọc).
+- **Nguồn khởi đầu:** [Wikipedia, Microcontroller](https://en.wikipedia.org/wiki/Microcontroller), [SparkFun, What is an Arduino](https://learn.sparkfun.com/tutorials/what-is-an-arduino), [TI MSP430G2553](https://www.ti.com/lit/ds/symlink/msp430g2553.pdf) (một datasheet mở được, chỉ để tập cách đọc; thông số của bo phải lấy từ datasheet của đúng con chip trên bo).
 
 #### P10. Tấm PCB (36 trang)
 
@@ -390,7 +392,7 @@ Phần này đổi nhanh. Mỗi con số trong bài phải ghi tháng năm. Tran
 
 - **Trả lời:** AI thật ra làm phép tính gì? Vì sao CPU làm được mà vẫn cần GPU?
 - **Mục chính:** một nơ-ron là nhân rồi cộng; cả lớp là phép nhân ma trận; các ô tính được cùng lúc; học và dùng khác nhau; CPU: ít người giỏi mọi việc, GPU: rất nhiều người cùng làm một kiểu việc; TPU, NPU: chip chuyên hơn nữa; số ngắn hơn (16 bit, 8 bit) để nhanh và gọn; bộ nhớ là điểm nghẽn.
-- **Ví dụ mẫu:** nhân hai ma trận 2×2 bằng tay: 8 phép nhân. Lên 1.000×1.000 là 1 tỉ phép nhân (tự tính). Mô hình 7 tỉ tham số, mỗi số 16 bit, nặng 14 GB; vi điều khiển trên bo chỉ có vài trăm byte đến vài trăm kB RAM.
+- **Ví dụ mẫu:** nhân hai ma trận 2×2 bằng tay: 8 phép nhân. Lên 1.000×1.000 là 1 tỉ phép nhân (tự tính). Mô hình 7 tỉ tham số, mỗi số 16 bit, nặng 14 GB; vi điều khiển kiểu Arduino UNO trên bo chỉ có 2 kB RAM (kiểm lại với datasheet).
 - **Không nói:** cách huấn luyện mô hình; toán của mạng nơ-ron ngoài nhân và cộng; HBM (L20, L21).
 - **Nguồn khởi đầu:** Wikipedia [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit), [Neural processing unit](https://en.wikipedia.org/wiki/Neural_processing_unit), [Tensor Processing Unit](https://en.wikipedia.org/wiki/Tensor_Processing_Unit), [Matrix multiplication](https://en.wikipedia.org/wiki/Matrix_multiplication), [Transformer](https://en.wikipedia.org/wiki/Transformer_%28deep_learning%29).
 
@@ -417,7 +419,8 @@ Các tầng, từ trên xuống. Đây là hình chính của G03 và G04:
 | Ứng dụng | Phần mềm nhận bệnh lá | Phần mềm |
 | Khung AI | PyTorch | Phần mềm, không thuộc CUDA |
 | Thư viện tính sẵn | cuBLAS (nhân ma trận) | Phần mềm, thuộc nền tảng CUDA |
-| Lớp gọi của CUDA | Runtime API, Driver API | Phần mềm, thuộc nền tảng CUDA |
+| Lớp gọi mức cao | Runtime API | Phần mềm, thuộc nền tảng CUDA |
+| Lớp gọi mức thấp | Driver API | Phần mềm, thuộc nền tảng CUDA; Runtime API đứng trên nó (đối chiếu lại với tài liệu NVIDIA) |
 | Trình điều khiển | Driver NVIDIA | Phần mềm nói chuyện với GPU, trong hệ điều hành |
 | Phần cứng | Con GPU và bộ nhớ của nó | Vật thật |
 
@@ -496,10 +499,10 @@ Không ghi ngày. Mỗi đợt một hoặc hai bài, bạn đọc và góp ý x
 | Đợt | Bài | Vì sao đặt ở đây | Mốc |
 |---|---|---|---|
 | 0 | Duyệt dàn ý L19, dàn ý chip và giáo án này | Chưa duyệt thì chưa viết | |
-| 1 | L19 | Nhiều bài cần nó nhất; cũng là bài thử khuôn "bách khoa toàn thư" | |
-| 2 | P01, CHIP | Một bài nền ngắn, một bài lớn | |
-| 3 | P02, P03 | Hai linh kiện nhiều nhất trên bo; chốt khuôn bài linh kiện | |
-| 4 | P04, P05 | Đủ để hiểu mạch nguồn | **Mốc 1** |
+| 1 | P01, rồi L19 | P01 là nền ngắn, đọc trước cho L19 dễ; L19 được nhiều bài cần nhất và là bài thử khuôn "bách khoa toàn thư" | |
+| 2 | P02, P03 | Hai linh kiện nhiều nhất trên bo; chốt khuôn bài linh kiện | |
+| 3 | P04, P05 | Đủ để hiểu mạch nguồn | **Mốc 1** |
+| 4 | CHIP | Một bài lớn, đứng riêng; phải xong trước P09 | |
 | 5 | P06, P07 | Cửa vào và khối nguồn của bo | |
 | 6 | P08, P09 | Đo được, có bộ não | |
 | 7 | P10 | Đặt tất cả lên một tấm | **Mốc 2** |
@@ -512,7 +515,7 @@ Không ghi ngày. Mỗi đợt một hoặc hai bài, bạn đọc và góp ý x
 | 14 trở đi | E01–E06 theo ý bạn | Mỗi đợt một bài | |
 
 - **Mỗi bài qua sáu cổng:** spec và khuôn kiểm → bản nháp → `document-expert` mới đọc thử → pull request, Codex phản biện → làm deck → một `document-expert` mới khác chấm lại bản cuối.
-- **Muốn đến CUDA sớm:** sau đợt 2, làm G01–G04 rồi quay lại P02. G05 vẫn phải chờ K01.
+- **Muốn đến CUDA sớm:** sau đợt 1, làm CHIP và G01–G04 rồi quay lại P02. G05 vẫn phải chờ K01.
 - **Hai bài cùng đợt** có thể viết song song, trừ khi bài này cần bài kia. P09 cần P08, P05 không cần P04. K04 cần K03, G02 cần G01, G04 cần G03, P03 cần P02: các cặp ấy viết lần lượt.
 
 ## 10. Rủi ro và nguồn còn thiếu
@@ -549,7 +552,7 @@ Mở ngày 2026-12-31, Wikipedia tiếng Anh. Cần đối chiếu lại với t
 ## 12. Bạn cần quyết
 
 1. **Duyệt phần lõi 20 bài mới?** *Đề nghị: duyệt khung, nhưng chỉ chốt chi tiết đến mốc 1. Sau đó xem lại.*
-2. **Thứ tự:** linh kiện trước, hay rẽ sớm sang CUDA sau đợt 2? *Đề nghị: linh kiện trước, đúng thứ tự bạn nêu.*
+2. **Thứ tự:** linh kiện trước, hay rẽ sớm sang CUDA sau đợt 1? *Đề nghị: linh kiện trước, đúng thứ tự bạn nêu.*
 3. **Độ dài mỗi bài:** cho phép 26–42 trang thay vì 22–30? *Đề nghị: có, kèm 8–12 trang ★.*
 4. **Chỉ đọc, hay sẽ lắp thật?** *Đề nghị: bài đọc được mà không cần lắp; có danh sách linh kiện cho ai muốn lắp.*
 5. **Bộ não của bo:** loại 5 V kiểu Arduino UNO, hay ESP32 (3,3 V, có Wi-Fi)? *Đề nghị: loại 5 V, vì khớp mọi mạch trong bài transistor. Dùng 3,3 V thì phải đổi MOSFET và tính lại.*

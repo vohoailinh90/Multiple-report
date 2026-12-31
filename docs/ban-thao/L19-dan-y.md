@@ -2,7 +2,7 @@
 
 Bản chờ duyệt, 2026-12-31. Nội dung kỹ thuật do agent `transistor-expert` soạn, thứ tự trình bày do agent `document-expert` sắp xếp. Chưa viết bài, chưa làm slide.
 
-**Quy mô đề nghị:** một tài liệu, 8 chương, 92 trang. Người cần nắm nhanh chỉ đọc khoảng 12 trang chốt (đánh dấu ★).
+**Quy mô đề nghị:** một tài liệu, 8 chương, 92 trang. Người cần nắm nhanh chỉ đọc 10 trang chốt (đánh dấu ★).
 
 ## 1. Yêu cầu của bạn nằm ở đâu
 
@@ -200,19 +200,9 @@ Cuối cùng: nguồn tham khảo bấm được (3 trang).
 >
 > *Hình: một ngọn đồi nhiệt, thấp ở hai đầu, phồng ở giữa.*
 
-## 6. Bài riêng về chip (làm sau)
+## 6. Bài riêng về chip
 
-*Chip: từ hạt cát đến hàng tỉ công tắc*
-
-1. Chip là gì, có những loại nào
-2. Từ cổng đảo đến phép cộng
-3. Bộ nhớ: SRAM, DRAM, flash
-4. Từ cát thành tấm silicon
-5. In transistor lên silicon
-6. Thu nhỏ: FinFET, GAA và chuyện "nm"
-7. Nhiệt và điện năng của chip
-8. Cắt, đóng gói, thử
-9. Ai thiết kế, ai đúc, ai làm máy
+Dàn ý đã làm lại theo L20 và L21: xem [`chip-dan-y.md`](chip-dan-y.md). Giáo án cả series: [`giao-an-pcb.md`](giao-an-pcb.md).
 
 ## 7. Phải xử lý trước khi viết
 

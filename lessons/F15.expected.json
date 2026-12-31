@@ -1,0 +1,63 @@
+{
+  "id": "F15",
+  "title": "Khoa học hôm nay đọc Freud thế nào: ba cái sàng",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Hỏi: câu này có thể sai được không",
+    "Đếm: đã đếm cả những lần trật chưa",
+    "So: so với cái gì",
+    "Sàng xong, còn lại gì",
+    "Thử với một câu chuyện khác",
+    "Cách nhìn này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.gutenberg.org/ebooks/66048.html.images",
+    "https://plato.stanford.edu/entries/popper/",
+    "https://doi.org/10.1017/S0033291712001717",
+    "https://www.ocf.berkeley.edu/~jfkihlstrom/freuddead.htm",
+    "https://jonathanshedler.com/wp-content/uploads/2019/12/Westen-1998-Scientific-Legacy-of-Sigmund-Freud.pdf"
+  ],
+  "key_terms": [
+    "khả năng bác bỏ",
+    "nhóm so sánh",
+    "Hỏi",
+    "Đếm",
+    "So"
+  ],
+  "min_words": 2000,
+  "max_words": 3500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Hỏi: câu này có thể sai được không",
+    "Đếm: đã đếm cả những lần trật chưa",
+    "So: so với cái gì",
+    "Thử với một câu chuyện khác",
+    "Cách nhìn này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 22,
+    "max": 28
+  }
+}

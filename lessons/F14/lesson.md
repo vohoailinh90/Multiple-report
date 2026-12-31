@@ -190,6 +190,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 - [Liên tưởng tự do theo Freud](../F10/lesson.md)
 - [Chuyển cảm và phản chuyển cảm theo Freud: tấm ảnh cũ trên gương mặt mới](../F12/lesson.md)
+- [Khoa học hôm nay đọc Freud thế nào: ba cái sàng](../F15/lesson.md)
 
 ## Lưu ý
 

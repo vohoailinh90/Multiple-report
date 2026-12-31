@@ -1,0 +1,3 @@
+Q(4,1,0,'Câu nào là gạo, câu nào là trấu?','','Freud là bác sĩ người Áo, sống cách đây hơn trăm năm. Bố con chị Lụa là do bài đặt ra');
+R(96,212,470,718,TR,{r:28});D(106,232,450,130,'Người ta giật mình:\n“Sao ông ấy biết?”',38);fr(331,915,1.22,{g:8,r:[80,-190]});[[150,470,LU],[196,560,W],[480,450,W],[510,560,LU],[150,650,W],[505,690,W]].forEach(([a,b,c],i)=>hat(a,b,24,c,i*50));
+[['HỎI','Câu này có thể\nsai được không?',HG],['ĐẾM','Đã đếm cả những\nlần trật chưa?',O2],['SO','So với cái gì?',GB]].forEach(([a,b,c],i)=>{const y=212+i*245;R(602,y,1222,228,W,{r:28});sg(740,y+114,96,c);Z(870,y+20,270,188,a,70,X[i+2]);Z(1150,y+20,650,188,b,54);if(i<2)L(740,y+212,740,y+260,I,8)});

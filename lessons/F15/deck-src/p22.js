@@ -1,0 +1,3 @@
+Q(22,6,0,'Ba điều hay bị hiểu lầm','');
+[['“Freud sai hết rồi,\nkhỏi đọc.”','Vài ý lớn vẫn được bàn và được\nkiểm. Nhiều ý cụ thể thì không khớp.'],['“Nghe trúng tim đen\nthì là đúng.”','Chưa chắc. Có những câu nói\nvới ai cũng trúng.'],['“Chưa chứng minh\nnghĩa là sai.”','Nghĩa là chưa biết.\nCứ để riêng ra.']].forEach(([a,b],i)=>{const y=212+i*242;R(96,y,660,222,'#FFC9BC',{r:28});X2(160,y+111,28,13);D(204,y+10,540,202,a,46);AR(762,y+111,830,y+111);R(836,y,988,222,'#D6EFCB',{r:28});vv(906,y+106,32);Z(956,y+10,700,202,b,i?40:37);
+[()=>{R(1670,y+66,66,92,'#4F7FB5',{r:6});R(1736,y+66,66,92,'#7FA3CF',{r:6})},()=>tim(1735,y+110,84),()=>sg(1735,y+111,58,HG)][i]()});

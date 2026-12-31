@@ -24,7 +24,6 @@ const TB=(t,f,z=48,c=I)=>B(96,784,1728,150,f,t,z,c,{r:28});
 const TH2=(x,y,w,h,f,t,z=50)=>{R(x,y,w,h,W,{r:28});R(x,y,w,90,f,{r:28});D(x,y,w,90,t,z)};
 const ban=(x,y,w,h=150)=>{[x+30,x+w-54].forEach(a=>R(a,y,24,h,NAU,{r:4}));R(x,y-26,w,34,'#B47A48',{r:10})};
 const vv=(x,y,s,c='#2E7D32',w=16)=>PL([x-s,y,x-s*.3,y+s*.7,x+s,y-s*.8],c,w);
-// bánh xe tâm x,y bán kính r; rn: mặt đường cắt ngang có rãnh, nền f (màu nền trang), rãnh giữa x, rộng g, sâu d
 const bx=(x,y,r,c=GO)=>{E(x-r,y-r,2*r,2*r,'#4A4552',{w:5});E(x-r*.72,y-r*.72,r*1.44,r*1.44,c,{w:4});[0,60,120].forEach(a=>{const t=a*Math.PI/180;L(x-r*.7*Math.cos(t),y-r*.7*Math.sin(t),x+r*.7*Math.cos(t),y+r*.7*Math.sin(t),I,r*.09)});E(x-r*.18,y-r*.18,r*.36,r*.36,I,{s:0})};
 const rn=(x,y,w,h,g,d,f,p=.5)=>{const c=x+w*p;R(x,y,w,h,'#B98A5A',{r:18});R(c-g/2,y-6,g,d+6,f,{r:0,s:0});L(c-g/2,y-1,c-g/2,y+d,I,5);L(c+g/2,y-1,c+g/2,y+d,I,5);L(c-g/2,y+d,c+g/2,y+d,I,5)};
 const ghe=(x,y,u,c='#B47A48')=>{R(x-50*u,y-230*u,22*u,230*u,c,{r:6*u,w:4});R(x+34*u,y-104*u,20*u,104*u,c,{r:6*u,w:4});R(x-50*u,y-120*u,110*u,24*u,c,{r:6*u,w:4});R(x-50*u,y-232*u,22*u,60*u,c,{r:6*u,w:4})};
@@ -34,3 +33,4 @@ const vl=(x,y,r)=>{E(x-r,y-r,2*r,2*r,'#4A4552');E(x-r*.78,y-r*.78,r*1.56,r*1.56,
 const tok=(x,y,k)=>{const n=Math.round((x-116)/380*(N-1))+1,c=CM[n<6?1:n<8?2:n<10?3:n<14?4:n<16?5:n<24?6:7];L(x-30,y+22,x-14,y+22,k?W:I,5);L(x+14,y+22,x+30,y+22,k?W:I,5);bx(x,y+2,20,c)};
 const bo=(x,y,u,o)=>{ng(x,y,u,'#8C6A4A',o);R(x+((o&&o.g||0)-20)*u,y-290*u,40*u,9*u,TO,{r:4,s:0})};
 const bap=(x,y,u,c)=>{[-34,0,34].forEach((d,i)=>E(x+(d-22)*u,y-(150+i%2*18)*u,44*u,44*u,c,{w:3}));R(x-56*u,y-120*u,112*u,120*u,W,{r:6,w:5});[-34,6].forEach(d=>R(x+d*u,y-118*u,24*u,116*u,DO,{s:0,r:0}))};
+const nha=(x,y,u)=>{R(x-75*u,y-160*u,150*u,160*u,'#8FB3A6',{r:6});G(x-120*u,y-270*u,240*u,160*u,3,'#E0705A');R(x-23*u,y-90*u,46*u,90*u,NAU,{r:4});E(x+8*u,y-46*u,10*u,10*u,DI,{w:2})};

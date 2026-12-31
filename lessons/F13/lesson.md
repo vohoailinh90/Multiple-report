@@ -71,7 +71,7 @@ Freud đoán bé đang diễn lại cảnh mẹ đi rồi về. Mẹ đi thì đ
 
 Năm 1920, Freud đưa ra lời đoán. Trong ta có một sức thúc phải làm lại chuyện cũ, dù chuyện ấy đau. Có khi nó lấn át cả ý muốn được dễ chịu [S2]. Ông gọi nó là **cưỡng chế lặp lại** (repetition compulsion).
 
-"Cưỡng chế" ở đây nghĩa là bị thúc từ bên trong, khó cưỡng. Không có ai ở ngoài ép cả.
+"Cưỡng chế" ở đây nghĩa là bị thúc từ bên trong, khó cưỡng. Theo cách nghĩ ấy, chính sức thúc này đẩy bánh xe của chị Thoa về rãnh cũ.
 
 ## Lái: ra khỏi rãnh cũ
 
@@ -87,7 +87,7 @@ Chị Thoa thử ba việc nhỏ:
 - **Dừng:** chưa vội bấm "không sao đâu".
 - **Thử một câu khác:** "Em chờ lâu nên em buồn. Mấy giờ anh tới được?"
 
-Lần đầu, chị gõ xong rồi xoá. Lần thứ hai, chị gửi được. Tay run, nhưng gửi được.
+Chị gõ câu mới, rồi xoá. Khó thật.
 
 Ba việc này là cách bài gợi ý cho dễ nhớ, không phải bài tập của Freud.
 
@@ -123,7 +123,7 @@ Freud nghĩ tới một sức thúc bí ẩn. Ngày nay, người ta có những
 
 **2. Khớp với điều mình vẫn tin.** Trong một thí nghiệm khác, mỗi người được chọn: đọc lời khen hay lời chê về mình. Người nghĩ tốt về mình phần lớn chọn lời khen. Người vốn nghĩ kém về mình lại hay chọn lời chê [S4]. Lời chê thì đau, nhưng nghe quen, nghe "đúng là mình".
 
-**3. Nếp từ bé.** Cách ta gắn bó với bố mẹ có theo ta lớn lên, ở mức vừa phải. Nhưng sau hơn 15 năm thì khó thấy dấu của nó [S5]. Nếp cũ có thật, và có thể phai.
+**3. Nếp từ bé.** Nếp gắn bó với bố mẹ theo ta một thời gian, ở mức vừa phải, rồi phai dần. Sau hơn 15 năm thì khó thấy dấu [S5].
 
 **4. Hoàn cảnh.** Ta sống ở đâu, làm nghề gì, gặp những ai: các thứ ấy cũng lặp lại. Và có khi người kia xử tệ thật.
 
@@ -133,7 +133,7 @@ Có bốn lý do này, ta chưa cần tới sức thúc bí ẩn của Freud.
 
 Giờ ta hỏi ba câu.
 
-**Câu 1. Người ta có lặp lại chuyện cũ thật không?** Có, ở mức nào đó. Một nghiên cứu ở Đức theo dõi nhiều người trong chín năm. Người yêu mới của họ có tính nết hơi giống người yêu cũ. Giống nhiều hơn mức tình cờ [S6]. Nhưng nghiên cứu này chỉ xem *người* có giống nhau không. Nó không đo *chuyện* có lặp lại như của chị Thoa không, và cũng không nói được vì sao.
+**Câu 1. Người ta có lặp lại chuyện cũ thật không?** Có, ở mức nào đó. Một nghiên cứu ở Đức theo dõi nhiều người trong chín năm. Người yêu mới của họ có tính nết hơi giống người yêu cũ. Giống nhiều hơn mức tình cờ [S6]. Nghiên cứu này chỉ so tính nết. Nó chưa xem *chuyện* có lặp lại như của chị Thoa hay không.
 
 **Câu 2. Có một sức thúc riêng bắt ta lặp lại không?** Người viết chưa thấy nghiên cứu nào chứng minh. Chính Freud cũng dè dặt. Ông nhận rằng trò cuộn chỉ có thể hiểu cách khác. Ông cũng nhận rằng nhiều chuyện "số phận" có thể giải thích bằng lý lẽ thường [S2].
 
@@ -143,14 +143,14 @@ Giờ ta hỏi ba câu.
 
 ## Những hiểu lầm thường gặp
 
-- **"Lặp lại là do số."** Freud nghĩ ngược lại. Thấy phần mình góp vào thì có chỗ để đổi. Nhưng cũng có khi chỉ là xui. Không phải vòng nào cũng có rãnh.
+- **"Lặp lại là do số."** Freud nghĩ phần lớn có tay mình góp vào. Nhưng cũng có khi chỉ là xui.
 - **"Lặp lại là do thích khổ."** Không phải. Chị Thoa đâu có thích ngồi chờ. Chị chỉ rơi vào lối quen.
 - **"Biết rồi là hết."** Biết mới là bước đầu. Bánh xe còn trượt lại vài lần.
 
 ## Điều cần nhớ
 
 - **Vòng:** người đổi, chuyện không đổi.
-- **Rãnh:** ta làm lại chuyện cũ mà không hay. Freud đoán có một sức thúc bên trong, gọi là cưỡng chế lặp lại. Điều đó chưa được chứng minh. Thói quen là một lý do gần hơn.
+- **Rãnh:** ta làm lại chuyện cũ mà không hay. Freud đoán có một sức thúc bên trong, gọi là cưỡng chế lặp lại. Điều đó chưa được chứng minh.
 - **Lái:** thấy, dừng, thử một câu khác. Làm nhiều lần.
 
 Tám giờ bốn mươi, anh Hải chạy vào, thở hổn hển. Chị Thoa không nói "không sao đâu". Chị nói: "Em chờ lâu nên em buồn đấy".

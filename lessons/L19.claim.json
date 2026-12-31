@@ -1,7 +1,8 @@
 {
   "claimed_at": "2026-12-31T08:34:02Z",
-  "heartbeat_at": "2026-12-31T08:34:02Z",
+  "done_at": "2026-12-31T09:33:06Z",
+  "heartbeat_at": "2026-12-31T09:33:06Z",
   "id": "L19",
   "owner": "claude/trusting-ride-fxcs5z",
-  "status": "doing"
+  "status": "done"
 }

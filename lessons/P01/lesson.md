@@ -18,7 +18,7 @@ Minh làm máy tưới cây cho bà. Trên máy có một đèn báo nhỏ. Sán
 - **Đoán:** nói trước mỗi chỗ phải có bao nhiêu vôn.
 - **Đo:** đo thử. Chỗ nào khác với điều đã đoán, lỗi nằm quanh chỗ đó.
 
-Muốn đoán được, phải biết điện chạy ra sao. Vì vậy ông cho Minh tập trước trên một mạch rất dễ: một viên pin 9 V và hai điện trở giống nhau. Cuối bài, Minh quay lại sửa đèn báo.
+Muốn đoán được, phải biết điện chạy ra sao. Vì vậy ông cho Minh tập trước trên một mạch rất dễ: một viên pin và hai linh kiện giống nhau. Cuối bài, Minh quay lại sửa đèn báo.
 
 Bạn không cần lắp gì cũng hiểu được bài này. Minh, bà và ông thợ là chuyện do bài đặt ra.
 
@@ -79,7 +79,7 @@ Thử với pin 9 V và một điện trở 1.500 Ω: 9 : 1.500 = 0,006 A, tức
 
 **Cản quá ít thì sao?** Thay bằng con 10 Ω: 9 : 10 = 0,9 A, tức 900 mA. Đó là số tính trên giấy, gấp 150 lần lúc trước. Điện trở loại nhỏ sẽ nóng rực rồi cháy [S6].
 
-Ngắn mạch là trường hợp tệ nhất: gần như không có gì cản. Vì vậy đèn nhỏ hay chip đều cần một thứ cản bớt dòng.
+Ngắn mạch là trường hợp tệ nhất: gần như không có gì cản. Vì vậy đèn nhỏ cần một thứ cản bớt dòng.
 
 ## Hai điện trở nối thành một hàng
 
@@ -117,13 +117,7 @@ Mỗi linh kiện có một **ký hiệu**. Bài này chỉ cần bốn cái [S3
 
 Cạnh ký hiệu có **tên** và **trị số**. "R1, 1,5k" nghĩa là điện trở số 1, trị số 1.500 Ω.
 
-**Đọc theo ba bước:**
-
-1. Tìm nguồn: đâu là cực dương, đâu là GND.
-2. Lấy ngón tay đi từ cực dương, qua từng linh kiện, về GND.
-3. Ghi điện áp đoán được ở mỗi điểm.
-
-Ở mạch tập, ngón tay Minh đi: pin → R1 → điểm giữa → R2 → GND. Dọc đường có ba con số: 9 V, 4,5 V, 0 V. Vậy là xong hai việc **vẽ** và **đoán**.
+**Đọc sơ đồ bằng ngón tay.** Tìm cực dương trước, rồi đi qua từng linh kiện tới GND. Ở mạch tập, ngón tay Minh đi: pin → R1 → điểm giữa → R2 → GND. Dọc đường có ba con số: 9 V, 4,5 V, 0 V. Vậy là xong hai việc **vẽ** và **đoán**.
 
 ## Đo điện áp
 
@@ -133,11 +127,11 @@ Muốn đo điện áp, chạm hai que đo vào hai điểm, khi mạch đang c�
 
 ![Đồng hồ đo có núm xoay và hai que](images/dong-ho.jpg)
 
-*Mỗi loại đồng hồ bố trí một kiểu. Ảnh: André Karwath, CC BY-SA 2.5 [S17].*
+*Mỗi loại đồng hồ bố trí một kiểu. Chiếc này tự chọn mức, nên chỉ có một chữ V. Ảnh: André Karwath, CC BY-SA 2.5 [S17].*
 
 Minh làm bốn bước:
 
-1. Vặn núm về mức **20 V**, tức đo được tối đa 20 V. Chọn chữ V có vạch thẳng, loại dành cho pin.
+1. Vặn núm về chữ **V** có vạch thẳng, loại dành cho pin. Đồng hồ nào chia nhiều mức thì chọn mức **20 V**, tức đo được tối đa 20 V.
 2. Chạm que đen vào cực âm của pin. Đó là mốc 0 V.
 3. Chạm que đỏ vào cực dương của pin. Đồng hồ hiện 9,2 V.
 4. Dời que đỏ sang điểm giữa hai điện trở. Đồng hồ hiện 4,6 V.
@@ -156,7 +150,7 @@ Giờ Minh quay lại đèn báo.
 
 ![Sơ đồ mạch đèn báo: pin 9 V, dây đỏ, điện trở 1 kΩ, đèn báo, về cực âm; ba điểm đo A, B, C](images/so-do-mach-den.png)
 
-Đèn báo là loại LED. Nó chỉ sáng khi lắp đúng chiều. Khi sáng, hai đầu đèn chênh nhau gần như cố định. Đèn đỏ của Minh chênh khoảng 2 V [S8]. Điện trở đứng trước để cản bớt dòng, kẻo đèn cháy.
+Đèn báo là loại LED. Nó chỉ sáng khi lắp đúng chiều. Khi sáng, đèn đỏ của Minh luôn giữ khoảng 2 V giữa hai đầu [S8]. Điện trở đứng trước để cản bớt dòng, kẻo đèn cháy.
 
 **Đoán.** Mốc 0 V là cực âm của pin. Khi mạch tốt:
 
@@ -170,7 +164,7 @@ A hiện khoảng 9 V. Pin tốt. B hiện **0 V**. Sai! Điện có ở A mà k
 
 **Kiểm lại sợi dây.** Minh **rút pin**, vặn núm về mức có hình loa kêu, rồi chạm hai que vào hai đầu dây. Dây lành thì đồng hồ kêu "bíp". Dây đứt thì im lặng [S4]. Lần này nó im lặng: dây đứt ngầm trong vỏ nhựa.
 
-Minh thay một sợi dây. Đèn sáng. Pin cũ và đèn cũ hóa ra vẫn còn tốt.
+Minh thay một sợi dây. Đèn sáng. Hóa ra chẳng cần thay pin hay thay đèn.
 
 **Nếu đứt ở chỗ khác thì sao?** Hãy bịt kín vòng nước ở một chỗ. Từ máy bơm tới chỗ bịt vẫn đủ sức đẩy. Qua khỏi đó thì hết. Mạch điện cũng thế. **Trước chỗ đứt vẫn đủ 9 V, sau chỗ đứt là 0 V:**
 
@@ -181,7 +175,7 @@ Minh thay một sợi dây. Đèn sáng. Pin cũ và đèn cũ hóa ra vẫn cò
 | Điện trở | 9 V | 9 V | **0 V** |
 | Đèn | 9 V | 9 V | **9 V** |
 
-Cứ đi từ cực dương, tìm chỗ điện áp rơi từ 9 V xuống 0 V. Chỗ đứt nằm ngay đó.
+**Tìm điểm cuối cùng còn đủ 9 V. Chỗ đứt nằm ngay sau nó.**
 
 Hàng cuối hơi lạ: đứt đèn thì sao C lại lên 9 V? Vì điện đang đứng yên. Không có dòng chảy thì điện trở không lấy mất vôn nào, nên C vẫn bằng B.
 
@@ -193,11 +187,11 @@ Hàng cuối hơi lạ: đứt đèn thì sao C lại lên 9 V? Vì điện đan
 |---|---|---|
 | Điện áp | Đang có điện | Chạm hai điểm |
 | Điện trở, dây có đứt không | **Đã ngắt nguồn** | Chạm hai đầu |
-| Dòng điện | Mở ra một chỗ | **Chen vào giữa** |
+| Dòng điện | Tháo rời một chỗ nối | **Chen vào giữa** |
 
 Vì sao đo dòng phải chen vào giữa? Muốn đếm xe qua cầu, ta phải đứng trên cầu.
 
-**Lỗi nguy hiểm nhất của người mới.** Khi đo dòng, đồng hồ giống một sợi dây, gần như không cản gì. Để nguyên núm ở đó mà chạm hai que vào hai cực của pin là **ngắn mạch**. Đồng hồ có một sợi dây bảo vệ bên trong, gọi là cầu chì. Lúc ấy nó có thể đứt [S4].
+**Lỗi nguy hiểm nhất của người mới.** Khi đo dòng, que đỏ cắm sang lỗ **mA**. Lúc ấy đồng hồ giống một sợi dây, gần như không cản gì. Để nguyên núm ở đó mà chạm hai que vào hai cực của pin là **ngắn mạch**. Đồng hồ có một sợi dây bảo vệ bên trong, gọi là cầu chì. Lúc ấy nó có thể đứt [S4].
 
 Vì vậy ông thợ bắt Minh tập một thói quen: **đo dòng xong, trả núm và que đỏ về V ngay**. Các bước đo chi tiết nằm ở phần `Đọc thêm`.
 
@@ -207,7 +201,7 @@ Vì vậy ông thợ bắt Minh tập một thói quen: **đo dòng xong, trả 
 - **Điện áp** là độ chênh giữa hai điểm. GND là mốc 0 V.
 - **Dòng điện** là lượng chảy qua. **Điện trở** là mức cản.
 - **Dòng điện = điện áp : điện trở.**
-- **Tìm chỗ đứt:** đi từ cực dương, tìm chỗ điện áp rơi về 0 V.
+- **Tìm chỗ đứt:** tìm điểm cuối cùng còn đủ 9 V, chỗ đứt nằm ngay sau nó.
 
 Nếu chỉ nhớ một câu, hãy nhớ: **vẽ trước, đoán trước, rồi mới đo**.
 
@@ -216,14 +210,14 @@ Nếu chỉ nhớ một câu, hãy nhớ: **vẽ trước, đoán trước, rồ
 1. Pin 6 V nối với một điện trở 3.000 Ω. Dòng điện là bao nhiêu?
 2. Pin 6 V, hai điện trở giống nhau nối thành một hàng. Điểm giữa là bao nhiêu vôn?
 3. Muốn đo điện trở, có cần nối pin không?
-4. Núm đang ở mức 200 mA. Chạm hai que vào hai cực pin thì sao?
+4. Đồng hồ đang ở chế độ đo dòng. Chạm hai que vào hai cực pin thì sao?
 5. Mạch đèn của Minh đo được A = 9 V, B = 9 V, C = 0 V. Đứt ở đâu?
 
 **Đáp án:**
 
 1. 6 : 3.000 = 0,002 A, tức 2 mA.
 2. 3 V, vì hai con chia đều.
-3. Không. Phải ngắt nguồn, tốt nhất là rút hẳn điện trở ra.
+3. Không. Phải ngắt nguồn trước.
 4. Ngắn mạch. Cầu chì của đồng hồ có thể đứt.
 5. Ở điện trở. Điện tới B mà không qua được C.
 
@@ -267,7 +261,7 @@ Lắp xong, Minh dò lại từng dây theo sơ đồ. Nối pin **sau cùng**.
 
 Thân ghi 1.500 Ω, sao lại lệch? Nhiều điện trở được phép lệch 5% [S4]. Con này vẫn tốt.
 
-**Đo dòng điện: đồng hồ phải chen vào giữa đường.** Muốn đếm xe qua cầu, ta phải đứng trên cầu. Minh làm với mạch tập:
+**Đo dòng điện: đồng hồ phải chen vào giữa đường.** Minh làm với mạch tập:
 
 1. Rút pin. Vặn núm về mức **200 mA**, chữ A có vạch thẳng. Que đỏ cắm vào lỗ có chữ **mA**.
 2. Rút đầu dây vàng khỏi hàng 10. Mạch hở ở đó.
@@ -287,8 +281,6 @@ Thân ghi 1.500 Ω, sao lại lệch? Nhiều điện trở được phép lệc
 **Một chiều và xoay chiều.** Pin cho dòng một chiều (DC): điện chỉ chạy một hướng. Ổ điện trong nhà cho dòng xoay chiều (AC): điện đổi hướng liên tục [S12]. Ở Việt Nam là 220 V, 50 Hz [S13], tức đổi qua đổi lại 50 vòng mỗi giây. Hầu hết đồ điện tử bên trong chạy điện một chiều. Cục sạc làm việc chuyển đổi ấy.
 
 **Đồng hồ có làm sai mạch không?** Khi đo điện áp, đồng hồ cũng lấy một chút dòng điện. Đồng hồ số cản rất lớn nên mạch của Minh hầu như không đổi [S14]. Với mạch có điện trở rất lớn, số đo có thể thấp hơn thật.
-
-**Đồng hồ tự chọn nấc.** Một số đồng hồ chỉ có một mức V, không có 2 V hay 20 V. Máy tự tìm mức hợp [S4].
 
 **Chữ viết gọn.** `k` là nghìn, `M` là triệu, `m` là phần nghìn. Vậy 4k7 hay 4,7k đều là 4.700 Ω. Đừng nhầm `m` với `M`.
 

@@ -79,7 +79,7 @@ Thử với pin 9 V và một điện trở 1.500 Ω: 9 : 1.500 = 0,006 A, tức
 
 **Cản quá ít thì sao?** Thay bằng con 10 Ω: 9 : 10 = 0,9 A, tức 900 mA. Đó là số tính trên giấy, gấp 150 lần lúc trước. Điện trở loại nhỏ sẽ nóng rực rồi cháy [S6].
 
-Ngắn mạch là trường hợp tệ nhất: gần như không có gì cản. Vì vậy đèn nhỏ cần một thứ cản bớt dòng.
+Ngắn mạch là trường hợp tệ nhất: gần như không có gì cản.
 
 ## Hai điện trở nối thành một hàng
 
@@ -94,26 +94,24 @@ Minh đoán hai con số:
 - **Dòng điện:** hai con cản cộng lại là 3.000 Ω. Vậy 9 : 3.000 = 0,003 A, tức **3 mA**.
 - **Điện áp:** hai con giống nhau nên chia đôi 9 V, mỗi con 4,5 V.
 
-Lấy cực âm làm mốc 0 V, điểm ở giữa hai điện trở phải là **4,5 V**. Minh viết con số ấy ra giấy.
-
-## Đọc sơ đồ mạch
-
-Sơ đồ mạch là bản đồ đường điện. Nó cho biết cái gì nối với cái gì, chứ không vẽ hình dáng thật.
-
-Giống bản đồ tàu điện: ga nào nối với ga nào là đúng, còn khoảng cách thì không cần đúng.
-
-Đây là sơ đồ mạch tập của Minh, ghi sẵn điện áp đoán được ở ba điểm màu:
+Lấy cực âm làm mốc 0 V, điểm ở giữa hai điện trở phải là **4,5 V**. Minh viết con số ấy ra giấy, ngay trên hình vẽ của mạch:
 
 ![Sơ đồ mạch tập: pin 9 V, R1 và R2 nối tiếp, ba điểm 9 V, 4,5 V và 0 V](images/so-do-mach-tap.png)
 
+## Đọc sơ đồ mạch
+
+Hình vừa rồi là một **sơ đồ mạch**: bản đồ của đường điện. Nó cho biết cái gì nối với cái gì, chứ không vẽ hình dáng thật.
+
+Giống bản đồ tàu điện: ga nào nối với ga nào là đúng, còn khoảng cách thì không cần đúng.
+
 Mỗi linh kiện có một **ký hiệu**. Bài này chỉ cần bốn cái [S3]:
 
-| Linh kiện | Ký hiệu | Chữ hay dùng |
-|---|---|---|
-| Pin | Vạch dài và vạch ngắn; vạch dài là cực dương | BT |
-| Điện trở | Hình chữ nhật, hoặc đường gấp khúc | R |
-| Đèn báo (loại LED) | Tam giác chạm một vạch, có hai mũi tên nhỏ | D hoặc LED |
-| Đất | Vài vạch ngang ngắn dần | GND |
+| Linh kiện | Ký hiệu |
+|---|---|
+| Pin | Vạch dài và vạch ngắn; vạch dài là cực dương |
+| Điện trở (R) | Hình chữ nhật, hoặc đường gấp khúc |
+| Đèn báo (LED) | Tam giác chạm một vạch, có hai mũi tên nhỏ |
+| Đất (GND) | Vài vạch ngang ngắn dần |
 
 Cạnh ký hiệu có **tên** và **trị số**. "R1, 1,5k" nghĩa là điện trở số 1, trị số 1.500 Ω.
 
@@ -140,7 +138,7 @@ Minh làm bốn bước:
 
 Nếu ra 0 V hoặc 9 V thì khác hẳn. Đó là dấu hiệu có lỗi, và mục sau sẽ dùng tới nó.
 
-Chạm ngược hai que có sao không? Không. Đồng hồ chỉ hiện thêm dấu trừ [S4]. Nếu màn hình chỉ hiện số 1 hoặc OL, điện áp đang vượt mức đã chọn. Vặn lên mức cao hơn [S4].
+Chạm ngược hai que có sao không? Không. Đồng hồ chỉ hiện thêm dấu trừ [S4].
 
 ## Tìm chỗ hỏng
 
@@ -150,13 +148,13 @@ Giờ Minh quay lại đèn báo.
 
 ![Sơ đồ mạch đèn báo: pin 9 V, dây đỏ, điện trở 1 kΩ, đèn báo, về cực âm; ba điểm đo A, B, C](images/so-do-mach-den.png)
 
-Đèn báo là loại LED. Nó chỉ sáng khi lắp đúng chiều. Khi sáng, đèn đỏ của Minh luôn giữ khoảng 2 V giữa hai đầu [S8]. Điện trở đứng trước để cản bớt dòng, kẻo đèn cháy.
+Đèn báo là loại LED. Nó chỉ sáng khi lắp đúng chiều. Khi sáng, đèn đỏ của Minh dùng khoảng 2 V [S8]. Phần còn lại nằm ở điện trở. Điện trở đứng trước để cản bớt dòng, kẻo đèn cháy.
 
 **Đoán.** Mốc 0 V là cực âm của pin. Khi mạch tốt:
 
 - **A**, ngay cực dương: 9 V.
 - **B**, cuối sợi dây đỏ: cũng 9 V, vì dây gần như không cản gì.
-- **C**, giữa điện trở và đèn: khoảng 2 V, đúng bằng phần của đèn.
+- **C**, giữa điện trở và đèn: khoảng 2 V.
 
 **Đo.** Que đen giữ ở cực âm. Que đỏ đi lần lượt A, B, C.
 
@@ -177,7 +175,7 @@ Minh thay một sợi dây. Đèn sáng. Hóa ra chẳng cần thay pin hay thay
 
 **Tìm điểm cuối cùng còn đủ 9 V. Chỗ đứt nằm ngay sau nó.**
 
-Hàng cuối hơi lạ: đứt đèn thì sao C lại lên 9 V? Vì điện đang đứng yên. Không có dòng chảy thì điện trở không lấy mất vôn nào, nên C vẫn bằng B.
+Hàng cuối hơi lạ: đứt đèn thì sao C lại lên 9 V? Vì điện đang đứng yên. Lúc ấy điện trở chẳng cản gì, nên C bằng B.
 
 ## Ba cách đặt đồng hồ
 
@@ -191,7 +189,7 @@ Hàng cuối hơi lạ: đứt đèn thì sao C lại lên 9 V? Vì điện đan
 
 Vì sao đo dòng phải chen vào giữa? Muốn đếm xe qua cầu, ta phải đứng trên cầu.
 
-**Lỗi nguy hiểm nhất của người mới.** Khi đo dòng, que đỏ cắm sang lỗ **mA**. Lúc ấy đồng hồ giống một sợi dây, gần như không cản gì. Để nguyên núm ở đó mà chạm hai que vào hai cực của pin là **ngắn mạch**. Đồng hồ có một sợi dây bảo vệ bên trong, gọi là cầu chì. Lúc ấy nó có thể đứt [S4].
+**Lỗi nguy hiểm nhất của người mới.** Khi đo dòng, que đỏ cắm sang lỗ **mA**. Lúc ấy đồng hồ giống một sợi dây, gần như không cản gì. Chạm hai que vào hai cực pin là **ngắn mạch**. Cầu chì, sợi dây bảo vệ trong đồng hồ, có thể đứt [S4].
 
 Vì vậy ông thợ bắt Minh tập một thói quen: **đo dòng xong, trả núm và que đỏ về V ngay**. Các bước đo chi tiết nằm ở phần `Đọc thêm`.
 
@@ -256,6 +254,8 @@ Hàng số 20 chính là điểm giữa trên sơ đồ.
 **Lỗi hay gặp nhất:** cắm cả hai chân của một linh kiện vào cùng một hàng. Thanh kim loại nối tắt hai chân, và điện đi vòng qua linh kiện ấy.
 
 Lắp xong, Minh dò lại từng dây theo sơ đồ. Nối pin **sau cùng**.
+
+**Màn hình chỉ hiện số 1 hoặc OL?** Con số đang vượt mức đã chọn. Vặn lên mức cao hơn [S4].
 
 **Đo điện trở: ngắt nguồn trước.** Rút pin, rút hẳn điện trở ra khỏi bo. Để trong mạch, các linh kiện khác làm số đo sai [S4]. Vặn núm về mức 2 kΩ rồi chạm hai que vào hai chân. Đồng hồ hiện 1,47 kΩ, tức 1.470 Ω.
 

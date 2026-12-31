@@ -9,6 +9,8 @@ const SO=(x,y,n,f=I,c=W)=>{E(x-30,y-30,60,60,f,{w:4});D(x-30,y-30,60,60,''+n,36,
 const BT=(x,y,s=1,b=W)=>{V(x-50*s,y-20*s,100*s,40*s,b);V(x-50*s,y-20*s,100*s,9*s,I);V(x-26*s,y+6*s,52*s,14*s,I);D(x-104*s,y-74*s,50*s,56*s,'+',44*s);D(x-104*s,y+16*s,50*s,56*s,'−',44*s)};
 const RZ=(x,y,w,t,v,z=34,q)=>{const h=w*.36,u=z*1.4;q?R(x-h/2,y-w/2,h,w,OM,{r:0,w:7}):R(x-w/2,y-h/2,w,h,OM,{r:0,w:7});if(t)q?Z(x+h/2+14,y-u,200,u,t,z):D(x-110,y-h/2-u-4,220,u,t,z);if(v)q?Z(x+h/2+14,y,200,u,v,z,OT):D(x-110,y+h/2+6,220,u,v,z,OT)};
 const LE=(x,y,s=1,on)=>{const h=116*s;G(x-67*s,y-h/2,134*s,h,3,on?'#FF6B5E':'#F3D3CF',{a:180,w:7*s});V(x-58*s,y+h/2-5*s,116*s,10*s,I);for(const i of[0,1])L(x+72*s,y+(i*34-12)*s,x+104*s,y+(i*34-34)*s,I,6*s,{a:1,z:18*s})};
+// đèn báo nằm ngang, đầu nhọn sang phải; vẽ quầng vàng khi sáng
+const LH=(x,y,s,on)=>{if(on)O(x,y,86*s,Y);G(x-67*s,y-58*s,134*s,116*s,3,on?'#FF6B5E':'#F3D3CF',{a:90,w:7*s});V(x+53*s,y-58*s,10*s,116*s,I);for(const i of[0,1])L(x+(i*34-20)*s,y-64*s,x+(i*34+2)*s,y-94*s,I,6*s,{a:1,z:18*s})};
 const GN=(x,y,s=1)=>{L(x,y,x,y+34*s,I,8*s);[56,36,16].forEach((w,i)=>V(x-w*s,y+(34+i*18)*s,2*w*s,8*s,I))};
 const ND=(x,y,c=I,r=16)=>E(x-r,y-r,2*r,2*r,c,{w:5});
 const LO=(x,y,w,h,s=1,b)=>{PL([x,y+h/2-16*s,x,y,x+w,y,x+w,y+h,x,y+h,x,y+h/2+14*s],I,9);BT(x,y+h/2,s,b)};

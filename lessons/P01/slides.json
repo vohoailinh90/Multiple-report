@@ -307,10 +307,10 @@
       "bullets": [
         "A ngay cực dương: 9 V",
         "B cuối dây đỏ: vẫn 9 V, vì dây gần như không cản",
-        "C đứng giữa điện trở và đèn: khoảng 2 V",
+        "C: đèn sáng dùng khoảng 2 V",
         "Đèn chỉ sáng khi lắp đúng chiều"
       ],
-      "notes": "Giờ Minh quay lại đèn báo và vẽ mạch: pin 9 V, dây đỏ, điện trở 1 kΩ, đèn LED, rồi về cực âm. Đèn chỉ sáng khi lắp đúng chiều. Khi sáng, đèn đỏ của Minh luôn giữ khoảng 2 V giữa hai đầu. Điện trở đứng trước đèn để cản bớt dòng. Lấy cực âm làm mốc 0 V rồi đoán: A ngay cực dương phải là 9 V. B ở cuối sợi dây đỏ cũng phải 9 V, vì dây gần như không cản gì. C ở giữa điện trở và đèn phải khoảng 2 V, đúng bằng phần của đèn.",
+      "notes": "Giờ Minh quay lại đèn báo và vẽ mạch: pin 9 V, dây đỏ, điện trở 1 kΩ, đèn LED, rồi về cực âm. Đèn chỉ sáng khi lắp đúng chiều. Khi sáng, đèn đỏ của Minh dùng khoảng 2 V, phần còn lại nằm ở điện trở. Điện trở đứng trước đèn để cản bớt dòng. Lấy cực âm làm mốc 0 V rồi đoán: A ngay cực dương phải là 9 V. B ở cuối sợi dây đỏ cũng phải 9 V, vì dây gần như không cản gì. C ở giữa điện trở và đèn phải khoảng 2 V, đúng bằng phần của đèn.",
       "layout": "connection-diagram",
       "tone": "light",
       "chapter": "Đo và tìm lỗi"
@@ -324,7 +324,7 @@
       "bullets": [
         "1. Chạm A: khoảng 9 V, đúng: pin tốt",
         "2. Chạm B: 0 V, sai: đoán là 9 V",
-        "3. Rút pin, đo dây đỏ: không kêu bíp, dây đứt",
+        "3. Rút pin, đo dây đỏ: loa không kêu, dây đứt",
         "4. Thay dây mới: đèn sáng"
       ],
       "notes": "Que đen giữ ở cực âm, que đỏ đi lần lượt A rồi B. A hiện khoảng 9 V, vậy pin tốt. B hiện 0 V, khác hẳn con số 9 V đã đoán. Điện có ở A mà không tới B, mà giữa hai điểm ấy chỉ có sợi dây đỏ. Minh rút pin, vặn núm về mức có hình loa kêu rồi chạm hai que vào hai đầu dây. Dây lành thì đồng hồ kêu bíp, dây đứt thì im lặng. Lần này nó im lặng: dây đứt ngầm trong vỏ nhựa. Thay dây xong, đèn sáng. Hóa ra chẳng cần thay pin hay thay đèn.",
@@ -355,10 +355,10 @@
         "Không đứt: 9 V, 9 V, khoảng 2 V",
         "Đứt dây đỏ: 9 V, 0 V, 0 V",
         "Đứt điện trở: 9 V, 9 V, 0 V",
-        "Đứt đèn: 9 V, 9 V, 9 V",
+        "Đứt đèn: 9 V, 9 V, 9 V (điện đứng yên: C bằng B)",
         "Tìm điểm cuối cùng còn đủ 9 V: chỗ đứt nằm ngay sau nó"
       ],
-      "notes": "Bảng này áp dụng quy tắc vừa rồi cho cùng mạch đèn, không cần thuộc. Tìm điểm cuối cùng còn đủ 9 V, chỗ đứt nằm ngay sau nó. Đứt dây đỏ thì điểm ấy là A. Đứt điện trở thì là B. Đứt đèn thì C vẫn còn 9 V, nên chỗ đứt nằm sau C: điện đứng yên thì điện trở không lấy mất vôn nào. Hai bệnh khác cho số giống thế: đèn bị chập cũng làm C về 0 V, đèn lắp ngược cũng làm C lên gần 9 V. Phần đọc thêm của bài nói cách phân biệt.",
+      "notes": "Bảng này áp dụng quy tắc vừa rồi cho cùng mạch đèn, không cần thuộc. Tìm điểm cuối cùng còn đủ 9 V, chỗ đứt nằm ngay sau nó. Đứt dây đỏ thì điểm ấy là A. Đứt điện trở thì là B. Đứt đèn thì C vẫn còn 9 V, nên chỗ đứt nằm sau C: điện đứng yên thì điện trở chẳng cản gì, C bằng B. Hai bệnh khác cho số giống thế: đèn bị chập cũng làm C về 0 V, đèn lắp ngược cũng làm C lên gần 9 V. Phần đọc thêm của bài nói cách phân biệt.",
       "layout": "lookup-table",
       "tone": "light",
       "chapter": "Đo và tìm lỗi"
@@ -386,8 +386,8 @@
         "S4"
       ],
       "bullets": [
-        "Que đỏ ở lỗ mA: đồng hồ giống một sợi dây",
-        "Chạm hai cực pin, cầu chì có thể đứt: ngắn mạch",
+        "Lúc đo dòng, đồng hồ như một sợi dây",
+        "Đừng chạm hai cực pin: ngắn mạch",
         "Cầu chì: sợi dây bảo vệ trong đồng hồ",
         "Thói quen tốt: trả núm và que đỏ về V"
       ],
@@ -421,7 +421,7 @@
         "Pin 6 V, điện trở 3.000 Ω: dòng điện bao nhiêu? 2 mA",
         "Pin 6 V, hai con giống nhau một hàng: điểm giữa? 3 V",
         "Đo điện trở, có cần nối pin không? Không, phải ngắt nguồn",
-        "Đang đo dòng mà chạm hai que vào hai cực pin? Ngắn mạch, cầu chì có thể đứt",
+        "Đang đo dòng, chạm hai cực pin? Ngắn mạch, cầu chì có thể đứt",
         "Mạch đèn: A 9 V, B 9 V, C 0 V. Đứt ở đâu? Điện trở"
       ],
       "notes": "Che cột bên phải, tự trả lời rồi mới mở ra xem. Câu một: 6 chia 3.000 được 0,002 A, tức 2 mA. Câu hai: hai con giống nhau chia đều, mỗi con 3 V. Câu ba: đo điện trở phải ngắt nguồn trước. Câu bốn: đồng hồ ở mức đo dòng giống một sợi dây, nên đó là ngắn mạch và cầu chì có thể đứt. Câu năm: điện tới B mà không qua được C, vậy đứt ở điện trở. Sai câu nào thì quay lại đúng trang ấy.",

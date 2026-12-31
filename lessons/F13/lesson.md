@@ -123,7 +123,7 @@ Freud nghĩ tới một sức thúc bí ẩn. Ngày nay, người ta có những
 
 **2. Khớp với điều mình vẫn tin.** Trong một thí nghiệm khác, mỗi người được chọn: đọc lời khen hay lời chê về mình. Người nghĩ tốt về mình phần lớn chọn lời khen. Người vốn nghĩ kém về mình lại hay chọn lời chê [S4]. Lời chê thì đau, nhưng nghe quen, nghe "đúng là mình".
 
-**3. Nếp từ bé.** Nếp gắn bó với bố mẹ có theo ta lớn lên, ở mức vừa phải. Rồi nó phai dần. Sau hơn 15 năm thì khó thấy dấu [S5]. Vậy với người đã lớn, đây là lý do yếu.
+**3. Nếp từ bé.** Cảm giác yên tâm hay bất an bên bố mẹ có theo ta một thời gian, ở mức vừa phải. Đo cách nhau hơn 15 năm thì chưa thấy rõ nữa [S5]. Nghiên cứu này không xem chuyện yêu đương. Vậy nếp từ bé có thể góp phần, còn nhiều hay ít thì chưa rõ.
 
 **4. Hoàn cảnh.** Ta sống ở đâu, làm nghề gì, gặp những ai: các thứ ấy cũng lặp lại. Và có khi người kia xử tệ thật.
 
@@ -137,7 +137,7 @@ Giờ ta hỏi ba câu.
 
 **Câu 2. Có một sức thúc riêng bắt ta lặp lại không?** Người viết chưa thấy nghiên cứu nào chứng minh. Chính Freud cũng dè dặt. Ông nhận rằng trò cuộn chỉ có thể hiểu cách khác. Ông cũng nhận rằng nhiều chuyện "số phận" có thể giải thích bằng lý lẽ thường [S2].
 
-**Câu 3. Vòng cũ có nới ra được không?** Có dấu hiệu là được. Một nghiên cứu nhỏ theo dõi 39 người đang chữa tâm lý, vốn rất khổ trong chuyện quan hệ. Sau một đợt chữa ngắn, kiểu quan hệ cũ của họ bớt lặp lại [S7]. Đây là nghiên cứu nhỏ, chưa nói được với mọi người.
+**Câu 3. Vòng cũ có nới ra được không?** Có dấu hiệu, nhưng mới trong phòng chữa. Một nghiên cứu nhỏ xem 39 người đang chữa tâm lý, vốn rất khổ trong chuyện quan hệ. Người ta so một buổi đầu với một buổi cuối. Ở buổi sau, kiểu quan hệ cũ bớt hiện ra [S7]. Còn ngoài đời họ có đổi không thì nghiên cứu này chưa cho biết.
 
 **Một chỗ phải thật cẩn thận.** Người từng bị xâm hại hồi bé có nguy cơ bị hại lần nữa cao hơn người khác [S8]. Đó là *nguy cơ*, không phải *ý muốn*. Đừng bao giờ nói họ "tự tìm tới". Lỗi luôn ở người gây hại.
 

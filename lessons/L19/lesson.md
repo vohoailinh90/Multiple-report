@@ -36,7 +36,7 @@ Hãy nhìn vòi nước trong vườn. Nước vào một đầu ống và ra đ
 
 Tín hiệu nhỏ ở chân điều khiển quyết định dòng lớn chạy qua hai chân kia [S1].
 
-Bài nói theo cái van nước: **van mở là điện chạy, van khóa là điện dừng**. (Với công tắc trong môn Vật lí thì cách nói ngược lại: đóng công tắc, đèn mới sáng.)
+Bài nói theo cái van nước: **van mở là điện chạy, van khóa là điện dừng**.
 
 Bài dùng hai từ quen thuộc của môn Vật lí:
 
@@ -119,15 +119,15 @@ Van nhỏ gặp dòng lớn thì cháy. Minh học điều đó như sau.
 
 Đèn đã sáng. Minh vui quá, tháo đèn ra và lắp máy bơm vào đúng chỗ ấy. Bơm chỉ quay ì ạch. Con transistor nóng rẫy, có mùi khét, rồi hỏng.
 
-Máy bơm của Minh cần 400 mA. Con 2N3904 chỉ chịu được tối đa 200 mA [S6]. Van nhỏ mà bắt chịu dòng lớn thì hỏng.
+Máy bơm của Minh cần 400 mA. Con 2N3904 chỉ chịu được tối đa 200 mA [S6].
 
-Ông thợ đưa cho Minh con khác, to hơn, có tấm kim loại. Đó là một **MOSFET**, mã FQP30N06L. Nó vẫn có ba chân: điều khiển, vào, ra.
+Ông thợ đưa cho Minh con khác, to hơn, chịu được dòng lớn hơn nhiều. Đó là một **MOSFET**, mã FQP30N06L. Nó vẫn có ba chân: điều khiển, vào, ra.
 
 **Khác nhau ở cách mở.** Con cũ cần một dòng điện nhỏ chảy vào chân điều khiển. Ở MOSFET, chân này được ngăn với bên trong bằng một lớp cách điện rất mỏng [S3]. Gần như không có dòng nào chảy qua lớp ấy. Chỉ cần đặt điện áp lên là van mở.
 
-**Mở hé và mở rộng.** Điện áp thấp thì van chỉ hé. Ở 5 V, con này mở rộng và cản dòng điện rất ít [S8]. Bo mạch của Minh đưa ra đúng 5 V nên dùng được.
+**Mở hé và mở rộng.** Điện áp thấp thì van chỉ hé. Bo mạch của Minh đưa ra 5 V, đủ để van này mở rộng [S8].
 
-Minh lắp con mới, để nguyên điện trở ở chân điều khiển. Ông thợ dặn thêm một **đi-ốt** cạnh máy bơm để phòng lúc tắt máy; phần sau sẽ nói rõ. Bơm chạy êm.
+Minh lắp con mới, để nguyên điện trở ở chân điều khiển. Ông thợ dặn thêm một **đi-ốt** cạnh máy bơm, để chặn cú vọt điện áp lúc tắt máy. Bơm chạy êm.
 
 MOSFET là loại transistor được dùng nhiều nhất [S1].
 
@@ -205,7 +205,9 @@ Nếu chỉ nhớ một câu, hãy nhớ câu này: **transistor là cái van, t
 
 ## Đọc thêm
 
-Phần này dành cho người muốn đi sâu. Bỏ qua vẫn hiểu bài.
+Phần này dành cho người muốn đi sâu. Bỏ qua vẫn hiểu bài, nhưng nhớ đọc mục Lưu ý ngay sau nó trước khi cắm điện.
+
+**Mở và đóng.** Với công tắc trong môn Vật lí, cách nói ngược với cái van: đóng công tắc, đèn mới sáng.
 
 **Tên tiếng Anh của ba chân.** Datasheet dùng các tên này:
 
@@ -229,7 +231,7 @@ Phần này dành cho người muốn đi sâu. Bỏ qua vẫn hiểu bài.
 
 **Thứ tự chân.** Nhìn vào mặt phẳng của vỏ TO-92, loại 2N thường xếp Emitter, Base, Collector. Nhiều loại BC lại xếp Collector, Base, Emitter [S12].
 
-**Tính điện trở ở Base.** Base cao hơn Emitter khoảng 0,6 V thì NPN bắt đầu mở [S4]. Bo mạch đưa ra 5 V. Điện trở chịu phần điện áp còn lại: 5 − 0,6 = 4,4 V. Chia cho 1.000 Ω, dòng vào Base là 4,4 mA. Chừng ấy đủ cho đèn LED, nhưng quá ít cho máy bơm. Vì thế máy bơm quay ì ạch, và transistor nóng lên vì chỉ mở một phần.
+**Tính điện trở ở Base.** Base cao hơn Emitter khoảng 0,6 V thì NPN bắt đầu mở [S4]. Bo mạch đưa ra 5 V. Điện trở chịu phần điện áp còn lại: 5 − 0,6 = 4,4 V. Chia cho 1.000 Ω, dòng vào Base là 4,4 mA. Chừng ấy đủ cho đèn LED, nhưng quá ít cho máy bơm. Con số khoảng 100 lần chỉ đúng khi dòng còn nhỏ. Ở 100 mA, datasheet của 2N3904 chỉ bảo đảm ít nhất 30 lần [S6]; ở 400 mA thì đã vượt sức nó. Vì thế máy bơm quay ì ạch, và transistor nóng lên vì chỉ mở một phần.
 
 **Kiểm tra NPN đầy đủ.** Ở nấc đi-ốt, NPN trông giống hai đi-ốt ghép lại [S4].
 

@@ -219,7 +219,7 @@
    "bullets": [
     "0 V: van khóa, đèn tắt",
     "5 V: van mở, đèn sáng",
-    "Loại NPN: một dòng nhỏ chảy vào chân điều khiển thì van mở"
+    "Một dòng nhỏ chảy vào thì van mở. Loại này tên là NPN"
    ],
    "notes": "Đây vẫn là mạch ở trang trước, nhìn ở hai lúc khác nhau. Khi bo mạch đưa ra 0 V, giống như chưa ai chạm vào tay van. Không có dòng nào chảy vào chân điều khiển, van khóa và đèn tắt. Khi bo mạch đưa ra 5 V, một dòng điện nhỏ chảy qua điện trở vào chân điều khiển. Van mở, dòng lớn từ pin đi qua đèn, rồi qua van, đèn sáng. Các hạt vàng trên dây cam là dòng nhỏ ấy. Hãy nhớ chữ dòng: với loại NPN, phải có dòng điện chảy vào chân điều khiển thì van mới mở. Sang phần MOSFET, điểm này sẽ khác đi. Hình bỏ bớt điện trở cho gọn, mạch thật vẫn phải có.",
    "layout": "two-column-comparison",
@@ -271,7 +271,7 @@
     "NPN: mở bằng DÒNG ĐIỆN nhỏ chảy vào",
     "MOSFET: mở bằng ĐIỆN ÁP đặt lên",
     "Lớp cách điện rất mỏng",
-    "Ở 5 V: mở rộng"
+    "5 V: van mở rộng"
    ],
    "notes": "Ông thợ đưa cho Minh con khác, to hơn, có tấm kim loại: một MOSFET, mã FQP30N06L. Nó vẫn có ba chân: điều khiển, vào, ra. Khác nhau ở cách mở. Con cũ thuộc loại NPN, cần một dòng điện nhỏ chảy vào chân điều khiển. Ở MOSFET, chân này được ngăn với bên trong bằng một lớp cách điện rất mỏng, nên gần như không có dòng nào chảy qua đó. Chỉ cần đặt điện áp lên là van mở. Điện áp thấp thì van chỉ hé; ở 5 V, con này mở rộng và cản dòng điện rất ít. Bo mạch của Minh đưa ra đúng 5 V nên dùng được.",
    "layout": "figure",
@@ -295,7 +295,7 @@
    ],
    "bullets": [
     "MOSFET FQP30N06L: mở rộng ở 5 V, cản điện rất ít",
-    "Đi-ốt: chỉ cho điện đi một chiều, che chở transistor lúc tắt bơm",
+    "Đi-ốt: chỉ cho điện đi một chiều, đỡ cú vọt điện áp lúc tắt bơm",
     "Vạch quay về phía cực dương"
    ],
    "notes": "Minh lắp con mới vào đúng chỗ con cũ và để nguyên điện trở ở chân điều khiển. Đường lớn đi từ cực dương của pin, qua máy bơm, qua van, về cực âm. Theo lời ông thợ, Minh thêm một đi-ốt cạnh máy bơm. Đi-ốt chỉ cho điện đi một chiều. Nó được mắc song song với máy bơm, vạch trên thân quay về phía cực dương của pin, nên lúc bơm đang chạy bình thường không có điện đi tắt qua nó. Lắp ngược chiều thì điện sẽ đi tắt qua đi-ốt, không qua bơm. Đi-ốt cứu transistor vào lúc tắt máy; trang 19 sẽ nói vì sao.",

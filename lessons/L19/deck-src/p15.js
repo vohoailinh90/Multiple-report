@@ -1,7 +1,8 @@
-S('PAGE',15,'#E9EDF0','CHƯƠNG 4 · SO SÁNH',Z,'Bốn ký hiệu, một quy tắc: N đẩy lên, P kéo xuống','Đọc theo cột: loại N bật khi chân điều khiển lên cao, loại P bật khi chân điều khiển xuống thấp.','Nguồn: [S3][S5]. Chiều dòng là chiều quy ước, từ cực dương sang cực âm');
-[[236,'N: đẩy LÊN để bật',1],[1038,'P: kéo XUỐNG để bật',0]].forEach(([x,t,u])=>{B(x,222,786,76,O,t,38,I,{r:38});const c=x+80;u?L(c,288,c,232,I,10,{a:1,z:28}):L(c,232,c,288,I,10,{a:1,z:28})});
-B(96,318,120,298,Q,'BJT',40,W,{r:16});B(96,636,120,298,F,'MOS\nFET',36,W,{r:16});
-[['bn','NPN','Mũi tên: ra khỏi Emitter','Collector → Emitter','Base cao hơn E ~0,6 V',236,318],['bp','PNP','Mũi tên: vào trong','Emitter → Collector','Base thấp hơn E ~0,6 V',1038,318],['mn','Kênh N','Mũi tên: vào kênh','Drain → Source','VGS > Vth, dương',236,636],['mp','Kênh P','Mũi tên: ra khỏi kênh','Source → Drain','VGS < −|Vth|, âm',1038,636]].forEach(([k,n,a,d,b,x,y])=>{R(x,y,786,298,W,{sh:6});SY(k,x+170,y+149,96,20);
-T(x+320,y+14,440,60,n,46,k[0]=='b'?Q:F,{f:1});T(x+320,y+78,450,46,a,30);
-R(x+318,y+134,446,62,D,{r:12});T(x+330,y+138,422,54,'Dòng: '+d,30,W,{b:1,c:1});
-T(x+320,y+212,456,64,'Bật: '+b,29,I,{b:1})});
+Q(15,3,1,'Máy bơm cần gấp đôi sức chịu: transistor cháy','Minh tháo đèn, lắp máy bơm vào đúng chỗ ấy. Số của máy bơm là ví dụ.','[S6]');
+Z(96,226,700,60,'2N3904 chịu tối đa 200 mA',44,W);R(96,290,520,110,GY,{s:W});D(96,290,520,110,'sức chịu',60);
+Z(96,430,700,60,'Máy bơm cần 400 mA',44,W);R(96,494,520,110,BL,{s:W,r:0});R(616,494,520,110,DO,{s:W,r:0});D(616,494,520,110,'quá sức chịu',60,W);L(616,296,616,604,Y,8,{d:1});
+
+MB(250,800,170,0);for(const i of[0,40])E(410+i*.3,668+i,22,28,NU,{w:3});D(400,760,300,110,'bơm quay\nì ạch',44,W);
+R(720,660,560,272,'#24464F',{s:0});KH(880,696,40);TO(880,716,120,[U,O,BL]);Z(970,730,230,140,'nóng rẫy,\nkhét, hỏng',42,Y);
+MI(1590,930,1.5,{m:1,l:[-120,-220],r:[120,-220]});
+B(1330,226,494,150,W,'Van nhỏ bắt chịu\ndòng lớn thì hỏng',46,I,{r:40});

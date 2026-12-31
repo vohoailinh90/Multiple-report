@@ -1,0 +1,11 @@
+Q(22,5,0,'Nhìn cái van, nhớ cả bài','','[S1], [S3], [S6]');
+V(960,500,96,{n:8,m:8});
+const c=(x,y,w,f,t,a,k=W)=>{R(x,y,w,170,W,{sh:8});R(x,y,w,62,f);D(x,y,w,62,t,38,k);D(x+10,y+66,w-20,100,a,36)};
+c(96,196,660,X[1],'Là gì','cái van cho dòng điện:\nđiều khiển, vào, ra');
+c(1164,196,660,X[3],'Điều khiển','NPN: dòng điện nhỏ\nMOSFET: điện áp',I);
+Z(164,452,300,96,'vào',60,W);T(1456,452,300,96,'ra',60,W,{b:1,r:1});
+c(96,622,414,X[2],'Vật liệu','silicon pha\nchút chất khác');
+c(534,622,414,X[2],'Kích thước','mắt không thấy\ntới vài xentimét');
+c(972,622,414,X[1],'Công dụng','bật tắt,\nlàm mạnh tín hiệu');
+c(1410,622,414,X[4],'Hư hỏng','nóng, điện áp vọt,\ntĩnh điện, nối sai');
+B(96,832,1560,104,Y,'Tín hiệu nhỏ điều khiển dòng điện lớn',58,I,{sh:8});

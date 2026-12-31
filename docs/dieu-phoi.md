@@ -91,6 +91,7 @@ Việc: `viết`, `phản biện a`, `phản biện b`, `sửa`, `deck`. Trạng
 | F14 | viết | `claude/loving-goodall-luolbg` | session_01CcCX9oA… | xong | 2026-12-31 |
 | F15 | viết | `claude/loving-goodall-luolbg` | session_01CcCX9oA… | xong | 2026-12-31 |
 | F16 | viết | `claude/loving-goodall-luolbg` | session_01CcCX9oA… | xong | 2026-12-31 |
+| F17 | viết | `claude/loving-goodall-luolbg` | session_01CcCX9oA… | xong | 2026-12-31 |
 
 Ghi chú: L11–L14 do phiên điều phối giao viết và phản biện (hai phiên phản biện chỉ đọc mỗi bài, không cần khoá); chưa có file khoá vì chúng viết trước khi có công cụ này.
 Mỗi bài đi qua một PR riêng, lần lượt L11 → L14; sau khi gộp mới dựng deck.

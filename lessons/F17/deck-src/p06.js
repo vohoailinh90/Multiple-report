@@ -1,0 +1,2 @@
+Q(6,1,0,'Ba câu để hỏi: Kể, Đoán, Thiếu','','Ba chữ này và trò truyền tin là cách nói của bài. Hai ca bệnh là chuyện thật');
+[['KỂ','Chuyện này do ai kể,\nđã qua mấy tay?',GB],['ĐOÁN','Chỗ nào là việc xảy ra,\nchỗ nào là lời đoán?',O2],['THIẾU','Tiếng của ai\nkhông có mặt?',C3]].forEach(([a,b,f],i)=>{const y=212+i*246,x=96+i*80;R(x,y,1568,226,W,{r:28});R(x,y,420,226,f,{r:28});D(x,y,420,226,a,80);ic(i+1,x+580,y+104,1.1);Z(x+760,y+8,790,210,b,54)});

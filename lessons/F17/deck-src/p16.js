@@ -1,0 +1,5 @@
+Q(16,5,0,'Thử với cô Thu: chuyện đi mấy tay?','','Cô Thu 45 tuổi, thợ đóng gói, xin nghỉ việc. Chuyện do bài đặt ra. Trả lời rồi sang trang');
+R(96,212,480,508,'#FFF3DC',{r:28});thu(200,710,.92,{m:0,g:10,r:[96,-230]});giay(300,320,250,300,2);D(304,440,242,160,'“Tôi đã xin\nđổi ca\nba lần”',36,X[4]);D(300,232,250,70,'lá đơn',40);
+R(600,212,1224,508,TR,{r:28});
+[[mk('#B98A3E',{}),'quản đốc','“Cô ấy không theo\nkịp máy mới”',{h:'#8A5A32'}],[chi,'phòng nhân sự','“Lớn tuổi,\nngại thay đổi”',{}],[gd,'giám đốc','“Tuổi ấy thì\nđành chịu”',{}]].forEach(([f,t,q,o],i)=>{const x=800+i*410;f(x,772,.88,Object.assign({b:1,m:1,g:10},o));B(x-150,634,300,68,W,t,36,I,{r:14});bb(x-160,232,i<1?370:340,120,W,q,34,{p:[x+56,526]});if(i<2)AR(x+110,600,x+290,600,X[5],14)});
+[['KỂ','qua mấy tay?',GB],['ĐOÁN','câu nào là việc,\ncâu nào là đoán?',O2],['THIẾU','tiếng của ai?',C3],['BẠN','sẽ làm gì trước?',XA]].forEach(([a,b,f],i)=>{const x=96+i*438;R(x,744,414,190,W,{r:24});R(x,744,414,66,f,{r:24});D(x,744,414,66,a,40);D(x+4,814,406,116,b,38)});

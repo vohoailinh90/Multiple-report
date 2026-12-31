@@ -163,6 +163,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 - [Xung đột nội tâm và phòng vệ theo Freud](../F05/lesson.md)
 - [Cưỡng chế lặp lại theo Freud: bánh xe trong rãnh cũ](../F13/lesson.md)
+- [Đọc ca bệnh của Freud: trò truyền tin](../F17/lesson.md)
 
 ## Lưu ý
 

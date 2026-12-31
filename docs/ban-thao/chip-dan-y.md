@@ -26,7 +26,7 @@ Chưa bài nào nói **một con chip biết tính, biết nhớ và được l�
 | Đóng gói tiên tiến, chiplet, UCIe | **Toàn bộ** | Không | Không | Một trang, dẫn sang L20 |
 | HBM | Cấu tạo, mặt cắt thật | Các thế hệ, số liệu | Không | Nằm trong trang dẫn trên |
 | Ai thiết kế, ai đúc | Vài ví dụ sản phẩm | Không | Không | **Toàn bộ** |
-| GPU, CUDA | GPU là ví dụ của chiplet | GPU cần HBM | Không | Một trang; phần còn lại ở chặng 4 của giáo án |
+| GPU, CUDA | GPU là ví dụ của chiplet | GPU cần HBM | Không | Một trang; phần còn lại ở chặng 3 của giáo án |
 
 Chữ đậm là nơi làm chủ chủ đề. L20 và L21 có trùng nhau ở phần HBM. Bài chip không nhắc lại lần thứ ba.
 

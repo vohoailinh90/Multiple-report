@@ -67,7 +67,7 @@ Câu này làm Freud nghĩ rất lâu. Trước đó, ông tin rằng lòng ngư
 
 Freud đoán bé đang diễn lại cảnh mẹ đi rồi về. Mẹ đi thì đâu có vui. Sao bé cứ chơi mãi? Ngoài đời, bé phải chịu. Trong trò chơi, có thể bé được làm chủ [S2].
 
-**Chuyện giấc mơ.** Có người qua một tai nạn kinh hoàng. Đêm nào họ cũng mơ lại đúng cảnh ấy, rồi choàng dậy vì sợ [S2]. Trò cuộn chỉ còn có chỗ vui: được làm chủ. Giấc mơ này thì không có chỗ nào vui. Vậy cái gì bắt họ mơ lại?
+**Chuyện giấc mơ.** Có người qua một tai nạn kinh hoàng. Giấc mơ cứ đưa họ về đúng cảnh ấy, rồi họ choàng dậy vì sợ [S2]. Trò cuộn chỉ còn có chỗ vui: được làm chủ. Giấc mơ này thì không có chỗ nào vui. Vậy cái gì bắt họ mơ lại?
 
 Năm 1920, Freud đưa ra lời đoán. Trong ta có một sức thúc phải làm lại chuyện cũ, dù chuyện ấy đau. Có khi nó lấn át cả ý muốn được dễ chịu [S2]. Ông gọi nó là **cưỡng chế lặp lại** (repetition compulsion).
 

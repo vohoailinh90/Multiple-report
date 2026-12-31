@@ -1,0 +1,62 @@
+{
+  "id": "F14",
+  "title": "Freud và trị liệu tâm lý ngày nay: gốc cũ, cành mới",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Gốc: chữa bằng nói chuyện",
+    "Cành gần: ngồi dậy, nhìn nhau",
+    "Cành xa: người học trò đi kiểm bài thầy",
+    "Quả: có giúp được không",
+    "Thử với ba căn phòng",
+    "Cách nhìn này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.gutenberg.org/ebooks/79872.html.images",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8129869/",
+    "https://laskerfoundation.org/wp-content/uploads/2021/01/2006_beck.pdf",
+    "https://doi.org/10.1097/HRP.0b013e318294f5fd"
+  ],
+  "key_terms": [
+    "tâm động học",
+    "Gốc",
+    "Cành",
+    "Quả"
+  ],
+  "min_words": 2000,
+  "max_words": 3500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Gốc: chữa bằng nói chuyện",
+    "Cành gần: ngồi dậy, nhìn nhau",
+    "Cành xa: người học trò đi kiểm bài thầy",
+    "Thử với ba căn phòng",
+    "Cách nhìn này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 22,
+    "max": 28
+  }
+}

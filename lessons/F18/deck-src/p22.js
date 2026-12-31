@@ -1,0 +1,3 @@
+Q(22,7,0,'Ba câu hay bị hiểu lầm','[S2], [S3]');
+[['“Freud nói tôn\ngiáo là sai.”','Ông nói “ảo tưởng”: sinh ra từ\nước muốn, không nhất thiết sai.'],['“Freud muốn ta\nsống buông thả.”','Không. Ông thấy luật lệ là cần,\nchỉ nhắc rằng nó có giá.'],['“Adler hiền, Freud bi\nquan, Jung huyền bí.”','Đó là nhãn dán. Đọc họ thấy\nrắc rối hơn nhiều.']].forEach(([a,b],i)=>{const y=212+i*242;R(96,y,700,222,BN,{r:28});X2(170,y+111,30,13);D(220,y+10,566,202,a,46);AR(806,y+111,866,y+111,I,12);R(880,y,944,222,W,{r:28});vv(960,y+106,34);Z(1020,y+10,660,202,b,40)});
+o(1725,330,56,TG,W);ic(3,1725,565,54);[fr,ad,ju].forEach((f,i)=>f(1680+i*45,890,.36,{m:0,z:1}));

@@ -1,0 +1,458 @@
+{
+ "title": "Văn minh theo Freud: bầy nhím đêm đông",
+ "subtitle": "Vì sao ở xa thì nhớ, ở gần thì bực?",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "bullets": [
+    "Phòng trọ: vui, bực, rồi nhớ",
+    "Ấm: vì sao ta cần nhau",
+    "Gai: vì sao ở gần thì đau",
+    "Nhường: cái giá của sống chung",
+    "Tôn giáo: mong được che chở",
+    "Ba người nhìn: Freud, Adler, Jung",
+    "Kiểm lại và nhớ: điều gì đứng vững?"
+   ],
+   "notes": "Bài có bảy chương. Chương một kể chuyện Ánh ở trọ và bầy nhím đêm đông. Ba chương sau là ba chữ của bài: Ấm, Gai, Nhường. Mỗi chữ có một màu và một hình riêng: ngọn lửa, cái gai, và mũi tên chỉ khoảng cách. Chương năm nói về tôn giáo theo cách nhìn của Freud. Chương sáu đưa bầy nhím cho cả Freud, Adler và Jung, rồi mời bạn thử với một chuyện khác. Chương cuối hỏi xem khoa học ngày nay nói gì, và ôn lại.",
+   "section": "Tóm tắt",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "chapter": "Mục lục"
+  },
+  {
+   "title": "Ánh ở trọ: vui, bực, rồi nhớ",
+   "bullets": [
+    "Tháng đầu: vui, đêm nào cũng nấu mì chung",
+    "Tháng thứ hai: bực vì bát bẩn trong chậu, nhạc ồn lúc ngủ",
+    "Tháng thứ ba: dọn ra, phòng yên ắng, em ăn mì một mình, thấy nhớ",
+    "Vì sao ở xa thì nhớ, ở gần thì bực?"
+   ],
+   "notes": "Ánh là sinh viên năm nhất, ở trọ chung phòng với ba bạn. Tháng đầu vui lắm. Đêm nào cũng nấu mì, nói chuyện tới khuya. Tháng thứ hai, em bắt đầu bực. Bạn này để bát bẩn, bạn kia nghe nhạc lúc em ngủ. Tháng thứ ba, em dọn ra ở một mình. Phòng sạch bong và yên ắng. Vậy mà tới tối thứ tư, em nhìn sang ghế bên cạnh và thấy nhớ. Chắc bạn cũng từng có lúc như thế. Ánh là nhân vật do bài đặt ra.",
+   "section": "Tóm tắt",
+   "sources": [],
+   "layout": "timeline",
+   "tone": "dark",
+   "chapter": "Phòng trọ"
+  },
+  {
+   "title": "Bầy nhím tìm một khoảng vừa phải",
+   "bullets": [
+    "1. Lạnh: xích lại",
+    "2. Gai đâm: dạt ra",
+    "Lặp lại",
+    "3. Khoảng vừa phải",
+    "Đêm đông lạnh quá. Xích vào, dạt ra, tới khi vừa đủ."
+   ],
+   "notes": "Có một chuyện cũ kể về bầy nhím. Đêm đông lạnh quá, chúng xích lại cho ấm. Nhưng gai đâm vào nhau, chúng dạt ra. Ra xa thì lạnh, lại xích vào. Cứ thế, tới khi tìm được một khoảng vừa phải: đủ ấm mà không bị đâm. Freud từng nhắc lại chuyện này trong một cuốn sách của ông. Hãy nhớ hình này, vì cả bài sẽ quay lại với nó. Ánh cũng đang đi tìm một khoảng cách như bầy nhím.",
+   "section": "Tóm tắt",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "chapter": "Phòng trọ"
+  },
+  {
+   "title": "Ba chữ: Ấm, Gai, Nhường",
+   "bullets": [
+    "Ấm: một mình thì ta yếu, nên ta cần nhau",
+    "Gai: ai cũng có phần muốn đâm người khác",
+    "Nhường: sống chung phải bớt gai, và không miễn phí"
+   ],
+   "notes": "Freud là bác sĩ người Áo, sống cách đây hơn trăm năm. Về già, ông viết hẳn một cuốn sách về việc người ta sống chung. Bài gói ý của ông vào ba chữ. Ấm là vì sao ta cần nhau. Gai là vì sao ở gần thì đau. Nhường là việc phải bớt gai để ở chung, và việc ấy không miễn phí. Ba chữ này là cách nói của bài cho dễ nhớ, không phải thuật ngữ của Freud. Bạn cứ bám vào ba hình: ngọn lửa, cái gai, và khoảng cách.",
+   "section": "Tóm tắt",
+   "sources": [],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "chapter": "Phòng trọ"
+  },
+  {
+   "title": "Freud: ta khổ vì ba nơi",
+   "bullets": [
+    "1. Thân mình: đau và già đi",
+    "2. Trời đất: như bão lụt",
+    "3. Người với người: có lẽ đau hơn cả",
+    "Vậy sao không ở một mình cho xong?"
+   ],
+   "notes": "Freud hỏi một câu rất đời: vì sao sống lại khổ? Ông chỉ ra ba nơi. Một là thân mình, vì nó đau và già đi. Hai là trời đất, như bão lụt. Ba là người với người. Ông thấy cái khổ thứ ba có lẽ đau hơn cả. Vì thế trong hình, ô thứ ba to hơn hai ô kia. Nghe tới đây, nhiều người sẽ nghĩ như Ánh: thế thì dọn ra ở một mình cho xong. Trang sau trả lời vì sao không được.",
+   "section": "Ấm: vì sao ta cần nhau",
+   "sources": [
+    "S2"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "chapter": "Ấm"
+  },
+  {
+   "title": "Vì một mình thì yếu quá",
+   "bullets": [
+    "Một người không chống nổi bão, không đắp nổi đê",
+    "Văn minh: luật, nhà cửa, thuốc men",
+    "Việc 1: che ta khỏi trời đất",
+    "Việc 2: giúp ta ở được với nhau"
+   ],
+   "notes": "Một người không chống nổi bão, không đắp nổi đê. Phải có nhiều người, có luật, có nhà cửa, có thuốc men. Freud gọi tất cả những thứ ấy là văn minh. Trong hình, văn minh là cái mái che chung. Nó có hai việc: che ta khỏi trời đất, và giúp ta ở được với nhau. Bầy nhím xích lại vì lạnh, ta cũng thế. Phòng trọ chung vừa rẻ, vừa có người mua cháo khi Ánh sốt. Đó là chữ Ấm.",
+   "section": "Ấm: vì sao ta cần nhau",
+   "sources": [
+    "S2"
+   ],
+   "layout": "connection-diagram",
+   "tone": "dark",
+   "chapter": "Ấm"
+  },
+  {
+   "title": "Trong ta có sẵn một phần gai",
+   "bullets": [
+    "Freud không tin rằng ai sinh ra cũng hiền",
+    "Freud: con người không hiền tới mức chỉ đánh khi bị đánh.",
+    "Ánh cố ý đóng cửa mạnh, thấy hả dạ một chút. Đó là một cái gai."
+   ],
+   "notes": "Có người tin rằng ai sinh ra cũng hiền, chỉ hoàn cảnh mới làm ta dữ. Freud không tin vậy. Theo ông, trong ta có sẵn một phần thích lấn lướt và làm đau người khác. Nghe nặng nề quá phải không? Thử nhìn chuyện nhỏ hơn. Ánh cố ý đóng cửa thật mạnh để bạn kia giật mình. Em thấy hả dạ một chút. Đó là một cái gai. Đây là cách nhìn của Freud. Cuối bài ta sẽ hỏi xem nó đứng vững tới đâu.",
+   "section": "Gai: vì sao ở gần thì đau",
+   "sources": [
+    "S2"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "chapter": "Gai"
+  },
+  {
+   "title": "Tình thân lâu dài hầu như đều có gai",
+   "bullets": [
+    "Vợ chồng",
+    "Bạn thân",
+    "Cha mẹ và con",
+    "Bực người ở gần không có nghĩa là hết thương."
+   ],
+   "notes": "Freud để ý thêm một điều. Gai không chỉ có ở người lạ. Vợ chồng, bạn thân, cha mẹ với con cái: hầu như tình thân nào lâu dài cũng để lại chút khó chịu. Ta thường giấu nó đi, có khi giấu cả chính mình. Vì vậy, khi thấy bực người thân, bạn đừng vội nghĩ là mình hết thương họ. Nhím nào ở gần cũng thấy gai. Ánh bực các bạn cùng phòng, mà dọn ra rồi vẫn nhớ.",
+   "section": "Gai: vì sao ở gần thì đau",
+   "sources": [
+    "S1"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "chapter": "Gai"
+  },
+  {
+   "title": "Bớt gai nhờ hai người canh",
+   "bullets": [
+    "Người canh ở ngoài: có nội quy, làm bậy thì bị phạt",
+    "Người canh ở trong: sợ bố mẹ hết thương, rồi áy náy",
+    "Người canh ở ngoài có lúc ngủ. Không ai nhìn, ta vẫn thấy áy náy."
+   ],
+   "notes": "Muốn ở chung thì phải bớt gai. Có hai cách. Cách thứ nhất là người canh ở ngoài: nội quy, công an, cô chủ trọ. Làm bậy thì bị phạt. Nhưng người canh ở ngoài có lúc ngủ. Cách thứ hai là người canh ở trong. Lúc bé, ta sợ làm sai thì bố mẹ hết thương. Lớn lên, nỗi sợ ấy dọn hẳn vào trong lòng. Không ai nhìn, ta vẫn thấy áy náy. Hai người canh là cách nói của bài cho dễ hình dung.",
+   "section": "Nhường: cái giá của sống chung",
+   "sources": [
+    "S2"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "chapter": "Nhường"
+  },
+  {
+   "title": "Cái gai quay ngược vào trong",
+   "bullets": [
+    "Đóng cửa mạnh xong, Ánh nằm mãi không ngủ",
+    "Chẳng ai mắng em cả.",
+    "Cảm giác tội lỗi (sense of guilt)",
+    "Cái gai không mất đi. Nó quay ngược vào, đâm chính ta."
+   ],
+   "notes": "Nhớ lần Ánh đóng cửa thật mạnh chứ? Em hả dạ một chút, rồi nằm mãi không ngủ được. Chẳng ai mắng em cả. Nỗi áy náy ấy gọi là cảm giác tội lỗi, tiếng Anh là sense of guilt. Theo Freud, cái gai không mất đi. Nó quay ngược vào, đâm chính ta. Bạn nhìn mũi tên trong hình: cái gai bay ra khỏi Ánh, rồi vòng lại phía em. Ý này khó, nhưng nhớ được hình là nhớ được ý.",
+   "section": "Nhường: cái giá của sống chung",
+   "sources": [
+    "S2"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "chapter": "Nhường"
+  },
+  {
+   "title": "Cái giá: đổi chút hạnh phúc lấy yên ổn",
+   "bullets": [
+    "Trao đi một phần hạnh phúc, nhận về một phần yên ổn",
+    "Theo Freud, càng văn minh, ta càng dễ thấy mình có lỗi.",
+    "Bỏ hết luật lệ? Freud không khuyên thế.",
+    "Ông chỉ hỏi: loài người có kìm nổi cái gai của mình không?"
+   ],
+   "notes": "Đây là cái giá của sống chung. Freud viết: ta đã đổi một phần hạnh phúc để lấy một phần yên ổn. Càng văn minh, ta càng dễ thấy mình có lỗi. Vậy có nên bỏ hết luật lệ không? Freud không khuyên thế. Ông cũng không hứa hẹn gì. Cuối sách, ông nhận mình không có lời an ủi nào để trao. Ông chỉ để lại một câu hỏi: loài người có kìm nổi cái gai của mình không? Câu ấy tới nay vẫn là câu hỏi.",
+   "section": "Nhường: cái giá của sống chung",
+   "sources": [
+    "S2"
+   ],
+   "layout": "connection-diagram",
+   "tone": "light",
+   "chapter": "Nhường"
+  },
+  {
+   "title": "Tôn giáo: ước muốn được che chở",
+   "bullets": [
+    "Lúc bé: yếu và sợ, có bố che cho",
+    "Lớn lên: vẫn yếu, vẫn mong ai đó lớn hơn che cho",
+    "Đêm mưa mất điện, Ánh khấn theo bà, thấy đỡ sợ",
+    "Theo Freud, niềm tin tôn giáo lấy sức mạnh từ ước muốn ấy."
+   ],
+   "notes": "Ở phòng trọ mới, đêm mưa to mất điện, Ánh nhớ câu bà hay khấn. Em khấn theo và thấy đỡ sợ. Freud viết riêng một cuốn về tôn giáo. Ông bắt đầu từ một đứa bé: bé yếu và sợ, nên cần bố che chở. Lớn lên, ta vẫn yếu trước bão tố và cái chết. Ta vẫn mong có ai đó lớn hơn che cho mình. Chiếc ô nét đứt trong hình là niềm mong ấy. Đây là cách nhìn của Freud, không phải câu trả lời rằng đạo nào đúng hay sai.",
+   "section": "Tôn giáo: ước muốn được che chở",
+   "sources": [
+    "S3"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "chapter": "Tôn giáo"
+  },
+  {
+   "title": "“Ảo tưởng” ở đây không có nghĩa là sai",
+   "bullets": [
+    "Ảo tưởng (illusion): không phải “sai”, mà là sinh ra từ ước muốn",
+    "“Sẽ có hoàng tử tới cưới mình”: cô nghèo tin vậy vì cô mong. Chuyện ấy vẫn có thể xảy ra.",
+    "Tôn giáo cũng vậy: phần lớn không chứng minh được, mà cũng không bác bỏ được."
+   ],
+   "notes": "Freud gọi niềm tin tôn giáo là một ảo tưởng. Chữ này dễ gây hiểu lầm. Ông không dùng nó theo nghĩa sai, mà theo nghĩa sinh ra từ ước muốn. Ông đưa ví dụ một cô gái nghèo tin rằng sẽ có hoàng tử tới cưới. Tin thế là ảo tưởng, vì cô mong thế. Nhưng chuyện ấy vẫn có thể xảy ra. Với tôn giáo cũng vậy: ông viết rằng phần lớn những điều ấy không chứng minh được, mà cũng không bác bỏ được.",
+   "section": "Tôn giáo: ước muốn được che chở",
+   "sources": [
+    "S3"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "chapter": "Tôn giáo"
+  },
+  {
+   "title": "Riêng Freud đặt niềm tin vào lý trí",
+   "bullets": [
+    "Ông không dựa vào tôn giáo",
+    "Tiếng nói của lý trí rất khẽ,",
+    "nhưng nó không nghỉ cho tới khi được nghe."
+   ],
+   "notes": "Riêng Freud thì không dựa vào tôn giáo. Ông đặt niềm tin vào lý trí. Ông viết rằng tiếng nói của lý trí rất khẽ, nhưng nó không nghỉ cho tới khi được nghe. Hãy hình dung một người nói nhỏ trong căn phòng ồn. Lần đầu chẳng ai để ý, nhưng người ấy cứ nói mãi, rồi cũng có lúc người ta quay lại. Đó là chỗ Freud chọn để dựa. Bài kể lại lựa chọn của ông, không khuyên bạn phải chọn giống ông.",
+   "section": "Tôn giáo: ước muốn được che chở",
+   "sources": [
+    "S3"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "chapter": "Tôn giáo"
+  },
+  {
+   "title": "Ba người nhìn cùng một bầy nhím",
+   "bullets": [
+    "Freud nhìn cái gai trước: “Em đang phải nén điều gì?”",
+    "Adler nhìn chỗ ấm trước: “Em muốn hơn bạn, hay muốn góp một tay?”",
+    "Jung nhìn từng con nhím: “Để vừa lòng cả phòng, em đã cất đi điều gì?”",
+    "Tình cảm cộng đồng (social feeling) của Adler: khả năng cảm thấy mình thuộc về nhau."
+   ],
+   "notes": "Adler và Jung từng làm việc với Freud, rồi mỗi người đi một đường. Thử đưa bầy nhím cho cả ba. Freud nhìn cái gai trước. Adler nhìn chỗ ấm trước: ông nói loài người yếu, nên từ đầu đã sống thành bầy. Cái dễ làm hỏng tình cảm cộng đồng là lòng ham hơn người. Jung nhìn từng con nhím: để có chỗ đứng giữa mọi người, ta hay cất đi một phần con người mình. Ba câu hỏi dành cho Ánh là do bài đặt ra để tóm ý, không phải lời chép nguyên văn.",
+   "section": "Ba người nhìn cùng một bầy nhím",
+   "sources": [
+    "S4",
+    "S5"
+   ],
+   "layout": "connection-diagram",
+   "tone": "light",
+   "chapter": "Ba người nhìn"
+  },
+  {
+   "title": "Freud, Adler, Jung: đặt cạnh nhau",
+   "bullets": [
+    "Nhìn vào đâu trước? cái gai / hơi ấm / từng con nhím",
+    "Cái gì dễ gây khổ? nén gai, áy náy / ham hơn người / bỏ quên một phần mình",
+    "Tôn giáo là gì? ước muốn được che chở / sợi dây buộc cộng đồng / nơi dạy sống nửa đời sau",
+    "Đây không phải bảng xếp hạng. Mỗi ô chỉ là một câu rút từ vài trang sách."
+   ],
+   "notes": "Bạn đọc bảng theo hàng ngang. Hàng đầu là chỗ mỗi người nhìn trước. Hàng hai là điều dễ gây khổ. Hàng ba cần nói thêm. Adler thấy tôn giáo giúp gắn mọi người lại, nhưng ông cũng thấy có người lấy đạo ra để chỉ lo cho mình. Jung nói ngày trước tôn giáo như một trường học, dạy người ta sống nửa sau của đời. Đừng đọc bảng này như bảng xếp hạng. Cả ba người đều viết rất nhiều, và đều có lúc đổi ý.",
+   "section": "Ba người nhìn cùng một bầy nhím",
+   "sources": [
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "chapter": "Ba người nhìn"
+  },
+  {
+   "title": "Thử với chuyện cái sân chung",
+   "bullets": [
+    "Trẻ đá bóng ở sân chung; bác Lâm mất ngủ, xuống mắng; phụ huynh nói xấu trong nhóm chat; bác khoá cổng, sân vắng tanh",
+    "Ấm: sân cho mọi người điều gì?",
+    "Gai: ai đâm ai, bằng cách nào?",
+    "Nhường: mỗi bên bớt được gì?",
+    "Hỏi thêm: Adler và Jung có thể hỏi bác câu gì?"
+   ],
+   "notes": "Tạm gác Ánh lại. Khu tập thể nọ có một cái sân chung, cũng do bài đặt ra. Chiều nào trẻ con cũng đá bóng ở sân. Bác Lâm tầng một mất ngủ, xuống mắng. Mấy phụ huynh lập nhóm chat để nói xấu bác. Bác bèn khoá cổng sân. Từ đó sân vắng tanh. Bác ngủ được, mà chiều nào cũng ngồi nhìn ra sân. Bạn thử trả lời bốn câu hỏi bên dưới trước khi sang trang. Trả lời khác bài cũng không sao.",
+   "section": "Thử với một câu chuyện khác",
+   "sources": [],
+   "layout": "flow",
+   "tone": "light",
+   "chapter": "Ba người nhìn"
+  },
+  {
+   "title": "Một cách trả lời cho cái sân chung",
+   "bullets": [
+    "Ấm: trẻ có chỗ chơi, người lớn có chỗ gặp nhau",
+    "Gai: bác mắng và khoá cổng, phụ huynh nói xấu sau lưng",
+    "Nhường: đá bóng tới sáu giờ rồi nghỉ, bác mở cổng",
+    "Adler: “Bác muốn thắng, hay muốn ở được với hàng xóm?”",
+    "Jung: “Ngày xưa bác có mê đá bóng không?”"
+   ],
+   "notes": "Đây chỉ là một cách trả lời. Về Ấm, cái sân cho trẻ chỗ chơi, cho người lớn chỗ gặp nhau, và cho bác Lâm tiếng người. Về Gai, bác mắng và khoá cổng, còn phụ huynh thì nói xấu sau lưng. Bên nào cũng có gai. Về Nhường, trẻ đá bóng tới sáu giờ rồi nghỉ, bác mở cổng. Adler có thể hỏi bác muốn thắng hay muốn ở được với hàng xóm. Jung có thể hỏi ngày xưa bác có mê đá bóng không. Hai câu hỏi ấy do bài đặt ra.",
+   "section": "Thử với một câu chuyện khác",
+   "sources": [],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "chapter": "Ba người nhìn"
+  },
+  {
+   "title": "Ta cần hơi ấm, và ta không chỉ có gai",
+   "bullets": [
+    "Cần hơi ấm? Bằng chứng khá mạnh: khả năng sống sót cao hơn khoảng 50% ở người có quan hệ gắn bó hơn.",
+    "Hai điều đi cùng nhau, chưa chắc cái này gây ra cái kia.",
+    "Sẵn gai như Freud nói? Chưa đủ: trẻ mới 18 tháng đã sẵn lòng giúp người khác với tới đồ vật.",
+    "Trong ta không chỉ có gai. Điều này gần với Adler hơn."
+   ],
+   "notes": "Giờ ta hỏi khoa học ngày nay. Ta có thật sự cần hơi ấm không? Có bằng chứng khá mạnh. Gộp rất nhiều nghiên cứu lại, người có quan hệ gắn bó hơn có khả năng sống sót cao hơn khoảng 50% trong thời gian được theo dõi. Hai điều này đi cùng nhau, chưa chắc cái này gây ra cái kia. Còn chuyện con người có sẵn gai thì chưa đủ. Trẻ mới 18 tháng tuổi đã sẵn lòng giúp người khác với tới đồ vật, dù không được gì ngay.",
+   "section": "Cách nhìn này đứng vững tới đâu",
+   "sources": [
+    "S6",
+    "S7"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "chapter": "Kiểm lại và nhớ"
+  },
+  {
+   "title": "Có câu đã thử được, có câu khó kiểm",
+   "bullets": [
+    "Cần người canh? Có vẻ cần. Trò chơi góp tiền chung, qua thời gian: cho phép phạt thì góp nhiều; không cho phạt thì tan dần",
+    "Mới là trò chơi thí nghiệm, không phải cả xã hội.",
+    "Tôn giáo và sức khỏe tinh thần: có lợi, nhưng rất ít. Con số không nói đạo nào đúng, hay Freud có đúng không.",
+    "Càng văn minh càng thấy tội lỗi? Khó kiểm nhất. Nên giữ như một câu hỏi hay."
+   ],
+   "notes": "Trong một thí nghiệm góp tiền chung, người chơi được phép tự bỏ tiền ra để phạt kẻ ăn gian. Có quyền phạt nhau, mọi người góp nhiều. Không có quyền ấy, việc góp chung tan dần. Chồng tiền trong hình chỉ để minh hoạ. Về tôn giáo, một nghiên cứu gộp 48 công trình theo dõi nhiều năm thấy có lợi cho sức khỏe tinh thần, nhưng rất ít. Không nghiên cứu nào ở đây đo được chuyện có Trời, có Phật, có Chúa hay không. Còn nỗi áy náy của người xưa thì làm sao đo?",
+   "section": "Cách nhìn này đứng vững tới đâu",
+   "sources": [
+    "S8",
+    "S9"
+   ],
+   "layout": "layers",
+   "tone": "dark",
+   "chapter": "Kiểm lại và nhớ"
+  },
+  {
+   "title": "Ba câu hay bị hiểu lầm",
+   "bullets": [
+    "“Freud nói tôn giáo là sai.” Ông nói “ảo tưởng”: sinh ra từ ước muốn, không nhất thiết sai.",
+    "“Freud muốn ta sống buông thả.” Không. Ông thấy luật lệ là cần, chỉ nhắc rằng nó có giá.",
+    "“Adler hiền, Freud bi quan, Jung huyền bí.” Đó là nhãn dán. Đọc họ thấy rắc rối hơn nhiều."
+   ],
+   "notes": "Có ba câu người ta hay nói. Câu thứ nhất: Freud nói tôn giáo là sai. Thật ra chữ ông dùng là ảo tưởng, tức sinh ra từ ước muốn, và ông nói rõ rằng ảo tưởng không nhất thiết là sai. Câu thứ hai: Freud muốn ta sống buông thả. Không phải. Ông thấy luật lệ là cần, chỉ nhắc rằng nó có giá. Câu thứ ba dán nhãn cho cả ba người. Đọc vài trang sách của họ, bạn sẽ thấy rắc rối hơn nhiều.",
+   "section": "Những hiểu lầm thường gặp",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "chapter": "Kiểm lại và nhớ"
+  },
+  {
+   "title": "Nhớ ba chữ: Ấm, Gai, Nhường",
+   "bullets": [
+    "Ấm: một mình thì yếu, nên ta cần nhau, mong được che chở",
+    "Gai: bực không có nghĩa là hết thương",
+    "Nhường: bớt gai, ai cũng trả một chút",
+    "Ánh thuê phòng ngay bên cạnh. Tối thứ bảy nấu mì chung, xong ai về phòng nấy. Vừa đủ ấm, vừa đủ xa."
+   ],
+   "notes": "Cuối tháng, Ánh gọi cho ba bạn cũ. Em không dọn về phòng ấy nữa, mà thuê phòng ngay bên cạnh. Tối thứ bảy nào bốn đứa cũng nấu mì chung. Ai ăn xong thì rửa bát của người ấy. Rồi ai về phòng nấy, đóng cửa thật khẽ. Khoảng cách ấy vừa đủ ấm, vừa đủ xa, như bầy nhím đêm đông. Nếu chỉ nhớ một điều, bạn hãy nhớ ba chữ: Ấm, Gai, Nhường. Freud nghĩ tôn giáo cũng lớn lên từ chỗ mong được che chở, tức từ chữ Ấm.",
+   "section": "Điều cần nhớ",
+   "sources": [],
+   "layout": "card-grid",
+   "tone": "dark",
+   "chapter": "Kiểm lại và nhớ"
+  },
+  {
+   "title": "Tự kiểm tra: che bên phải",
+   "bullets": [
+    "Văn minh giúp ta gì, bắt ta trả gì? Đỡ sợ trời đất, ở được với nhau. Trả: nén gai, dễ thấy có lỗi.",
+    "“Ảo tưởng” có nghĩa là sai không? Không nhất thiết. Nó sinh ra từ ước muốn.",
+    "Adler khác Freud ở đâu? Freud nhìn gai trước, Adler nhìn ấm trước.",
+    "Bạn thân làm bạn bực, thử làm gì? Tìm khoảng vừa phải, rồi nói với bạn ấy."
+   ],
+   "notes": "Bạn lấy tay che nửa bên phải, đọc câu hỏi bên trái rồi tự trả lời. Không cần đúng từng chữ. Quên câu nào thì quay lại chương ấy: câu một ở chương Ấm và chương Nhường, câu hai ở chương Tôn giáo, câu ba ở chương Ba người nhìn. Câu bốn là để áp dụng vào chuyện của chính bạn. Đừng vội cắt đứt, cũng đừng cố chịu. Hãy tìm một khoảng cách vừa phải, rồi nói với bạn ấy.",
+   "section": "Tự kiểm tra",
+   "sources": [
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "chapter": "Kiểm lại và nhớ"
+  },
+  {
+   "title": "Đọc thêm: chuyện nhím và hai cuốn sách",
+   "bullets": [
+    "1921: Freud dẫn lại chuyện nhím của Schopenhauer, nhà triết học Đức",
+    "1927: Tương lai của một ảo tưởng, cuốn sách về tôn giáo",
+    "1930: Văn minh và những bất mãn với nó, cuốn sách về sống chung",
+    "Freud có lúc gắt hơn: ví tôn giáo như một chứng ám ảnh chung. Rồi ông viết ngay: đây chỉ là so sánh."
+   ],
+   "notes": "Trang này dành cho ai muốn đi sâu, bỏ qua cũng không sao. Chuyện nhím là của Arthur Schopenhauer. Freud dẫn lại nó trong cuốn sách về tâm lý đám đông. Cuốn về tôn giáo ra năm 1927. Cuốn về văn minh viết năm 1929, in năm 1930. Bài này nói nhẹ hơn Freud: có lúc ông ví tôn giáo như một chứng ám ảnh chung của loài người, rồi viết rằng đây chỉ là so sánh. Trong cuốn sau ông còn gắt hơn. Phần Đọc thêm của bài viết có kể kỹ hơn.",
+   "section": "Đọc thêm",
+   "sources": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "layout": "timeline",
+   "tone": "dark",
+   "chapter": "Kiểm lại và nhớ"
+  },
+  {
+   "title": "Lưu ý: nhường không phải là chịu bạo lực",
+   "bullets": [
+    "Bài để học, không phải lời khuyên y tế, cũng không khuyên ai theo đạo hay bỏ đạo",
+    "Bị đánh, doạ nạt, khống chế? Tìm chỗ an toàn, kể với người bạn tin; đang nguy hiểm: gọi 113",
+    "Áy náy đè nặng nhiều ngày? Gặp bác sĩ hoặc nhà trị liệu",
+    "Nghĩ tới chuyện không muốn sống? Nói ngay với người bạn tin, tới bệnh viện gần nhất, hoặc gọi 115."
+   ],
+   "notes": "Bài này để học, không phải lời khuyên y tế. Nó cũng không khuyên ai theo đạo hay bỏ đạo. Câu ai cũng có gai không phải là lý do để chịu đựng bạo lực. Nếu người ở gần đánh đập, doạ nạt hay khống chế bạn, đó không phải là chuyện nhường nhau. Hãy tìm chỗ an toàn, kể với người bạn tin, và gọi 113 khi đang nguy hiểm. Nếu nỗi áy náy đè nặng ngày này qua ngày khác, hãy gặp bác sĩ hoặc nhà trị liệu. Nếu bạn nghĩ tới chuyện không muốn sống, hãy nói ngay với người bạn tin, tới bệnh viện gần nhất, hoặc gọi 115.",
+   "section": "Lưu ý",
+   "sources": [],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "chapter": "Kiểm lại và nhớ"
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "bullets": [
+    "S1: Freud, Group Psychology and the Analysis of the Ego, 1921",
+    "S2: Freud, Civilization and Its Discontents, 1930",
+    "S3: Freud, The Future of an Illusion, 1927",
+    "S4: Adler, Understanding Human Nature, 1927",
+    "S5: Jung, The Stages of Life, trong The Portable Jung, 1971",
+    "S6: Holt-Lunstad, Social relationships and mortality risk, 2010",
+    "S7: Warneken, Tomasello, Altruistic helping, 2006 (trả phí)",
+    "S8: Fehr, Gächter, Altruistic punishment in humans, 2002 (trả phí)",
+    "S9: Garssen, Spirituality, religion and mental health, 2021 (trả phí)"
+   ],
+   "notes": "Chín nguồn của bài, bấm vào tên để mở trang gốc. Ba nguồn đầu là sách của Freud, nguồn thứ tư của Adler, nguồn thứ năm của Jung. Người viết đọc bản tiếng Anh, chỉ những phần dùng ở đây, không đọc hết toàn tập. Từ S6 tới S9 là nghiên cứu đời sau, dùng để kiểm lại các ý, và người viết chỉ đọc phần tóm tắt. Nguồn ghi trả phí thì phần tóm tắt vẫn mở được. Các câu hỏi trong ngoặc kép của Freud, Adler và Jung là do bài đặt ra.",
+   "section": "Nguồn tham khảo",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+   ],
+   "layout": "references",
+   "tone": "dark",
+   "chapter": "Nguồn tham khảo"
+  }
+ ]
+}

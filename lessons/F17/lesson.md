@@ -179,6 +179,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 - [Chuyển cảm và phản chuyển cảm theo Freud](../F12/lesson.md)
 - [Khoa học hôm nay đọc Freud thế nào: ba cái sàng](../F15/lesson.md)
+- [Văn minh theo Freud: bầy nhím đêm đông](../F18/lesson.md)
 
 ## Lưu ý
 

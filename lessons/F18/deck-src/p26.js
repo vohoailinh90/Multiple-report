@@ -1,0 +1,4 @@
+Q(26,7,0,'Lưu ý: nhường không phải là chịu bạo lực','','Bài để học, không phải lời khuyên y tế, cũng không khuyên ai theo đạo hay bỏ đạo');
+TH2(96,212,992,548,DI,'Bị đánh, doạ nạt, khống chế?',46);ng(230,744,1,'#7E8C6A',{k:3,m:3,g:10});AR(334,650,382,650,I,12);nha(494,744,.82);B(620,325,440,150,W,'tìm chỗ an toàn,\nkể với người bạn tin',37,I,{r:24});R(620,495,440,240,DI,{r:24});D(620,505,440,70,'đang nguy hiểm: gọi',36);D(620,575,440,150,'113',110);
+TH2(1136,212,688,548,TR,'Áy náy đè nặng nhiều ngày?',42);anh(1310,630,.84,{m:3,g:8});const f=mk('#E3E8EF',{h:'#8A5A32'});f(1640,630,.84,{m:2,g:-8});R(1633,446,14,44,'#0F6B66',{r:3,s:0});R(1618,461,44,14,'#0F6B66',{r:3,s:0});D(1144,642,672,110,'gặp bác sĩ hoặc nhà trị liệu',42);
+TB('Nghĩ tới chuyện không muốn sống? Nói ngay với người bạn tin,\ntới bệnh viện gần nhất, hoặc gọi 115.',DI,44);

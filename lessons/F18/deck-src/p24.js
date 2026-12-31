@@ -1,0 +1,3 @@
+Q(24,7,0,'Tự kiểm tra: che bên phải','[S2], [S3], [S4]');
+[['Văn minh giúp ta gì,\nbắt ta trả gì?','Đỡ sợ trời đất, ở được với nhau.\nTrả: nén gai, dễ thấy có lỗi.'],['“Ảo tưởng” có nghĩa\nlà sai không?','Không nhất thiết. Nó sinh ra\ntừ ước muốn.'],['Adler khác Freud\nở đâu?','Freud nhìn gai trước,\nAdler nhìn ấm trước.'],['Bạn thân làm bạn bực,\nthử làm gì?','Tìm khoảng vừa phải,\nrồi nói với bạn ấy.']].forEach(([a,b],i)=>{const y=212+i*184;R(96,y,800,160,W,{r:24});E(116,y+40,80,80,KL);D(116,y+40,80,80,''+(i+1),44);Z(222,y,664,160,a,40);R(920,y,904,160,KL,{r:24});Z(950,y,720,160,b,42)});
+nha(1730,354,.45);o(1730,486,58,TG,KL);ic(2,1670,664,38);ic(1,1764,660,42);ic(3,1730,844,52);

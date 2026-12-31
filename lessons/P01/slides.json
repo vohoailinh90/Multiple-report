@@ -1,613 +1,631 @@
 {
- "title": "Mạch điện, sơ đồ và đồng hồ đo",
- "subtitle": "Kỹ thuật · Bài P01",
- "slides": [
-  {
-   "title": "Mục lục",
-   "section": "Tóm tắt",
-   "sources": [],
-   "bullets": [
-    "Vòng điện: điện chạy ra sao, hỏng kiểu gì",
-    "Ba con số: điện áp, dòng điện, điện trở",
-    "Vẽ và đoán: chia điện áp, đọc sơ đồ",
-    "Đo và tìm lỗi: đồng hồ, chỗ đứt",
-    "Ôn lại: điều cần nhớ, tự kiểm tra",
-    "Đi sâu hơn: bo cắm, song song, an toàn"
-   ],
-   "notes": "Cả bài đi theo ba việc ông thợ dạy Minh: vẽ, đoán, đo. Chương một cho thấy điện phải đi hết một vòng, giống nước trong ống có máy bơm. Chương hai nói ba con số của mạch và phép chia nối chúng lại. Chương ba là hai việc vẽ và đoán: chia điện áp, đọc sơ đồ. Chương bốn là việc đo: dùng đồng hồ rồi tìm ra chỗ hỏng của đèn báo. Chương năm ôn lại, có đáp án. Chương sáu dành cho người muốn lắp thử hoặc đi sâu hơn, kèm lời nhắc an toàn. Người bận chỉ cần đọc năm chương đầu.",
-   "layout": "contents",
-   "tone": "light",
-   "chapter": "Mục lục"
-  },
-  {
-   "title": "Đèn tắt: đừng thay bừa, hãy vẽ, đoán, đo",
-   "section": "Tóm tắt",
-   "sources": [],
-   "bullets": [
-    "Minh thay pin, thay đèn: vẫn tắt",
-    "Vẽ: đường điện đi ra giấy",
-    "Đoán: mỗi chỗ phải có bao nhiêu vôn",
-    "Đo: chỗ nào khác điều đã đoán, lỗi nằm quanh đó"
-   ],
-   "notes": "Minh làm máy tưới cây cho bà, trên máy có một đèn báo nhỏ. Sáng nay đèn tắt. Minh thay pin rồi thay đèn mà vẫn tắt. Ông thợ điện đầu ngõ dạy ba việc: vẽ đường điện ra giấy, đoán trước mỗi chỗ phải có bao nhiêu vôn, rồi đo. Chỗ nào số đo khác với số đã đoán thì lỗi nằm quanh chỗ ấy. Muốn đoán được phải biết điện chạy ra sao, nên Minh tập trước trên một mạch dễ, cuối bài mới quay lại sửa đèn. Minh, bà và ông thợ là chuyện do bài đặt ra. Bạn không cần lắp gì cũng hiểu được bài.",
-   "layout": "flow",
-   "tone": "light",
-   "chapter": "Vòng điện"
-  },
-  {
-   "title": "Điện phải đi hết một vòng rồi về lại pin",
-   "section": "Điện chạy theo vòng kín",
-   "sources": [
-    "S2"
-   ],
-   "bullets": [
-    "Vòng nước: máy bơm đẩy nước chạy quanh ống",
-    "Mạch điện: pin đẩy điện đi từ cực dương về cực âm",
-    "Cắt ở đâu, cả vòng cũng ngừng"
-   ],
-   "notes": "Hãy tưởng tượng một ống nước uốn thành vòng, có máy bơm đẩy nước chạy quanh. Nước ra khỏi máy bơm, đi hết vòng rồi trở lại máy bơm. Cắt vòng ở bất cứ đâu, cả vòng ngừng chảy. Mạch điện cũng vậy: pin là máy bơm, dây dẫn là ống, điện là nước. Đường khép kín ấy gọi là mạch kín. Đây là phép so sánh để dễ hình dung. Chỗ khác nhau: ống nước bị cắt thì nước chảy ra ngoài, còn dây điện đứt thì điện đứng lại, không tràn ra.",
-   "layout": "connection-diagram",
-   "tone": "light",
-   "chapter": "Vòng điện"
-  },
-  {
-   "title": "Hai kiểu hỏng: hở mạch và ngắn mạch",
-   "section": "Điện chạy theo vòng kín",
-   "sources": [
-    "S2"
-   ],
-   "bullets": [
-    "Hở mạch: vòng bị đứt, điện không chạy, đèn tắt",
-    "Ngắn mạch: nối thẳng hai cực, không có gì cản, dòng tăng vọt",
-    "Thấy nóng bất thường: ngắt nguồn trước"
-   ],
-   "notes": "Hở mạch là vòng bị đứt một chỗ, thường do dây lỏng hoặc đứt. Điện không chạy nên đèn không sáng, nhưng cũng không có gì nguy hiểm. Ngắn mạch thì ngược lại: dây nối thẳng cực dương với cực âm, không qua linh kiện nào. Không có gì cản nên dòng điện tăng vọt, dây có thể cháy, pin có thể hỏng. Vì vậy, hễ thấy thứ gì nóng lên bất thường, hãy ngắt nguồn trước rồi mới tìm lỗi. Tên \"ngắn mạch\" dễ gây nhầm: nó không nói mạch nhỏ, mà nói điện đi tắt, bỏ qua các linh kiện.",
-   "layout": "two-column-comparison",
-   "tone": "dark",
-   "chapter": "Vòng điện"
-  },
-  {
-   "title": "Điện áp là độ chênh giữa hai điểm",
-   "section": "Điện áp: hai điểm chênh nhau",
-   "sources": [
-    "S2"
-   ],
-   "bullets": [
-    "Máy bơm tạo độ chênh giữa hai đầu ống",
-    "Pin 9 V: cực dương cao hơn cực âm 9 V",
-    "Đơn vị: vôn (V)"
-   ],
-   "notes": "Điện áp cho biết điện ở hai điểm chênh nhau bao nhiêu, đơn vị là vôn. Trong vòng nước, máy bơm tạo ra độ chênh giữa hai đầu ống. Chênh càng nhiều, nước bị đẩy càng mạnh. Pin làm đúng việc ấy với điện, và điện đi từ chỗ có điện áp cao tới chỗ có điện áp thấp. Pin 9 V nghĩa là cực dương cao hơn cực âm 9 V. Con số ấy luôn nói về hai điểm, không bao giờ nói về một điểm đứng một mình. Hỏi \"chỗ này bao nhiêu vôn\" giống hỏi \"chỗ này cao bao nhiêu mét\": phải biết đo từ đâu.",
-   "layout": "connection-diagram",
-   "tone": "light",
-   "chapter": "Ba con số"
-  },
-  {
-   "title": "GND là mốc 0 V, như mặt biển là mốc 0 mét",
-   "section": "Điện áp: hai điểm chênh nhau",
-   "sources": [
-    "S9"
-   ],
-   "bullets": [
-    "Đo độ cao: mặt biển là 0 m",
-    "Trong mạch: GND là 0 V, thường là cực âm của pin",
-    "\"Chỗ này 5 V\" = cao hơn GND 5 V"
-   ],
-   "notes": "Đo độ cao, người ta lấy mặt biển làm mốc 0. Trong mạch, người ta cũng chọn một điểm làm mốc 0 V, và gọi điểm ấy là GND, đọc là \"đất\". Mạch chạy pin thường lấy cực âm của pin làm GND. Vậy câu \"chỗ này 5 V\" là nói tắt của \"chỗ này cao hơn GND 5 V\". Chỗ dễ nhầm là cái tên: GND không nhất thiết nối xuống đất thật. Máy tưới của Minh chạy pin, có GND, mà chẳng có dây nào cắm xuống vườn cả.",
-   "layout": "layers",
-   "tone": "light",
-   "chapter": "Ba con số"
-  },
-  {
-   "title": "Dòng điện là lượng chảy, điện trở là mức cản",
-   "section": "Dòng điện và điện trở",
-   "sources": [
-    "S1"
-   ],
-   "bullets": [
-    "Dòng điện: lượng điện chảy qua mỗi giây, đơn vị ampe (A)",
-    "1 A = 1.000 mA",
-    "Điện trở: mức cản, giống đoạn ống hẹp, đơn vị ôm (Ω)",
-    "Ống hẹp hơn: nước chảy ít hơn"
-   ],
-   "notes": "Dòng điện là lượng điện chảy qua một chỗ trong mỗi giây, đơn vị là ampe. Mạch nhỏ thường dùng miliampe, 1 A bằng 1.000 mA. Điện áp là sức đẩy, còn dòng điện là lượng chảy, hai thứ khác nhau. Điện trở là mức cản dòng điện, đơn vị là ôm. Nó giống một đoạn ống hẹp: cùng một sức đẩy, ống càng hẹp thì nước chảy càng ít. Từ \"điện trở\" còn chỉ một linh kiện nhỏ hai chân, chuyên để cản bớt dòng. Minh có hai con như thế, mỗi con 1.500 Ω, viết gọn là 1,5 kΩ.",
-   "layout": "two-column-comparison",
-   "tone": "dark",
-   "chapter": "Ba con số"
-  },
-  {
-   "title": "Ba con số, một vòng nước",
-   "section": "Dòng điện và điện trở",
-   "sources": [
-    "S1"
-   ],
-   "bullets": [
-    "Sức đẩy: độ chênh do bơm = điện áp, vôn (V)",
-    "Lượng chảy: nước mỗi giây = dòng điện, ampe (A)",
-    "Mức cản: đoạn ống hẹp = điện trở, ôm (Ω)"
-   ],
-   "notes": "Bảng này gom ba con số của mọi mạch điện vào một hình. Sức đẩy là điện áp, đo bằng vôn. Lượng chảy là dòng điện, đo bằng ampe. Mức cản là điện trở, đo bằng ôm. Khi đọc bất kỳ đoạn nào sau đây mà thấy rối, hãy quay về hình vòng nước và hỏi: đây là sức đẩy, lượng chảy hay mức cản? Ví dụ \"pin 9 V\" nói về sức đẩy, \"đèn ăn 20 mA\" nói về lượng chảy, còn \"con 1,5 kΩ\" nói về mức cản. Vòng nước chỉ là cách so sánh cho dễ nhớ.",
-   "layout": "lookup-table",
-   "tone": "light",
-   "chapter": "Ba con số"
-  },
-  {
-   "title": "Dòng điện = điện áp : điện trở",
-   "section": "Tính trước dòng điện",
-   "sources": [
-    "S1"
-   ],
-   "bullets": [
-    "Đẩy gấp đôi: chảy gấp đôi",
-    "Cản gấp đôi: chảy còn một nửa",
-    "9 V : 1.500 Ω = 0,006 A = 6 mA"
-   ],
-   "notes": "Biết điện áp và điện trở, ta tính được dòng điện bằng một phép chia. Phép chia này tên là định luật Ôm. Nó nói đúng điều ta thấy ở vòng nước: đẩy mạnh gấp đôi thì chảy gấp đôi, cản gấp đôi thì chảy còn một nửa. Thử với pin 9 V và một điện trở 1.500 Ω: lấy 9 chia 1.500 được 0,006 A, tức 6 mA. Chỗ dễ sai là đơn vị: phải đổi kΩ ra Ω trước khi chia, rồi đổi kết quả từ A ra mA cho dễ đọc.",
-   "layout": "one-highlighted-sentence",
-   "tone": "light",
-   "chapter": "Ba con số"
-  },
-  {
-   "title": "Cản quá ít thì cháy",
-   "section": "Tính trước dòng điện",
-   "sources": [
-    "S1",
-    "S6"
-   ],
-   "bullets": [
-    "1.500 Ω: 6 mA",
-    "10 Ω: 900 mA, gấp 150 lần, điện trở nhỏ cháy",
-    "Ngắn mạch: gần như không có gì cản"
-   ],
-   "notes": "Vẫn pin 9 V, thay điện trở 1.500 Ω bằng con 10 Ω. Lấy 9 chia 10 được 0,9 A, tức 900 mA, gấp 150 lần lúc trước. Điện trở loại nhỏ sẽ nóng rực rồi cháy. Ngắn mạch là trường hợp tệ nhất, vì gần như không còn gì cản dòng điện. Vì thế đèn nhỏ cần một thứ cản bớt dòng. Con số 900 mA là tính trên giấy. Pin 9 V nhỏ khó đưa ra dòng lớn như vậy lâu, nhưng vẫn đủ làm mọi thứ nóng lên. Cách tính độ nóng nằm ở phần đọc thêm.",
-   "layout": "two-column-comparison",
-   "tone": "dark",
-   "chapter": "Ba con số"
-  },
-  {
-   "title": "Hai đoạn hẹp: cùng lượng chảy, chia sức đẩy",
-   "section": "Hai điện trở nối thành một hàng",
-   "sources": [
-    "S5"
-   ],
-   "bullets": [
-    "Vòng nước có hai đoạn ống hẹp",
-    "Chỉ một đường: lượng chảy ở đâu cũng bằng nhau",
-    "Sức đẩy của máy bơm chia cho hai đoạn"
-   ],
-   "notes": "Mạch tập của Minh có hai điện trở nối thành một hàng: điện qua con thứ nhất rồi mới tới con thứ hai. Hãy nhìn vòng nước có hai đoạn ống hẹp. Chỉ có một đường, nên nước qua đoạn này bao nhiêu thì qua đoạn kia bấy nhiêu, không có chỗ nào để rẽ. Còn sức đẩy của máy bơm thì phải chia cho hai đoạn. Mạch điện cũng vậy: dòng điện ở đâu cũng bằng nhau, điện áp thì chia ra. Hai đoạn hẹp như nhau thì chia đều. Đoạn nào hẹp hơn thì chiếm phần sức đẩy nhiều hơn.",
-   "layout": "connection-diagram",
-   "tone": "light",
-   "chapter": "Vẽ và đoán"
-  },
-  {
-   "title": "Đoán mạch tập: điểm giữa phải là 4,5 V",
-   "section": "Hai điện trở nối thành một hàng",
-   "sources": [
-    "S5"
-   ],
-   "bullets": [
-    "Hai con 1.500 Ω: cản 3.000 Ω",
-    "Dòng: 9 : 3.000 = 0,003 A = 3 mA",
-    "Hai con giống nhau: chia đôi 9 V",
-    "Điểm giữa: 4,5 V"
-   ],
-   "notes": "Mạch tập của Minh có pin 9 V và hai điện trở 1.500 Ω nối thành một hàng. Hai con cản cộng lại là 3.000 Ω. Lấy 9 chia 3.000 được 0,003 A, tức 3 mA. Hai con giống nhau nên chia đôi 9 V, mỗi con 4,5 V. Lấy cực âm làm mốc 0 V thì điểm ở giữa phải là 4,5 V. Minh viết con số ấy ra giấy, lát nữa sẽ đo thử. Đoán trước rồi mới đo là điều quan trọng nhất: không có con số đoán thì nhìn đồng hồ hiện gì cũng không biết đúng hay sai.",
-   "layout": "numbered-rows",
-   "tone": "dark",
-   "chapter": "Vẽ và đoán"
-  },
-  {
-   "title": "Sơ đồ cho biết cái gì nối với cái gì",
-   "section": "Đọc sơ đồ mạch",
-   "sources": [],
-   "bullets": [
-    "Mạch thật: pin, dây, điện trở nằm lộn xộn",
-    "Sơ đồ: cùng mạch ấy, vẽ thành vòng gọn",
-    "Giống bản đồ tàu điện: đúng chỗ nối, không cần đúng khoảng cách"
-   ],
-   "notes": "Sơ đồ mạch là bản đồ đường điện. Nó cho biết cái gì nối với cái gì, chứ không vẽ hình dáng thật hay vị trí thật. Giống bản đồ tàu điện: ga nào nối với ga nào là đúng, còn khoảng cách thì không cần đúng. Vì vậy một mạch thật trông lộn xộn vẫn có thể có sơ đồ rất gọn. Chỗ dễ nhầm của người mới là cố lắp linh kiện đúng vị trí như trên giấy. Không cần: chỉ cần các chân nối đúng với nhau.",
-   "layout": "connection-diagram",
-   "tone": "light",
-   "chapter": "Vẽ và đoán"
-  },
-  {
-   "title": "Bốn ký hiệu, tên và trị số",
-   "section": "Đọc sơ đồ mạch",
-   "sources": [
-    "S3"
-   ],
-   "bullets": [
-    "Pin: vạch dài là cực dương",
-    "Điện trở: hình chữ nhật hoặc đường gấp khúc, chữ R",
-    "Đèn LED: tam giác chạm một vạch, hai mũi tên",
-    "GND: vài vạch ngang ngắn dần"
-   ],
-   "notes": "Bài này chỉ cần bốn ký hiệu. Pin là một vạch dài và một vạch ngắn, vạch dài là cực dương. Điện trở là hình chữ nhật, tài liệu Mỹ hay vẽ đường gấp khúc. Đèn LED là tam giác chạm một vạch, có hai mũi tên nhỏ chỉ ánh sáng đi ra. GND là vài vạch ngang ngắn dần. Cạnh ký hiệu có tên và trị số: \"R1, 1,5k\" nghĩa là điện trở số 1, trị số 1.500 Ω. Mỗi tên chỉ dùng cho một con, nên R1 và R2 là hai con khác nhau dù cùng trị số.",
-   "layout": "card-grid",
-   "tone": "dark",
-   "chapter": "Vẽ và đoán"
-  },
-  {
-   "title": "Đọc sơ đồ bằng ngón tay, ba bước",
-   "section": "Đọc sơ đồ mạch",
-   "sources": [
-    "S3"
-   ],
-   "bullets": [
-    "1. Tìm nguồn: cực dương, GND",
-    "2. Ngón tay đi: pin → R1 → điểm giữa → R2 → GND",
-    "3. Ghi điện áp đoán được: 9 V, 4,5 V, 0 V"
-   ],
-   "notes": "Ba bước này dùng được cho mọi sơ đồ đơn giản. Bước một, tìm nguồn: đâu là cực dương, đâu là GND. Bước hai, lấy ngón tay đi từ cực dương, qua từng linh kiện, về GND. Bước ba, ghi điện áp đoán được ở mỗi điểm. Ở mạch tập, ngón tay Minh đi từ pin qua R1, tới điểm giữa, qua R2, rồi về GND. Dọc đường có ba con số: 9 V, 4,5 V và 0 V. Đến đây Minh đã xong hai việc vẽ và đoán. Còn lại là lắp mạch và đo.",
-   "layout": "flow",
-   "tone": "light",
-   "chapter": "Vẽ và đoán"
-  },
-  {
-   "title": "Đồng hồ đo: một núm, hai que",
-   "section": "Đo điện áp",
-   "sources": [
-    "S4",
-    "S17"
-   ],
-   "bullets": [
-    "Que đen: lỗ COM",
-    "Que đỏ: lỗ có chữ V",
-    "Núm: chữ V có vạch thẳng; máy chia mức thì chọn 20 V"
-   ],
-   "notes": "Đồng hồ đo có một núm xoay để chọn việc và hai que. Que đen cắm vào lỗ ghi COM, que đỏ cắm vào lỗ có chữ V. Vặn núm về chữ V có vạch thẳng, loại dành cho pin. Máy nào chia nhiều mức thì chọn 20 V, nghĩa là đo được tối đa 20 V. Mỗi loại đồng hồ bố trí một kiểu. Chiếc trong ảnh tự chọn mức nên chỉ có một mức V, không ghi 20 V. Nếu màn hình chỉ hiện số 1 hoặc OL thì điện áp đang vượt mức đã chọn, hãy vặn lên mức cao hơn.",
-   "layout": "figure",
-   "tone": "light",
-   "chapter": "Đo và tìm lỗi",
-   "images": [
+  "title": "Mạch điện, sơ đồ và đồng hồ đo",
+  "subtitle": "Kỹ thuật · Bài P01",
+  "slides": [
     {
-     "file": "images/dong-ho.jpg",
-     "alt": "Đồng hồ đo có núm xoay và hai que",
-     "credit": "André Karwath, CC BY-SA 2.5, Wikimedia Commons [S17]",
-     "url": "https://commons.wikimedia.org/wiki/File:Digital_Multimeter_Aka.jpg"
-    }
-   ]
-  },
-  {
-   "title": "Đoán 4,5 V, đo ra 4,6 V: vẫn là đúng",
-   "section": "Đo điện áp",
-   "sources": [
-    "S4",
-    "S10"
-   ],
-   "bullets": [
-    "Que đen giữ ở cực âm: mốc 0 V",
-    "Que đỏ ở cực dương: 9,2 V",
-    "Que đỏ ở điểm giữa: 4,6 V",
-    "Pin thật 9,2 V, một nửa là 4,6 V"
-   ],
-   "notes": "Muốn đo điện áp, chạm hai que vào hai điểm khi mạch đang có điện. Minh giữ que đen ở cực âm của pin, đó là mốc 0 V. Que đỏ chạm cực dương, đồng hồ hiện 9,2 V. Dời que đỏ sang điểm giữa hai điện trở, đồng hồ hiện 4,6 V. Đoán 4,5 mà ra 4,6 vì viên pin này thật ra là 9,2 V, một nửa của nó là 4,6 V. Pin ghi 9 V có thể từ 7,2 tới 9,6 V, tùy loại. Nếu điểm giữa ra 0 V hoặc 9 V thì khác hẳn: đó là dấu hiệu có lỗi. Các số đo của Minh là ví dụ.",
-   "layout": "flow",
-   "tone": "dark",
-   "chapter": "Đo và tìm lỗi"
-  },
-  {
-   "title": "Mạch đèn báo: ba điểm phải đo",
-   "section": "Tìm chỗ hỏng",
-   "sources": [
-    "S8"
-   ],
-   "bullets": [
-    "A, ngay cực dương: 9 V",
-    "B, cuối dây đỏ: 9 V",
-    "C, giữa điện trở và đèn: khoảng 2 V",
-    "Đèn chỉ sáng khi lắp đúng chiều"
-   ],
-   "notes": "Giờ Minh quay lại đèn báo và vẽ mạch: pin 9 V, dây đỏ, điện trở 1 kΩ, đèn LED, rồi về cực âm. Đèn chỉ sáng khi lắp đúng chiều. Khi sáng, đèn đỏ của Minh luôn giữ khoảng 2 V giữa hai đầu. Điện trở đứng trước đèn để cản bớt dòng. Lấy cực âm làm mốc 0 V rồi đoán: A ngay cực dương phải là 9 V. B ở cuối sợi dây đỏ cũng phải 9 V, vì dây gần như không cản gì. C ở giữa điện trở và đèn phải khoảng 2 V, đúng bằng phần của đèn.",
-   "layout": "connection-diagram",
-   "tone": "light",
-   "chapter": "Đo và tìm lỗi"
-  },
-  {
-   "title": "A có 9 V, B là 0 V: dây đỏ đứt",
-   "section": "Tìm chỗ hỏng",
-   "sources": [
-    "S4"
-   ],
-   "bullets": [
-    "A: khoảng 9 V, đúng, pin tốt",
-    "B: 0 V, sai",
-    "Rút pin, đo dây đỏ: im lặng, dây đứt",
-    "Thay dây: đèn sáng"
-   ],
-   "notes": "Que đen giữ ở cực âm, que đỏ đi lần lượt A rồi B. A hiện khoảng 9 V, vậy pin tốt. B hiện 0 V, khác hẳn con số 9 V đã đoán. Điện có ở A mà không tới B, mà giữa hai điểm ấy chỉ có sợi dây đỏ. Minh rút pin, vặn núm về mức có hình loa kêu rồi chạm hai que vào hai đầu dây. Dây lành thì đồng hồ kêu bíp, dây đứt thì im lặng. Lần này nó im lặng: dây đứt ngầm trong vỏ nhựa. Thay dây xong, đèn sáng. Hóa ra chẳng cần thay pin hay thay đèn.",
-   "layout": "numbered-rows",
-   "tone": "dark",
-   "chapter": "Đo và tìm lỗi"
-  },
-  {
-   "title": "Trước chỗ đứt còn 9 V, sau chỗ đứt là 0 V",
-   "section": "Tìm chỗ hỏng",
-   "sources": [],
-   "bullets": [
-    "Ống bị bịt: nước đứng yên",
-    "Từ máy bơm tới chỗ bịt: vẫn chịu đủ sức đẩy",
-    "Qua khỏi chỗ bịt: hết"
-   ],
-   "notes": "Vì sao đo điện áp lại tìm được chỗ đứt? Hãy nghĩ tới vòng nước có một chỗ bị bịt kín. Nước đứng yên, nhưng mọi chỗ từ máy bơm tới chỗ bịt vẫn chịu đủ sức đẩy. Qua khỏi chỗ bịt thì hết. Mạch điện cũng thế: trước chỗ đứt vẫn đủ 9 V, sau chỗ đứt là 0 V. Điều làm người mới ngạc nhiên là điện trở đứng trước chỗ đứt không làm giảm điện áp. Lý do: khi không có dòng chảy, điện trở không cản gì cả, nên hai đầu nó bằng nhau.",
-   "layout": "connection-diagram",
-   "tone": "light",
-   "chapter": "Đo và tìm lỗi"
-  },
-  {
-   "title": "Đọc chỗ đứt từ ba con số",
-   "section": "Tìm chỗ hỏng",
-   "sources": [],
-   "bullets": [
-    "Không đứt: 9 V, 9 V, khoảng 2 V",
-    "Đứt dây đỏ: 9 V, 0 V, 0 V",
-    "Đứt điện trở: 9 V, 9 V, 0 V",
-    "Đứt đèn: 9 V, 9 V, 9 V",
-    "Điểm cuối cùng còn 9 V: chỗ đứt ngay sau nó"
-   ],
-   "notes": "Bảng này áp dụng quy tắc vừa rồi cho cùng mạch đèn, không cần thuộc. Tìm điểm cuối cùng còn đủ 9 V, chỗ đứt nằm ngay sau nó. Đứt dây đỏ thì điểm ấy là A. Đứt điện trở thì là B. Đứt đèn thì C vẫn còn 9 V, nên chỗ đứt nằm sau C: điện đứng yên thì điện trở không lấy mất vôn nào. Hai bệnh khác cho số giống thế: đèn bị chập cũng làm C về 0 V, đèn lắp ngược cũng làm C lên gần 9 V. Phần đọc thêm của bài nói cách phân biệt.",
-   "layout": "lookup-table",
-   "tone": "light",
-   "chapter": "Đo và tìm lỗi"
-  },
-  {
-   "title": "Ba phép đo, ba cách đặt đồng hồ",
-   "section": "Ba cách đặt đồng hồ",
-   "sources": [
-    "S4"
-   ],
-   "bullets": [
-    "Điện áp: đang có điện, chạm hai điểm",
-    "Điện trở, dây đứt: đã ngắt nguồn, chạm hai đầu",
-    "Dòng điện: tháo rời một chỗ nối, chen vào giữa"
-   ],
-   "notes": "Đồng hồ còn đo được điện trở và dòng điện, và mỗi phép đặt đồng hồ một kiểu. Đo điện áp thì mạch đang có điện, chạm hai que vào hai điểm. Đo điện trở hoặc xem dây có đứt không thì phải ngắt nguồn trước, rồi chạm hai đầu. Đo dòng điện thì mở mạch ra một chỗ và cho đồng hồ chen vào giữa. Vì sao phải chen vào giữa? Muốn đếm xe qua cầu, ta phải đứng trên cầu. Các bước đo chi tiết, có hình từng bước, nằm ở chương Đi sâu hơn.",
-   "layout": "card-grid",
-   "tone": "light",
-   "chapter": "Đo và tìm lỗi"
-  },
-  {
-   "title": "Đo dòng xong, trả về V ngay",
-   "section": "Ba cách đặt đồng hồ",
-   "sources": [
-    "S4"
-   ],
-   "bullets": [
-    "Đo dòng: que đỏ ở lỗ mA, đồng hồ giống một sợi dây",
-    "Chạm hai cực pin là ngắn mạch, cầu chì có thể đứt",
-    "Thói quen: trả núm và que đỏ về V"
-   ],
-   "notes": "Đây là lỗi nguy hiểm nhất của người mới. Khi đo dòng, que đỏ cắm sang lỗ mA, và đồng hồ giống một sợi dây, gần như không cản gì. Quên vặn núm lại mà chạm hai que vào hai cực của pin là ngắn mạch. Cầu chì, tức sợi dây bảo vệ bên trong đồng hồ, có thể đứt. Vì vậy ông thợ bắt Minh tập thói quen: đo dòng xong, trả núm và que đỏ về V ngay. Ngắn mạch qua pin 9 V nhỏ thường chỉ làm hỏng cầu chì, nhưng với nguồn mạnh hơn thì dây và que đo có thể nóng rực.",
-   "layout": "two-column-comparison",
-   "tone": "dark",
-   "chapter": "Đo và tìm lỗi"
-  },
-  {
-   "title": "Vẽ trước, đoán trước, rồi mới đo",
-   "section": "Điều cần nhớ",
-   "sources": [],
-   "bullets": [
-    "Điện đi một vòng: đứt là hở mạch, nối tắt là ngắn mạch",
-    "Điện áp: độ chênh hai điểm; GND là 0 V",
-    "Dòng điện: lượng chảy; điện trở: mức cản",
-    "Dòng điện = điện áp : điện trở",
-    "Chỗ đứt: ngay sau điểm cuối cùng còn 9 V"
-   ],
-   "notes": "Đây là cả bài trong một trang. Điện phải đi được một vòng. Vòng đứt là hở mạch, đèn tắt. Nối tắt hai cực là ngắn mạch, nguy hiểm. Điện áp là độ chênh giữa hai điểm, lấy GND làm mốc 0 V. Dòng điện là lượng chảy qua, điện trở là mức cản, và dòng điện bằng điện áp chia điện trở. Muốn tìm chỗ đứt, tìm điểm cuối cùng còn đủ 9 V, chỗ đứt nằm ngay sau nó. Nếu chỉ nhớ một câu, hãy nhớ: vẽ trước, đoán trước, rồi mới đo. Thử nhìn hình và tự kể lại chuyện của Minh.",
-   "layout": "layers",
-   "tone": "light",
-   "chapter": "Ôn lại"
-  },
-  {
-   "title": "Tự kiểm tra: năm câu",
-   "section": "Tự kiểm tra",
-   "sources": [],
-   "bullets": [
-    "Pin 6 V, điện trở 3.000 Ω: dòng bao nhiêu? 2 mA",
-    "Pin 6 V, hai con giống nhau một hàng: điểm giữa? 3 V",
-    "Đo điện trở có cần nối pin? Không, phải ngắt nguồn",
-    "Đang đo dòng mà chạm hai cực pin? Ngắn mạch",
-    "A 9 V, B 9 V, C 0 V: đứt ở đâu? Điện trở"
-   ],
-   "notes": "Che cột bên phải, tự trả lời rồi mới mở ra xem. Câu một: 6 chia 3.000 được 0,002 A, tức 2 mA. Câu hai: hai con giống nhau chia đều, mỗi con 3 V. Câu ba: đo điện trở phải ngắt nguồn trước. Câu bốn: đồng hồ ở mức đo dòng giống một sợi dây, nên đó là ngắn mạch và cầu chì có thể đứt. Câu năm: điện tới B mà không qua được C, vậy đứt ở điện trở. Sai câu nào thì quay lại đúng trang ấy.",
-   "layout": "numbered-rows",
-   "tone": "light",
-   "chapter": "Ôn lại"
-  },
-  {
-   "title": "Song song: mỗi nhánh nhận đủ điện áp",
-   "section": "Đọc thêm",
-   "sources": [
-    "S5"
-   ],
-   "bullets": [
-    "Nối tiếp: chung một đường, chia điện áp",
-    "Song song: nhiều nhánh, chia dòng điện",
-    "Tắt đèn bếp, đèn phòng khách vẫn sáng"
-   ],
-   "notes": "Từ đây là phần cho người muốn đi sâu, bỏ qua vẫn hiểu bài. Nối thành một hàng có tên là nối tiếp: dòng điện ở đâu cũng bằng nhau, điện áp thì chia ra. Cách nối thứ hai là song song: nhiều nhánh chung hai đầu. Nhánh nào cũng nhận đủ điện áp, còn dòng điện chia ra các nhánh. Đèn trong nhà mắc song song, vì thế tắt đèn bếp thì đèn phòng khách vẫn sáng. Nếu mắc nối tiếp, tắt một đèn là cả nhà tối. Cách nhớ: nối tiếp như xếp hàng một, song song như mở nhiều làn đường.",
-   "layout": "connection-diagram",
-   "tone": "light",
-   "chapter": "Đi sâu hơn"
-  },
-  {
-   "title": "Có chấm là nối, cùng tên cũng là nối",
-   "section": "Đọc thêm",
-   "sources": [
-    "S3"
-   ],
-   "bullets": [
-    "Dây cắt nhau có chấm tròn: nối",
-    "Không có chấm: chỉ đi ngang qua",
-    "Hai chỗ cùng ghi GND: nối với nhau, dù không vẽ dây"
-   ],
-   "notes": "Khi hai dây cắt nhau trên sơ đồ, hãy tìm chấm tròn. Có chấm là chúng nối với nhau, không có chấm là chỉ đi ngang qua nhau. Quy ước thứ hai hay làm người mới bối rối: cùng tên là nối nhau. Hai chỗ cùng ghi GND thì nối với nhau, dù không có dây nào được vẽ. Hai chỗ cùng ghi 5V cũng vậy. Nhờ thế, sơ đồ của một bo lớn đỡ rối. Khi đọc sơ đồ, hãy tìm nguồn trước, rồi lấy ngón tay đi từ cực dương qua từng linh kiện về GND.",
-   "layout": "two-column-comparison",
-   "tone": "dark",
-   "chapter": "Đi sâu hơn"
-  },
-  {
-   "title": "Bo cắm: năm lỗ một hàng là đã nối nhau",
-   "section": "Đọc thêm",
-   "sources": [
-    "S7",
-    "S16"
-   ],
-   "bullets": [
-    "Mỗi hàng ngắn năm lỗ chung một thanh kim loại",
-    "Rãnh giữa: hai bên không nối nhau",
-    "Hai hàng dài ở mép: chia nguồn"
-   ],
-   "notes": "Bo cắm, tiếng Anh là breadboard, là tấm nhựa nhiều lỗ. Cắm chân linh kiện vào là nối được mạch, không cần hàn. Bí mật nằm ở dưới lỗ: mỗi hàng ngắn gồm năm lỗ, bên dưới là một thanh kim loại chung. Cắm hai chân vào cùng một hàng năm lỗ là chúng đã nối với nhau. Rãnh giữa chia bo thành hai nửa, hai bên rãnh không nối nhau. Hai hàng dài ở mép có dấu cộng và trừ, dùng để chia nguồn đi khắp bo. Ở một số bo dài, hàng nguồn bị ngắt giữa chừng, cần kiểm trước khi dùng.",
-   "layout": "figure",
-   "tone": "light",
-   "chapter": "Đi sâu hơn",
-   "images": [
+      "title": "Mục lục",
+      "section": "Tóm tắt",
+      "sources": [],
+      "bullets": [
+        "Vòng điện: điện chạy ra sao, hỏng kiểu gì",
+        "Ba con số: điện áp, dòng điện, điện trở",
+        "Vẽ và đoán: chia điện áp, đọc sơ đồ",
+        "Đo và tìm lỗi: đồng hồ, chỗ đứt",
+        "Ôn lại: điều cần nhớ, tự kiểm tra",
+        "Đi sâu hơn: bo cắm, song song, an toàn"
+      ],
+      "notes": "Cả bài đi theo ba việc ông thợ dạy Minh: vẽ, đoán, đo. Chương một cho thấy điện phải đi hết một vòng, giống nước trong ống có máy bơm. Chương hai nói ba con số của mạch và phép chia nối chúng lại. Chương ba là hai việc vẽ và đoán: chia điện áp, đọc sơ đồ. Chương bốn là việc đo: dùng đồng hồ rồi tìm ra chỗ hỏng của đèn báo. Chương năm ôn lại, có đáp án. Chương sáu dành cho người muốn lắp thử hoặc đi sâu hơn, kèm lời nhắc an toàn. Người bận chỉ cần đọc năm chương đầu.",
+      "layout": "contents",
+      "tone": "light",
+      "chapter": "Mục lục"
+    },
     {
-     "file": "images/bo-cam.jpg",
-     "alt": "Bo cắm 400 lỗ màu trắng",
-     "credit": "oomlout, CC BY-SA 2.0, Wikimedia Commons [S16]",
-     "url": "https://commons.wikimedia.org/wiki/File:400_points_breadboard.jpg"
+      "title": "Đèn tắt: đừng thay bừa, hãy vẽ, đoán, đo",
+      "section": "Tóm tắt",
+      "sources": [],
+      "bullets": [
+        "Thay pin, thay đèn: vẫn tắt",
+        "Vẽ: đường điện đi ra giấy",
+        "Đoán: mỗi chỗ phải có bao nhiêu vôn",
+        "Đo: chỗ nào khác điều đã đoán, lỗi quanh đó",
+        "Ông thợ: “Đừng thay bừa. Làm ba việc thôi.”"
+      ],
+      "notes": "Minh làm máy tưới cây cho bà, trên máy có một đèn báo nhỏ. Sáng nay đèn tắt. Minh thay pin rồi thay đèn mà vẫn tắt. Ông thợ điện đầu ngõ dạy ba việc: vẽ đường điện ra giấy, đoán trước mỗi chỗ phải có bao nhiêu vôn, rồi đo. Chỗ nào số đo khác với số đã đoán thì lỗi nằm quanh chỗ ấy. Muốn đoán được phải biết điện chạy ra sao, nên Minh tập trước trên một mạch dễ, cuối bài mới quay lại sửa đèn. Minh, bà và ông thợ là chuyện do bài đặt ra. Bạn không cần lắp gì cũng hiểu được bài.",
+      "layout": "flow",
+      "tone": "light",
+      "chapter": "Vòng điện"
+    },
+    {
+      "title": "Điện phải đi hết một vòng rồi về lại pin",
+      "section": "Điện chạy theo vòng kín",
+      "sources": [
+        "S2"
+      ],
+      "bullets": [
+        "Vòng nước: máy bơm đẩy nước chạy quanh ống",
+        "Mạch điện: đi từ cực dương (+), qua đèn, về cực âm (−)",
+        "Cắt ở đâu, cả vòng cũng ngừng. Đường khép kín gọi là mạch kín."
+      ],
+      "notes": "Hãy tưởng tượng một ống nước uốn thành vòng, có máy bơm đẩy nước chạy quanh. Nước ra khỏi máy bơm, đi hết vòng rồi trở lại máy bơm. Cắt vòng ở bất cứ đâu, cả vòng ngừng chảy. Mạch điện cũng vậy: pin là máy bơm, dây dẫn là ống, điện là nước. Đường khép kín ấy gọi là mạch kín. Đây là phép so sánh để dễ hình dung. Chỗ khác nhau: ống nước bị cắt thì nước chảy ra ngoài, còn dây điện đứt thì điện đứng lại, không tràn ra.",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "chapter": "Vòng điện"
+    },
+    {
+      "title": "Hai kiểu hỏng: hở mạch và ngắn mạch",
+      "section": "Điện chạy theo vòng kín",
+      "sources": [
+        "S2"
+      ],
+      "bullets": [
+        "Hở mạch: vòng bị đứt, điện không chạy, đèn tắt",
+        "Ngắn mạch: nối thẳng hai cực, không có gì cản, dòng điện tăng vọt",
+        "Dây lỏng hoặc đứt; điện đi tắt",
+        "Thấy nóng bất thường: ngắt nguồn trước, rồi mới tìm lỗi"
+      ],
+      "notes": "Hở mạch là vòng bị đứt một chỗ, thường do dây lỏng hoặc đứt. Điện không chạy nên đèn không sáng, nhưng cũng không có gì nguy hiểm. Ngắn mạch thì ngược lại: dây nối thẳng cực dương với cực âm, không qua linh kiện nào. Không có gì cản nên dòng điện tăng vọt, dây có thể cháy, pin có thể hỏng. Vì vậy, hễ thấy thứ gì nóng lên bất thường, hãy ngắt nguồn trước rồi mới tìm lỗi. Tên \"ngắn mạch\" dễ gây nhầm: nó không nói mạch nhỏ, mà nói điện đi tắt, bỏ qua các linh kiện.",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "chapter": "Vòng điện"
+    },
+    {
+      "title": "Điện áp là độ chênh giữa hai điểm",
+      "section": "Điện áp: hai điểm chênh nhau",
+      "sources": [
+        "S2"
+      ],
+      "bullets": [
+        "Vòng nước: máy bơm tạo độ chênh",
+        "Mạch điện: pin 9 V, cực dương cao hơn cực âm 9 V",
+        "Đơn vị: vôn (V)",
+        "Luôn nói về hai điểm: phải biết đo từ đâu tới đâu"
+      ],
+      "notes": "Điện áp cho biết điện ở hai điểm chênh nhau bao nhiêu, đơn vị là vôn. Trong vòng nước, máy bơm tạo ra độ chênh giữa hai đầu ống. Chênh càng nhiều, nước bị đẩy càng mạnh. Pin làm đúng việc ấy với điện, và điện đi từ chỗ có điện áp cao tới chỗ có điện áp thấp. Pin 9 V nghĩa là cực dương cao hơn cực âm 9 V. Con số ấy luôn nói về hai điểm, không bao giờ nói về một điểm đứng một mình. Hỏi \"chỗ này bao nhiêu vôn\" giống hỏi \"chỗ này cao bao nhiêu mét\": phải biết đo từ đâu.",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "chapter": "Ba con số"
+    },
+    {
+      "title": "GND là mốc 0 V, như mặt biển là mốc 0 mét",
+      "section": "Điện áp: hai điểm chênh nhau",
+      "sources": [
+        "S9"
+      ],
+      "bullets": [
+        "Mặt biển = 0 mét; cao bao nhiêu mét?",
+        "GND = 0 V; cực dương 9 V",
+        "Chỗ này 5 V: cao hơn GND 5 V",
+        "GND chỉ là tên: không nhất thiết nối xuống đất thật"
+      ],
+      "notes": "Đo độ cao, người ta lấy mặt biển làm mốc 0. Trong mạch, người ta cũng chọn một điểm làm mốc 0 V, và gọi điểm ấy là GND, đọc là \"đất\". Mạch chạy pin thường lấy cực âm của pin làm GND. Vậy câu \"chỗ này 5 V\" là nói tắt của \"chỗ này cao hơn GND 5 V\". Chỗ dễ nhầm là cái tên: GND không nhất thiết nối xuống đất thật. Máy tưới của Minh chạy pin, có GND, mà chẳng có dây nào cắm xuống vườn cả.",
+      "layout": "layers",
+      "tone": "light",
+      "chapter": "Ba con số"
+    },
+    {
+      "title": "Dòng điện là lượng chảy, điện trở là mức cản",
+      "section": "Dòng điện và điện trở",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Dòng điện: lượng điện chảy qua một chỗ trong mỗi giây, ampe (A)",
+        "1 A = 1.000 mA (miliampe)",
+        "Điện trở: mức cản dòng điện, giống một đoạn ống hẹp, ôm (Ω)",
+        "1.500 Ω = 1,5 kΩ",
+        "Ống rộng: chảy nhiều; ống hẹp hơn: nước chảy ít hơn"
+      ],
+      "notes": "Dòng điện là lượng điện chảy qua một chỗ trong mỗi giây, đơn vị là ampe. Mạch nhỏ thường dùng miliampe, 1 A bằng 1.000 mA. Điện áp là sức đẩy, còn dòng điện là lượng chảy, hai thứ khác nhau. Điện trở là mức cản dòng điện, đơn vị là ôm. Nó giống một đoạn ống hẹp: cùng một sức đẩy, ống càng hẹp thì nước chảy càng ít. Từ \"điện trở\" còn chỉ một linh kiện nhỏ hai chân, chuyên để cản bớt dòng. Minh có hai con như thế, mỗi con 1.500 Ω, viết gọn là 1,5 kΩ.",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "chapter": "Ba con số"
+    },
+    {
+      "title": "Ba con số, một vòng nước",
+      "section": "Dòng điện và điện trở",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Sức đẩy: độ chênh do bơm tạo ra = điện áp, vôn (V)",
+        "Lượng chảy: nước chảy qua mỗi giây = dòng điện, ampe (A)",
+        "Mức cản: đoạn ống hẹp = điện trở, ôm (Ω)",
+        "Pin là bơm, dây là ống, điện là nước"
+      ],
+      "notes": "Bảng này gom ba con số của mọi mạch điện vào một hình. Sức đẩy là điện áp, đo bằng vôn. Lượng chảy là dòng điện, đo bằng ampe. Mức cản là điện trở, đo bằng ôm. Khi đọc bất kỳ đoạn nào sau đây mà thấy rối, hãy quay về hình vòng nước và hỏi: đây là sức đẩy, lượng chảy hay mức cản? Ví dụ \"pin 9 V\" nói về sức đẩy, \"dòng 6 mA\" nói về lượng chảy, còn \"con 1,5 kΩ\" nói về mức cản. Vòng nước chỉ là cách so sánh cho dễ nhớ.",
+      "layout": "lookup-table",
+      "tone": "light",
+      "chapter": "Ba con số"
+    },
+    {
+      "title": "Dòng điện = điện áp : điện trở",
+      "section": "Tính trước dòng điện",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Dòng điện (lượng chảy) = điện áp (sức đẩy) : điện trở (mức cản)",
+        "Đẩy gấp đôi: chảy gấp đôi",
+        "Cản gấp đôi: chảy còn một nửa",
+        "9 V : 1.500 Ω = 0,006 A = 6 mA"
+      ],
+      "notes": "Biết điện áp và điện trở, ta tính được dòng điện bằng một phép chia. Phép chia này tên là định luật Ôm. Nó nói đúng điều ta thấy ở vòng nước: đẩy mạnh gấp đôi thì chảy gấp đôi, cản gấp đôi thì chảy còn một nửa. Thử với pin 9 V và một điện trở 1.500 Ω: lấy 9 chia 1.500 được 0,006 A, tức 6 mA. Chỗ dễ sai là đơn vị: phải đổi kΩ ra Ω trước khi chia, rồi đổi kết quả từ A ra mA cho dễ đọc.",
+      "layout": "one-highlighted-sentence",
+      "tone": "light",
+      "chapter": "Ba con số"
+    },
+    {
+      "title": "Cản quá ít thì cháy",
+      "section": "Tính trước dòng điện",
+      "sources": [
+        "S1",
+        "S6"
+      ],
+      "bullets": [
+        "1.500 Ω: 6 mA, cản nhiều: chảy ít",
+        "10 Ω: 900 mA, gấp 150 lần: điện trở nhỏ nóng rực rồi cháy",
+        "Ngắn mạch là tệ nhất: gần như không có gì cản"
+      ],
+      "notes": "Vẫn pin 9 V, thay điện trở 1.500 Ω bằng con 10 Ω. Lấy 9 chia 10 được 0,9 A, tức 900 mA, gấp 150 lần lúc trước. Điện trở loại nhỏ sẽ nóng rực rồi cháy. Ngắn mạch là trường hợp tệ nhất, vì gần như không còn gì cản dòng điện. Vì thế đèn nhỏ cần một thứ cản bớt dòng. Con số 900 mA là tính trên giấy. Pin 9 V nhỏ khó đưa ra dòng lớn như vậy lâu, nhưng vẫn đủ làm mọi thứ nóng lên. Cách tính độ nóng nằm ở phần đọc thêm.",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "chapter": "Ba con số"
+    },
+    {
+      "title": "Hai đoạn hẹp: cùng lượng chảy, chia sức đẩy",
+      "section": "Hai điện trở nối thành một hàng",
+      "sources": [
+        "S5"
+      ],
+      "bullets": [
+        "Đoạn hẹp 1, đoạn hẹp 2: mỗi đoạn một phần sức đẩy",
+        "Chỉ một đường, không có chỗ nào để rẽ",
+        "Lượng chảy: ở đâu cũng bằng nhau",
+        "Sức đẩy: của máy bơm chia cho hai đoạn"
+      ],
+      "notes": "Mạch tập của Minh có hai điện trở nối thành một hàng: điện qua con thứ nhất rồi mới tới con thứ hai. Hãy nhìn vòng nước có hai đoạn ống hẹp. Chỉ có một đường, nên nước qua đoạn này bao nhiêu thì qua đoạn kia bấy nhiêu, không có chỗ nào để rẽ. Còn sức đẩy của máy bơm thì phải chia cho hai đoạn. Mạch điện cũng vậy: dòng điện ở đâu cũng bằng nhau, điện áp thì chia ra. Hai đoạn hẹp như nhau thì chia đều. Đoạn nào hẹp hơn thì chiếm phần sức đẩy nhiều hơn.",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "chapter": "Vẽ và đoán"
+    },
+    {
+      "title": "Đoán mạch tập: điểm giữa phải là 4,5 V",
+      "section": "Hai điện trở nối thành một hàng",
+      "sources": [
+        "S5"
+      ],
+      "bullets": [
+        "Hai con cản cộng lại: 1.500 + 1.500 = 3.000 Ω",
+        "Dòng điện: 9 : 3.000 = 0,003 A = 3 mA",
+        "Hai con giống nhau: chia đôi 9 V",
+        "Điểm giữa: 4,5 V",
+        "Điện áp đi xuống như bậc thang: mỗi con mất 4,5 V"
+      ],
+      "notes": "Mạch tập của Minh có pin 9 V và hai điện trở 1.500 Ω nối thành một hàng. Hai con cản cộng lại là 3.000 Ω. Lấy 9 chia 3.000 được 0,003 A, tức 3 mA. Hai con giống nhau nên chia đôi 9 V, mỗi con 4,5 V. Lấy cực âm làm mốc 0 V thì điểm ở giữa phải là 4,5 V. Minh viết con số ấy ra giấy, lát nữa sẽ đo thử. Đoán trước rồi mới đo là điều quan trọng nhất: không có con số đoán thì nhìn đồng hồ hiện gì cũng không biết đúng hay sai.",
+      "layout": "numbered-rows",
+      "tone": "dark",
+      "chapter": "Vẽ và đoán"
+    },
+    {
+      "title": "Sơ đồ cho biết cái gì nối với cái gì",
+      "section": "Đọc sơ đồ mạch",
+      "sources": [],
+      "bullets": [
+        "Mạch thật: lộn xộn",
+        "Sơ đồ: một vòng gọn",
+        "Giống bản đồ tàu điện: đúng chỗ nối, không cần đúng khoảng cách"
+      ],
+      "notes": "Sơ đồ mạch là bản đồ đường điện. Nó cho biết cái gì nối với cái gì, chứ không vẽ hình dáng thật hay vị trí thật. Giống bản đồ tàu điện: ga nào nối với ga nào là đúng, còn khoảng cách thì không cần đúng. Vì vậy một mạch thật trông lộn xộn vẫn có thể có sơ đồ rất gọn. Chỗ dễ nhầm của người mới là cố lắp linh kiện đúng vị trí như trên giấy. Không cần: chỉ cần các chân nối đúng với nhau.",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "chapter": "Vẽ và đoán"
+    },
+    {
+      "title": "Bốn ký hiệu, tên và trị số",
+      "section": "Đọc sơ đồ mạch",
+      "sources": [
+        "S3"
+      ],
+      "bullets": [
+        "Pin: vạch dài là cực dương",
+        "Điện trở (R): hình chữ nhật, hoặc đường gấp khúc. R1 là tên, 1,5k là trị số: 1.500 Ω",
+        "Đèn báo (LED): tam giác chạm một vạch, hai mũi tên",
+        "Đất (GND): vài vạch ngang ngắn dần"
+      ],
+      "notes": "Bài này chỉ cần bốn ký hiệu. Pin là một vạch dài và một vạch ngắn, vạch dài là cực dương. Điện trở là hình chữ nhật, tài liệu Mỹ hay vẽ đường gấp khúc. Đèn LED là tam giác chạm một vạch, có hai mũi tên nhỏ chỉ ánh sáng đi ra. GND là vài vạch ngang ngắn dần. Cạnh ký hiệu có tên và trị số: \"R1, 1,5k\" nghĩa là điện trở số 1, trị số 1.500 Ω. Mỗi tên chỉ dùng cho một con, nên R1 và R2 là hai con khác nhau dù cùng trị số.",
+      "layout": "card-grid",
+      "tone": "dark",
+      "chapter": "Vẽ và đoán"
+    },
+    {
+      "title": "Đọc sơ đồ bằng ngón tay, ba bước",
+      "section": "Đọc sơ đồ mạch",
+      "sources": [
+        "S3"
+      ],
+      "bullets": [
+        "1. Tìm nguồn: cực dương ở đâu, GND ở đâu",
+        "2. Lấy ngón tay đi: pin → R1 → điểm giữa → R2 → GND",
+        "3. Ghi điện áp đoán: 9 V, 4,5 V, 0 V"
+      ],
+      "notes": "Ba bước này dùng được cho mọi sơ đồ đơn giản. Bước một, tìm nguồn: đâu là cực dương, đâu là GND. Bước hai, lấy ngón tay đi từ cực dương, qua từng linh kiện, về GND. Bước ba, ghi điện áp đoán được ở mỗi điểm. Ở mạch tập, ngón tay Minh đi từ pin qua R1, tới điểm giữa, qua R2, rồi về GND. Dọc đường có ba con số: 9 V, 4,5 V và 0 V. Đến đây Minh đã xong hai việc vẽ và đoán. Còn lại là lắp mạch và đo.",
+      "layout": "flow",
+      "tone": "light",
+      "chapter": "Vẽ và đoán"
+    },
+    {
+      "title": "Đồng hồ đo: một núm, hai que",
+      "section": "Đo điện áp",
+      "sources": [
+        "S4",
+        "S17"
+      ],
+      "bullets": [
+        "Núm: xoay để chọn việc, chữ V có vạch thẳng",
+        "Que đỏ: cắm lỗ có chữ V",
+        "Que đen: cắm lỗ ghi COM",
+        "Máy chia mức: chọn 20 V; vạch thẳng: dành cho pin"
+      ],
+      "notes": "Đồng hồ đo có một núm xoay để chọn việc và hai que. Que đen cắm vào lỗ ghi COM, que đỏ cắm vào lỗ có chữ V. Vặn núm về chữ V có vạch thẳng, loại dành cho pin. Máy nào chia nhiều mức thì chọn 20 V, nghĩa là đo được tối đa 20 V. Mỗi loại đồng hồ bố trí một kiểu. Chiếc trong ảnh tự chọn mức nên chỉ có một mức V, không ghi 20 V. Nếu màn hình chỉ hiện số 1 hoặc OL thì điện áp đang vượt mức đã chọn, hãy vặn lên mức cao hơn.",
+      "layout": "figure",
+      "tone": "light",
+      "chapter": "Đo và tìm lỗi",
+      "images": [
+        {
+          "file": "images/dong-ho.jpg",
+          "alt": "Đồng hồ đo có núm xoay và hai que",
+          "credit": "André Karwath, CC BY-SA 2.5, Wikimedia Commons [S17]",
+          "url": "https://commons.wikimedia.org/wiki/File:Digital_Multimeter_Aka.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Đoán 4,5 V, đo ra 4,6 V: vẫn là đúng",
+      "section": "Đo điện áp",
+      "sources": [
+        "S4",
+        "S10"
+      ],
+      "bullets": [
+        "1. Que đỏ ở cực dương: 9,2 V",
+        "2. Que đỏ ở điểm giữa: 4,6 V",
+        "Que đen giữ ở cực âm: 0 V",
+        "Pin thật 9,2 V, một nửa là 4,6 V: Minh đoán đúng",
+        "Điểm giữa ra 0 V hoặc 9 V mới là có lỗi"
+      ],
+      "notes": "Muốn đo điện áp, chạm hai que vào hai điểm khi mạch đang có điện. Minh giữ que đen ở cực âm của pin, đó là mốc 0 V. Que đỏ chạm cực dương, đồng hồ hiện 9,2 V. Dời que đỏ sang điểm giữa hai điện trở, đồng hồ hiện 4,6 V. Đoán 4,5 mà ra 4,6 vì viên pin này thật ra là 9,2 V, một nửa của nó là 4,6 V. Pin ghi 9 V có thể từ 7,2 tới 9,6 V, tùy loại. Nếu điểm giữa ra 0 V hoặc 9 V thì khác hẳn: đó là dấu hiệu có lỗi. Các số đo của Minh là ví dụ.",
+      "layout": "flow",
+      "tone": "dark",
+      "chapter": "Đo và tìm lỗi"
+    },
+    {
+      "title": "Mạch đèn báo: ba điểm phải đo",
+      "section": "Tìm chỗ hỏng",
+      "sources": [
+        "S8"
+      ],
+      "bullets": [
+        "A ngay cực dương: 9 V",
+        "B cuối dây đỏ: vẫn 9 V, vì dây gần như không cản",
+        "C đứng giữa điện trở và đèn: khoảng 2 V",
+        "Đèn chỉ sáng khi lắp đúng chiều"
+      ],
+      "notes": "Giờ Minh quay lại đèn báo và vẽ mạch: pin 9 V, dây đỏ, điện trở 1 kΩ, đèn LED, rồi về cực âm. Đèn chỉ sáng khi lắp đúng chiều. Khi sáng, đèn đỏ của Minh luôn giữ khoảng 2 V giữa hai đầu. Điện trở đứng trước đèn để cản bớt dòng. Lấy cực âm làm mốc 0 V rồi đoán: A ngay cực dương phải là 9 V. B ở cuối sợi dây đỏ cũng phải 9 V, vì dây gần như không cản gì. C ở giữa điện trở và đèn phải khoảng 2 V, đúng bằng phần của đèn.",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "chapter": "Đo và tìm lỗi"
+    },
+    {
+      "title": "A có 9 V, B là 0 V: dây đỏ đứt",
+      "section": "Tìm chỗ hỏng",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "1. Chạm A: khoảng 9 V, đúng: pin tốt",
+        "2. Chạm B: 0 V, sai: đoán là 9 V",
+        "3. Rút pin, đo dây đỏ: không kêu bíp, dây đứt",
+        "4. Thay dây mới: đèn sáng"
+      ],
+      "notes": "Que đen giữ ở cực âm, que đỏ đi lần lượt A rồi B. A hiện khoảng 9 V, vậy pin tốt. B hiện 0 V, khác hẳn con số 9 V đã đoán. Điện có ở A mà không tới B, mà giữa hai điểm ấy chỉ có sợi dây đỏ. Minh rút pin, vặn núm về mức có hình loa kêu rồi chạm hai que vào hai đầu dây. Dây lành thì đồng hồ kêu bíp, dây đứt thì im lặng. Lần này nó im lặng: dây đứt ngầm trong vỏ nhựa. Thay dây xong, đèn sáng. Hóa ra chẳng cần thay pin hay thay đèn.",
+      "layout": "numbered-rows",
+      "tone": "dark",
+      "chapter": "Đo và tìm lỗi"
+    },
+    {
+      "title": "Trước chỗ đứt còn 9 V, sau chỗ đứt là 0 V",
+      "section": "Tìm chỗ hỏng",
+      "sources": [],
+      "bullets": [
+        "Ống bị bịt: nước đứng yên",
+        "Trước chỗ bịt vẫn chịu đủ sức đẩy, sau chỗ bịt hết sức đẩy",
+        "Dây đứt: điện đứng yên",
+        "Trước chỗ đứt: đủ 9 V; sau chỗ đứt: 0 V"
+      ],
+      "notes": "Vì sao đo điện áp lại tìm được chỗ đứt? Hãy nghĩ tới vòng nước có một chỗ bị bịt kín. Nước đứng yên, nhưng mọi chỗ từ máy bơm tới chỗ bịt vẫn chịu đủ sức đẩy. Qua khỏi chỗ bịt thì hết. Mạch điện cũng thế: trước chỗ đứt vẫn đủ 9 V, sau chỗ đứt là 0 V. Điều làm người mới ngạc nhiên là điện trở đứng trước chỗ đứt không làm giảm điện áp. Lý do: khi không có dòng chảy, điện trở không cản gì cả, nên hai đầu nó bằng nhau.",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "chapter": "Đo và tìm lỗi"
+    },
+    {
+      "title": "Đọc chỗ đứt từ ba con số",
+      "section": "Tìm chỗ hỏng",
+      "sources": [],
+      "bullets": [
+        "Không đứt: 9 V, 9 V, khoảng 2 V",
+        "Đứt dây đỏ: 9 V, 0 V, 0 V",
+        "Đứt điện trở: 9 V, 9 V, 0 V",
+        "Đứt đèn: 9 V, 9 V, 9 V",
+        "Tìm điểm cuối cùng còn đủ 9 V: chỗ đứt nằm ngay sau nó"
+      ],
+      "notes": "Bảng này áp dụng quy tắc vừa rồi cho cùng mạch đèn, không cần thuộc. Tìm điểm cuối cùng còn đủ 9 V, chỗ đứt nằm ngay sau nó. Đứt dây đỏ thì điểm ấy là A. Đứt điện trở thì là B. Đứt đèn thì C vẫn còn 9 V, nên chỗ đứt nằm sau C: điện đứng yên thì điện trở không lấy mất vôn nào. Hai bệnh khác cho số giống thế: đèn bị chập cũng làm C về 0 V, đèn lắp ngược cũng làm C lên gần 9 V. Phần đọc thêm của bài nói cách phân biệt.",
+      "layout": "lookup-table",
+      "tone": "light",
+      "chapter": "Đo và tìm lỗi"
+    },
+    {
+      "title": "Ba phép đo, ba cách đặt đồng hồ",
+      "section": "Ba cách đặt đồng hồ",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "Điện áp: đang có điện, chạm hai điểm",
+        "Điện trở, dây đứt: đã ngắt nguồn, chạm hai đầu",
+        "Dòng điện: tháo rời một chỗ nối, chen vào giữa"
+      ],
+      "notes": "Đồng hồ còn đo được điện trở và dòng điện, và mỗi phép đặt đồng hồ một kiểu. Đo điện áp thì mạch đang có điện, chạm hai que vào hai điểm. Đo điện trở hoặc xem dây có đứt không thì phải ngắt nguồn trước, rồi chạm hai đầu. Đo dòng điện thì mở mạch ra một chỗ và cho đồng hồ chen vào giữa. Vì sao phải chen vào giữa? Muốn đếm xe qua cầu, ta phải đứng trên cầu. Các bước đo chi tiết, có hình từng bước, nằm ở chương Đi sâu hơn.",
+      "layout": "card-grid",
+      "tone": "light",
+      "chapter": "Đo và tìm lỗi"
+    },
+    {
+      "title": "Đo dòng xong, trả về V ngay",
+      "section": "Ba cách đặt đồng hồ",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "Que đỏ ở lỗ mA: đồng hồ giống một sợi dây",
+        "Chạm hai cực pin, cầu chì có thể đứt: ngắn mạch",
+        "Cầu chì: sợi dây bảo vệ trong đồng hồ",
+        "Thói quen tốt: trả núm và que đỏ về V"
+      ],
+      "notes": "Đây là lỗi nguy hiểm nhất của người mới. Khi đo dòng, que đỏ cắm sang lỗ mA, và đồng hồ giống một sợi dây, gần như không cản gì. Quên vặn núm lại mà chạm hai que vào hai cực của pin là ngắn mạch. Cầu chì, tức sợi dây bảo vệ bên trong đồng hồ, có thể đứt. Vì vậy ông thợ bắt Minh tập thói quen: đo dòng xong, trả núm và que đỏ về V ngay. Ngắn mạch qua pin 9 V nhỏ thường chỉ làm hỏng cầu chì, nhưng với nguồn mạnh hơn thì dây và que đo có thể nóng rực.",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "chapter": "Đo và tìm lỗi"
+    },
+    {
+      "title": "Vẽ trước, đoán trước, rồi mới đo",
+      "section": "Điều cần nhớ",
+      "sources": [],
+      "bullets": [
+        "Vẽ, đoán, đo: chỉ cần nhớ một câu này",
+        "Điện đi một vòng: đứt là hở mạch, đèn tắt; nối tắt là ngắn mạch, nguy hiểm",
+        "Điện áp: độ chênh giữa hai điểm, GND là mốc 0 V",
+        "Dòng điện: lượng chảy; điện trở: mức cản",
+        "Dòng điện = điện áp : điện trở",
+        "Chỗ đứt: ngay sau điểm cuối cùng còn 9 V"
+      ],
+      "notes": "Đây là cả bài trong một trang. Điện phải đi được một vòng. Vòng đứt là hở mạch, đèn tắt. Nối tắt hai cực là ngắn mạch, nguy hiểm. Điện áp là độ chênh giữa hai điểm, lấy GND làm mốc 0 V. Dòng điện là lượng chảy qua, điện trở là mức cản, và dòng điện bằng điện áp chia điện trở. Muốn tìm chỗ đứt, tìm điểm cuối cùng còn đủ 9 V, chỗ đứt nằm ngay sau nó. Nếu chỉ nhớ một câu, hãy nhớ: vẽ trước, đoán trước, rồi mới đo. Thử nhìn hình và tự kể lại chuyện của Minh.",
+      "layout": "layers",
+      "tone": "light",
+      "chapter": "Ôn lại"
+    },
+    {
+      "title": "Tự kiểm tra: che bên phải, tự trả lời",
+      "section": "Tự kiểm tra",
+      "sources": [],
+      "bullets": [
+        "Pin 6 V, điện trở 3.000 Ω: dòng điện bao nhiêu? 2 mA",
+        "Pin 6 V, hai con giống nhau một hàng: điểm giữa? 3 V",
+        "Đo điện trở, có cần nối pin không? Không, phải ngắt nguồn",
+        "Đang đo dòng mà chạm hai que vào hai cực pin? Ngắn mạch, cầu chì có thể đứt",
+        "Mạch đèn: A 9 V, B 9 V, C 0 V. Đứt ở đâu? Điện trở"
+      ],
+      "notes": "Che cột bên phải, tự trả lời rồi mới mở ra xem. Câu một: 6 chia 3.000 được 0,002 A, tức 2 mA. Câu hai: hai con giống nhau chia đều, mỗi con 3 V. Câu ba: đo điện trở phải ngắt nguồn trước. Câu bốn: đồng hồ ở mức đo dòng giống một sợi dây, nên đó là ngắn mạch và cầu chì có thể đứt. Câu năm: điện tới B mà không qua được C, vậy đứt ở điện trở. Sai câu nào thì quay lại đúng trang ấy.",
+      "layout": "numbered-rows",
+      "tone": "light",
+      "chapter": "Ôn lại"
+    },
+    {
+      "title": "Song song: mỗi nhánh nhận đủ điện áp",
+      "section": "Đọc thêm",
+      "sources": [
+        "S5"
+      ],
+      "bullets": [
+        "Nối tiếp: chung một đường, chia điện áp",
+        "Song song: nhiều nhánh, chia dòng điện",
+        "Tắt đèn bếp, phòng khách vẫn sáng",
+        "Đèn trong nhà mắc song song"
+      ],
+      "notes": "Từ đây là phần cho người muốn đi sâu, bỏ qua vẫn hiểu bài. Nối thành một hàng có tên là nối tiếp: dòng điện ở đâu cũng bằng nhau, điện áp thì chia ra. Cách nối thứ hai là song song: nhiều nhánh chung hai đầu. Nhánh nào cũng nhận đủ điện áp, còn dòng điện chia ra các nhánh. Đèn trong nhà mắc song song, vì thế tắt đèn bếp thì đèn phòng khách vẫn sáng. Nếu mắc nối tiếp, tắt một đèn là cả nhà tối. Cách nhớ: nối tiếp như xếp hàng một, song song như mở nhiều làn đường.",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "chapter": "Đi sâu hơn"
+    },
+    {
+      "title": "Có chấm là nối, cùng tên cũng là nối",
+      "section": "Đọc thêm",
+      "sources": [
+        "S3"
+      ],
+      "bullets": [
+        "Có chấm tròn: nối, điện rẽ được",
+        "Không chấm: chỉ đi ngang qua",
+        "Cùng tên GND: nối với nhau, như có dây nối ngầm",
+        "Không vẽ dây mà vẫn nối. Sơ đồ nhờ thế đỡ rối."
+      ],
+      "notes": "Khi hai dây cắt nhau trên sơ đồ, hãy tìm chấm tròn. Có chấm là chúng nối với nhau, không có chấm là chỉ đi ngang qua nhau. Quy ước thứ hai hay làm người mới bối rối: cùng tên là nối nhau. Hai chỗ cùng ghi GND thì nối với nhau, dù không có dây nào được vẽ. Hai chỗ cùng ghi 5V cũng vậy. Nhờ thế, sơ đồ của một bo lớn đỡ rối. Khi đọc sơ đồ, hãy tìm nguồn trước, rồi lấy ngón tay đi từ cực dương qua từng linh kiện về GND.",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "chapter": "Đi sâu hơn"
+    },
+    {
+      "title": "Bo cắm: năm lỗ một hàng là đã nối nhau",
+      "section": "Đọc thêm",
+      "sources": [
+        "S7",
+        "S16"
+      ],
+      "bullets": [
+        "Cắm hai chân vào cùng một hàng là chúng đã nối với nhau",
+        "Năm lỗ chung một thanh kim loại",
+        "Rãnh giữa: hai bên không nối",
+        "Hai hàng dài ở mép: chia nguồn + và −"
+      ],
+      "notes": "Bo cắm, tiếng Anh là breadboard, là tấm nhựa nhiều lỗ. Cắm chân linh kiện vào là nối được mạch, không cần hàn. Bí mật nằm ở dưới lỗ: mỗi hàng ngắn gồm năm lỗ, bên dưới là một thanh kim loại chung. Cắm hai chân vào cùng một hàng năm lỗ là chúng đã nối với nhau. Rãnh giữa chia bo thành hai nửa, hai bên rãnh không nối nhau. Hai hàng dài ở mép có dấu cộng và trừ, dùng để chia nguồn đi khắp bo. Ở một số bo dài, hàng nguồn bị ngắt giữa chừng, cần kiểm trước khi dùng.",
+      "layout": "figure",
+      "tone": "light",
+      "chapter": "Đi sâu hơn",
+      "images": [
+        {
+          "file": "images/bo-cam.jpg",
+          "alt": "Bo cắm 400 lỗ màu trắng",
+          "credit": "oomlout, CC BY-SA 2.0, Wikimedia Commons [S16]",
+          "url": "https://commons.wikimedia.org/wiki/File:400_points_breadboard.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Lắp mạch tập: hàng 10, 20, 30",
+      "section": "Đọc thêm",
+      "sources": [
+        "S7"
+      ],
+      "bullets": [
+        "Dây vàng: cực dương → hàng 10",
+        "R1: hàng 10 → hàng 20",
+        "R2: hàng 20 → hàng 30",
+        "Dây đen: hàng 30 → cực âm",
+        "Hàng 20: điểm giữa",
+        "Lỗi hay gặp: hai chân cắm cùng một hàng, điện đi vòng qua"
+      ],
+      "notes": "Minh lắp tất cả ở cùng một nửa bo. Dây vàng đi từ cực dương của pin tới hàng số 10. R1 bắc từ hàng 10 sang hàng 20. R2 bắc từ hàng 20 sang hàng 30. Dây đen đi từ hàng 30 về cực âm. Hàng 20 chính là điểm giữa trên sơ đồ. Lỗi hay gặp nhất là cắm cả hai chân của một linh kiện vào cùng một hàng: thanh kim loại nối tắt hai chân, điện đi vòng qua linh kiện ấy. Lắp xong, Minh dò lại từng dây theo sơ đồ, rồi mới nối pin, và nối pin sau cùng.",
+      "layout": "lookup-table",
+      "tone": "dark",
+      "chapter": "Đi sâu hơn"
+    },
+    {
+      "title": "Đo điện trở: ngắt nguồn, rút hẳn ra",
+      "section": "Đọc thêm",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "1. Rút pin",
+        "2. Rút điện trở khỏi bo",
+        "3. Mức 2 kΩ, chạm hai chân: 1,47 kΩ = 1.470 Ω, thân ghi 1.500 Ω",
+        "Vẫn tốt: nhiều điện trở được phép lệch 5%"
+      ],
+      "notes": "Đo điện trở thì phải ngắt nguồn trước, vì đồng hồ tự đẩy một dòng điện nhỏ ra để đo. Rút pin, rồi rút hẳn điện trở ra khỏi bo, vì để trong mạch thì các linh kiện khác làm số đo sai. Vặn núm về mức 2 kΩ rồi chạm hai que vào hai chân. Đồng hồ hiện 1,47 kΩ, tức 1.470 Ω, trong khi thân ghi 1.500 Ω. Nhiều điện trở được phép lệch 5%, nên con này vẫn tốt. Muốn biết một sợi dây có đứt không cũng phải ngắt nguồn như vậy.",
+      "layout": "flow",
+      "tone": "dark",
+      "chapter": "Đi sâu hơn"
+    },
+    {
+      "title": "Đo dòng: đồng hồ chen vào giữa đường",
+      "section": "Đọc thêm",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "1. Rút pin. Núm về 200 mA, que đỏ ở lỗ mA.",
+        "2. Rút dây vàng khỏi hàng 10: mạch hở.",
+        "3. Đồng hồ lấp vào chỗ hở, nối pin lại.",
+        "Hiện 3,1 mA, sát với 3 mA đã đoán"
+      ],
+      "notes": "Muốn đếm xe qua cầu, ta phải đứng trên cầu. Muốn đo dòng điện, đồng hồ phải nằm ngay trên đường đi của nó. Minh rút pin, vặn núm về mức 200 mA, chữ A có vạch thẳng, cắm que đỏ vào lỗ có chữ mA. Rồi rút đầu dây vàng khỏi hàng 10, mạch hở ở đó. Que đỏ chạm đầu dây vàng, que đen chạm hàng 10, đồng hồ lấp vào chỗ hở. Nối pin lại, đồng hồ hiện 3,1 mA, sát với 3 mA đã đoán. Số hơi cao vì pin thật là 9,2 V chứ không phải 9 V.",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "chapter": "Đi sâu hơn"
+    },
+    {
+      "title": "Đọc thêm: bốn điều cho người muốn đi sâu",
+      "section": "Đọc thêm",
+      "sources": [
+        "S2",
+        "S6",
+        "S8",
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "bullets": [
+        "Công suất = điện áp × dòng điện; con 10 Ω: 8,1 W, loại nhỏ chịu 0,25 W",
+        "Electron chạy ngược chiều quy ước, tính toán không đổi",
+        "Pin: một chiều (DC); ổ điện: xoay chiều (AC), Việt Nam 220 V, 50 Hz",
+        "Cộng lại luôn đủ 9 V: 4,5 V + 4,5 V của mạch tập"
+      ],
+      "notes": "Bỏ qua trang này vẫn hiểu bài. Công suất là mức tỏa nhiệt, bằng điện áp nhân dòng điện, đơn vị oát. Con 10 Ω nối thẳng pin 9 V tỏa 8,1 W theo phép tính, gấp hơn 30 lần mức 0,25 W mà loại nhỏ phổ biến chịu được. Bài vẽ dòng điện từ cực dương sang cực âm, đó là chiều quy ước, còn electron chạy ngược lại, tính toán không đổi. Pin cho dòng một chiều, ổ điện cho dòng xoay chiều, ở Việt Nam là 220 V và 50 Hz. Đi hết một vòng, các phần điện áp cộng lại đúng bằng nguồn.",
+      "layout": "card-grid",
+      "tone": "dark",
+      "chapter": "Đi sâu hơn"
+    },
+    {
+      "title": "Chỉ tập với pin, không đụng ổ điện",
+      "section": "Lưu ý",
+      "sources": [
+        "S15"
+      ],
+      "bullets": [
+        "Tập với cái này: pin 9 V, cổng USB 5 V",
+        "Đừng đụng vào ổ điện 220 V: có thể giết người. Không đo, không mở thứ đang cắm vào đó.",
+        "Không nối thẳng hai cực pin",
+        "Nóng, khói, mùi khét: ngắt nguồn trước"
+      ],
+      "notes": "Chỉ tập với pin hoặc nguồn thấp áp như cổng USB 5 V. Không đo và không mở thứ gì đang cắm vào ổ điện: điện 220 V có thể giết người. Dòng xoay chiều chỉ 30 mA qua ngực hơn một giây đã có thể làm tim loạn nhịp. Không nối thẳng hai cực pin với nhau, kể cả để thử, và không để pin 9 V chung hộp với đinh ốc hay chìa khóa. Thấy nóng, khói hay mùi khét thì ngắt nguồn trước, tìm lỗi sau. Đo dòng xong thì trả núm về V.",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "chapter": "Đi sâu hơn"
+    },
+    {
+      "title": "Nguồn: 15 tài liệu và 2 ảnh",
+      "section": "Nguồn tham khảo",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "bullets": [
+        "S1: SparkFun, Voltage, Current, Resistance, and Ohm's Law",
+        "S2: SparkFun, What is a Circuit?",
+        "S3: SparkFun, How to Read a Schematic",
+        "S4: SparkFun, How to Use a Multimeter",
+        "S5: SparkFun, Series and Parallel Circuits",
+        "S6: SparkFun, Electric Power",
+        "S7: SparkFun, How to Use a Breadboard",
+        "S8: SparkFun, Resistors",
+        "S9: Wikipedia, Ground (electricity)",
+        "S10: Wikipedia, Nine-volt battery",
+        "S11: SparkFun, Light-Emitting Diodes (LEDs)",
+        "S12: SparkFun, Alternating Current (AC) vs. Direct Current (DC)",
+        "S13: Wikipedia, Mains electricity by country",
+        "S14: Wikipedia, Multimeter",
+        "S15: Wikipedia, Electrical injury",
+        "S16: Ảnh bo cắm 400 lỗ, oomlout, CC BY-SA 2.0, Wikimedia Commons",
+        "S17: Ảnh đồng hồ đo, André Karwath, CC BY-SA 2.5, Wikimedia Commons"
+      ],
+      "notes": "Mọi nguồn đều bấm mở được và đều miễn phí. Phần lớn kiến thức nền lấy từ loạt bài hướng dẫn của SparkFun, một hãng bán đồ điện tử cho người học, viết dễ hiểu và có nhiều hình. Muốn đọc tiếp, nên bắt đầu từ S1 về điện áp, dòng điện, điện trở, rồi S4 về đồng hồ đo. Các con số về pin, điện lưới và an toàn lấy từ Wikipedia, chỉ nên coi là mức chung. Hai ảnh thật dùng giấy phép mở, có ghi tên tác giả. Các số đo của Minh là ví dụ do bài tự tính, không phải kết quả thí nghiệm.",
+      "layout": "references",
+      "tone": "dark",
+      "chapter": "Nguồn tham khảo"
     }
-   ]
-  },
-  {
-   "title": "Lắp mạch tập: hàng 10, 20, 30",
-   "section": "Đọc thêm",
-   "sources": [
-    "S7"
-   ],
-   "bullets": [
-    "Dây vàng: cực dương → hàng 10",
-    "R1: hàng 10 → hàng 20",
-    "R2: hàng 20 → hàng 30",
-    "Dây đen: hàng 30 → cực âm",
-    "Lỗi hay gặp: hai chân một linh kiện cắm cùng một hàng"
-   ],
-   "notes": "Minh lắp tất cả ở cùng một nửa bo. Dây vàng đi từ cực dương của pin tới hàng số 10. R1 bắc từ hàng 10 sang hàng 20. R2 bắc từ hàng 20 sang hàng 30. Dây đen đi từ hàng 30 về cực âm. Hàng 20 chính là điểm giữa trên sơ đồ. Lỗi hay gặp nhất là cắm cả hai chân của một linh kiện vào cùng một hàng: thanh kim loại nối tắt hai chân, điện đi vòng qua linh kiện ấy. Lắp xong, Minh dò lại từng dây theo sơ đồ, rồi mới nối pin, và nối pin sau cùng.",
-   "layout": "lookup-table",
-   "tone": "dark",
-   "chapter": "Đi sâu hơn"
-  },
-  {
-   "title": "Đo điện trở: ngắt nguồn, rút hẳn ra",
-   "section": "Đọc thêm",
-   "sources": [
-    "S4"
-   ],
-   "bullets": [
-    "Rút pin",
-    "Rút điện trở khỏi bo",
-    "Núm về mức 2 kΩ, chạm hai chân",
-    "Hiện 1,47 kΩ: vẫn tốt, vì được phép lệch 5%"
-   ],
-   "notes": "Đo điện trở thì phải ngắt nguồn trước, vì đồng hồ tự đẩy một dòng điện nhỏ ra để đo. Rút pin, rồi rút hẳn điện trở ra khỏi bo, vì để trong mạch thì các linh kiện khác làm số đo sai. Vặn núm về mức 2 kΩ rồi chạm hai que vào hai chân. Đồng hồ hiện 1,47 kΩ, tức 1.470 Ω, trong khi thân ghi 1.500 Ω. Nhiều điện trở được phép lệch 5%, nên con này vẫn tốt. Muốn biết một sợi dây có đứt không cũng phải ngắt nguồn như vậy.",
-   "layout": "flow",
-   "tone": "dark",
-   "chapter": "Đi sâu hơn"
-  },
-  {
-   "title": "Đo dòng: đồng hồ chen vào giữa đường",
-   "section": "Đọc thêm",
-   "sources": [
-    "S4"
-   ],
-   "bullets": [
-    "Núm về 200 mA, que đỏ ở lỗ mA",
-    "Mở mạch ở hàng 10",
-    "Đồng hồ lấp vào chỗ hở",
-    "Hiện 3,1 mA, sát với 3 mA đã đoán"
-   ],
-   "notes": "Muốn đếm xe qua cầu, ta phải đứng trên cầu. Muốn đo dòng điện, đồng hồ phải nằm ngay trên đường đi của nó. Minh rút pin, vặn núm về mức 200 mA, chữ A có vạch thẳng, cắm que đỏ vào lỗ có chữ mA. Rồi rút đầu dây vàng khỏi hàng 10, mạch hở ở đó. Que đỏ chạm đầu dây vàng, que đen chạm hàng 10, đồng hồ lấp vào chỗ hở. Nối pin lại, đồng hồ hiện 3,1 mA, sát với 3 mA đã đoán. Số hơi cao vì pin thật là 9,2 V chứ không phải 9 V.",
-   "layout": "connection-diagram",
-   "tone": "light",
-   "chapter": "Đi sâu hơn"
-  },
-  {
-   "title": "Đọc thêm: bốn điều cho người muốn đi sâu",
-   "section": "Đọc thêm",
-   "sources": [
-    "S2",
-    "S6",
-    "S8",
-    "S11",
-    "S12",
-    "S13"
-   ],
-   "bullets": [
-    "Công suất = điện áp × dòng điện; con 10 Ω ở 9 V tỏa 8,1 W, loại nhỏ chịu 0,25 W",
-    "Chiều dòng điện là quy ước, electron chạy ngược lại",
-    "Pin: một chiều; ổ điện: xoay chiều, 220 V, 50 Hz",
-    "Đi hết vòng, các phần điện áp cộng lại đủ 9 V"
-   ],
-   "notes": "Bỏ qua trang này vẫn hiểu bài. Công suất là mức tỏa nhiệt, bằng điện áp nhân dòng điện, đơn vị oát. Con 10 Ω nối thẳng pin 9 V tỏa 8,1 W theo phép tính, gấp hơn 30 lần mức 0,25 W mà loại nhỏ phổ biến chịu được. Bài vẽ dòng điện từ cực dương sang cực âm, đó là chiều quy ước, còn electron chạy ngược lại, tính toán không đổi. Pin cho dòng một chiều, ổ điện cho dòng xoay chiều, ở Việt Nam là 220 V và 50 Hz. Đi hết một vòng, các phần điện áp cộng lại đúng bằng nguồn.",
-   "layout": "card-grid",
-   "tone": "dark",
-   "chapter": "Đi sâu hơn"
-  },
-  {
-   "title": "Chỉ tập với pin, không đụng ổ điện",
-   "section": "Lưu ý",
-   "sources": [
-    "S15"
-   ],
-   "bullets": [
-    "Được: pin 9 V, cổng USB 5 V",
-    "Không: đo hay mở thứ đang cắm ổ điện 220 V",
-    "Không nối thẳng hai cực pin",
-    "Nóng, khói, mùi khét: ngắt nguồn trước"
-   ],
-   "notes": "Chỉ tập với pin hoặc nguồn thấp áp như cổng USB 5 V. Không đo và không mở thứ gì đang cắm vào ổ điện: điện 220 V có thể giết người. Dòng xoay chiều chỉ 30 mA qua ngực hơn một giây đã có thể làm tim loạn nhịp. Không nối thẳng hai cực pin với nhau, kể cả để thử, và không để pin 9 V chung hộp với đinh ốc hay chìa khóa. Thấy nóng, khói hay mùi khét thì ngắt nguồn trước, tìm lỗi sau. Đo dòng xong thì trả núm về V.",
-   "layout": "two-column-comparison",
-   "tone": "light",
-   "chapter": "Đi sâu hơn"
-  },
-  {
-   "title": "Nguồn: 15 tài liệu và 2 ảnh",
-   "section": "Nguồn tham khảo",
-   "sources": [
-    "S1",
-    "S2",
-    "S3",
-    "S4",
-    "S5",
-    "S6",
-    "S7",
-    "S8",
-    "S9",
-    "S10",
-    "S11",
-    "S12",
-    "S13",
-    "S14",
-    "S15",
-    "S16",
-    "S17"
-   ],
-   "bullets": [
-    "S1: SparkFun, Voltage, Current, Resistance, and Ohm's Law",
-    "S2: SparkFun, What is a Circuit?",
-    "S3: SparkFun, How to Read a Schematic",
-    "S4: SparkFun, How to Use a Multimeter",
-    "S5: SparkFun, Series and Parallel Circuits",
-    "S6: SparkFun, Electric Power",
-    "S7: SparkFun, How to Use a Breadboard",
-    "S8: SparkFun, Resistors",
-    "S9: Wikipedia, Ground (electricity)",
-    "S10: Wikipedia, Nine-volt battery",
-    "S11: SparkFun, Light-Emitting Diodes (LEDs)",
-    "S12: SparkFun, Alternating Current (AC) vs. Direct Current (DC)",
-    "S13: Wikipedia, Mains electricity by country",
-    "S14: Wikipedia, Multimeter",
-    "S15: Wikipedia, Electrical injury",
-    "S16: Ảnh bo cắm 400 lỗ, oomlout, CC BY-SA 2.0, Wikimedia Commons",
-    "S17: Ảnh đồng hồ đo, André Karwath, CC BY-SA 2.5, Wikimedia Commons"
-   ],
-   "notes": "Mọi nguồn đều bấm mở được và đều miễn phí. Phần lớn kiến thức nền lấy từ loạt bài hướng dẫn của SparkFun, một hãng bán đồ điện tử cho người học, viết dễ hiểu và có nhiều hình. Muốn đọc tiếp, nên bắt đầu từ S1 về điện áp, dòng điện, điện trở, rồi S4 về đồng hồ đo. Các con số về pin, điện lưới và an toàn lấy từ Wikipedia, chỉ nên coi là mức chung. Hai ảnh thật dùng giấy phép mở, có ghi tên tác giả. Các số đo của Minh là ví dụ do bài tự tính, không phải kết quả thí nghiệm.",
-   "layout": "references",
-   "tone": "dark",
-   "chapter": "Nguồn tham khảo"
-  }
- ]
+  ]
 }

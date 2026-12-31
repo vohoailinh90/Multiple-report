@@ -1,0 +1,6 @@
+Q(26,5,0,'Tự kiểm tra: che bên phải, tự trả lời','','');
+R(1096,190,728,592,'#DDF3E4',{sh:8});R(1096,790,558,142,'#DDF3E4',{sh:8});
+[['Pin 6 V, điện trở 3.000 Ω:\ndòng điện bao nhiêu?','2 mA','6 : 3.000 = 0,002 A'],['Pin 6 V, hai con giống nhau\nmột hàng: điểm giữa?','3 V','chia đều cho hai con'],['Đo điện trở,\ncó cần nối pin không?','Không','phải ngắt nguồn'],['Đang đo dòng mà chạm\nhai que vào hai cực pin?','Ngắn mạch','cầu chì có thể đứt'],['Mạch đèn: A 9 V, B 9 V,\nC 0 V. Đứt ở đâu?','Điện trở','tới B, không qua C']].forEach(([a,b,c],i)=>{const y=190+i*150,m=y+68;R(96,y,968,136,W,{sh:8});SO(146,m,i+1,X[5]);Z(430,y+4,626,128,a,40);
+const s=i==1||i==3||i==0;Z(1120,y+4,i==3?290:220,128,b,i==3?46:52,U);Z(1120+(i==3?290:235),y+4,i==4?300:400,128,c,i==4?30:34);if(i&&i<4)L(1116,y-7,1804,y-7,'#A9D8BC',4);
+if(i==0){L(210,m,400,m,I,8);RZ(320,m,110)}if(i==1){L(200,m,410,m,I,8);RZ(250,m,76);RZ(362,m,76);ND(306,m,VO,14)}if(i==2){RT([200,m],[300,m]);PI(330,m-40,54,90,'')}
+if(i==3){MT(210,y+6,.28,'',1);PI(320,m-36,60,74,'');PL([246,y+107,246,y+123,350,y+123,350,y+108],DE,6);PL([225,y+107,225,y+114,302,y+114,302,y+9,350,y+9],DO,6)}if(i==4){L(200,m,410,m,I,8);RZ(322,m,64);[[212,'A'],[264,'B'],[384,'C']].forEach(([x,l])=>{ND(x,m,W,18);D(x-20,m-20,40,40,l,24)})}});

@@ -1,5 +1,6 @@
-S('PAGE',18,I,'CHƯƠNG 5 · THỰC HÀNH',X,'Che nửa trái, bạn trả lời được mấy câu?','Trái: bảng nhớ nhanh. Phải: năm câu hỏi, có số trang để lật lại. Đáp án đầy đủ ở ghi chú trang này.','Nguồn: [S2][S3][S4][S5]',{k:1});
-const a=[['bn','NPN','C → E · low-side','VBE ≈ 0,6–0,7 V'],['bp','PNP','E → C · high-side','Base thấp hơn E ~0,6 V'],['mn','Kênh N','D → S · low-side','VGS > Vth'],['mp','Kênh P','S → D · high-side','VGS âm, quá |Vth|'],['jn','JFET\nkênh N','thường dẫn khi VGS = 0','VGS ngược: bóp kênh']];
-const q=[['NPN silicon bắt đầu dẫn khi giữa Base và Emitter có gì?','6'],['NPN có β = 200, IB = 0,5 mA: IC và IE bằng bao nhiêu?','7'],['N-MOSFET low-side: tải nối ở đâu, Gate cần gì?','10'],['Bật P-MOSFET high-side: Gate ở mức nào so với Source?','11'],['VGS = 0: vì sao JFET dẫn, MOSFET tăng cường thì không?','9, 13']];
-a.forEach(([k,n,d,b],i)=>{const y=226+i*143;R(96,y,716,131,W,{s:W});SY(k,176,y+66,46);T(236,y,170,131,n,i>3?32:36,k[0]=='b'?Q:F,{f:1});T(410,y+14,394,52,d,31,I,{b:1});T(410,y+66,394,50,b,31)});
-q.forEach(([t,g],i)=>{const y=226+i*143;R(852,y,972,131,'#1C444B',{s:'#B9D3D1',w:3});E(876,y+30,72,72,Y);T(876,y+30,72,72,''+(i+1),40,I,{f:1,c:1});T(972,y+8,640,115,t,32,W,{b:1});B(1636,y+38,168,56,X,'trang '+g,i>3?22:28,W,{s:W,w:3,r:28})});
+Q(18,4,1,'Khi hỏng, van hay kẹt mở hoặc kẹt khóa','','[S10]');
+[0,1].forEach(i=>{const x=96+i*880;R(x,190,848,742,W,{r:28,sh:0});R(x,190,848,96,i?X[5]:X[4],{r:28});T(x,192,848,92,i?'Kẹt khóa':'Kẹt mở',60,W,{f:1,c:1});
+BO(x+36,320,230,i?'BẬT':'TẮT!',1);PL([x+266,400,x+330,400],O,12);V(x+400,520,58,{n:1.4,m:2.6,off:i});X2(x+400,408,30,12);MB(x+640,504,130,!i);
+if(!i)for(let j=0;j<5;j++)E(x+474+j*62,692+(j%2)*8,80,26,NU,{w:3});LU(x+470,712,340,i);
+Z(x+40,620,410,120,i?'Bị đứt: điện\nkhông qua được':'Bị chập: điện\nchạy qua mãi',44);
+B(x+40,800,768,104,i?GY:'#FFD5CE',i?'Máy bơm không chạy':'Máy bơm không chịu tắt',50)});

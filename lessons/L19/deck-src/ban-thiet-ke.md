@@ -1,30 +1,37 @@
-# L19: bản thiết kế sơ đồ khối
+# L19: bản thiết kế (bìa + 26 slide)
 
-**Hình xuyên suốt:** cái van trên đường ống. Tay van cam nhỏ (Base/Gate) điều khiển dòng lớn đi từ ống xanh dương (Collector/Drain) sang ống xanh lục (Emitter/Source). Van nhỏ chạy theo tiến độ ở chân trang.
+**Hình xuyên suốt:** cái van trên ống nước, đứng giữa bo mạch (ra lệnh) và máy bơm (cần dòng lớn) trong máy tưới rau của Minh. Van nhỏ chạy theo tiến độ ở chân trang.
 
-**Màu chân (chỉ dùng cho chân):** cam `#F47B20`, xanh dương `#1F5FE0` (cũng là dòng chính), xanh lục `#0A7F57`.
-**Màu chương:** LÀM QUEN `#FFD23F` (vàng cũng là màu nhấn "bật"), BJT `#6B3FC9`, FET `#C2185B`, SO SÁNH `#55606B`, THỰC HÀNH `#7A4F35`. Nền tối và mực `#0C2B30`, trạng thái tắt `#CFD8DA`.
+**Màu chân, giữ suốt deck:** cam `#F47B20` điều khiển và đường ra hiệu; xanh dương `#1F5FE0` vào và đường lớn; xanh lục `#0A7F57` ra.
+**Màu chương:** Cái van `#6B3FC9`, Vật liệu và kích thước `#7A4F35`, Điều khiển `#4CC9C0`, Hư hỏng `#B3261E`, Ôn lại `#55606B`. Nền tối `#12303A`; vàng `#FFD23F` nhấn mạnh; đỏ `#D42A20` khóa, sai, vượt mức; hồng `#B0246E` chỉ cho đi-ốt.
 
-| Trang | Ý | Hình | Rút khỏi slide (đưa vào ghi chú) |
+| Trang | Mục | Ý | Hình |
 |---|---|---|---|
-| 1 | Bìa | van lớn, ba khối nhớ | |
-| 2 | Mục lục | ống góp năm nhánh van | |
-| 3 | Vặn nhẹ, dòng lớn đổi theo | van có tên chân; sóng nhỏ thành sóng lớn, xung nhỏ thành xung lớn | |
-| 4 | Hai họ | cây rẽ nhánh sáu ký hiệu | loại suy giảm |
-| 5 | Vỏ không cho biết chân | ba ảnh có nhãn chỉ vào, hai linh kiện với chân tô màu | tản nhiệt nối điện |
-| 6 | NPN | ảnh, ký hiệu, cột VBE có vạch 0,6 V, van mở/đóng | |
-| 7 | Dòng NPN | mạch, 1 ô cam so với 100 ô xanh đúng tỷ lệ | diode bảo vệ relay |
-| 8 | PNP | soi gương NPN, cột 12 V và 5 V đúng tỷ lệ | |
-| 9 | MOSFET N | khe oxit; ống Drain–Source rộng dần theo VGS | dòng nạp xả, lớp đảo |
-| 10 | Low-side | hai mạch tắt/bật, số 1-2-3 chỉ vào linh kiện | RDS(on) khi bật |
-| 11 | MOSFET P | mạch high-side, thang độ cao điện áp Gate | |
-| 12 | Cấu trúc | hai lát cắt, hạt bị kéo lên thành cầu | |
-| 13 | JFET | ống bị lớp nghèo bóp ba nấc | công dụng JFET |
-| 14 | BJT và MOSFET | bảng hai bên một trục, mỗi ô một hình nhỏ | giải thích tổn hao |
-| 15 | Bốn ký hiệu | ma trận 2x2: cột N lên, cột P xuống | |
-| 16 | Đo kiểm | đồng hồ, que đo, hai diode, bảng kết quả | |
-| 17 | Ứng dụng | 1 van, 2 van, 4 van, bo ECU | Darlington, bám Emitter, vi xử lý |
-| 18 | Tự kiểm tra | bảng nhớ bên trái, năm câu hỏi kèm số trang | đáp án |
-| 19 | Nguồn | 10 nguồn kiến thức, 8 ảnh, 18 liên kết | |
+| 1 | bìa | Hạt đậu bật được máy bơm? | bo, van, máy bơm tưới luống rau, Minh |
+| 2 | Tóm tắt | Mục lục | ống góp năm nhánh |
+| 3 | Tóm tắt | Bo ra lệnh, không đủ sức | nối thẳng và có van ở giữa |
+| 4 | Cái van ba chân | Ba chân | ảnh BC547 tô màu chân, cạnh cái van |
+| 5 | Cái van ba chân | Mở là chạy, khóa là dừng | hai bể nước |
+| 6 | Dùng để làm gì | Bật tắt, khuếch đại | xung; sóng nhỏ thành sóng lớn |
+| 7 | Dùng để làm gì | 92 tỉ | con chip ô 0 và 1 |
+| 8 | Làm bằng gì | Bán dẫn ở giữa | đồng, silicon, nhựa; hạt đỏ |
+| 9 | Làm bằng gì | Bánh mì kẹp | ba lớp, chặn và cho qua |
+| 10 | To nhỏ ra sao | 3, 5, 10 mm | ba con đúng tỷ lệ bề ngang; kính lúp |
+| 11 | To nhỏ ra sao | To thì mau nguội | hai ảnh thật |
+| 12 | Cách điều khiển | Hai đường điện | mạch đèn 2N3904 |
+| 13 | Cách điều khiển | 0 V và 5 V | hai trạng thái |
+| 14 | Cách điều khiển | 1 kéo 100 | 1 ô cam, 100 ô xanh |
+| 15 | MOSFET | 400 so với 200 mA | hai thanh đúng tỷ lệ, Minh hoảng |
+| 16 | MOSFET | Dòng hay điện áp | hai van, lớp cách điện, ảnh FQP30N06L |
+| 17 | MOSFET | Mạch bơm có đi-ốt | mạch, vạch đi-ốt về cực dương |
+| 18 | Hư hỏng | Kẹt mở, kẹt khóa | luống ngập, luống héo |
+| 19 | Hư hỏng | Quá nóng, điện áp vọt | nhiệt kế; cột 24 và 300 V đúng tỷ lệ |
+| 20 | Hư hỏng | Tĩnh điện, nối sai | tay phóng tia; 2N và BC ngược chân |
+| 21 | Đo thử | Gần 0 là chập | ba bước rẽ hai kết quả |
+| 22 | Điều cần nhớ | Sáu điều quanh cái van | van lớn |
+| 23 | Tự kiểm tra | Năm câu | câu hỏi trái, đáp án phải |
+| 24 | Đọc thêm | Tên tiếng Anh | bảng và hai ký hiệu |
+| 25 | Lưu ý | Pin thì được, 220 V thì không | pin, ổ điện, khói, nối thẳng |
+| 26, 27 | Nguồn | 15 nguồn; 4 ảnh | liên kết bấm được |
 
-Đối chiếu mục `##`: 3 (là gì), 4 (phân loại), 5 (hình dạng), 6-7 (NPN), 8 (PNP), 9-10 (MOSFET N), 11-12 (MOSFET P), 13 (JFET), 14 (so sánh), 15 (bảng ký hiệu), 16 (đo), 17 (ứng dụng), 18 (cheat sheet), 19 (nguồn).
+**Rút khỏi slide, còn trong bài:** 0,6 V và 4,4 mA, tỷ lệ pha 1 trên 100 triệu, PNP, kênh P, bảng đo NPN, low-side/high-side, JFET, CMOS, germani, hỏng vì già.

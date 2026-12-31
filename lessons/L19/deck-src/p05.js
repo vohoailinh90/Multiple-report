@@ -1,11 +1,7 @@
-S('PAGE',5,'#FFF6D6','CHƯƠNG 1 · LÀM QUEN',Y,'Nhìn vỏ chưa biết chân: phải đọc mã trên thân','Vỏ (package) là lớp thân bọc ngoài. Cùng một chức năng có thể nằm trong nhiều kiểu vỏ.','Nguồn: [S1][S8][S9][S10][S12][S13][S18]. Chân vẽ: nhìn từ mặt có chữ, trái sang phải',{cx:I});
-const c=(x,w,t)=>T(x,734,w,30,t,22,'#3E565A');
-M(96,226,640,506,'file_38NEWN723199A8FYDN50MF0T2R');M(776,226,250,506,'file_7KD2N9XRHX87RRK0MB8Y3E4W46');M(1066,226,758,506,'file_2E3SQK7AH9803T777RSYKC3VZ0');
-c(96,660,'Ảnh: Mister rf, CC BY-SA 3.0 [S12]');c(776,290,'A. Richter, Unsplash [S18]');c(1066,758,'Ảnh: CyrilB, CC BY-SA 3.0 [S13]');
-B(110,420,128,56,W,'SOT-23',26,I,{x:{}});L(150,476,140,630,I,6,{a:1});B(230,320,150,56,W,'TO-92',28);L(300,376,208,526,I,6,{a:1});
-B(790,250,222,56,W,'tai bắt tản nhiệt',24);
-B(1090,250,270,56,W,'D2PAK: dán',30);B(1470,660,330,56,W,'que diêm làm thước',28);
-B(790,650,222,66,W,'TO-220',30);B(430,664,146,52,W,'TO-126',26,I,{x:{}});B(600,664,120,52,W,'TO-3',26,I,{x:{}});
-const p=(x,l,a,b)=>{R(x,778,150,72,I,{r:12});for(const i of[0,1,2]){L(x+30+i*45,850,x+30+i*45,880,CL[l[i]],14);BG(x+30+i*45,908,l[i],20)}T(x+176,790,250,60,a,34,I,{b:1});T(x+176,846,270,80,b,28)};
-p(96,'EBC','2N3906','vỏ TO-92\nphát, gốc, thu');p(560,'GDS','IRLZ24N','vỏ TO-220\ncổng, máng, nguồn');
-B(1066,778,758,150,Y,'Mỗi mã một kiểu xếp chân: luôn mở datasheet (tờ thông số) của đúng mã đó',32,I,{sh:8});
+Q(5,1,0,'Van mở là điện chạy, van khóa là điện dừng','So sánh: bể nước là pin, nước là điện, van là transistor.','[S4]');
+[0,1].forEach(i=>{const x=96+i*880,f=i;R(x,220,848,484,W,{sh:8});T(x+300,236,520,66,f?'Van khóa':'Van mở',48,f?DO:U,{f:1,r:1});
+R(x+40,250,230,190,NU,{r:10});D(x+40,265,230,150,'Bể nước\n= pin',38);
+R(x+126,440,60,182,NU,{r:0});V(x+400,589,56,{n:3.1,m:3,off:f});MB(x+650,574,130,!f);D(x+290,640,220,56,f?'điện dừng':'điện chạy',38,f?DO:U)});
+B(96,736,540,196,'#DDEBFF','Điện áp: sức đẩy\nĐơn vị: vôn (V)',42,I,{sh:8});
+B(664,736,540,196,'#DDEBFF','Dòng điện: lượng chảy\nĐơn vị: ampe (A)\n1 A = 1.000 mA',40,I,{sh:8});
+B(1232,736,592,196,Y,'Pin hết thì bơm nghỉ:\ntransistor không\nsinh ra điện',42,I,{sh:8});

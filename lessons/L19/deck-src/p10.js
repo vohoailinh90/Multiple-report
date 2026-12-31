@@ -1,9 +1,11 @@
-S('PAGE',10,I,'CHƯƠNG 3 · FET',F,'N-MOSFET canh ở phía thấp, sát đất (low-side)','Source nối đất. Tải nằm giữa nguồn dương và Drain. ID: dòng chính, từ Drain sang Source.','Nguồn: [S3][S10]. Hai điện trở và chọn logic-level: thực hành thông dụng',{k:1});
-const m=(x,y,t)=>{E(x-22,y-22,44,44,Y,{w:4});T(x-22,y-22,44,44,t,26,I,{b:1,c:1})};
-[0,1].forEach(j=>{const p=96+j*556,x=p+330,y=606,s=132,n=x-164;R(p,226,532,706,j?'#FFF6D6':W,{s:W});
-L(n,y,n,y+165,I,5);R(n-18,y+50,36,84,W,{r:4});L(n,y+165,x+86,y+165,I,5);CK('mn',x,y,s,j);
-B(p+22,246,200,72,j?Y:GY,j?'BẬT':'TẮT',38);
-T(p+20,860,492,56,j?'VGS đủ cao, trên Vth: đèn sáng':'VGS thấp: chưa có kênh, đèn tối',29,I,{b:1,c:1});
-if(j){L(x+34,424,x+34,506,D,18,{a:1,z:44});T(x-66,436,62,54,'ID',34,I,{b:1,r:1})}
-m(x-218,y-58,'1');m(n-50,y+92,'2');m(p+34,y-40,'3')});
-[['1','Điện trở nhỏ ở Gate: hạn chế dòng nạp cổng'],['2','Điện trở kéo xuống: chân điều khiển để hở thì vẫn tắt'],['3','Vi điều khiển 3,3 V hoặc 5 V: chọn loại logic-level (bật hẳn ở VGS thấp)']].forEach(([n,t],i)=>{const y=226+i*242;R(1224,y,600,222,W,{s:W});m(1276,y+111,n);T(1326,y+14,476,194,t,34,I,{b:1})});
+Q(10,2,0,'Con rời đo bằng milimét, con trong chip vô hình','Bề ngang là số khoảng, vẽ đúng tỷ lệ với nhau. Dòng tối đa là số của một con cụ thể.','[S3], [S6], [S7], [S8]');
+R(96,220,1288,712,W,{sh:8});
+const m=(x,w,t,n,a)=>{L(x,640,x+w,640,I,6);for(const i of[0,w])L(x+i,624,x+i,656,I,6);D(x+w/2-130,662,260,64,t,48);D(x+w/2-170,726,340,54,n,38);B(x+w/2-120,796,240,72,Y,a,42,I,{r:36})};
+for(const i of[14,82])R(226+i,570,24,30,GY,{r:0,w:4});R(255,520,24,30,GY,{r:0,w:4});R(206,540,120,48,DE,{r:8});
+for(const i of[40,100,160])R(556+i-9,560,18,60,GY,{r:0,w:4});R(556,370,200,190,DE,{r:18});D(556,400,200,120,'2N3904',38,W);
+for(const i of[90,200,310])R(906+i-14,560,28,60,GY,{r:0,w:4});R(906,250,400,130,'#B8C2C6',{r:6});E(1066,275,80,80,W);R(906,380,400,190,DE,{r:8});D(906,400,400,150,'có tấm kim loại',38,W);
+m(206,120,'3 mm','Loại dán','200 mA');m(556,200,'5 mm','Loại cắm chân','200 mA');m(906,400,'10 mm','Loại lớn','32 A');
+D(860,872,500,48,'khi vỏ giữ mát ở 25 °C',32);
+R(1424,220,400,712,DK,{sh:8});T(1424,236,400,70,'Trong chip',48,W,{f:1,c:1});
+L(1710,530,1770,600,W,26);E(1494,320,250,250,NU,{s:W,w:12});for(let i=0;i<4;i++)for(let j=0;j<3;j++)R(1540+i*42,392+j*42,30,30,DE,{s:0,r:4});
+D(1434,630,380,280,'Phải xếp khoảng\n20.000 cái\nnối nhau mới dài\n1 mm',40,W);

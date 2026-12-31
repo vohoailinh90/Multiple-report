@@ -1,4 +1,11 @@
-S('PAGE',19,I,'NGUỒN THAM KHẢO',Z,'Nguồn: mười trang để đọc, tám ảnh để đối chiếu','Bấm vào tên để mở trang gốc và tự kiểm lại.','',{k:1});
-const a=[["~Transistor","~Transistor"],["~Bipolar junction transistor","~Bipolar_junction_transistor"],["~MOSFET","~MOSFET"],["~JFET","~JFET"],["SparkFun, Transistors (tutorial)","https://learn.sparkfun.com/tutorials/transistors"],["~CMOS","~CMOS"],["~Electronic control unit","~Electronic_control_unit"],["~Small-outline transistor","~Small-outline_transistor"],["~TO-220","~TO-220"],["~Power MOSFET","~Power_MOSFET"],["Suyash Dwivedi, BC547, CC BY-SA 4.0","^BC547_Transistor_-_01.jpg"],["Mister rf, bốn vỏ và 2N3906, CC BY-SA 3.0","^Transistorer_%28cropped%29.jpg"],["CyrilB, D2PAK, CC BY-SA 3.0 hoặc GFDL","^D2PAK.JPG"],["Retired electrician, IRFI9540, CC0","^IRFI9540_MOS_transistor_02.jpg"],["Retired electrician, IRFIBC30, CC0","^IRFIBC30_MOS_transistor_01.jpg"],["Euler666, JFET K170, CC BY-SA 3.0","^Encapsulado_JFET.jpg"],["Raimond Spekking, bo Renault, CC BY-SA 4.0","^Renault_8200607915_-_main_controller_-_On_Semiconductor_BH-16-7382.jpg"],["Axel Richter, FQP30N06L, Unsplash License","https://unsplash.com/photos/w03bBxjXWvk"]];
-for(const [x,w,t] of[[96,800,'Kiến thức'],[936,888,'Ảnh thật']]){R(x,226,w,706,W,{s:W});R(x,226,w,72,GY,{s:W});T(x+30,226,w-60,72,t,38,I,{f:1})}
-a.forEach(([t,u],i)=>{const j=i>9,y=j?312+(i-10)*76:312+i*61;H(j?966:126,y,j?830:740,j?70:56,`<a href="${u.replace('~','https://en.wikipedia.org/wiki/').replace('^','https://commons.wikimedia.org/wiki/File:')}" style="color:#1F5FE0;text-decoration:underline">[S${i+1}] ${t.replace('~','Wikipedia, ')}</a>`,30,D)});
+Q(19,4,0,'Hai kiểu hỏng từ dòng điện: quá nóng, điện áp vọt','','[S6], [S11]');
+const h=(x,n,t,a,b)=>{R(x,190,848,742,W,{sh:8});SO(x+56,240,n,X[4]);T(x+104,200,700,80,t,54,X[4],{f:1});
+R(x+24,570,800,164,'#FFF1C9',{w:4});T(x+48,570,220,164,'Dấu\nhiệu',42,'#8A4B00',{f:1});Z(x+230,576,580,152,a,40);
+R(x+24,752,800,164,'#DDF3E4',{w:4});T(x+48,752,220,164,'Cách\ntránh',42,U,{f:1});Z(x+230,758,580,152,b,40)};
+h(96,1,'Quá nóng','rất nóng, mùi khét,\nvỏ nứt','chọn con chịu dòng lớn\nhơn hẳn mức cần dùng,\ngắn miếng tản nhiệt');
+h(976,2,'Điện áp vọt','chạy tốt vài lần,\nrồi hỏng lúc tắt','mắc đi-ốt song song\nvới động cơ, đúng chiều');
+KH(240,338,24);TO(240,356,108,[BL,O,U]);PL([222,358,244,386,228,408,248,444],Y,6);
+R(430,300,44,190,W,{r:22});R(430,350,44,140,DO,{r:22});E(412,470,80,80,DO);L(480,350,530,350,I,7);
+Z(540,300,402,220,'150 °C: bên trong\n2N3904 không được\nnóng hơn mức này',36);
+MB(1120,440,140,0);R(1300,528,110,20,BL,{r:0,w:4});D(1270,470,170,56,'24 V',42,BL);R(1500,298,110,250,DO,{r:0,w:4});
+Z(1624,300,196,150,'khoảng\n300 V\nlúc ngắt',38,DO);Z(1624,456,196,80,'số của một\nphép đo',28);

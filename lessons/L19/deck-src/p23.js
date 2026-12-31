@@ -1,0 +1,4 @@
+Q(23,5,0,'Tự kiểm tra: che bên phải, tự trả lời','','[S4], [S6], [S11]');
+R(1000,184,824,756,'#DDF3E4',{sh:8});
+[['Pin hết điện, bơm\nchạy không?','Không. Van không sinh ra điện.'],['Động cơ cần 1 A.\nDùng 2N3904 được không?','Không. Chỉ chịu 0,2 A.'],['Vì sao cần điện trở ở\nchân điều khiển?','Để dòng vào không quá lớn.'],['Đã ra lệnh tắt,\nbơm vẫn chạy. Vì sao?','Có thể van kẹt mở.'],['Vì sao mắc đi-ốt\ncạnh động cơ?','Để cú vọt điện áp không\nlàm hỏng transistor.']].forEach(([q,a],i)=>{const y=184+i*152;R(96,y,880,140,W);SO(150,y+70,i+1,X[5]);Z(326,y+8,640,124,q,42);Z(1030,y+8,780,124,a,42,'#075C40');if(i)L(1020,y-6,1804,y-6,'#9CCBB2',4);
+if(i==0){R(200,y+42,96,56,'#F3E3A0',{r:8});R(296,y+58,12,24,GY,{r:3});R(208,y+50,16,40,DO,{s:0,r:3})}if(i==1)MB(252,y+84,62,0);if(i==2)RS(252,y+70,100);if(i==3)V(252,y+86,26,{n:.9,m:.9});if(i==4){L(200,y+70,304,y+70,I,8);R(214,y+46,76,48,DE,{r:6});R(270,y+46,12,48,W,{r:0,w:3})}});

@@ -1,10 +1,7 @@
-S('PAGE',13,'#FCE4EE','CHƯƠNG 3 · FET',F,'JFET mở sẵn: muốn bớt dòng thì bóp ống','Gate là một mối nối p–n. Phân cực ngược (kênh N: Gate âm hơn Source) làm lớp nghèo phình ra.','Nguồn: [S4][S16]. Bóp ống nước là phép so sánh; hình không theo tỷ lệ');
-M(96,226,330,440,'file_6YDDJ01SB69GZR12Z0K601NSYD');T(96,670,330,60,'Vỏ TO-92, chữ K170. Ảnh:\nEuler666, CC BY-SA 3.0 [S16]',22,'#3E565A',{t:1});
-R(96,744,330,188,I,{r:20});T(116,752,290,172,'Không cần dòng phân cực. Trở kháng vào lớn, có tài liệu nêu cỡ 10¹⁰ Ω',28,W,{b:1});
-R(456,226,400,706,W,{sh:8});T(476,240,360,56,'Kênh N',40,F,{f:1,c:1});SY('jn',684,500,138,24);
-T(476,780,360,130,'Mũi tên ở Gate\nchỉ vào kênh',34,I,{b:1,c:1});
-[['VGS = 0','DẪN sẵn, ống mở rộng',0,34],['Gate phân cực ngược','Kênh hẹp lại, dòng GIẢM',52,12],['Đến điện áp thắt kênh (pinch-off)','Dòng NGỪNG',84,0]].forEach(([a,b,h,w],i)=>{const x=896,y=226+i*242;
-T(x,y,928,50,a+'  →  '+b,33,I,{b:1});R(x,y+56,170,150,D,{r:0});R(x+758,y+56,170,150,U,{r:0});R(x+168,y+56,592,150,i>1?GY:'#BBD0FA',{r:0});
-T(x,y+56,170,150,'Drain',34,W,{b:1,c:1});T(x+758,y+56,170,150,'Source',34,W,{b:1,c:1});
-const z=h?h:16;R(x+264,y+56,400,z*.88,O,{r:h?30:4});R(x+264,y+206-z*.88,400,z*.88,O,{r:h?30:4});if(h)T(x+264,y+58,400,z*.8,'lớp nghèo',i>1?34:28,I,{b:1,c:1});
-if(w)L(x+190,y+131,x+710,y+131,D,w,{a:1,z:w*1.6+20})});
+Q(13,3,1,'Bo mạch ra 5 V thì van mở, đèn sáng','Cùng một mạch, hai trạng thái. Hình vẽ gọn, không vẽ điện trở. + và − là hai cực của pin.','[S4]');
+[0,1].forEach(i=>{const x=96+i*880;R(x,220,848,560,W,{r:28,s:i?Y:W,w:i?10:5});
+T(x+440,240,380,150,i?'5 V':'0 V',120,i?U:DO,{f:1,r:1});
+BO(x+36,250,270,i?'BẬT':'TẮT');PL([x+306,344,x+400,344,x+400,494],i?O:GY,16);if(i)for(const [a,b] of[[340,344],[388,344],[400,390],[400,440]])E(x+a-11,b-11,22,22,Y,{w:4});
+LP(x+158,612,48,i);L(x+206,612,x+234,612,I,12);V(x+400,612,62,{n:2,m:3,off:!i});AR(x+626,612,x+690,612,i?U:GY,14);D(x+712,566,60,92,'−',64);D(x+12,572,50,76,'+',60);L(x+64,612,x+108,612,I,12);
+D(x+240,698,560,60,i?'van mở, đèn sáng':'van khóa, đèn tắt',44,i?U:DO)});
+B(96,816,1560,116,O,'Loại NPN: một dòng nhỏ chảy vào chân điều khiển thì van mở',46,I,{s:W});

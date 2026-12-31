@@ -1,0 +1,61 @@
+{
+  "id": "F17",
+  "title": "Đọc ca bệnh của Freud: trò truyền tin",
+  "topic": "khac",
+  "sections": [
+    "Tóm tắt",
+    "Kể: câu chuyện đã qua mấy tay",
+    "Đoán: khi người nghe mớm lời",
+    "Thiếu: tiếng ai không có mặt",
+    "Thử với một câu chuyện khác",
+    "Cách đọc này đứng vững tới đâu",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.gutenberg.org/ebooks/79893.html.images",
+    "https://web.english.upenn.edu/~cavitch/pdf-library/Blum_Little_Hans.pdf",
+    "https://news.cornell.edu/stories/1997/09/experts-cant-tell-difference-between-false-and-true-accounts-cornell-study-shows",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2913698/",
+    "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/protection-of-research-participants.html"
+  ],
+  "key_terms": [
+    "mớm lời",
+    "quyền diễn giải",
+    "Kể",
+    "Đoán",
+    "Thiếu"
+  ],
+  "min_words": 2000,
+  "max_words": 3500,
+  "min_citations": 15,
+  "min_independent_sources": 6,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Kể: câu chuyện đã qua mấy tay",
+    "Đoán: khi người nghe mớm lời",
+    "Thiếu: tiếng ai không có mặt",
+    "Thử với một câu chuyện khác",
+    "Những hiểu lầm thường gặp",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "language": "vi",
+  "slides": {
+    "min": 22,
+    "max": 28
+  }
+}

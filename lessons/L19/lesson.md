@@ -10,7 +10,7 @@ date: 2026-12-31
 
 Một linh kiện nhỏ bằng hạt đậu làm sao bật được cả cái máy bơm?
 
-Minh làm máy tưới rau tự động cho bà. Minh có một bo mạch nhỏ biết hẹn giờ và một máy bơm mini chạy pin. Đến giờ tưới, bo mạch phát tín hiệu "bật".
+Minh làm máy tưới rau tự động cho bà. Minh có một bo mạch nhỏ biết hẹn giờ và một máy bơm mini chạy pin 6 V. Đến giờ tưới, bo mạch phát tín hiệu "bật".
 
 Minh nối thẳng máy bơm vào bo mạch. Máy bơm không quay. Bo mạch giống người ra lệnh: nó biết lúc nào cần bơm, nhưng không đủ sức kéo máy bơm.
 
@@ -65,9 +65,9 @@ Dây đồng luôn cho điện chạy qua. Nhựa thì chặn điện lại. Ch�
 
 Silicon là nguyên tố có trong cát. Trong môn Hóa, nó còn có tên là silic. Người ta phải làm cho nó rất tinh khiết rồi mới dùng [S1].
 
-**Thêm một chút "gia vị".** Silicon tinh khiết dẫn điện kém. Người ta pha vào một lượng cực nhỏ chất khác để chỉnh khả năng dẫn điện. Có khi 100 triệu nguyên tử mới có một nguyên tử lạ [S5].
+**Thêm một chút "gia vị".** Silicon tinh khiết dẫn điện kém. Người ta pha vào một lượng cực nhỏ chất khác để chỉnh khả năng dẫn điện [S5].
 
-**Xếp như bánh mì kẹp.** Con transistor đầu tiên của Minh có ba lớp silicon, mỗi lớp pha một kiểu. Lớp giữa rất mỏng và nối với chân điều khiển [S2]. Bình thường, lớp giữa chặn dòng điện. Có tín hiệu, nó để dòng điện đi qua. Vậy lớp giữa chính là lá van.
+**Xếp như bánh mì kẹp.** Con transistor ông thợ đưa có ba lớp silicon, mỗi lớp pha một kiểu. Lớp giữa rất mỏng và nối với chân điều khiển [S2]. Bình thường, lớp giữa chặn dòng điện. Có tín hiệu, nó để dòng điện đi qua. Vậy lớp giữa chính là lá van.
 
 **Còn phần ta nhìn thấy?**
 
@@ -87,7 +87,7 @@ Transistor rời dài từ vài milimét tới vài xentimét. Transistor trong 
 
 Mỗi dòng là số của một con cụ thể, không phải của mọi con cùng cỡ. Điều cần nhớ: **con lớn thường chịu được dòng lớn hơn**.
 
-**Vì sao phải to?** Vì nhiệt. Dòng điện chạy qua làm transistor nóng lên. Con lớn có tấm kim loại, bắt được vào miếng nhôm tản nhiệt, nên thoát nhiệt nhanh hơn [S13]. Con số 32 A chỉ đúng khi vỏ được giữ mát ở 25 °C [S8]. Để trần thì phải dùng ít hơn nhiều.
+**Vì sao phải to?** Vì nhiệt. Dòng điện chạy qua làm transistor nóng lên. Con lớn có tấm kim loại, bắt được vào miếng nhôm tản nhiệt, nên thoát nhiệt nhanh hơn [S13]. Con số 32 A chỉ đúng khi vỏ được giữ mát ở 25 °C [S8]. Không gắn miếng tản nhiệt thì phải dùng ít hơn nhiều.
 
 **Còn trong chip?** Bộ phận chính của mỗi transistor chỉ dài vài chục nanomét [S3]. Nó nhỏ đến mức phải xếp khoảng 20.000 cái nối nhau mới dài 1 mm.
 
@@ -95,33 +95,33 @@ Mỗi dòng là số của một con cụ thể, không phải của mọi con c
 
 ## Cách điều khiển
 
-Muốn mở van, ta đưa một tín hiệu điện nhỏ vào chân điều khiển.
+Muốn mở van, ta cho một dòng điện nhỏ chảy vào chân điều khiển.
 
-Minh thử trước với một bóng đèn LED nhỏ. Con transistor thuộc loại **NPN**, mã 2N3904. Minh nối mạch như sau:
+Minh thử trước với một bóng đèn LED nhỏ. Con transistor thuộc loại **NPN**, mã 2N3904. Mạch có hai đường điện:
 
-1. Từ cực dương của pin, dây tới đèn. Đèn có sẵn điện trở bảo vệ. Từ đèn, dây tới **chân vào**.
-2. **Chân ra** nối về cực âm của pin.
-3. Chân tín hiệu của bo mạch đi qua một điện trở, rồi tới **chân điều khiển**.
-4. Cực âm của bo mạch cũng nối về cực âm của pin.
+- **Đường lớn:** cực dương của pin → đèn → chân vào → chân ra → cực âm của pin.
+- **Đường ra hiệu:** bo mạch → điện trở → chân điều khiển.
+
+Đèn của Minh có sẵn điện trở bảo vệ. Cực âm của bo mạch cũng nối về cực âm của pin.
 
 Bây giờ xem cái van chạy:
 
 - **Bo mạch đưa ra 0 V.** Chưa ai chạm vào tay van. Van khóa, đèn tắt.
-- **Bo mạch đưa ra 5 V.** Điện áp ở chân điều khiển lên tới khoảng 0,6 V thì van bắt đầu mở [S4]. Đèn sáng.
+- **Bo mạch đưa ra 5 V.** Một dòng điện nhỏ chảy vào chân điều khiển. Van mở, đèn sáng [S4].
 
 **Nhỏ và lớn hơn nhau bao nhiêu?** Thường khoảng 100 lần. Ví dụ, 1 mA vào chân điều khiển có thể mở đường cho 100 mA chạy qua van. Con số này thay đổi theo từng con [S4].
 
-**Vì sao phải có điện trở?** Chân điều khiển chỉ cần khoảng 0,6 V, mà bo mạch đưa tới 5 V. Không có gì cản lại thì dòng vào quá lớn, transistor có thể cháy [S4]. Minh dùng điện trở 1.000 Ω.
+**Vì sao phải có điện trở?** Điện trở cản bớt dòng điện vào chân điều khiển. Thiếu nó, dòng vào quá lớn, transistor có thể cháy [S4]. Minh dùng loại 1.000 Ω.
 
 ## Khi cần dòng lớn: MOSFET
 
-**MOSFET** là loại transistor mở bằng điện áp, rất hợp với máy bơm và động cơ.
+Máy bơm cần dòng điện lớn, nên Minh phải đổi sang một loại transistor khác.
 
-Đèn đã sáng. Minh vui quá, tháo đèn ra và lắp máy bơm vào đúng chỗ ấy. Bơm quay được vài giây. Con transistor nóng rẫy, có mùi khét, rồi hỏng.
+Đèn đã sáng. Minh vui quá, tháo đèn ra và lắp máy bơm vào đúng chỗ ấy. Bơm chỉ quay ì ạch. Con transistor nóng rẫy, có mùi khét, rồi hỏng.
 
 Máy bơm của Minh cần 400 mA. Con 2N3904 chỉ chịu được tối đa 200 mA [S6]. Van nhỏ mà bắt chịu dòng lớn thì hỏng.
 
-Ông thợ đưa cho Minh con khác, to hơn, có tấm kim loại. Đó là một MOSFET, mã FQP30N06L. Nó vẫn có ba chân: điều khiển, vào, ra.
+Ông thợ đưa cho Minh con khác, to hơn, có tấm kim loại. Đó là một **MOSFET**, mã FQP30N06L. Nó vẫn có ba chân: điều khiển, vào, ra.
 
 **Khác nhau ở cách mở.** Con cũ cần một dòng điện nhỏ chảy vào chân điều khiển. Ở MOSFET, chân này được ngăn với bên trong bằng một lớp cách điện rất mỏng [S3]. Khi đứng yên, gần như không có dòng nào chảy vào đó. Chỉ cần đặt điện áp lên là van mở.
 
@@ -130,14 +130,6 @@ Máy bơm của Minh cần 400 mA. Con 2N3904 chỉ chịu được tối đa 20
 Minh lắp con mới, để nguyên điện trở ở chân điều khiển. Theo lời ông thợ, Minh thêm một linh kiện nhỏ cạnh máy bơm. Bơm chạy êm. Phần sau sẽ nói linh kiện ấy để làm gì.
 
 MOSFET là loại transistor được dùng nhiều nhất [S1].
-
-Trên datasheet, ba chân có tên tiếng Anh. Khi cần tra thì xem bảng này, không phải học thuộc:
-
-| Việc | NPN | MOSFET |
-|---|---|---|
-| Điều khiển | Base | Gate |
-| Vào | Collector | Drain |
-| Ra | Emitter | Source |
 
 ## Những hư hỏng thường gặp
 
@@ -153,7 +145,7 @@ Khi hỏng, cái van hay bị kẹt theo một trong hai kiểu [S10]:
 - Dấu hiệu: rất nóng, mùi khét, vỏ nứt.
 - Cách tránh: chọn con chịu được dòng lớn hơn hẳn mức cần dùng. Gắn miếng tản nhiệt nếu nó nóng.
 
-**2. Điện áp vọt lên khi tắt động cơ.** Máy bơm có cuộn dây bên trong. Khi ngắt điện đột ngột, cuộn dây sinh ra một cú vọt điện áp. Có phép đo với cuộn dây chạy nguồn 24 V cho thấy cú vọt tới khoảng 300 V [S11]. Transistor có thể bị đánh thủng.
+**2. Điện áp vọt lên khi tắt động cơ.** Máy bơm có cuộn dây bên trong. Khi ngắt điện đột ngột, cuộn dây sinh ra một cú vọt điện áp. Trong một phép đo, nguồn chỉ 24 V mà cú vọt lên tới khoảng 300 V [S11]. Transistor có thể bị đánh thủng.
 
 - Dấu hiệu: chạy tốt vài lần, rồi hỏng lúc tắt.
 - Cách tránh: mắc một **đi-ốt** song song với động cơ, đúng chiều. Linh kiện này chỉ cho điện đi một chiều. Nó mở lối cho cú vọt chạy vòng rồi tắt dần [S11]. Đó là thứ ông thợ dặn lắp thêm.
@@ -178,7 +170,7 @@ Minh lấy con 2N3904 bị cháy ra thử. Bạn cũng có thể làm theo ba b�
 2. Vặn đồng hồ đo điện sang nấc đi-ốt.
 3. Chạm hai que vào **chân vào** và **chân ra**, rồi đổi chỗ hai que.
 
-Van đang khóa, nên con còn tốt không cho điện qua chiều nào. Nhiều đồng hồ hiện chữ "OL".
+Con còn tốt không cho điện qua chiều nào. Đồng hồ thường hiện "OL", nghĩa là điện không qua được.
 
 Đồng hồ của Minh hiện gần 0. Điện chạy thẳng qua dù chưa ai mở van. Con này đã chập, phải bỏ đi.
 
@@ -215,9 +207,17 @@ Nếu chỉ nhớ một câu, hãy nhớ câu này: **transistor là cái van, t
 
 Phần này dành cho người muốn đi sâu. Bỏ qua vẫn hiểu bài.
 
+**Tên tiếng Anh của ba chân.** Datasheet dùng các tên này:
+
+| Việc | NPN | MOSFET |
+|---|---|---|
+| Điều khiển | Base | Gate |
+| Vào | Collector | Drain |
+| Ra | Emitter | Source |
+
 **Chiều dòng điện.** Bài dùng chiều quy ước: đi từ cực dương sang cực âm. Electron thật ra chạy theo chiều ngược lại.
 
-**Hai kiểu "gia vị".** Pha phốt pho thì silicon có thêm electron tự do, gọi là loại N. Pha bo thì silicon có chỗ thiếu electron, gọi là loại P [S2]. Con NPN xếp theo thứ tự N, P, N.
+**Hai kiểu "gia vị".** Pha phốt pho thì silicon có thêm electron tự do, gọi là loại N. Pha bo thì silicon có chỗ thiếu electron, gọi là loại P [S2]. Khi pha ít, cứ khoảng 100 triệu nguyên tử mới có một nguyên tử lạ [S5]. Con NPN xếp theo thứ tự N, P, N.
 
 **Họ hàng nhà transistor.** NPN và PNP thuộc họ **BJT**. PNP mở ngược với NPN: kéo Base xuống thấp thì nó mới mở [S4]. MOSFET thuộc họ khác, tên là FET.
 
@@ -225,7 +225,7 @@ Phần này dành cho người muốn đi sâu. Bỏ qua vẫn hiểu bài.
 
 **Thứ tự chân.** Nhìn vào mặt phẳng của vỏ TO-92, loại 2N thường xếp Emitter, Base, Collector. Nhiều loại BC lại xếp Collector, Base, Emitter [S12].
 
-**Tính điện trở ở Base.** Điện trở chịu phần điện áp còn lại: 5 − 0,6 = 4,4 V. Chia cho 1.000 Ω, dòng vào Base là 4,4 mA.
+**Tính điện trở ở Base.** Base cao hơn Emitter khoảng 0,6 V thì NPN bắt đầu mở [S4]. Bo mạch đưa ra 5 V. Điện trở chịu phần điện áp còn lại: 5 − 0,6 = 4,4 V. Chia cho 1.000 Ω, dòng vào Base là 4,4 mA. Chừng ấy đủ cho đèn LED, nhưng quá ít cho máy bơm. Vì thế máy bơm quay ì ạch, và transistor nóng lên vì chỉ mở một phần.
 
 **Kiểm tra NPN đầy đủ.** Ở nấc đi-ốt, NPN trông giống hai đi-ốt ghép lại [S4].
 

@@ -209,6 +209,7 @@ Phần này dành cho ai muốn đi sâu. Bỏ qua cũng không sao.
 
 - [Libido, Eros và xung năng chết theo Freud: gắn lại và gỡ ra](../F11/lesson.md)
 - [Chuyển cảm và phản chuyển cảm theo Freud: tấm ảnh cũ trên gương mặt mới](../F12/lesson.md)
+- [Freud và trị liệu tâm lý ngày nay: gốc cũ, cành mới](../F14/lesson.md)
 
 ## Lưu ý
 

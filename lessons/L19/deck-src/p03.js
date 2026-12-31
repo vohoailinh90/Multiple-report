@@ -1,4 +1,4 @@
-Q(3,1,0,'Bo mạch ra lệnh, nhưng không đủ sức','Minh làm máy tưới rau cho bà. Câu chuyện và các con số của Minh là ví dụ.');
+Q(3,1,0,'Bo mạch ra lệnh, nhưng không đủ sức','Minh làm máy tưới rau cho bà. Chuyện và các con số là ví dụ. Hình rút gọn, chưa vẽ đủ dây.');
 R(96,220,1728,290,W,{sh:8});R(96,540,1728,392,'#E4F6D8',{sh:8});
 SO(150,272,1,DO);Z(196,240,300,64,'Nối thẳng',42,DO);
 BO(500,262,280,'Bơm đi!',1);L(780,390,1010,390,I,10);X2(890,390,44);MB(1110,400,150);

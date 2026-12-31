@@ -1,4 +1,4 @@
-Q(16,3,0,'NPN cần dòng chảy vào, MOSFET chỉ cần điện áp','Ông thợ đưa con to hơn: một MOSFET, mã FQP30N06L. Loại này được dùng nhiều nhất.','[S1], [S3], [S4], [S8]. Ảnh: Axel Richter, Unsplash [S18]');
+Q(16,3,0,'NPN cần dòng chảy vào, MOSFET chỉ cần điện áp','Minh đổi sang con to hơn: một MOSFET. Loại này được dùng nhiều nhất.','[S1], [S3], [S4], [S8]. Ảnh: Axel Richter, Unsplash [S18]');
 R(96,220,700,712,W,{sh:8});R(836,220,988,712,'#FFF3C4',{sh:8});
 T(130,232,500,80,'NPN',60,'#A84300',{f:1});T(870,232,600,80,'MOSFET',60,'#0B5F5A',{f:1});
 for(let i=0;i<4;i++)E(431,320+i*42,30,36,O,{w:4});AR(500,330,500,440,O,14);Z(540,340,240,110,'dòng nhỏ\nchảy vào',42,'#A84300');
@@ -8,4 +8,4 @@ V(x,620,74,{n:1.9,m:2.2});R(x-120,428,240,26,W,{r:4});L(x+124,440,x+170,440,I,6)
 R(x-95,392,190,34,O,{r:16});
 M(1530,240,270,500,'file_7KD2N9XRHX87RRK0MB8Y3E4W46');D(1510,744,310,50,'Ảnh [S18]',28);
 D(850,736,690,170,'Mở bằng\nĐIỆN ÁP',56);
-B(1480,806,330,110,Y,'Ở 5 V: mở rộng',38);
+B(1510,806,290,110,Y,'Ở 5 V: mở rộng',32);

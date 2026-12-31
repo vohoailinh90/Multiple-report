@@ -15,7 +15,7 @@ const LP=(x,y,r,on)=>{if(on)for(let i=0;i<8;i++){const t=(i+.5)*Math.PI/4,c=Math
 const TAY=(x,y,u,f,s,q)=>{const a=x+s*44*u,b=y-140*u,e=x+q[0]*u,g=y+q[1]*u;L(a,b,e,g,I,30*u);L(a,b,e,g,f,20*u);E(e-15*u,g-15*u,30*u,30*u,'#F3CDA9',{w:4*u})};
 // Minh, chân ở y, cao 350u; m 1 hoảng; g ông thợ
 const MI=(x,y,u,o={})=>{const r=(a,b,w,h,c,q=10,z)=>R(x+a*u,y+b*u,w*u,h*u,c,{r:q*u,w:5*u,s:z?0:I}),e=(a,b,w,h,c,z)=>E(x+a*u,y+b*u,w*u,h*u,c,{w:5*u,s:z?0:I}),g=o.g,f=g?'#93A4AE':'#F7A8A0',h=g?'#E3E7E8':'#33211C';
-r(-36,-60,30,60,'#4A5A78',6);r(6,-60,30,60,'#4A5A78',6);r(-50,-196,100,146,f,30);TAY(x,y,u,f,-1,o.l||[-82,-80]);TAY(x,y,u,f,1,o.r||[82,-80]);
+r(-36,-60,30,60,'#4A5A78',6);r(6,-60,30,60,'#4A5A78',6);TAY(x,y,u,f,-1,o.l||[-82,-80]);TAY(x,y,u,f,1,o.r||[82,-80]);r(-50,-196,100,146,f,30);
 e(-52,-306,104,112,h);e(-44,-290,88,98,'#F3CDA9');if(g)r(-24,-232,48,13,h,6,1);
 e(-23,-256,12,16,I,1);e(11,-256,12,16,I,1);if(o.m)e(-10,-226,20,20,'#7A2B2B',1);else PL([-15,-219,-6,-211,6,-211,15,-219].map((v,i)=>i%2?y+v*u:x+v*u),'#7A2B2B',5*u);
 r(-40,-336,80,56,g?'#55606B':'#F2D28B',24);r(-68,-292,136,16,g?'#55606B':'#F2D28B',8)};
@@ -23,7 +23,7 @@ r(-40,-336,80,56,g?'#55606B':'#F2D28B',24);r(-68,-292,136,16,g?'#55606B':'#F2D28
 const BO=(x,y,w,t,m)=>{const h=w*.7,c=x+w/2;R(x,y,w,h,'#2C5F7C',{r:w*.06});for(const i of[0,1])for(const j of[0,1])E(x+w*(.05+i*.82),y+h*(.07+j*.74),w*.08,w*.08,Y,{w:3});R(x+w*.2,y+h*.14,w*.6,h*.44,DE,{r:10,w:4});for(const i of[-1,1])E(c+i*w*.12-w*.035,y+h*.24,w*.07,w*.09,'#BDF5FF',{s:0});m?E(c-w*.03,y+h*.42,w*.06,w*.06,O,{s:0}):R(c-w*.06,y+h*.44,w*.12,w*.03,'#BDF5FF',{s:0,r:4});D(x+w*.14,y+h*.6,w*.72,h*.36,t||'Bo mạch',w*.115,W)};
 // máy bơm: tâm x,y; cỡ s
 const MB=(x,y,s,on)=>{R(x+.22*s,y-.8*s,.26*s,.6*s,'#7E95A3',{r:4});R(x+.22*s,y-.96*s,.62*s,.26*s,'#7E95A3',{r:.08*s});R(x-.46*s,y+.34*s,.92*s,.16*s,DE,{r:6});R(x-.64*s,y-.42*s,1.28*s,.8*s,'#A9BECA',{r:.28*s});
-for(const i of[-1,1]){const a=x+i*.2*s;on?E(a-.05*s,y-.16*s,.1*s,.14*s,I,{s:0}):L(a-.07*s,y-.06*s,a+.07*s,y-.06*s,I,.045*s)}on?PL([x-.12*s,y+.1*s,x-.05*s,y+.17*s,x+.05*s,y+.17*s,x+.12*s,y+.1*s],I,.045*s):E(x-.05*s,y+.08*s,.1*s,.1*s,I,{s:0});
+for(const i of[-1,1]){const a=x+i*.2*s;on?E(a-.05*s,y-.16*s,.1*s,.14*s,I,{s:0}):L(a-.07*s,y-.06*s,a+.07*s,y-.06*s,I,.045*s)}on==1?PL([x-.12*s,y+.1*s,x-.05*s,y+.17*s,x+.05*s,y+.17*s,x+.12*s,y+.1*s],I,.045*s):E(x-.05*s,y+.08*s,.1*s,.1*s,I,{s:0});
 if(on)for(const [a,b] of[[.94,-.84],[1.08,-.72],[1.18,-.54],[1.24,-.32],[1.28,-.08]])E(x+a*s,y+b*s,.12*s,.15*s,NU,{w:3})};
 // luống rau; k héo
 const LU=(x,y,w,k)=>{const n=Math.round(w/80);for(let i=0;i<n;i++){const a=x+w*(i+.5)/n;L(a,y+6,a,y-22,k?'#9A7B3A':'#3D7A1E',7);for(const j of[-1,1])E(a+j*16-17,y-(k?24:42),34,20,k?'#C9A94E':LA,{w:3,a:j*(k?40:-30)})}R(x,y,w,44,SOI,{r:14})};

@@ -51,7 +51,7 @@ Transistor làm hai việc: bật tắt, và làm cho tín hiệu mạnh lên [S
 
 **Bật tắt.** Van chỉ có hai nấc: khóa hẳn hoặc mở hẳn. Máy tưới của Minh dùng cách này. Đèn, động cơ, máy bơm nhỏ trong nhiều đồ điện cũng được bật tắt như thế.
 
-**Làm tín hiệu mạnh lên.** Lần này tay van được xoay liên tục, lúc nhiều lúc ít. Dòng lớn đổi theo đúng nhịp ấy. Nhờ vậy, một tín hiệu yếu biến thành tín hiệu cùng dạng nhưng mạnh hơn [S4]. Việc này gọi là **khuếch đại**. Tín hiệu từ micro rất yếu; khuếch đại lên thì loa mới kêu to.
+**Làm tín hiệu mạnh lên.** Lần này tay van được xoay liên tục, lúc nhiều lúc ít. Dòng lớn đổi theo đúng nhịp ấy. Nhờ vậy, tín hiệu rất yếu từ micro mạnh lên, đủ làm loa kêu to [S4].
 
 **Nhiều cái van ghép lại thì biết tính toán.** Mỗi van có hai trạng thái, tắt và bật. Máy tính ghi chúng là 0 và 1. Ghép rất nhiều van, ta có con chip trong điện thoại và máy tính [S1].
 
@@ -87,7 +87,7 @@ Transistor rời dài từ vài milimét tới vài xentimét. Transistor trong 
 
 Mỗi dòng là số của một con cụ thể, không phải của mọi con cùng cỡ. Điều cần nhớ: **con lớn thường chịu được dòng lớn hơn**.
 
-**Vì sao phải to?** Vì nhiệt. Dòng điện chạy qua làm transistor nóng lên. Con lớn có tấm kim loại, bắt được vào miếng nhôm tản nhiệt, nên thoát nhiệt nhanh hơn [S13]. Con số 32 A chỉ đúng khi vỏ được giữ mát ở 25 °C [S8]. Không gắn miếng tản nhiệt thì phải dùng ít hơn nhiều.
+**Vì sao phải to?** Vì nhiệt. Dòng điện chạy qua làm transistor nóng lên. Con lớn có tấm kim loại, bắt được vào miếng nhôm tản nhiệt, nên thoát nhiệt nhanh hơn [S13]. Không gắn miếng tản nhiệt, con này chịu được ít hơn 32 A nhiều [S8].
 
 **Còn trong chip?** Bộ phận chính của mỗi transistor chỉ dài vài chục nanomét [S3]. Nó nhỏ đến mức phải xếp khoảng 20.000 cái nối nhau mới dài 1 mm.
 
@@ -115,7 +115,7 @@ Bây giờ xem cái van chạy:
 
 ## Khi cần dòng lớn: MOSFET
 
-Máy bơm cần dòng điện lớn, nên Minh phải đổi sang một loại transistor khác.
+Van nhỏ gặp dòng lớn thì cháy. Minh học điều đó như sau.
 
 Đèn đã sáng. Minh vui quá, tháo đèn ra và lắp máy bơm vào đúng chỗ ấy. Bơm chỉ quay ì ạch. Con transistor nóng rẫy, có mùi khét, rồi hỏng.
 
@@ -123,24 +123,24 @@ Máy bơm của Minh cần 400 mA. Con 2N3904 chỉ chịu được tối đa 20
 
 Ông thợ đưa cho Minh con khác, to hơn, có tấm kim loại. Đó là một **MOSFET**, mã FQP30N06L. Nó vẫn có ba chân: điều khiển, vào, ra.
 
-**Khác nhau ở cách mở.** Con cũ cần một dòng điện nhỏ chảy vào chân điều khiển. Ở MOSFET, chân này được ngăn với bên trong bằng một lớp cách điện rất mỏng [S3]. Khi đứng yên, gần như không có dòng nào chảy vào đó. Chỉ cần đặt điện áp lên là van mở.
+**Khác nhau ở cách mở.** Con cũ cần một dòng điện nhỏ chảy vào chân điều khiển. Ở MOSFET, chân này được ngăn với bên trong bằng một lớp cách điện rất mỏng [S3]. Gần như không có dòng nào chảy qua lớp ấy. Chỉ cần đặt điện áp lên là van mở.
 
 **Mở hé và mở rộng.** Điện áp thấp thì van chỉ hé. Ở 5 V, con này mở rộng và cản dòng điện rất ít [S8]. Bo mạch của Minh đưa ra đúng 5 V nên dùng được.
 
-Minh lắp con mới, để nguyên điện trở ở chân điều khiển. Theo lời ông thợ, Minh thêm một linh kiện nhỏ cạnh máy bơm. Bơm chạy êm. Phần sau sẽ nói linh kiện ấy để làm gì.
+Minh lắp con mới, để nguyên điện trở ở chân điều khiển. Ông thợ dặn thêm một **đi-ốt** cạnh máy bơm để phòng lúc tắt máy; phần sau sẽ nói rõ. Bơm chạy êm.
 
 MOSFET là loại transistor được dùng nhiều nhất [S1].
 
 ## Những hư hỏng thường gặp
 
-Transistor thường hỏng vì bốn chuyện: quá tải, điện áp vọt, tĩnh điện và nối sai.
-
-Khi hỏng, cái van hay bị kẹt theo một trong hai kiểu [S10]:
+Khi hỏng, cái van thường kẹt mở hoặc kẹt khóa [S10]:
 
 - **Kẹt mở** (bị chập): điện chạy qua mãi. Máy bơm không chịu tắt.
 - **Kẹt khóa** (bị đứt): điện không qua được nữa. Máy bơm không chạy.
 
-**1. Quá tải nên quá nóng.** Đây là chuyện của Minh. Dòng quá lớn làm bên trong nóng lên, rồi mẩu bán dẫn hỏng. Với con 2N3904, bên trong không được nóng quá 150 °C [S6].
+Vì sao nó hỏng? Thường vì bốn chuyện: quá tải, điện áp vọt, tĩnh điện và nối sai.
+
+**1. Quá tải nên quá nóng.** Đây là chuyện của Minh. Dòng quá lớn làm bên trong nóng lên, rồi mẩu bán dẫn hỏng.
 
 - Dấu hiệu: rất nóng, mùi khét, vỏ nứt.
 - Cách tránh: chọn con chịu được dòng lớn hơn hẳn mức cần dùng. Gắn miếng tản nhiệt nếu nó nóng.
@@ -148,7 +148,7 @@ Khi hỏng, cái van hay bị kẹt theo một trong hai kiểu [S10]:
 **2. Điện áp vọt lên khi tắt động cơ.** Máy bơm có cuộn dây bên trong. Khi ngắt điện đột ngột, cuộn dây sinh ra một cú vọt điện áp. Trong một phép đo, nguồn chỉ 24 V mà cú vọt lên tới khoảng 300 V [S11]. Transistor có thể bị đánh thủng.
 
 - Dấu hiệu: chạy tốt vài lần, rồi hỏng lúc tắt.
-- Cách tránh: mắc một **đi-ốt** song song với động cơ, đúng chiều. Linh kiện này chỉ cho điện đi một chiều. Nó mở lối cho cú vọt chạy vòng rồi tắt dần [S11]. Đó là thứ ông thợ dặn lắp thêm.
+- Cách tránh: mắc một đi-ốt song song với động cơ, đúng chiều. Linh kiện này chỉ cho điện đi một chiều. Nó mở lối cho cú vọt chạy vòng rồi tắt dần [S11]. Đó là thứ ông thợ dặn lắp thêm.
 
 **3. Tĩnh điện chọc thủng MOSFET.** Trời hanh, cởi áo len nghe lách tách. Đó là tĩnh điện. Lớp cách điện ở chân điều khiển rất mỏng. Với một số MOSFET, 50 V đã đủ làm hỏng nó [S10].
 
@@ -218,6 +218,10 @@ Phần này dành cho người muốn đi sâu. Bỏ qua vẫn hiểu bài.
 **Chiều dòng điện.** Bài dùng chiều quy ước: đi từ cực dương sang cực âm. Electron thật ra chạy theo chiều ngược lại.
 
 **Hai kiểu "gia vị".** Pha phốt pho thì silicon có thêm electron tự do, gọi là loại N. Pha bo thì silicon có chỗ thiếu electron, gọi là loại P [S2]. Khi pha ít, cứ khoảng 100 triệu nguyên tử mới có một nguyên tử lạ [S5]. Con NPN xếp theo thứ tự N, P, N.
+
+**Khuếch đại.** Đó là tên gọi của việc làm tín hiệu mạnh lên mà vẫn giữ nguyên dạng. Phần mạnh thêm lấy từ nguồn điện, không phải do transistor sinh ra.
+
+**Hai mức nhiệt trong datasheet.** Bên trong con 2N3904 không được nóng quá 150 °C [S6]. Con số 32 A của FQP30N06L chỉ đúng khi vỏ được giữ mát ở 25 °C [S8].
 
 **Họ hàng nhà transistor.** NPN và PNP thuộc họ **BJT**. PNP mở ngược với NPN: kéo Base xuống thấp thì nó mới mở [S4]. MOSFET thuộc họ khác, tên là FET.
 

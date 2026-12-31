@@ -67,9 +67,9 @@
    "bullets": [
     "Điện áp: sức đẩy, đơn vị vôn (V)",
     "Dòng điện: lượng chảy, đơn vị ampe (A), 1 A = 1.000 mA",
-    "Pin hết thì bơm nghỉ: transistor không sinh ra điện"
+    "Pin hết thì đèn tắt: transistor không sinh ra điện"
    ],
-   "notes": "Đây là phép so sánh: bể nước là pin, nước là điện, cái van là transistor. Van mở thì điện chạy, van khóa thì điện dừng. Với công tắc trong môn Vật lí thì cách nói ngược lại: đóng công tắc, đèn mới sáng. Bài này luôn nói theo cái van nước nên bạn không phải đổi qua đổi lại. Hai từ quen thuộc của môn Vật lí: điện áp giống sức đẩy của nước, đo bằng vôn; dòng điện giống lượng nước chảy qua ống, đo bằng ampe. Chỗ dễ nhầm: transistor không tự sinh ra điện. Bể cạn thì van mở hết cỡ cũng không có nước. Điện kéo máy bơm vẫn đến từ pin.",
+   "notes": "Đây là phép so sánh: bể nước là pin, nước là điện, cái van là transistor. Van mở thì điện chạy, van khóa thì điện dừng. Với công tắc trong môn Vật lí thì cách nói ngược lại: đóng công tắc, đèn mới sáng. Bài này luôn nói theo cái van nước nên bạn không phải đổi qua đổi lại. Hai từ quen thuộc của môn Vật lí: điện áp giống sức đẩy của nước, đo bằng vôn; dòng điện giống lượng nước chảy qua ống, đo bằng ampe. Chỗ dễ nhầm: transistor không tự sinh ra điện. Bể cạn thì van mở hết cỡ cũng không có nước. Điện thắp đèn hay kéo máy bơm đều đến từ pin.",
    "layout": "connection-diagram",
    "tone": "light",
    "chapter": "Cái van"
@@ -83,9 +83,9 @@
    ],
    "bullets": [
     "Bật tắt: van chỉ có hai nấc, khóa hẳn hoặc mở hẳn",
-    "Khuếch đại: tay van xoay liên tục, dòng lớn đổi theo đúng nhịp ấy"
+    "Làm mạnh lên: tay van xoay liên tục, dòng lớn đổi theo đúng nhịp ấy"
    ],
-   "notes": "Transistor làm hai việc. Việc thứ nhất là bật tắt: van chỉ có hai nấc, khóa hẳn hoặc mở hẳn. Máy tưới của Minh dùng cách này; đèn, động cơ, máy bơm nhỏ trong nhiều đồ điện cũng vậy. Việc thứ hai là làm tín hiệu mạnh lên, gọi là khuếch đại. Lần này tay van được xoay liên tục, lúc nhiều lúc ít, và dòng điện lớn đổi theo đúng nhịp ấy. Nhờ vậy tín hiệu yếu biến thành tín hiệu cùng dạng nhưng mạnh hơn. Trong hình, sóng cam nhỏ và sóng xanh lớn có cùng nhịp lên xuống. Tín hiệu từ micro rất yếu, khuếch đại lên thì loa mới kêu to. Phần tăng thêm lấy từ nguồn điện, không phải do transistor sinh ra.",
+   "notes": "Transistor làm hai việc. Việc thứ nhất là bật tắt: van chỉ có hai nấc, khóa hẳn hoặc mở hẳn. Máy tưới của Minh dùng cách này; đèn, động cơ, máy bơm nhỏ trong nhiều đồ điện cũng vậy. Việc thứ hai là làm tín hiệu mạnh lên. Lần này tay van được xoay liên tục, lúc nhiều lúc ít, và dòng điện lớn đổi theo đúng nhịp ấy. Nhờ vậy tín hiệu yếu biến thành tín hiệu cùng dạng nhưng mạnh hơn. Trong hình, sóng cam nhỏ và sóng xanh lớn có cùng nhịp lên xuống. Tín hiệu từ micro rất yếu, phải mạnh lên thì loa mới kêu to. Phần tăng thêm lấy từ nguồn điện, không phải do transistor sinh ra.",
    "layout": "card-grid",
    "tone": "light",
    "chapter": "Cái van"
@@ -97,7 +97,7 @@
     "S1"
    ],
    "bullets": [
-    "92 tỉ transistor trong một con chip mạnh năm 2023",
+    "Có thể tới 92 tỉ transistor trong một con chip mạnh năm 2023",
     "Van tắt là 0, van bật là 1"
    ],
    "notes": "Mỗi cái van có hai trạng thái: tắt và bật. Máy tính ghi hai trạng thái ấy là 0 và 1. Một van thì chưa làm được gì nhiều, nhưng ghép rất nhiều van lại thì chúng biết tính toán. Đó là con chip trong điện thoại và máy tính. Một con chip mạnh năm 2023 có thể chứa tới 92 tỉ transistor. Hình bên giữa chỉ vẽ 36 ô để bạn hình dung, không phải số thật, và các chữ số 0, 1 trong ô là minh hoạ. Điều cần nhớ: con transistor rời của Minh và những cái van tí hon trong chip cùng làm một việc là cho điện qua hoặc chặn lại.",
@@ -118,7 +118,7 @@
     "Nhựa: chặn điện lại",
     "Pha cực ít chất khác để chỉnh khả năng dẫn điện"
    ],
-   "notes": "Phần làm việc của transistor là một mẩu bán dẫn, thường là silicon. Dây đồng luôn cho điện chạy qua, nhựa thì chặn lại, còn chất bán dẫn nằm ở giữa: ta có thể làm cho nó lúc dẫn điện, lúc không. Cái van cần đúng tính chất ấy. Silicon là nguyên tố có trong cát; trong môn Hóa nó còn có tên là silic. Người ta phải làm cho nó rất tinh khiết rồi mới dùng. Silicon tinh khiết dẫn điện kém, nên người ta pha vào một lượng cực nhỏ chất khác, giống như nêm gia vị. Hạt đỏ trong hình là chất lạ; hình chỉ minh hoạ, ngoài thật tỷ lệ ấy ít hơn rất nhiều.",
+   "notes": "Phần làm việc của transistor là một mẩu bán dẫn, thường là silicon. Dây đồng luôn cho điện chạy qua, nhựa thì chặn lại, còn chất bán dẫn nằm ở giữa: ta có thể làm cho nó lúc dẫn điện, lúc không. Cái van cần đúng tính chất ấy. Silicon là nguyên tố có trong cát; trong môn Hóa nó còn có tên là silic. Người ta phải làm cho nó rất tinh khiết rồi mới dùng. Silicon tinh khiết dẫn điện kém, nên người ta pha vào một lượng cực nhỏ chất khác, giống như nêm gia vị. Hạt nâu trong hình là chất pha thêm; hình chỉ minh hoạ, ngoài thật tỷ lệ ấy ít hơn rất nhiều.",
    "layout": "layers",
    "tone": "light",
    "chapter": "Vật liệu và kích thước"
@@ -273,7 +273,7 @@
     "Lớp cách điện rất mỏng",
     "Ở 5 V: mở rộng"
    ],
-   "notes": "Ông thợ đưa cho Minh con khác, to hơn, có tấm kim loại: một MOSFET, mã FQP30N06L. Nó vẫn có ba chân: điều khiển, vào, ra. Khác nhau ở cách mở. Con cũ thuộc loại NPN, cần một dòng điện nhỏ chảy vào chân điều khiển. Ở MOSFET, chân này được ngăn với bên trong bằng một lớp cách điện rất mỏng, nên khi đứng yên gần như không có dòng nào chảy vào đó. Chỉ cần đặt điện áp lên là van mở. Điện áp thấp thì van chỉ hé; ở 5 V, con này mở rộng và cản dòng điện rất ít. Bo mạch của Minh đưa ra đúng 5 V nên dùng được.",
+   "notes": "Ông thợ đưa cho Minh con khác, to hơn, có tấm kim loại: một MOSFET, mã FQP30N06L. Nó vẫn có ba chân: điều khiển, vào, ra. Khác nhau ở cách mở. Con cũ thuộc loại NPN, cần một dòng điện nhỏ chảy vào chân điều khiển. Ở MOSFET, chân này được ngăn với bên trong bằng một lớp cách điện rất mỏng, nên gần như không có dòng nào chảy qua đó. Chỉ cần đặt điện áp lên là van mở. Điện áp thấp thì van chỉ hé; ở 5 V, con này mở rộng và cản dòng điện rất ít. Bo mạch của Minh đưa ra đúng 5 V nên dùng được.",
    "layout": "figure",
    "tone": "light",
    "chapter": "Điều khiển",
@@ -295,10 +295,10 @@
    ],
    "bullets": [
     "MOSFET FQP30N06L: mở rộng ở 5 V, cản điện rất ít",
-    "Đi-ốt: chỉ cho điện đi một chiều, mắc song song với bơm",
+    "Đi-ốt: chỉ cho điện đi một chiều, che chở transistor lúc tắt bơm",
     "Vạch quay về phía cực dương"
    ],
-   "notes": "Minh lắp con mới vào đúng chỗ con cũ và để nguyên điện trở ở chân điều khiển. Đường lớn đi từ cực dương của pin, qua máy bơm, qua van, về cực âm. Theo lời ông thợ, Minh thêm một đi-ốt cạnh máy bơm. Đi-ốt chỉ cho điện đi một chiều. Nó được mắc song song với máy bơm, vạch trên thân quay về phía cực dương của pin, nên lúc bơm đang chạy bình thường không có điện đi tắt qua nó. Lắp ngược chiều thì điện sẽ đi tắt qua đi-ốt, không qua bơm. Đi-ốt cứu transistor vào lúc tắt máy; hai trang nữa sẽ nói vì sao.",
+   "notes": "Minh lắp con mới vào đúng chỗ con cũ và để nguyên điện trở ở chân điều khiển. Đường lớn đi từ cực dương của pin, qua máy bơm, qua van, về cực âm. Theo lời ông thợ, Minh thêm một đi-ốt cạnh máy bơm. Đi-ốt chỉ cho điện đi một chiều. Nó được mắc song song với máy bơm, vạch trên thân quay về phía cực dương của pin, nên lúc bơm đang chạy bình thường không có điện đi tắt qua nó. Lắp ngược chiều thì điện sẽ đi tắt qua đi-ốt, không qua bơm. Đi-ốt cứu transistor vào lúc tắt máy; trang 19 sẽ nói vì sao.",
    "layout": "connection-diagram",
    "tone": "light",
    "chapter": "Điều khiển"
@@ -319,7 +319,7 @@
    "chapter": "Hư hỏng"
   },
   {
-   "title": "Hai kiểu hỏng từ dòng điện: quá nóng, điện áp vọt",
+   "title": "Hai kiểu hỏng trong mạch: quá nóng, điện áp vọt",
    "section": "Những hư hỏng thường gặp",
    "sources": [
     "S6",
@@ -329,7 +329,7 @@
     "Quá nóng: rất nóng, mùi khét, vỏ nứt. Tránh: chọn con chịu dòng lớn hơn hẳn mức cần dùng, gắn miếng tản nhiệt",
     "Điện áp vọt: chạy tốt vài lần, rồi hỏng lúc tắt. Tránh: mắc đi-ốt song song với động cơ, đúng chiều"
    ],
-   "notes": "Kiểu thứ nhất là chuyện của Minh: dòng quá lớn làm bên trong nóng lên rồi mẩu bán dẫn hỏng. Với con 2N3904, bên trong không được nóng quá 150 °C. Kiểu thứ hai xảy ra lúc tắt động cơ. Máy bơm có cuộn dây bên trong; khi ngắt điện đột ngột, cuộn dây sinh ra một cú vọt điện áp. Trong một phép đo, nguồn chỉ 24 V mà cú vọt lên tới khoảng 300 V; hai cột trong hình vẽ đúng tỷ lệ ấy. Transistor có thể bị đánh thủng. Đi-ốt mắc song song với động cơ mở lối cho cú vọt chạy vòng rồi tắt dần. Đó là thứ ông thợ dặn lắp thêm.",
+   "notes": "Kiểu thứ nhất là chuyện của Minh: dòng quá lớn làm bên trong nóng lên rồi mẩu bán dẫn hỏng. Với con 2N3904, bên trong không được nóng quá 150 °C, mức mực đỏ đã vượt qua vạch trong hình. Kiểu thứ hai xảy ra lúc tắt động cơ. Máy bơm có cuộn dây bên trong; khi ngắt điện đột ngột, cuộn dây sinh ra một cú vọt điện áp. Trong một phép đo, nguồn chỉ 24 V mà cú vọt lên tới khoảng 300 V; hai cột trong hình vẽ đúng tỷ lệ ấy. Transistor có thể bị đánh thủng. Đi-ốt mắc song song với động cơ mở lối cho cú vọt chạy vòng rồi tắt dần. Đó là thứ ông thợ dặn lắp thêm.",
    "layout": "card-grid",
    "tone": "light",
    "chapter": "Hư hỏng"
@@ -347,7 +347,7 @@
     "Nối sai: không chạy, chạy yếu, hoặc nóng ngay khi cắm điện",
     "Tránh: mở datasheet đúng mã, xem hình ba chân rồi cắm"
    ],
-   "notes": "Trời hanh, cởi áo len nghe lách tách: đó là tĩnh điện. Lớp cách điện ở chân điều khiển của MOSFET rất mỏng. Với một số MOSFET, 50 V đã đủ làm hỏng nó. Vì vậy hãy chạm tay vào vật kim loại nối đất trước khi cầm, cầm ở thân, đừng sờ vào chân. Kiểu thứ tư là nối sai. Hai lỗi hay gặp là nhầm chân và quên điện trở. Hai con trong hình trông giống hệt nhau nhưng xếp chân ngược nhau: loại 2N thường xếp ra, điều khiển, vào; nhiều loại BC xếp vào, điều khiển, ra, khi nhìn vào mặt phẳng của vỏ. Luôn mở datasheet của đúng mã đó trước khi cắm.",
+   "notes": "Trời hanh, cởi áo len nghe lách tách: đó là tĩnh điện. Lớp cách điện ở chân điều khiển của MOSFET rất mỏng. Với một số MOSFET, 50 V đã đủ làm hỏng nó. Vì vậy hãy chạm tay vào vật kim loại nối đất trước khi cầm, cầm ở thân, đừng sờ vào chân. Kiểu thứ tư là nối sai. Hai lỗi hay gặp là nhầm chân và quên điện trở. Hai con trong hình trông giống hệt nhau nhưng có thể xếp chân ngược nhau: loại 2N thường xếp ra, điều khiển, vào; nhiều loại BC xếp vào, điều khiển, ra, khi nhìn vào mặt phẳng của vỏ. Luôn mở datasheet của đúng mã đó trước khi cắm.",
    "layout": "numbered-rows",
    "tone": "light",
    "chapter": "Hư hỏng"
@@ -379,7 +379,7 @@
    "bullets": [
     "Là gì: cái van cho dòng điện, có chân điều khiển, vào, ra",
     "Điều khiển: NPN bằng dòng điện nhỏ, MOSFET bằng điện áp",
-    "Vật liệu: silicon pha chút chất khác. Kích thước: vài chục nanomét tới vài xentimét",
+    "Vật liệu: silicon pha chút chất khác. Kích thước: mắt không thấy tới vài xentimét",
     "Công dụng: bật tắt, làm mạnh tín hiệu",
     "Hư hỏng: nóng, điện áp vọt, tĩnh điện, nối sai",
     "Tín hiệu nhỏ điều khiển dòng điện lớn"
@@ -421,7 +421,7 @@
     "Vào: Collector (NPN), Drain (MOSFET)",
     "Ra: Emitter (NPN), Source (MOSFET)",
     "Ký hiệu NPN: mũi tên chỉ ra ngoài",
-    "Ký hiệu MOSFET: mũi tên chỉ vào trong"
+    "Ký hiệu MOSFET kênh N: mũi tên chỉ vào trong"
    ],
    "notes": "Trang này dành cho người muốn đi sâu; bỏ qua vẫn hiểu bài. Datasheet viết tên ba chân bằng tiếng Anh. Với NPN là Base, Collector, Emitter; với MOSFET là Gate, Drain, Source. Hai hình bên phải là ký hiệu trên sơ đồ mạch. MOSFET vẽ ở đây là loại kênh N giống con của Minh. Còn có loại PNP và MOSFET kênh P, mở theo chiều ngược lại và mũi tên cũng quay ngược. Trong bài học, phần Đọc thêm còn nói về hai kiểu chất pha, cách tính điện trở ở Base, bảng kiểm tra NPN đầy đủ, cách đặt van phía trên hay phía dưới, JFET, CMOS và chuyện transistor hỏng vì già.",
    "layout": "lookup-table",

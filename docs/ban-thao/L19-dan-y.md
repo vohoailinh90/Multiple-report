@@ -11,7 +11,7 @@ Bản chờ duyệt, 2026-12-31. Nội dung kỹ thuật do agent `transistor-ex
 | 1. Chỉ có bật/tắt và khuếch đại? | Một việc gốc: tín hiệu nhỏ điều khiển dòng lớn. Hai kiểu dùng: **hết cỡ** (công tắc, cổng logic, PWM) và **mở hé** (khuếch đại, ổn áp, nguồn dòng...). Mỗi kiểu có mạch điều khiển riêng | 1, 4, 5; bảng tổng kết ở 7 |
 | 2. Các loại: ký hiệu, mặt cắt, cấu tạo, mạch điều khiển, ứng dụng | Đủ khuôn: NPN, PNP, MOSFET kênh N và P, MOSFET công suất, IGBT. Gọn hơn: Darlington, JFET, SiC, GaN, phototransistor. Nhận biết: MOSFET nghèo (loại mở sẵn), TFT, FinFET, GAA | 3, 7 |
 | 3. Giải thích rõ các mạch | Mỗi mạch chạy thử từng bước, có trị số, có cả lúc **vừa tắt** | 4, 5, 6, 8 |
-| 4. Pha chất gì vào silicon? | Loại N: phốtpho, asen, antimon. Loại P: chủ yếu là bo. Pha 1 phần 100 triệu đã làm silicon dẫn điện tốt hơn khoảng 30.000 lần (tự tính) | 2 |
+| 4. Pha chất gì vào silicon? | Loại N: phốtpho, asen, antimon. Loại P: chủ yếu là bo. Pha 1 phần 100 triệu đã làm silicon dẫn điện tốt hơn cỡ hàng chục nghìn lần (tự tính, tìm nguồn trước khi viết) | 2 |
 | 5. Transistor và chip | Giữ 4 trang nối từ một transistor đến con chip. Phần còn lại thành **bài riêng về chip** | 6; dàn ý bài chip ở mục 6 |
 | 6. Sắp xếp logic, dễ hiểu | Chương sau chỉ dùng điều chương trước đã giải thích | Cả tài liệu |
 
@@ -59,7 +59,7 @@ Mở đầu: bìa và mục lục (2 trang).
 1. Silicon tinh khiết: electron nào cũng bận
 2. Thêm phốtpho: dư một electron, thành loại N
 3. Thêm bo: thiếu một electron, thành loại P; "lỗ trống" là gì
-4. Một phần 100 triệu, dẫn điện tốt hơn khoảng 30.000 lần
+4. Một phần 100 triệu, dẫn điện tốt hơn cỡ hàng chục nghìn lần
 5. Bảng chất pha (bo, phốtpho, asen, antimon...) và hai cách đưa vào: khuếch tán, bắn ion
 6. Đặt P cạnh N: hàng rào một chiều, chính là đi-ốt
 7. ★ Chốt chương
@@ -103,7 +103,7 @@ Mở đầu: bìa và mục lục (2 trang).
 5. Mạch 1, bật đèn LED: sơ đồ
 6. Mạch 1, chạy thử từng bước
 7. Mạch 2, bo 5 V đóng relay 12 V
-8. Lúc vừa tắt: vì sao cuộn dây cần đi-ốt
+8. Lúc vừa tắt: cuộn dây muốn giữ dòng chạy tiếp (nói nửa trang; bài P04 nói kỹ), nên cần đi-ốt
 9. Mạch 3, động cơ 2 A bằng MOSFET
 10. Chỉnh tốc độ mà không mở hé: PWM
 11. Tải nối đất: vì sao bo 5 V không khóa được van

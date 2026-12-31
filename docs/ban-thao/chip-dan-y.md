@@ -148,7 +148,7 @@ Mở đầu: bìa và mục lục (2 trang).
 *Hãng ghi tên trên chip có tự làm ra chip không?*
 
 1. Thiết kế: từ mô tả bằng chữ đến bản vẽ từng lớp
-2. Năm vai: thiết kế, đúc, tự làm cả hai, đóng gói và thử, làm máy
+2. Ai làm việc gì: hãng chỉ thiết kế, hãng chỉ đúc, hãng tự làm cả hai; thêm hãng đóng gói và thử, hãng làm máy
 3. Chuyện dây chuyền: một con chip đi qua tay ai
 4. Đọc datasheet một con chip: nguồn, chân, mức tín hiệu, dòng tối đa, vỏ
 5. Chip hỏng vì gì: tĩnh điện, sai điện áp, nóng; cầm và cắm thế nào

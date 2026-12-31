@@ -6,7 +6,7 @@ Tài liệu này là luật và bảng giữ bài; công cụ là `scripts/claim
 
 **Quyết định của chủ repo: tối đa 3 phiên viết chạy cùng lúc** (2026-10-24; trước đó là 2, quyết định 2026-10-21). Phiên phản biện (chỉ đọc) không tính. Deck do phiên điều phối dựng, trừ khi điều phối giao phiên viết dựng lại deck của bài nó giữ (luật 8).
 
-**Mã bài** (2026-10-24): `L<nn>` là series chung; `F<nn>` (Freud), `A<nn>` (Adler), `J<nn>` (Jung) là giáo trình Freud–Adler–Jung. Cùng một luật và cùng một công cụ cho cả bốn tiền tố. `claims.py next` và `claim --new` chỉ cấp số `L`; mã `F`, `A`, `J` do điều phối chọn theo giáo trình, tạo `lessons/<id>.spec.md` và `expected.json` trước khi giao.
+**Mã bài** (2026-10-24): `L<nn>` là series chung; `F<nn>` (Freud), `A<nn>` (Adler), `J<nn>` (Jung) là giáo trình Freud–Adler–Jung. Từ 2026-12-31 thêm `P`, `K`, `G`, `E` cho giáo trình điện tử (`docs/ban-thao/giao-an-pcb.md`). Cùng một luật và cùng một công cụ cho mọi tiền tố. `claims.py next` và `claim --new` chỉ cấp số `L`; các mã khác do điều phối chọn theo giáo trình, tạo `lessons/<id>.spec.md` và `expected.json` trước khi giao.
 
 ## Luật
 

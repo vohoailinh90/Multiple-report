@@ -34,9 +34,10 @@ LEASE_HOURS = 24
 SKEW_HOURS = 1  # a heartbeat further ahead of the clock than this is not proof of life
 MAX_ACTIVE = 3
 STAMP = "%Y-%m-%dT%H:%M:%SZ"
-# L = the general series; F, A, J = the Freud, Adler and Jung course (owner decision 2026-10-24)
-LESSON_ID = re.compile(r"[LFAJ]\d{2}")
-LESSON_NAME = re.compile(r"([LFAJ]\d{2})(?:\.|$)")
+# L = the general series; F, A, J = the Freud, Adler and Jung course (owner decision 2026-10-24);
+# P, K, G, E = the electronics course: parts, boards, GPUs, extras (docs/ban-thao/giao-an-pcb.md)
+LESSON_ID = re.compile(r"[LFAJPKGE]\d{2}")
+LESSON_NAME = re.compile(r"([LFAJPKGE]\d{2})(?:\.|$)")
 STATUSES = ("doing", "done")
 RECORD_KEYS = {"id", "status", "owner", "claimed_at", "heartbeat_at", "done_at", "session", "taken_from"}
 BOARD = "docs/dieu-phoi.md"

@@ -2,8 +2,8 @@
 
 Bản chờ duyệt, 2026-12-31. Agent `pcb-curriculum-expert` soạn. Chưa có bài nào được viết theo giáo án này.
 
-> **Mã bài ở đây là mã tạm.** `P` là linh kiện, `K` là ghép và điều khiển, `G` là GPU và chip AI, `E` là mở rộng.
-> Công cụ `scripts/claims.py` hiện chỉ nhận mã `L`, `F`, `A`, `J`. Bạn duyệt xong, phiên điều phối mới cấp mã thật.
+> **Mã bài.** `P` là linh kiện, `K` là ghép và điều khiển, `G` là GPU và chip AI, `E` là mở rộng.
+> `scripts/claims.py` đã nhận bốn tiền tố này từ ngày 2026-12-31. Bài chip chưa có mã.
 
 ## 1. Bức tranh chung
 
@@ -81,7 +81,7 @@ Sơ đồ chỉ vẽ mũi tên gần nhất. Bảng dưới ghi đủ. Không c�
 | P09 | P02, P08, CHIP |
 | P10 | P03, P04, P06, P07, CHIP |
 | K01 | P03, P06, P07, P09, P10 |
-| K02 | P02, P09, P10, L19 |
+| K02 | P02, P09, P10; từ L19 chỉ cần phần van kéo xuống đất |
 | K03 | P08, P09, K02 |
 | K04 | P05, P08, K03, L19 |
 | K05 | K01, K02, K03, K04 |
@@ -188,6 +188,7 @@ flowchart LR
   B -->|12 V| P[Bơm 12 V, 2 A]
   P --> Q
   Q --> R[Điện trở đo dòng 0,05 Ω]
+  R --> GND[Đất, GND]
   R --> O[Op-amp nhân 10]
   O -->|điện áp| M
 ```
@@ -527,7 +528,7 @@ Không ghi ngày. Mỗi đợt một hoặc hai bài, bạn đọc và góp ý x
 | **Bách khoa toàn thư dễ thành danh sách** | Mỗi bài giữ một câu chuyện; bảng tra dồn về cuối |
 | **Mạch chỉ kiểm bằng tính toán,** chưa ai lắp | Ghi rõ trong bài; chỉ dùng điện áp thấp; nếu bạn lắp thì sửa theo kết quả đo |
 | **GPU, CUDA đổi nhanh** | Bài chính nói cách máy chạy. Số liệu đời máy để một trang có ghi tháng năm |
-| **Trang NVIDIA và PyTorch bị mạng của phiên này chặn** | Tạm dùng Wikipedia. Trước khi viết G02–G04 cần mở mạng |
+| **Trang NVIDIA và PyTorch bị mạng của phiên này chặn** | Giáo án tạm dùng Wikipedia. **Chưa mở được mạng thì chưa viết G02–G04** |
 | **Datasheet vi điều khiển của Arduino UNO** (hãng Microchip) bị chặn, theo ghi chú khi làm L19 | Như trên, hoặc đổi sang chip có datasheet mở được |
 | **Nguồn thứ cấp nhiều** (Wikipedia, SparkFun) | Mỗi bài cần ít nhất một datasheet hoặc tài liệu của hãng cho phần thông số |
 | **Hình:** ảnh bo thật, mặt cắt linh kiện | Tìm trên Wikimedia Commons, kiểm giấy phép; không có thì tự vẽ |
@@ -556,6 +557,6 @@ Mở ngày 2026-12-31, Wikipedia tiếng Anh. Cần đối chiếu lại với t
 3. **Độ dài mỗi bài:** cho phép 26–42 trang thay vì 22–30? *Đề nghị: có, kèm 8–12 trang ★.*
 4. **Chỉ đọc, hay sẽ lắp thật?** *Đề nghị: bài đọc được mà không cần lắp; có danh sách linh kiện cho ai muốn lắp.*
 5. **Bộ não của bo:** loại 5 V kiểu Arduino UNO, hay ESP32 (3,3 V, có Wi-Fi)? *Đề nghị: loại 5 V, vì khớp mọi mạch trong bài transistor. Dùng 3,3 V thì phải đổi MOSFET và tính lại.*
-6. **Mã bài:** mở tiền tố mới `P`, `K`, `G`, `E`, hay dùng tiếp số `L`? *Đề nghị: mở tiền tố mới; phiên điều phối phải sửa `claims.py` và `dieu-phoi.md` trước.*
+6. **Mã bài:** mở tiền tố mới `P`, `K`, `G`, `E`, hay dùng tiếp số `L`? *Đề nghị: mở tiền tố mới (đã mở ngày 2026-12-31, khi bắt đầu viết P01).*
 7. **Mở mạng** cho `docs.nvidia.com`, `developer.nvidia.com`, `pytorch.org` trước đợt 11, và trang datasheet của Microchip trước đợt 6? *Đề nghị: có.*
 8. **P08 gộp cảm biến, op-amp, ADC** vào một bài 42 trang. Muốn op-amp có bách khoa toàn thư riêng thì tách thành hai. *Đề nghị: gộp trước, nếu bản nháp quá 50 trang thì tách.*

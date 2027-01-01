@@ -44,7 +44,7 @@ class Parts(unittest.TestCase):
                                     "lessons/P02/deck-src/p01.js", "lessons/P02/a.pptx", "lessons/P03/slides.json"])
         self.assertEqual(groups, [["CLAUDE.md"],
                                   ["lessons/P02.spec.md", "lessons/P02/lesson.md"], ["lessons/P03/slides.json"]])
-        self.assertEqual(skipped, 3)
+        self.assertEqual(skipped, ["lessons/README.md", "lessons/P02/deck-src/p01.js", "lessons/P02/a.pptx"])
 
 
 class Ask(unittest.TestCase):

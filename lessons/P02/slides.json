@@ -282,9 +282,9 @@
     "12 V, 3 phần: 20 kΩ nhận 2 phần, 10 kΩ nhận 1 phần",
     "Chia áp: cản nhiều hơn thì nhận phần nhiều hơn",
     "Chân đo chịu tối đa 5 V. Thẳng 12 V: hỏng. 4 V: vừa sức",
-    "12 : 3 = 4 V mỗi phần. Con sau nhận 1 phần"
+    "Muốn lấy 4 V trong 12 V: con trên cản gấp đôi con dưới"
    ],
-   "notes": "Vườn rộng ra, Minh đổi sang máy bơm lớn và nguồn 12 V. Tấm mạch điều khiển máy gọi là bo mạch. Nó cần biết nguồn ấy còn khỏe hay đã yếu, nhưng chân đo của bo chỉ chịu được tối đa 5 V. Ông thợ đặt hai điện trở nối thành một hàng: 20 kΩ rồi 10 kΩ. Chữ k nghĩa là nghìn. Nước qua hai đoạn ống hẹp thì sức đẩy phải chia ra, đoạn nào cản nhiều hơn thì nhận phần nhiều hơn. Tổng cộng ba phần, mỗi phần 4 V. Chân đo nối vào điểm giữa nên thấy 4 V. Cách này tên là chia áp.",
+   "notes": "Vườn rộng ra, Minh đổi sang máy bơm lớn và nguồn 12 V. Tấm mạch điều khiển máy gọi là bo mạch. Nó cần biết nguồn ấy còn khỏe hay đã yếu, nhưng chân đo của bo chỉ chịu được tối đa 5 V. Ông thợ đặt hai điện trở nối thành một hàng: 20 kΩ rồi 10 kΩ. Chữ k nghĩa là nghìn. Nước qua hai đoạn ống hẹp thì sức đẩy phải chia ra, đoạn nào cản nhiều hơn thì nhận phần nhiều hơn. Muốn chân đo nhận 4 V, tức một phần ba của 12 V, thì con trên phải cản gấp đôi con dưới. Chân đo nối vào điểm giữa nên thấy 4 V. Cách này tên là chia áp. Vì sao hàng nghìn ôm? Cặp 200 và 100 ôm cũng ra 4 V, nhưng để dòng lớn gấp trăm lần chạy suốt, hao điện và nóng.",
    "layout": "connection-diagram",
    "tone": "light",
    "chapter": "Ba việc còn lại"
@@ -313,11 +313,12 @@
     "S4"
    ],
    "bullets": [
+    "Chân nghe: chân kim loại của bo mạch, để biết nút có được bấm hay không",
     "Bấm: nối xuống 0 V, rõ ràng",
     "Không bấm: không nối với gì, lúc cao, lúc thấp",
     "Nửa đêm, máy có thể tự tưới!"
    ],
-   "notes": "Máy tưới có nút tưới ngay. Một chân của bo mạch lắng nghe nút ấy, ta gọi là chân nghe. Khi bấm, nút nối chân nghe xuống 0 V, bo mạch hiểu là có người bấm. Còn khi không bấm thì sao? Chân nghe không nối với gì cả. Nhiều người tưởng lúc ấy nó ở mức 0, nhưng không phải: nó lơ lửng, lúc báo cao, lúc báo thấp. Nửa đêm không ai bấm, máy vẫn có thể tự tưới. Việc thứ ba của điện trở là giữ cho sợi dây ấy luôn có câu trả lời rõ ràng.",
+   "notes": "Bo mạch có nhiều chân kim loại nhỏ để nối dây. Máy tưới có nút tưới ngay, và một chân được dùng để biết nút ấy có được bấm hay không; ta gọi nó là chân nghe, tên kỹ thuật là chân vào. Khi bấm, nút nối chân nghe xuống 0 V, bo mạch hiểu là có người bấm. Còn khi không bấm thì sao? Chân nghe không nối với gì cả. Nhiều người tưởng lúc ấy nó ở mức 0, nhưng không phải: nó lơ lửng, lúc báo cao, lúc báo thấp. Nửa đêm không ai bấm, máy vẫn có thể tự tưới. Việc thứ ba của điện trở là giữ cho sợi dây ấy luôn có câu trả lời rõ ràng.",
    "layout": "connection-diagram",
    "tone": "light",
    "chapter": "Ba việc còn lại"
@@ -497,7 +498,7 @@
     "Màng than: mạch thường. Màng kim loại: cần chính xác",
     "Dây quấn: chịu nóng nhiều. Dải kim loại: đo dòng"
    ],
-   "notes": "Cột trái là ba loại có mức cản đổi được. Biến trở có con chạy ở giữa; xoay núm là đổi chỗ con chạy, tức đổi tỉ lệ chia áp. Nhiệt điện trở loại NTC cản ít đi khi nóng lên, quang trở cản ít đi khi sáng lên; bài về cảm biến sẽ nói kỹ. Cột phải là bốn kiểu ruột. Màng than hay dùng cho mạch thường, sai số hay gặp là 5%. Màng kim loại dùng khi cần chính xác, có loại 1%. Dây quấn chịu nóng nhiều. Dải kim loại có trị số rất nhỏ, dùng để đo dòng như ở việc thứ tư.",
+   "notes": "Cột trái là ba loại có mức cản đổi được. Biến trở có con chạy ở giữa; xoay núm là đổi chỗ con chạy, tức đổi tỉ lệ chia áp. Nhiệt điện trở loại NTC cản ít đi khi nóng lên, quang trở cản ít đi khi sáng lên. Cột phải là bốn kiểu ruột. Màng than hay dùng cho mạch thường, sai số hay gặp là 5%. Màng kim loại dùng khi cần chính xác, có loại 1%. Dây quấn chịu nóng nhiều. Dải kim loại có trị số rất nhỏ, dùng để đo dòng như ở việc thứ tư.",
    "layout": "two-column-comparison",
    "tone": "light",
    "chapter": "Đi sâu hơn"

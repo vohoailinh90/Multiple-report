@@ -182,7 +182,7 @@ def review(number, dry_run):
     if not dry_run:
         posted = run("gh", "api", f"repos/{REPO}/issues/{number}/comments", "--input", "-",
                      data=json.dumps({"body": text}))
-        print(json.loads(posted)["html_url"])
+        print(json.loads(posted).get("html_url", "posted"))
     if findings:
         return 1
     return 4 if any(cut for _, cut in found) else 0

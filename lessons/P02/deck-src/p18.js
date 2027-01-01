@@ -1,4 +1,4 @@
-Q(18,3,0,'Hai điện trở chia 12 V, chân đo nhận 4 V','Minh đổi sang bơm 12 V. Bo mạch (tấm mạch điều khiển máy) cần đo nguồn ấy. kΩ là nghìn ôm.','[S3]');V4(1);
+Q(18,3,0,'Hai điện trở chia 12 V, chân đo nhận 4 V','Bo mạch (tấm mạch điều khiển máy) cần đo nguồn 12 V. Dùng hàng nghìn ôm (kΩ) cho ít hao điện.','[S3]');V4(1);
 R(96,222,1728,560,W,{sh:8});const y=316,u=141;
 for(const i of[0,1,2]){R(150,y+i*u,170,u,i>1?F4[1]:VO,{r:0});D(150,y+i*u,170,u,'4 V',56,i>1?I:W)}D(110,246,250,60,'3 phần',40,VO);
 for(const q of[y,y+2*u,y+3*u])L(326,q,520,q,I,5,{d:1});
@@ -8,4 +8,4 @@ AR(560,y+2*u,1012,y+2*u,I,10);ND(560,y+2*u,VO,18);VT(880,y+2*u-56,'4 V',44);
 BO(1030,473,250,250);D(1040,493,230,210,'chân đo\nchịu\ntối đa 5 V',38,W);
 T(1330,236,480,80,'Chia áp',56,X[3],{f:1,c:1});D(1330,320,480,160,'cản nhiều hơn\nthì nhận nhiều hơn',40);
 R(1330,500,470,116,'#FFD5CE');D(1330,500,470,116,'thẳng 12 V: hỏng',44,'#9B1C14');R(1330,640,470,116,'#DDF3E4');D(1330,640,470,116,'4 V: vừa sức',44,U);
-R(96,816,1558,118,KL,{sh:8});D(110,820,1530,110,'12 : 3 = 4 V mỗi phần. Con sau nhận 1 phần.',50);
+R(96,816,1558,118,KL,{sh:8});D(110,820,1530,110,'Muốn lấy 4 V trong 12 V: con trên cản gấp đôi con dưới.',50);

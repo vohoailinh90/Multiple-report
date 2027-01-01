@@ -1,4 +1,4 @@
-Q(20,3,0,'Không ai bấm, chân nghe lơ lửng','Máy có nút “tưới ngay”. Một chân của bo mạch lắng nghe nút ấy.','[S4]');V4(2);
+Q(20,3,0,'Không ai bấm, chân nghe lơ lửng','Chân nghe: chân kim loại của bo mạch, để biết nút “tưới ngay” có được bấm hay không.','[S4]');V4(2);
 [0,1].forEach(i=>{const y=222+i*360,m=y+214;R(96,y,1060,336,W,{sh:8});T(130,y+10,980,70,i?'Không bấm: không nối với gì':'Bấm: nối xuống 0 V',48,i?DO:U,{f:1});
 BO(150,y+110,210,190);D(156,y+116,198,178,'chân\nnghe',40,W);L(360,m,600,m,I,10);V(360,m-9,22,18,VK);ND(600,m,I,12);ND(730,m,I,12);L(730,m,850,m,I,10);GN(850,m,.9);
 i?L(730,m,620,m-76,I,12):L(600,m,730,m,I,14);NB(665,m-(i?88:38),110,!i);if(!i)VT(470,m-56,'0 V',40);else{PL([390,m-30,420,m-96,450,m-30,480,m-96,510,m-30],VO,9)}

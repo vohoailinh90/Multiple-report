@@ -128,6 +128,8 @@ Vườn rộng ra, Minh đổi sang máy bơm lớn và nguồn 12 V. Tấm mạ
 
 Chân đo nối vào điểm giữa hai con. Nó thấy 4 V, vừa sức chịu. Nguồn tụt còn 9 V thì mỗi phần còn 3 V, chân đo thấy 3 V. Cách này tên là **chia áp** [S3].
 
+**Vì sao là 20 và 10?** Muốn lấy 4 V trong 12 V, tức 1 phần trong 3, thì con trên phải cản gấp đôi con dưới. Còn hàng nghìn ôm là để ít hao điện: cặp này chỉ cho 0,4 mA chạy qua.
+
 ![Hai điện trở 20 kΩ và 10 kΩ chia 12 V, điểm giữa 4 V](images/chia-ap.png)
 
 **Chỉ dùng để đo, đừng dùng để nuôi máy.** Con 20 kΩ chỉ cho một dòng rất nhỏ đi qua, không đủ để bơm quay [S3]. Máy bơm phải lấy điện thẳng từ nguồn.
@@ -136,7 +138,7 @@ Chân đo nối vào điểm giữa hai con. Nó thấy 4 V, vừa sức chịu.
 
 Việc thứ ba: giữ cho một sợi dây luôn có câu trả lời rõ ràng.
 
-Máy tưới có nút "tưới ngay". Một chân của bo mạch lắng nghe nút ấy. Khi bấm, nút nối chân nghe xuống 0 V. Bo mạch hiểu: có người bấm.
+Máy tưới có nút "tưới ngay". Bo mạch có nhiều chân kim loại nhỏ để nối dây. Một chân được dùng để biết nút ấy có được bấm hay không. Ta gọi nó là **chân nghe**, tên kỹ thuật là chân vào (input pin). Khi bấm, nút nối chân nghe xuống 0 V. Bo mạch hiểu: có người bấm.
 
 Còn khi **không** bấm? Chân nghe không nối với gì cả. Nó lơ lửng, lúc báo cao lúc báo thấp [S4]. Nửa đêm không ai bấm, máy vẫn có thể tự tưới.
 
@@ -258,11 +260,13 @@ Vạch sai số hay gặp: vàng kim 5%, bạc 10%, nâu 1%, đỏ 2%. Loại ch
 
 **Điện trở xoay được.** Tên của nó là biến trở: một điện trở có con chạy ở giữa. Xoay núm là đổi chỗ con chạy, tức đổi tỉ lệ chia áp [S3]. Nút chỉnh âm lượng là nơi hay gặp nó [S11].
 
-**Loại đổi theo nhiệt và ánh sáng.** Nhiệt điện trở loại NTC cản ít đi khi nóng lên [S12]. Quang trở cản ít đi khi sáng lên [S13]. Ghép chúng vào mạch chia áp là bo mạch "thấy" được nóng và sáng. Bài về cảm biến sẽ nói kỹ.
+**Loại đổi theo nhiệt và ánh sáng.** Nhiệt điện trở loại NTC cản ít đi khi nóng lên [S12]. Quang trở cản ít đi khi sáng lên [S13].
 
 **Kéo xuống.** Cũng có thể nối điện trở từ chân nghe xuống GND, còn nút nối lên 5 V. Khi ấy không bấm là 0 V, bấm là 5 V [S4]. Nhiều bo mạch có sẵn điện trở kéo lên bên trong, chỉ cần bật bằng chương trình [S4].
 
 **Vì sao chia áp không nuôi được máy.** Dòng của máy bơm phải chui qua con đầu. Con 20 kΩ nối vào 12 V cho qua chưa tới 1 mA. Thay bằng con cản ít hơn thì con ấy lại nóng, có thể cháy [S3].
+
+**Chọn cặp nhỏ hơn được không?** Cặp 200 Ω và 100 Ω cũng ra 4 V. Nhưng dòng chạy suốt ngày đêm là 12 : 300 = 0,04 A, tức 40 mA. Con 200 Ω nhận 8 V nên tỏa 8 × 0,04 = 0,32 W, quá sức loại 0,25 W. Cặp 20 kΩ và 10 kΩ chỉ cho 12 : 30.000 = 0,0004 A, tức 0,4 mA. Chọn lớn quá cũng dở: chân đo lấy bớt một chút dòng là số đo đã lệch.
 
 **Vì sao chia áp sợ tải.** Thứ gì nối vào điểm giữa cũng lấy bớt dòng. Giả sử nối thêm một con 10 kΩ từ điểm giữa xuống GND. Nó nằm song song với con sau, nên hai con chỉ còn cản 5 kΩ. Điểm giữa tụt từ 4 V xuống 2,4 V.
 

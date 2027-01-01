@@ -42,9 +42,9 @@ class Parts(unittest.TestCase):
     def test_one_group_per_lesson_and_one_for_the_rest(self):
         groups, skipped = dr.parts(["CLAUDE.md", "lessons/README.md", "lessons/P02.spec.md", "lessons/P02/lesson.md",
                                     "lessons/P02/deck-src/p01.js", "lessons/P02/a.pptx", "lessons/P03/slides.json"])
-        self.assertEqual(groups, [["CLAUDE.md", "lessons/README.md"],
+        self.assertEqual(groups, [["CLAUDE.md"],
                                   ["lessons/P02.spec.md", "lessons/P02/lesson.md"], ["lessons/P03/slides.json"]])
-        self.assertEqual(skipped, 2)
+        self.assertEqual(skipped, 3)
 
 
 class Ask(unittest.TestCase):
@@ -66,6 +66,21 @@ class Main(unittest.TestCase):
     def test_no_key_is_exit_2(self):
         with mock.patch.dict("os.environ", {}, clear=True), mock.patch("sys.stderr"):
             self.assertEqual(dr.main(["1"]), 2)
+
+    def test_missing_cli_is_no_review(self):
+        with self.assertRaises(dr.ReviewError):
+            dr.run("no-such-command-here")
+
+    def test_exit_codes(self):
+        pull = json.dumps({"head": {"sha": "s"}, "base": {"sha": "b", "ref": "main"}, "title": "t"})
+
+        def run(*cmd, data=None):
+            return pull if cmd[0] == "gh" else "s" if cmd[1] == "rev-parse" else "a.md"
+        for answer, code in ((([], False), 0), (([GOOD], True), 1), (([], True), 4)):
+            with self.subTest(code=code), mock.patch.object(dr, "run", run), mock.patch("builtins.print"), \
+                    mock.patch.object(dr, "ask", return_value=answer), \
+                    mock.patch.dict("os.environ", {"DEEPSEEK_API_KEY": "k"}):
+                self.assertEqual(dr.main(["1", "--dry-run"]), code)
 
 
 if __name__ == "__main__":

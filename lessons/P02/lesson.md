@@ -90,7 +90,7 @@ Con của Minh có bốn vạch: **cam, cam, nâu, vàng kim**. Đọc lần lư
 
 Ghép lại: 3, 3, thêm một số 0, thành **330 Ω**.
 
-**Bắt đầu từ đầu nào?** Vạch vàng kim hoặc bạc là vạch cuối, thường đứng tách ra một chút [S1]. Để nó nằm bên phải rồi đọc từ trái sang.
+**Bắt đầu từ đầu nào?** Ở loại bốn vạch, vạch cuối thường là vàng kim hoặc bạc, và hay đứng tách ra một chút [S1]. Để nó nằm bên phải rồi đọc từ trái sang.
 
 **Lệch 5% là sao?** Không con nào đúng tuyệt đối. Mức lệch cho phép gọi là **sai số**. Con 330 Ω loại 5% có thể từ khoảng 314 đến 347 Ω. Với đèn báo, chừng ấy không ảnh hưởng gì.
 
@@ -130,7 +130,7 @@ Chân đo nối vào điểm giữa hai con. Nó thấy 4 V, vừa sức chịu.
 
 ![Hai điện trở 20 kΩ và 10 kΩ chia 12 V, điểm giữa 4 V](images/chia-ap.png)
 
-**Chỉ dùng để đo, đừng dùng để nuôi máy.** Nối máy bơm vào điểm giữa, dòng của máy bơm cũng phải chui qua con đầu. Điện áp tụt xuống, và con đầu có thể cháy [S3].
+**Chỉ dùng để đo, đừng dùng để nuôi máy.** Nối máy bơm vào điểm giữa, dòng của máy bơm phải chui qua con đầu. Con 20 kΩ cho qua chưa tới 1 mA, nên bơm đứng yên. Thay bằng con cản ít hơn thì con ấy lại nóng, có thể cháy [S3].
 
 ## Giữ cho nút bấm khỏi lơ lửng
 
@@ -185,10 +185,10 @@ Phải tính cho **lúc tệ nhất**, không phải lúc bình thường. Ông 
 **Đo thử, ba bước:**
 
 1. Ngắt nguồn. Nhấc điện trở ra khỏi mạch, ít nhất một chân.
-2. Vặn đồng hồ sang nấc ôm, chạm hai que vào hai chân.
-3. So với vạch màu. Con 330 Ω loại 5% còn tốt thì đồng hồ hiện khoảng 314 đến 347. Hiện "OL" là đã đứt.
+2. Vặn đồng hồ sang nấc ôm, chọn mức cao hơn trị số cần đo, như 2 kΩ. Chạm hai que vào hai chân.
+3. So với vạch màu. Con 330 Ω loại 5% còn tốt thì đồng hồ hiện khoảng 314 đến 347. Vặn lên mức cao nhất mà vẫn hiện "OL" là đã đứt.
 
-**Đừng vội thay con mới.** Điện trở cháy thường là **nạn nhân**. Một thứ khác hỏng trước, làm dòng điện tăng vọt qua nó [S7]. Ở máy của Minh, thủ phạm là rác kẹt trong máy bơm. Chỉ thay điện trở mà không gỡ rác thì con mới cũng cháy.
+**Đừng vội thay con mới.** Điện trở cháy thường là **nạn nhân**. Một thứ khác hỏng trước, làm dòng điện tăng vọt qua nó [S7]. Ở máy của Minh, rác kẹt làm dòng tăng vọt, mà con 0,25 W lại quá yếu. Lắp lại con 0,25 W mà không gỡ rác thì nó lại cháy.
 
 ## Điều cần nhớ
 

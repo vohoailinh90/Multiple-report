@@ -8,13 +8,13 @@ Mục lục: [`lessons/README.md`](lessons/README.md).
 
 ## Một bài được làm ra thế nào
 
-Hiện tại (chủ repo đặt, tạm thời): Claude thiết kế và tự viết bài trong phiên chính, Codex phản biện mỗi pull request,
+Hiện tại (chủ repo đặt, tạm thời): Claude thiết kế và tự viết bài trong phiên chính, DeepSeek phản biện mỗi pull request,
 rồi Claude + Moda dựng deck. Team model miễn phí trên VPS (`team-lesson`) tạm dừng, xem mục cuối.
 
 ```text
 mình hỏi Claude  →  Claude (kiến trúc sư) viết dàn ý, nguồn, slide plan
                  →  Claude viết lesson.md + slides.json, tự chạy gate cấu trúc (lesson_gates.py)
-                 →  PR → Codex review → sửa đến khi sạch → merge
+                 →  PR → DeepSeek review → sửa đến khi sạch → merge
                  →  agent ppt-design thiết kế → Claude + Moda dựng → ppt-design soi, document-expert chấm
                  →  lessons/<id>/<id>.pptx
 ```

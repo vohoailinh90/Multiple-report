@@ -38,7 +38,7 @@ Nó **chưa có** phần khoá: ai đang giữ bài nào chỉ thấy được b
 | 13 | **Việc xác định thì để script** | `sd101_slide_brief.py` cắt bài thành vai slide, gán màu khái niệm theo số bài; `finish` kiểm bảng layout. Phiên chỉ làm phần cần phán đoán. | Hai phiên cùng một bài làm ra hai kiểu khác nhau |
 | 14 | **Tự bảo vệ phiên khỏi chết giữa chừng** | Hook theo dõi ngữ cảnh: ~70% nhắc cập nhật file bàn giao, ~85% nhắc kết thúc; `SESSION-HANDOFF.md` có phần máy tự sinh và phần phiên tự viết; phát lại ở `SessionStart`. Ngân sách subagent (`route.py --record`, hook từ chối khi quá trần). | Mất việc làm dở, tốn gấp nhiều lần khi làm lại |
 
-Quy trình PR và Codex phản biện của họ là cùng một văn bản `AGENTS.md` với repo này, nên không phải chỗ khác biệt.
+Quy trình PR và Codex phản biện của họ là cùng một văn bản `AGENTS.md` với repo này, nên không phải chỗ khác biệt. Từ 2027-01-01 repo này thay Codex bằng DeepSeek, nên bước phản biện nay khác nhau.
 
 Quy mô để cân nhắc việc sao chép: hai công cụ khoá dài khoảng 2.900 dòng, kèm khoảng 4.300 dòng test, thêm `sd101_check.py` 1.566 dòng. Phần lớn
 là xử lý ca hiếm của 404 bài (hai bài chung nguồn, đếm thế hệ khi nhận lại, kiểm PNG/PPTX, huy hiệu Moda). Repo này không cần những phần đó.
@@ -111,7 +111,7 @@ Nguyên tắc: chỉ lấy cái chống đúng lỗi đã xảy ra, đi từ r�
 Không lấy: bài chung nguồn, chuỗi `taken_from`/`generation`, kiểm PNG/PPTX, bảng phân công đọc bằng máy. Với khoảng 20 bài và một điều phối viên, bảng
 Markdown ở tầng 1 đủ; bảng đọc bằng máy chỉ đáng khi có nhiều điều phối viên.
 
-Việc nằm trong `scripts/`, `tests/`, `docs/` và `CLAUDE.md` đi theo quy trình PR + Codex phản biện của repo (không đẩy thẳng).
+Việc nằm trong `scripts/`, `tests/`, `docs/` và `CLAUDE.md` đi theo quy trình PR + DeepSeek phản biện của repo (không đẩy thẳng).
 
 ## 5. Quyết định và việc còn mở
 

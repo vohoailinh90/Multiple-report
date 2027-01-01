@@ -1,0 +1,48 @@
+import json
+import sys
+import unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import deepseek_review as dr  # noqa: E402
+
+GOOD = {"severity": "P2", "file": "a.md", "line": 3, "title": "Sai số", "detail": "2 + 2 = 5"}
+
+
+def reply(content, finish="stop"):
+    return {"choices": [{"finish_reason": finish, "message": {"content": content}}]}
+
+
+class Parse(unittest.TestCase):
+    def test_clean_and_sorted(self):
+        self.assertEqual(dr.parse(reply('{"findings": []}')), [])
+        found = dr.parse(reply(json.dumps({"findings": [GOOD, dict(GOOD, severity="P0")]})))
+        self.assertEqual([item["severity"] for item in found], ["P0", "P2"])
+
+    def test_broken_reply_is_never_clean(self):
+        for bad in (reply('{"findings": []}', "length"), reply("ok"), reply("{}"), reply("[]"), reply(None), {},
+                    reply('{"findings": {}}'), reply('{"findings": ["x"]}'),
+                    reply(json.dumps({"findings": [dict(GOOD, severity="high")]})),
+                    reply(json.dumps({"findings": [dict(GOOD, detail="")]}))):
+            with self.subTest(bad=bad), self.assertRaises(dr.ReviewError):
+                dr.parse(bad)
+
+
+class Render(unittest.TestCase):
+    def test_marker_footer_and_no_mentions(self):
+        text = dr.render([dict(GOOD, detail="hỏi @codex review")], "a" * 40, "m")
+        self.assertTrue(text.startswith(dr.marker("a" * 40)))
+        self.assertIn("`a.md:3`", text)
+        self.assertNotIn("@codex", text)
+        self.assertTrue(text.endswith(dr.FOOTER))
+
+
+class Main(unittest.TestCase):
+    def test_no_key_is_exit_2(self):
+        with mock.patch.dict("os.environ", {}, clear=True), mock.patch("sys.stderr"):
+            self.assertEqual(dr.main(["1"]), 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

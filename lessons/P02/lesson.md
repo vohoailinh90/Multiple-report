@@ -61,7 +61,7 @@ Mức cản đo bằng **ôm (Ω)**. Minh có ba con số:
 
 ## Bên trong có gì
 
-Bên trong điện trở là một con đường dài và hẹp, quấn vòng quanh một lõi sứ.
+Bên trong loại điện trở hay gặp nhất là một con đường dài và hẹp, quấn vòng quanh một lõi sứ.
 
 Người ta phủ lên lõi sứ một lớp than hoặc kim loại rất mỏng, rồi cắt một rãnh xoắn vòng quanh [S5]. Điện không đi thẳng được nữa. Nó phải chạy vòng vèo theo dải xoắn.
 
@@ -218,7 +218,7 @@ Nếu chỉ nhớ một câu, hãy nhớ: **chọn điện trở phải hỏi ha
 
 Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua vẫn hiểu bài, nhưng hãy đọc mục Lưu ý trước khi cắm điện.
 
-**Bảng màu đầy đủ** [S8].
+**Bảng màu** [S8].
 
 | Màu | Chữ số | Số 0 thêm vào |
 |---|---|---|
@@ -233,7 +233,7 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 | Xám | 8 | 8 |
 | Trắng | 9 | 9 |
 
-Vạch sai số: vàng kim 5%, bạc 10%, nâu 1%, đỏ 2%. Vạch vàng kim ở vị trí thứ ba nghĩa là nhân với 0,1.
+Vạch sai số hay gặp: vàng kim 5%, bạc 10%, nâu 1%, đỏ 2%. Loại chính xác hơn có xanh lá 0,5%, xanh dương 0,25%, tím 0,1%. Ở vạch số 0 thêm vào, vàng kim nghĩa là nhân với 0,1, còn bạc là nhân với 0,01.
 
 **Loại năm vạch.** Ba vạch đầu là ba chữ số, vạch thứ tư là số 0 thêm vào, vạch cuối là sai số [S1]. Con 330 Ω loại 1% có vạch cam, cam, đen, đen, nâu.
 

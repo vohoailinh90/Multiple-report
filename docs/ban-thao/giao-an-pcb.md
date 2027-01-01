@@ -515,7 +515,7 @@ Không ghi ngày. Mỗi đợt một hoặc hai bài, bạn đọc và góp ý x
 | 13 | G05 | Nối hai nửa giáo án | **Mốc 4** |
 | 14 trở đi | E01–E06 theo ý bạn | Mỗi đợt một bài | |
 
-- **Mỗi bài qua sáu cổng:** spec và khuôn kiểm → bản nháp → `document-expert` mới đọc thử → pull request, Codex phản biện → làm deck → một `document-expert` mới khác chấm lại bản cuối.
+- **Mỗi bài qua sáu cổng:** spec và khuôn kiểm → bản nháp → `document-expert` mới đọc thử → pull request, DeepSeek phản biện → làm deck → một `document-expert` mới khác chấm lại bản cuối.
 - **Muốn đến CUDA sớm:** sau đợt 1, làm CHIP và G01–G04 rồi quay lại P02. G05 vẫn phải chờ K01.
 - **Hai bài cùng đợt** có thể viết song song, trừ khi bài này cần bài kia. P09 cần P08, P05 không cần P04. K04 cần K03, G02 cần G01, G04 cần G03, P03 cần P02: các cặp ấy viết lần lượt.
 

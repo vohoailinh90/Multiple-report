@@ -47,6 +47,21 @@ class Parts(unittest.TestCase):
         self.assertEqual(skipped, 2)
 
 
+class Ask(unittest.TestCase):
+    def test_runaway_thinking_is_concluded_from_its_notes(self):
+        first = reply("", "length")
+        first["choices"][0]["message"]["reasoning_content"] = "GHI CHÉP"
+        with mock.patch.object(dr, "call", side_effect=[first, reply(json.dumps({"findings": [GOOD]}))]) as call:
+            self.assertEqual(dr.ask("d", "t", "m", "k"), ([GOOD], True))
+        self.assertIn("GHI CHÉP", call.call_args.args[0][-1]["content"])
+        with mock.patch.object(dr, "call", side_effect=[first, reply("", "length")]), self.assertRaises(dr.ReviewError):
+            dr.ask("d", "t", "m", "k")
+
+    def test_cut_without_notes_is_no_review(self):
+        with mock.patch.object(dr, "call", return_value=reply("", "length")), self.assertRaises(dr.ReviewError):
+            dr.ask("d", "t", "m", "k")
+
+
 class Main(unittest.TestCase):
     def test_no_key_is_exit_2(self):
         with mock.patch.dict("os.environ", {}, clear=True), mock.patch("sys.stderr"):

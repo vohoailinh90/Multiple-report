@@ -5,8 +5,8 @@
     python3 scripts/deepseek_review.py <PR number> --dry-run  print the review, post nothing
 
 Needs DEEPSEEK_API_KEY (DEEPSEEK_REVIEW_MODEL is optional) and the gh CLI. The local checkout must be
-at the head of the pull request. Exit code: 0 no finding, 1 findings, 2 no review was obtained.
-Exit code 2 is never a clean review.
+at the head of the pull request. Exit code: 0 no finding, 1 findings, 2 no review was obtained
+(never a clean review), 3 this head already has a review: read that one.
 """
 import argparse
 import json
@@ -20,7 +20,8 @@ from concurrent.futures import ThreadPoolExecutor
 URL = "https://api.deepseek.com/chat/completions"
 DEFAULT_MODEL = "deepseek-flash"
 REPO = "vohoailinh90/multiple-report"
-MAX_TOKENS = 65536
+THINK_TOKENS = 24000  # about 90 seconds; without a cap the model keeps re-checking and never answers
+ANSWER_TOKENS = 8000
 # Not sent: drawing code and build products. The words on the slides are in slides.json.
 SKIPPED = ("/deck-src/", "/images/", "/deck.json", ".claim.json", ".pptx", "file_ids.json")
 SEVERITIES = ("P0", "P1", "P2", "P3")
@@ -37,8 +38,20 @@ Chỉ trả về JSON:
 Không có lỗi thì {"findings": []}."""
 
 
+CONCLUDE = """Dưới đây là ghi chép của bạn khi xét diff trên. Chốt lại: chỉ nêu lỗi mà ghi chép đã xác nhận và diff chứng minh được.
+Bỏ mọi điều ghi chép đã tự bác bỏ, còn ngờ, hoặc kết luận là ổn. "detail" chỉ ghi kết luận, không kể quá trình suy nghĩ.
+Trả về JSON đúng khuôn đã cho.
+
+Ghi chép:
+"""
+
+
 class ReviewError(Exception):
     """No usable review was obtained."""
+
+
+class AlreadyReviewed(Exception):
+    """This head has a review on the pull request."""
 
 
 def run(*cmd, data=None):
@@ -71,7 +84,7 @@ def parse(reply):
     return sorted(findings, key=lambda item: item["severity"])
 
 
-def render(findings, sha, model, skipped=0):
+def render(findings, sha, model, skipped=0, cut=0):
     lines = [marker(sha), f"**DeepSeek phản biện** (`{model}`), commit `{sha[:10]}`: "
              + (f"{len(findings)} góp ý." if findings else "không có góp ý."), ""]
     for number, item in enumerate(findings, 1):
@@ -80,14 +93,14 @@ def render(findings, sha, model, skipped=0):
                   "   " + item["detail"].replace("\n", "\n   "), ""]
     if skipped:
         lines.append(f"Không gửi đi {skipped} file mã vẽ slide, hình và file dựng sẵn.")
+    if cut:
+        lines.append(f"{cut} phần hết hạn mức suy nghĩ: góp ý chốt từ ghi chép dở, có thể còn sót lỗi.")
     # A reply must not ping people or start another bot.
     return "\n".join(lines).rstrip().replace("@", "@\u200b") + FOOTER
 
 
-def ask(diff, title, model, key):
-    body = {"model": model, "max_tokens": MAX_TOKENS, "response_format": {"type": "json_object"}, "messages": [
-        {"role": "system", "content": PROMPT},
-        {"role": "user", "content": f"Pull request: {title}\n\nDiff:\n{diff}"}]}
+def call(messages, model, key, **options):
+    body = {"model": model, "response_format": {"type": "json_object"}, "messages": messages, **options}
     request = urllib.request.Request(URL, json.dumps(body).encode(), {
         "Content-Type": "application/json", "Authorization": f"Bearer {key}"})
     try:
@@ -97,6 +110,23 @@ def ask(diff, title, model, key):
         raise ReviewError(f"DeepSeek answered {error.code}: {error.read().decode(errors='replace')[:500]}") from error
     except (OSError, ValueError) as error:
         raise ReviewError(f"DeepSeek did not answer: {error}") from error
+
+
+def ask(diff, title, model, key):
+    """Findings for one diff, and whether the model ran out of its thinking budget before answering."""
+    messages = [{"role": "system", "content": PROMPT},
+                {"role": "user", "content": f"Pull request: {title}\n\nDiff:\n{diff}"}]
+    reply = call(messages, model, key, max_tokens=THINK_TOKENS)
+    try:
+        choice = reply["choices"][0]
+        notes = choice["message"].get("reasoning_content")
+        cut = choice["finish_reason"] == "length" and bool(notes)
+    except (KeyError, IndexError, TypeError, AttributeError) as error:
+        raise ReviewError(f"unexpected reply: {error!r}") from error
+    if not cut:
+        return parse(reply), False
+    messages.append({"role": "user", "content": CONCLUDE + notes})
+    return parse(call(messages, model, key, max_tokens=ANSWER_TOKENS, thinking={"type": "disabled"})), True
 
 
 def parts(names):
@@ -132,7 +162,7 @@ def review(number, dry_run):
     if run("git", "rev-parse", "HEAD").strip() != sha:
         raise ReviewError(f"the checkout is not at the head of the pull request ({sha[:10]})")
     if not dry_run and already_reviewed(number, sha):
-        raise ReviewError(f"{sha[:10]} already has a DeepSeek review; read it, or push a fix first")
+        raise AlreadyReviewed(f"{sha[:10]} already has a DeepSeek review; read it, or push a fix first")
     run("git", "fetch", "-q", "origin", pull["base"]["ref"])
     span = f"{pull['base']['sha']}...{sha}"
     groups, skipped = parts(run("git", "diff", "--name-only", "-z", span).strip("\0").split("\0"))
@@ -141,9 +171,9 @@ def review(number, dry_run):
         raise ReviewError("the pull request changes no file that DeepSeek reviews")
     diffs = [run("git", "diff", "--no-color", "-U15", span, "--", *group) for group in groups]
     with ThreadPoolExecutor(4) as pool:  # one failed part raises: a partial review is no review
-        found = pool.map(lambda diff: parse(ask(diff, pull["title"], model, key)), diffs)
-        findings = sorted((item for part in found for item in part), key=lambda item: item["severity"])
-    text = render(findings, sha, model, skipped)
+        found = list(pool.map(lambda diff: ask(diff, pull["title"], model, key), diffs))
+    findings = sorted((item for part, _ in found for item in part), key=lambda item: item["severity"])
+    text = render(findings, sha, model, skipped, sum(cut for _, cut in found))
     print(text)
     if not dry_run:
         posted = run("gh", "api", f"repos/{REPO}/issues/{number}/comments", "--input", "-",
@@ -159,6 +189,9 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         return review(args.number, args.dry_run)
+    except AlreadyReviewed as error:
+        print(error, file=sys.stderr)
+        return 3
     except ReviewError as error:
         print(f"NO REVIEW: {error}", file=sys.stderr)
         return 2

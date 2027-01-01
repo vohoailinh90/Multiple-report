@@ -186,7 +186,7 @@ Phải tính cho **lúc tệ nhất**, không phải lúc bình thường. Ông 
 
 1. Ngắt nguồn. Nhấc điện trở ra khỏi mạch, ít nhất một chân.
 2. Vặn đồng hồ sang nấc ôm, chọn mức cao hơn trị số cần đo, như 2 kΩ. Chạm hai que vào hai chân.
-3. So với vạch màu. Con 330 Ω loại 5% còn tốt thì đồng hồ hiện khoảng 314 đến 347. Vặn lên mức cao nhất mà vẫn hiện "OL" là đã đứt.
+3. So với vạch màu. Con 330 Ω loại 5% còn tốt thì đồng hồ hiện khoảng 314 đến 347 Ω. Có máy viết là 0,330, tính theo kΩ. Vặn lên mức cao nhất mà vẫn hiện "OL" là đã đứt.
 
 **Đừng vội thay con mới.** Điện trở cháy thường là **nạn nhân**. Một thứ khác hỏng trước, làm dòng điện tăng vọt qua nó [S7]. Ở máy của Minh, rác kẹt làm dòng tăng vọt, mà con 0,25 W lại quá yếu. Lắp lại con 0,25 W mà không gỡ rác thì nó lại cháy.
 
@@ -244,7 +244,7 @@ Vạch sai số: vàng kim 5%, bạc 10%, nâu 1%, đỏ 2%. Vạch vàng kim �
 
 **Vì sao không có con 300 Ω trong hộp?** Hãng làm theo dãy trị số chuẩn. Dãy E12 có 12 nấc: 10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82, rồi lặp lại với nhiều số 0 hơn. Dãy E24 dày hơn và có số 30 [S9]. Cần số lạ thì nối hai con thành một hàng, mức cản cộng lại.
 
-**Làm bằng gì.**
+**Làm bằng gì.** Hay gặp nhất là màng than và màng kim loại. Loại dây quấn dành cho chỗ nóng.
 
 | Loại | Bên trong | Hay dùng khi |
 |---|---|---|
@@ -259,7 +259,7 @@ Vạch sai số: vàng kim 5%, bạc 10%, nâu 1%, đỏ 2%. Vạch vàng kim �
 
 **Nóng quanh năm thì sao?** Số oát in trong **datasheet**, tức tờ thông số của hãng, chỉ đúng tới một nhiệt độ nhất định. Với con màng kim loại trong nguồn [S5], đó là 70 °C. Chỗ đặt nóng hơn thì phải dùng ít hơn số ghi.
 
-**Biến trở.** Đây là điện trở có con chạy ở giữa. Xoay núm là đổi chỗ con chạy, tức đổi tỉ lệ chia áp [S3]. Nút chỉnh âm lượng là nơi hay gặp nó [S11].
+**Điện trở xoay được.** Tên của nó là biến trở: một điện trở có con chạy ở giữa. Xoay núm là đổi chỗ con chạy, tức đổi tỉ lệ chia áp [S3]. Nút chỉnh âm lượng là nơi hay gặp nó [S11].
 
 **Loại đổi theo nhiệt và ánh sáng.** Nhiệt điện trở loại NTC cản ít đi khi nóng lên [S12]. Quang trở cản ít đi khi sáng lên [S13]. Ghép chúng vào mạch chia áp là bo mạch "thấy" được nóng và sáng. Bài về cảm biến sẽ nói kỹ.
 

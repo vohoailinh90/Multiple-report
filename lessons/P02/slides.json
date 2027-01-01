@@ -246,7 +246,7 @@
    ],
    "bullets": [
     "3 V × 0,009 A = 0,027 W",
-    "Cần 0,027 W, chịu được 0,25 W: dư hơn 9 lần",
+    "Cần 0,027 W, chịu được 0,25 W: gấp hơn 9 lần",
     "0,25 W: khoảng 6 mm. 0,5 W: khoảng 9 mm",
     "Con to chịu nóng giỏi hơn",
     "Cỡ thân không cho biết nó cản bao nhiêu"
@@ -284,7 +284,7 @@
     "Chân đo chịu tối đa 5 V. Thẳng 12 V: hỏng. 4 V: vừa sức",
     "12 : 3 = 4 V mỗi phần. Con sau nhận 1 phần"
    ],
-   "notes": "Vườn rộng ra, Minh đổi sang máy bơm lớn và nguồn 12 V. Bo mạch cần biết nguồn ấy còn khỏe hay đã yếu, nhưng chân đo của bo chỉ chịu được tối đa 5 V. Ông thợ đặt hai điện trở nối thành một hàng: 20 kΩ rồi 10 kΩ. Chữ k nghĩa là nghìn. Nước qua hai đoạn ống hẹp thì sức đẩy phải chia ra, đoạn nào cản nhiều hơn thì nhận phần nhiều hơn. Tổng cộng ba phần, mỗi phần 4 V. Chân đo nối vào điểm giữa nên thấy 4 V. Cách này tên là chia áp.",
+   "notes": "Vườn rộng ra, Minh đổi sang máy bơm lớn và nguồn 12 V. Tấm mạch điều khiển máy gọi là bo mạch. Nó cần biết nguồn ấy còn khỏe hay đã yếu, nhưng chân đo của bo chỉ chịu được tối đa 5 V. Ông thợ đặt hai điện trở nối thành một hàng: 20 kΩ rồi 10 kΩ. Chữ k nghĩa là nghìn. Nước qua hai đoạn ống hẹp thì sức đẩy phải chia ra, đoạn nào cản nhiều hơn thì nhận phần nhiều hơn. Tổng cộng ba phần, mỗi phần 4 V. Chân đo nối vào điểm giữa nên thấy 4 V. Cách này tên là chia áp.",
    "layout": "connection-diagram",
    "tone": "light",
    "chapter": "Ba việc còn lại"
@@ -299,7 +299,7 @@
     "Để đo: được. Nguồn 12 V, chân đo 4 V",
     "Nguồn 9 V, chân đo 3 V: nguồn yếu đi, bo mạch thấy ngay",
     "Để nuôi máy bơm: không. Con 20 kΩ cho qua chưa tới 1 mA, bơm đứng yên",
-    "Thay con cản ít hơn: con ấy nóng, có thể cháy"
+    "Máy bơm phải lấy điện thẳng từ nguồn"
    ],
    "notes": "Mạch chia áp rất hợp để đo. Nguồn tụt từ 12 V còn 9 V thì điểm giữa tụt từ 4 V còn 3 V, vẫn đúng một phần ba, nên bo mạch biết ngay nguồn đang yếu. Nhưng đừng lấy điểm giữa để nuôi máy. Nối máy bơm vào đó thì dòng của máy bơm phải chui qua con đầu. Con 20 kΩ cho qua chưa tới 1 mA, nên bơm đứng yên. Nếu thay bằng con cản ít hơn cho bơm có điện thì chính con ấy lại nóng lên và có thể cháy. Máy bơm phải lấy điện thẳng từ nguồn.",
    "layout": "two-column-comparison",
@@ -346,11 +346,11 @@
     "S4"
    ],
    "bullets": [
-    "Không bấm: chân nghe thấy 5 V, đứng yên ở 5 V",
+    "Không bấm: không có dòng nên chân nghe thấy đủ 5 V",
     "Bấm nút: chân nghe thấy 0 V, chỉ một dòng rất nhỏ qua con 10 kΩ",
     "Thay bằng dây, bấm nút: ngắn mạch, dòng điện tăng vọt"
    ],
-   "notes": "So ba hình từ trái sang. Hình một, không bấm: nút hở, con 10 kΩ nối chân nghe với 5 V, nên chân nghe thấy 5 V. Gần như không có dòng điện nào chạy, vì vậy hình không có mũi tên. Hình hai, bấm nút: chân nghe nối thẳng xuống 0 V; chỉ có một dòng rất nhỏ chạy từ 5 V qua con 10 kΩ xuống 0 V. Hình ba trả lời câu hỏi có thay điện trở bằng sợi dây được không: không. Bấm nút lúc ấy là nối thẳng 5 V xuống 0 V, dòng điện tăng vọt, gọi là ngắn mạch.",
+   "notes": "So ba hình từ trái sang. Hình một, không bấm: nút hở, con 10 kΩ nối chân nghe với 5 V, gần như không có dòng điện nào chạy qua nó, nên nó không giữ lại vôn nào: chân nghe thấy đủ 5 V. Vì vậy hình không có mũi tên. Hình hai, bấm nút: chân nghe nối thẳng xuống 0 V; chỉ có một dòng rất nhỏ chạy từ 5 V qua con 10 kΩ xuống 0 V. Hình ba trả lời câu hỏi có thay điện trở bằng sợi dây được không: không. Bấm nút lúc ấy là nối thẳng 5 V xuống 0 V, dòng điện tăng vọt, gọi là ngắn mạch.",
    "layout": "flow",
    "tone": "dark",
    "chapter": "Ba việc còn lại"
@@ -379,8 +379,8 @@
     "S6"
    ],
    "bullets": [
-    "Chạy tốt: 0,2 W",
-    "Bị kẹt: 1,25 W",
+    "Chạy tốt: 0,1 V × 2 A = 0,2 W",
+    "Bị kẹt: 0,25 V × 5 A = 1,25 W",
     "Loại 0,25 W: cháy",
     "Loại 2 W: đủ sức, còn dư",
     "Minh lắp loại 0,25 W: lúc kẹt, nhiệt gấp 5 lần sức chịu"
@@ -399,11 +399,11 @@
    "bullets": [
     "1. Ngắt nguồn, nhấc ra: nhấc ít nhất một chân",
     "2. Đo ở nấc ôm: mức 2 kΩ, chạm hai chân",
-    "3. So với vạch màu. 314 đến 347: còn tốt",
-    "Vẫn “OL” ở mức cao nhất: đứt",
+    "3. So với vạch màu. 314 đến 347 Ω: còn tốt",
+    "“OL”: vặn mức cao nhất vẫn OL là đã đứt",
     "Dấu hiệu: cháy đen, vạch sạm, mùi khét. Có con nhìn bề ngoài vẫn lành"
    ],
-   "notes": "Nhìn trước: thân cháy đen, vạch màu sạm đi, mùi khét. Nhưng có con nhìn bề ngoài vẫn lành, nên phải đo. Bước một, ngắt nguồn rồi nhấc điện trở ra khỏi mạch, ít nhất một chân; để nguyên thì các linh kiện khác tạo thêm đường cho điện đi, số đo hay sai. Bước hai, vặn đồng hồ sang nấc ôm, chọn mức cao hơn trị số cần đo, như 2 kΩ cho con 330 ôm. Bước ba, so với vạch màu. Hiện OL thì vặn lên mức cao hơn; mức cao nhất mà vẫn OL mới là đã đứt.",
+   "notes": "Nhìn trước: thân cháy đen, vạch màu sạm đi, mùi khét. Nhưng có con nhìn bề ngoài vẫn lành, nên phải đo. Bước một, ngắt nguồn rồi nhấc điện trở ra khỏi mạch, ít nhất một chân; để nguyên thì các linh kiện khác tạo thêm đường cho điện đi, số đo hay sai. Bước hai, vặn đồng hồ sang nấc ôm, chọn mức cao hơn trị số cần đo, như 2 kΩ cho con 330 ôm. Bước ba, so với vạch màu. Có máy hiện 0,330, tức tính theo kΩ, vẫn là 330 Ω. Hiện OL nghĩa là quá lớn, không đo được: vặn lên mức cao hơn; mức cao nhất mà vẫn OL mới là đã đứt.",
    "layout": "flow",
    "tone": "dark",
    "chapter": "Khi nó cháy"
@@ -432,7 +432,7 @@
    "sources": [],
    "bullets": [
     "Giữ đèn: 330 Ω cho đèn LED đỏ ở 5 V",
-    "Chia điện áp, 2 : 1: cản nhiều hơn nhận phần nhiều hơn",
+    "Chia điện áp, 20 và 10 kΩ: cản nhiều hơn nhận phần nhiều hơn",
     "Giữ nút: 10 kΩ kéo nhẹ chân nghe lên 5 V",
     "Đo dòng: 0,05 Ω, dòng lớn thì điện áp cao",
     "Bao nhiêu ôm? Bao nhiêu oát?",
@@ -448,7 +448,7 @@
    "section": "Tự kiểm tra",
    "sources": [],
    "bullets": [
-    "Nguồn 5 V, đèn dùng 2 V, muốn 5 mA: mấy ôm? 600 Ω (3 : 0,005), hoặc lấy 680 Ω",
+    "Nguồn 5 V, đèn dùng 2 V, muốn 5 mA: mấy ôm? 600 Ω (5 − 2 = 3 V, 3 : 0,005 = 600)",
     "Nâu 1, đen 0, cam 3, vàng kim: bao nhiêu? 10 kΩ",
     "Hai con giống nhau, 5 V: điểm giữa mấy vôn? 2,5 V",
     "Nhận 5 V, có 0,1 A: loại 0,25 W chịu nổi? Không, 0,5 W",
@@ -471,7 +471,7 @@
     "0 đen, 1 nâu, 2 đỏ, 3 cam, 4 vàng, 5 xanh lá, 6 xanh dương, 7 tím, 8 xám, 9 trắng",
     "Vạch cuối, sai số: vàng kim 5%, bạc 10%, nâu 1%, đỏ 2%",
     "Loại năm vạch: ba vạch đầu là ba chữ số; 330 Ω, lệch 1%",
-    "Loại dán, in số: 331 là 330 Ω, 103 là 10 kΩ, 0 là gần như không cản"
+    "Loại dán, số cuối là số chữ số 0 phải thêm: 331 là 330 Ω, 103 là 10 kΩ, 0 là gần như không cản"
    ],
    "notes": "Trang này để tra, không cần học thuộc. Dải màu trên cùng cho chữ số của từng màu; ở vạch thêm số 0, con số ấy là số chữ số 0 phải thêm. Loại năm vạch có ba vạch đầu là ba chữ số, vạch thứ tư là số 0 thêm vào, vạch cuối là sai số: cam, cam, đen, đen, nâu là 330 ôm loại 1%. Loại dán trên bo mạch là hình chữ nhật đen bé xíu, in số thay vì vạch, số cuối là số chữ số 0 thêm vào. Con in số 0 gần như không cản: nó là cầu nối hai đường mạch.",
    "layout": "lookup-table",
@@ -544,8 +544,8 @@
     "S2: SparkFun, Light-Emitting Diodes (LEDs)",
     "S3: SparkFun, Voltage Dividers",
     "S4: SparkFun, Pull-up Resistors",
-    "S5: Vishay, MBB/SMA 0207 Metal Film Resistors, datasheet",
-    "S6: Vishay, WSL Power Metal Strip Resistors, datasheet",
+    "S5: Vishay, MBB/SMA 0207, datasheet",
+    "S6: Vishay, WSL, datasheet",
     "S7: Wikipedia, Resistor",
     "S8: Wikipedia, Electronic color code",
     "S9: Wikipedia, E series of preferred numbers",
@@ -554,7 +554,7 @@
     "S12: Wikipedia, Thermistor",
     "S13: Wikipedia, Photoresistor",
     "S14: Wikipedia, Shunt (electrical)",
-    "S15: Ảnh ba con điện trở, Afrank99, CC BY-SA 2.5 (Commons)"
+    "S15: Ảnh: Afrank99, CC BY-SA 2.5"
    ],
    "notes": "Mỗi tên trên trang này là một liên kết bấm được, mở thẳng trang gốc để bạn tự kiểm lại. Bốn trang đầu là bài hướng dẫn tiếng Anh của SparkFun về điện trở, đèn LED, chia áp và điện trở kéo lên; đó là chỗ nên đọc trước nếu muốn học tiếp. Hai trang Vishay là tờ thông số của hãng cho loại màng kim loại và loại đo dòng. Các trang Wikipedia dùng cho bảng màu, dãy trị số chuẩn và họ hàng của điện trở. Nguồn cuối là trang chứa ảnh ba con điện trở thật.",
    "layout": "references",

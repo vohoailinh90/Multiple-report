@@ -29,7 +29,7 @@ Minh và ông thợ là chuyện do bài đặt ra.
 
 Việc thứ nhất của điện trở là giữ đèn, vì đèn không biết tự giữ mình.
 
-Nhớ lại vòng nước ở bài P01. Nguồn điện là máy bơm, dây dẫn là ống, điện là nước. Điện trở là một **đoạn ống hẹp**.
+Nhớ lại vòng nước ở bài P01. Nguồn điện giống cái bơm đẩy nước, dây dẫn là ống, điện là nước. Điện trở là một **đoạn ống hẹp**.
 
 Đèn báo là loại **LED**. Lúc đã sáng, chỉ cần đẩy mạnh hơn một chút là dòng điện tăng vọt. Nối thẳng vào nguồn, nó ăn quá nhiều điện rồi tự hỏng [S2].
 
@@ -110,7 +110,7 @@ Con 330 Ω của Minh nhận 3 V, có 0,009 A chạy qua: 3 × 0,009 = **0,027 W
 
 Loại nhỏ hay gặp chịu được **0,25 W** [S1]. Gấp hơn 9 lần mức cần. Sờ vào gần như không thấy ấm.
 
-**Con to chịu nóng giỏi hơn.** Thân to thì tỏa nhiệt tốt hơn. Con 0,25 W dài khoảng 6 mm, con 0,5 W dài khoảng 9 mm [S1]. Kích thước không cho biết nó cản bao nhiêu. Nó cho biết **chịu nóng bao nhiêu**.
+**Con to chịu nóng giỏi hơn.** Thân to thì tỏa nhiệt tốt hơn. Con 0,25 W dài khoảng 6 mm, con 0,5 W dài khoảng 9 mm [S1]. Cỡ thân cho biết **sức chịu nóng**, không cho biết mức cản.
 
 Vậy là đủ hai câu hỏi để chọn một con: bao nhiêu **ôm**, và bao nhiêu **oát**. Luôn chọn con có số oát cao hơn hẳn số vừa tính.
 
@@ -118,7 +118,7 @@ Vậy là đủ hai câu hỏi để chọn một con: bao nhiêu **ôm**, và b
 
 Giữ đèn là việc thứ nhất. Việc thứ hai là chia điện áp: hai điện trở đứng nối nhau có thể chia một điện áp lớn thành phần nhỏ hơn.
 
-Vườn rộng ra, Minh đổi sang máy bơm lớn và nguồn 12 V. Bo mạch cần biết nguồn ấy còn khỏe hay đã yếu. Nhưng chân đo của bo chỉ chịu được tối đa 5 V. Đưa thẳng 12 V vào là hỏng.
+Vườn rộng ra, Minh đổi sang máy bơm lớn và nguồn 12 V. Tấm mạch điều khiển máy, gọi là **bo mạch**, cần biết nguồn ấy còn khỏe không. Nó đo qua một **chân đo**. Chân ấy chỉ chịu được tối đa 5 V. Đưa thẳng 12 V vào là hỏng.
 
 Ông thợ đặt hai điện trở nối thành một hàng: **20 kΩ** rồi **10 kΩ**. Chữ `k` nghĩa là nghìn. Nước qua hai đoạn ống hẹp thì sức đẩy phải chia ra. Đoạn nào cản nhiều hơn thì nhận phần nhiều hơn.
 
@@ -126,11 +126,11 @@ Vườn rộng ra, Minh đổi sang máy bơm lớn và nguồn 12 V. Bo mạch 
 - Mỗi phần: 12 : 3 = 4 V.
 - Con sau nhận 1 phần, tức **4 V**.
 
-Chân đo nối vào điểm giữa hai con. Nó thấy 4 V, vừa sức chịu. Nguồn tụt còn 9 V thì nó thấy 3 V. Cách này tên là **chia áp** [S3].
+Chân đo nối vào điểm giữa hai con. Nó thấy 4 V, vừa sức chịu. Nguồn tụt còn 9 V thì mỗi phần còn 3 V, chân đo thấy 3 V. Cách này tên là **chia áp** [S3].
 
 ![Hai điện trở 20 kΩ và 10 kΩ chia 12 V, điểm giữa 4 V](images/chia-ap.png)
 
-**Chỉ dùng để đo, đừng dùng để nuôi máy.** Nối máy bơm vào điểm giữa, dòng của máy bơm phải chui qua con đầu. Con 20 kΩ cho qua chưa tới 1 mA, nên bơm đứng yên. Thay bằng con cản ít hơn thì con ấy lại nóng, có thể cháy [S3].
+**Chỉ dùng để đo, đừng dùng để nuôi máy.** Con 20 kΩ chỉ cho một dòng rất nhỏ đi qua, không đủ để bơm quay [S3]. Máy bơm phải lấy điện thẳng từ nguồn.
 
 ## Giữ cho nút bấm khỏi lơ lửng
 
@@ -142,7 +142,7 @@ Còn khi **không** bấm? Chân nghe không nối với gì cả. Nó lơ lửn
 
 Hãy nghĩ tới cánh cửa có lò xo. Không ai đẩy, lò xo kéo cửa về chỗ cũ. Có người đẩy, cửa mở dễ dàng, vì lò xo kéo rất nhẹ.
 
-Một con **10 kΩ** làm cái lò xo ấy. Không ai bấm, nó kéo chân nghe lên 5 V. Có người bấm, nút nối thẳng xuống 0 V, mạnh hơn hẳn.
+Một con **10 kΩ** làm cái lò xo ấy. Không ai bấm, gần như không có dòng chạy qua nó, nên nó không giữ lại vôn nào: chân nghe thấy đủ 5 V. Có người bấm, nút nối thẳng xuống 0 V, mạnh hơn hẳn.
 
 ![Trái: không bấm, điện trở 10 kΩ kéo chân nghe lên 5 V. Phải: bấm, nút nối chân nghe xuống 0 V](images/nut-bam.png)
 
@@ -167,7 +167,7 @@ Cho dòng của máy bơm chảy qua một con điện trở chỉ **0,05 Ω**. 
 
 Bo mạch thấy số vôn nhảy từ 0,1 lên 0,25 thì biết máy bơm kẹt, và tắt nó đi.
 
-**Lần này Minh suýt quên câu hỏi thứ hai.** Minh lắp loại 0,25 W. Hôm rác kẹt, nó phải tỏa 1,25 W, gấp 5 lần sức chịu. Nó bốc khói. Nó cản ít, nhưng dòng qua nó rất lớn nên vẫn nóng.
+**Lần này Minh suýt quên câu hỏi thứ hai.** Minh lắp loại 0,25 W. Hôm rác kẹt, nó phải tỏa 0,25 V × 5 A = 1,25 W, gấp 5 lần sức chịu. Nó bốc khói. Nó cản ít, nhưng dòng qua nó rất lớn nên vẫn nóng.
 
 Phải tính cho **lúc tệ nhất**, không phải lúc bình thường. Ông thợ đưa con khác, cũng 0,05 Ω nhưng chịu được **2 W**. Hãng có làm sẵn loại này để đo dòng [S6].
 
@@ -177,16 +177,13 @@ Phải tính cho **lúc tệ nhất**, không phải lúc bình thường. Ông 
 
 **Dấu hiệu:** thân cháy đen, vạch màu sạm đi, mùi khét. Có con nhìn bề ngoài vẫn lành.
 
-**Bên trong xảy ra gì?**
-
-- **Đứt:** dải than hoặc kim loại bị cháy đứt. Điện không qua được nữa.
-- **Đổi trị số:** nóng lâu ngày, mức cản không còn đúng như vạch màu.
+Lớp dẫn điện bên trong có thể đứt hẳn, hoặc mức cản không còn đúng như vạch màu.
 
 **Đo thử, ba bước:**
 
 1. Ngắt nguồn. Nhấc điện trở ra khỏi mạch, ít nhất một chân.
 2. Vặn đồng hồ sang nấc ôm, chọn mức cao hơn trị số cần đo, như 2 kΩ. Chạm hai que vào hai chân.
-3. So với vạch màu. Con 330 Ω loại 5% còn tốt thì đồng hồ hiện khoảng 314 đến 347 Ω. Có máy viết là 0,330, tính theo kΩ. Vặn lên mức cao nhất mà vẫn hiện "OL" là đã đứt.
+3. So với vạch màu. Con 330 Ω loại 5% còn tốt thì đồng hồ hiện khoảng 314 đến 347 Ω. Nếu hiện "OL" (quá lớn, không đo được), vặn lên mức cao nhất. Vẫn "OL" là đã đứt.
 
 **Đừng vội thay con mới.** Điện trở cháy thường là **nạn nhân**. Một thứ khác hỏng trước, làm dòng điện tăng vọt qua nó [S7]. Ở máy của Minh, rác kẹt làm dòng tăng vọt, mà con 0,25 W lại quá yếu. Lắp lại con 0,25 W mà không gỡ rác thì nó lại cháy.
 
@@ -265,9 +262,13 @@ Vạch sai số: vàng kim 5%, bạc 10%, nâu 1%, đỏ 2%. Vạch vàng kim �
 
 **Kéo xuống.** Cũng có thể nối điện trở từ chân nghe xuống GND, còn nút nối lên 5 V. Khi ấy không bấm là 0 V, bấm là 5 V [S4]. Nhiều bo mạch có sẵn điện trở kéo lên bên trong, chỉ cần bật bằng chương trình [S4].
 
+**Vì sao chia áp không nuôi được máy.** Dòng của máy bơm phải chui qua con đầu. Con 20 kΩ nối vào 12 V cho qua chưa tới 1 mA. Thay bằng con cản ít hơn thì con ấy lại nóng, có thể cháy [S3].
+
 **Vì sao chia áp sợ tải.** Thứ gì nối vào điểm giữa cũng lấy bớt dòng. Giả sử nối thêm một con 10 kΩ từ điểm giữa xuống GND. Nó nằm song song với con sau, nên hai con chỉ còn cản 5 kΩ. Điểm giữa tụt từ 4 V xuống 2,4 V.
 
 **Chia áp chỉ đi một chiều.** Nó hạ được điện áp, như đưa tín hiệu 5 V xuống 3,3 V, chứ không nâng lên được [S3].
+
+**Đồng hồ hiện 0,330?** Có máy tính theo kΩ: 0,330 kΩ là 330 Ω.
 
 **Đo trong mạch hay sai.** Các linh kiện khác tạo thêm đường cho điện đi, nên đồng hồ thường hiện số nhỏ hơn thật. Vì thế phải nhấc ít nhất một chân.
 

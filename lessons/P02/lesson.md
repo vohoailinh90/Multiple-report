@@ -239,7 +239,7 @@ Vạch sai số hay gặp: vàng kim 5%, bạc 10%, nâu 1%, đỏ 2%. Loại ch
 
 **Loại dán trên bo mạch.** Đó là hình chữ nhật đen bé xíu, in số thay vì vạch. Số cuối là số chữ số 0 thêm vào [S1]. In `331` là 330 Ω, in `103` là 10 kΩ. In `0` là gần như không cản: nó là chiếc cầu nối hai đường mạch [S10].
 
-**Vì sao không có con 300 Ω trong hộp?** Hãng làm theo dãy trị số chuẩn. Dãy E12 có 12 nấc: 10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82, rồi lặp lại với nhiều số 0 hơn. Dãy E24 dày hơn và có số 30 [S9]. Cần số lạ thì nối hai con thành một hàng, mức cản cộng lại.
+**Vì sao không có con 300 Ω trong hộp?** Hãng làm theo dãy trị số chuẩn. Hộp của Minh theo dãy E12, có 12 nấc: 10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82, rồi lặp lại với nhiều số 0 hơn. Dãy E24 dày hơn và có số 30, nên 300 Ω vẫn có bán [S9]. Cần số không có sẵn thì nối hai con thành một hàng, mức cản cộng lại.
 
 **Làm bằng gì.** Hay gặp nhất là màng than và màng kim loại. Loại dây quấn dành cho chỗ nóng.
 

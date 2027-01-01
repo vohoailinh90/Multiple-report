@@ -96,7 +96,7 @@ def render(findings, sha, model, skipped=0, cut=0):
         lines += [f"{number}. **{item['severity']}** `{item['file']}{line}`: {item['title']}", "",
                   "   " + item["detail"].replace("\n", "\n   "), ""]
     if skipped:
-        lines.append(f"Không gửi đi {skipped} file mã vẽ slide, hình và file dựng sẵn.")
+        lines.append(f"Không gửi đi {skipped} file không thuộc phạm vi phản biện (mã vẽ slide, hình, PPTX, deck.json, khoá bài, mục lục tự sinh).")
     if cut:
         lines.append(f"{cut} phần hết hạn mức suy nghĩ: góp ý chốt từ ghi chép dở, có thể còn sót lỗi.")
     # A reply must not ping people or start another bot.
@@ -200,6 +200,9 @@ def main(argv=None):
         return 3
     except ReviewError as error:
         print(f"NO REVIEW: {error}", file=sys.stderr)
+        return 2
+    except Exception as error:  # a crash would exit 1, which means "findings"
+        print(f"NO REVIEW: unexpected {error!r}", file=sys.stderr)
         return 2
 
 

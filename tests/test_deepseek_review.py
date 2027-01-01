@@ -71,6 +71,10 @@ class Main(unittest.TestCase):
         with self.assertRaises(dr.ReviewError):
             dr.run("no-such-command-here")
 
+    def test_crash_is_not_findings(self):
+        with mock.patch.object(dr, "review", side_effect=KeyError("body")), mock.patch("sys.stderr"):
+            self.assertEqual(dr.main(["1"]), 2)
+
     def test_exit_codes(self):
         pull = json.dumps({"head": {"sha": "s"}, "base": {"sha": "b", "ref": "main"}, "title": "t"})
 

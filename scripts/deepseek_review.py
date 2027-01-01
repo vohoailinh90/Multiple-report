@@ -174,6 +174,7 @@ def review(number, dry_run):
     if not groups:
         raise ReviewError("the pull request changes no file that DeepSeek reviews")
     unseen = "\n\nFile khác trong pull request, có thật nhưng không gửi kèm nội dung (đừng báo là thiếu):\n" + "\n".join(skipped)
+    unseen = unseen if skipped else ""
     diffs = [run("git", "diff", "--no-color", "-U15", span, "--", *group) + unseen for group in groups]
     with ThreadPoolExecutor(4) as pool:  # one failed part raises: a partial review is no review
         found = list(pool.map(lambda diff: ask(diff, pull["title"], model, key), diffs))

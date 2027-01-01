@@ -270,7 +270,7 @@ Vạch sai số hay gặp: vàng kim 5%, bạc 10%, nâu 1%, đỏ 2%. Loại ch
 
 **Vì sao chia áp sợ tải.** Thứ gì nối vào điểm giữa cũng lấy bớt dòng. Giả sử nối thêm một con 10 kΩ từ điểm giữa xuống GND. Nó nằm song song với con sau, nên hai con chỉ còn cản 5 kΩ. Điểm giữa tụt từ 4 V xuống 2,4 V.
 
-**Chia áp chỉ đi một chiều.** Nó hạ được điện áp, như đưa tín hiệu 5 V xuống 3,3 V, chứ không nâng lên được [S3].
+**Chia áp chỉ hạ được, không nâng được.** Nó hạ được điện áp, như đưa tín hiệu 5 V xuống 3,3 V, chứ không nâng lên được [S3].
 
 **Đồng hồ hiện 0,330?** Có máy tính theo kΩ: 0,330 kΩ là 330 Ω.
 

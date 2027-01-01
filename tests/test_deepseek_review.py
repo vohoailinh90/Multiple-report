@@ -38,6 +38,15 @@ class Render(unittest.TestCase):
         self.assertTrue(text.endswith(dr.FOOTER))
 
 
+class Parts(unittest.TestCase):
+    def test_one_group_per_lesson_and_one_for_the_rest(self):
+        groups, skipped = dr.parts(["CLAUDE.md", "lessons/README.md", "lessons/P02.spec.md", "lessons/P02/lesson.md",
+                                    "lessons/P02/deck-src/p01.js", "lessons/P02/a.pptx", "lessons/P03/slides.json"])
+        self.assertEqual(groups, [["CLAUDE.md", "lessons/README.md"],
+                                  ["lessons/P02.spec.md", "lessons/P02/lesson.md"], ["lessons/P03/slides.json"]])
+        self.assertEqual(skipped, 2)
+
+
 class Main(unittest.TestCase):
     def test_no_key_is_exit_2(self):
         with mock.patch.dict("os.environ", {}, clear=True), mock.patch("sys.stderr"):

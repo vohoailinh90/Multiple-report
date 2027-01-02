@@ -1,0 +1,70 @@
+{
+  "id": "P03",
+  "title": "Tụ điện: hai tấm kim loại không chạm nhau thì có ích gì",
+  "topic": "ky-thuat",
+  "sections": [
+    "Tóm tắt",
+    "Bên trong có gì",
+    "Nạp và xả",
+    "Gánh lúc nguồn tụt",
+    "Nuôi con chip",
+    "Hẹn giờ cho nút bấm",
+    "Chặn điện đứng yên",
+    "Chọn một con tụ",
+    "Lắp đúng chiều",
+    "Khi tụ yếu đi",
+    "Rút điện rồi vẫn còn điện",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://learn.sparkfun.com/tutorials/capacitors/all",
+    "https://en.wikipedia.org/wiki/Decoupling_capacitor",
+    "https://article.murata.com/en-us/article/voltage-characteristics-of-electrostatic-capacitance",
+    "https://www.nichicon.co.jp/english/products/pdf/aluminum.pdf"
+  ],
+  "key_terms": [
+    "tụ điện",
+    "điện dung",
+    "fara",
+    "tụ gốm",
+    "tụ hóa",
+    "tụ tách nguồn",
+    "thời hằng",
+    "ESR",
+    "tantalum",
+    "tụ màng",
+    "siêu tụ",
+    "điện môi",
+    "phân cực"
+  ],
+  "min_words": 2600,
+  "max_words": 5000,
+  "min_citations": 20,
+  "min_independent_sources": 8,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Khi tụ yếu đi",
+    "Rút điện rồi vẫn còn điện",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "min_images": 2,
+  "language": "vi",
+  "slides": {
+    "min": 26,
+    "max": 34
+  }
+}

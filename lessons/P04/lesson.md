@@ -143,6 +143,8 @@ Hai cuộn dây ấy cùng một cái lõi gọi là **biến áp**.
 
 ![Biến áp: 1.100 vòng bên 220 V, 60 vòng bên 12 V, chung một lõi sắt, hai dây không chạm nhau](images/bien-ap.png)
 
+Điện ra vẫn chạy tới chạy lui như ổ cắm, chỉ là vôn thấp hơn. Máy bơm và con chip cần điện chạy một chiều, nên phải **nắn** lại đã.
+
 Biến áp có cho không điện không? Không. Vôn xuống bao nhiêu lần thì dòng lấy ra được tăng bấy nhiêu lần.
 
 **Cắm pin vào biến áp thì sao?** Pin đẩy đều một chiều. Nam châm đứng yên, cuộn bên kia không có gì.
@@ -183,7 +185,7 @@ Cuộn cảm **không có đầu cộng, đầu trừ**. Ở mạch này, lắp 
 
 Cuộn cảm bền hơn tụ hóa, vì bên trong không có chất lỏng để khô. Nó thường hỏng vì nóng: dòng quá lớn, lớp cách điện sém đen, có mùi khét.
 
-**Đo ra 0 Ω đã chắc là tốt chưa?** Chưa. Vài vòng dây chập vào nhau thì vẫn ra gần 0 Ω. Số đo ấy chỉ nói rằng dây chưa đứt.
+**Đo ra 0 Ω đã chắc là tốt chưa?** Chưa. Vài vòng dây chập vào nhau thì vẫn ra gần 0 Ω. Số đo ấy chỉ nói rằng dây chưa đứt. Nhớ ngắt nguồn trước khi đo ôm, như ở bài P01.
 
 Còn tiếng "ù" của cục biến áp? Lõi sắt co giãn rất nhẹ theo từng nhịp điện [S2]. Ù nhỏ là chuyện thường. Ù to dần kèm mùi khét thì rút điện.
 
@@ -258,7 +260,7 @@ Trung bình 0,2 A, nên dòng đi từ khoảng 0,1 tới 0,3 A.
 
 **Biến áp không tạo thêm điện.** Lấy ra 12 V, 1 A thì bên ổ cắm góp khoảng 220 V, 0,055 A. Hai bên đều khoảng 12 W, chưa kể phần hao nóng.
 
-**Vì sao lấy cuộn 3 A?** Chip này cho ra được tới 3 A. Có lúc dòng cao hơn một chút rồi nó mới tự ghìm lại [S4]. Cuộn cảm chịu ít hơn thì có thể no đúng lúc khởi động.
+**Vì sao lấy cuộn 3 A?** Chip này cho ra được tới 3 A. Có lúc dòng lên khoảng 4,5 A, có con còn cao hơn, rồi nó mới tự ghìm lại [S4]. Cuộn cảm chịu ít hơn thì có thể no đúng lúc khởi động. Tờ thông số thường ghi hai mức ampe: mức lõi bắt đầu no và mức dây nóng. Hãy lấy số nhỏ hơn.
 
 **Tính vôn hụt trên dây.** Lấy dòng nhân số ôm. Ở 0,2 A, loại 0,1 Ω hụt 0,02 V, loại dây mảnh 2 Ω hụt 0,4 V.
 

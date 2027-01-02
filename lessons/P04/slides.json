@@ -327,7 +327,7 @@
         "Chung một lõi sắt, hai dây không chạm nhau",
         "Mỗi vòng ứng với 0,2 V. Muốn 12 V: 12 : 0,2 = 60 vòng"
       ],
-      "notes": "Giờ thay thanh nam châm bằng một cuộn dây khác. Điện ổ cắm chạy tới chạy lui 50 nhịp mỗi giây, nên cuộn thứ nhất thành nam châm lúc mạnh lúc yếu. Cuộn thứ hai nằm trên cùng cái lõi, thế là có điện. Hai cuộn dây cùng một lõi gọi là biến áp. Vôn chia theo số vòng dây. Lấy ví dụ cuộn thứ nhất 1.100 vòng cắm 220 V, mỗi vòng ứng với 0,2 V. Muốn 12 V thì cuộn thứ hai cần 60 vòng. Hình vẽ ít vòng hơn thật. Muốn vôn cao lên thì làm ngược lại: cuộn thứ hai nhiều vòng hơn.",
+      "notes": "Giờ thay thanh nam châm bằng một cuộn dây khác. Điện ổ cắm chạy tới chạy lui 50 nhịp mỗi giây, nên cuộn thứ nhất thành nam châm lúc mạnh lúc yếu. Cuộn thứ hai nằm trên cùng cái lõi, thế là có điện. Hai cuộn dây cùng một lõi gọi là biến áp. Vôn chia theo số vòng dây. Lấy ví dụ cuộn thứ nhất 1.100 vòng cắm 220 V, mỗi vòng ứng với 0,2 V. Muốn 12 V thì cuộn thứ hai cần 60 vòng. Hình vẽ ít vòng hơn thật. Điện ra vẫn chạy tới chạy lui như ổ cắm, chỉ là vôn thấp hơn. Máy bơm và con chip cần điện một chiều, nên phải nắn lại đã.",
       "layout": "connection-diagram",
       "tone": "dark",
       "chapter": "Biến áp"
@@ -418,7 +418,7 @@
         "Gần như dây thẳng: không còn gì níu, dòng tăng vọt",
         "Mỗi cuộn có một mức ampe tối đa. Phải chọn dư"
       ],
-      "notes": "Vì sao phải xem số ampe? Lõi chỉ giúp nam châm mạnh tới một mức. Dòng lớn quá mức ấy thì lõi quá sức: thêm dòng cũng không làm nam châm mạnh thêm. Khi đó bánh xe bỗng nhẹ tênh, cuộn dây gần như một đoạn dây thẳng, và dòng điện tăng vọt. Lại đúng cái cảnh ông thợ sợ lúc đầu. Dòng lớn còn làm dây nóng, lớp cách điện có thể cháy. Tên kỹ thuật là lõi no từ. Tờ thông số của hãng ghi mức dòng tối đa của từng cuộn. Hãy chọn dư, đừng chọn vừa sát.",
+      "notes": "Vì sao phải xem số ampe? Lõi chỉ giúp nam châm mạnh tới một mức. Dòng lớn quá mức ấy thì lõi quá sức: thêm dòng cũng không làm nam châm mạnh thêm. Khi đó bánh xe bỗng nhẹ tênh, cuộn dây gần như một đoạn dây thẳng, và dòng điện tăng vọt. Lại đúng cái cảnh ông thợ sợ lúc đầu. Dòng lớn còn làm dây nóng, lớp cách điện có thể cháy. Tên kỹ thuật là lõi no từ. Tờ thông số thường ghi hai mức: mức lõi no và mức dây nóng. Lấy số nhỏ hơn. Hãy chọn dư, đừng chọn vừa sát.",
       "layout": "flow",
       "tone": "dark",
       "chapter": "Chọn và hỏng"
@@ -452,7 +452,7 @@
         "Biến áp kêu ù nhẹ: thường. Ù to dần, mùi khét: rút điện",
         "Số đo 0 Ω chỉ nói rằng dây chưa đứt"
       ],
-      "notes": "Cuộn cảm bền hơn tụ hóa, vì bên trong không có chất lỏng để khô. Nó thường hỏng vì nóng: dòng quá lớn, lớp cách điện sém đen, có mùi khét. Đo ra 0 Ω đã chắc là tốt chưa? Chưa. Vài vòng dây chập vào nhau thì vẫn ra gần 0 Ω. Số đo ấy chỉ nói rằng dây chưa đứt. Còn tiếng ù của cục biến áp là do lõi sắt co giãn rất nhẹ theo từng nhịp điện. Ù nhỏ là chuyện thường. Ù to dần kèm mùi khét thì rút điện và đừng mở ra xem.",
+      "notes": "Cuộn cảm bền hơn tụ hóa, vì bên trong không có chất lỏng để khô. Nó thường hỏng vì nóng: dòng quá lớn, lớp cách điện sém đen, có mùi khét. Đo ra 0 Ω đã chắc là tốt chưa? Chưa. Vài vòng dây chập vào nhau thì vẫn ra gần 0 Ω. Số đo ấy chỉ nói rằng dây chưa đứt. Nhớ ngắt nguồn trước khi đo ôm. Còn tiếng ù của cục biến áp là do lõi sắt co giãn rất nhẹ theo từng nhịp điện. Ù nhỏ là chuyện thường. Ù to dần kèm mùi khét thì rút điện và đừng mở ra xem.",
       "layout": "card-grid",
       "tone": "light",
       "chapter": "Chọn và hỏng"

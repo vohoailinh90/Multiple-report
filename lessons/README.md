@@ -43,6 +43,7 @@
 | Kỹ thuật | 2026-12-31 | [P01](P01/lesson.md) | Mạch điện, sơ đồ và đồng hồ đo | [P01_Mạch điện, sơ đồ và đồng hồ đo.pptx](P01/P01_M%E1%BA%A1ch%20%C4%91i%E1%BB%87n%2C%20s%C6%A1%20%C4%91%E1%BB%93%20v%C3%A0%20%C4%91%E1%BB%93ng%20h%E1%BB%93%20%C4%91o.pptx) |
 | Kỹ thuật | 2027-01-01 | [P02](P02/lesson.md) | Điện trở: vì sao phải cố ý cản dòng điện | [P02_Điện trở.pptx](P02/P02_%C4%90i%E1%BB%87n%20tr%E1%BB%9F.pptx) |
 | Kỹ thuật | 2027-01-02 | [P03](P03/lesson.md) | Tụ điện: hai tấm kim loại không chạm nhau thì có ích gì | [P03_Tụ điện.pptx](P03/P03_T%E1%BB%A5%20%C4%91i%E1%BB%87n.pptx) |
+| Kỹ thuật | 2027-01-02 | [P04](P04/lesson.md) | Cuộn cảm và biến áp: cuộn dây làm được gì mà dây thẳng không làm được | [P04_Cuộn cảm và biến áp.pptx](P04/P04_Cu%E1%BB%99n%20c%E1%BA%A3m%20v%C3%A0%20bi%E1%BA%BFn%20%C3%A1p.pptx) |
 | Não bộ | 2026-10-20 | [L01](L01/lesson.md) | Bản đồ não: các bộ phận lớn làm gì | [L01_Bản đồ não.pptx](L01/L01_B%E1%BA%A3n%20%C4%91%E1%BB%93%20n%C3%A3o.pptx) |
 | Não bộ | 2026-10-20 | [L07](L07/lesson.md) | Hệ viền và các nhân nằm sâu của não | [L07_Hệ viền và các nhân nằm sâu của não.pptx](L07/L07_H%E1%BB%87%20vi%E1%BB%81n%20v%C3%A0%20c%C3%A1c%20nh%C3%A2n%20n%E1%BA%B1m%20s%C3%A2u%20c%E1%BB%A7a%20n%C3%A3o.pptx) |
 | Não bộ | 2026-10-21 | [L02](L02/lesson.md) | Nơron và synapse: não truyền tin thế nào | [L02_Nơron và synapse.pptx](L02/L02_N%C6%A1ron%20v%C3%A0%20synapse.pptx) |

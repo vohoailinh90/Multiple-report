@@ -8,7 +8,7 @@
       "sources": [],
       "bullets": [
         "Bên trong: dây quấn thành nam châm, dòng khó đổi",
-        "Làm êm và cú vọt: răng cưa quanh 0,2 A, lối vòng cho dòng",
+        "Làm êm và cú vọt: dòng chảy đều, ngắt phụt thì vọt",
         "Chặn rung: cục phình tròn trên dây cáp",
         "Biến áp: 220 V thành 12 V, hai dây không chạm",
         "Chọn và hỏng: ba câu hỏi, lõi quá sức, dây cháy",
@@ -483,11 +483,11 @@
       "section": "Tự kiểm tra",
       "sources": [],
       "bullets": [
-        "Đo gần 0 Ω, sao khác dây thẳng? Khác lúc đổi: đồng hồ chỉ đẩy đều",
+        "Đo gần 0 Ω, sao khác dây thẳng? Khác lúc dòng đổi: đồng hồ chỉ đẩy đều",
         "1.100 vòng cắm 220 V, 30 vòng ra mấy vôn? 6 V: 0,2 V mỗi vòng",
         "Biến áp cắm pin: có ra điện đều? Không: nam châm đứng yên",
         "Vì sao có đi-ốt ngang máy bơm? Lối vòng: khỏi vọt vôn",
-        "Cuộn ghi 0,5 A, cho chạy 3 A? Hỏng: lõi quá sức, dây nóng"
+        "Cuộn ghi 0,5 A, cho chạy 3 A? Quá sức: dây nóng, gần như dây thẳng"
       ],
       "notes": "Che cột bên phải rồi trả lời từng câu. Câu một: đồng hồ đẩy đều nên cuộn dây trông như dây thẳng, nó chỉ khác lúc dòng điện đang đổi. Câu hai: 220 chia 1.100 là 0,2 V mỗi vòng, nhân 30 vòng ra 6 V. Câu ba: pin đẩy đều một chiều, nam châm đứng yên, bên kia không có điện đều. Câu bốn: đi-ốt mở lối vòng cho dòng điện lúc ngắt, nhờ thế vôn không vọt lên. Câu năm: dòng gấp sáu lần mức ghi trên cuộn thì lõi quá sức và dây nóng, cuộn dây gần như thành dây thẳng. Sai câu nào thì quay lại chương ấy.",
       "layout": "numbered-rows",

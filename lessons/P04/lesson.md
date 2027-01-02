@@ -36,7 +36,7 @@ Cuộn cảm là một sợi dây có bọc lớp cách điện, quấn thành n
 
 Có điện chạy qua, dây nào cũng thành một nam châm yếu. Quấn nhiều vòng thì các vòng góp sức, nam châm mạnh lên. Thêm một cái **lõi** sắt hay gốm từ ở giữa, nó còn mạnh hơn nhiều lần [S1].
 
-Dựng nam châm lên thì tốn sức. Sức ấy không mất đi, nó nằm chờ trong nam châm. Dòng điện yếu đi thì nam châm trả sức lại [S1].
+Dựng nam châm lên thì tốn sức. Nam châm cất sức ấy. Dòng điện yếu đi thì nó trả lại [S1].
 
 Nhớ lại vòng nước ở bài P01: điện là nước, dây là ống, nguồn là cái bơm. Cuộn cảm giống một **bánh xe rất nặng nằm giữa ống** [S3]. Nước muốn qua thì phải đẩy nó quay.
 
@@ -69,7 +69,7 @@ Vì thế mới có cục dây. Nó nằm ngay sau van:
 - **Van mở:** nguồn 12 V đẩy, bánh xe quay nhanh dần. Dòng điện **lên dốc**.
 - **Van khóa:** bánh xe còn đà, kéo dòng đi tiếp. Dòng điện **xuống dốc**.
 
-Chưa kịp xuống hết thì van lại mở. Dòng điện thành hình răng cưa, lên xuống một chút quanh mức **0,2 A**, đúng bằng mức cả phần 5 V đang ăn. Con tụ bên cạnh san nốt phần răng cưa. Dòng đều thì vôn cũng đều: 5 V.
+Chưa kịp xuống hết thì van lại mở. Dòng điện thành hình răng cưa, lên xuống quanh **0,2 A**, mức cả phần 5 V đang ăn. Con tụ bên cạnh san nốt phần răng cưa. Dòng đều thì vôn cũng đều: 5 V.
 
 ![Van mở thì dòng lên dốc, van khóa thì dòng xuống dốc; dòng đi lên xuống quanh 0,2 A](images/rang-cua.png)
 
@@ -173,7 +173,7 @@ Lỡ cuộn trên bo bị cháy, Minh phải mua cuộn khác. Cầm một cuộ
 
 **2. Chịu được bao nhiêu ampe?** Dòng lớn quá thì lõi quá sức, bánh xe bỗng nhẹ tênh. Cuộn dây khi đó gần như một đoạn dây thẳng, dòng điện tăng vọt [S4].
 
-Lúc chạy êm, dòng cao nhất chỉ 0,3 A. Ông thợ vẫn khuyên lấy loại **3 A**. Vì lúc mới cắm điện, mấy con tụ còn rỗng nên hút rất mạnh, gấp nhiều lần lúc chạy êm.
+Lúc chạy êm, dòng cao nhất chỉ 0,3 A. Ông thợ vẫn khuyên lấy loại **3 A**: lúc mới cắm điện, mấy con tụ còn rỗng nên hút rất mạnh, gấp nhiều lần lúc chạy êm.
 
 **3. Cản bao nhiêu ôm?** Dây đồng dài thì vẫn cản một chút, và chỗ cản thì nóng. Cản càng ít, dây càng mát và càng ít hụt vôn. Loại khoảng **0,1 Ω** chỉ làm hụt 0,02 V.
 

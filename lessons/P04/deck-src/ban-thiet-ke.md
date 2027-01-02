@@ -32,7 +32,7 @@
 | 19 | Cục phình trên dây cáp | ảnh thật và hai hình giải thích |
 | 20 | Nam châm phải thay đổi | đưa vào, giữ yên, rút ra |
 | 21 | 220 V thành 12 V | biến áp lớn, số vòng hai bên |
-| 22 | Không cho không điện | bốn cột vôn và ampe |
+| 22 | Không cho không điện | hai hình chữ nhật, cao là vôn, rộng là ampe |
 | 23 | Hai dây không chạm | hai phía cách nhau một khe trắng |
 | 24 | Cục sạc nhỏ | xô to, chén nhỏ |
 | 25 | Ba câu hỏi | ảnh thật và ba thẻ màu |

@@ -152,7 +152,7 @@
         "Đỏ chạm đen: điện đi tắt, không qua bơm, không qua bo, chẳng còn gì cản",
         "Không ai cắt thì dây dẫn và chỗ chạm nóng đỏ"
       ],
-      "notes": "Khi đỏ chạm đen, điện không đi qua bơm hay bo nữa mà đi tắt. Chẳng còn gì cản, nên cục nguồn tuôn ra hết sức của nó. Ở đây giả sử cục nguồn cấp tối đa 10 A. Mười hai nhân mười là 120 W, đó là mức cao nhất, do bài tự tính. Sức nóng ấy chia nhau giữa dây dẫn, cục nguồn và chỗ chạm. Chỗ chạm bé xíu mà gánh một phần lớn thì rất nóng. Chú ý vị trí trên hình: cầu chì đứng trước chỗ chập, nên khi nó đứt thì cả đoạn phía sau hết điện."
+      "notes": "Khi đỏ chạm đen, điện không đi qua bơm hay bo nữa mà đi tắt. Chẳng còn gì cản, nên cục nguồn tuôn ra hết sức của nó. Ở đây giả sử cục nguồn cấp tối đa 10 A. Mười hai nhân mười là 120 W, đó là mức trần, do bài tự tính. Lúc chập, vôn tụt xuống, nên số thật thường thấp hơn. Sức nóng ấy chia nhau giữa dây dẫn, cục nguồn và chỗ chạm. Chỗ chạm bé xíu mà gánh một phần lớn thì rất nóng. Chú ý vị trí trên hình: cầu chì đứng trước chỗ chập, nên khi nó đứt thì cả đoạn phía sau hết điện."
     },
     {
       "title": "Cầu chì cứu ai, không cứu ai?",

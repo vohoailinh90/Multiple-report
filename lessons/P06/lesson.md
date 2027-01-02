@@ -56,7 +56,7 @@ Hãy nhớ đường ống nước. Muốn ống không nổ ở chỗ hiểm, n
 
 Cầu chì cũng thế, nhưng nó đứt vì **nóng**. Dòng điện đi qua thì sợi dây ấm lên. Dòng vừa phải, hơi ấm kịp tỏa ra. Dòng quá lớn, sợi dây nóng chảy, mạch đứt [S5].
 
-**Chập thì dòng lớn cỡ nào?** Đỏ chạm đen, điện đi tắt, không qua bơm, không qua bo. Chẳng còn gì cản. Cục nguồn của máy cấp tối đa 10 A, và nó tuôn ra hết 10 A. Mức cao nhất là 12 V × 10 A = **120 W**. Sức nóng ấy chia nhau giữa dây dẫn, cục nguồn và chỗ chạm bé xíu.
+**Chập thì dòng lớn cỡ nào?** Đỏ chạm đen, điện đi tắt, không qua bơm, không qua bo. Chẳng còn gì cản. Cục nguồn của máy cấp tối đa 10 A, và nó tuôn ra hết 10 A. Mức cao nhất là 12 V × 10 A = **120 W**. Lúc chập, vôn tụt xuống, nên số thật thường thấp hơn. Sức nóng ấy chia nhau giữa dây dẫn, cục nguồn và chỗ chạm bé xíu.
 
 ![Chập: dòng điện đi tắt từ dây đỏ sang dây đen; cầu chì nóng chảy, mạch đứt](images/chap.png)
 

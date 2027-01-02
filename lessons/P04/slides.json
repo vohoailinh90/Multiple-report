@@ -418,7 +418,7 @@
         "Gần như dây thẳng: không còn gì níu, dòng tăng vọt",
         "Mỗi cuộn có một mức ampe tối đa. Phải chọn dư"
       ],
-      "notes": "Vì sao phải xem số ampe? Lõi chỉ giúp nam châm mạnh tới một mức. Dòng lớn quá mức ấy thì lõi quá sức: thêm dòng cũng không làm nam châm mạnh thêm. Khi đó bánh xe bỗng nhẹ tênh, cuộn dây gần như một đoạn dây thẳng, và dòng điện tăng vọt. Lại đúng cái cảnh ông thợ sợ lúc đầu. Dòng lớn còn làm dây nóng, lớp cách điện có thể cháy. Tên kỹ thuật là lõi no từ. Tờ thông số thường ghi hai mức: mức lõi no và mức dây nóng. Lấy số nhỏ hơn. Hãy chọn dư, đừng chọn vừa sát.",
+      "notes": "Vì sao phải xem số ampe? Lõi chỉ giúp nam châm mạnh tới một mức. Dòng lớn quá mức ấy thì lõi quá sức: thêm dòng cũng không làm nam châm mạnh thêm. Khi đó bánh xe bỗng nhẹ tênh, cuộn dây gần như một đoạn dây thẳng, và dòng điện tăng vọt. Lại đúng cái cảnh ông thợ sợ lúc đầu. Dòng lớn còn làm dây nóng, lớp cách điện có thể cháy. Tên kỹ thuật là lõi no từ. Tờ thông số thường ghi hai mức: mức dây nóng phải lớn hơn dòng chạy lâu dài, mức lõi no phải lớn hơn lúc dòng vọt cao nhất. Hãy chọn dư, đừng chọn vừa sát.",
       "layout": "flow",
       "tone": "dark",
       "chapter": "Chọn và hỏng"

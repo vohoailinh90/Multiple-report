@@ -260,7 +260,7 @@ Trung bình 0,2 A, nên dòng đi từ khoảng 0,1 tới 0,3 A.
 
 **Biến áp không tạo thêm điện.** Lấy ra 12 V, 1 A thì bên ổ cắm góp khoảng 220 V, 0,055 A. Hai bên đều khoảng 12 W, chưa kể phần hao nóng.
 
-**Vì sao lấy cuộn 3 A?** Chip này cho ra được tới 3 A. Có lúc dòng lên khoảng 4,5 A, có con còn cao hơn, rồi nó mới tự ghìm lại [S4]. Cuộn cảm chịu ít hơn thì có thể no đúng lúc khởi động. Tờ thông số thường ghi hai mức ampe: mức lõi bắt đầu no và mức dây nóng. Hãy lấy số nhỏ hơn.
+**Vì sao lấy cuộn 3 A?** Chip này cho ra được tới 3 A. Có lúc dòng lên khoảng 4,5 A, có con còn cao hơn, rồi nó mới tự ghìm lại [S4]. Tờ thông số của cuộn cảm thường ghi hai mức ampe. **Mức dây nóng** phải lớn hơn dòng chạy lâu dài: máy tưới chỉ ăn 0,2 A, nên 3 A là dư nhiều. **Mức lõi bắt đầu no** phải lớn hơn lúc dòng vọt cao nhất: muốn chắc thì chọn cuộn ghi từ 4,5 A trở lên ở mức này.
 
 **Tính vôn hụt trên dây.** Lấy dòng nhân số ôm. Ở 0,2 A, loại 0,1 Ω hụt 0,02 V, loại dây mảnh 2 Ω hụt 0,4 V.
 

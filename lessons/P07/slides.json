@@ -111,7 +111,7 @@
         "Bo ăn 0,35 A: nướng 2,45 W, +132 °C hơn phòng, chip tự ngắt",
         "Phòng 30 °C thì lõi chip của Minh nóng hơn 100 °C."
       ],
-      "notes": "Cùng con chip, cùng 12 vôn xuống 5 vôn, chỉ khác lượng điện bo ăn. Ăn 0,01 A thì chẳng thấy gì. Ăn 0,2 A thì lõi nóng hơn phòng khoảng 76 độ, sờ vào là bỏng. Ăn 0,35 A thì lõi vượt mức chịu đựng và chip tự ngắt. Đây là số ước tính cho con 7805 to, để trần, không gắn nhôm, chưa kể phần chip tự ăn chừng 0,07 W. Con chip nhỏ dán trên bo thoát nhiệt kém hơn nhiều, nên nóng nhanh hơn. Cách tính nằm ở phần Đọc thêm của bài."
+      "notes": "Cùng con chip, cùng 12 vôn xuống 5 vôn, chỉ khác lượng điện bo ăn. Ăn 0,01 A thì chẳng thấy gì. Ăn 0,2 A thì lõi nóng hơn phòng khoảng 76 độ, sờ vào là bỏng. Ăn 0,35 A thì lõi vượt mức chịu đựng và chip tự ngắt. Đây là số ước tính cho con 7805 to, để trần, không gắn nhôm, chưa kể phần chip tự ăn, chưa tới 0,1 W. Con chip nhỏ dán trên bo thoát nhiệt kém hơn nhiều, nên nóng nhanh hơn. Cách tính nằm ở phần Đọc thêm của bài."
     },
     {
       "title": "Mua con 7805 xịn hơn có đỡ không?",
@@ -201,9 +201,9 @@
         "Van: nằm sẵn trong con chip",
         "Bánh xe nặng, cuộn cảm: có đà, giữ dòng êm",
         "Cửa vòng, đi-ốt: mở lối lúc van khóa",
-        "Bình chứa, tụ điện: san phần còn gợn. Thiếu ai cũng hỏng việc."
+        "Bình chứa, tụ điện: san phần còn gợn. Van làm nước giật, ba người phụ làm cho êm."
       ],
-      "notes": "Cái van đóng mở nằm sẵn trong con chip. Ngoài chip cần ba người phụ, ta đã gặp cả ba. Bánh xe nặng là cuộn cảm ở bài P04: nó có đà nên dòng không đổi đột ngột. Cửa vòng là đi-ốt ở bài P05: van khóa thì cửa này mở, cho dòng đi tiếp. Bình chứa là tụ điện ở bài P03: nó san nốt phần còn gợn. Bốn màu vàng, cam, xanh ngọc, xanh nhạt sẽ quay lại ở mạch đẩy vôn lên. Chưa cần nhớ trị số, chỉ cần nhớ ai làm việc gì."
+      "notes": "Cái vòi đóng mở thật nhanh, từ đây gọi là van, nằm sẵn trong con chip. Ngoài chip cần ba người phụ, ta đã gặp cả ba. Bánh xe nặng là cuộn cảm ở bài P04: nó có đà nên dòng không đổi đột ngột. Cửa vòng là đi-ốt ở bài P05: van khóa thì cửa này mở, cho dòng đi tiếp. Bình chứa là tụ điện ở bài P03: nó san nốt phần còn gợn. Bốn màu vàng, cam, xanh ngọc, xanh nhạt sẽ quay lại ở mạch đẩy vôn lên. Chưa cần nhớ trị số, chỉ cần nhớ ai làm việc gì."
     },
     {
       "title": "Một nhịp: nguồn đẩy, rồi bánh xe tự kéo",
@@ -231,12 +231,12 @@
         "S4"
       ],
       "bullets": [
-        "Bánh xe, cuộn cảm | 100 µH, loại 3 A | đủ nặng để dòng chảy êm | thay bằng dây: 12 V đập vào bo",
+        "Bánh xe, cuộn cảm | 100 µH, loại 3 A | đủ nặng để dòng chảy êm | thay bằng dây: dòng vọt, chip nóng",
         "Cửa vòng, đi-ốt | 1N5822, loại 3 A | đóng mở kịp, ít hụt vôn | vôn vọt, hỏng chip",
-        "Bình chứa, tụ điện | 820 µF, loại ESR thấp | lớn nhất hãng cho, gánh lúc chớp tắt | vôn ra giật cục",
-        "ESR thấp: bên trong tụ ít cản điện, hợp với đóng mở."
+        "Bình chứa, tụ điện | 820 µF, loại ESR thấp | san phần gợn, lớn nhất hãng cho | vôn ra giật cục",
+        "Thiếu một người phụ là hỏng việc. ESR thấp: bên trong tụ ít cản điện."
       ],
-      "notes": "Trị số nào cũng có lý do. Cuộn 100 micro henry đủ nặng để dòng chảy êm, loại 3 A để khỏe theo chip. Đi-ốt 1N5822 đóng mở kịp 150 nghìn nhịp và chỉ hụt ít vôn. Tụ phía ra lấy 820 micro fara, loại ESR thấp: đó là mức lớn nhất hãng cho phép với con chip này, và đủ gánh lúc cục nguồn chớp tắt khi bo ăn nhẹ. Bài P03 từng lấy 1.000 micro fara khi chưa tính tới con chip này. Các số là ví dụ tự tính, chưa lắp máy thật."
+      "notes": "Trị số nào cũng có lý do. Cuộn 100 micro henry đủ nặng để dòng chảy êm, loại 3 A để khỏe theo chip. Đi-ốt 1N5822 đóng mở kịp 150 nghìn nhịp và chỉ hụt ít vôn. Tụ phía ra lấy 820 micro fara, loại ESR thấp: đủ lớn để san phần gợn, và là mức lớn nhất hãng cho phép với con chip này. ESR thấp nghĩa là bên trong tụ ít cản điện. Bài P03 từng lấy 1.000 micro fara khi chưa tính tới con chip này. Các số là ví dụ tự tính, chưa lắp máy thật."
     },
     {
       "title": "Nhìn tận mắt: tấm mạch LM2596 bán sẵn",
@@ -249,7 +249,7 @@
       ],
       "bullets": [
         "Van: trong con chip. Cửa vòng: đi-ốt SS34",
-        "Bình chứa: hai tụ lon. Bánh xe: cuộn cảm",
+        "Bình chứa: tụ lon phía ra. Bánh xe: cuộn cảm",
         "Ốc vàng để vặn vôn ra: đo cho đúng 5 V rồi mới nối vào bo."
       ],
       "notes": "Đây là ảnh thật một tấm mạch bán sẵn dùng LM2596. Con chip đen nhiều chân ở trên có cái van bên trong. Cục đen vuông to nhất là cuộn cảm, tức bánh xe. Miếng đen nhỏ ghi SS34 là đi-ốt, tức cửa vòng. Hai lon bạc là tụ, một con phía vào, một con phía ra. Trị số trên tấm này khác với bảng ở trang trước, vì mỗi hãng chọn một kiểu. Cục xanh có ốc vàng dùng để chỉnh vôn ra. Lúc mới mua, vôn có thể đang rất cao, nên phải đo và vặn trước khi nối.",
@@ -272,13 +272,13 @@
         "S4"
       ],
       "bullets": [
-        "1. Đo vôn ra",
+        "1. Đo vôn ra, nhờ dây đo ngược",
         "2. So với mốc trong chip",
         "3. Sửa thời gian mở van",
         "4. Vôn ra đổi theo",
         "Chớm tụt: mở lâu hơn. Chớm cao: mở ngắn hơn."
       ],
-      "notes": "Cục nguồn không phải lúc nào cũng đúng 12 vôn, bo mạch lúc ăn nhiều lúc ăn ít. Vậy mà vôn ra vẫn là 5 vôn, nhờ người canh. Từ đầu ra có một sợi dây nối ngược về con chip. Con chip so vôn ấy với một cái mốc cố định bên trong rồi tự sửa. Chớm tụt thì mở lâu hơn, chớm cao thì mở ngắn hơn. Cái vòng này gọi là phản hồi. Nếu sợi dây ấy đứt, người canh tưởng vôn đang tụt và cứ mở mãi, nên đó là chỗ phải hàn cho chắc."
+      "notes": "Cục nguồn không phải lúc nào cũng đúng 12 vôn, bo mạch lúc ăn nhiều lúc ăn ít. Vậy mà vôn ra vẫn là 5 vôn, nhờ người canh. Từ đầu ra có một sợi dây đo ngược nối về con chip. Con chip so vôn ấy với một cái mốc cố định bên trong rồi tự sửa. Chớm tụt thì mở lâu hơn, chớm cao thì mở ngắn hơn. Cái vòng này gọi là phản hồi. Nếu sợi dây ấy đứt, người canh tưởng vôn đang tụt và cứ mở mãi, nên đó là chỗ phải hàn cho chắc."
     },
     {
       "title": "Vôn vào đổi, người canh đổi thời gian mở",
@@ -302,15 +302,14 @@
       "layout": "two-column-comparison",
       "tone": "light",
       "sources": [
-        "S3",
-        "S4"
+        "S3"
       ],
       "bullets": [
         "Vào 12 V, dư 7 V: giữ vững 5 V",
         "Vào 6 V, dư 1 V: mở hết cỡ vẫn thiếu, dưới 5 V",
-        "Muốn ra 5 V, cả 7805 lẫn LM2596 đều cần vào từ 7 V."
+        "Muốn ra 5 V, con 7805 nên vào từ 7,5 V trở lên."
       ],
-      "notes": "Người canh chỉ biết làm nước yếu đi, không biết làm nó mạnh lên. Nên phía trước phải cao hơn phía sau một khoảng. Khoảng ít nhất mà con chip cần gọi là khoảng chênh tối thiểu. Con 7805 cần khoảng 2 vôn khi ăn nặng, nên muốn ra 5 thì phải vào từ khoảng 7 trở lên. Mạch đóng mở cũng cần dư: hãng bảo đảm LM2596 loại 5 vôn khi vào từ 7 vôn. Vì vậy cắm pin 6 vôn vào thì cả hai đều không giữ nổi 5 vôn, phải tìm con chip khác cần ít dư hơn."
+      "notes": "Người canh chỉ biết làm nước yếu đi, không biết làm nó mạnh lên. Nên phía trước phải cao hơn phía sau một khoảng. Khoảng ít nhất mà con chip cần gọi là khoảng chênh tối thiểu. Con 7805 cần khoảng 2 vôn khi ăn nặng, và hãng khuyên vào từ 7,5 vôn. Mạch đóng mở cũng cần dư: hãng bảo đảm LM2596 loại 5 vôn khi vào từ 7 vôn. Vì vậy cắm pin 6 vôn vào thì cả hai đều không giữ nổi 5 vôn, phải tìm con chip khác cần ít dư hơn."
     },
     {
       "title": "Từ 5 V xuống 3,3 V: chỉ dư 1,7 V",
@@ -325,11 +324,11 @@
       ],
       "bullets": [
         "Đang dư: 1,7 V",
-        "7805 cần khoảng 2 V: sát quá",
+        "Kiểu cũ cần khoảng 2 V: không chắc đủ",
         "LM1117 cần khoảng 1,2 V: đủ",
-        "Chỉ ăn 0,01 A, nên mở hé cũng chưa tới 0,07 W."
+        "Dư ít thì chọn con chip cần ít."
       ],
-      "notes": "Trên bo có con cảm biến nhiệt chỉ chịu tới 3,6 vôn, nên phải làm thêm một đường 3,3 vôn lấy từ đường 5 vôn. Như vậy chỉ dư 1,7 vôn. Kiểu cũ như 7805 cần khoảng 2 vôn khi ăn nặng, ăn nhẹ thì cần ít hơn, nhưng vẫn sát quá để tin được. LM1117 cần khoảng 1,2 vôn nên vừa. Nó cũng mở hé mà không nóng: phần vôn bỏ đi chỉ thành 0,017 oát, cộng phần chip tự ăn cũng chưa tới 0,07 oát. Dùng cách hai ở đây lại tốn thêm linh kiện mà chẳng lợi gì."
+      "notes": "Trên bo có con cảm biến nhiệt chỉ chịu tới 3,6 vôn, nên phải làm thêm một đường 3,3 vôn lấy từ đường 5 vôn. Như vậy chỉ dư 1,7 vôn. Kiểu cũ, cùng họ với 7805, cần khoảng 2 vôn khi ăn nặng, ăn nhẹ thì cần ít hơn, nhưng vẫn sát quá để tin được. LM1117 cần khoảng 1,2 vôn nên vừa. Nó cũng mở hé mà không nóng: đường này chỉ ăn 0,01 A, nên kể cả phần chip tự ăn cũng chưa tới 0,07 oát. Dùng cách hai ở đây lại tốn thêm linh kiện mà chẳng lợi gì."
     },
     {
       "title": "Một viên pin 1,5 V, sao LED 3,4 V vẫn sáng?",
@@ -443,7 +442,7 @@
         "Trước 12 V, sau 5 V: khối nguồn tốt, tìm chỗ khác",
         "Trước 12 V, sau gần 0 V: phía sau chập, hoặc chip đã ngắt hay hỏng",
         "Trước 12 V, sau gần 12 V: van chập hoặc đứt dây đo ngược. RÚT ĐIỆN NGAY",
-        "Lúc ấy 12 V đang vào thẳng những con chip chỉ chịu 5 V."
+        "12 V đang vào thẳng những con chip chỉ chịu 5 V."
       ],
       "notes": "Lấy đồng hồ đo vôn ở hai chỗ. Que đen giữ ở 0 vôn, que đỏ chạm đầu vào rồi chạm đầu ra của IC nguồn. Hai con số cho ta bốn khả năng. Dòng cuối đáng sợ nhất: sau cũng gần 12 vôn. Có thể van đã chập, coi như một đoạn dây. Có thể đứt dây đo ngược nên người canh cứ mở mãi, hoặc ốc chỉnh vặn để quá cao. Dù là lý do nào, việc đầu tiên vẫn là rút điện, vì 12 vôn đang vào thẳng những con chip chỉ chịu 5 vôn."
     },
@@ -493,7 +492,7 @@
         "Dây ngắn, tụ 470 µF và đi-ốt sát chip. Dây đo ngược đi xa cuộn cảm.",
         "Loại cố định 5 V: dây đo ngược nối thẳng vào đầu ra."
       ],
-      "notes": "Trang này dành cho người muốn tra cứu, bỏ qua vẫn hiểu bài. Điện 12 vôn vào từ trái. Tụ 470 micro fara loại 25 vôn đứng sát chip vì van đóng mở làm dòng vào giật cục. Hãng khuyên tụ vào chịu khoảng 1,5 lần vôn vào, tức 18 vôn, nên lấy cỡ bán sẵn 25 vôn. Sau chip là đi-ốt xuống 0 vôn, rồi cuộn cảm, rồi tụ ra 820 micro fara. Hãng dặn không dùng tụ ra lớn hơn mức này. Dây tím là dây đo ngược. Trị số là ví dụ tự tính, chưa lắp thật."
+      "notes": "Trang này dành cho người muốn tra cứu, bỏ qua vẫn hiểu bài. Điện 12 vôn vào từ trái. Tụ 470 micro fara loại 25 vôn đứng sát chip vì van đóng mở làm dòng vào giật cục. Hãng khuyên tụ vào chịu khoảng 1,5 lần vôn vào, tức 18 vôn, nên lấy cỡ bán sẵn 25 vôn. Sau chip là đi-ốt xuống 0 vôn, rồi cuộn cảm, rồi tụ ra 820 micro fara. Hãng dặn không dùng tụ ra lớn hơn mức này. Dây tím là dây đo ngược. Hai tụ hóa có cực: chân dương quay lên đường điện. Trị số là ví dụ tự tính, chưa lắp thật."
     },
     {
       "title": "An toàn: nên và đừng",

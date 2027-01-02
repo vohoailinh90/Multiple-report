@@ -1,8 +1,7 @@
 {
-  "claimed_at": "2027-01-02T06:43:37Z",
-  "done_at": "2027-01-02T07:12:24Z",
-  "heartbeat_at": "2027-01-02T07:12:24Z",
+  "claimed_at": "2027-01-02T09:29:29Z",
+  "heartbeat_at": "2027-01-02T09:29:29Z",
   "id": "P03",
-  "owner": "claude/awesome-sagan-lev9ai",
-  "status": "done"
+  "owner": "claude/tender-ride-dmpqnt",
+  "status": "doing"
 }

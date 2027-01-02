@@ -270,7 +270,7 @@ Trung bình 0,2 A, nên dòng đi từ khoảng 0,1 tới 0,3 A.
 
 **Không phải biến áp nào cũng cách ly.** Biến áp tự ngẫu dùng chung một cuộn dây cho cả hai bên, nên không cách ly [S10].
 
-**Bên trong cục sạc.** Điện 220 V được nắn thành một chiều, nạp vào tụ. Van băm nó thành nhịp rất nhanh, đưa qua biến áp nhỏ, rồi nắn lại thành 5 V [S11]. Con tụ phía ổ cắm có thể giữ tới 325 V rất lâu sau khi rút phích [S11].
+**Bên trong cục sạc.** Điện 220 V được nắn thành một chiều, nạp vào tụ. Van băm nó thành nhịp rất nhanh, đưa qua biến áp nhỏ, rồi nắn lại thành 5 V [S11]. Con tụ phía ổ cắm được nạp tới đỉnh của điện 220 V, khoảng 310 V (220 × 1,41), và có thể giữ mức nguy hiểm đó rất lâu sau khi rút phích [S11].
 
 **Sạc không dây** cũng là hai cuộn dây không chạm nhau. Một cuộn nằm trong đế, một cuộn nằm trong máy [S16].
 

@@ -245,6 +245,7 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 | 1 phần nghìn giây | 63% | 3,2 V |
 | 2 phần nghìn giây | 86% | 4,3 V |
 | 3 phần nghìn giây | 95% | 4,8 V |
+| 4 phần nghìn giây | 98% | 4,9 V |
 | 5 phần nghìn giây | 99% | 5 V |
 
 **Tên của con tụ cạnh chip** là **tụ tách nguồn** (decoupling capacitor) [S3].
@@ -253,7 +254,7 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 
 **Tụ gốm chứa ít hơn số ghi.** Đặt vôn lên là nó mất bớt điện dung. Một ví dụ của hãng: con 100 µF loại 6,3 V, mới đặt 1,8 V đã còn khoảng 90 µF. Loại kém hơn còn 60 µF [S6]. Vì vậy đừng tính sát quá, và nên chọn loại chịu vôn dư nhiều.
 
-**Chip chạy sai hay khởi động lại?** Con chip trong nguồn [S7] cần 4,5 V trở lên khi chạy nhanh nhất, 16 triệu nhịp mỗi giây. Chạy chậm hơn thì nó chịu được vôn thấp hơn. Việc khởi động lại do một mạch canh nguồn bên trong lo, và ngưỡng của nó chỉnh được.
+**Chip chạy sai hay khởi động lại?** Con chip trên bo [S7] cần 4,5 V trở lên khi chạy nhanh nhất, 16 triệu nhịp mỗi giây. Chạy chậm hơn thì nó chịu được vôn thấp hơn. Việc khởi động lại do một mạch canh nguồn bên trong lo, và ngưỡng của nó chỉnh được.
 
 **Tính vôn tụt.** Vôn tụt = dòng điện × thời gian : điện dung. Với bo mạch: 0,05 × 0,005 : 0,001 = 0,25 V. Với chip, giả sử một ngụm là 0,1 A trong 20 phần tỉ giây: 0,1 × 0,00000002 : 0,0000001 = 0,02 V. Đây là phép tính lý tưởng, chưa kể ESR và dây dẫn.
 
@@ -269,7 +270,7 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 | 100 nF | 1 phần nghìn giây | Mới lên 0,5 V, vẫn tính là đang bấm |
 | 10 µF | 100 phần nghìn giây | Lọc được, nhưng nhả tay rồi máy vẫn chậm |
 
-**Lọc nảy cho kỹ.** Nút nảy hở 0,1 phần nghìn giây thì tụ lên khoảng 5 × 9,5% = 0,48 V. Chip trong nguồn [S7] coi dưới 1,5 V là thấp, từ 3 V là cao, khi nuôi bằng 5 V. Nút nảy lâu hơn thì cần tụ lớn hơn, hoặc đọc nút nhiều lần bằng chương trình. Người làm kỹ còn thêm một điện trở nhỏ nối tiếp với nút. Nó giữ cho dòng xả của tụ khỏi vọt cao.
+**Lọc nảy cho kỹ.** Nút nảy hở 0,1 phần nghìn giây thì tụ lên khoảng 5 × 9,5% = 0,48 V. Chip trên bo [S7] coi dưới 1,5 V là thấp, từ 3 V là cao, khi nuôi bằng 5 V. Nút nảy lâu hơn thì cần tụ lớn hơn, hoặc đọc nút nhiều lần bằng chương trình. Người làm kỹ còn thêm một điện trở nhỏ nối tiếp với nút. Nó giữ cho dòng xả của tụ khỏi vọt cao.
 
 **Lớp ngăn** có tên là **điện môi** (dielectric). Tụ hay được gọi tên theo chất làm lớp ngăn.
 

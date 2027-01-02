@@ -1,0 +1,68 @@
+{
+  "id": "P07",
+  "title": "IC nguồn: 12 vôn thành 5 vôn mà không phí điện",
+  "topic": "ky-thuat",
+  "sections": [
+    "Tóm tắt",
+    "Cách một: mở hé",
+    "Nóng tới đâu",
+    "Cách hai: đóng mở thật nhanh",
+    "Bốn người phụ",
+    "Giữ đúng 5 vôn",
+    "Phải dư bao nhiêu vôn",
+    "Đẩy vôn lên cao hơn",
+    "Chọn cách nào",
+    "Khi đường 5 vôn hỏng",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://www.ti.com/lit/ds/symlink/lm2596.pdf",
+    "https://www.ti.com/lit/ds/symlink/lm1117.pdf",
+    "https://www.ti.com/lit/an/slva477b/slva477b.pdf",
+    "https://en.wikipedia.org/wiki/Buck_converter"
+  ],
+  "key_terms": [
+    "IC nguồn",
+    "ổn áp tuyến tính",
+    "mạch hạ áp",
+    "hiệu suất",
+    "cuộn cảm",
+    "đi-ốt",
+    "phản hồi",
+    "khoảng chênh tối thiểu",
+    "LDO",
+    "mạch tăng áp",
+    "gợn",
+    "ESR",
+    "tự ngắt"
+  ],
+  "min_words": 2600,
+  "max_words": 5000,
+  "min_citations": 20,
+  "min_independent_sources": 8,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Phải dư bao nhiêu vôn",
+    "Khi đường 5 vôn hỏng",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "min_images": 2,
+  "language": "vi",
+  "slides": {
+    "min": 26,
+    "max": 34
+  }
+}

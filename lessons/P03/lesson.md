@@ -41,11 +41,9 @@ Nhớ lại vòng nước ở bài P01: điện là nước, dây là ống, ngu
 
 ![Màng cao su chắn ngang ống: lúc đẩy thì màng căng ra chứa nước, thôi đẩy thì màng co lại trả nước](images/mang-cao-su.png)
 
-Tụ điện cũng thế. Nguồn đẩy điện dồn vào hai tấm kim loại. Lớp ngăn giữ cho chúng không gặp nhau. Cần thì tụ trả điện lại cho mạch.
+Tụ điện cũng thế. Nguồn dồn điện vào một tấm, tấm kia bị dồn bớt đi. Lớp ngăn không cho điện chui qua. Cần thì tụ trả điện lại cho mạch.
 
-Chứa được nhiều hay ít gọi là **điện dung**. Tấm càng rộng, nằm càng sát nhau, thì điện dung càng lớn [S1].
-
-Điện dung đo bằng **fara (F)**. Một fara lớn lắm, nên ta hay gặp các đơn vị nhỏ hơn:
+Tấm càng rộng, nằm càng sát nhau, tụ chứa càng nhiều [S1]. Sức chứa ấy, tên kỹ thuật là điện dung, đo bằng **fara (F)**. Một fara lớn lắm, nên ta hay gặp các đơn vị nhỏ hơn:
 
 - **µF**, đọc là micrôfara: một phần triệu fara.
 - **nF**, đọc là nanôfara: một phần tỉ fara. 1.000 nF bằng 1 µF.
@@ -56,18 +54,9 @@ Tụ đầy rất nhanh lúc đầu, rồi chậm dần.
 
 Màng cao su lúc còn chùng thì dễ đẩy. Càng căng, nó càng đẩy ngược lại, nước vào càng chậm. Căng bằng sức bơm thì nước dừng hẳn.
 
-Ta thử với một mạch nhỏ. Nguồn 5 V, một điện trở **10 kΩ**, rồi tới một con tụ **100 nF**. Điện trở là đoạn ống hẹp của bài P02. Ống càng hẹp, tụ càng lâu đầy.
+Ta thử với một mạch nhỏ. Nguồn 5 V, một điện trở **10 kΩ** (10 nghìn ôm), rồi tới một con tụ **100 nF**. Điện trở là đoạn ống hẹp của bài P02. Ống càng hẹp, tụ càng lâu đầy.
 
-Muốn biết nhanh hay chậm, nhân số ôm với số fara. Với hai con này, kết quả là **1 phần nghìn giây**. Phép tính đủ số 0 nằm ở `Đọc thêm`.
-
-Con số ấy gọi là **thời hằng**. Sau một thời hằng, tụ đầy hơn nửa, khoảng 63% [S4]. Bạn không cần nhớ số này.
-
-| Đã qua | Tụ đầy được | Điện áp hai đầu tụ |
-|---|---|---|
-| 1 phần nghìn giây | 63% | 3,2 V |
-| 2 phần nghìn giây | 86% | 4,3 V |
-| 3 phần nghìn giây | 95% | 4,8 V |
-| 5 phần nghìn giây | 99% | 5 V |
+Với hai con này, tụ cần **1 phần nghìn giây** để đầy hơn nửa [S4]. Khoảng ấy gọi là **thời hằng**. Cách tính nằm ở `Đọc thêm`.
 
 ![Đường nạp: điện áp trên tụ tăng nhanh lúc đầu, rồi chậm dần tới 5 V](images/duong-nap.png)
 
@@ -118,17 +107,17 @@ Con nhỏ phải đứng sát chân chip, càng gần càng tốt [S3].
 
 Việc thứ ba: tụ đầy từ từ, nên nó đếm được những khoảng rất ngắn. Nó không giữ giờ tưới đâu, chip lo việc đó.
 
-Bài P02 có nút "tưới ngay". Bo mạch nghe nút ấy qua một cái chân, gọi là **chân nghe**. Lúc chưa bấm, con 10 kΩ giữ chân ấy ở 5 V. Bấm nút thì nó về 0 V.
+Bài P02 có nút "tưới ngay". Bo mạch nghe nút ấy qua một cái chân, gọi là **chân nghe**. Chưa bấm, con 10 kΩ giữ chân ấy ở 5 V. Bấm, nút nối chân ấy thẳng xuống 0 V.
 
 Nhưng hai lá kim loại trong nút **nảy** như quả bóng trước khi nằm yên [S10]. Chúng chạm, hở, chạm, hở, rất nhanh. Minh bấm một lần, bo mạch tưởng bấm ba lần.
 
 Ông thợ gắn thêm con tụ thứ ba, từ chân nghe xuống 0 V:
 
-- **Nút chạm:** tụ cạn ngay, vì không có gì cản.
+- **Nút chạm:** tụ đang đầy, cạn ngay.
 - **Nút nảy hở:** tụ đầy lại rất chậm, vì điện phải qua ống hẹp 10 kΩ.
 - **Nút chạm lại:** tụ chưa kịp đầy đã cạn.
 
-Chân nghe lúc nào cũng thấp, nên bo mạch chỉ đếm một lần.
+Suốt lúc nút nảy, chân nghe vẫn gần 0 V. Bo mạch chỉ đếm một lần.
 
 ![Không có tụ, một lần bấm thành ba lần. Có tụ 100 nF, chân nghe xuống thấp một lần duy nhất](images/loc-nay.png)
 
@@ -149,7 +138,7 @@ Không giọt nước nào chui qua màng. Chỉ có **cái rung** được truy
 
 ![Đẩy đều thì màng căng hết rồi dừng, bên kia đứng yên. Đẩy kéo liên tục thì bên kia rung theo](images/chan-dung-yen.png)
 
-**Dùng vào đâu?** Minh muốn máy kêu "bíp" khi tưới xong. Tiếng bíp là điện áp lên xuống liên tục, từ 1 V tới 4 V. Nó có hai phần: **đứng yên** ở 2,5 V, và **rung** lên xuống 1,5 V.
+**Dùng vào đâu?** Minh muốn máy kêu "bíp" khi tưới xong. Tiếng bíp là điện áp lên xuống liên tục, từ 1 V tới 4 V. Chính giữa là 2,5 V, **đứng yên**. Quanh mức ấy, điện **rung** lên xuống.
 
 Loa chỉ kêu nhờ phần rung. Phần đứng yên không thành tiếng, chỉ làm loa nóng lên. Đặt con tụ thứ tư ngay trước loa, chắn ngang đường đi: 2,5 V bị giữ lại, tiếng bíp vẫn qua.
 
@@ -249,9 +238,16 @@ Máy tưới của bà giờ chạy êm, không quên giờ nữa. Nếu chỉ n
 
 Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua vẫn hiểu bài, nhưng hãy đọc mục Lưu ý trước khi cắm điện.
 
-**Tính thời hằng đủ số 0.** 10.000 Ω × 0,0000001 F = 0,001 giây. Mỗi thời hằng, tụ nạp thêm khoảng 63% của phần còn thiếu.
+**Tính thời hằng.** Nhân số ôm với số fara: 10.000 Ω × 0,0000001 F = 0,001 giây. Mỗi thời hằng, tụ nạp thêm khoảng 63% của phần còn thiếu [S4].
 
-**Tụ tách nguồn** (decoupling capacitor) là tên kỹ thuật của con tụ nhỏ đứng cạnh chip [S3].
+| Đã qua | Tụ đầy được | Điện áp hai đầu tụ |
+|---|---|---|
+| 1 phần nghìn giây | 63% | 3,2 V |
+| 2 phần nghìn giây | 86% | 4,3 V |
+| 3 phần nghìn giây | 95% | 4,8 V |
+| 5 phần nghìn giây | 99% | 5 V |
+
+**Tên của con tụ cạnh chip** là **tụ tách nguồn** (decoupling capacitor) [S3].
 
 **ESR** là tên của mức cản bên trong con tụ [S12]. Khi rút 1 A qua mức cản 0,5 Ω, vôn tụt ngay 0,5 V. Tụ hóa già thì ESR tăng.
 
@@ -282,7 +278,7 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 | Tụ gốm nhiều lớp | Gốm, xếp xen kẽ với kim loại [S9] | Cạnh chip, trị số nhỏ |
 | Tụ hóa nhôm | Lớp oxit rất mỏng trên lá nhôm [S8] | Chứa nhiều, giá rẻ |
 | Tantalum | Lớp oxit trên kim loại tantalum [S14] | Cần gọn mà vẫn chứa nhiều |
-| Tụ màng | Màng nhựa [S15] | Xung mạnh, cần trị số ổn định |
+| Nhựa, gọi là tụ màng | Màng nhựa [S15] | Xung mạnh, cần trị số ổn định |
 | Siêu tụ | Không dùng lớp ngăn như trên, cách chứa khác | Hàng fara, chịu vôn thấp [S16] |
 
 **Phân cực** nghĩa là có đầu cộng, đầu trừ. Tụ hóa nhôm, tantalum và nhiều siêu tụ đều phân cực. Cách đánh dấu không giống nhau: tụ tantalum loại khô thường vạch ở **đầu cộng** [S14]. Hãy đọc datasheet, tức tờ thông số của hãng.

@@ -1,0 +1,585 @@
+{
+  "title": "Tụ điện: hai tấm kim loại không chạm nhau thì có ích gì",
+  "subtitle": "Kỹ thuật · Bài P03",
+  "slides": [
+    {
+      "title": "Mục lục",
+      "section": "Tóm tắt",
+      "sources": [],
+      "bullets": [
+        "Bên trong: hai tấm kim loại, chứa rồi trả",
+        "Gánh và nuôi: vì sao cần hai con tụ",
+        "Hẹn giờ và chặn: nút bấm báo đúng, loa kêu bíp",
+        "Chọn và lắp: ba câu hỏi, nhìn dấu trừ",
+        "Coi chừng: tụ già, tụ còn điện",
+        "Ôn và đi sâu: tự kiểm tra, tra cứu"
+      ],
+      "notes": "Cả bài xoay quanh một hình: cái màng cao su màu hồng trong ống nước. Chương một cho xem bên trong con tụ và cách nó chứa rồi trả điện. Chương hai và ba kể bốn việc của nó trong máy tưới. Chương bốn dạy chọn và lắp đúng một con. Chương năm nói về tụ già và tụ còn điện sau khi rút phích. Chương cuối để ôn lại và tra cứu. Dải viên ở góc phải trên cho biết bạn đang học việc thứ mấy. Nếu chưa xem bài P01 và P02, chỉ cần nhớ: điện là nước, dây là ống, nguồn là cái bơm, điện trở là đoạn ống hẹp.",
+      "layout": "contents",
+      "tone": "light",
+      "chapter": "Mục lục"
+    },
+    {
+      "title": "Máy bơm vừa quay, màn hình tắt phụt",
+      "section": "Tóm tắt",
+      "sources": [],
+      "bullets": [
+        "1. Máy bơm quay",
+        "2. Màn hình tắt phụt, quên sạch giờ tưới",
+        "3. Gắn hai con tụ: vẫn sáng",
+        "“Bên trong chỉ có hai tấm kim loại, không chạm vào nhau.”"
+      ],
+      "notes": "Máy tưới cây của bà mắc một tật lạ. Cứ máy bơm vừa quay là màn hình tắt phụt. Một giây sau, máy khởi động lại từ đầu, quên sạch giờ tưới. Minh kiểm tra từng dây, dây nào cũng chắc. Thay bo mạch mới, vẫn thế. Ông thợ điện đầu ngõ không thay gì cả, chỉ gắn thêm hai con nhỏ xíu: một con hình lon, một con bé như hạt gạo. Máy bơm quay, màn hình vẫn sáng. Ông bảo bên trong chỉ có hai tấm kim loại, không chạm vào nhau. Minh ngạc nhiên: không chạm nhau thì điện đi qua sao được? Cả bài sẽ trả lời câu ấy. Minh và ông thợ là chuyện do bài đặt ra.",
+      "layout": "flow",
+      "tone": "light",
+      "chapter": "Bên trong"
+    },
+    {
+      "title": "Một con tụ, bốn việc",
+      "section": "Tóm tắt",
+      "sources": [],
+      "bullets": [
+        "1 · Gánh nguồn: giữ cho bo mạch khỏi tắt",
+        "2 · Nuôi chip: đưa điện tới chip thật nhanh",
+        "3 · Hẹn giờ: làm chậm một chút xíu, nút không báo sai",
+        "4 · Chặn đứng yên: chỉ cho phần rung đi qua"
+      ],
+      "notes": "Con ấy tên là tụ điện. Nó làm được bốn việc, và cả bốn đều từ một thứ mà ra: tụ biết chứa điện rồi trả lại. Việc một, nguồn tụt thì tụ gánh thay. Việc hai, chip cần điện thật gấp thì tụ đưa trước. Việc ba tên là hẹn giờ, nhưng chỉ là làm chậm lại một chút xíu, không phải nhớ giờ tưới cây. Việc bốn, tụ chặn phần điện đứng yên và chỉ cho phần rung động đi qua. Mỗi việc có một màu riêng. Từ đây trở đi, viên màu sáng lên ở góc phải trên cho biết trang đang nói về việc nào.",
+      "layout": "card-grid",
+      "tone": "dark",
+      "chapter": "Bên trong"
+    },
+    {
+      "title": "Hai tấm kim loại nằm sát, không chạm nhau",
+      "section": "Bên trong có gì",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Hai tấm kim loại, ở giữa là một lớp không dẫn điện",
+        "Điện dồn vào một tấm, bên kia bị dồn đi",
+        "Ký hiệu trên bản vẽ. Vật thật",
+        "Đẩy thì chứa. Cần thì trả lại cho mạch"
+      ],
+      "notes": "Tụ điện là hai tấm kim loại nằm sát nhau, ở giữa có một lớp không dẫn điện. Nguồn dồn điện vào một tấm, tấm kia bị dồn bớt đi. Lớp ngăn không cho điện chui qua. Cần thì tụ trả điện lại cho mạch. Trên bản vẽ, người ta vẽ tụ bằng hai vạch song song không chạm nhau, trông giống hệt cấu tạo thật, nên rất dễ nhớ. Vật thật thì có nhiều dáng: con hình lon là tụ hóa, con bé như hạt gạo là tụ gốm. Hai loại này sẽ gặp lại ở chương bốn. Chỗ dễ nhầm: điện không chui qua lớp ngăn. Bên này dồn vào thì bên kia bị dồn đi.",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "chapter": "Bên trong"
+    },
+    {
+      "title": "Màng cao su: đẩy thì chứa, thôi thì trả",
+      "section": "Bên trong có gì",
+      "sources": [
+        "S2"
+      ],
+      "bullets": [
+        "1. Đẩy: màng căng ra, giữ nước lại; nước bên kia bị dồn đi",
+        "2. Thôi đẩy: màng co lại, đẩy nước trở ra; nước bên kia quay lại",
+        "Không giọt nào chui qua được màng"
+      ],
+      "notes": "Đây là hình xuyên suốt của cả bài, và là một phép so sánh. Điện là nước, dây là ống, nguồn là cái bơm, còn tụ điện giống một màng cao su chắn ngang ống. Bơm đẩy nước vào một bên, màng căng ra và giữ nước ở đó. Nước bên kia bị dồn đi, nên nhìn từ ngoài vẫn thấy có dòng chảy trong chốc lát. Thôi đẩy thì màng co lại và đẩy nước trở ra. Không giọt nào chui qua được màng. Hãy nhớ hai hình này: màng cong là tụ đang chứa, màng thẳng là tụ đã trả hết. Chúng sẽ trở lại ở mọi việc của tụ.",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "chapter": "Bên trong"
+    },
+    {
+      "title": "Tấm rộng, nằm sát nhau: chứa được nhiều",
+      "section": "Bên trong có gì",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Tấm hẹp, nằm xa: chứa ít. Tấm rộng, nằm sát: chứa nhiều",
+        "F, fara: lớn lắm",
+        "µF, micrôfara: phần triệu fara",
+        "nF, nanôfara: phần tỉ fara",
+        "1.000 nF = 1 µF"
+      ],
+      "notes": "Chứa được nhiều hay ít gọi là điện dung. Tấm càng rộng và nằm càng sát nhau thì điện dung càng lớn. Điện dung đo bằng fara, viết tắt là F. Một fara lớn lắm, nên ta hay gặp các đơn vị nhỏ hơn. Micrôfara, viết là µF, bằng một phần triệu fara. Nanôfara, viết là nF, bằng một phần tỉ fara. Một nghìn nF bằng một µF. Trong máy tưới, con hình lon là 1.000 µF còn con hạt gạo là 100 nF, tức 0,1 µF: con to chứa gấp mười nghìn lần con nhỏ, tính từ hai số ấy. Vì sao chọn đúng hai số này thì chương hai sẽ nói.",
+      "layout": "layers",
+      "tone": "light",
+      "chapter": "Bên trong"
+    },
+    {
+      "title": "Thời hằng: tụ đầy nhanh hay chậm",
+      "section": "Nạp và xả",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "Thời hằng = số ôm × số fara",
+        "10 kΩ (ống hẹp) × 100 nF (màng) = 1 phần nghìn giây",
+        "Vì sao hai số này? Nút bấm của máy tưới dùng đúng cặp này",
+        "1 nF: 0,01 phần nghìn giây, đầy ngay",
+        "1 µF: 10 phần nghìn giây, lâu gấp mười"
+      ],
+      "notes": "Điện trở là đoạn ống hẹp của bài P02. Nước phải qua ống hẹp rồi mới tới màng, nên ống càng hẹp thì tụ càng lâu đầy. Màng càng lớn cũng càng lâu đầy. Muốn biết nhanh hay chậm, nhân số ôm với số fara. Kết quả gọi là thời hằng. Bài chọn 10 kΩ và 100 nF vì đó đúng là cặp mà ông thợ sẽ dùng ở nút bấm, và nhân ra vừa tròn một phần nghìn giây. Giữ nguyên điện trở mà đổi tụ: con nhỏ hơn trăm lần thì đầy nhanh hơn trăm lần, con lớn gấp mười thì lâu gấp mười. Các thanh hồng vẽ theo tỷ lệ. Phép tính đủ số 0 nằm ở mục Đọc thêm của bài.",
+      "layout": "lookup-table",
+      "tone": "dark",
+      "chapter": "Bên trong"
+    },
+    {
+      "title": "Đầy nhanh lúc đầu, rồi chậm dần",
+      "section": "Nạp và xả",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "Sau 1 phần nghìn giây: 63%, 3,2 V",
+        "Sau 2: 86%, 4,3 V",
+        "Sau 3: 95%, 4,8 V",
+        "Sau 5: 99%, 5 V",
+        "Lúc xả cũng vậy: nhanh trước, chậm dần về sau",
+        "Chờ năm lần thời hằng: coi như đầy, hoặc coi như cạn"
+      ],
+      "notes": "Màng cao su lúc còn chùng thì dễ đẩy. Càng căng, nó càng đẩy ngược lại, nên nước vào càng chậm. Căng bằng sức bơm thì nước dừng hẳn. Tụ điện cũng thế: sau một thời hằng nó đã đầy hơn nửa, khoảng 63 phần trăm, nhưng các phần sau vào chậm dần. Bạn không cần nhớ các con số trên đường cong. Chỉ cần nhớ dáng của nó, và một cách nhớ gọn: chờ năm lần thời hằng thì coi như đầy. Lúc xả cũng đúng như vậy, tụt nhanh trước rồi chậm dần, nên chờ năm lần thời hằng thì coi như cạn. Chính chỗ đầy từ từ này sẽ giúp nút bấm ở việc thứ ba.",
+      "layout": "timeline",
+      "tone": "light",
+      "chapter": "Bên trong"
+    },
+    {
+      "title": "Máy bơm quay, kéo bo mạch hụt điện theo",
+      "section": "Gánh lúc nguồn tụt",
+      "sources": [
+        "S7"
+      ],
+      "bullets": [
+        "Máy bơm cần rất nhiều điện",
+        "Nguồn 12 V tụt xuống",
+        "Phần 5 V hụt theo, xuống dưới 4,5 V",
+        "Bo mạch tắt",
+        "Chip cần ít nhất 4,5 V. Hụt: có thể chạy sai, rồi khởi động lại"
+      ],
+      "notes": "Đây là lý do của tật lạ. Máy bơm lúc bắt đầu quay cần rất nhiều điện. Nó kéo nguồn 12 V của cả máy tụt xuống. Phần 5 V nuôi bo mạch, tức tấm mạch điều khiển máy, cũng hụt theo. Ta giả sử lần hụt này kéo dài 5 phần nghìn giây. Chip trên bo cần ít nhất 4,5 V để chạy đúng. Hụt dưới mức ấy, nó có thể chạy sai. Hụt sâu nữa, nó khởi động lại và quên sạch giờ tưới. Cột tím chỉ vẽ cho dễ hình dung, không phải số đo. Minh thay dây hay thay bo mạch đều vô ích, vì cả hai đều không hỏng. Chỉ thiếu thứ gánh thay trong chớp mắt ấy.",
+      "layout": "flow",
+      "tone": "light",
+      "chapter": "Gánh và nuôi"
+    },
+    {
+      "title": "Tụ đứng ở nhánh rẽ, nước vẫn chảy thẳng",
+      "section": "Gánh lúc nguồn tụt",
+      "sources": [],
+      "bullets": [
+        "Ống chính không bị chắn; màng nằm ở nhánh rẽ",
+        "Mạch thật: con tụ nối từ đường 5 V xuống 0 V, bên cạnh bo mạch",
+        "Nguồn khỏe: tụ nằm chờ, đầy 5 V",
+        "Nguồn hụt: tụ trả điện"
+      ],
+      "notes": "Nếu màng chắn ngang ống chính thì nước làm sao tới được bo mạch? Câu trả lời là ở việc này, màng không nằm trên ống chính. Nó nằm ở một nhánh rẽ bên cạnh. Nước vẫn chảy thẳng từ nguồn tới bo mạch. Trên mạch thật, ông thợ nối một đầu tụ vào đường 5 V, đầu kia xuống 0 V, song song với bo mạch. Nguồn khỏe thì tụ nằm chờ, luôn đầy 5 V. Nguồn hụt thì màng co lại, đẩy điện ngược lên đường 5 V để nuôi bo mạch. Con tụ cạnh chip và con tụ ở nút bấm cũng nằm ở nhánh rẽ như vậy. Chỉ riêng việc thứ tư mới chắn ngang đường đi.",
+      "layout": "connection-diagram",
+      "tone": "dark",
+      "chapter": "Gánh và nuôi"
+    },
+    {
+      "title": "Vì sao là 1.000 µF mà không phải 100?",
+      "section": "Gánh lúc nguồn tụt",
+      "sources": [
+        "S7"
+      ],
+      "bullets": [
+        "100 µF, nhỏ quá: còn 2,5 V, bo mạch tắt",
+        "1.000 µF, vừa đủ: còn 4,75 V, vẫn chạy",
+        "10.000 µF, to quá: cũng chạy, nhưng chiếm chỗ; lúc cắm điện hút dòng rất mạnh",
+        "Tụ lớn gấp mười, vôn tụt ít đi mười lần"
+      ],
+      "notes": "Con số 1.000 µF không phải chọn bừa. Bo mạch ăn 0,05 A, nguồn hụt giả sử 5 phần nghìn giây. Trong lúc ấy tụ phải nuôi bo mạch một mình nên vôn của nó tụt dần. Con 100 µF tụt mất 2,5 V, chỉ còn 2,5 V, thấp hơn mức 4,5 V mà chip cần, nên bo mạch tắt. Con lớn gấp mười thì tụt ít đi mười lần: chỉ mất 0,25 V, còn 4,75 V, vẫn trên vạch đỏ. Lớn gấp mười nữa cũng chạy, nhưng chiếm chỗ và lúc cắm điện hút một dòng rất mạnh để nạp đầy. Vừa đủ, dư một chút là tốt nhất. Đây là ví dụ tự tính, cách tính ở mục Đọc thêm.",
+      "layout": "lookup-table",
+      "tone": "light",
+      "chapter": "Gánh và nuôi"
+    },
+    {
+      "title": "Chip đòi điện rất gấp, nguồn ở xa không kịp",
+      "section": "Nuôi con chip",
+      "sources": [
+        "S3"
+      ],
+      "bullets": [
+        "Nguồn, dây dài: điện tới trễ, vôn tụt, chip có thể sai",
+        "Con tụ sát chip: tụ đưa trước, nguồn nạp lại sau",
+        "Con nhỏ đứng sát chân chip, càng gần càng tốt"
+      ],
+      "notes": "Chip là mảnh điện tử có rất nhiều công tắc tí hon bên trong. Mỗi lần chúng cùng bật, chip đòi thêm một ngụm điện. Ngụm ấy rất nhỏ nhưng rất gấp, chỉ vài chục phần tỉ giây. Nguồn ở xa, dây dài, điện tới không kịp. Vôn ở chân chip tụt xuống và chip có thể tính sai. Con tụ bé như hạt gạo đứng ngay cạnh thì kịp. Nó đưa ngụm điện ấy trước, sau đó nguồn từ từ nạp lại cho nó. Giống như để sẵn ly nước trên bàn thay vì mỗi lần khát lại chạy ra giếng; đó là cách so sánh cho dễ nhớ. Vì thế con nhỏ phải đứng sát chân chip, đặt xa thì mất tác dụng.",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "chapter": "Gánh và nuôi"
+    },
+    {
+      "title": "Vì sao con cạnh chip là 100 nF?",
+      "section": "Nuôi con chip",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "1 nF, nhỏ quá: tụt mất 2 V, còn 3 V",
+        "100 nF, vừa đủ: chỉ tụt 0,02 V, gần như đủ 5 V",
+        "1.000 µF, to quá: trả điện chậm, tới trễ",
+        "Đủ một ngụm, lại nhanh: người ta quen đặt 100 nF"
+      ],
+      "notes": "Con cạnh chip phải đạt hai điều: đủ cho một ngụm điện, và đưa thật nhanh. Con 1 nF nhanh nhưng nhỏ quá, một ngụm đã làm nó tụt mất 2 V. Con 100 nF chỉ tụt 0,02 V, chip gần như không thấy gì. Con 1.000 µF thì thừa sức chứa nhưng trả điện chậm hơn, ngụm điện đã qua rồi nó mới tới. Vì vậy cạnh mỗi chip, người ta quen đặt con 100 nF, cũng viết là 0,1 µF. Các số vôn tụt là ví dụ tự tính, giả sử một ngụm là 0,1 A trong 20 phần tỉ giây, chưa kể dây dẫn. Thanh tím vẽ đúng tỷ lệ với số vôn còn lại.",
+      "layout": "layers",
+      "tone": "light",
+      "chapter": "Gánh và nuôi"
+    },
+    {
+      "title": "Con to gánh lâu, con nhỏ đưa nhanh",
+      "section": "Nuôi con chip",
+      "sources": [],
+      "bullets": [
+        "1.000 µF ở chỗ điện vào bo; 100 nF sát chân chip",
+        "Con to: gánh LÂU, trả chậm",
+        "Con nhỏ: trả NHANH, mau cạn"
+      ],
+      "notes": "Đây là hai con tụ ông thợ đã gắn, vẽ trên bo mạch thật. Cả hai đều nối từ đường 5 V xuống đường 0 V, nằm song song với chip. Con to 1.000 µF đứng ở chỗ điện vào bo, lo những lần nguồn hụt dài 5 phần nghìn giây. Con nhỏ 100 nF đứng sát chân chip, lo những ngụm điện chỉ vài chục phần tỉ giây. Bỏ con to thì máy lại tắt khi bơm quay, vì con nhỏ cạn mất từ lâu. Bỏ con nhỏ thì chip có thể tính sai, vì con to trả không kịp. Nhìn kỹ con lon: dải có dấu trừ nằm ở phía dây 0 V. Chương bốn sẽ nói vì sao phải đúng như thế.",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "chapter": "Gánh và nuôi"
+    },
+    {
+      "title": "Bấm một lần, bo mạch tưởng ba lần",
+      "section": "Hẹn giờ cho nút bấm",
+      "sources": [
+        "S10"
+      ],
+      "bullets": [
+        "Hai lá kim loại trong nút nảy như quả bóng: chạm, hở, chạm, hở",
+        "Bo mạch đếm 3 lần bấm",
+        "Chân nghe nối với nút: chưa bấm là 5 V, bấm là 0 V"
+      ],
+      "notes": "Máy có nút tưới ngay, đã gặp ở bài P02. Bo mạch nghe nút ấy qua một cái chân, bài gọi là chân nghe. Lúc chưa bấm, chân ấy ở 5 V. Bấm nút thì nó về 0 V. Nhưng hai lá kim loại trong nút nảy như quả bóng trước khi nằm yên. Chúng chạm, hở, chạm, hở, rất nhanh. Tay người không thấy, nhưng bo mạch thấy hết: mỗi lần đường đỏ rơi xuống 0 V, nó đếm là một lần bấm. Minh bấm một lần, bo mạch tưởng ba lần. Cần có gì đó làm chậm lại một chút xíu. Đó là nghĩa của chữ hẹn giờ ở đây. Giờ tưới cây thì chip lo, tụ không giữ giờ ấy.",
+      "layout": "timeline",
+      "tone": "light",
+      "chapter": "Hẹn giờ và chặn"
+    },
+    {
+      "title": "Con tụ thứ ba nuốt mất những lần nảy",
+      "section": "Hẹn giờ cho nút bấm",
+      "sources": [
+        "S10"
+      ],
+      "bullets": [
+        "1 · Nút chạm: đang đầy, cạn ngay",
+        "2 · Nút nảy hở: đầy lại rất chậm qua 10 kΩ",
+        "3 · Nút chạm lại: chưa kịp đầy đã cạn",
+        "Con 10 kΩ có sẵn: giữ chân nghe ở 5 V, và làm tụ đầy chậm"
+      ],
+      "notes": "Ông thợ gắn thêm con tụ thứ ba, nối từ chân nghe xuống 0 V, cũng ở nhánh rẽ. Xem ba bước. Nút chạm: tụ đang đầy, xả thẳng qua nút xuống 0 V nên cạn ngay. Nút nảy hở: tụ muốn đầy lại thì điện phải đi qua ống hẹp 10 kΩ, nên rất chậm. Nút chạm lại: tụ chưa kịp đầy đã cạn. Ô nhỏ đứng cạnh tụ cho biết nó đầy tới đâu. Suốt lúc nút nảy, chân nghe vẫn gần 0 V, nên bo mạch chỉ đếm một lần. Vì sao là 10 kΩ? Nó đã có sẵn từ bài P02 để giữ chân nghe ở 5 V, giờ kiêm luôn việc thứ hai. Cản ít hơn thì tụ sẽ đầy nhanh hơn.",
+      "layout": "flow",
+      "tone": "light",
+      "chapter": "Hẹn giờ và chặn"
+    },
+    {
+      "title": "Vì sao con thứ ba cũng là 100 nF?",
+      "section": "Hẹn giờ cho nút bấm",
+      "sources": [],
+      "bullets": [
+        "1 nF, đầy quá nhanh: không lọc được",
+        "100 nF: đầy chậm hơn hẳn một lần nảy",
+        "Con to quá: nhả tay rồi, máy vẫn tưởng đang bấm",
+        "Có con 100 nF: một lần bấm chỉ tính là một lần"
+      ],
+      "notes": "Con tụ này phải đầy chậm hơn một lần nảy, nhưng đừng chậm quá. Đi với con 10 kΩ có sẵn, con 1 nF đầy quá nhanh: nút vừa nảy hở là vôn đã vọt lên, bo mạch vẫn đếm thêm. Con 100 nF đầy chậm hơn hẳn, trong một lần nảy vôn chỉ nhích lên chút ít, bo mạch vẫn coi là đang bấm. Con to quá cũng dở: nhả tay rồi mà vôn còn bò lên từ từ, máy vẫn tưởng đang bấm. Dải xanh là một lần nảy hở, hoặc là lúc đã nhả tay ở hàng cuối. Đường hồng vẽ để dễ hình dung. Bảng có số cho 1 nF, 100 nF và 10 µF nằm ở mục Đọc thêm của bài.",
+      "layout": "lookup-table",
+      "tone": "light",
+      "chapter": "Hẹn giờ và chặn"
+    },
+    {
+      "title": "Màng chặn cái đẩy đều, truyền cái rung",
+      "section": "Chặn điện đứng yên",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Đẩy đều một chiều: màng căng hết rồi dừng hẳn, bên kia đứng yên. Điện một chiều: bị chặn",
+        "Đẩy rồi kéo liên tục: màng rung, bên kia rung theo. Tín hiệu thay đổi: đi qua",
+        "Không giọt nào chui qua. Chỉ cái rung được truyền sang"
+      ],
+      "notes": "Giờ trả lời câu hỏi của Minh: hai tấm không chạm nhau, sao điện đi qua được? Ở ba việc trước, tụ nằm ở nhánh rẽ. Ở việc này, màng chắn ngang đường đi. Đẩy đều một chiều thì màng căng hết cỡ rồi dừng, và từ đó nước bên kia đứng yên. Đẩy rồi kéo liên tục thì màng rung qua rung lại, nước bên kia cũng rung theo. Không giọt nước nào chui qua màng, chỉ có cái rung được truyền sang. Điện cũng thế. Điện một chiều, tức điện đẩy đều về một phía, bị tụ chặn lại. Tín hiệu lên xuống liên tục thì đi qua. Vậy là điện không hề đi xuyên qua lớp ngăn.",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "chapter": "Hẹn giờ và chặn"
+    },
+    {
+      "title": "Tụ giữ lại 2,5 V, cho tiếng “bíp” đi qua",
+      "section": "Chặn điện đứng yên",
+      "sources": [],
+      "bullets": [
+        "Đứng yên 2,5 V: chỉ làm loa nóng",
+        "Con tụ thứ tư, chắn ngang: giữ 2,5 V ở lại",
+        "Rung lên xuống 1,5 V: loa kêu bíp",
+        "Việc 1, 2, 3: tụ ở nhánh rẽ. Riêng việc 4: chắn ngang đường đi"
+      ],
+      "notes": "Minh muốn máy kêu bíp khi tưới xong. Tiếng bíp là điện áp lên xuống liên tục, từ 1 V tới 4 V. Nó gồm hai phần: phần đứng yên ở 2,5 V, đúng chính giữa 1 và 4, và phần rung lên xuống 1,5 V quanh mức ấy. Loa chỉ kêu nhờ phần rung. Phần đứng yên không thành tiếng, chỉ làm loa nóng lên. Đặt con tụ thứ tư ngay trước loa, chắn ngang đường đi: 2,5 V bị giữ lại, tiếng bíp vẫn qua, giờ rung quanh 0 V. Lưu ý khi làm thật: đừng nối loa thẳng vào chân chip, cần một mạch khuếch đại ở giữa. Trị số con tụ này được tính ở mục Đọc thêm của bài.",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "chapter": "Hẹn giờ và chặn"
+    },
+    {
+      "title": "Cầm một con tụ lên, hỏi ba điều",
+      "section": "Chọn một con tụ",
+      "sources": [
+        "S1",
+        "S18"
+      ],
+      "bullets": [
+        "1 · Bao nhiêu µF? Con to in hẳn số",
+        "Con nhỏ in mã: 104 là 100 nF",
+        "2 · Bao nhiêu vôn? Mỗi con có mức tối đa, vượt mức thường hỏng",
+        "3 · Có chiều không? Tụ gốm: không. Tụ hóa: có"
+      ],
+      "notes": "Ảnh chụp tụ thật. Các lon xanh và đen là tụ hóa, các đĩa là tụ gốm. Lon xanh lớn ghi 4700 µF, 35 V; đĩa cam lớn ghi 103. Cầm con nào lên cũng hỏi ba điều. Một, bao nhiêu micrôfara: tùy việc, như ta vừa tính. Con to in hẳn số, con nhỏ in mã ba chữ số, 104 nghĩa là 100 nF; cách đọc mã ở chương cuối. Hai, chịu được bao nhiêu vôn: mỗi con có mức tối đa, vượt mức ấy thì tụ thường hỏng. Ba, có chiều hay không: tụ gốm lắp kiểu nào cũng được, tụ hóa thì có đầu cộng và đầu trừ. Vài trang tới đi vào từng câu, màu viên ở góc phải trên cho biết đang ở câu nào.",
+      "layout": "figure",
+      "tone": "light",
+      "chapter": "Chọn và lắp",
+      "images": [
+        {
+          "file": "images/nhieu-loai-tu.jpg",
+          "alt": "Nhiều loại tụ điện thật: các lon xanh và đen là tụ hóa, các đĩa là tụ gốm",
+          "credit": "Ảnh: Eric Schrader, CC BY-SA 2.0 [S18]",
+          "url": "https://commons.wikimedia.org/wiki/File:Capacitors_%287189597135%29.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Đường 5 V, vì sao lấy loại tụ 16 V?",
+      "section": "Chọn một con tụ",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Chỉ chịu 5 V: không còn chỗ dư; nguồn vọt lên, tụ thường hỏng",
+        "Chịu 16 V: còn dư nhiều cho lúc vọt",
+        "Phần dư rẻ hơn một bo mạch cháy"
+      ],
+      "notes": "Số vôn in trên thân tụ không phải số vôn nó tạo ra. Đó là mức cao nhất con tụ chịu được. Đường nuôi bo mạch là 5 V, vậy sao ông thợ lấy loại 16 V? Vì nguồn có lúc vọt lên cao hơn 5 V. Nếu con tụ chỉ chịu vừa 5 V thì mỗi lần vọt là một lần vượt mức, và vượt mức thì tụ thường hỏng. Loại 16 V còn dư nhiều chỗ cho những lần ấy. Phần dư có tốn thêm chút tiền cũng rẻ hơn một bo mạch cháy. Hai thanh vẽ đúng tỷ lệ 5 và 16. Mũi tên đỏ chỉ cho biết nguồn có lúc vọt lên, không phải số đo.",
+      "layout": "layers",
+      "tone": "light",
+      "chapter": "Chọn và lắp"
+    },
+    {
+      "title": "Tụ gốm xếp chồng, tụ hóa cuộn tròn",
+      "section": "Chọn một con tụ",
+      "sources": [
+        "S8",
+        "S9"
+      ],
+      "bullets": [
+        "Tụ gốm: đĩa nhỏ, hạt gạo. Lớp kim loại và gốm. Nhanh",
+        "Chứa ít, thường dưới 10 µF. Không có chiều",
+        "Tụ hóa: cái lon. Hai lá nhôm dài. Chậm hơn",
+        "Chứa nhiều, tới hàng nghìn µF. Có đầu cộng, đầu trừ"
+      ],
+      "notes": "Nhớ lại: tấm càng rộng thì chứa càng nhiều. Cả hai loại đều cố nhét thật nhiều kim loại vào chỗ hẹp, mỗi loại một cách. Tụ gốm xếp chồng nhiều lớp kim loại xen kẽ với gốm, như chiếc bánh nhiều lớp. Tụ hóa cuộn tròn hai lá nhôm dài, như cuộn giấy. Hai cách ấy cho hai tính nết. Tụ gốm nhanh nhưng chứa ít, thường dưới 10 µF, và không có chiều. Tụ hóa chứa nhiều, tới hàng nghìn µF, nhưng chậm hơn và có đầu cộng, đầu trừ. Ở máy tưới, con 100 nF cạnh chip là tụ gốm vì cần nhanh. Con 1.000 µF gánh nguồn là tụ hóa vì cần chứa nhiều.",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "chapter": "Chọn và lắp"
+    },
+    {
+      "title": "Vạch dấu trừ xuống 0 V, chân dài là cộng",
+      "section": "Lắp đúng chiều",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Vạch dài có dấu trừ: đầu trừ, nối 0 V",
+        "Chân dài (lúc còn mới): đầu cộng, nối 5 V",
+        "Tụ gốm: xuôi hay ngược đều được"
+      ],
+      "notes": "Tụ hóa có hai dấu để nhận chiều. Dấu thứ nhất nằm trên thân: một vạch dài có in dấu trừ. Chân ở bên đó là đầu trừ, nối xuống 0 V. Dấu thứ hai là đôi chân: lúc còn mới, chân dài hơn thường là đầu cộng, nối lên 5 V. Khi chân đã bị cắt ngắn, chỉ còn tin được cái vạch. Chỗ dễ nhầm: vạch trên thân đánh dấu đầu trừ, không phải đầu cộng. Tụ gốm thì không có chiều, lắp xuôi hay ngược đều được. Hãy nhìn hai dấu này trước khi lắp, và nhìn lại lần nữa trước khi cấp điện. Trang sau cho thấy điều gì xảy ra nếu lắp ngược.",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "chapter": "Chọn và lắp"
+    },
+    {
+      "title": "Lắp ngược, tụ hóa có thể nổ",
+      "section": "Lắp đúng chiều",
+      "sources": [
+        "S5",
+        "S8"
+      ],
+      "bullets": [
+        "1. Vạch trừ nối vào 5 V: ngược",
+        "2. Lớp ngăn hỏng dần",
+        "3. Điện lọt qua, nóng, sinh hơi",
+        "4. Phồng, xì hơi, thậm chí nổ",
+        "Đỉnh lon có khía để xì hơi: đừng cúi mặt trên tụ vừa cấp điện"
+      ],
+      "notes": "Lớp ngăn bên trong tụ hóa rất mỏng. Nó chỉ bền khi điện đẩy đúng chiều. Lắp ngược, tức là chân bên vạch trừ lại nối vào 5 V, thì lớp ấy hỏng dần. Dòng điện lọt qua, tụ nóng lên và sinh hơi bên trong. Hơi không có chỗ thoát nên lon phồng lên, xì hơi, thậm chí nổ. Trên đỉnh lon thường có vài đường khía. Đó là chỗ xì hơi: nếu bên trong căng quá, nó mở ra ở đó thay vì nổ tung. Vì vậy, khi cấp điện lần đầu cho một con tụ vừa lắp, đừng cúi mặt ngay phía trên nó. Hãy đeo kính và đứng lùi ra.",
+      "layout": "flow",
+      "tone": "light",
+      "chapter": "Chọn và lắp"
+    },
+    {
+      "title": "Tụ hóa già đi vì khô dần",
+      "section": "Khi tụ yếu đi",
+      "sources": [
+        "S5",
+        "S8",
+        "S12"
+      ],
+      "bullets": [
+        "Chất lỏng cạn dần",
+        "Mát hơn 10 °C: sống lâu gấp đôi",
+        "Dấu hiệu: đỉnh phồng, rỉ nâu ở chân, máy khởi động lại vô cớ",
+        "Tụ già chứa ít, trả chậm. Có con yếu mà nhìn vẫn đẹp"
+      ],
+      "notes": "Tụ hóa già đi, kể cả khi chẳng ai làm gì sai. Bên trong nó có một chất lỏng dẫn điện. Chất ấy bay hơi dần qua năm tháng, càng nóng bay càng nhanh. Theo một hãng làm tụ, cứ mát hơn 10 độ C thì tuổi thọ dài gấp đôi. Tụ già thì chứa ít hơn và trả chậm hơn, vì bên trong nó cản điện nhiều hơn. Dấu hiệu là đỉnh lon phồng, có vết rỉ nâu quanh chân, máy chạy chập chờn hoặc khởi động lại vô cớ. Nhưng cũng có con nhìn vẫn đẹp mà đã yếu, nên đừng chỉ tin vào mắt.",
+      "layout": "layers",
+      "tone": "light",
+      "chapter": "Coi chừng"
+    },
+    {
+      "title": "Rút phích rồi, tụ vẫn có thể còn điện",
+      "section": "Rút điện rồi vẫn còn điện",
+      "sources": [
+        "S2",
+        "S11",
+        "S13"
+      ],
+      "bullets": [
+        "Cục nguồn cắm ổ điện: phần còn lại có thể đủ giết người",
+        "Đèn flash máy ảnh: có thể hơn 300 V",
+        "Lò vi sóng: bên trong có tụ điện áp cao",
+        "Không mở, không chạm. Để thợ có đồ nghề làm"
+      ],
+      "notes": "Đây là trang quan trọng nhất về an toàn. Màng cao su đã căng thì cứ căng, cho tới khi có đường cho nước ra. Tụ cũng vậy: nó có thể còn giữ điện rất lâu sau khi ta rút phích cắm. Ở máy tưới 5 V thì không sao. Nhưng trong nhà có những thứ giữ điện rất cao. Cục nguồn cắm ổ điện: phần điện còn lại có thể đủ giết người. Đèn flash máy ảnh: có thể hơn 300 V, kể cả ở máy ảnh dùng một lần. Lò vi sóng: bên trong có tụ điện áp cao. Không mở, không chạm, rút phích rồi cũng không. Hãy để thợ có đồ nghề làm.",
+      "layout": "card-grid",
+      "tone": "dark",
+      "chapter": "Coi chừng"
+    },
+    {
+      "title": "Cả bài: một cái màng, bốn việc",
+      "section": "Điều cần nhớ",
+      "sources": [],
+      "bullets": [
+        "1 · Gánh nguồn: con to 1.000 µF gánh lâu",
+        "2 · Nuôi chip: con nhỏ 100 nF đưa nhanh",
+        "3 · Hẹn giờ: 100 nF, đầy chậm hơn một lần nảy",
+        "4 · Chặn đứng yên: trước loa, chỉ cái rung đi qua",
+        "Tụ chứa rồi trả, nên rút phích rồi vẫn có thể còn điện"
+      ],
+      "notes": "Gom cả bài vào một hình. Tụ điện là màng cao su: chứa rồi trả, không cho đi xuyên qua. Ba việc đầu, màng nằm ở nhánh rẽ cạnh ống chính. Gánh nguồn dùng con to vì cần lâu. Nuôi chip dùng con nhỏ sát chân chip vì cần nhanh. Hẹn giờ cũng dùng 100 nF vì nó đầy chậm hơn một lần nảy, nên một lần bấm chỉ tính là một lần. Việc thứ tư, màng chắn ngang đường đi, chỉ cái rung được truyền sang. Nhớ thêm: tụ hóa lắp ngược có thể nổ, và yếu dần vì khô. Máy tưới của bà giờ chạy êm, không quên giờ nữa. Nếu chỉ nhớ một câu, hãy nhớ câu ở dải hồng.",
+      "layout": "layers",
+      "tone": "light",
+      "chapter": "Ôn và đi sâu"
+    },
+    {
+      "title": "Tự kiểm tra: che bên phải, tự trả lời",
+      "section": "Tự kiểm tra",
+      "sources": [],
+      "bullets": [
+        "Vì sao cần cả con to lẫn con nhỏ? Lâu và nhanh",
+        "10 kΩ đi với 1 µF: thời hằng bao nhiêu? 10 phần nghìn giây",
+        "Vì sao tụ chặn được điện một chiều? Màng dừng, bên kia đứng yên",
+        "Bên có vạch dấu trừ nối vào đâu? 0 V, đó là đầu trừ",
+        "Đèn flash đã tháo pin, mở ra được chưa? Chưa, có thể còn hơn 300 V"
+      ],
+      "notes": "Che nửa bên phải, tự trả lời rồi mới mở ra xem. Câu một: con to gánh được lâu nhưng chậm, con nhỏ nhanh nhưng mau cạn, nên cần cả hai. Câu hai: 1 µF lớn gấp mười lần 100 nF, nên lâu gấp mười, tức 10 phần nghìn giây. Câu ba: đẩy đều thì màng căng ra rồi dừng, bên kia không có gì thay đổi. Câu bốn: chân bên vạch dấu trừ là đầu trừ, nối xuống 0 V. Câu năm: chưa, vì tụ trong đèn flash có thể còn hơn 300 V dù đã tháo pin. Câu nào còn vướng thì quay lại đúng trang có hình ấy. Riêng câu năm, hãy chắc chắn bạn nhớ.",
+      "layout": "numbered-rows",
+      "tone": "light",
+      "chapter": "Ôn và đi sâu"
+    },
+    {
+      "title": "Tra cứu: mã số, cách nối, tên kỹ thuật",
+      "section": "Đọc thêm",
+      "sources": [
+        "S1",
+        "S3",
+        "S9",
+        "S12"
+      ],
+      "bullets": [
+        "Mã 104: 10 giữ nguyên, 4 là thêm bốn số 0: 100.000 pF = 100 nF",
+        "Nối cạnh nhau: 10 + 1 = 11 µF",
+        "Nối thành hàng, hai con bằng nhau: còn một nửa",
+        "Tụ tách nguồn: tên kỹ thuật của con tụ cạnh chip",
+        "ESR: mức cản bên trong tụ; tụ hóa già thì tăng"
+      ],
+      "notes": "Trang này để tra cứu, không cần thuộc. Mã ba chữ số trên tụ gốm tính bằng picôfara. Hai số đầu giữ nguyên, số cuối là số chữ số 0 thêm vào. Mã 104 là 10 thêm bốn số 0, tức 100.000 pF, bằng 100 nF. Mã 103 là 10 nF. Nối hai con tụ cạnh nhau, tức song song, thì điện dung cộng lại. Nối hai con bằng nhau thành một hàng thì chỉ còn một nửa. Điều này ngược với điện trở. Tụ tách nguồn là tên kỹ thuật của con tụ nhỏ đứng cạnh chip. ESR là tên của mức cản bên trong con tụ. Tụ hóa già thì ESR tăng, nên nó trả điện chậm hơn.",
+      "layout": "lookup-table",
+      "tone": "light",
+      "chapter": "Ôn và đi sâu"
+    },
+    {
+      "title": "Đổi lớp ngăn, thành con tụ khác",
+      "section": "Đọc thêm",
+      "sources": [
+        "S6",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "bullets": [
+        "Tụ màng: lớp ngăn là màng nhựa; trị số ổn định",
+        "Tantalum: gọn mà chứa nhiều; quá vôn có thể cháy. Phân cực: loại khô thường vạch ở đầu CỘNG",
+        "Siêu tụ: tới hàng fara, nhưng chịu vôn thấp",
+        "Tụ gốm: đặt vôn lên là chứa ít hơn số ghi"
+      ],
+      "notes": "Lớp ngăn giữa hai tấm có tên kỹ thuật là điện môi. Tụ hay được gọi tên theo chất làm lớp ngăn. Tụ màng dùng màng nhựa, hợp chỗ cần trị số ổn định. Tantalum gọn mà vẫn chứa nhiều, nhưng có thể chập và cháy khi bị quá dòng hoặc quá vôn. Nó phân cực, nghĩa là có đầu cộng, đầu trừ, và loại khô thường vạch ở đầu cộng, ngược với tụ hóa nhôm, nên phải đọc tờ thông số của hãng. Siêu tụ chứa tới hàng fara nhưng chịu vôn thấp, và không dùng lớp ngăn như các loại kia. Tụ gốm thì có một tật: đặt vôn lên là nó mất bớt điện dung, nên đừng tính sát quá.",
+      "layout": "card-grid",
+      "tone": "dark",
+      "chapter": "Ôn và đi sâu"
+    },
+    {
+      "title": "Tập với 5 V, đừng mở đồ cắm điện",
+      "section": "Lưu ý",
+      "sources": [],
+      "bullets": [
+        "Nên: pin hoặc cổng USB 5 V; kiểm chiều tụ trước khi cấp điện; đeo kính, đứng lùi ra",
+        "Không mở, kể cả khi đã rút điện: cục nguồn, đèn flash, lò vi sóng, tivi cũ. Có thể giết người",
+        "Phồng, rỉ nước, mùi lạ: ngắt nguồn, không chạm tay"
+      ],
+      "notes": "Muốn tập thì chỉ dùng pin hoặc nguồn thấp áp như cổng USB 5 V. Kiểm chiều tụ hóa trước khi cấp điện, đừng để sau. Lần cấp điện đầu tiên, đeo kính và đứng lùi ra. Không đặt tụ quá mức vôn ghi trên thân. Không mở cục nguồn, đèn flash, lò vi sóng hay tivi cũ, vì tụ trong đó có thể giết người, kể cả khi đã rút điện. Thấy tụ phồng, rỉ nước hay có mùi lạ thì ngắt nguồn và không chạm tay vào chất rỉ ra. Các trị số trong bài là ví dụ tự tính, chưa lắp thành máy thật. Khi làm thật, hãy đọc datasheet, tức tờ thông số của hãng, cho đúng linh kiện bạn cầm trên tay.",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "chapter": "Ôn và đi sâu"
+    },
+    {
+      "title": "Nguồn: 17 tài liệu và 1 ảnh",
+      "section": "Nguồn tham khảo",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "bullets": [
+        "S1: SparkFun, Capacitors",
+        "S2: Wikipedia, Capacitor",
+        "S3: Wikipedia, Decoupling capacitor",
+        "S4: Wikipedia, RC time constant",
+        "S5: Nichicon, Aluminum Electrolytic Capacitors",
+        "S6: Murata, Voltage characteristics of capacitance",
+        "S7: Atmel (Microchip), ATmega328P Datasheet",
+        "S8: Wikipedia, Aluminum electrolytic capacitor",
+        "S9: Wikipedia, Ceramic capacitor",
+        "S10: Wikipedia, Switch: Contact bounce",
+        "S11: Wikipedia, Bleeder resistor",
+        "S12: Wikipedia, Equivalent series resistance",
+        "S13: Wikipedia, Microwave oven",
+        "S14: Wikipedia, Tantalum capacitor",
+        "S15: Wikipedia, Film capacitor",
+        "S16: Wikipedia, Supercapacitor",
+        "S17: onsemi, LM2596 Datasheet",
+        "S18: Ảnh: Eric Schrader, CC BY-SA 2.0"
+      ],
+      "notes": "Mỗi dòng là một liên kết, bấm vào tên để mở đúng trang gốc. SparkFun S1 là chỗ dễ đọc nhất nếu bạn muốn xem thêm bằng tiếng Anh. S5 và S6 là tài liệu của hai hãng làm tụ, nói về tuổi thọ của tụ hóa và chuyện tụ gốm mất bớt điện dung khi có điện áp. S7 là tờ thông số của con chip lấy làm ví dụ, chỗ có mức 4,5 V. S17 là tờ thông số của chip hạ áp, sẽ dùng lại ở bài P07. S18 là ảnh chụp các loại tụ thật, dùng theo giấy phép CC BY-SA 2.0. Các phép tính vôn tụt trong bài là do người viết tự tính, không lấy từ nguồn nào.",
+      "layout": "references",
+      "tone": "dark",
+      "chapter": "Nguồn tham khảo"
+    }
+  ]
+}

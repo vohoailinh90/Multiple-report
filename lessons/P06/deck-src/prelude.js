@@ -1,0 +1,38 @@
+const ID='P06',N=33,VO='#6B3FC9',BL='#1F5FE0',OM='#F5A742',OT='#8F4300',DO='#D42A20',U='#0A7F57',Y='#FFD23F',DK='#12303A',GY='#CFD8DA',NU='#8CD3FF',DE='#2B3338',XA='#7E8B90',KL='#FFF1C9',LX='#DDF3E4',LD='#FFD5CE',DS='#9B1C14',TT='#A3195B';
+const X=['','#8A5A00','#14606B','#8F3A0E','#4A3FA0','#9B1C5A','#2D4A9E','#4B5563'],BG=['','#FFF6DC','#E0F1F1','#FDEADB','#ECEAFB','#FBE7F0','#E6ECFB','#EEF1F2'],TC=['','Bốn người gác','Đầu nối','Cầu chì','Cửa và van','Tĩnh điện','Diễn tập','Ôn và đi sâu'];
+// BỐN NGƯỜI GÁC (V4) và BA TAI NẠN (V3): dải viên ở góc phải trên, k là thứ đang học, 9 là tất cả
+const F4=[Y,'#FFB38A','#9FE3DC','#CDBBFF'],N4=['1 · ĐẦU NỐI','2 · CẦU CHÌ','3 · CỬA MỘT CHIỀU','4 · VAN XẢ'],F3=['#A9C4FF','#FF8E85','#C9DE8C'],N3=['CẮM NGƯỢC','CHẬP','VỌT ÁP'];
+const D=(x,y,w,h,t,z=36,c=I)=>T(x,y,w,h,t,z,c,{b:1,c:1}),Z=(x,y,w,h,t,z=36,c=I)=>T(x,y,w,h,t,z,c,{b:1}),V=(x,y,w,h,f)=>R(x,y,w,h,f,{s:0,r:0}),O=(x,y,r,f)=>E(x-r,y-r,2*r,2*r,f,{s:0});
+const Q=(n,c,k,t,s,f)=>S('PAGE',n,k?DK:BG[c],'CHƯƠNG '+c+' · '+TC[c],X[c],t,s||'',f?'Nguồn: '+f:'',{k});
+const AR=(a,b,c,d,k=I,w=12)=>L(a,b,c,d,k,w,{a:1,z:w*2.8});
+const X2=(x,y,s,w=16)=>{L(x-s,y-s,x+s,y+s,DO,w);L(x+s,y-s,x-s,y+s,DO,w)},OK=(x,y,s,w=14)=>PL([x-s,y,x-.3*s,y+.7*s,x+s,y-.8*s],U,w);
+const SO=(x,y,n,f=I,c=W)=>{E(x-30,y-30,60,60,f,{w:4});D(x-30,y-30,60,60,''+n,36,c)};
+const PG=(a,f,k)=>{let x=1834;for(let i=a.length;i--;){const w=a[i].length*16+44,m=i==k||k>8;x-=w+10;R(x,22,w,46,m?f[i]:'#DFE5E6',{r:23,w:4,s:m?I:0});D(x,22,w,46,a[i],22,m?I:'#55606B')}},V4=k=>PG(N4,F4,k),V3=k=>PG(N3,F3,k);
+const BR=(t,z=46,f=KL,c=I)=>{R(96,816,1558,118,f,{sh:8});D(110,820,1530,110,t,z,c)},PN=(x,y,w,h,f=W)=>R(x,y,w,h,f,{sh:8}),HS=(x,y,w,t,f,c=I,z=44,s=I)=>{R(x,y,w,82,f,{s});T(x,y,w,82,t,z,c,{f:1,c:1})};
+const GN=(x,y,s=1)=>{L(x,y,x,y+34*s,I,8*s);[56,36,16].forEach((w,i)=>V(x-w*s,y+(34+i*18)*s,2*w*s,8*s,I))};
+const ND=(x,y,c=I,r=16)=>E(x-r,y-r,2*r,2*r,c,{w:5});
+const VT=(x,y,v,z=36,c=DO)=>{const w=v.length*z*.56+z*1.2;R(x-w/2,y-z*.8,w,z*1.6,c,{r:z*.8,w:4});D(x-w/2,y-z*.8,w,z*1.6,v,z,W)};
+const DI=(x,y,s,c=I)=>{G(x-s*.58,y-s*.5,s*1.16,s*1.33,3,W,{s:c,w:8});V(x-s*.5,y-s*.58,s,10,c)};
+const DR=(x,y,h,a=0,q=1,c='#FFD23F',t=20)=>{const r=h*.98,g=(90-a)/57.3,e=x+q*r*Math.cos(g),f=y-h/2+r*Math.sin(g);if(q>0)V(x-t*.7-24,y+h/2-40,24,40,I);L(x,y-h/2,e,f,I,t+10);L(x,y-h/2,e,f,c,t);O(x,y-h/2,t*.8,I)};
+const CU=(x,y,s,t)=>{for(const i of[-1,1])L(x+i*22*s,y+76*s,x+i*22*s,y+(i<0?118:96)*s,XA,8*s);R(x-52*s,y-76*s,104*s,152*s,'#2F4FB5',{r:12*s,w:5*s});V(x+24*s,y-72*s,24*s,144*s,'#DCE3F7');if(t)D(x-52*s,y-40*s,78*s,80*s,t,22*s,W)};
+const BM=(x,y,r)=>{R(x-.8*r,y+.75*r,1.6*r,.35*r,DE,{r:6});R(x+.35*r,y-1.35*r,.5*r,1.1*r,'#A9BECA',{r:4});E(x-r,y-r,2*r,2*r,'#A9BECA');for(const t of[30,150,270])L(x,y,x+.66*r*Math.cos(t/57.3),y+.66*r*Math.sin(t/57.3),W,.24*r);O(x,y,.17*r,I)};
+const MA=(x,y,w,k)=>{R(x,y,w,.9*w,'#4E9A7A',{r:.1*w,sh:6});R(x+.12*w,y+.12*w,.76*w,.44*w,k?'#C9F2FF':'#20262A',{r:8,w:4});if(k){for(const i of[.38,.62])O(x+i*w,y+.27*w,.035*w,I);PL([x+.38*w,y+.4*w,x+.45*w,y+.46*w,x+.55*w,y+.46*w,x+.62*w,y+.4*w],I,.035*w)}for(const i of[.25,.5,.75])O(x+i*w,y+.73*w,.06*w,k?Y:XA)};
+const IC=(x,y,w,h,t='CHIP',z=44)=>{for(let i=0;i<4;i++){V(x-16,y+h*(.16+i*.2),w+32,14,XA)}R(x,y,w,h,DE,{r:10});D(x,y,w,h,t,z,W)};
+const NV=(x,y,h,c=DO)=>{for(const i of[-1,0,1])PL([x+i*26,y,x+i*26+10,y-h/4,x+i*26-6,y-h/2,x+i*26+10,y-.8*h],c,7)};
+const ON=(p,w=36,c=NU)=>{const a=p[0].length?p:[p];for(const [z,k] of[[w+12,I],[w,c]])for(const q of a){PL(q,k,z);for(let i=2;i+3<q.length;i+=2)O(q[i],q[i+1],z/2,k)}};
+const HE=(x,y,w,h)=>{L(x,y+h,x,y-20,I,7,{a:1,z:22});L(x,y+h,x+w+20,y+h,I,7,{a:1,z:22})};
+const CV=(x,y,w,h,f,c=BL,k=12,n=40)=>{const p=[];for(let i=0;i<=n;i++)p.push(x+w*i/n,y+h-h*f(i/n));PL(p,c,k)};
+const TAY=(x,y,u,f,s,q)=>{const a=x+s*44*u,b=y-140*u,e=x+q[0]*u,g=y+q[1]*u;L(a,b,e,g,I,30*u);L(a,b,e,g,f,20*u);E(e-15*u,g-15*u,30*u,30*u,'#F3CDA9',{w:4*u})};
+const MI=(x,y,u,o={})=>{const r=(a,b,w,h,c,q=10,z)=>R(x+a*u,y+b*u,w*u,h*u,c,{r:q*u,w:5*u,s:z?0:I}),e=(a,b,w,h,c,z)=>E(x+a*u,y+b*u,w*u,h*u,c,{w:5*u,s:z?0:I}),g=o.g,f=g?'#93A4AE':'#F7A8A0',h=g?'#E3E7E8':'#33211C';
+r(-36,-60,30,60,'#4A5A78',6);r(6,-60,30,60,'#4A5A78',6);TAY(x,y,u,f,-1,o.l||[-82,-80]);TAY(x,y,u,f,1,o.r||[82,-80]);r(-50,-196,100,146,f,30);
+e(-52,-306,104,112,h);e(-44,-290,88,98,'#F3CDA9');if(g)r(-24,-232,48,13,h,6,1);
+e(-23,-256,12,16,I,1);e(11,-256,12,16,I,1);if(o.m)e(-10,-226,20,20,'#7A2B2B',1);else PL([-15,-219,-6,-211,6,-211,15,-219].map((v,i)=>i%2?y+v*u:x+v*u),'#7A2B2B',5*u);
+r(-40,-336,80,56,g?'#55606B':'#F2D28B',24);r(-68,-292,136,16,g?'#55606B':'#F2D28B',8)};
+// FU cầu chì ống (q: đã đứt), PH phích, JA ổ cắm, TK cửa có tay kéo (o mở), VX van xả treo dưới ống (o đang xả), G4 vẽ người gác thứ i, HG cả hàng trên ống
+const FU=(x,y,s,q)=>{L(x-150*s,y,x+150*s,y,XA,10*s);R(x-96*s,y-34*s,192*s,68*s,q?'#DDE3E6':'#E4F6FF',{r:14*s,w:5*s});if(q){PL([x-66*s,y,x-40*s,y-4*s,x-20*s,y+14*s],OT,8*s);PL([x+66*s,y,x+40*s,y+4*s,x+20*s,y-14*s],OT,8*s)}else PL([x-66*s,y,x-30*s,y-12*s,x+30*s,y+12*s,x+66*s,y],OT,8*s);for(const i of[-1,1])R(x+i*92*s-26*s,y-40*s,52*s,80*s,'#B9C4C9',{r:8*s,w:5*s})};
+const PH=(x,y,s)=>{L(x-200*s,y,x-110*s,y,DE,16*s);R(x-10*s,y-22*s,96*s,44*s,'#D5DDE0',{r:4,w:5*s});V(x+70*s,y-19*s,13*s,38*s,I);R(x-120*s,y-38*s,114*s,76*s,DE,{r:12*s,w:5*s})};
+const JA=(x,y,s)=>{R(x,y-50*s,120*s,100*s,'#55606B',{r:10*s,w:5*s});V(x-2*s,y-28*s,72*s,56*s,'#E9EEF0');L(x+70*s,y,x+12*s,y,OT,9*s)};
+const TK=(x,y,h,o)=>{DR(x,y,h,o?72:0,1,F4[2],.12*h);const t=y-h/2;if(o){const e=x+.9*h;L(e,t+.26*h,e,t-.34*h,OT,.06*h);E(e-.13*h,t-.58*h,.26*h,.26*h,OM,{w:.04*h})}else{PL([x+.9*h,t-.34*h,x+.78*h,t-.2*h,x+.95*h,t-.14*h,x+.82*h,t-.08*h],OT,.06*h);E(x+.77*h,t-.58*h,.26*h,.26*h,OM,{w:.04*h})}};
+const VX=(x,y,s,o)=>{ON([x,y,x,y+150*s],30*s,o?'#FF8E85':NU);E(x-46*s,y+34*s,92*s,92*s,F4[3],{w:6*s});o?V(x-9*s,y+46*s,18*s,68*s,I):V(x-34*s,y+71*s,68*s,18*s,I);GN(x,y+162*s,.62*s);if(o)for(const i of[-1,1])L(x+i*40*s,y+150*s,x+i*58*s,y+186*s,DO,8*s)};
+const G4=(i,x,y,s,o)=>[()=>{PH(x-34*s,y,s*.85);JA(x+52*s,y,s*.85)},()=>FU(x,y,s*.85,o),()=>{ON([x-110*s,y+20*s,x+110*s,y+20*s],84*s);TK(x-20*s,y+20*s,84*s,!o)},()=>VX(x,y-90*s,s,o)][i]();
+const tok=(x,y,k)=>{x=150+(x-128)*.86;L(x-56,y,x+56,y,NU,12);F4.forEach((f,i)=>R(x-52+i*27,y-13,22,26,f,{w:3,r:5,s:k?W:I}))};

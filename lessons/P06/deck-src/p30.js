@@ -1,0 +1,4 @@
+Q(30,7,0,'Cầu chì tự hồi: cắt rồi dẫn lại','Còn gọi là PTC hay polyfuse. Hay gặp ở cổng USB.','[S16], [S17]');
+[['Lúc nguội',LX,U,'hạt than chạm nhau,\nđiện đi qua',34],['Lúc quá nóng',LD,DS,'nhựa nở ra, hạt rời nhau,\nđiện gần như bị chặn',62]].forEach(([t,f,c,s,g],k)=>{const x=96+k*584;PN(x,222,560,560);HS(x,222,560,t,f,c,48);R(x+80,340,400,250,KL,{r:30});for(let i=0;i<(k?15:40);i++){const n=k?5:10;O(x+(k?120:114)+i%n*(k?80:37),370+Math.floor(i/n)*(k?84:62),16,I)}D(x+10,620,540,140,s,42,c)});
+PN(1264,222,560,560);HS(1264,222,560,'Ví dụ MF-R300',GY,I,48);V(1310,420,460,40,GY);V(1310,420,230,40,U);V(1540,420,230,40,OM);D(1274,340,540,60,'3 A: giữ được',44,U);Z(1560,480,260,110,'giữa 3 và 6 A:\nkhông chắc',34,OT);D(1274,620,540,140,'6 A: mới chắc\nchắn cắt',46,DS);
+BR('Tiện, khỏi thay. Đổi lại: cắt chậm, vẫn rò một ít.',50,F4[1]);

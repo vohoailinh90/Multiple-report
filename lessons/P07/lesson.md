@@ -89,7 +89,7 @@ Thế thì đừng bao giờ mở hé. Chỉ mở toang hoặc khóa chặt, đ�
 | Nướng thành nhiệt | 1,4 W | **0,25 W** |
 | Dòng lấy từ cục nguồn | 0,2 A | **Khoảng 0,1 A** |
 
-**Lấy vào 0,1 A mà cho ra 0,2 A. Có phải nó sinh thêm điện không?** Không. Vôn giảm xuống thì dòng tăng lên, giống biến áp ở bài P04. Nhân vôn với dòng: vào 1,25 W, ra 1 W. Vẫn mất một ít.
+**Lấy vào khoảng 0,1 A mà cho ra 0,2 A. Có phải nó sinh thêm điện không?** Không. Vôn giảm xuống thì dòng tăng lên, giống biến áp ở bài P04. Nhân vôn với dòng: vào 1,25 W, ra 1 W. Vẫn mất một ít. (Số đủ của dòng vào là 0,104 A; 0,1 A là đã làm tròn.)
 
 ## Van và ba người phụ
 

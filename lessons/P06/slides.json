@@ -243,11 +243,11 @@
       ],
       "bullets": [
         "Bơm kẹt: khoảng 5 A",
-        "Cầu chì 3,15 A: vài phút, có khi cả giờ mới đứt; bơm đã nóng cháy",
+        "Cầu chì 3,15 A: rất lâu, có khi cả giờ mới đứt; bơm đã nóng cháy",
         "Con chip: đo dòng rồi tự ngắt bơm",
         "Mỗi người gác một việc. Chuyện con chip ở một bài sau"
       ],
-      "notes": "Khi có sỏi kẹt trong bơm, dòng lên khoảng 5 A. Con số ấy vượt 3,15 A, nhưng chỉ hơn rưỡi một chút, nên cầu chì có thể mất vài phút, thậm chí cả giờ mới đứt. Trong lúc đó cuộn dây của bơm đã nóng cháy. Hạ cầu chì xuống thấp hơn cũng không ổn, vì nó sát mức chạy thường 2,1 A, dễ đứt oan. Cách đúng là để con chip đo dòng và tự ngắt bơm khi thấy dòng cao quá lâu. Đó là chuyện của một bài sau. Điều cần nhớ ở đây: cầu chì là để chống chập và chống cháy."
+      "notes": "Khi có sỏi kẹt trong bơm, dòng lên khoảng 5 A. Con số ấy vượt 3,15 A, nhưng chỉ hơn rưỡi một chút, nên cầu chì có thể rất lâu, thậm chí cả giờ, mới đứt. Trong lúc đó cuộn dây của bơm đã nóng cháy. Hạ cầu chì xuống thấp hơn cũng không ổn, vì nó sát mức chạy thường 2,1 A, dễ đứt oan. Cách đúng là để con chip đo dòng và tự ngắt bơm khi thấy dòng cao quá lâu. Đó là chuyện của một bài sau. Điều cần nhớ ở đây: cầu chì là để chống chập và chống cháy."
     },
     {
       "title": "Cửa có tay kéo, không có lò xo",

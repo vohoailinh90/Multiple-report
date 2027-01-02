@@ -93,7 +93,7 @@ Quấn giấy bạc còn tệ hơn con 10 A.
 
 *Một kiểu cầu chì loại chậm: nóng lâu thì mối hàn mềm ra, lò xo kéo đứt [S5]. Con trong ảnh là 0,3 A, không phải con của máy tưới. Ảnh: DeltaFalcon, CC BY-SA 3.0 [S7].*
 
-**Bơm bị kẹt thì sao?** Dòng lên khoảng 5 A. Cầu chì 3,15 A phải vài phút, có khi cả giờ mới đứt, trong khi bơm đã nóng cháy. Cầu chì không lo nổi việc này. Phải có con chip đo dòng rồi tự ngắt, chuyện của một bài sau.
+**Bơm bị kẹt thì sao?** Dòng lên khoảng 5 A. Cầu chì 3,15 A phải rất lâu, có khi cả giờ mới đứt, trong khi bơm đã nóng cháy. Cầu chì không lo nổi việc này. Phải có con chip đo dòng rồi tự ngắt, chuyện của một bài sau.
 
 ## Cửa một chiều đỡ nóng
 
@@ -264,7 +264,7 @@ Cầu chì theo chuẩn Mỹ (UL) có cách ghi số khác: cùng dòng thì con
 
 **Van tí hon khác van to chỗ nào?** TPD2E001 chỉ thêm khoảng 1,5 pF vào đường tín hiệu [S14], nên không làm méo tín hiệu nhanh. Đổi lại, nó không đỡ nổi cú vọt của đường nguồn.
 
-**Giắc tròn.** Con 2,5 A là PJ-002A, con 5 A là PJ-002AH. Cả hai chịu khoảng 5.000 lần cắm rút [S4]. Lúc bơm kẹt ở 5 A thì con 5 A cũng vừa chạm mép. Phích hay gặp có vỏ ngoài 5,5 mm, lỗ trong 2,1 hoặc 2,5 mm. Phích lỗ 2,5 mm cắm vào kim 2 mm vẫn lọt, nhưng lỏng, lúc chạm lúc không.
+**Giắc tròn.** Con 2,5 A là PJ-002A, con 5 A là PJ-002AH. Cả hai chịu khoảng 5.000 lần cắm rút [S3] [S4]. Lúc bơm kẹt ở 5 A thì con 5 A cũng vừa chạm mép. Phích hay gặp có vỏ ngoài 5,5 mm, lỗ trong 2,1 hoặc 2,5 mm. Phích lỗ 2,5 mm cắm vào kim 2 mm vẫn lọt, nhưng lỏng, lúc chạm lúc không.
 
 **Đặt ở đâu trên bo?** Cả bốn đứng sát cửa vào, theo đúng hàng. Đường từ van xả xuống 0 V phải ngắn và to. Đi vòng xa thì chính đoạn dây ấy cản cú vọt nhanh, làm vôn ở phía chip vẫn lên cao.
 

@@ -1,0 +1,69 @@
+{
+  "id": "P04",
+  "title": "Cuộn cảm và biến áp: cuộn dây làm được gì mà dây thẳng không làm được",
+  "topic": "ky-thuat",
+  "sections": [
+    "Tóm tắt",
+    "Bên trong có gì",
+    "Dòng điện không đổi đột ngột",
+    "Làm êm dòng điện",
+    "Ngắt phụt thì vọt",
+    "Chặn điện rung",
+    "Hai cuộn dây không chạm nhau",
+    "Vì sao cục sạc nay nhỏ",
+    "Chọn một cuộn cảm",
+    "Khi cuộn dây hỏng",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://en.wikipedia.org/wiki/Inductor",
+    "https://en.wikipedia.org/wiki/Transformer",
+    "https://www.ti.com/lit/ds/symlink/lm2596.pdf",
+    "https://article.murata.com/en-us/article/basics-of-noise-countermeasures-lesson-4"
+  ],
+  "key_terms": [
+    "cuộn cảm",
+    "henry",
+    "lõi",
+    "ferit",
+    "từ trường",
+    "độ tự cảm",
+    "no từ",
+    "điện trở dây",
+    "hạt chống nhiễu",
+    "biến áp",
+    "cuộn sơ cấp",
+    "cuộn thứ cấp",
+    "cách ly"
+  ],
+  "min_words": 2600,
+  "max_words": 5000,
+  "min_citations": 20,
+  "min_independent_sources": 8,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Vì sao cục sạc nay nhỏ",
+    "Khi cuộn dây hỏng",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "min_images": 2,
+  "language": "vi",
+  "slides": {
+    "min": 26,
+    "max": 34
+  }
+}

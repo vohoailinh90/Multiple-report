@@ -1,0 +1,3 @@
+Q(25,5,0,'Chọn một cuộn cảm: ba câu hỏi','Cuộn trên bo bị cháy thì mua cuộn khác thế nào?','[S4], [S13], [S14]');V3(9);
+M(96,222,760,620,'file_3SSYSH72TD92BRS9JWPAZZ0154');D(96,852,760,44,'Lõi gốm từ màu đen, dây đồng quấn quanh',32);D(96,894,760,40,'Ảnh: Miguel, CC BY-SA 3.0 [S13]',26,'#3E565A');
+[['1','Bao nhiêu µH?','máy tưới: 100.\nSố in 101 là 100 µH'],['2','Chịu bao nhiêu ampe?','quá mức thì lõi quá sức,\nhết tác dụng'],['3','Cản bao nhiêu ôm?','càng ít càng mát,\ncàng ít hụt vôn']].forEach(([n,a,b],i)=>{const y=222+i*240,w=928;R(896,y,w,216,F3[i],{sh:8});SO(950,y+56,n);Z(1000,y+14,w-120,84,a,50);Z(1000,y+98,w-120,108,b,38)});

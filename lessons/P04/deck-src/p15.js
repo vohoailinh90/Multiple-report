@@ -1,0 +1,3 @@
+Q(15,2,1,'Khóa vòi thật nhanh, ống kêu “cộp”','Nước đang chạy bị chặn đứng nên dồn lại. Đây là so sánh.','[S7]');V4(3);
+[['Đang chảy',1],['Khóa phụt',0]].forEach(([t,o],i)=>{const y=370+i*250;Z(96,y-50,330,100,t,54,o?W:'#FF8E85');ON([460,y,1800,y],110);WH(880,y,100,20,DG,'#9DB0B5');A(880,y,120,-120,-40,Y,10,{a:1,z:30});for(const x of[540,1020])AR(x,y,x+190,y,BL,20);VA(1480,y,110,o);if(o)AR(1560,y,1720,y,BL,20);else{for(const d of[-38,0,38])AR(1300,y+d*.9,1420,y+d*.9,DO,12);NV(1400,y-80,80,'#FF8E85')}});
+R(96,790,1558,144,F4[3],{s:W});D(110,796,1530,132,'Cuộn dây cũng vậy: bịt đường thì bánh xe vẫn đẩy,\nvôn ở chỗ ngắt tăng vọt.',46);

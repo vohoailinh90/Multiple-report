@@ -81,7 +81,7 @@ Thế thì đừng bao giờ mở hé. Chỉ mở toang hoặc khóa chặt, đ�
 
 Đó là **mạch hạ áp** ta đã gặp ở bài P04. Con chip trong máy của bà tên là **LM2596**. Nó đóng mở 150 nghìn lần mỗi giây [S4].
 
-Đỡ phí bao nhiêu? Ta tính với hiệu suất 80%. Hãng đo số ấy lúc tải nặng [S4], máy này có thể lệch ít nhiều.
+Đỡ phí bao nhiêu? Ta tính với hiệu suất 80%. Hãng đo số ấy lúc tải nặng, 3 A [S4], máy này có thể lệch ít nhiều.
 
 | | Mở hé (7805) | Đóng mở (LM2596) |
 |---|---|---|

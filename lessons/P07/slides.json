@@ -182,11 +182,11 @@
       "tone": "light",
       "sources": [],
       "bullets": [
-        "Vào: 12 V, khoảng 0,1 A, 1,25 W",
+        "Vào: 12 V, khoảng 0,1 A (số đủ 0,104 A), 1,25 W",
         "Ra: 5 V, 0,2 A, 1 W. Thấp hơn nhưng rộng hơn, giống biến áp ở bài P04",
         "Vôn xuống thì dòng lên. Tổng cộng vẫn mất một ít: 0,25 W."
       ],
-      "notes": "Nhiều người thấy lạ: vào 0,1 A mà ra 0,2 A, có phải sinh thêm điện không? Không. Muốn biết lượng điện mỗi giây, phải nhân vôn với dòng. Trên hình, bề cao là vôn, bề ngang là dòng, diện tích là số oát. Ô bên trái cao và hẹp, ô bên phải thấp và rộng. Diện tích bên phải vẫn nhỏ hơn bên trái một chút, phần thiếu chính là 0,25 oát thành nhiệt. Vôn giảm xuống thì dòng tăng lên, giống biến áp ở bài P04."
+      "notes": "Nhiều người thấy lạ: vào 0,1 A mà ra 0,2 A, có phải sinh thêm điện không? Không. Muốn biết lượng điện mỗi giây, phải nhân vôn với dòng. Trên hình, bề cao là vôn, bề ngang là dòng, diện tích là số oát. Ô bên trái cao và hẹp, ô bên phải thấp và rộng. Diện tích bên phải vẫn nhỏ hơn bên trái một chút, phần thiếu chính là 0,25 oát thành nhiệt. Vôn giảm xuống thì dòng tăng lên, giống biến áp ở bài P04. Dòng vào 0,1 A là số làm tròn, số đủ là 0,104 A."
     },
     {
       "title": "Van và ba người phụ cho nước hết giật",

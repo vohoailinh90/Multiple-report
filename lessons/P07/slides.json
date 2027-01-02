@@ -156,7 +156,7 @@
         "Mỗi giây 150 nghìn nhịp",
         "12 V × 5 phần trong 12 = 5 V"
       ],
-      "notes": "Cứ 12 phần thời gian thì mở 5 phần, khóa 7 phần. Lúc mở, phía sau nhận 12 vôn. Lúc khóa, nhận 0 vôn. Tính trung bình thì đúng 5 vôn, như đường nét đứt màu tím. Mạch này tên là mạch hạ áp, ta đã gặp ở bài P04. Con chip trong máy của bà tên là LM2596, nó làm 150 nghìn nhịp mỗi giây. Nhưng trung bình 5 vôn chưa phải là 5 vôn đều: bo mạch không chịu được kiểu lúc 12 lúc 0. Vì vậy cần thêm người phụ."
+      "notes": "Cứ 12 phần thời gian thì mở 5 phần, khóa 7 phần. Lúc mở, phía sau nhận 12 vôn. Lúc khóa, nhận 0 vôn. Tính trung bình thì đúng 5 vôn, như đường nét đứt màu xanh lá. Mạch này tên là mạch hạ áp, ta đã gặp ở bài P04. Con chip trong máy của bà tên là LM2596, nó làm 150 nghìn nhịp mỗi giây. Nhưng trung bình 5 vôn chưa phải là 5 vôn đều: bo mạch không chịu được kiểu lúc 12 lúc 0. Vì vậy cần thêm người phụ."
     },
     {
       "title": "Cùng nuôi bo 1 W, ai phí hơn?",
@@ -233,7 +233,7 @@
       "bullets": [
         "Bánh xe, cuộn cảm | 100 µH, loại 3 A | đủ nặng để dòng chảy êm | thay bằng dây: dòng vọt, chip nóng",
         "Cửa vòng, đi-ốt | 1N5822, loại 3 A | đóng mở kịp, ít hụt vôn | vôn vọt, hỏng chip",
-        "Bình chứa, tụ điện | 820 µF, loại ESR thấp | san phần gợn, lớn nhất hãng cho | vôn ra giật cục",
+        "Bình chứa, tụ điện | 820 µF, 16 V, ESR thấp | san phần gợn, lớn nhất hãng cho | vôn ra giật cục",
         "Thiếu một người phụ là hỏng việc. ESR thấp: bên trong tụ ít cản điện."
       ],
       "notes": "Trị số nào cũng có lý do. Cuộn 100 micro henry đủ nặng để dòng chảy êm, loại 3 A để khỏe theo chip. Đi-ốt 1N5822 đóng mở kịp 150 nghìn nhịp và chỉ hụt ít vôn. Tụ phía ra lấy 820 micro fara, loại ESR thấp: đủ lớn để san phần gợn, và là mức lớn nhất hãng cho phép với con chip này. ESR thấp nghĩa là bên trong tụ ít cản điện. Bài P03 từng lấy 1.000 micro fara khi chưa tính tới con chip này. Các số là ví dụ tự tính, chưa lắp máy thật."
@@ -409,7 +409,7 @@
         "5 V qua mở hé, LM1117, ra 3,3 V cho cảm biến nhiệt: chỉ bỏ 1,7 V",
         "Đóng mở trước cho mát, mở hé sau cho êm."
       ],
-      "notes": "Máy tưới của bà không chọn một bỏ một. Chỗ phải bỏ nhiều vôn và ăn nhiều dòng thì dùng đóng mở: 12 xuống 5, bỏ 7 vôn mà vẫn mát. Chỗ chỉ bỏ 1,7 vôn và ăn rất ít thì dùng mở hé, gọn và rẻ. Mở hé còn một điểm hay là êm: van đóng mở liên tục thì điện ra luôn còn hơi gợn, mở hé thì không có chuyện đó. Chỗ cần thật êm như cảm biến hay loa thì mở hé hợp hơn. Nhiều máy ngoài đời xếp hai cách nối tiếp như vậy."
+      "notes": "Máy tưới của bà không chọn một bỏ một. Chỗ phải bỏ nhiều vôn và ăn nhiều dòng thì dùng đóng mở: 12 xuống 5, bỏ 7 vôn mà vẫn mát. Chỗ chỉ bỏ 1,7 vôn và ăn rất ít thì dùng mở hé, gọn và rẻ. Mở hé còn một điểm hay là êm: van đóng mở liên tục thì điện ra luôn còn hơi gợn, mở hé không tự sinh ra gợn ấy, lại còn san bớt phần gợn từ tầng trước. Chỗ cần thật êm như cảm biến hay loa thì mở hé hợp hơn. Nhiều máy ngoài đời xếp hai cách nối tiếp như vậy."
     },
     {
       "title": "Chạy vài phút rồi tắt, để nguội lại chạy?",
@@ -441,7 +441,7 @@
         "Trước 0 V, sau 0 V: điện chưa tới, xem cửa vào, bài P06",
         "Trước 12 V, sau 5 V: khối nguồn tốt, tìm chỗ khác",
         "Trước 12 V, sau gần 0 V: phía sau chập, hoặc chip đã ngắt hay hỏng",
-        "Trước 12 V, sau gần 12 V: van chập hoặc đứt dây đo ngược. RÚT ĐIỆN NGAY",
+        "Trước 12 V, sau gần 12 V: van chập, đứt dây đo ngược, hoặc ốc vặn quá cao. RÚT ĐIỆN NGAY",
         "12 V đang vào thẳng những con chip chỉ chịu 5 V."
       ],
       "notes": "Lấy đồng hồ đo vôn ở hai chỗ. Que đen giữ ở 0 vôn, que đỏ chạm đầu vào rồi chạm đầu ra của IC nguồn. Hai con số cho ta bốn khả năng. Dòng cuối đáng sợ nhất: sau cũng gần 12 vôn. Có thể van đã chập, coi như một đoạn dây. Có thể đứt dây đo ngược nên người canh cứ mở mãi, hoặc ốc chỉnh vặn để quá cao. Dù là lý do nào, việc đầu tiên vẫn là rút điện, vì 12 vôn đang vào thẳng những con chip chỉ chịu 5 vôn."
@@ -488,7 +488,7 @@
       ],
       "bullets": [
         "Vào 12 V: tụ 470 µF, 25 V. Chip LM2596-5.0: van và người canh",
-        "Sau chip: đi-ốt 1N5822, cuộn 100 µH 3 A, tụ 820 µF ESR thấp, ra 5 V",
+        "Sau chip: đi-ốt 1N5822, cuộn 100 µH 3 A, tụ 820 µF 16 V ESR thấp, ra 5 V",
         "Dây ngắn, tụ 470 µF và đi-ốt sát chip. Dây đo ngược đi xa cuộn cảm.",
         "Loại cố định 5 V: dây đo ngược nối thẳng vào đầu ra."
       ],

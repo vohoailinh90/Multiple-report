@@ -114,7 +114,7 @@ Nhờ nửa sau ấy mà dòng ra nhiều hơn dòng vào: nguồn nghỉ, nư�
 |---|---|---|---|
 | Bánh xe: cuộn cảm | 100 µH, 3 A | Vừa đủ nặng để dòng chảy êm | Thay bằng dây thì dòng vọt, chip nóng |
 | Cửa vòng: đi-ốt | 1N5822, 3 A | Đóng mở kịp, ít hụt vôn | Van khóa là vôn vọt, hỏng chip |
-| Bình chứa: tụ điện | 820 µF, loại ESR thấp | Đủ lớn để san gợn; cũng là mức lớn nhất hãng cho [S4] | Vôn ra giật cục |
+| Bình chứa: tụ điện | 820 µF, 16 V, ESR thấp | Đủ lớn để san gợn; cũng là mức lớn nhất hãng cho [S4] | Vôn ra giật cục |
 
 "ESR thấp" nghĩa là bên trong tụ ít cản điện. Loại này làm riêng cho mạch đóng mở.
 
@@ -265,7 +265,7 @@ Loại mở hé cần ít khoảng dư gọi là **LDO** (low-dropout regulator)
 
 **Tính nhiệt độ của lõi.** Nhiệt độ lõi = nhiệt độ phòng + số oát × số °C cho mỗi oát. Với 7805 để trần, chú thích dưới bảng giới hạn của tờ thông số ghi 54 °C cho mỗi oát [S3]. 1,4 × 54 = 76 °C. Phòng 30 °C thì lõi khoảng 106 °C. Lõi chạm 150 °C thì chip tự ngắt [S3]. Con số 54 đổi theo cách gắn: hàn lên bo có nhiều đồng, bắt nhôm, có gió thì thấp hơn. Bảng bên dưới của tờ ấy ghi 23,9 cho cách gắn thử của hãng. Vì vậy đây chỉ là ước lượng. Ngược lại, chip nhỏ vỏ SOT-223 có thể tới 174 °C mỗi oát [S3]: chỉ 0,5 W đã nóng hơn phòng gần 90 °C.
 
-**Con chip cũng ăn một ít cho mình.** 7805 thường ăn khoảng 5 mA, nhiều nhất 8 mA [S3]. Ở 12 V là khoảng 0,06 tới 0,1 W. Bài đã bỏ qua. Tính cả vào thì hiệu suất còn khoảng 40%.
+**Con chip cũng ăn một ít cho mình.** 7805 ăn nhiều nhất khoảng 8 mA lúc còn mát [S3]. Ở 12 V là chưa tới 0,1 W. Bài đã bỏ qua. Tính cả vào thì hiệu suất còn khoảng 40%.
 
 **Trần của cách mở hé.** Dòng vào gần bằng dòng ra, nên hiệu suất không thể vượt vôn ra chia vôn vào. 12 V xuống 5 V: tối đa 42%. 5 V xuống 3,3 V: tối đa 66%.
 
@@ -277,7 +277,7 @@ Loại mở hé cần ít khoảng dư gọi là **LDO** (low-dropout regulator)
 
 **Điện ra còn gợn bao nhiêu?** Dòng qua cuộn lên xuống 0,2 A (bài P04). Cách tính độ dốc của dòng có trong hướng dẫn của hãng [S2]. Tụ nào cũng có một chút điện trở bên trong, gọi là **ESR**. Nếu ESR là 0,1 Ω thì vôn ra gợn khoảng 0,2 × 0,1 = 0,02 V. Chip 5 V không để ý mức ấy.
 
-**Chọn tụ phía ra.** Với LM2596, hãng khuyên phần lớn trường hợp dùng tụ hóa loại ESR thấp, 82 tới 820 µF, và dặn **không dùng lớn hơn 820 µF** [S4]. Bài P03 lấy 1.000 µF khi chưa tính tới con chip này. Nay có LM2596 thì lấy 820 µF. Nguồn hụt 5 phần nghìn giây, bo ăn 0,05 A, thì vôn còn khoảng 4,7 V, máy vẫn chạy. Lúc ăn 0,2 A thì tụt khoảng 1,2 V, khi ấy tụ không gánh nổi. ESR cao thì gợn nhiều. ESR thấp quá thì người canh có thể sửa quá tay, vôn ra dao động [S4].
+**Chọn tụ phía ra.** Với LM2596, hãng khuyên phần lớn trường hợp dùng tụ hóa loại ESR thấp, 82 tới 820 µF, và dặn **không dùng lớn hơn 820 µF** [S4]. Bài P03 lấy 1.000 µF khi chưa tính tới con chip này. Nay có LM2596 thì lấy 820 µF. Tụ này chịu 16 V, như bài P03 đã chọn; hãng đòi ít nhất 1,5 lần vôn ra, tức 7,5 V [S4]. Nguồn hụt 5 phần nghìn giây, bo ăn 0,05 A, thì vôn còn khoảng 4,7 V, máy vẫn chạy. Lúc ăn 0,2 A thì tụt khoảng 1,2 V, khi ấy tụ không gánh nổi. ESR cao thì gợn nhiều. ESR thấp quá thì người canh có thể sửa quá tay, vôn ra dao động [S4].
 
 **Chọn tụ phía vào: 470 µF, chịu 25 V.** Van đóng mở làm dòng vào giật cục, tụ này san bớt; thiếu nó chip chạy lỗi. Tụ phải chịu vôn cao hơn nguồn. Hãng khuyên khoảng 1,5 lần [S4], tức 18 V, nên lấy cỡ bán sẵn kế tiếp là 25 V. Cú vọt lúc cắm thì đã có van xả của bài P06 chặn. Đặt sát chân chip, dây ngắn.
 
@@ -291,7 +291,7 @@ Loại mở hé cần ít khoảng dư gọi là **LDO** (low-dropout regulator)
 
 **Vì sao phải 150 nghìn nhịp?** Nhịp càng nhanh thì mỗi nhịp chuyển càng ít, cuộn cảm và tụ càng nhỏ được. Nhưng mỗi lần đóng mở cũng mất một chút, nên nhanh quá thì lại phí [S10]. Mạch hạ áp ngày nay thường chạy từ 100 nghìn tới vài triệu nhịp mỗi giây [S10].
 
-**Sao lấy chip 3 A cho máy ăn 0,2 A?** Vì dễ mua, rẻ, và khỏe hơn hẳn mức cần. Một con nhỏ hơn cũng làm được. Cuộn cảm và đi-ốt cũng phải khỏe theo chip. Với cuộn cảm, 3 A là mức dây nóng; mức lõi bắt đầu no nên từ 4,5 A (bài P04). Lúc chập, chip cho dòng lên khoảng 4,5 A rồi mới ghìm [S4].
+**Sao lấy chip 3 A cho máy ăn 0,2 A?** Vì dễ mua, rẻ, và khỏe hơn hẳn mức cần. Một con nhỏ hơn cũng làm được. Cuộn cảm và đi-ốt cũng phải khỏe theo chip. Với cuộn cảm, 3 A là mức dây nóng; mức lõi bắt đầu no nên từ 4,5 A (bài P04). Lúc chập, chip cho dòng lên khoảng 4,5 A rồi mới ghìm; tùy con, mức ấy có thể từ 3,4 tới 7,5 A [S4].
 
 **Tính mạch tăng áp.** LED ăn 0,02 A ở 3,4 V là 0,068 W. Nếu hiệu suất là 80% (con số giả định), pin 1,5 V phải cấp 0,068 : 0,8 : 1,5 = khoảng 0,057 A. Phần thời gian van mở, khi chưa kể hao hụt, là 1 − vôn vào : vôn ra [S11].
 
@@ -308,6 +308,7 @@ Loại mở hé cần ít khoảng dư gọi là **LDO** (low-dropout regulator)
 - Lắp xong, **đo vôn ra trước** khi nối vào bo. Tấm mạch có ốc vặn thì vặn cho ra đúng 5 V, rồi mới nối.
 - Chip và tấm nhôm có thể bỏng tay. Rút điện, chờ nguội rồi mới sờ.
 - Miếng kim loại sau lưng chip có nối điện: ở 7805 là 0 V [S3], ở LM1117 là đầu ra [S7]. Đừng để nó chạm chỗ khác, đừng bắt hai con chung một tấm nhôm.
+- Thứ tự chân mỗi loại một khác. 7805 là vào, 0 V, ra. LM1117 là 0 V, ra, vào [S7]. Đừng lắp con này theo sơ đồ con kia.
 - Khi đo, đừng để que chạm hai chân cạnh nhau. Chập chân vào với chân ra là 12 V sang thẳng đường 5 V.
 - Tụ hóa lắp đúng cực. Cắm ngược nguồn cũng làm hỏng IC nguồn, nên vẫn cần cửa vào của bài P06.
 - Tự ngắt là lớp đỡ cuối cùng. Đừng để chip chạy hằng ngày ở mức đó.

@@ -12,6 +12,7 @@ Mỗi agent trong bảng có file `.claude/agents/<tên>.md` trong repo.
 | Cuộn cảm, biến áp | `inductor-expert` | P04 |
 | Đi-ốt, LED, Zener, TVS | `diode-expert` | P05 |
 | Đầu nối, cầu chì, chống cắm ngược, tĩnh điện (cửa vào của bo) | `input-protection-expert` | P06 |
+| IC nguồn: ổn áp tuyến tính, hạ áp và tăng áp đóng cắt | `power-ic-expert` | P07 |
 
 ## Khi nào làm gì
 

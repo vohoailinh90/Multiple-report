@@ -435,7 +435,7 @@
         "0,1 Ω: hụt 0,02 V. 2 Ω: hụt 0,4 V, ở dòng 0,2 A",
         "Không có đầu cộng, trừ: lắp xuôi ngược đều chạy"
       ],
-      "notes": "Lúc chạy êm, dòng cao nhất chỉ 0,3 A. Sao ông thợ lại khuyên lấy loại 3 A? Vì lúc mới cắm điện, mấy con tụ còn rỗng nên hút rất mạnh, gấp nhiều lần lúc chạy êm. Chip hạ áp trong ví dụ này được làm để cho ra tới 3 A. Còn số ôm thì càng nhỏ càng tốt. Ở dòng 0,2 A, loại 0,1 Ω chỉ làm hụt 0,02 V, loại dây mảnh 2 Ω làm hụt tới 0,4 V. Cuộn cảm khác tụ hóa ở chỗ không có đầu cộng, đầu trừ, nên ở mạch này lắp xuôi hay ngược đều chạy.",
+      "notes": "Lúc chạy êm, dòng cao nhất chỉ 0,3 A. Sao ông thợ lại khuyên lấy loại 3 A? Vì lúc mới cắm điện, mấy con tụ còn rỗng nên hút rất mạnh, gấp nhiều lần lúc chạy êm. Chip hạ áp trong ví dụ này được làm để cho ra tới 3 A. Mua thật thì xem thêm mức lõi quá sức, nên từ 4,5 A. Còn số ôm thì càng nhỏ càng tốt. Ở dòng 0,2 A, loại 0,1 Ω chỉ làm hụt 0,02 V, loại dây mảnh 2 Ω làm hụt tới 0,4 V. Cuộn cảm khác tụ hóa ở chỗ không có đầu cộng, đầu trừ, nên ở mạch này lắp xuôi hay ngược đều chạy.",
       "layout": "lookup-table",
       "tone": "light",
       "chapter": "Chọn và hỏng"

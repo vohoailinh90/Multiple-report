@@ -175,7 +175,7 @@ Lỡ cuộn trên bo bị cháy, Minh phải mua cuộn khác. Cầm một cuộ
 
 **2. Chịu được bao nhiêu ampe?** Dòng lớn quá thì lõi quá sức, bánh xe bỗng nhẹ tênh. Cuộn dây khi đó gần như một đoạn dây thẳng, dòng điện tăng vọt [S4].
 
-Lúc chạy êm, dòng cao nhất chỉ 0,3 A. Ông thợ vẫn khuyên lấy loại **3 A**: lúc mới cắm điện, mấy con tụ còn rỗng nên hút rất mạnh, gấp nhiều lần lúc chạy êm.
+Lúc chạy êm, dòng cao nhất chỉ 0,3 A. Ông thợ vẫn khuyên lấy loại **3 A**: lúc mới cắm điện, mấy con tụ còn rỗng nên hút rất mạnh, gấp nhiều lần lúc chạy êm. Mua thật thì xem thêm mức lõi quá sức, ở phần Đọc thêm.
 
 **3. Cản bao nhiêu ôm?** Dây đồng dài thì vẫn cản một chút, và chỗ cản thì nóng. Cản càng ít, dây càng mát và càng ít hụt vôn. Loại khoảng **0,1 Ω** chỉ làm hụt 0,02 V.
 
@@ -260,7 +260,7 @@ Trung bình 0,2 A, nên dòng đi từ khoảng 0,1 tới 0,3 A.
 
 **Biến áp không tạo thêm điện.** Lấy ra 12 V, 1 A thì bên ổ cắm góp khoảng 220 V, 0,055 A. Hai bên đều khoảng 12 W, chưa kể phần hao nóng.
 
-**Vì sao lấy cuộn 3 A?** Chip này cho ra được tới 3 A. Có lúc dòng lên khoảng 4,5 A, có con còn cao hơn, rồi nó mới tự ghìm lại [S4]. Tờ thông số của cuộn cảm thường ghi hai mức ampe. **Mức dây nóng** phải lớn hơn dòng chạy lâu dài: máy tưới chỉ ăn 0,2 A, nên 3 A là dư nhiều. **Mức lõi bắt đầu no** phải lớn hơn lúc dòng vọt cao nhất: muốn chắc thì chọn cuộn ghi từ 4,5 A trở lên ở mức này.
+**Vì sao lấy cuộn 3 A?** Chip này cho ra được tới 3 A. Có lúc dòng lên khoảng 4,5 A, có con còn cao hơn, rồi nó mới tự ghìm lại [S4]. Tờ thông số của cuộn cảm thường ghi hai mức ampe. **Mức dây nóng** phải lớn hơn dòng chạy lâu dài: máy tưới chỉ ăn 0,2 A, nên 3 A là dư nhiều. **Mức lõi bắt đầu no** phải lớn hơn lúc dòng vọt cao nhất: nên chọn cuộn ghi từ 4,5 A trở lên ở mức này.
 
 **Tính vôn hụt trên dây.** Lấy dòng nhân số ôm. Ở 0,2 A, loại 0,1 Ω hụt 0,02 V, loại dây mảnh 2 Ω hụt 0,4 V.
 

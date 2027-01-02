@@ -144,7 +144,7 @@ Ta đã biết: tụ đầy thì dòng dừng, đẩy rồi kéo mãi thì dòng
 
 Không giọt nước nào chui qua màng. Điện cũng thế: tụ chặn điện đẩy đều một phía, gọi là điện một chiều, và chỉ truyền **cái rung** sang [S1].
 
-![Đẩy đều thì màng căng hết rồi dừng, bên kia đứng yên. Đẩy kéo liên tục thì bên kia rung theo](images/chan-dung-yen.png)
+![Đẩy đều thì màng căng hết rồi dừng, hai bên đều đứng yên. Đẩy kéo liên tục thì bên kia rung theo](images/chan-dung-yen.png)
 
 **Dùng vào đâu?** Minh muốn máy kêu "bíp" khi tưới xong. Tiếng bíp là điện áp lên xuống liên tục, từ 1 V tới 4 V. Chính giữa là 2,5 V, **đứng yên**. Quanh mức ấy, điện **rung** lên xuống.
 

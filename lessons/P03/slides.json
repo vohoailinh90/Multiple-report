@@ -487,11 +487,11 @@
       "bullets": [
         "Vì sao cần cả con to lẫn con nhỏ? Lâu và nhanh",
         "10 kΩ đi với 1 µF: thời hằng bao nhiêu? 10 phần nghìn giây",
-        "Vì sao tụ chặn được điện một chiều? Màng dừng, bên kia đứng yên",
+        "Vì sao tụ chặn được điện một chiều? Màng dừng, hai bên đều đứng yên",
         "Bên có vạch dấu trừ nối vào đâu? 0 V, đó là đầu trừ",
         "Đèn flash đã tháo pin, mở ra được chưa? Chưa, có thể còn hơn 300 V"
       ],
-      "notes": "Che nửa bên phải, tự trả lời rồi mới mở ra xem. Câu một: con to gánh được lâu nhưng chậm, con nhỏ nhanh nhưng mau cạn, nên cần cả hai. Câu hai: 1 µF lớn gấp mười lần 100 nF, nên lâu gấp mười, tức 10 phần nghìn giây. Câu ba: đẩy đều thì màng căng ra rồi dừng, bên kia không có gì thay đổi. Câu bốn: chân bên vạch dấu trừ là đầu trừ, nối xuống 0 V. Câu năm: chưa, vì tụ trong đèn flash có thể còn hơn 300 V dù đã tháo pin. Câu nào còn vướng thì quay lại đúng trang có hình ấy. Riêng câu năm, hãy chắc chắn bạn nhớ.",
+      "notes": "Che nửa bên phải, tự trả lời rồi mới mở ra xem. Câu một: con to gánh được lâu nhưng chậm, con nhỏ nhanh nhưng mau cạn, nên cần cả hai. Câu hai: 1 µF lớn gấp mười lần 100 nF, nên lâu gấp mười, tức 10 phần nghìn giây. Câu ba: đẩy đều thì màng căng ra rồi dừng, hai bên đều đứng yên. Câu bốn: chân bên vạch dấu trừ là đầu trừ, nối xuống 0 V. Câu năm: chưa, vì tụ trong đèn flash có thể còn hơn 300 V dù đã tháo pin. Câu nào còn vướng thì quay lại đúng trang có hình ấy. Riêng câu năm, hãy chắc chắn bạn nhớ.",
       "layout": "numbered-rows",
       "tone": "light",
       "chapter": "Ôn và đi sâu"

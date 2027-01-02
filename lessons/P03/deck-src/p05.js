@@ -1,4 +1,4 @@
-Q(5,1,0,'Hai tấm kim loại nằm sát, không chạm nhau','Ở giữa là một lớp không dẫn điện. Hình trái vẽ lúc tụ đang chứa điện vào.','[S1]');
+Q(5,1,0,'Hai tấm kim loại nằm sát, không chạm nhau','Hình trái: lúc đang chứa điện vào. Dấu cộng: thừa điện. Dấu trừ: thiếu điện.','[S1]');
 PN(96,222,1060,560);PN(1188,222,636,560);
 L(140,500,520,500,XA,18);L(740,500,1110,500,XA,18);
 R(580,330,100,340,KL,{r:0,s:0});R(520,330,60,340,GY,{r:0,sh:0});R(680,330,60,340,GY,{r:0});

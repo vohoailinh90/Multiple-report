@@ -23,7 +23,7 @@ Con ấy tên là **tụ điện**. Nó làm được bốn việc:
 1. **Gánh lúc nguồn tụt:** giữ cho bo mạch khỏi tắt.
 2. **Nuôi chip:** đưa điện tới chip thật nhanh.
 3. **Hẹn giờ:** làm chậm lại một chút xíu, để nút bấm không báo sai.
-4. **Chặn điện đứng yên:** chỉ cho phần rung động đi qua.
+4. **Chặn điện đứng yên:** chỉ truyền phần rung động sang.
 
 Cả bốn việc đều từ một thứ mà ra: tụ biết **chứa** điện rồi **trả** lại.
 
@@ -47,11 +47,13 @@ Tụ điện cũng thế, và đây là lời đáp cho Minh: **điện không c
 - **Đã đầy:** dòng ở cả hai dây đều dừng.
 - **Đẩy rồi kéo mãi:** tụ nạp rồi xả liên tục, nên dây hai bên luôn có dòng chạy tới chạy lui.
 
-![Ba lúc của con tụ: đang nạp thì hai bên dây đều có dòng, đã đầy thì dòng dừng, đẩy rồi kéo mãi thì dòng chạy tới chạy lui. Không có gì chui qua lớp giữa](images/ba-luc-cua-tu.png)
+![Ba lúc của con tụ: đang nạp thì hai bên dây đều có dòng, đã đầy thì dòng dừng, đẩy rồi kéo mãi thì dòng chạy tới chạy lui. Dấu cộng là chỗ thừa điện, dấu trừ là chỗ thiếu. Không có gì chui qua lớp giữa](images/ba-luc-cua-tu.png)
+
+Trong hình, dấu cộng là chỗ thừa điện, dấu trừ là chỗ thiếu điện.
 
 Người ta nói điện "đi qua tụ", nhưng đó chỉ là cách nói. Cần thì tụ trả điện lại cho mạch, cũng bằng đường dây bên ngoài.
 
-Tấm càng rộng, nằm càng sát nhau, tụ chứa càng nhiều [S1]. Sức chứa ấy, tên kỹ thuật là điện dung, đo bằng **fara (F)**. Một fara lớn lắm, nên ta hay gặp các đơn vị nhỏ hơn:
+Tấm càng rộng, nằm càng sát nhau, tụ chứa càng nhiều [S1]. Sức chứa ấy gọi là điện dung, đo bằng **fara (F)**. Một fara lớn lắm, nên ta hay gặp các đơn vị nhỏ hơn:
 
 - **µF**, đọc là micrôfara: một phần triệu fara.
 - **nF**, đọc là nanôfara: một phần tỉ fara. 1.000 nF bằng 1 µF.
@@ -129,18 +131,18 @@ Suốt lúc nút nảy, chân nghe vẫn gần 0 V. Bo mạch chỉ đếm một
 
 ![Không có tụ, một lần bấm thành ba lần. Có tụ 100 nF, chân nghe xuống thấp một lần duy nhất](images/loc-nay.png)
 
-**Vì sao con thứ ba cũng 100 nF?** Con 10 kΩ đã có sẵn. Đi với nó, con 100 nF đầy chậm hơn hẳn một lần nảy. Con 1 nF đầy quá nhanh, không lọc được. Con to quá cũng dở: nhả tay rồi mà máy vẫn tưởng đang bấm.
+**Vì sao con thứ ba cũng 100 nF?** Con 10 kΩ đã có sẵn. Đi với nó, con 100 nF đầy chậm hơn hẳn một lần nảy, giả sử mỗi lần hở 0,1 phần nghìn giây. Con 1 nF đầy quá nhanh, không lọc được. Con to quá cũng dở: nhả tay rồi mà máy vẫn tưởng đang bấm.
 
 ## Chặn điện đứng yên
 
-Việc thứ tư: tụ chặn phần điện đứng yên, chỉ cho phần rung động đi qua.
+Việc thứ tư: tụ chặn phần điện đứng yên, chỉ truyền phần rung động sang.
 
 Ta đã biết: tụ đầy thì dòng dừng, đẩy rồi kéo mãi thì dòng chạy tới chạy lui. Màng cao su cho thấy rõ hai chuyện ấy:
 
 - **Đẩy đều một chiều:** màng căng hết cỡ rồi dừng. Từ đó, nước ở cả hai bên đều đứng yên.
 - **Đẩy rồi kéo liên tục:** màng rung qua rung lại. Nước bên kia cũng rung theo.
 
-Không giọt nước nào chui qua màng. Chỉ có **cái rung** được truyền sang. Điện cũng thế: tụ chặn điện một chiều, cho tín hiệu thay đổi đi qua [S1].
+Không giọt nước nào chui qua màng. Điện cũng thế: tụ chặn điện đẩy đều một phía, gọi là điện một chiều, và chỉ truyền **cái rung** sang [S1].
 
 ![Đẩy đều thì màng căng hết rồi dừng, bên kia đứng yên. Đẩy kéo liên tục thì bên kia rung theo](images/chan-dung-yen.png)
 
@@ -170,7 +172,7 @@ Cầm một con tụ lên, hỏi ba điều.
 | Chiều | Không | **Có đầu cộng, đầu trừ** |
 | Ở máy tưới | 100 nF cạnh chip | 1.000 µF gánh nguồn |
 
-Cả hai đều cố nhét thật nhiều kim loại vào chỗ hẹp. Tụ gốm **xếp chồng** nhiều lớp. Tụ hóa **cuộn tròn** hai lá nhôm dài [S8][S9].
+Cả hai đều cố nhét thật nhiều kim loại vào chỗ hẹp. Tụ gốm hạt gạo **xếp chồng** nhiều lớp; loại hình đĩa thường chỉ có một lớp. Tụ hóa **cuộn tròn** hai lá nhôm dài [S8][S9].
 
 ![Mặt cắt: tụ gốm là nhiều lớp kim loại xếp xen kẽ với gốm, tụ hóa là hai lá nhôm cuộn tròn](images/mat-cat.png)
 
@@ -258,11 +260,13 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 
 **Vì sao tụ phải đứng sát chip?** Dây dài không làm điện "đi lâu hơn". Dây nào cũng cưỡng lại sự thay đổi đột ngột của dòng điện [S3], như cuộn cảm ở bài P04. Dây càng dài, dòng tăng càng chậm, nên tụ phải đứng ngay cạnh chân chip.
 
+**Tụ đầy có còn dòng không?** Tụ thật vẫn rò một dòng rất nhỏ. Tụ hóa rò nhiều hơn tụ gốm.
+
 **ESR** là tên của mức cản bên trong con tụ [S12]. Khi rút 1 A qua mức cản 0,5 Ω, vôn tụt ngay 0,5 V. Tụ hóa già thì ESR tăng.
 
 **Nhiều tụ gốm chứa ít hơn số ghi.** Đặt vôn lên là chúng mất bớt điện dung, nhất là loại trị số lớn. Loại ghi C0G thì hầu như không [S6]. Một ví dụ của hãng: con 100 µF loại 6,3 V, mới đặt 1,8 V đã còn khoảng 90 µF. Loại kém hơn còn 60 µF [S6]. Vì vậy đừng tính sát quá, và nên chọn loại chịu vôn dư nhiều.
 
-**Chip chạy sai hay khởi động lại?** Con chip trên bo [S7] cần 4,5 V trở lên khi chạy nhanh nhất, 16 triệu nhịp mỗi giây. Chạy chậm hơn thì nó chịu được vôn thấp hơn. Việc khởi động lại do một mạch canh nguồn bên trong lo, và ngưỡng của nó chỉnh được.
+**Chip chạy sai hay khởi động lại?** Con chip trên bo [S7] cần 4,5 V trở lên khi chạy nhanh nhất, 16 triệu nhịp mỗi giây. Chạy chậm hơn thì nó chịu được vôn thấp hơn. Việc khởi động lại do một mạch canh nguồn bên trong lo, ngưỡng của nó chỉnh được, và phải bật nó lên thì nó mới canh.
 
 **Tính vôn tụt.** Vôn tụt = dòng điện × thời gian : điện dung. Với bo mạch: 0,05 × 0,005 : 0,001 = 0,25 V. Với chip, giả sử một ngụm là 0,1 A trong 20 phần tỉ giây: 0,1 × 0,00000002 : 0,0000001 = 0,02 V. Đây là phép tính lý tưởng, chưa kể ESR và dây dẫn.
 
@@ -294,7 +298,7 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 
 **Tantalum hỏng thì sao?** Nó có thể chập và cháy khi bị quá dòng hoặc quá vôn. Lắp ngược, dù chỉ thoáng qua, cũng có thể làm nó hỏng [S14]. Vì thế người ta chọn loại chịu vôn dư nhiều.
 
-**Mã ba chữ số** trên tụ gốm tính bằng picôfara (pF), một phần nghìn tỉ fara [S9]. Hai số đầu là chữ số, số cuối là số chữ số 0 thêm vào. `104` là 10 thêm bốn số 0: 100.000 pF, tức 100 nF. `103` là 10 nF.
+**Mã ba chữ số** trên tụ gốm tính bằng picôfara (pF), một phần nghìn tỉ fara [S9]. Hai số đầu là chữ số, số cuối là số chữ số 0 thêm vào. `104` là 10 thêm bốn số 0: 100.000 pF, tức 100 nF. `103` là 10 nF. Đĩa chỉ ghi một hoặc hai chữ số, như `15`, thì thường là 15 pF.
 
 **Nối hai con tụ.** Nối song song thì điện dung cộng lại: 10 µF với 1 µF là 11 µF. Hai con bằng nhau nối thành một hàng thì còn một nửa [S1]. Điều này ngược với điện trở.
 
@@ -312,7 +316,7 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 
 ## Lưu ý
 
-- Chỉ tập với pin hoặc nguồn thấp áp, như cổng USB 5 V.
+- Chỉ tập với pin hoặc nguồn thấp áp, như cổng USB 5 V. Tụ lớn như 1.000 µF thì nạp qua một điện trở, đừng cắm thẳng vào cổng USB máy tính.
 - Không mở cục nguồn, đèn flash, lò vi sóng, tivi cũ. Tụ trong đó có thể giết người, kể cả khi đã rút điện.
 - Kiểm chiều tụ hóa **trước** khi cấp điện. Lần cấp điện đầu tiên, đeo kính và đứng lùi ra.
 - Không đặt tụ quá mức vôn ghi trên thân.

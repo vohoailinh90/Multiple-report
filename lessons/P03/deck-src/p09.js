@@ -1,4 +1,4 @@
-Q(9,1,1,'Thời hằng: tụ đầy nhanh hay chậm','Thời hằng là thời gian để tụ đầy hơn nửa. Tính bằng số ôm × số fara. kΩ là nghìn ôm.','[S4]');
+Q(9,1,1,'Thời hằng: tụ đầy nhanh hay chậm','Thời hằng là thời gian để tụ đầy hơn nửa. Ống càng hẹp, tụ càng to thì càng lâu. kΩ là nghìn ôm.','[S4]');
 [['10 kΩ','ống hẹp: điện trở',OM,400],['100 nF','màng: tụ điện',TU,400],['1 phần nghìn giây','thời hằng',W,720]].forEach(([a,b,f,w],i)=>{const x=[96,600,1104][i];R(x,222,w,180,f);T(x,230,w,104,a,i>1?66:76,I,{f:1,c:1});D(x,332,w,60,b,38);if(i<2)D(x+w,222,104,180,i?'=':'×',88,W)});
 R(96,426,1728,92,KL);D(110,430,1700,84,'Vì sao hai số này? Lát nữa ta gặp lại đúng cặp này ở nút bấm.',44);
 R(96,542,1558,390,W);Z(130,552,1100,66,'Vẫn con 10 kΩ, đổi con tụ thì sao?',44,X[1]);

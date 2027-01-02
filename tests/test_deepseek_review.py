@@ -53,6 +53,7 @@ class Ask(unittest.TestCase):
         first["choices"][0]["message"]["reasoning_content"] = "GHI CHÉP"
         with mock.patch.object(dr, "call", side_effect=[first, reply(json.dumps({"findings": [GOOD]}))]) as call:
             self.assertEqual(dr.ask("d", "t", "m", "k"), ([GOOD], True))
+        self.assertEqual(call.call_args_list[0].kwargs, {"max_tokens": dr.THINK_TOKENS, "reasoning_effort": dr.EFFORT})
         self.assertIn("GHI CHÉP", call.call_args.args[0][-1]["content"])
         with mock.patch.object(dr, "call", side_effect=[first, reply("", "length")]), self.assertRaises(dr.ReviewError):
             dr.ask("d", "t", "m", "k")

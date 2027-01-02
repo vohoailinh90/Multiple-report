@@ -21,7 +21,10 @@ from concurrent.futures import ThreadPoolExecutor
 URL = "https://api.deepseek.com/chat/completions"
 DEFAULT_MODEL = "deepseek-flash"
 REPO = "vohoailinh90/multiple-report"
-THINK_TOKENS = 24000  # about 90 seconds; without a cap the model keeps re-checking and never answers
+# Measured on the lesson of PR #120 (26k tokens in), one run each: flash low 35k tokens out, 115 s, 2 findings;
+# flash high 77k, 219 s, none; v4-pro low 18k, 176 s, 1; v4-pro high 57k, 561 s, 1. A cap of 24k cut flash off.
+THINK_TOKENS = 96000  # a backstop against thinking that never ends
+EFFORT = "low"  # DeepSeek defaults to "high"
 ANSWER_TOKENS = 8000
 # Not sent: drawing code and build products. The words on the slides are in slides.json.
 SKIPPED = ("/deck-src/", "/images/", "/deck.json", ".claim.json", ".pptx", "file_ids.json", "lessons/README.md")
@@ -120,7 +123,7 @@ def ask(diff, title, model, key):
     """Findings for one diff, and whether the model ran out of its thinking budget before answering."""
     messages = [{"role": "system", "content": PROMPT},
                 {"role": "user", "content": f"Pull request: {title}\n\nDiff:\n{diff}"}]
-    reply = call(messages, model, key, max_tokens=THINK_TOKENS)
+    reply = call(messages, model, key, max_tokens=THINK_TOKENS, reasoning_effort=EFFORT)
     try:
         choice = reply["choices"][0]
         notes = choice["message"].get("reasoning_content")

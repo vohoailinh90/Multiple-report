@@ -38,6 +38,12 @@ Chủ repo (2026-12-28): bài được `document-expert` chấm 9/10 mà ngườ
 - chấm hai lần, mỗi lần một `document-expert` **mới**: bản nháp trước khi làm deck, rồi bản cuối. Không gọi lại agent cũ, không cho nó biết điểm cũ hay danh sách đã sửa;
 - chỉ gộp khi agent kết luận `ĐẠT` (kể lại đúng các ý chính, Dễ hiểu từ 4/5). Điểm cao không thay được ý kiến của chủ repo.
 
+## Chuyên gia của từng linh kiện
+
+Chủ repo (2027-01-02): mỗi bài giải thích một chi tiết riêng lẻ (tụ điện, cuộn cảm, đi-ốt...) có một agent chuyên gia của riêng linh kiện đó soát **độ chính xác**. Đọc **`docs/chuyen-gia-linh-kien.md`**
+(bảng agent, luật soát, khuôn). Chưa có agent thì tạo lúc viết spec, qua PR riêng. Gọi hai lần: bản nháp trước khi làm deck, rồi bản cuối; chỉ gộp bài khi agent kết luận `CHÍNH XÁC`
+hoặc mỗi lỗi nặng còn lại đã được bác bằng bằng chứng. Gọi các agent này là một bước của quy trình, không cần hỏi lại từng lần.
+
 ## Cấu trúc một bài
 
 ```text

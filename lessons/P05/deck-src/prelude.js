@@ -16,7 +16,7 @@ const VT=(x,y,v,z=36,c=DO)=>{const w=v.length*z*.56+z*1.2;R(x-w/2,y-z*.8,w,z*1.6
 const CP=(x,y,s=1,q)=>{for(const i of[-1,1])q?V(x-62*s,y+i*16*s-7*s,124*s,14*s,TT):V(x+i*16*s-7*s,y-62*s,14*s,124*s,TT)};
 const DI=(x,y,s,c=I)=>{G(x-s*.58,y-s*.5,s*1.16,s*1.33,3,W,{s:c,w:8});V(x-s*.5,y-s*.58,s,10,c)};
 // DR CÁNH CỬA lò xo trong ống (x bản lề, h lòng ống, a góc mở 0..70, q=-1: cửa quay trái), DT đi-ốt thật (thân đen, vạch trắng phải; q=-1 vạch trái), LE đèn LED (c màu, o sáng), ZE ký hiệu Zener, BM máy bơm, CU tụ lon
-const DR=(x,y,h,a=0,q=1,c='#FFD23F',t=20)=>{const r=h*.98,g=(90-a)/57.3,e=x+q*r*Math.cos(g),f=y-h/2+r*Math.sin(g);V(x-q*t*.7-(q<0?0:24),y+h/2-40,24,40,I);L(x,y-h/2,e,f,I,t+10);L(x,y-h/2,e,f,c,t);O(x,y-h/2,t*.8,I)};
+const DR=(x,y,h,a=0,q=1,c='#FFD23F',t=20)=>{const r=h*.98,g=(90-a)/57.3,e=x+q*r*Math.cos(g),f=y-h/2+r*Math.sin(g);if(q>0)V(x-t*.7-24,y+h/2-40,24,40,I);L(x,y-h/2,e,f,I,t+10);L(x,y-h/2,e,f,c,t);O(x,y-h/2,t*.8,I)};
 const DT=(x,y,s,q=1)=>{L(x-130*s,y,x+130*s,y,XA,9*s);R(x-66*s,y-32*s,132*s,64*s,DE,{r:10*s,w:5*s});V(x+q*40*s-9*s,y-29*s,18*s,58*s,'#E9EEF0')};
 const LE=(x,y,s,c,o)=>{for(const i of[-1,1])L(x+i*18*s,y+40*s,x+i*18*s,y+(i<0?120:96)*s,XA,8*s);if(o)for(const t of[-150,-120,-90,-60,-30])L(x+66*s*Math.cos(t/57.3),y-16*s+66*s*Math.sin(t/57.3),x+98*s*Math.cos(t/57.3),y-16*s+98*s*Math.sin(t/57.3),c,10*s);R(x-38*s,y-56*s,76*s,92*s,c,{r:36*s,w:5*s});R(x-48*s,y+24*s,96*s,24*s,c,{r:6*s,w:5*s})};
 const ZE=(x,y,s,c=I)=>{DI(x,y,s,c);const k=y-s*.58+5;L(x-s*.5,k,x-s*.68,k+s*.2,c,10);L(x+s*.5,k,x+s*.68,k-s*.2,c,10)};

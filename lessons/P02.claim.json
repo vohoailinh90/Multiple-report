@@ -1,0 +1,8 @@
+{
+  "claimed_at": "2027-01-01T00:02:55Z",
+  "done_at": "2027-01-01T00:33:56Z",
+  "heartbeat_at": "2027-01-01T00:33:56Z",
+  "id": "P02",
+  "owner": "claude/awesome-sagan-lev9ai",
+  "status": "done"
+}

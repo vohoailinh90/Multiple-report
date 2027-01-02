@@ -1,0 +1,566 @@
+{
+ "title": "Điện trở: vì sao phải cố ý cản dòng điện",
+ "subtitle": "Kỹ thuật · Bài P02",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Tóm tắt",
+   "sources": [],
+   "bullets": [
+    "Giữ đèn: vì sao đèn cháy, cần bao nhiêu ôm",
+    "Chọn đúng con: đọc vạch màu, tính oát",
+    "Ba việc còn lại: chia điện áp, giữ nút, đo dòng",
+    "Khi nó cháy: đo thử, tìm thủ phạm",
+    "Ôn lại: điều cần nhớ, tự kiểm tra",
+    "Đi sâu hơn: bảng màu, các loại khác, an toàn"
+   ],
+   "notes": "Cả bài xoay quanh một thanh nhỏ hai chân và bốn việc của nó. Chương một kể việc thứ nhất, giữ đèn, và cách tính xem cần cản bao nhiêu. Chương hai dạy chọn đúng một con: đọc vạch màu để biết số ôm, tính oát để biết nó chịu nóng nổi không. Chương ba là ba việc còn lại trong máy tưới của Minh. Chương bốn nói cách đo thử và tìm thủ phạm khi điện trở cháy. Hai chương cuối để ôn lại và tra cứu. Dải bốn viên ở góc phải trên cho biết bạn đang học việc thứ mấy.",
+   "layout": "contents",
+   "tone": "light",
+   "chapter": "Mục lục"
+  },
+  {
+   "title": "Bỏ thanh nhỏ ấy đi, đèn lóe rồi tắt hẳn",
+   "section": "Tóm tắt",
+   "sources": [],
+   "bullets": [
+    "1. Bỏ điện trở: “Nó chỉ cản điện. Bỏ đi!”",
+    "2. Nối thẳng: lóe sáng",
+    "3. Tắt hẳn: đèn cháy",
+    "Ông thợ: “Thanh ấy làm được bốn việc.”"
+   ],
+   "notes": "Minh lắp thêm một đèn báo cho máy tưới cây của bà. Trên bản vẽ, cạnh đèn có một thanh nhỏ hai chân. Ông thợ điện đầu ngõ từng dặn phải có nó, nhưng Minh nghĩ nó chỉ cản điện, bỏ đi thì đèn càng sáng. Minh nối thẳng đèn vào cổng USB. Đèn lóe lên một cái rồi tắt hẳn. Ông thợ nhìn con đèn cháy và bảo thanh ấy làm được bốn việc, máy của Minh rồi sẽ cần đủ cả bốn. Thanh nhỏ ấy là điện trở. Minh và ông thợ là chuyện do bài đặt ra.",
+   "layout": "flow",
+   "tone": "light",
+   "chapter": "Giữ đèn"
+  },
+  {
+   "title": "Một thanh nhỏ, bốn việc",
+   "section": "Tóm tắt",
+   "sources": [],
+   "bullets": [
+    "1 · Giữ đèn: không cho điện chảy quá nhiều",
+    "2 · Chia điện áp: lấy ra một phần nhỏ hơn",
+    "3 · Giữ nút: máy không tự chạy khi chẳng ai bấm",
+    "4 · Đo dòng: biết máy bơm chạy khỏe hay bị kẹt"
+   ],
+   "notes": "Đây là khung nhớ của cả bài: giữ đèn, chia điện áp, giữ nút, đo dòng. Bốn màu này được dùng lại ở góc trên của các trang sau, để bạn biết mình đang ở việc thứ mấy. Ta bắt đầu từ việc giữ đèn. Nhờ việc ấy, ta học luôn cách chọn một con cho đúng, chỉ với hai câu hỏi: cản bao nhiêu, và chịu nóng được bao nhiêu. Xong hai câu đó, ba việc còn lại đều là cùng một thanh nhỏ, chỉ khác chỗ đặt và khác con số ghi trên thân.",
+   "layout": "card-grid",
+   "tone": "dark",
+   "chapter": "Giữ đèn"
+  },
+  {
+   "title": "Đèn LED không biết tự giữ mình",
+   "section": "Vì sao đèn cháy",
+   "sources": [
+    "S2"
+   ],
+   "bullets": [
+    "Đẩy mạnh hơn một chút → dòng điện tăng vọt",
+    "Nối thẳng vào nguồn: không có gì ngăn lại, ăn quá nhiều điện, tự hỏng",
+    "Phải có thứ khác giữ cho đèn: việc 1 của điện trở"
+   ],
+   "notes": "Đèn báo trên máy là loại LED. Nó có một tính khó chịu: lúc đã sáng, chỉ cần đẩy mạnh hơn một chút là dòng điện tăng vọt. Nối thẳng vào nguồn, nó ăn quá nhiều điện rồi tự hỏng. Đó là điều đã xảy ra với con đèn của Minh. Các cột tím và xanh trên hình chỉ để dễ hình dung: điện áp nhích lên từng chút, còn dòng điện nhảy vọt. Chúng không phải số đo của một con đèn thật. Vì đèn không tự giữ được mình, ta phải đặt thêm một thứ khác để giữ cho nó.",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "chapter": "Giữ đèn"
+  },
+  {
+   "title": "Đặt đoạn ống hẹp, đèn nhận vừa đủ",
+   "section": "Vì sao đèn cháy",
+   "sources": [],
+   "bullets": [
+    "Vòng nước: đoạn ống hẹp ở một chỗ, cả vòng chảy ít lại",
+    "Mạch điện: điện trở giữ, đèn sáng êm",
+    "Đoạn hẹp để bao nhiêu nước qua, đèn nhận bấy nhiêu"
+   ],
+   "notes": "Nhớ lại vòng nước ở bài P01: nguồn điện là máy bơm, dây dẫn là ống, điện là nước. Điện trở là một đoạn ống hẹp. Đây là phép so sánh để dễ hình dung. Ta đặt đoạn ống hẹp vào cùng đường với đèn. Vì cả vòng chỉ có một đường, hẹp ở một chỗ là cả vòng chảy ít lại. Đoạn hẹp để bao nhiêu nước qua thì đèn nhận bấy nhiêu. Vậy điện trở cản đường là cố ý: nó làm hao một ít điện để giữ cho thứ khác sống. Khối màu cam bóp ống là hình đi suốt cả bài.",
+   "layout": "connection-diagram",
+   "tone": "light",
+   "chapter": "Giữ đèn"
+  },
+  {
+   "title": "Đặt trước hay sau đèn đều được",
+   "section": "Vì sao đèn cháy",
+   "sources": [],
+   "bullets": [
+    "Điện trở đứng trước: được",
+    "Điện trở đứng sau: được",
+    "Chỉ một đường: dòng điện chỗ nào cũng bằng nhau"
+   ],
+   "notes": "Nhiều người nghĩ điện trở phải đứng trước đèn thì mới chặn kịp dòng điện. Thật ra đặt trước hay sau đều được. Cả vòng chỉ có một đường, không có chỗ nào để rẽ, nên dòng điện ở chỗ nào cũng bằng nhau. Giống một ống nước khép kín: bóp ống ở trước hay ở sau thì lượng nước chảy trong cả vòng cũng giảm như nhau. Hãy lần theo các mũi tên xanh trên hai hình: điện rời cực dương, đi hết vòng rồi về cực âm, và đi qua cả đèn lẫn điện trở. Riêng đèn LED thì vẫn phải lắp đúng chiều, như bài P01 đã nói.",
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "chapter": "Giữ đèn"
+  },
+  {
+   "title": "Bước 1, phép trừ: điện trở nhận 3 V",
+   "section": "Tính số ôm cần dùng",
+   "sources": [
+    "S1"
+   ],
+   "bullets": [
+    "Nguồn USB 5 V = 3 V + 2 V",
+    "Đèn sáng dùng khoảng 2 V",
+    "Phần còn lại, điện trở phải nhận: 5 − 2 = 3 V",
+    "Dòng điện muốn có: 10 mA, tức 0,01 A",
+    "Mức an toàn: đèn nhỏ thường chịu tối đa khoảng 20 mA"
+   ],
+   "notes": "Muốn biết cần cản bao nhiêu, chỉ cần một phép trừ và một phép chia. Minh có ba con số: cổng USB cho 5 V, đèn LED đỏ khi sáng dùng khoảng 2 V, và dòng điện muốn có là 10 mA, tức 0,01 A. Loại đèn nhỏ thường chịu tối đa khoảng 20 mA, nên 10 mA là mức an toàn. Bước một là phép trừ: nguồn có 5 V, đèn lấy 2 V, phần còn lại là 3 V thì điện trở phải nhận hết. Ba cột trên hình vẽ đúng tỷ lệ, hai phần cộng lại vừa bằng cột đỏ.",
+   "layout": "layers",
+   "tone": "light",
+   "chapter": "Giữ đèn"
+  },
+  {
+   "title": "Bước 2, phép chia: cần 300 Ω",
+   "section": "Tính số ôm cần dùng",
+   "sources": [
+    "S1"
+   ],
+   "bullets": [
+    "Điện áp 3 V : dòng điện 0,01 A = điện trở 300 Ω",
+    "Bước 3: hộp không có 300, lấy con có sẵn",
+    "270 Ω, 330 Ω: lấy 330 Ω",
+    "Phân vân thì chọn con lớn hơn: dòng nhỏ đi, đèn an toàn"
+   ],
+   "notes": "Ở bài P01 ta có: dòng điện bằng điện áp chia điện trở. Đổi chỗ lại thì điện trở bằng điện áp chia dòng điện. Vậy 3 chia 0,01 được 300 ôm. Hộp của Minh không có con 300 ôm, chỉ có 270 và 330. Minh lấy 330. Lý do: khi phân vân, chọn con lớn hơn, vì cản nhiều hơn thì dòng nhỏ đi, đèn an toàn hơn. Chọn con nhỏ hơn thì dòng lại lớn lên. Vì sao hộp không có con 300? Hãng làm điện trở theo những dãy trị số chuẩn; phần Đọc thêm của bài có nói kỹ.",
+   "layout": "numbered-rows",
+   "tone": "light",
+   "chapter": "Giữ đèn"
+  },
+  {
+   "title": "Thử lại: khoảng 9 mA, đèn sáng êm",
+   "section": "Tính số ôm cần dùng",
+   "sources": [
+    "S1"
+   ],
+   "bullets": [
+    "USB 5 V; điện trở 330 Ω nhận 3 V; đèn nhận 2 V: 3 V + 2 V = 5 V",
+    "3 : 330 = 0,009 A, khoảng 9 mA, chỗ nào cũng vậy",
+    "So với mức chịu của đèn: tối đa khoảng 20 mA"
+   ],
+   "notes": "Lấy con 330 ôm rồi thì thử lại xem dòng điện còn bao nhiêu: 3 chia 330 được khoảng 0,009 A, tức 9 mA. Số này nhỏ hơn 10 mA đã định một chút và chưa tới nửa mức tối đa khoảng 20 mA của đèn. Thanh xanh trên hình vẽ đúng tỷ lệ với vạch đỏ. Minh thay đèn mới, lắp thêm điện trở, lần này đèn sáng êm. Để ý: 3 V trên điện trở cộng 2 V trên đèn vừa đủ 5 V của cổng USB, và dòng 9 mA là như nhau ở mọi chỗ trên vòng.",
+   "layout": "connection-diagram",
+   "tone": "dark",
+   "chapter": "Giữ đèn"
+  },
+  {
+   "title": "Bên trong là đường dài và hẹp, quấn vòng",
+   "section": "Bên trong có gì",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "bullets": [
+    "Ít vòng: đường ngắn, cản ít",
+    "Nhiều vòng: đường dài, hẹp, cản nhiều",
+    "Dải sẫm dẫn điện, lõi sứ thì không",
+    "Điện trở không có chiều: cắm xuôi hay ngược đều được"
+   ],
+   "notes": "Người ta phủ lên lõi sứ một lớp than hoặc kim loại rất mỏng, rồi cắt một rãnh xoắn vòng quanh. Điện không đi thẳng được nữa mà phải chạy vòng vèo theo dải xoắn. Càng nhiều vòng thì đường càng dài và hẹp, nên càng cản nhiều. Nhờ vậy hai con cùng cỡ có thể cản khác nhau hàng nghìn lần. Đây chính là đoạn ống hẹp của vòng nước, chỉ khác là nó được cuộn lại cho gọn. Điện trở không có chiều: cắm xuôi hay ngược đều như nhau, không như đèn LED.",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "chapter": "Chọn đúng con"
+  },
+  {
+   "title": "Thân quá nhỏ để in số, nên vẽ vạch màu",
+   "section": "Đọc vạch màu",
+   "sources": [
+    "S1",
+    "S15"
+   ],
+   "bullets": [
+    "Mỗi màu là một chữ số",
+    "Ba con trong ảnh có năm vạch",
+    "Loại bốn vạch đọc dễ hơn: ta học loại này"
+   ],
+   "notes": "Thân điện trở quá nhỏ để in số, nên người ta vẽ vạch màu. Mỗi màu là một chữ số. Trong ảnh là ba con điện trở thật, thân màu xanh, mỗi con có năm vạch. Loại năm vạch có thêm một chữ số nên hơi rối; bài này học loại bốn vạch trước vì nó dễ đọc hơn. Con của Minh là loại bốn vạch, thân màu be, như hình vẽ ở góc phải dưới. Bạn không cần học thuộc bảng màu: bảng đủ nằm ở chương cuối của deck, và khi nghi ngờ thì cứ lấy đồng hồ ra đo.",
+   "layout": "figure",
+   "tone": "light",
+   "chapter": "Chọn đúng con",
+   "images": [
+    {
+     "file": "images/ba-dien-tro.jpg",
+     "alt": "Ba con điện trở thật, thân màu xanh có năm vạch màu",
+     "credit": "Afrank99, CC BY-SA 2.5, Wikimedia Commons [S15]",
+     "url": "https://commons.wikimedia.org/wiki/File:3_Resistors.jpg"
+    }
+   ]
+  },
+  {
+   "title": "Cam, cam, nâu, vàng kim là 330 Ω",
+   "section": "Đọc vạch màu",
+   "sources": [
+    "S1"
+   ],
+   "bullets": [
+    "Cam: 3",
+    "Cam: 3",
+    "Nâu: thêm 1 số 0",
+    "Vàng kim: ± 5%",
+    "Vàng kim: để bên phải, đọc từ trái sang",
+    "3, 3, thêm một số 0 → 330 Ω"
+   ],
+   "notes": "Con của Minh có bốn vạch: cam, cam, nâu, vàng kim. Hai vạch đầu là hai chữ số: cam là 3, cam nữa là 3. Vạch thứ ba cho biết thêm bao nhiêu số 0: nâu là thêm một số 0. Ghép lại được 330 ôm. Vạch thứ tư nói mức lệch cho phép: vàng kim là lệch tối đa 5%. Bắt đầu từ đầu nào? Ở loại bốn vạch, vạch cuối thường là vàng kim hoặc bạc, và hay đứng tách ra một chút. Để nó nằm bên phải rồi đọc từ trái sang.",
+   "layout": "lookup-table",
+   "tone": "dark",
+   "chapter": "Chọn đúng con"
+  },
+  {
+   "title": "Ghi 330 Ω, đo ra 314 đến 347 vẫn đúng",
+   "section": "Đọc vạch màu",
+   "sources": [
+    "S1"
+   ],
+   "bullets": [
+    "Sai số: mức lệch cho phép, loại này là 5%",
+    "Số ôm đo được từ 314 đến 347: đúng. Ra khỏi khoảng ấy: ngoài mức",
+    "Nghi ngờ thì lấy đồng hồ ra đo"
+   ],
+   "notes": "Không con điện trở nào đúng tuyệt đối. Mức lệch cho phép gọi là sai số. Con 330 ôm loại 5% có thể từ khoảng 314 đến khoảng 347 ôm mà vẫn là hàng tốt. Với đèn báo, lệch chừng ấy không ảnh hưởng gì: đèn sáng hơn hay tối hơn một chút, mắt khó thấy. Vì vậy đừng giật mình khi đồng hồ không hiện đúng 330. Khi vạch màu mờ hoặc bạn phân vân giữa hai màu gần giống nhau, hãy lấy đồng hồ ra đo. Cách đo nằm ở chương Khi nó cháy.",
+   "layout": "one-big-number",
+   "tone": "light",
+   "chapter": "Chọn đúng con"
+  },
+  {
+   "title": "Điện chạy qua, điện trở nóng lên",
+   "section": "Điện trở nóng tới đâu",
+   "sources": [
+    "S1"
+   ],
+   "bullets": [
+    "Xoa tay nóng lên, điện trở cũng vậy",
+    "Công suất, oát (W) = điện áp trên điện trở (V) × dòng điện chạy qua (A)",
+    "Công suất là mức tỏa nhiệt"
+   ],
+   "notes": "Câu hỏi thứ hai khi chọn điện trở là nó chịu nóng được bao nhiêu. Xoa hai bàn tay vào nhau, tay nóng lên; xoa càng mạnh, càng nhanh thì càng nóng. Đây là phép so sánh đời thường. Điện cũng thế: đẩy càng mạnh, chảy càng nhiều thì càng nóng. Mức tỏa nhiệt gọi là công suất, đo bằng oát, viết tắt là W. Cách tính: lấy điện áp trên điện trở nhân với dòng điện chạy qua nó. Nhớ dùng phần điện áp mà điện trở nhận, không phải điện áp của cả nguồn.",
+   "layout": "connection-diagram",
+   "tone": "light",
+   "chapter": "Chọn đúng con"
+  },
+  {
+   "title": "Cần 0,027 W, con nhỏ chịu tới 0,25 W",
+   "section": "Điện trở nóng tới đâu",
+   "sources": [
+    "S1"
+   ],
+   "bullets": [
+    "3 V × 0,009 A = 0,027 W",
+    "Cần 0,027 W, chịu được 0,25 W: gấp hơn 9 lần",
+    "0,25 W: khoảng 6 mm. 0,5 W: khoảng 9 mm",
+    "Con to chịu nóng giỏi hơn",
+    "Cỡ thân không cho biết nó cản bao nhiêu"
+   ],
+   "notes": "Con 330 ôm của Minh nhận 3 V, có 0,009 A chạy qua, nên tỏa ra 0,027 W. Loại nhỏ hay gặp chịu được 0,25 W, gấp hơn 9 lần mức cần. Sờ vào gần như không thấy ấm. Hai thanh trên hình vẽ đúng tỷ lệ. Con to chịu nóng giỏi hơn vì thân to thì tỏa nhiệt tốt hơn: con 0,25 W dài khoảng 6 mm, con 0,5 W dài khoảng 9 mm. Chỗ hay nhầm: kích thước không cho biết nó cản bao nhiêu. Hai con to nhỏ khác nhau vẫn có thể cùng là 330 ôm.",
+   "layout": "layers",
+   "tone": "dark",
+   "chapter": "Chọn đúng con"
+  },
+  {
+   "title": "Chọn điện trở: chỉ hỏi hai câu",
+   "section": "Điện trở nóng tới đâu",
+   "sources": [
+    "S1"
+   ],
+   "bullets": [
+    "Bao nhiêu ôm? Cản bao nhiêu. Con của Minh: 330 Ω",
+    "Bao nhiêu oát? Chịu nóng bao nhiêu. Con của Minh: 0,25 W",
+    "Luôn chọn số oát cao hơn hẳn số vừa tính"
+   ],
+   "notes": "Đây là khung phụ của bài, dùng mỗi khi phải chọn một con điện trở. Câu thứ nhất: bao nhiêu ôm, tức là cản bao nhiêu. Câu thứ hai: bao nhiêu oát, tức là chịu nóng được bao nhiêu. Hai câu này độc lập với nhau: cùng 330 ôm, có con nhỏ chịu ít, có con to chịu nhiều. Với đèn báo, câu thứ hai dễ bị quên vì con nào cũng dư sức. Đến máy bơm thì quên câu này là cháy, như bạn sẽ thấy ở việc thứ tư. Luôn chọn con có số oát cao hơn hẳn số vừa tính.",
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "chapter": "Chọn đúng con"
+  },
+  {
+   "title": "Hai điện trở chia 12 V, chân đo nhận 4 V",
+   "section": "Chia điện áp",
+   "sources": [
+    "S3"
+   ],
+   "bullets": [
+    "12 V, 3 phần: 20 kΩ nhận 2 phần, 10 kΩ nhận 1 phần. Chân đo chịu tối đa 5 V",
+    "Vì sao là 20 và 10? Con trên cản gấp đôi: chân đo nhận 4 V",
+    "Vì sao hàng nghìn ôm? 20 Ω và 10 Ω: 400 mA, nóng quá, cháy. 20 kΩ và 10 kΩ: 0,4 mA, hao rất ít, không nóng",
+    "Chia áp: con nào cản nhiều hơn thì nhận nhiều vôn hơn"
+   ],
+   "notes": "Minh đổi sang nguồn 12 V. Bo mạch, tức tấm mạch điều khiển máy, cần biết nguồn còn khỏe không, nhưng chân đo chỉ chịu tối đa 5 V. Ông thợ nối hai điện trở thành một hàng. Con nào cản nhiều hơn thì nhận nhiều vôn hơn; cách này gọi là chia áp. Vì sao là 20 và 10? Con trên cản gấp đôi con dưới, nên 12 V chia làm ba phần: trên 8 V, dưới 4 V. Chân đo nối vào điểm giữa, thấy 4 V. Vì sao hàng nghìn ôm? Cặp 20 ôm và 10 ôm cũng ra 4 V, nhưng dòng là 12 chia 30, tức 400 mA. Con 20 ôm phải tỏa 3,2 W, loại 0,25 W cháy ngay. Thêm chữ k, dòng nhỏ đi một nghìn lần. Cặp 10 kΩ và 5 kΩ cũng dùng được, vì vẫn đúng tỉ lệ và vẫn là hàng nghìn ôm.",
+   "layout": "connection-diagram",
+   "tone": "light",
+   "chapter": "Ba việc còn lại"
+  },
+  {
+   "title": "Chia áp để đo, đừng dùng để nuôi máy",
+   "section": "Chia điện áp",
+   "sources": [
+    "S3"
+   ],
+   "bullets": [
+    "Để đo: được. Nguồn 12 V, chân đo 4 V",
+    "Nguồn 9 V, chân đo 3 V: nguồn yếu đi, bo mạch thấy ngay",
+    "Để nuôi máy bơm: không. Con 20 kΩ cho qua chưa tới 1 mA, bơm đứng yên",
+    "Máy bơm phải lấy điện thẳng từ nguồn"
+   ],
+   "notes": "Mạch chia áp rất hợp để đo. Nguồn tụt từ 12 V còn 9 V thì điểm giữa tụt từ 4 V còn 3 V, vẫn đúng một phần ba, nên bo mạch biết ngay nguồn đang yếu. Nhưng đừng lấy điểm giữa để nuôi máy. Nối máy bơm vào đó thì dòng của máy bơm phải chui qua con đầu. Con 20 kΩ cho qua chưa tới 1 mA, nên bơm đứng yên. Nếu thay bằng con cản ít hơn cho bơm có điện thì chính con ấy lại nóng lên và có thể cháy. Máy bơm phải lấy điện thẳng từ nguồn.",
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "chapter": "Ba việc còn lại"
+  },
+  {
+   "title": "Không ai bấm, chân nghe lơ lửng",
+   "section": "Giữ cho nút bấm khỏi lơ lửng",
+   "sources": [
+    "S4"
+   ],
+   "bullets": [
+    "Chân nghe: chân kim loại của bo mạch, để biết nút có được bấm hay không",
+    "Bấm: nối xuống 0 V, rõ ràng",
+    "Không bấm: không nối với gì, lúc cao, lúc thấp",
+    "Nửa đêm, máy có thể tự tưới!"
+   ],
+   "notes": "Bo mạch có nhiều chân kim loại nhỏ để nối dây. Máy tưới có nút tưới ngay, và một chân được dùng để biết nút ấy có được bấm hay không; ta gọi nó là chân nghe, tên kỹ thuật là chân vào. Khi bấm, nút nối chân nghe xuống 0 V, bo mạch hiểu là có người bấm. Còn khi không bấm thì sao? Chân nghe không nối với gì cả. Nhiều người tưởng lúc ấy nó ở mức 0, nhưng không phải: nó lơ lửng, lúc báo cao, lúc báo thấp. Nửa đêm không ai bấm, máy vẫn có thể tự tưới. Việc thứ ba của điện trở là giữ cho sợi dây ấy luôn có câu trả lời rõ ràng.",
+   "layout": "connection-diagram",
+   "tone": "light",
+   "chapter": "Ba việc còn lại"
+  },
+  {
+   "title": "Điện trở kéo lên: cái lò xo của cánh cửa",
+   "section": "Giữ cho nút bấm khỏi lơ lửng",
+   "sources": [
+    "S4"
+   ],
+   "bullets": [
+    "Không ai đẩy: cửa về chỗ cũ",
+    "Có người đẩy: cửa mở dễ dàng",
+    "Lò xo = con 10 kΩ; cánh cửa = chân nghe; tay đẩy = ngón tay bấm",
+    "Không ai bấm, con 10 kΩ kéo chân nghe lên 5 V"
+   ],
+   "notes": "Hãy nghĩ tới cánh cửa có lò xo. Không ai đẩy, lò xo kéo cửa về chỗ cũ. Có người đẩy, cửa mở dễ dàng, vì lò xo kéo rất nhẹ. Đây là phép so sánh đời thường. Trong máy tưới, một con 10 kΩ làm cái lò xo ấy. Không ai bấm, nó kéo chân nghe lên 5 V, không cho lơ lửng nữa. Có người bấm, nút nối thẳng xuống 0 V, mạnh hơn hẳn sức kéo của nó. Vì nó kéo chân nghe lên phía 5 V nên được gọi là điện trở kéo lên.",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "chapter": "Ba việc còn lại"
+  },
+  {
+   "title": "Không bấm là 5 V, bấm là 0 V",
+   "section": "Giữ cho nút bấm khỏi lơ lửng",
+   "sources": [
+    "S4"
+   ],
+   "bullets": [
+    "Không bấm: không có dòng nên chân nghe thấy đủ 5 V",
+    "Bấm nút: chân nghe thấy 0 V, chỉ một dòng rất nhỏ qua con 10 kΩ",
+    "Thay bằng dây, bấm nút: ngắn mạch, dòng điện tăng vọt"
+   ],
+   "notes": "So ba hình từ trái sang. Hình một, không bấm: nút hở, con 10 kΩ nối chân nghe với 5 V, gần như không có dòng điện nào chạy qua nó, nên nó không giữ lại vôn nào: chân nghe thấy đủ 5 V. Vì vậy hình không có mũi tên. Hình hai, bấm nút: chân nghe nối thẳng xuống 0 V; chỉ có một dòng rất nhỏ chạy từ 5 V qua con 10 kΩ xuống 0 V. Hình ba trả lời câu hỏi có thay điện trở bằng sợi dây được không: không. Bấm nút lúc ấy là nối thẳng 5 V xuống 0 V, dòng điện tăng vọt, gọi là ngắn mạch.",
+   "layout": "flow",
+   "tone": "dark",
+   "chapter": "Ba việc còn lại"
+  },
+  {
+   "title": "Dòng qua máy bơm càng lớn, số vôn càng cao",
+   "section": "Đo dòng của máy bơm",
+   "sources": [
+    "S14"
+   ],
+   "bullets": [
+    "Bơm chạy tốt: 2 A; 2 × 0,05 = 0,1 V",
+    "Rác kẹt: 5 A; 5 × 0,05 = 0,25 V",
+    "Con 0,05 Ω: đo ở hai đầu",
+    "Bo mạch thấy 0,1 nhảy lên 0,25: biết bơm kẹt, tắt ngay"
+   ],
+   "notes": "Máy bơm mới của Minh chạy bình thường 2 A. Khi rác kẹt vào cánh, máy bơm ráng sức, dòng lên tới 5 A. Làm sao bo mạch biết? Cho dòng của máy bơm chảy qua một con điện trở chỉ 0,05 ôm. Nó cản rất ít nên máy bơm gần như không bị ảnh hưởng. Điện áp ở hai đầu nó bằng dòng điện nhân điện trở: lúc chạy tốt là 0,1 V, lúc kẹt là 0,25 V. Dòng càng lớn thì điện áp ấy càng cao. Bo mạch thấy số vôn nhảy lên thì biết bơm kẹt và tắt nó đi.",
+   "layout": "lookup-table",
+   "tone": "light",
+   "chapter": "Ba việc còn lại"
+  },
+  {
+   "title": "Tính oát cho lúc tệ nhất: bơm bị kẹt",
+   "section": "Đo dòng của máy bơm",
+   "sources": [
+    "S6"
+   ],
+   "bullets": [
+    "Chạy tốt: 0,1 V × 2 A = 0,2 W",
+    "Bị kẹt: 0,25 V × 5 A = 1,25 W",
+    "Loại 0,25 W: cháy",
+    "Loại 2 W: đủ sức, còn dư",
+    "Minh lắp loại 0,25 W: lúc kẹt, nhiệt gấp 5 lần sức chịu"
+   ],
+   "notes": "Lần này Minh suýt quên câu hỏi thứ hai. Lúc bơm chạy tốt, con 0,05 ôm chỉ tỏa 0,2 W, nên Minh lắp loại 0,25 W, tưởng là đủ. Hôm rác kẹt, nó phải tỏa 1,25 W, gấp 5 lần sức chịu, và bốc khói. Nó cản ít, nhưng dòng qua nó rất lớn nên vẫn nóng. Bài học: phải tính cho lúc tệ nhất, không phải lúc bình thường. Ông thợ đưa con khác, cũng 0,05 ôm nhưng chịu được 2 W. Hãng có làm sẵn loại này để đo dòng. Các thanh trên hình vẽ đúng tỷ lệ.",
+   "layout": "layers",
+   "tone": "light",
+   "chapter": "Ba việc còn lại"
+  },
+  {
+   "title": "Nghi hỏng: ngắt nguồn, nhấc ra, đo ôm",
+   "section": "Khi điện trở hỏng",
+   "sources": [
+    "S7"
+   ],
+   "bullets": [
+    "1. Ngắt nguồn, nhấc ra: nhấc ít nhất một chân",
+    "2. Đo ở nấc ôm: mức 2 kΩ, chạm hai chân",
+    "3. So với vạch màu. 314 đến 347 Ω: còn tốt",
+    "“OL”: vặn mức cao nhất vẫn OL là đã đứt",
+    "Dấu hiệu: cháy đen, vạch sạm, mùi khét. Có con nhìn bề ngoài vẫn lành"
+   ],
+   "notes": "Nhìn trước: thân cháy đen, vạch màu sạm đi, mùi khét. Nhưng có con nhìn bề ngoài vẫn lành, nên phải đo. Bước một, ngắt nguồn rồi nhấc điện trở ra khỏi mạch, ít nhất một chân; để nguyên thì các linh kiện khác tạo thêm đường cho điện đi, số đo hay sai. Bước hai, vặn đồng hồ sang nấc ôm, chọn mức cao hơn trị số cần đo, như 2 kΩ cho con 330 ôm. Bước ba, so với vạch màu. Có máy hiện 0,330, tức tính theo kΩ, vẫn là 330 Ω. Hiện OL nghĩa là quá lớn, không đo được: vặn lên mức cao hơn; mức cao nhất mà vẫn OL mới là đã đứt.",
+   "layout": "flow",
+   "tone": "dark",
+   "chapter": "Khi nó cháy"
+  },
+  {
+   "title": "Điện trở cháy thường là nạn nhân",
+   "section": "Khi điện trở hỏng",
+   "sources": [
+    "S7"
+   ],
+   "bullets": [
+    "Thủ phạm: rác kẹt",
+    "Bơm ráng sức",
+    "Dòng tăng vọt",
+    "Nạn nhân: điện trở cháy",
+    "Lắp lại con 0,25 W mà không gỡ rác: lại cháy"
+   ],
+   "notes": "Điện trở ít khi tự hỏng. Thường nó cháy vì phải chịu quá nhiều nhiệt, do một thứ khác hỏng trước làm dòng điện tăng vọt qua nó. Hãy nhìn bốn quân đô-mi-nô từ trái sang: rác kẹt vào cánh, máy bơm ráng sức, dòng điện tăng vọt, và quân cuối cùng là con điện trở đo dòng, lại là loại 0,25 W quá yếu, nên nó cháy. Thấy điện trở cháy thì đừng vội thay con mới. Lắp lại con 0,25 W mà không gỡ rác thì nó lại cháy. Tìm thủ phạm trước, thay sau.",
+   "layout": "timeline",
+   "tone": "light",
+   "chapter": "Khi nó cháy"
+  },
+  {
+   "title": "Bỏ đi cho gọn? Không, nó làm bốn việc",
+   "section": "Điều cần nhớ",
+   "sources": [],
+   "bullets": [
+    "Giữ đèn: 330 Ω cho đèn LED đỏ ở 5 V",
+    "Chia điện áp, 20 và 10 kΩ: cản nhiều hơn nhận phần nhiều hơn",
+    "Giữ nút: 10 kΩ kéo nhẹ chân nghe lên 5 V",
+    "Đo dòng: 0,05 Ω, dòng lớn thì điện áp cao",
+    "Bao nhiêu ôm? Bao nhiêu oát?",
+    "Cháy: tìm thủ phạm trước, thay sau"
+   ],
+   "notes": "Trang này gom cả bài trên một đường ống. Điện trở là đoạn ống hẹp, cố ý cản dòng điện. Bốn đoạn hẹp là bốn việc. Giữ đèn dùng 330 ôm cho đèn LED đỏ ở 5 V. Chia điện áp thì con cản nhiều hơn nhận phần nhiều hơn. Giữ nút dùng 10 kΩ kéo nhẹ chân nghe lên 5 V. Đo dòng dùng con rất nhỏ, 0,05 ôm, dòng lớn thì điện áp hai đầu cao. Nếu chỉ nhớ một câu, hãy nhớ: chọn điện trở phải hỏi hai điều, bao nhiêu ôm và bao nhiêu oát.",
+   "layout": "layers",
+   "tone": "light",
+   "chapter": "Ôn lại"
+  },
+  {
+   "title": "Tự kiểm tra: che bên phải, tự trả lời",
+   "section": "Tự kiểm tra",
+   "sources": [],
+   "bullets": [
+    "Nguồn 5 V, đèn dùng 2 V, muốn 5 mA: mấy ôm? 600 Ω (5 − 2 = 3 V, 3 : 0,005 = 600)",
+    "Nâu 1, đen 0, cam 3, vàng kim: bao nhiêu? 10 kΩ",
+    "Hai con giống nhau, 5 V: điểm giữa mấy vôn? 2,5 V",
+    "Nhận 5 V, có 0,1 A: loại 0,25 W chịu nổi? Không, 0,5 W",
+    "Vì sao chân nghe cần điện trở kéo lên? Khỏi lơ lửng"
+   ],
+   "notes": "Lấy tay hoặc tờ giấy che cột xanh bên phải, tự trả lời rồi mới mở ra. Câu một: 5 trừ 2 còn 3 V, 3 chia 0,005 được 600 ôm; không có sẵn thì lấy con lớn hơn, như 680 ôm. Câu hai: 1, 0, thêm ba số 0 thành 10.000 ôm, tức 10 kΩ. Câu ba: hai con giống nhau thì chia đều, mỗi con 2,5 V. Câu bốn: 5 nhân 0,1 được 0,5 W, gấp đôi sức chịu. Câu năm: để lúc không bấm, chân nghe có 5 V rõ ràng chứ không lơ lửng.",
+   "layout": "numbered-rows",
+   "tone": "light",
+   "chapter": "Ôn lại"
+  },
+  {
+   "title": "Bảng màu: mỗi màu một chữ số",
+   "section": "Đọc thêm",
+   "sources": [
+    "S1",
+    "S8",
+    "S10"
+   ],
+   "bullets": [
+    "0 đen, 1 nâu, 2 đỏ, 3 cam, 4 vàng, 5 xanh lá, 6 xanh dương, 7 tím, 8 xám, 9 trắng",
+    "Vạch cuối, sai số: vàng kim 5%, bạc 10%, nâu 1%, đỏ 2%",
+    "Loại năm vạch: ba vạch đầu là ba chữ số; 330 Ω, lệch 1%",
+    "Loại dán, số cuối là số chữ số 0 phải thêm: 331 là 330 Ω, 103 là 10 kΩ, 0 là gần như không cản"
+   ],
+   "notes": "Trang này để tra, không cần học thuộc. Dải màu trên cùng cho chữ số của từng màu; ở vạch thêm số 0, con số ấy là số chữ số 0 phải thêm. Loại năm vạch có ba vạch đầu là ba chữ số, vạch thứ tư là số 0 thêm vào, vạch cuối là sai số: cam, cam, đen, đen, nâu là 330 ôm loại 1%. Loại dán trên bo mạch là hình chữ nhật đen bé xíu, in số thay vì vạch, số cuối là số chữ số 0 thêm vào. Con in số 0 gần như không cản: nó là cầu nối hai đường mạch.",
+   "layout": "lookup-table",
+   "tone": "dark",
+   "chapter": "Đi sâu hơn"
+  },
+  {
+   "title": "Có loại đổi mức cản, có loại khác ruột",
+   "section": "Đọc thêm",
+   "sources": [
+    "S1",
+    "S5",
+    "S6",
+    "S7",
+    "S11",
+    "S12",
+    "S13"
+   ],
+   "bullets": [
+    "Biến trở: vặn núm là đổi, như nút âm lượng",
+    "Nhiệt điện trở NTC: nóng lên, cản ít đi",
+    "Quang trở: sáng lên, cản ít đi",
+    "Màng than: mạch thường. Màng kim loại: cần chính xác",
+    "Dây quấn: chịu nóng nhiều. Dải kim loại: đo dòng"
+   ],
+   "notes": "Cột trái là ba loại có mức cản đổi được. Biến trở có con chạy ở giữa; xoay núm là đổi chỗ con chạy, tức đổi tỉ lệ chia áp. Nhiệt điện trở loại NTC cản ít đi khi nóng lên, quang trở cản ít đi khi sáng lên. Cột phải là bốn kiểu ruột. Màng than hay dùng cho mạch thường, sai số hay gặp là 5%. Màng kim loại dùng khi cần chính xác, có loại 1%. Dây quấn chịu nóng nhiều. Dải kim loại có trị số rất nhỏ, dùng để đo dòng như ở việc thứ tư.",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "chapter": "Đi sâu hơn"
+  },
+  {
+   "title": "Chỉ tập với nguồn thấp áp",
+   "section": "Lưu ý",
+   "sources": [
+    "S7"
+   ],
+   "bullets": [
+    "Tập với cái này: cổng USB 5 V",
+    "Ổ điện 220 V: đừng dùng điện trở để hạ điện 220 V. Có thể giết người",
+    "Nguồn 12 V cho bơm: phải có cầu chì",
+    "Nóng, khói: ngắt nguồn, chờ nguội"
+   ],
+   "notes": "Chỉ tập với pin hoặc nguồn thấp áp như cổng USB 5 V. Không dùng điện trở để hạ điện 220 V cho đèn hay mạch tự làm: điện ổ cắm có thể giết người. Nguồn 12 V cho máy bơm phải có cầu chì, vì ngắn mạch ở đó mạnh hơn cổng USB nhiều. Điện trở công suất lớn có thể nóng tới mức gây bỏng, và quá tải nặng có thể làm cháy bo mạch hoặc đồ ở gần; thấy khói thì ngắt nguồn ngay, chờ nguội rồi mới chạm. Các trị số trong bài là ví dụ tự tính, chưa lắp thành máy thật. Khi làm thật, hãy đọc datasheet của đúng linh kiện trên tay.",
+   "layout": "card-grid",
+   "tone": "light",
+   "chapter": "Đi sâu hơn"
+  },
+  {
+   "title": "Nguồn: 14 tài liệu và 1 ảnh",
+   "section": "Nguồn tham khảo",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15"
+   ],
+   "bullets": [
+    "S1: SparkFun, Resistors",
+    "S2: SparkFun, Light-Emitting Diodes (LEDs)",
+    "S3: SparkFun, Voltage Dividers",
+    "S4: SparkFun, Pull-up Resistors",
+    "S5: Vishay, MBB/SMA 0207, datasheet",
+    "S6: Vishay, WSL, datasheet",
+    "S7: Wikipedia, Resistor",
+    "S8: Wikipedia, Electronic color code",
+    "S9: Wikipedia, E series of preferred numbers",
+    "S10: Wikipedia, Zero-ohm link",
+    "S11: Wikipedia, Potentiometer",
+    "S12: Wikipedia, Thermistor",
+    "S13: Wikipedia, Photoresistor",
+    "S14: Wikipedia, Shunt (electrical)",
+    "S15: Ảnh: Afrank99, CC BY-SA 2.5"
+   ],
+   "notes": "Mỗi tên trên trang này là một liên kết bấm được, mở thẳng trang gốc để bạn tự kiểm lại. Bốn trang đầu là bài hướng dẫn tiếng Anh của SparkFun về điện trở, đèn LED, chia áp và điện trở kéo lên; đó là chỗ nên đọc trước nếu muốn học tiếp. Hai trang Vishay là tờ thông số của hãng cho loại màng kim loại và loại đo dòng. Các trang Wikipedia dùng cho bảng màu, dãy trị số chuẩn và họ hàng của điện trở. Nguồn cuối là trang chứa ảnh ba con điện trở thật.",
+   "layout": "references",
+   "tone": "dark",
+   "chapter": "Nguồn tham khảo"
+  }
+ ]
+}

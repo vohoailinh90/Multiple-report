@@ -1,0 +1,3 @@
+Q(24,6,0,'Chọn cách nào? Hỏi ba câu','Mốc 0,5 W do bài này chọn: 7805 để trần nóng hơn phòng khoảng 27 °C. Chip nhỏ thì lấy thấp hơn.','');
+[['Vôn ra cao hơn\nvôn vào?','có','Tăng áp','#DDD6FF'],['Mở hé thì nóng\nhơn 0,5 W?','có','Đóng mở',F2[1]],['Còn đủ khoảng dư\ncho con chip?','đủ','Mở hé',F2[0]]].forEach(([q,a,r,f],i)=>{const y=222+i*194;SO(130,y+71,i+1,X[6]);R(190,y,700,142,W,{sh:8});D(200,y,680,142,q,46);AR(905,y+71,1180,y+71,U,16);D(930,y+2,200,60,a,46,U);R(1210,y,614,142,f,{sh:8});T(1210,y,614,142,r,62,I,{f:1,c:1});if(i<2){AR(540,y+150,540,y+190,DO,12);Z(580,y+149,200,42,'không',34,DS)}});
+BR('Nhiệt = số vôn phải bỏ × dòng. Thiếu khoảng dư thì đổi chip khác.',44,Y);

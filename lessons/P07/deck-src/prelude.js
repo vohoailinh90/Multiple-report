@@ -1,6 +1,6 @@
 const ID='P07',N=33,VO='#6B3FC9',BL='#1F5FE0',OM='#F5A742',OT='#8F4300',DO='#D42A20',U='#0A7F57',Y='#FFD23F',DK='#12303A',GY='#CFD8DA',NU='#8CD3FF',DE='#2B3338',XA='#7E8B90',KL='#FFF1C9',LX='#DDF3E4',LD='#FFD5CE',DS='#9B1C14',DG='#D9702B',DN='#93420B',TT='#A3195B';
 const X=['','#8A5A00','#8F3A0E','#1B6B45','#14606B','#4A3FA0','#2D4A9E','#4B5563'],BG=['','#FFF6DC','#FDEADB','#E2F3E8','#E0F1F1','#ECEAFB','#E6ECFB','#EEF1F2'],TC=['','Người canh vòi','Mở hé','Đóng mở','Giữ và dư','Đẩy vôn lên','Chọn và hỏng','Ôn và đi sâu'];
-// HAI CÁCH (V2) và BỐN NGƯỜI PHỤ (V4): dải viên ở góc phải trên, k là thứ đang học, 9 là tất cả
+// HAI CÁCH (V2) và VAN VÀ BA NGƯỜI PHỤ (V4): dải viên ở góc phải trên, k là thứ đang học, 9 là tất cả
 const F2=['#FFB08F','#93DDB0'],N2=['CÁCH 1 · MỞ HÉ','CÁCH 2 · ĐÓNG MỞ'],F4=[Y,'#F2A06B','#9FE3DC','#BFD7FF'],N4=['VAN','BÁNH XE','CỬA VÒNG','BÌNH CHỨA'];
 const D=(x,y,w,h,t,z=36,c=I)=>T(x,y,w,h,t,z,c,{b:1,c:1}),Z=(x,y,w,h,t,z=36,c=I)=>T(x,y,w,h,t,z,c,{b:1}),V=(x,y,w,h,f)=>R(x,y,w,h,f,{s:0,r:0}),O=(x,y,r,f)=>E(x-r,y-r,2*r,2*r,f,{s:0});
 const Q=(n,c,k,t,s,f)=>S('PAGE',n,k?DK:BG[c],'CHƯƠNG '+c+' · '+TC[c],X[c],t,s||'',f?'Nguồn: '+f:'',{k});
@@ -32,12 +32,12 @@ const MA=(x,y,w,k)=>{R(x,y,w,.9*w,'#4E9A7A',{r:.1*w,sh:6});R(x+.12*w,y+.12*w,.76
 // VA van (o: 0 khóa, 1 mở toang, số lẻ là mở hé), BH bình chứa (l: mức nước), DH đồng hồ vôn, C3 chip ba chân, CX cửa vòng trên ống đứng
 const VA=(x,y,h,o)=>{const d=h*.95*o;R(x-15,y-h/2-d-22,30,h+26,o==1?U:o?OM:DO,{r:6,w:5});L(x-38,y-h/2-d-28,x+38,y-h/2-d-28,XA,13)};
 const BH=(x,y,w,h,l)=>{V(x,y,w,h,W);V(x,y+h*(1-l),w,h*l,NU);PL([x,y-14,x,y+h,x+w,y+h,x+w,y-14],I,9)};
-const DH=(x,y,r,t,c=U)=>{E(x-r,y-r,2*r,2*r,W,{w:r*.12});A(x,y,r*.7,200,340,GY,r*.14);L(x,y,x+r*.3,y-r*.55,c,r*.1);O(x,y,r*.12,I);D(x-r,y+r*.1,2*r,r*.7,t,r*.5,c)};
-const C3=(x,y,s,t='7805')=>{for(const i of[-1,0,1])R(x+i*40*s-9*s,y+50*s,18*s,120*s,GY,{r:2,w:4*s});R(x-72*s,y-130*s,144*s,80*s,'#AAB6BB',{r:6*s,w:5*s});E(x-19*s,y-112*s,38*s,38*s,W,{w:4*s});R(x-72*s,y-60*s,144*s,116*s,DE,{r:6*s,w:5*s});D(x-72*s,y-50*s,144*s,90*s,t,42*s,W)};
-const tok=(x,y,k)=>{L(x-60,y,x+60,y,NU,16);R(x-7,y-22,14,30,k?Y:DG,{r:3,w:3,s:k?W:I});DH(x+40,y-8,20,'')};
+const DH=(x,y,r,t,c=U)=>{E(x-r,y-r,2*r,2*r,W,{w:r*.12});A(x,y,r*.7,200,340,GY,r*.14);L(x,y,x+r*.3,y-r*.55,c,r*.1);O(x,y,r*.12,I);if(t)D(x-r,y+r*.1,2*r,r*.7,t,r*.5,c)};
+const C3=(x,y,s,t='7805')=>{for(const i of[-1,0,1])R(x+i*40*s-9*s,y+50*s,18*s,120*s,GY,{r:2,w:4*s});R(x-72*s,y-130*s,144*s,80*s,'#AAB6BB',{r:6*s,w:5*s});E(x-19*s,y-112*s,38*s,38*s,W,{w:4*s});R(x-72*s,y-60*s,144*s,116*s,DE,{r:6*s,w:5*s});if(t)D(x-72*s,y-50*s,144*s,90*s,t,42*s,W)};
+const tok=(x,y,k)=>{x=156+(x-116)*.85;L(x-60,y,x+60,y,NU,16);R(x-7,y-22,14,30,k?Y:DG,{r:3,w:3,s:k?W:I});DH(x+40,y-8,20,'')};
 // CX cửa vòng trong ống đứng (bản lề trái, o: mở lên), VG van ngang trong ống đứng (o: kéo ra), HV cả mạch hạ áp kiểu nước (i: 0 van mở, 1 van khóa), TV cả mạch tăng áp (i: 0 lấy đà, 1 bật lên)
 const CX=(x,y,w,o)=>{const e=o?x+w*.18:x+w/2,f=o?y-w*.72:y;V(x+w/2-16,y+4,16,16,I);L(x-w/2,y,e,f,I,24);L(x-w/2,y,e,f,F4[2],14);O(x-w/2,y,11,I)};
 const VG=(x,y,w,o)=>{const a=x-w/2-12+(o?w*.95:0);R(a,y-15,w+24,30,o?U:DO,{r:6,w:5});L(a+w+30,y-34,a+w+30,y+34,XA,13)};
-const HV=(x,y,i)=>{ON([x,y,x+150,y],90,i?GY:NU);ON([[x+170,y,x+660,y],[x+270,y,x+270,y+230]],90);if(!i)V(x+231,y+150,78,105,GY);BH(x+180,y+240,180,80,.8);D(x+190,y+262,160,50,'0 V',34);VA(x+150,y,90,i?0:1);VT(x+45,y,'12 V',38);CX(x+270,y+140,84,i);WH(x+460,y,96,i?25:0);BH(x+640,y-75,170,160,.8);
+const HV=(x,y,i)=>{ON([[x,y,x+660,y],[x+270,y,x+270,y+200]],90);if(i){O(x,y,45,GY);V(x,y-45,150,90,GY)}else V(x+231,y+150,78,75,GY);BH(x+180,y+210,180,80,.8);D(x+190,y+232,160,50,'0 V',34);VA(x+150,y,90,i?0:1);VT(x+45,y,'12 V',38);CX(x+270,y+140,84,i);WH(x+460,y,96,i?25:0);BH(x+640,y-75,140,160,.8);
 i?(AR(x+270,y+110,x+270,y+20,BL,16),AR(x+562,y,x+625,y,BL,16)):(AR(x+205,y,x+340,y,BL,16),AR(x+562,y,x+625,y,BL,16))};
-const TV=(x,y,i,a='1,5 V',b='3,4 V')=>{ON([[x,y,x+500,y],[x+380,y,x+380,y+210]],90);if(i)V(x+341,y+150,78,90,GY);BH(x+290,y+230,180,70,.8);D(x+300,y+248,160,46,'0 V',32);ON([x+540,y,x+650,y,x+650,y-120,x+740,y-120],60,i?NU:GY);DR(x+545,y,84,i?60:0,1,F4[2],12);VT(x+55,y,a,36);WH(x+220,y,92,i?25:0);BH(x+700,y-185,140,150,.8);VT(x+770,y+10,b,36,U);VG(x+380,y+140,84,!i);i?AR(x+325,y-3,x+450,y-3,BL,16):AR(x+380,y+10,x+380,y+205,BL,16)};
+const TV=(x,y,i,a='1,5 V',b='3,4 V')=>{ON([x+455,y,x+600,y,x+600,y-100,x+690,y-100],60,i?NU:GY);ON([[x,y,x+455,y],[x+350,y,x+350,y+200]],90);if(i)V(x+311,y+150,78,75,GY);BH(x+260,y+210,180,70,.8);D(x+270,y+228,160,46,'0 V',32);DR(x+535,y,68,i?60:0,1,F4[2],12);VT(x+55,y,a,36);WH(x+205,y,88,i?25:0);BH(x+650,y-165,120,130,.8);VT(x+712,y+8,b,32,U);VG(x+350,y+140,84,!i);i?AR(x+305,y-3,x+450,y-3,BL,16):AR(x+350,y+10,x+350,y+195,BL,16)};

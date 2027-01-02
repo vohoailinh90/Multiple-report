@@ -1,10 +1,10 @@
 ---
 id: P07
-title: IC nguồn: 12 vôn thành 5 vôn mà không phí điện
+title: IC nguồn: 12 vôn thành 5 vôn mà ít phí điện
 topic: ky-thuat
 date: 2027-01-02
 ---
-# IC nguồn: 12 vôn thành 5 vôn mà không phí điện
+# IC nguồn: 12 vôn thành 5 vôn mà ít phí điện
 
 ## Tóm tắt
 
@@ -16,7 +16,7 @@ Mười phút sau, Minh sờ thử con chip, rồi rụt tay lại. Bỏng rát.
 
 "Cùng một việc, sao của cháu nóng thế hả bác?"
 
-"Vì con của cháu đang **nướng** điện. Bo ăn một phần, nó nướng hơn một phần."
+"Vì con của cháu đang **nướng** điện. Nó nướng mất còn nhiều hơn phần bo ăn."
 
 Con chip chuyên giữ cho vôn ra đứng yên gọi là **IC nguồn**. Hãy tưởng tượng trong nó có một **người canh vòi nước**: mắt nhìn đồng hồ phía sau vòi, tay giữ vòi. Nước vào mạnh, nước ra phải vừa. Người ấy có hai cách:
 
@@ -47,7 +47,7 @@ Kiểu chip này tên là **ổn áp tuyến tính**.
 
 Nhiệt bằng số vôn bị mất nhân với dòng điện.
 
-Lúc bận nhất, phần 5 V của máy ăn **0,2 A** (bài P04). Ta tính:
+Lúc bận nhất, bo ăn **0,2 A** (bài P04). Ta tính:
 
 - Bo nhận được: 5 V × 0,2 A = **1 W**.
 - Con chip nướng mất: 7 V × 0,2 A = **1,4 W**.
@@ -58,11 +58,11 @@ Phần điện được dùng thật gọi là **hiệu suất**. Ở đây lấ
 
 | Bo ăn | Chip nướng | Trong lõi nóng hơn phòng |
 |---|---|---|
-| 0,01 A | 0,07 W | 4 °C, chẳng thấy gì |
+| 0,01 A | 0,07 W | Vài °C, chẳng thấy gì |
 | 0,2 A | 1,4 W | Khoảng 76 °C, **bỏng tay** |
 | 0,35 A | 2,45 W | Khoảng 132 °C, chip **tự ngắt** |
 
-*Số ước tính cho con chip để trần, không gắn nhôm [S3].*
+*Số ước tính cho con 7805 to như trong hình, để trần, không gắn nhôm [S3]. Chưa kể phần chip tự ăn, chừng 0,07 W.*
 
 Phòng 30 °C thì con chip của Minh nóng hơn 100 °C ở trong lõi.
 
@@ -81,7 +81,7 @@ Thế thì đừng bao giờ mở hé. Chỉ mở toang hoặc khóa chặt, đ�
 
 Đó là **mạch hạ áp** ta đã gặp ở bài P04. Con chip trong máy của bà tên là **LM2596**. Nó đóng mở 150 nghìn lần mỗi giây [S4].
 
-Đỡ phí bao nhiêu? Ta tính với hiệu suất 80%. Hãng ghi con số ấy cho lúc tải nặng, 3 A [S4]. Tải nhẹ như máy này thì có thể lệch đi ít nhiều.
+Đỡ phí bao nhiêu? Ta tính với hiệu suất 80%. Hãng đo con số ấy lúc tải nặng [S4], máy này có thể lệch ít nhiều.
 
 | | Mở hé (7805) | Đóng mở (LM2596) |
 |---|---|---|
@@ -91,14 +91,13 @@ Thế thì đừng bao giờ mở hé. Chỉ mở toang hoặc khóa chặt, đ�
 
 **Lấy vào 0,1 A mà cho ra 0,2 A. Có phải nó sinh thêm điện không?** Không. Vôn giảm xuống thì dòng tăng lên, giống biến áp ở bài P04. Nhân hai số với nhau, phần ra vẫn ít hơn phần vào.
 
-## Bốn người phụ
+## Van và ba người phụ
 
-Cách hai có một cái khó: nước ra giật cục. Bo mạch cần 5 V đều, nên phải có một đội bốn người:
+Cách hai có một cái khó: nước ra giật cục. Bo mạch lại cần 5 V đều. Cái van nằm sẵn trong con chip, nhưng nó cần thêm **ba người phụ** đứng ngoài:
 
-1. **Van:** đóng và mở. Nó nằm sẵn trong con chip.
-2. **Bánh xe nặng:** cuộn cảm (bài P04). Nó có đà, giữ cho dòng chảy êm.
-3. **Cửa vòng:** đi-ốt (bài P05). Van khóa thì cửa này mở, cho dòng đi tiếp.
-4. **Bình chứa:** tụ điện (bài P03). Nó san nốt phần còn gợn.
+1. **Bánh xe nặng:** cuộn cảm (bài P04). Nó có đà, giữ cho dòng chảy êm.
+2. **Cửa vòng:** đi-ốt (bài P05). Van khóa thì cửa này mở, cho dòng đi tiếp.
+3. **Bình chứa:** tụ điện (bài P03). Nó san nốt phần còn gợn.
 
 ![Van mở: nước từ nguồn đẩy bánh xe và vào bình. Van khóa: bánh xe còn đà, kéo nước qua cửa vòng](images/bon-nguoi-phu.png)
 
@@ -113,14 +112,15 @@ Nhờ nhịp thứ hai mà dòng ra nhiều hơn dòng vào: nguồn được ng
 
 | Người phụ | Trị số | Vì sao | Bỏ đi thì sao |
 |---|---|---|---|
-| Cuộn cảm | 100 µH, 3 A | Vừa đủ nặng để dòng chảy êm | 12 V ập thẳng vào bo |
-| Đi-ốt | 1N5822, Schottky 3 A | Đóng mở kịp, ít hụt vôn | Van khóa là vôn vọt, hỏng chip |
-| Tụ phía ra | 1.000 µF | Lo luôn lúc nguồn hụt | Vôn ra giật cục |
-| Tụ phía vào | 470 µF, chịu 25 V | Chịu gấp đôi 12 V, dư cho cú vọt lúc cắm | Vôn vào giật, chip chạy lỗi |
+| Bánh xe: cuộn cảm | 100 µH, 3 A | Vừa đủ nặng để dòng chảy êm | Thay bằng dây thì 12 V đập vào bo |
+| Cửa vòng: đi-ốt | 1N5822, 3 A | Đóng mở kịp, ít hụt vôn | Van khóa là vôn vọt, hỏng chip |
+| Bình chứa: tụ điện | 820 µF, loại ESR thấp | Lớn nhất mà hãng cho phép [S4], gánh được lúc cục nguồn chớp tắt | Vôn ra giật cục |
+
+"ESR thấp" nghĩa là bên trong tụ ít cản điện. Loại này làm riêng cho mạch đóng mở.
 
 ![Ba mạch nguồn bán sẵn: thấy rõ chip, cuộn cảm, đi-ốt và các tụ lon](images/mach-ban-san.jpg)
 
-*Mạch nguồn bán sẵn. Tấm trên cùng dùng LM2596: cục vuông đen là cuộn cảm, miếng đen ghi SS34 là đi-ốt, hai lon bạc là tụ. Ảnh: Matthew Berardi, CC BY-SA 4.0 [S5].*
+*Mạch nguồn bán sẵn. Tấm trên cùng dùng LM2596: cục đen vuông to nhất là cuộn cảm, miếng đen ghi SS34 là đi-ốt, hai lon bạc là tụ. Trị số trên tấm này khác với bảng trên. Ảnh: Matthew Berardi, CC BY-SA 4.0 [S5].*
 
 ## Giữ đúng 5 vôn
 
@@ -130,6 +130,8 @@ Nhờ người canh. Từ đầu ra có một sợi dây nối ngược về con
 
 - Vôn ra vừa chớm tụt: mở **lâu hơn** một chút.
 - Vôn ra vừa chớm cao: mở **ngắn hơn** một chút.
+
+Vòng đo rồi sửa ấy gọi là **phản hồi**.
 
 ![Vòng canh: đo vôn ra, so với mốc, sửa thời gian mở van, rồi lại đo](images/nguoi-canh.png)
 
@@ -147,20 +149,22 @@ Bo bất ngờ ăn mạnh thì sao? Người canh cần một thoáng mới kị
 
 ## Phải dư bao nhiêu vôn
 
-Người canh chỉ biết làm nước **yếu đi**. Vì thế phía trước phải dư hơn phía sau một khoảng, nếu không thì mở hết cỡ vẫn thiếu. Khoảng ấy gọi là **khoảng chênh tối thiểu**.
+Người canh chỉ biết làm nước **yếu đi**. Nên phía trước phải cao hơn phía sau một khoảng. Thiếu khoảng ấy, mở hết cỡ vẫn không đủ. Khoảng ấy gọi là **khoảng chênh tối thiểu**.
 
-Trên bo có con cảm biến nhiệt chỉ chịu tới 3,6 V [S6]. Cắm vào 5 V là hỏng. Phải làm thêm một đường **3,3 V**, lấy từ đường 5 V. Như vậy chỉ dư 5 − 3,3 = **1,7 V**.
+Trên bo có con cảm biến nhiệt chỉ chịu tới 3,6 V [S6]. Cắm vào 5 V là có thể hỏng. Phải làm thêm một đường **3,3 V**, lấy từ đường 5 V. Như vậy chỉ dư 5 − 3,3 = **1,7 V**.
 
 | Kiểu chip | Cần dư | Có 1,7 V thì sao |
 |---|---|---|
-| Kiểu cũ như 7805 | Khoảng 2 V [S3] | Thiếu, không giữ nổi 3,3 V |
+| Kiểu cũ như 7805 | Khoảng 2 V khi ăn nặng [S3] | Sát quá, **không chắc** giữ nổi 3,3 V |
 | LM1117 | Khoảng 1,2 V [S7] | **Đủ** |
 
 Ông thợ chọn **LM1117**.
 
 "Con này cũng mở hé mà bác. Không sợ nóng à?" Minh hỏi.
 
-Không. Cảm biến ăn rất ít. Cứ tính rộng cả đường ấy là 0,01 A, thì nhiệt chỉ 1,7 V × 0,01 A = 0,017 W. Dùng cách hai ở đây lại phải thêm cuộn cảm, đi-ốt, tốn tiền mà chẳng lợi gì.
+Không. Cảm biến ăn rất ít. Cứ tính rộng cả đường ấy là 0,01 A, phần vôn bỏ đi chỉ thành 1,7 V × 0,01 A = 0,017 W. Cộng phần chip tự ăn cũng chưa tới 0,07 W [S7]. Dùng cách hai ở đây lại phải thêm cuộn cảm, đi-ốt, tốn tiền mà chẳng lợi gì.
+
+Mạch đóng mở cũng cần dư vôn. Con LM2596 loại 5 V cần vào từ 7 V trở lên [S4].
 
 ## Đẩy vôn lên cao hơn
 
@@ -185,9 +189,9 @@ Mạch này tên là **mạch tăng áp**. Nó vẫn dùng van, bánh xe, cửa,
 
 1. **Vôn ra cao hơn vôn vào?** Dùng mạch tăng áp.
 2. **Mở hé thì nóng bao nhiêu?** Lấy số vôn phải bỏ nhân với dòng. Dưới khoảng **0,5 W** thì cứ mở hé cho gọn. Trên mức ấy thì đóng mở.
-3. **Có đủ khoảng dư không?** Chọn con chip có khoảng chênh tối thiểu nhỏ hơn số vôn đang dư.
+3. **Nếu mở hé, có đủ khoảng dư không?** Chọn con chip cần ít hơn số vôn đang dư.
 
-Mốc 0,5 W do bài này chọn: con 7805 để trần khi ấy nóng hơn phòng khoảng 27 °C.
+Mốc 0,5 W do bài này chọn: con 7805 to, để trần, khi ấy nóng hơn phòng khoảng 27 °C. Chip nhỏ dán trên bo thoát nhiệt kém hơn nhiều, nên phải lấy mốc thấp hơn.
 
 | Việc | Nhiệt nếu mở hé | Chọn |
 |---|---|---|
@@ -198,7 +202,7 @@ Mốc 0,5 W do bài này chọn: con 7805 để trần khi ấy nóng hơn phòn
 
 Máy của bà dùng **cả hai**: đóng mở trước để bỏ bớt 7 V cho mát, mở hé sau để ra 3,3 V.
 
-Mở hé còn một điểm hay: nó êm. Van đóng mở liên tục thì điện ra luôn còn hơi gợn. Chỗ cần thật êm như cảm biến, loa thì mở hé hợp hơn [S10].
+Mở hé còn một điểm hay: nó êm. Van đóng mở liên tục thì điện ra luôn còn hơi gợn. Chỗ cần thật êm như cảm biến, loa thì mở hé hợp hơn [S12].
 
 ## Khi đường 5 vôn hỏng
 
@@ -211,7 +215,7 @@ Còn lại, lấy đồng hồ đo vôn ở hai chỗ, trước và sau IC ngu�
 | 0 V | 0 V | Điện chưa tới: xem cửa vào (bài P06) |
 | 12 V | 5 V | Khối nguồn tốt, tìm chỗ khác |
 | 12 V | Gần 0 V | Phía sau bị chập, hoặc chip đã ngắt hay hỏng |
-| 12 V | **Gần 12 V** | Van đã chập. **Rút điện ngay** |
+| 12 V | **Gần 12 V** | Van chập, đứt dây đo ngược, hoặc ốc vặn để quá cao. **Rút điện ngay** |
 
 Dòng cuối đáng sợ nhất. Van chập thì coi như một đoạn dây: 12 V đi thẳng vào những con chip chỉ chịu 5 V.
 
@@ -219,7 +223,7 @@ Dòng cuối đáng sợ nhất. Van chập thì coi như một đoạn dây: 12
 
 - IC nguồn là **người canh vòi**: nhìn vôn ra, sửa vòi, giữ cho nó đứng yên.
 - **Mở hé:** phần vôn thừa thành nhiệt. Gọn, êm, hợp khi bỏ ít vôn hoặc ăn ít dòng.
-- **Đóng mở:** không bao giờ mở hé nên mát. Cần bốn người phụ: van, bánh xe, cửa vòng, bình chứa.
+- **Đóng mở:** không bao giờ mở hé nên mát. Cần thêm ba người phụ: bánh xe, cửa vòng, bình chứa.
 - Mở hé cần **dư vôn**. Dư ít thì chọn chip cần ít.
 - Muốn vôn **cao hơn**: lấy đà rồi bật lên.
 - Không mạch nào sinh thêm điện.
@@ -239,8 +243,8 @@ Minh tháo con chip ba chân ra, lắp một tấm mạch LM2596. Lần này s�
 1. (9 − 5) × 0,1 = 0,4 W. Để trần được.
 2. Không. Chip mát hơn, nhưng phần phí vẫn thế.
 3. Bánh xe còn đà, kéo nước qua cửa vòng.
-4. Không. Chỉ dư 1 V, mà nó cần khoảng 2 V.
-5. Rút điện ngay. Van đã chập.
+4. Không. Chỉ dư 1 V, mà nó cần khoảng 2 V. LM2596 cũng không được, phải tìm chip cần ít dư hơn.
+5. Rút điện ngay. Rất có thể van đã chập.
 
 ## Đọc thêm
 
@@ -259,27 +263,29 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 
 Loại mở hé cần ít khoảng dư gọi là **LDO** (low-dropout regulator). Nhiều con LDO đời mới còn cần ít hơn LM1117.
 
-**Tính nhiệt độ của lõi.** Nhiệt độ lõi = nhiệt độ phòng + số oát × số °C cho mỗi oát. Với 7805 để trần, tờ thông số ghi 54 °C cho mỗi oát [S3]. 1,4 × 54 = 76 °C. Phòng 30 °C thì lõi khoảng 106 °C. Lõi chạm 150 °C thì chip tự ngắt [S3]. Con số 54 đổi theo cách gắn: hàn lên bo có nhiều đồng, bắt nhôm, có gió thì thấp hơn. Vì vậy đây chỉ là ước lượng.
+**Tính nhiệt độ của lõi.** Nhiệt độ lõi = nhiệt độ phòng + số oát × số °C cho mỗi oát. Với 7805 để trần, chú thích dưới bảng giới hạn của tờ thông số ghi 54 °C cho mỗi oát [S3]. 1,4 × 54 = 76 °C. Phòng 30 °C thì lõi khoảng 106 °C. Lõi chạm 150 °C thì chip tự ngắt [S3]. Con số 54 đổi theo cách gắn: hàn lên bo có nhiều đồng, bắt nhôm, có gió thì thấp hơn. Vì vậy đây chỉ là ước lượng. Ngược lại, chip nhỏ vỏ SOT-223 có thể tới 174 °C mỗi oát [S3]: chỉ 0,5 W đã nóng hơn phòng gần 90 °C.
 
 **Con chip cũng ăn một ít cho mình.** 7805 ăn tới 6 mA [S3], ở 12 V là khoảng 0,07 W. Bài đã bỏ qua. Tính cả vào thì hiệu suất còn khoảng 40%.
 
 **Trần của cách mở hé.** Dòng vào gần bằng dòng ra, nên hiệu suất không thể vượt vôn ra chia vôn vào. 12 V xuống 5 V: tối đa 42%. 5 V xuống 3,3 V: tối đa 66%.
 
-**LM2596 mất 0,25 W ở đâu?** Ở cái van, vì nó là transistor đời cũ, mở hết cỡ vẫn hụt gần 1 V. Ở đi-ốt. Ở phần con chip tự ăn, khoảng 5 mA [S4]. Chip đời mới dùng MOSFET làm van và thay luôn đi-ốt bằng một MOSFET nữa. Nhiều mạch như thế đạt trên 90% [S10].
+**LM2596 mất 0,25 W ở đâu?** Ở cái van, vì nó là transistor đời cũ, mở hết cỡ vẫn hụt khoảng 0,8 tới 1,2 V tùy dòng. Ở đi-ốt. Ở phần con chip tự ăn, khoảng 5 mA [S4]. Chip đời mới dùng MOSFET làm van và thay luôn đi-ốt bằng một MOSFET nữa. Nhiều mạch như thế đạt trên 90% [S10].
 
-**Tải rất nhẹ thì sao?** Phần con chip tự ăn vẫn còn đó. Bo ăn 0,005 A thì chỉ nhận 0,025 W, trong khi LM2596 tự ăn đã 0,06 W. Lúc ấy nó không còn hơn gì cách mở hé.
+**Tải rất nhẹ thì sao?** Phần con chip tự ăn vẫn còn đó. Bo ăn 0,005 A thì chỉ nhận 0,025 W, trong khi LM2596 tự ăn đã 0,06 W. Một con LDO loại tự ăn rất ít, cỡ vài phần triệu ampe [S1], lúc ấy lại phí ít hơn.
 
-**Thời gian mở, tính kỹ hơn.** Van hụt gần 1 V, đi-ốt hụt gần 0,4 V. Muốn ra đủ 5 V, van phải mở khoảng 46% thời gian thay vì 42%. Con chip tự làm việc này, ta không phải chỉnh.
+**Thời gian mở, tính kỹ hơn.** Giả sử van hụt 1 V, đi-ốt hụt 0,4 V. Muốn ra đủ 5 V, van phải mở khoảng 47% thời gian thay vì 42%. Con chip tự làm việc này, ta không phải chỉnh.
 
 **Điện ra còn gợn bao nhiêu?** Dòng qua cuộn lên xuống 0,2 A (bài P04). Cách tính độ dốc của dòng có trong hướng dẫn của hãng [S2]. Tụ nào cũng có một chút điện trở bên trong, gọi là **ESR**. Nếu ESR là 0,1 Ω thì vôn ra gợn khoảng 0,2 × 0,1 = 0,02 V. Chip 5 V không để ý mức ấy.
 
-**Chọn tụ phía ra.** Với LM2596, hãng khuyên phần lớn trường hợp dùng tụ hóa loại ESR thấp, 82 tới 820 µF [S4]. Máy này lấy 1.000 µF vì nó còn phải gánh lúc nguồn hụt. ESR cao thì gợn nhiều. ESR thấp quá thì người canh có thể sửa quá tay, vôn ra dao động [S4].
+**Chọn tụ phía ra.** Với LM2596, hãng khuyên phần lớn trường hợp dùng tụ hóa loại ESR thấp, 82 tới 820 µF, và dặn **không dùng lớn hơn 820 µF** [S4]. Bài P03 lấy 1.000 µF khi chưa tính tới con chip này. Nay có LM2596 thì lấy 820 µF. Nguồn hụt 5 phần nghìn giây, bo ăn 0,05 A, thì vôn còn khoảng 4,7 V, máy vẫn chạy. Lúc ăn 0,2 A thì tụt tới 1 V, khi ấy tụ không gánh nổi. ESR cao thì gợn nhiều. ESR thấp quá thì người canh có thể sửa quá tay, vôn ra dao động [S4].
 
-**Chọn tụ phía vào.** Tụ phải chịu vôn cao hơn nguồn. Hãng khuyên khoảng 1,5 lần [S4], tức 18 V, nên lấy cỡ bán sẵn kế tiếp là 25 V. Đặt sát chân chip, dây ngắn.
+**Chọn tụ phía vào: 470 µF, chịu 25 V.** Van đóng mở làm dòng vào giật cục, tụ này san bớt; thiếu nó chip chạy lỗi. Tụ phải chịu vôn cao hơn nguồn. Hãng khuyên khoảng 1,5 lần [S4], tức 18 V, nên lấy cỡ bán sẵn kế tiếp là 25 V. Cú vọt lúc cắm thì đã có van xả của bài P06 chặn. Đặt sát chân chip, dây ngắn.
+
+**7805 cũng nên có tụ nhỏ.** Thường là 0,22 µF sát chân vào và 0,1 µF ở chân ra [S3].
 
 **LM1117 kén tụ.** Nó cần tụ tantalum từ 10 µF ở đầu ra, với ESR từ 0,3 tới 22 Ω [S7]. Gắn tụ gốm, ESR gần bằng 0, có thể làm nó dao động. Loại LDO mới thường chịu được tụ gốm. Cứ đọc tờ thông số của đúng con đang cầm.
 
-**Sao không cho LM1117 hạ thẳng từ 12 V?** Nó chịu được tối đa 20 V [S7] nên không hỏng ngay. Nhưng phải bỏ 8,7 V thay vì 1,7 V, nóng gấp năm lần.
+**Sao không cho LM1117 hạ thẳng từ 12 V?** Được, hãng cho dùng tới 15 V, quá 20 V mới là hỏng [S7]. Nhưng phải bỏ 8,7 V thay vì 1,7 V, nóng gấp năm lần.
 
 **Loại chỉnh được.** Có loại LM2596 cho tự chọn vôn ra bằng hai điện trở. Mốc bên trong là 1,23 V. Vôn ra = 1,23 × (1 + R2 : R1) [S4]. Với R1 = 1 kΩ, R2 = 3,09 kΩ thì ra khoảng 5 V. Tấm mạch bán sẵn thường thay R2 bằng một ốc vặn.
 
@@ -301,6 +307,7 @@ Loại mở hé cần ít khoảng dư gọi là **LDO** (low-dropout regulator)
 - Không mở cục sạc, cục nguồn 220 V. Mạch trong bài không dùng được cho điện ổ cắm.
 - Lắp xong, **đo vôn ra trước** khi nối vào bo. Tấm mạch có ốc vặn thì vặn cho ra đúng 5 V, rồi mới nối.
 - Chip và tấm nhôm có thể bỏng tay. Rút điện, chờ nguội rồi mới sờ.
+- Miếng kim loại sau lưng chip có nối điện: ở 7805 là 0 V [S3], ở LM1117 là đầu ra [S7]. Đừng để nó chạm chỗ khác, đừng bắt hai con chung một tấm nhôm.
 - Khi đo, đừng để que chạm hai chân cạnh nhau. Chập chân vào với chân ra là 12 V sang thẳng đường 5 V.
 - Tụ hóa lắp đúng cực. Cắm ngược nguồn cũng làm hỏng IC nguồn, nên vẫn cần cửa vào của bài P06.
 - Tự ngắt là lớp đỡ cuối cùng. Đừng để chip chạy hằng ngày ở mức đó.

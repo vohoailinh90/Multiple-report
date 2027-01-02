@@ -1,4 +1,4 @@
-Q(3,1,0,'Chết thay cho cả máy','Minh, bà và ông thợ là chuyện do bài đặt ra.','');
+Q(3,1,0,'Chết thay cho cả máy','Máy bơm tưới của bà im re. Chuyện do bài đặt ra.','');
 ['Chuột cắn dây: đỏ chạm đen','Cầu chì đã đứt','Minh định quấn giấy bạc'].forEach((t,i)=>{const x=96+i*584;PN(x,222,560,560);HS(x,222,560,(i+1)+' · '+t,i==1?F4[1]:i?LD:KL,I,36)});
 L(130,420,620,420,DO,18);L(130,500,620,500,I,18);R(300,400,110,120,KL,{s:0,r:0});PL([300,420,340,436,372,462],OT,12);PL([300,500,340,484,372,460],OT,12);PL([410,420,384,440,372,462],OT,12);PL([410,500,388,482,372,460],OT,12);NV(372,400,70);MA(290,570,170,0);
 FU(968,470,1.45,1);D(690,590,540,160,'“Hỏng mỗi con này.\nNó chết thay cho cả máy.”',42,U);

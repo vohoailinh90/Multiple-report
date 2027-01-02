@@ -33,7 +33,7 @@
         "3. Minh định quấn giấy bạc: “Lần sau cháy cả nhà!”",
         "Cái ống nhỏ ấy là cầu chì. Nó không đứng gác một mình."
       ],
-      "notes": "Máy tưới của bà im re vì chuột cắn dây trong máy, lõi đồng dây đỏ chạm dây đen. Ông thợ rút ra một ống thủy tinh nhỏ, sợi dây bên trong đã đứt, rồi bảo nó chết thay cho cả máy. Minh định quấn giấy bạc quanh ống cho máy chạy tạm. Ông ngăn ngay: quấn vào thì lần sau không có gì đứt để ngắt điện nữa, dây nóng đỏ lên và có thể gây cháy. Cái ống ấy là cầu chì. Nó là một trong bốn người gác ở cửa vào của máy. Minh và ông thợ là chuyện do bài đặt ra."
+      "notes": "Máy bơm tưới của bà im re vì chuột cắn dây trong máy, lõi đồng dây đỏ chạm dây đen. Ông thợ rút ra một ống thủy tinh nhỏ, sợi dây bên trong đã đứt, rồi bảo nó chết thay cho cả máy. Minh định quấn giấy bạc quanh ống cho máy chạy tạm. Ông ngăn ngay: quấn vào thì lần sau không có gì đứt để ngắt điện nữa, dây nóng đỏ lên và có thể gây cháy. Cái ống ấy là cầu chì. Nó là một trong bốn người gác ở cửa vào của máy. Minh và ông thợ là chuyện do bài đặt ra."
     },
     {
       "title": "Bốn người gác đứng thành hàng",
@@ -165,7 +165,7 @@
       ],
       "bullets": [
         "Cứu được: dây dẫn khỏi nóng đỏ, nhà khỏi cháy",
-        "Không cứu được: người bị điện giật, con chip mỏng manh",
+        "Không cứu được: người bị điện giật, con chip khi vôn vọt",
         "Dòng hại được người nhỏ hơn nhiều so với mức đứt cầu chì"
       ],
       "notes": "Đây là chỗ hay nhầm nhất. Cầu chì sinh ra để giữ cho dây dẫn khỏi nóng đỏ và nhà khỏi cháy. Nó không phải áo giáp cho người. Dòng điện đủ làm hại người nhỏ hơn nhiều so với dòng làm đứt cầu chì, nên lúc có người bị giật, cầu chì vẫn nằm im. Nó cũng không cứu được con chip mỏng manh: chip có thể hỏng trong thời gian rất ngắn, còn sợi dây trong cầu chì phải mất thời gian mới nóng chảy. Việc giữ vôn cho chip là của van xả ở phần sau."
@@ -183,7 +183,7 @@
         "2,1 A: chở mãi, máy chạy thường",
         "4,7 A: ít nhất 1 giờ, vẫn cố chịu",
         "6,6 A: trong 2 phút, nóng chảy dần",
-        "8,7 A: 0,6 tới 10 giây, đứt rất nhanh",
+        "8,7 A: 0,6 tới 10 giây, đứt nhanh hơn hẳn",
         "Lúc chập là 10 A, hơn dòng cuối: đứt trong vòng 10 giây"
       ],
       "notes": "Con số 3,15 A in trên thân là mức cầu chì chở được lâu dài, không phải mức nó đứt. Theo tờ thông số, ở 4,7 A nó vẫn chịu ít nhất một giờ. Ở 6,6 A nó đứt trong vòng hai phút. Ở 8,7 A thì chỉ từ 0,6 tới 10 giây. Vượt càng nhiều, đứt càng nhanh. Lúc chập, cục nguồn trong bài đẩy ra 10 A, con này đứt sau một phần ba giây tới vài giây, không quá 10 giây. Hãng ghi cả mức ngắn nhất và dài nhất vì hai con cùng loại vẫn đứt nhanh chậm khác nhau."
@@ -219,7 +219,7 @@
       "bullets": [
         "Sợi dây và mối hàn; lò xo: nóng lâu thì kéo đứt",
         "Cú hút lúc khởi động cao hơn nhiều so với lúc chạy thường",
-        "Loại nhanh: đứt oan. Loại chậm: chịu được cú hút ngắn",
+        "Loại nhanh: dễ đứt oan. Loại chậm: chịu được cú hút ngắn",
         "Ghi trên nắp máy: “3,15 A, loại chậm”"
       ],
       "notes": "Lúc khởi động, bơm hút rất mạnh trong chớp mắt rồi mới về mức bình thường. Loại cầu chì nhanh có thể tưởng đó là tai nạn và đứt oan. Loại chậm được làm để bỏ qua cú hút ngắn, nhưng vẫn đứt khi dòng lớn kéo dài. Ảnh cho thấy một kiểu loại chậm: nóng lâu thì mối hàn mềm ra và lò xo kéo đứt. Con trong ảnh chỉ là 0,3 A, dùng để xem cấu tạo, không phải con của máy tưới. Khi thay, phải giữ đúng cả dòng lẫn loại, nên ông thợ dặn ghi lên nắp máy.",
@@ -247,7 +247,7 @@
         "Con chip: đo dòng rồi tự ngắt bơm",
         "Mỗi người gác một việc. Chuyện con chip ở một bài sau"
       ],
-      "notes": "Khi có sỏi kẹt trong bơm, dòng lên khoảng 5 A. Con số ấy vượt 3,15 A, nhưng chỉ hơn rưỡi một chút, nên cầu chì có thể mất vài phút, thậm chí cả giờ mới đứt. Trong lúc đó cuộn dây của bơm đã nóng cháy. Hạ cầu chì xuống thấp hơn cũng không ổn, vì nó sẽ đứt oan lúc khởi động. Cách đúng là để con chip đo dòng và tự ngắt bơm khi thấy dòng cao quá lâu. Đó là chuyện của một bài sau. Điều cần nhớ ở đây: cầu chì là để chống chập và chống cháy."
+      "notes": "Khi có sỏi kẹt trong bơm, dòng lên khoảng 5 A. Con số ấy vượt 3,15 A, nhưng chỉ hơn rưỡi một chút, nên cầu chì có thể mất vài phút, thậm chí cả giờ mới đứt. Trong lúc đó cuộn dây của bơm đã nóng cháy. Hạ cầu chì xuống thấp hơn cũng không ổn, vì nó sát mức chạy thường 2,1 A, dễ đứt oan. Cách đúng là để con chip đo dòng và tự ngắt bơm khi thấy dòng cao quá lâu. Đó là chuyện của một bài sau. Điều cần nhớ ở đây: cầu chì là để chống chập và chống cháy."
     },
     {
       "title": "Cửa có tay kéo, không có lò xo",
@@ -314,7 +314,7 @@
         "12 V: van đứng yên",
         "Xả xong thì đóng lại, máy chạy tiếp như thường"
       ],
-      "notes": "Van xả tên là TVS, họ hàng của con Zener ở bài P05. Nó nối từ đường 12 V xuống 0 V và bình thường thì đóng. Đường xám là cú vọt khi không có van: lên gần 24 V, sát mép con tụ chỉ chịu 25 V. Gặp cú mạnh hơn là vượt. Đường xanh là khi có van: vôn vừa vượt quá thì van mở, xả phần thừa, cái đỉnh bị cắt. Mức chặn cao nhất theo tờ thông số là 21,5 V. Xả xong van tự đóng, máy chạy tiếp, không phải thay gì. Hình vẽ chỉ để thấy ý, không phải số đo."
+      "notes": "Van xả tên là TVS, họ hàng của con Zener ở bài P05. Nó nối từ đường 12 V xuống 0 V và bình thường thì đóng. Trước khi cắm phích, vôn trong máy là 0 V. Đường xám là cú vọt khi không có van: lên gần 24 V, sát mép con tụ chỉ chịu 25 V. Gặp cú mạnh hơn là vượt. Đường xanh là khi có van: vôn vừa vượt quá thì van mở, xả phần thừa, cái đỉnh bị cắt. Mức chặn cao nhất theo tờ thông số là 21,5 V. Xả xong van tự đóng, máy chạy tiếp, không phải thay gì. Hình vẽ chỉ để thấy ý, không phải số đo."
     },
     {
       "title": "Vì sao chọn TVS loại 13 V?",
@@ -331,7 +331,7 @@
         "Loại 30 V: trên 33 V mới xả, tụ 25 V đã lãnh đủ",
         "Con yếu nhất phía sau quyết định: ở đây là tụ chịu 25 V"
       ],
-      "notes": "Van xả phải làm đúng hai điều: đứng yên khi vôn là 12 V bình thường, và chặn được trước mức 25 V của con tụ phía sau. Loại 5 V bắt đầu xả từ khoảng 6,4 V, nên coi điện thường ngày là tai nạn, xả mãi tới khi cháy và kéo cầu chì đứt theo. Loại 30 V phải trên 33 V mới bắt đầu xả, lúc ấy con tụ đã chịu quá mức. Loại 13 V nằm đúng khe giữa: bắt đầu xả trong khoảng 14,4 tới 15,9 V, và chặn không quá 21,5 V. Nguyên tắc chung là nhìn con yếu nhất phía sau."
+      "notes": "Van xả phải làm đúng hai điều: đứng yên khi vôn là 12 V bình thường, và chặn được trước mức 25 V của con tụ phía sau. Loại 5 V bắt đầu xả từ khoảng 6,4 V, nên coi điện thường ngày là tai nạn, xả mãi tới khi cháy và kéo cầu chì đứt theo. Loại 30 V phải trên 33 V mới bắt đầu xả, lúc ấy con tụ đã chịu quá mức. Loại 13 V nằm đúng khe giữa: bắt đầu xả trong khoảng 14,4 tới 15,9 V, và chặn không quá 21,5 V, tính ở cú xung 27,9 A theo tờ thông số. Nguyên tắc chung là nhìn con yếu nhất phía sau."
     },
     {
       "title": "Van xả chỉ nuốt cú vọt ngắn",

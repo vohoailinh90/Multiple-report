@@ -22,7 +22,7 @@ Con ấy tên là **tụ điện**. Nó làm được bốn việc:
 
 1. **Gánh lúc nguồn tụt:** giữ cho bo mạch khỏi tắt.
 2. **Nuôi chip:** đưa điện tới chip thật nhanh.
-3. **Hẹn giờ:** làm chậm lại một chút, để nút bấm không báo sai.
+3. **Hẹn giờ:** làm chậm lại một chút xíu, để nút bấm không báo sai.
 4. **Chặn điện đứng yên:** chỉ cho phần rung động đi qua.
 
 Cả bốn việc đều từ một thứ mà ra: tụ biết **chứa** điện rồi **trả** lại.
@@ -35,7 +35,7 @@ Tụ điện là hai tấm kim loại nằm sát nhau, ở giữa có một lớ
 
 Nhớ lại vòng nước ở bài P01: điện là nước, dây là ống, nguồn là cái bơm. Tụ điện giống một **màng cao su chắn ngang ống** [S2].
 
-- Đẩy nước vào một bên, màng căng ra. Nước bị giữ ở đó.
+- Đẩy nước vào một bên, màng căng ra và giữ nước ở đó. Nước bên kia bị dồn đi.
 - Thôi đẩy, màng co lại. Nó đẩy nước trở ra.
 - Không giọt nào chui qua được màng.
 
@@ -58,11 +58,9 @@ Màng cao su lúc còn chùng thì dễ đẩy. Càng căng, nó càng đẩy ng
 
 Ta thử với một mạch nhỏ. Nguồn 5 V, một điện trở **10 kΩ**, rồi tới một con tụ **100 nF**. Điện trở là đoạn ống hẹp của bài P02. Ống càng hẹp, tụ càng lâu đầy.
 
-Muốn biết nhanh hay chậm, nhân số ôm với số fara:
+Muốn biết nhanh hay chậm, nhân số ôm với số fara. Với hai con này, kết quả là **1 phần nghìn giây**. Phép tính đủ số 0 nằm ở `Đọc thêm`.
 
-10 kΩ × 100 nF = **1 phần nghìn giây**.
-
-Con số ấy gọi là **thời hằng**. Sau một thời hằng, tụ đầy khoảng 63% [S4]. Bảng dưới cho thấy các lần sau.
+Con số ấy gọi là **thời hằng**. Sau một thời hằng, tụ đầy hơn nửa, khoảng 63% [S4]. Bạn không cần nhớ số này.
 
 | Đã qua | Tụ đầy được | Điện áp hai đầu tụ |
 |---|---|---|
@@ -83,9 +81,11 @@ Máy bơm lúc bắt đầu quay cần rất nhiều điện. Nó kéo nguồn 1
 
 Chip trên bo này cần ít nhất 4,5 V để chạy đúng [S7]. Hụt dưới mức ấy, nó có thể chạy sai. Hụt sâu nữa, nó khởi động lại. Tật lạ của máy tưới là từ đây.
 
-Ông thợ gắn tụ vào đường 5 V, đầu kia nối xuống 0 V. Nguồn khỏe, tụ nằm chờ, luôn đầy 5 V. Nguồn hụt, tụ trả điện cho bo mạch.
+Ông thợ gắn tụ vào đường 5 V, đầu kia nối xuống 0 V. Lần này màng cao su nằm ở một **nhánh rẽ** bên cạnh ống chính. Nước vẫn chảy thẳng tới bo mạch.
 
-**Vì sao ông chọn 1.000 µF?** Bo mạch ăn 0,05 A. Trong 5 phần nghìn giây ấy, tụ càng nhỏ thì vôn tụt càng nhiều:
+Nguồn khỏe, tụ nằm chờ, luôn đầy 5 V. Nguồn hụt, tụ trả điện cho bo mạch.
+
+**Vì sao ông chọn 1.000 µF?** Bo mạch ăn 0,05 A. Trong 5 phần nghìn giây ấy, tụ lớn gấp mười thì vôn tụt ít đi mười lần:
 
 | Con tụ | Tụt mất | Còn lại | Bo mạch |
 |---|---|---|---|
@@ -106,7 +106,7 @@ Nguồn ở xa, dây dài, điện tới không kịp [S3]. Vôn ở chân chip 
 
 Con tụ đứng ngay cạnh thì kịp. Nó đưa ngụm điện ấy trước. Sau đó nguồn từ từ nạp lại cho nó.
 
-**Vì sao là 100 nF?** Vì nó vừa đủ cho một ngụm. Trong ví dụ của bài, một ngụm làm con 1 nF tụt tới 2 V, còn con 100 nF chỉ tụt 0,02 V. Cạnh mỗi chip, người ta quen đặt con 100 nF, cũng viết là 0,1 µF [S1].
+**Vì sao là 100 nF?** Vì nó vừa đủ cho một ngụm. Con 1 nF nhỏ quá, một ngụm làm nó tụt mất 2 V. Con 100 nF chỉ tụt mất 0,02 V. Cạnh mỗi chip, người ta quen đặt con 100 nF, cũng viết là 0,1 µF [S1].
 
 **Sao không dùng luôn con 1.000 µF?** Con to trả điện chậm hơn. Con 100 nF trả nhanh nhưng mau cạn. Con to gánh được **lâu**, con nhỏ đưa điện **nhanh**. Ông thợ gắn cả hai là vì thế.
 
@@ -116,24 +116,23 @@ Con nhỏ phải đứng sát chân chip, càng gần càng tốt [S3].
 
 ## Hẹn giờ cho nút bấm
 
-Việc thứ ba: tụ đầy từ từ, nên nó làm chậm lại được.
+Việc thứ ba: tụ đầy từ từ, nên nó đếm được những khoảng rất ngắn. Nó không giữ giờ tưới đâu, chip lo việc đó.
 
-Bài P02 có nút "tưới ngay". Một con 10 kΩ giữ chân nghe, tức chân của bo mạch nối với nút, ở 5 V. Bấm nút thì chân nghe về 0 V.
+Bài P02 có nút "tưới ngay". Bo mạch nghe nút ấy qua một cái chân, gọi là **chân nghe**. Lúc chưa bấm, con 10 kΩ giữ chân ấy ở 5 V. Bấm nút thì nó về 0 V.
 
 Nhưng hai lá kim loại trong nút **nảy** như quả bóng trước khi nằm yên [S10]. Chúng chạm, hở, chạm, hở, rất nhanh. Minh bấm một lần, bo mạch tưởng bấm ba lần.
 
-Ông thợ gắn một con **100 nF** từ chân nghe xuống 0 V. Bấm thì tụ xả thẳng xuống 0 V, không qua điện trở, nên cạn ngay. Nút nảy hở, tụ phải nạp qua con 10 kΩ, nên rất chậm. Chưa kịp đầy, nút đã chạm lại. Chân nghe vẫn thấp: bo mạch chỉ đếm một lần.
+Ông thợ gắn thêm con tụ thứ ba, từ chân nghe xuống 0 V:
+
+- **Nút chạm:** tụ cạn ngay, vì không có gì cản.
+- **Nút nảy hở:** tụ đầy lại rất chậm, vì điện phải qua ống hẹp 10 kΩ.
+- **Nút chạm lại:** tụ chưa kịp đầy đã cạn.
+
+Chân nghe lúc nào cũng thấp, nên bo mạch chỉ đếm một lần.
 
 ![Không có tụ, một lần bấm thành ba lần. Có tụ 100 nF, chân nghe xuống thấp một lần duy nhất](images/loc-nay.png)
 
-**Vì sao là 100 nF?** Con 10 kΩ đã có sẵn. Giả sử mỗi lần nảy hở 0,1 phần nghìn giây. Ta cần thời hằng dài hơn hẳn thế:
-
-| Con tụ | Thời hằng | Kết quả |
-|---|---|---|
-| 1 nF | 0,01 phần nghìn giây | Đầy ngay, không lọc được |
-| **100 nF** | 1 phần nghìn giây | Mới lên 0,5 V, vẫn tính là đang bấm |
-
-Lớn quá cũng dở: nhả tay rồi mà máy vẫn tưởng đang bấm.
+**Vì sao con thứ ba cũng 100 nF?** Con 10 kΩ đã có sẵn. Đi với nó, con 100 nF đầy chậm hơn hẳn một lần nảy. Con 1 nF đầy quá nhanh, không lọc được. Con to quá cũng dở: nhả tay rồi mà máy vẫn tưởng đang bấm.
 
 ## Chặn điện đứng yên
 
@@ -152,7 +151,7 @@ Không giọt nước nào chui qua màng. Chỉ có **cái rung** được truy
 
 **Dùng vào đâu?** Minh muốn máy kêu "bíp" khi tưới xong. Tiếng bíp là điện áp lên xuống liên tục, từ 1 V tới 4 V. Nó có hai phần: **đứng yên** ở 2,5 V, và **rung** lên xuống 1,5 V.
 
-Loa chỉ kêu nhờ phần rung. Phần đứng yên không thành tiếng, chỉ làm loa nóng lên. Đặt một con tụ trước loa: 2,5 V bị giữ lại, tiếng bíp vẫn qua.
+Loa chỉ kêu nhờ phần rung. Phần đứng yên không thành tiếng, chỉ làm loa nóng lên. Đặt con tụ thứ tư ngay trước loa, chắn ngang đường đi: 2,5 V bị giữ lại, tiếng bíp vẫn qua.
 
 ## Chọn một con tụ
 
@@ -226,7 +225,7 @@ Màng cao su đã căng thì cứ căng, cho tới khi có đường cho nước
 - **Nuôi chip:** con nhỏ đứng sát chân chip, vì phải thật nhanh.
 - **Hẹn giờ:** tụ đầy từ từ, nên một lần bấm chỉ tính là một lần.
 - **Chặn điện đứng yên:** chỉ cái rung được truyền sang.
-- Tụ hóa có chiều, và già đi vì khô.
+- Tụ hóa lắp ngược có thể nổ, và yếu dần vì khô.
 
 Máy tưới của bà giờ chạy êm, không quên giờ nữa. Nếu chỉ nhớ một câu, hãy nhớ: **tụ chứa điện rồi trả lại, nên rút phích rồi nó vẫn có thể còn điện**.
 
@@ -265,6 +264,14 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 **Con 100 nF gánh bo mạch được bao lâu?** Nó cạn 5 V sau 5 × 0,0000001 : 0,05 = 0,00001 giây. Nguồn hụt dài gấp 500 lần thế, nên phải có con to.
 
 **Vì sao máy bơm không hút cạn con 1.000 µF?** Ở đây tụ nằm bên đường 5 V, sau mạch hạ áp. Máy bơm lấy điện ở đường 12 V. Mạch hạ áp là chuyện của bài P07.
+
+**Chọn tụ lọc nảy.** Giả sử mỗi lần nảy hở 0,1 phần nghìn giây, điện trở là 10 kΩ:
+
+| Con tụ | Thời hằng | Kết quả |
+|---|---|---|
+| 1 nF | 0,01 phần nghìn giây | Đầy ngay, không lọc được |
+| 100 nF | 1 phần nghìn giây | Mới lên 0,5 V, vẫn tính là đang bấm |
+| 10 µF | 100 phần nghìn giây | Lọc được, nhưng nhả tay rồi máy vẫn chậm |
 
 **Lọc nảy cho kỹ.** Nút nảy hở 0,1 phần nghìn giây thì tụ lên khoảng 5 × 9,5% = 0,48 V. Chip trong nguồn [S7] coi dưới 1,5 V là thấp, từ 3 V là cao, khi nuôi bằng 5 V. Nút nảy lâu hơn thì cần tụ lớn hơn, hoặc đọc nút nhiều lần bằng chương trình. Người làm kỹ còn thêm một điện trở nhỏ nối tiếp với nút. Nó giữ cho dòng xả của tụ khỏi vọt cao.
 

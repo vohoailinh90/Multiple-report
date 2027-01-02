@@ -10,6 +10,7 @@ Mỗi agent trong bảng có file `.claude/agents/<tên>.md` trong repo.
 | Transistor, chip | `transistor-expert` | L19, bài chip (mã tạm CHIP trong `docs/ban-thao/giao-an-pcb.md`) |
 | Tụ điện | `capacitor-expert` | P03 |
 | Cuộn cảm, biến áp | `inductor-expert` | P04 |
+| Đi-ốt, LED, Zener, TVS | `diode-expert` | P05 |
 
 ## Khi nào làm gì
 

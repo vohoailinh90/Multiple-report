@@ -144,7 +144,7 @@
     "Đi-ốt cỡ 1 A: không kham nổi. Đi-ốt cỡ 3 A: còn dư",
     "Lúc khởi động, dòng vọt cao trong chốc lát: con 3 A chịu nổi"
    ],
-   "notes": "Số ampe ghi trên tờ thông số là dòng đi-ốt chịu được lâu dài. Máy bơm ăn 2 A, nên con 1 A bị ép gấp đôi sức, sẽ quá nóng rồi hỏng. Con 3 A chạy lâu dài còn dư. Còn lúc bơm mới khởi động thì sao? Dòng vọt cao hơn 2 A nhiều, nhưng chỉ trong chốc lát. Tờ thông số có một con số riêng cho chuyện này: con Schottky 3 A mà ông thợ dùng chịu được cú vọt rất ngắn tới 80 A. Vì vậy khi chọn phải nhìn cả hai con số, dòng lâu dài và dòng vọt ngắn.",
+   "notes": "Số ampe ghi trên tờ thông số là dòng đi-ốt chịu được lâu dài. Máy bơm ăn 2 A, nên con 1 A bị ép gấp đôi sức, sẽ quá nóng rồi hỏng. Con 3 A chạy lâu dài còn dư. Còn lúc bơm mới khởi động thì sao? Dòng vọt cao hơn 2 A nhiều, nhưng chỉ trong chốc lát. Tờ thông số có một con số riêng cho chuyện này: con Schottky 3 A mà ông thợ dùng chịu được tới 80 A, nhưng chỉ trong chừng 8 phần nghìn giây. Vì vậy khi chọn phải nhìn cả hai con số, dòng lâu dài và dòng vọt ngắn.",
    "layout": "one-big-number",
    "tone": "dark",
    "chapter": "Chặn và nắn"
@@ -459,7 +459,7 @@
     "OL cả hai chiều: đứt, cửa bịt kín",
     "OL = không qua. Rồi đổi hai que, đo lại"
    ],
-   "notes": "Trước khi đo: tắt máy, rút nguồn, chờ tụ cạn, nhấc một chân đi-ốt ra khỏi mạch, kẻo đồng hồ đo nhầm đường khác. Vặn đồng hồ sang nấc đi-ốt, có hình tam giác và gạch đứng. Que đỏ vào đầu trơn, que đen vào đầu có vạch là đo xuôi. Con thường còn tốt cho khoảng 0,5 tới 0,8 V. Đổi que lại là đo ngược, màn hình hiện OL, nghĩa là không qua. Gần 0 cả hai chiều là cửa kẹt mở. OL cả hai chiều là cửa bịt kín. Riêng LED xanh, trắng có khi hiện OL cả hai chiều dù còn tốt, vì đồng hồ không đủ sức đẩy.",
+   "notes": "Trước khi đo: tắt máy, rút nguồn, chờ tụ cạn, nhấc một chân đi-ốt ra khỏi mạch, kẻo đồng hồ đo nhầm đường khác. Vặn đồng hồ sang nấc đi-ốt, có hình tam giác và gạch đứng. Que đỏ vào đầu trơn, que đen vào đầu có vạch là đo xuôi. Con thường còn tốt cho khoảng 0,5 tới 0,8 V. Đổi que lại là đo ngược, màn hình hiện OL, nghĩa là không qua. Gần 0 cả hai chiều là cửa kẹt mở. Hai chiều cùng hiện một số thấp, chẳng hạn 0,4 V, thì cũng là chập. OL cả hai chiều là cửa bịt kín. Riêng LED xanh, trắng có khi hiện OL cả hai chiều dù còn tốt, vì đồng hồ không đủ sức đẩy.",
    "layout": "layers",
    "tone": "light",
    "chapter": "Chọn và thử"

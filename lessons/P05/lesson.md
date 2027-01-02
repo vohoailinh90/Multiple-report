@@ -219,7 +219,7 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 
 **Tên kỹ thuật.** Đầu điện đi vào là **a-nốt** (anode), đầu có vạch là **ca-tốt** (cathode) [S1]. Nắn điện còn gọi là **chỉnh lưu** (rectification). Lối vòng cho cuộn dây là **đi-ốt dập xung** (flyback diode) [S7]. Bốn đi-ốt ghép lại để nắn điện gọi là **cầu nắn** (bridge rectifier). Phần vôn hụt ở cửa là **sụt áp**, tờ thông số ghi VF. Mức vôn ngược lớn nhất ghi VRRM.
 
-**Dòng vọt lúc khởi động.** Tờ thông số có hai con số: dòng chịu lâu dài, và dòng vọt rất ngắn. Con Schottky 3 A của ông thợ chịu được cú vọt tới 80 A trong chừng 8 phần nghìn giây [S5].
+**Dòng vọt lúc khởi động.** Tờ thông số có hai con số: dòng chịu lâu dài, và dòng vọt rất ngắn. Con Schottky 3 A của ông thợ chịu được cú vọt tới 80 A, nhưng chỉ trong chừng 8 phần nghìn giây [S5]. Bơm thường khởi động lâu hơn thế, nên đừng coi 80 A là mức cho cả lúc khởi động. Dòng vọt của bơm phải thấp hơn nhiều.
 
 **0,7 V có phải con số cứng không?** Không. Dòng tăng dần rất nhanh, không có điểm mở đột ngột. Cùng một con đi-ốt thường cỡ 3 A, ở 0,1 A nó hụt gần 0,7 V, ở 10 A nó hụt khoảng 1 V [S4]. Nóng lên thì nó hụt ít đi.
 

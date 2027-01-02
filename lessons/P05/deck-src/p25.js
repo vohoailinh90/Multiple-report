@@ -1,0 +1,4 @@
+Q(25,5,0,'Chọn một con đi-ốt: ba câu hỏi','Cầm một con lên, hỏi ba điều.','[S2], [S5], [S12], [S13]');V3(9);
+M(96,222,760,322,'file_210KXJSR539E9RME6XYNNZ99TE');['khối bốn\nđi-ốt','thủy\ntinh','nhựa,\ncó vạch','lớn,\nbắt ốc'].forEach((t,i)=>D([96,300,430,590][i],552,[200,130,170,160][i],100,t,32));D(96,660,760,44,'Ảnh: Honina, CC BY-SA 3.0 [S12]',26,'#3E565A');
+R(96,720,760,212,BG[5],{sh:8});D(110,730,732,192,'Máy tưới, đường 12 V:\nSchottky 3 A, chặn 40 V',50,X[5]);
+[['Chịu bao nhiêu ampe?','lớn hơn dòng chạy lâu dài:\nbơm 2 A thì lấy 3 A'],['Chặn bao nhiêu vôn?','sức đẩy ngược lớn nhất\ncòn chịu được. Phải chừa chỗ'],['Đóng cửa nhanh không?','mạch đóng mở càng nhanh\nthì càng cần']].forEach(([a,b],i)=>{const y=222+i*240,w=928;R(896,y,w,216,F3[i],{sh:8});SO(950,y+56,i+1);Z(1000,y+14,w-120,84,a,50);Z(1000,y+98,w-120,108,b,38)});

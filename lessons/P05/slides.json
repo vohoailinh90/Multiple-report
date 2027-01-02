@@ -1,0 +1,591 @@
+{
+ "title": "Đi-ốt, LED và Zener: cho điện đi một chiều thì dùng vào đâu",
+ "subtitle": "Kỹ thuật · Bài P05",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Tóm tắt",
+   "sources": [],
+   "bullets": [
+    "Cánh cửa: cửa lò xo, vạch là đầu điện ra",
+    "Chặn và nắn: cắm nhầm không cháy, điện lui thành tới",
+    "Lối vòng: ngắt máy bơm, vôn không vọt",
+    "LED và Zener: cửa biết sáng và cửa có chốt",
+    "Chọn và thử: ba câu hỏi, đo bằng đồng hồ",
+    "Ôn và đi sâu: tự kiểm tra, tra cứu, an toàn"
+   ],
+   "notes": "Cả bài xoay quanh một hình: cánh cửa lò xo chắn trong ống nước, chỉ mở một chiều. Chương một cho xem cánh cửa ấy và cách nhận ra chiều của nó. Chương hai là hai việc đầu: chặn cắm ngược và nắn điện. Chương ba là lối vòng cho máy bơm. Chương bốn gặp hai người họ hàng, LED và Zener. Chương năm dạy chọn một con và đo thử. Chương cuối để ôn và tra cứu. Dải viên ở góc phải trên cho biết bạn đang học việc nào. Chưa xem bài P01 thì chỉ cần nhớ: điện là nước, dây là ống, nguồn là cái bơm.",
+   "layout": "contents",
+   "tone": "light",
+   "chapter": "Mục lục"
+  },
+  {
+   "title": "Cắm ngược dây, sao máy không cháy?",
+   "section": "Tóm tắt",
+   "sources": [],
+   "bullets": [
+    "1. Đỏ cắm nhầm vào đen: “Thôi, cháy rồi!”",
+    "2. Đổi lại: máy chạy ngay",
+    "3. Nhờ cục đen nhỏ: đi-ốt, cửa một chiều ở ngay cửa vào, có vạch trắng",
+    "“Cháu cắm ngược, nó đóng cửa lại. Điện không vào thì lấy gì mà cháy.”"
+   ],
+   "notes": "Minh đấu lại dây nguồn cho máy tưới cây của bà. Trời nhá nhem, dây đỏ cắm nhầm vào chỗ dây đen. Bật công tắc, máy im re. Minh toát mồ hôi, tưởng đã cháy. Ông thợ điện đầu ngõ ghé xem, đổi lại hai sợi dây, máy chạy ngay. Ông chỉ vào một cục đen nhỏ nằm ngay cửa vào của máy, một đầu có vạch trắng. Cắm ngược thì nó đóng cửa lại, điện không vào được. Con ấy tên là đi-ốt. Cả bài kể xem cánh cửa một chiều ấy giúp được những gì. Minh, bà và ông thợ là chuyện do bài đặt ra.",
+   "layout": "flow",
+   "tone": "light",
+   "chapter": "Cánh cửa"
+  },
+  {
+   "title": "Ba việc và hai người họ hàng",
+   "section": "Tóm tắt",
+   "sources": [],
+   "bullets": [
+    "CHẶN NGƯỢC: đấu nhầm dây, máy vẫn an toàn. NẮN ĐIỆN: điện tới lui thành một chiều",
+    "LỐI VÒNG: ngắt máy bơm, vôn không vọt",
+    "LED, cửa biết sáng: điện qua thì phát ra ánh sáng",
+    "ZENER, cửa có chốt: đẩy ngược đủ mạnh thì chốt bật"
+   ],
+   "notes": "Đây là khung của cả bài, nhớ được trang này là nhớ gần hết. Ba việc đầu dùng chung một cánh cửa, chỉ khác chỗ đặt. Đặt ở cửa vào của máy thì nó chặn cắm ngược. Ghép bốn cánh cửa lại thì điện chạy tới chạy lui thành điện chạy một chiều. Đặt ngang máy bơm thì lúc ngắt, dòng điện có lối đi vòng. Hai người họ hàng cũng là cửa một chiều, nhưng có thêm tài riêng. LED phát sáng khi điện đi qua. Zener có chốt: bị đẩy ngược đủ mạnh thì chốt bật, cửa mở ra xả bớt.",
+   "layout": "card-grid",
+   "tone": "dark",
+   "chapter": "Cánh cửa"
+  },
+  {
+   "title": "Đẩy xuôi thì mở, đẩy ngược thì sập",
+   "section": "Bên trong có gì",
+   "sources": [
+    "S2"
+   ],
+   "bullets": [
+    "Đẩy xuôi: cửa mở, nước qua",
+    "Đẩy ngược: cửa sập, nước dừng",
+    "Đi-ốt: hai lớp silicon ép sát. Chỗ giáp nhau làm việc như cánh cửa"
+   ],
+   "notes": "Đi-ốt thường là hai lớp silicon ép sát nhau, mỗi lớp pha một kiểu. Chỗ hai lớp giáp nhau làm việc như một cánh cửa. Hãy nhìn hình nước: cánh cửa có lò xo, treo ở trên, phía dưới có một cái gờ chặn. Nước đẩy từ bên trái thì cửa bật ra, nước chảy qua. Nước đẩy từ bên phải thì cửa tựa vào gờ và sập kín. Cánh cửa là cách so sánh cho dễ nhớ; trong đi-ốt thật không có gì chuyển động cả. Chuyện hai lớp silicon tạo ra hàng rào thế nào nằm ở mục Đọc thêm của bài.",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "chapter": "Cánh cửa"
+  },
+  {
+   "title": "Vạch là đầu điện đi ra",
+   "section": "Bên trong có gì",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "bullets": [
+    "Con thật: điện vào đầu trơn, ra đầu có vạch",
+    "Trên bản vẽ: mũi chỉ chiều đi, vạch = gạch đứng",
+    "Chỉ cần nhớ một câu: điện đi về phía vạch"
+   ],
+   "notes": "Cầm con đi-ốt thật lên thì biết chiều nào? Tìm cái vạch. Điện đi về phía vạch, rồi ra khỏi đầu có vạch. Trên bản vẽ cũng thế: hình tam giác là mũi tên chỉ chiều điện đi, gạch đứng là cánh cửa. Cái vạch trên thân đi-ốt chính là gạch đứng ấy. Chỗ dễ nhầm: vạch không có nghĩa là cực dương. Nó là đầu điện đi ra khi đi-ốt làm việc theo chiều xuôi. Có hai chỗ người ta cố ý để điện đẩy vào đầu có vạch: lối vòng ở chương ba và Zener ở chương bốn.",
+   "layout": "connection-diagram",
+   "tone": "light",
+   "chapter": "Cánh cửa"
+  },
+  {
+   "title": "Mở cửa cũng tốn sức",
+   "section": "Mở cửa cũng tốn sức",
+   "sources": [
+    "S1"
+   ],
+   "bullets": [
+    "Đẩy 0,3 V: gần như không qua",
+    "Đẩy 0,7 V: dòng tăng vọt",
+    "Qua cửa thì hụt: 5 V còn 4,3 V",
+    "Phần hụt thành nhiệt. Dòng càng lớn, đi-ốt càng nóng"
+   ],
+   "notes": "Cửa có lò xo nên phải đẩy đủ mạnh nó mới mở. Đi-ốt thường cần khoảng 0,7 V. Đẩy 0,3 V thì gần như không có gì qua; nhích lên quanh 0,7 V thì dòng điện tăng vọt. Qua được cửa, điện yếu đi một chút: cho 5 V vào, đầu kia chỉ còn khoảng 4,3 V. Phần hụt ấy không mất đi đâu, nó thành nhiệt ngay trên con đi-ốt. Dòng càng lớn thì càng nóng. Con số 0,7 V chỉ là mức gần đúng, dòng lớn thì hụt nhiều hơn một ít. Trang sau ta sẽ thấy con số nhỏ này quyết định mua con nào.",
+   "layout": "flow",
+   "tone": "dark",
+   "chapter": "Cánh cửa"
+  },
+  {
+   "title": "Cắm đúng thì mở, cắm ngược thì sập",
+   "section": "Chặn cắm ngược",
+   "sources": [
+    "S2"
+   ],
+   "bullets": [
+    "Cắm đúng: cửa mở, máy chạy",
+    "Cắm ngược: cửa sập, máy im, không hỏng",
+    "Đấu lại cho đúng là máy chạy ngay, như chưa có gì xảy ra"
+   ],
+   "notes": "Việc thứ nhất: đặt đi-ốt ngay cửa vào của máy, vạch quay về phía máy. Cắm đúng thì dây dương nằm ở đầu trơn, điện đẩy theo chiều xuôi, cửa mở. Cắm ngược thì dây dương nằm ở đường bên kia, điện muốn đi vào từ phía có vạch nên cửa sập. Không có dòng điện thì không có gì cháy. Chuyện của Minh kết thúc êm là nhờ vậy. Chỉ cần đấu lại cho đúng, máy chạy như chưa có gì xảy ra. Nhiều máy không có cánh cửa này, nên vẫn phải nhìn kỹ màu dây trước khi cắm.",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "chapter": "Chặn và nắn"
+  },
+  {
+   "title": "Vì sao chọn Schottky: lò xo mềm hơn",
+   "section": "Chặn cắm ngược",
+   "sources": [
+    "S4",
+    "S5"
+   ],
+   "bullets": [
+    "Đi-ốt thường: hụt 0,8 V, nhiệt 1,6 W, rất nóng, máy bơm còn 11,2 V",
+    "Schottky: hụt 0,5 V, nhiệt 1 W, nóng vừa, máy bơm còn 11,5 V",
+    "Lò xo mềm thì hụt ít, nên mát hơn và bơm khỏe hơn"
+   ],
+   "notes": "Minh hỏi sao không lấy con thường cho rẻ. Lý do nằm ở dòng điện lớn: mọi dòng của máy tưới đều qua cánh cửa này, nặng nhất là máy bơm, 2 A. Con thường hụt khoảng 0,8 V, nhân 2 A ra 1,6 W nhiệt, có thể bỏng tay. Schottky, đọc là sốt-ki, có lò xo mềm hơn, hụt khoảng 0,5 V, nhân 2 A chỉ 1 W. Nhiệt đỡ hơn một phần ba, và máy bơm nhận thêm được 0,3 V. Nếu máy chỉ ăn vài phần trăm ampe thì hai con gần như nhau, khi ấy con thường là đủ.",
+   "layout": "lookup-table",
+   "tone": "light",
+   "chapter": "Chặn và nắn"
+  },
+  {
+   "title": "Vì sao là loại 3 A, không phải 1 A?",
+   "section": "Chặn cắm ngược",
+   "sources": [
+    "S3",
+    "S5"
+   ],
+   "bullets": [
+    "Máy bơm ăn 2 A",
+    "Đi-ốt cỡ 1 A: không kham nổi. Đi-ốt cỡ 3 A: còn dư",
+    "Lúc khởi động, dòng vọt cao trong chốc lát: con 3 A chịu nổi"
+   ],
+   "notes": "Số ampe ghi trên tờ thông số là dòng đi-ốt chịu được lâu dài. Máy bơm ăn 2 A, nên con 1 A bị ép gấp đôi sức, sẽ quá nóng rồi hỏng. Con 3 A chạy lâu dài còn dư. Còn lúc bơm mới khởi động thì sao? Dòng vọt cao hơn 2 A nhiều, nhưng chỉ trong chốc lát. Tờ thông số có một con số riêng cho chuyện này: con Schottky 3 A mà ông thợ dùng chịu được tới 80 A, nhưng chỉ trong chừng 8 phần nghìn giây. Vì vậy khi chọn phải nhìn cả hai con số, dòng lâu dài và dòng vọt ngắn.",
+   "layout": "one-big-number",
+   "tone": "dark",
+   "chapter": "Chặn và nắn"
+  },
+  {
+   "title": "Một cánh cửa: bỏ phí một nửa",
+   "section": "Nắn điện",
+   "sources": [
+    "S6"
+   ],
+   "bullets": [
+    "Điện vào: tới, lui, tới, lui",
+    "Một cánh cửa: chỉ cho “tới” qua, “lui” bị chặn",
+    "Điện ra: còn lại từng cục, cách quãng",
+    "Cho một chiều đi qua là nắn điện rồi, nhưng phí quá"
+   ],
+   "notes": "Việc thứ hai: điện ổ cắm chạy tới chạy lui, còn bo mạch cần điện chạy một chiều. Biến áp đã đổi 220 V thành 12 V cho an toàn, nhưng điện ra vẫn chạy tới chạy lui 50 nhịp mỗi giây. Đặt một cánh cửa vào giữa đường: nhịp tới đẩy xuôi nên qua được, nhịp lui đẩy ngược nên bị chặn. Điện ra chỉ còn đi một chiều, thế là đã nắn được. Nhưng một nửa nhịp bị bỏ phí, và giữa hai cục là khoảng trống dài không có điện. Trang sau dùng bốn cánh cửa để lấy lại nửa kia.",
+   "layout": "timeline",
+   "tone": "light",
+   "chapter": "Chặn và nắn"
+  },
+  {
+   "title": "Bốn cánh cửa: nửa nào cũng dùng được",
+   "section": "Nắn điện",
+   "sources": [
+    "S6"
+   ],
+   "bullets": [
+    "Nửa “tới”: hai cửa xanh mở, hai cửa xám sập",
+    "Nửa “lui”: đổi cặp, hai cửa kia mở",
+    "Nửa “lui” được lật lên thành “tới”. Qua hai cửa nên hụt khoảng 1,4 V"
+   ],
+   "notes": "Trong hình, cửa màu xanh lá là cửa đang mở, màu xám là đang sập. Nửa nhịp tới, biến áp đẩy điện sang phải: điện lên qua cửa trên bên phải, tới máy, rồi về qua cửa dưới bên trái. Nửa nhịp lui, biến áp đẩy sang trái: điện lên qua cửa trên bên trái, tới máy, rồi về qua cửa dưới bên phải. Để ý mũi tên cạnh máy: cả hai lần điện đều chạy từ trên xuống. Thế là nửa lui cũng dùng được. Cái giá: lần nào cũng phải qua hai cánh cửa, nên hụt hai lần, tổng cộng khoảng 1,4 V.",
+   "layout": "connection-diagram",
+   "tone": "light",
+   "chapter": "Chặn và nắn"
+  },
+  {
+   "title": "Con tụ lấp các chỗ trũng",
+   "section": "Nắn điện",
+   "sources": [
+    "S6"
+   ],
+   "bullets": [
+    "Đường xám: điện sau bốn cánh cửa, còn chỗ trũng",
+    "Đường xanh: tụ chứa lúc cao, trả lúc thấp",
+    "Một cửa, rồi bốn cửa, rồi con tụ: điện ra gần phẳng"
+   ],
+   "notes": "Sau bốn cánh cửa, điện đã đi một chiều nhưng vẫn nhấp nhô, 100 lần mỗi giây, vì mỗi nhịp có hai nửa. Giữa hai lần nhô, vôn tụt xuống tận 0. Bo mạch gặp chỗ trũng ấy là tắt. Con tụ của bài P03 giống một cái bể nước nhỏ: lúc vôn lên cao thì bể đầy, lúc vôn xuống thì bể xả ra nuôi bo mạch. Đường màu xanh lá là vôn sau khi có tụ. Nó vẫn hơi dốc xuống giữa hai lần nhô, nhưng không còn rơi xuống đáy nữa. Ba bước ấy là cách một cục nguồn đời cũ nắn điện.",
+   "layout": "timeline",
+   "tone": "dark",
+   "chapter": "Chặn và nắn"
+  },
+  {
+   "title": "Vì sao con tụ là 1.000 µF?",
+   "section": "Nắn điện",
+   "sources": [],
+   "bullets": [
+    "100 µF: tụt còn khoảng 4,5 V, dưới mức 7 V, bo mạch tắt",
+    "1.000 µF: tụt chưa tới 2 V, vừa đủ",
+    "10.000 µF: gần phẳng, nhưng to, đắt, hút rất mạnh",
+    "Đỉnh đã hơn 15 V: lấy tụ chịu 25 V trở lên"
+   ],
+   "notes": "Ví dụ này bài tự tính: bo mạch ăn 0,2 A và cần trên 7 V mới chạy. Giữa hai lần nhô, con tụ phải nuôi nó một mình. Con 100 µF quá nhỏ, vôn từ hơn 15 V tụt còn khoảng 4,5 V, bo mạch tắt rồi bật liên tục. Con 1.000 µF tụt chưa tới 2 V nên vừa đủ. Con 10.000 µF cho điện gần phẳng, nhưng to, đắt, và lúc cắm điện hút rất mạnh. Còn một con số nữa phải nhìn là mức chịu vôn. Đỉnh ở đây đã hơn 15 V, điện lưới mạnh lên thì còn cao hơn, nên tụ loại 16 V có thể phồng, xì. Lấy loại 25 V.",
+   "layout": "lookup-table",
+   "tone": "light",
+   "chapter": "Chặn và nắn"
+  },
+  {
+   "title": "Ngắt máy bơm: 300 V hay 1,4 V?",
+   "section": "Mở lối vòng",
+   "sources": [
+    "S7"
+   ],
+   "bullets": [
+    "300 V: không có đi-ốt",
+    "1,4 V: có đi-ốt",
+    "Trong máy bơm có cuộn dây: ngắt phụt thì vôn vọt lên. Một con đi-ốt nhỏ cứu được công tắc"
+   ],
+   "notes": "Việc thứ ba: cứu công tắc khỏi cú vọt của cuộn dây. Bài P04 đã kể cái tật ấy: đang có dòng mà ngắt phụt thì vôn vọt lên. Máy bơm có cuộn dây bên trong nên cũng có tật này. Hai con số trong hình lấy từ một phép đo có thật với nguồn 24 V: không có đi-ốt, cú vọt khoảng 300 V; có đi-ốt, cú vọt chỉ còn khoảng 1,4 V. Cột bên phải thấp tới mức gần như không vẽ nổi. Máy bơm 12 V của bạn sẽ cho con số khác, nhưng chuyện xảy ra thì giống hệt.",
+   "layout": "one-big-number",
+   "tone": "light",
+   "chapter": "Lối vòng"
+  },
+  {
+   "title": "Lúc chạy cửa sập, lúc ngắt cửa mở",
+   "section": "Mở lối vòng",
+   "sources": [
+    "S7"
+   ],
+   "bullets": [
+    "Bơm đang chạy, cửa sập: đi-ốt đứng yên, như không có",
+    "Vừa ngắt, cửa mở: dòng chạy vòng, yếu dần rồi tắt",
+    "Cuộn dây còn đà, đẩy điện đi tiếp. Cửa mở cho nó một lối đi"
+   ],
+   "notes": "Ông thợ mắc đi-ốt ngang hai đầu máy bơm, vạch quay về phía dương. Hình trái: bơm đang chạy, nguồn đẩy vào đúng chiều ngược của đi-ốt, cửa sập, nó đứng yên như không có. Hình phải: vừa ngắt công tắc. Cuộn dây trong bơm còn đà, đẩy điện đi tiếp theo chiều cũ. Đường về qua công tắc đã đứt, nhưng lần này dòng đi vào đi-ốt đúng chiều xuôi, cửa mở. Dòng chạy vòng qua máy bơm và đi-ốt, yếu dần rồi tắt. Nhờ có lối đi nên vôn không phải vọt lên để tìm đường, và công tắc không bị đánh hỏng.",
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "chapter": "Lối vòng"
+  },
+  {
+   "title": "Lắp ngược đi-ốt này là chập điện",
+   "section": "Mở lối vòng",
+   "sources": [
+    "S7"
+   ],
+   "bullets": [
+    "Đúng, vạch về dương: cửa sập, bơm chạy",
+    "Ngược, chập điện: điện đi tắt, không qua bơm",
+    "Đi-ốt cháy, có khi cháy cả công tắc"
+   ],
+   "notes": "Đây là chỗ hay làm hỏng đồ nhất trong bài. Cùng một con đi-ốt ngang máy bơm, chỉ khác chiều cái vạch. Vạch quay về phía dương: lúc bơm chạy, cửa sập, mọi thứ bình thường. Vạch quay xuống dưới: cửa mở toang ngay khi bật. Điện đi tắt từ dương xuống âm qua đi-ốt, chẳng thèm qua máy bơm. Không có gì cản nên dòng rất lớn, đó là chập điện. Đi-ốt cháy trước, công tắc có khi cháy theo. Vì vậy trước khi cấp điện, hãy nhìn lại cái vạch một lần nữa.",
+   "layout": "connection-diagram",
+   "tone": "light",
+   "chapter": "Lối vòng"
+  },
+  {
+   "title": "Điện bước xuống bậc, nhả ra ánh sáng",
+   "section": "LED: cánh cửa biết sáng",
+   "sources": [
+    "S8"
+   ],
+   "bullets": [
+    "Bậc thấp: ánh sáng đỏ, phải đẩy lên khoảng 2 V",
+    "Bậc cao: ánh sáng xanh dương, phải đẩy lên khoảng 3 V",
+    "Nguồn đẩy lên, điện bước xuống. Bậc cao hơn thì phải đẩy mạnh hơn"
+   ],
+   "notes": "LED cũng là đi-ốt, nhưng điện đi qua cửa thì phát ra ánh sáng. Hãy hình dung một bậc thềm. Mũi tên nâu: nguồn đẩy điện lên mặt bậc. Qua cửa, điện bước xuống bên kia, và nhả ra một chút ánh sáng. Bậc thấp thì ánh sáng đỏ, bậc cao thì ánh sáng xanh dương. Vì phải đẩy lên bậc cao hơn nên LED xanh dương cần khoảng 3 V, còn LED đỏ chỉ cần khoảng 2 V. Bậc thềm là cách so sánh; hình vẽ bậc cao hơn cho dễ thấy, không theo đúng tỷ lệ.",
+   "layout": "layers",
+   "tone": "light",
+   "chapter": "LED và Zener"
+  },
+  {
+   "title": "Màu do chất bên trong, không do vỏ nhựa",
+   "section": "LED: cánh cửa biết sáng",
+   "sources": [
+    "S8",
+    "S9"
+   ],
+   "bullets": [
+    "Đỏ: khoảng 2 V. Xanh dương: khoảng 3 V",
+    "Trắng = xanh dương + bột vàng: mắt ta thấy trắng, khoảng 3 V",
+    "LED mới mua: chân dài là đầu cộng"
+   ],
+   "notes": "Nhiều người tưởng LED đỏ là nhờ vỏ nhựa đỏ. Không phải: màu do chất làm ra LED quyết định, vì chất ấy định độ cao của bậc thềm. Có loại vỏ trong suốt mà vẫn sáng đỏ. Còn LED trắng thì hơi khác: thường nó là LED xanh dương phủ một lớp bột vàng. Ánh xanh dương trộn với ánh vàng, mắt ta thấy trắng. Nhờ có LED xanh dương sáng mạnh mới có đèn LED trắng, và ba người làm ra nó được giải Nobel Vật lí năm 2014. Khi lắp, nhớ chân dài là đầu cộng, tức đầu điện đi vào.",
+   "layout": "card-grid",
+   "tone": "dark",
+   "chapter": "LED và Zener"
+  },
+  {
+   "title": "Vì sao LED luôn cần một điện trở?",
+   "section": "LED: cánh cửa biết sáng",
+   "sources": [
+    "S8",
+    "S9"
+   ],
+   "bullets": [
+    "Nguồn 5 V: điện trở giữ 3 V, LED đỏ ăn 2 V",
+    "33 Ω: khoảng 90 mA, LED hỏng",
+    "330 Ω: 9 mA, vừa đủ",
+    "3.300 Ω: 0,9 mA, đèn mờ",
+    "Cửa đã mở thì dòng tăng vọt. Điện trở là người ghìm"
+   ],
+   "notes": "Nhớ trang Mở cửa cũng tốn sức: cửa đã mở thì nhích thêm chút vôn là dòng tăng vọt. LED không tự ghìm được nên phải có điện trở đứng trước ghìm giúp, như ở bài P02. Tính thử: nguồn 5 V, LED đỏ ăn 2 V, còn 3 V để cho điện trở. 3 V chia 330 Ω ra khoảng 9 mA, LED sáng đẹp và bền. Cản ít quá, 33 Ω, dòng lên khoảng 90 mA, LED hỏng. Cản nhiều quá, 3.300 Ω, chỉ còn 0,9 mA, đèn mờ. LED xanh dương ăn 3 V nên phần còn lại ít hơn, phải tính lại con khác.",
+   "layout": "lookup-table",
+   "tone": "light",
+   "chapter": "LED và Zener"
+  },
+  {
+   "title": "Zener: cánh cửa có chốt",
+   "section": "Zener: cánh cửa có chốt",
+   "sources": [
+    "S10"
+   ],
+   "bullets": [
+    "Dưới mức chốt: cửa đóng",
+    "Quá mức chốt: chốt bật, xả bớt",
+    "Nhờ thế: vôn đứng lại quanh mức ấy",
+    "Dùng theo chiều ngược: nó là cái cửa xả giữ vôn không lên quá"
+   ],
+   "notes": "Đi-ốt thường bị đẩy ngược quá mạnh thì cửa gãy, tức là hỏng. Zener thì khác: cửa có cái chốt, bật ra ở một mức vôn định trước. Dưới mức ấy, chốt giữ cửa đóng. Quá mức ấy, chốt bật, điện xả bớt qua cửa. Càng đẩy thêm thì xả càng nhiều, nên vôn đứng lại quanh mức ấy, như đường tím trong hình; đường xám là khi không có Zener. Miễn là có điện trở ghìm dòng thì cửa không hỏng, hết bị đẩy thì nó đóng lại. Khác với đi-ốt thường, con này được cố ý cho làm việc theo chiều ngược.",
+   "layout": "flow",
+   "tone": "light",
+   "chapter": "LED và Zener"
+  },
+  {
+   "title": "Dây cảm biến lỡ chạm 12 V",
+   "section": "Zener: cánh cửa có chốt",
+   "sources": [
+    "S10",
+    "S11"
+   ],
+   "bullets": [
+    "Dây dài ngoài vườn lỡ chạm 12 V",
+    "1 kΩ: giữ lại 7 V",
+    "Zener 5,1 V: chốt bật, xả bớt; CHIP chỉ thấy khoảng 5 V",
+    "Vạch của Zener quay về phía chân chip, để điện đẩy vào cái chốt"
+   ],
+   "notes": "Máy tưới có một sợi dây dài đi ra cảm biến độ ẩm ngoài vườn. Con chip nghe sợi dây ấy, và chỉ chịu được khoảng 5,5 V. Lỡ dây chạm vào đường 12 V thì chip hỏng. Ông thợ gắn hai con ở trước chân chip: điện trở 1 kΩ trên đường vào, và Zener 5,1 V nối từ chân chip xuống 0 V. Thường ngày tín hiệu từ 0 tới 5 V, chốt gần như đóng, chip vẫn nghe được. Lỡ chạm 12 V, chốt bật, Zener giữ chân chip quanh 5 V, phần thừa 7 V nằm lại trên điện trở. Nhớ chiều lắp: vạch quay về phía chân chip, để điện đẩy ngược vào cái chốt.",
+   "layout": "connection-diagram",
+   "tone": "dark",
+   "chapter": "LED và Zener"
+  },
+  {
+   "title": "Vì sao là 5,1 V?",
+   "section": "Zener: cánh cửa có chốt",
+   "sources": [
+    "S10",
+    "S11"
+   ],
+   "bullets": [
+    "Chốt 3,3 V: chốt bật sớm, cắt cụt tín hiệu",
+    "Chốt 5,1 V: vừa đủ",
+    "Chốt 12 V: chốt bật muộn, chip lãnh đủ",
+    "5,1 V nằm đúng khe hẹp giữa 5 V và 5,5 V"
+   ],
+   "notes": "Nhìn hình như một cái thước vôn. Vùng xanh là tín hiệu thường, từ 0 tới 5 V, phải cho qua. Vùng đỏ từ 5,5 V trở lên là chỗ chip bị hại, phải chặn. Mức chốt phải nằm giữa hai vùng. Zener 3,3 V nằm lọt trong vùng xanh, nó cắt cụt cả tín hiệu thường. Zener 12 V nằm tít trên vùng đỏ, khi nó bật thì chip đã lãnh đủ. Zener 5,1 V rơi đúng vào khe hẹp. Nói cho thật: mức chốt của Zener có sai số 5%, và chốt hé ra từ từ, nên tín hiệu sát 5 V có thể bị hụt chút ít.",
+   "layout": "layers",
+   "tone": "light",
+   "chapter": "LED và Zener"
+  },
+  {
+   "title": "Vì sao phải có điện trở 1 kΩ?",
+   "section": "Zener: cánh cửa có chốt",
+   "sources": [
+    "S10"
+   ],
+   "bullets": [
+    "Không có 1 kΩ: dòng tăng vọt, Zener cháy trước, rồi tới chip",
+    "Có 1 kΩ: khoảng 7 mA, Zener chỉ hơi ấm",
+    "LED hay Zener: luôn đi cặp với một điện trở"
+   ],
+   "notes": "Zener chỉ mở cửa xả, nó không tự ghìm được dòng. Không có điện trở, 12 V đẩy thẳng qua cửa đã mở, dòng tăng vọt, Zener cháy trước rồi tới lượt con chip. Có điện trở 1 kΩ thì khác. Phần thừa là 12 trừ 5,1, khoảng 7 V; chia cho 1.000 Ω ra khoảng 7 mA. Zener chỉ tỏa chừng 0,035 W, sờ thấy hơi ấm là cùng. Cản lớn hơn nữa thì dòng còn nhỏ hơn, nhưng tín hiệu cảm biến cũng yếu theo. Vậy là LED và Zener giống nhau ở một điểm: lúc nào cũng đi cặp với một điện trở.",
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "chapter": "LED và Zener"
+  },
+  {
+   "title": "Chọn một con đi-ốt: ba câu hỏi",
+   "section": "Chọn một con đi-ốt",
+   "sources": [
+    "S2",
+    "S5",
+    "S12",
+    "S13"
+   ],
+   "bullets": [
+    "1. Chịu bao nhiêu ampe? Lớn hơn dòng chạy lâu dài",
+    "2. Chặn bao nhiêu vôn? Phải chừa chỗ",
+    "3. Đóng cửa nhanh không? Mạch đóng mở càng nhanh thì càng cần"
+   ],
+   "notes": "Cầm một con đi-ốt lên, hỏi ba điều. Một, chịu bao nhiêu ampe lâu dài? Lấy số lớn hơn dòng thật. Hai, chặn được bao nhiêu vôn? Đó là sức đẩy ngược lớn nhất cửa còn chịu được, quá mức thì đi-ốt thường hỏng. Ở đường 12 V, ông thợ lấy con 40 V, vì nguồn có lúc vọt lên, phải chừa chỗ. Ba, đóng cửa nhanh không? Trang sau nói kỹ. Trong ảnh, từ trái sang là khối ghép sẵn bốn đi-ốt để nắn điện, đi-ốt thủy tinh, hai con nhựa có vạch, và con lớn bắt ốc cho dòng rất mạnh.",
+   "layout": "figure",
+   "tone": "light",
+   "chapter": "Chọn và thử",
+   "images": [
+    {
+     "file": "images/nhieu-loai-di-ot.jpg",
+     "alt": "Nhiều loại đi-ốt thật: khối bốn đi-ốt có bốn chân, đi-ốt thủy tinh, hai đi-ốt nhựa có vạch, đi-ốt công suất bắt ốc",
+     "credit": "Ảnh: Honina, CC BY-SA 3.0 [S12]",
+     "url": "https://commons.wikimedia.org/wiki/File:Dioden.JPG"
+    }
+   ]
+  },
+  {
+   "title": "Đóng cửa không kịp thì nước chảy lui",
+   "section": "Chọn một con đi-ốt",
+   "sources": [
+    "S13"
+   ],
+   "bullets": [
+    "Đi-ốt thường, đóng chậm: lọt một ít chảy ngược",
+    "Schottky, đóng rất nhanh: kịp cả trăm nghìn lần mỗi giây",
+    "Sao không dùng Schottky khắp nơi? Cửa kém kín hơn: rò nhiều hơn, và thường chặn được ít vôn hơn",
+    "Nắn điện ổ cắm 50 nhịp mỗi giây thì con nào cũng kịp"
+   ],
+   "notes": "Khi điện đổi chiều, cánh cửa cần một chút thời gian mới sập kín. Trong khoảnh khắc ấy có một ít điện lọt ngược. Nắn điện ổ cắm chỉ 50 nhịp mỗi giây, cửa thong thả đóng, con nào cũng kịp. Nhưng có mạch đóng mở cả trăm nghìn lần mỗi giây, như mạch hạ áp ở bài P04. Ở đó đi-ốt thường đóng không kịp, điện lọt ngược liên tục, vừa phí vừa nóng. Phải dùng loại đóng nhanh, hay gặp nhất là Schottky. Vậy sao không dùng Schottky khắp nơi? Vì cửa của nó kém kín hơn: lúc đóng vẫn rò nhiều hơn, và thường chặn được ít vôn hơn.",
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "chapter": "Chọn và thử"
+  },
+  {
+   "title": "Bốn cái tên hay gặp",
+   "section": "Chọn một con đi-ốt",
+   "sources": [
+    "S3",
+    "S4",
+    "S5",
+    "S16"
+   ],
+   "bullets": [
+    "1N4007, thường: 1 A, chặn 1.000 V",
+    "1N5400, thường: 3 A, chặn 50 V",
+    "1N5822, Schottky: 3 A, chặn 40 V (máy tưới)",
+    "1N4733A, Zener: chịu dòng tính theo W, chốt 5,1 V"
+   ],
+   "notes": "Mã in trên thân đi-ốt, chữ rất nhỏ. Trang này để tra, không cần nhớ. Con 1N4007 chịu dòng nhỏ nhưng chặn được tới 1.000 V. Con 1N5400 chịu 3 A nhưng chỉ chặn 50 V; cùng dòng ấy có các số lớn hơn chặn được nhiều vôn hơn. Con 1N5822 là Schottky, chính là con ở cửa vào máy tưới: 3 A, chặn 40 V, hụt ít. Con 1N4733A là Zener 5,1 V. Zener không ghi dòng như ba con kia, mà ghi công suất chịu được, con này hơn 1 W. Số lấy từ tờ thông số của hãng Vishay; hãng khác có thể hơi khác.",
+   "layout": "lookup-table",
+   "tone": "light",
+   "chapter": "Chọn và thử"
+  },
+  {
+   "title": "Đo thử hai chiều, bằng nấc đi-ốt",
+   "section": "Khi đi-ốt hỏng",
+   "sources": [
+    "S14"
+   ],
+   "bullets": [
+    "Đo xuôi 0,5–0,8 V, đo ngược OL: thường, còn tốt",
+    "Đo xuôi 0,2–0,4 V, đo ngược OL: Schottky, còn tốt",
+    "Gần 0 cả hai chiều: chập, cửa kẹt mở",
+    "OL cả hai chiều: đứt, cửa bịt kín",
+    "OL = không qua. Rồi đổi hai que, đo lại"
+   ],
+   "notes": "Trước khi đo: tắt máy, rút nguồn, chờ tụ cạn, nhấc một chân đi-ốt ra khỏi mạch, kẻo đồng hồ đo nhầm đường khác. Vặn đồng hồ sang nấc đi-ốt, có hình tam giác và gạch đứng. Que đỏ vào đầu trơn, que đen vào đầu có vạch là đo xuôi. Con thường còn tốt cho khoảng 0,5 tới 0,8 V. Đổi que lại là đo ngược, màn hình hiện OL, nghĩa là không qua. Gần 0 cả hai chiều là cửa kẹt mở. Hai chiều cùng hiện một số thấp, chẳng hạn 0,4 V, thì cũng là chập. OL cả hai chiều là cửa bịt kín. Riêng LED xanh, trắng có khi hiện OL cả hai chiều dù còn tốt, vì đồng hồ không đủ sức đẩy.",
+   "layout": "layers",
+   "tone": "light",
+   "chapter": "Chọn và thử"
+  },
+  {
+   "title": "Cả bài trong một hình",
+   "section": "Điều cần nhớ",
+   "sources": [
+    "S1",
+    "S6",
+    "S7",
+    "S8",
+    "S10"
+   ],
+   "bullets": [
+    "Cửa lò xo một chiều: điện đi về phía vạch, hụt khoảng 0,7 V",
+    "CHẶN NGƯỢC: đặt ở cửa vào. NẮN ĐIỆN: bốn cửa, rồi con tụ. LỐI VÒNG: ngang bơm, vạch về dương",
+    "LED: màu do chất, cần điện trở. ZENER: vạch về dương, cần điện trở",
+    "Đi-ốt là cửa một chiều, và vạch là đầu điện đi ra"
+   ],
+   "notes": "Nhìn hình rồi tự kể lại cả bài. Ở giữa là cánh cửa lò xo: điện đi về phía vạch, qua cửa thì hụt khoảng 0,7 V, Schottky hụt ít hơn. Ba việc: đặt ở cửa vào để chặn cắm ngược; ghép bốn cửa rồi thêm con tụ để nắn điện; mắc ngang máy bơm, vạch về phía dương, để mở lối vòng. Hai người họ hàng: LED biết sáng, màu do chất làm ra nó; Zener có chốt, giữ vôn không vượt một mức, nên vạch quay về phía dương để điện đẩy vào cái chốt. Cả hai luôn cần điện trở. Nếu chỉ nhớ một câu, hãy nhớ câu ở dưới cùng.",
+   "layout": "card-grid",
+   "tone": "dark",
+   "chapter": "Ôn và đi sâu"
+  },
+  {
+   "title": "Tự kiểm tra: che bên phải, tự trả lời",
+   "section": "Tự kiểm tra",
+   "sources": [],
+   "bullets": [
+    "Cắm ngược nguồn, chuyện gì xảy ra? Cửa sập: máy im, không hỏng, đấu lại là chạy",
+    "Nắn điện: vì sao cần bốn đi-ốt? Đủ hai nửa: một con bỏ phí nửa nhịp",
+    "Đi-ốt ngang máy bơm: vạch quay về đâu? Về dương: lắp ngược là chập điện",
+    "LED đỏ nối thẳng 5 V, sao lại hỏng? Dòng vọt: không có gì ghìm dòng",
+    "Đo hai chiều đều gần 0: còn tốt? Chập: cửa kẹt mở"
+   ],
+   "notes": "Che cột bên phải rồi trả lời từng câu. Câu một: máy có đi-ốt ở cửa vào thì cửa sập, điện không vào, máy im nhưng không hỏng. Câu hai: một con chỉ dùng nửa nhịp tới, bốn con dùng được cả nửa lui. Câu ba: vạch quay về phía dương, vì lúc bơm chạy cửa phải sập; lắp ngược là chập điện ngay khi bật. Câu bốn: cửa đã mở mà không có điện trở thì dòng tăng vọt, LED cháy. Câu năm: gần 0 cả hai chiều là cửa kẹt mở, phải thay con khác. Sai câu nào thì quay lại chương ấy.",
+   "layout": "numbered-rows",
+   "tone": "light",
+   "chapter": "Ôn và đi sâu"
+  },
+  {
+   "title": "Tra cứu: tên kỹ thuật và ba người bà con",
+   "section": "Đọc thêm",
+   "sources": [
+    "S1",
+    "S7",
+    "S8",
+    "S17",
+    "S18"
+   ],
+   "bullets": [
+    "A-nốt, ca-tốt: đầu vào, đầu ra (có vạch). Sụt áp, VF: phần vôn hụt ở cửa",
+    "VRRM: vôn ngược lớn nhất. Dòng rò: chút điện lọt qua cửa đóng. Cầu nắn: bốn đi-ốt ghép lại",
+    "TVS: như Zener, nhưng nuốt được cú vọt mạnh trong chớp mắt",
+    "Đi-ốt thu sáng: ánh sáng vào thì sinh ra điện, mắt nhận điều khiển tivi",
+    "Pin mặt trời: một đi-ốt thu sáng rất rộng",
+    "0,7 V không phải con số cứng: dòng lớn thì hụt nhiều hơn"
+   ],
+   "notes": "Trang này để tra, không cần học thuộc. Bên trái là các tên bạn sẽ gặp khi đọc tờ thông số của hãng, kèm nghĩa theo hình cánh cửa. Bên phải là ba người bà con xa. TVS giống Zener nhưng chịu được cú vọt rất mạnh trong chớp mắt, hay đứng ở cổng cắm; bài P06 sẽ nói cách chọn. Đi-ốt thu sáng làm ngược việc của LED: ánh sáng chiếu vào thì sinh ra dòng điện, nhờ đó tivi nhận được tín hiệu từ điều khiển. Pin mặt trời cũng là thứ ấy, chỉ rộng hơn rất nhiều để lấy được nhiều điện.",
+   "layout": "lookup-table",
+   "tone": "light",
+   "chapter": "Ôn và đi sâu"
+  },
+  {
+   "title": "An toàn: cái nào tập, cái nào không",
+   "section": "Lưu ý",
+   "sources": [],
+   "bullets": [
+    "Được tập: pin, cổng USB 5 V; kiểm lại vạch trước khi cấp điện; coi chừng đi-ốt và điện trở nóng",
+    "Không làm: tự nắn điện ổ cắm, vì đỉnh khoảng 310 V, tụ còn giữ điện sau khi rút phích",
+    "Không làm: mở đèn LED đang cắm, mở cục nguồn, vì bên trong có điện 220 V",
+    "Không làm: nhìn thẳng vào LED công suất lớn, hồng ngoại, cực tím hại được mắt dù không chói"
+   ],
+   "notes": "Mạch nắn điện trong bài đứng sau biến áp, nên chỉ có vôn thấp. Đừng nắn thẳng điện ổ cắm: đỉnh của điện 220 V là khoảng 310 V, con tụ phía sau còn giữ mức ấy sau khi rút phích. Đèn LED gia dụng và cục nguồn cũng có phần ấy bên trong, đừng mở ra. Muốn tập thì dùng pin hoặc cổng USB 5 V. Trước khi cấp điện, nhìn lại cái vạch, nhất là con đi-ốt ngang máy bơm. Các trị số trong bài là ví dụ tự tính, chưa lắp thành máy thật. Khi làm thật, đọc tờ thông số đúng linh kiện trên tay bạn.",
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "chapter": "Ôn và đi sâu"
+  },
+  {
+   "title": "Nguồn: 17 tài liệu và 1 ảnh",
+   "section": "Nguồn tham khảo",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18"
+   ],
+   "bullets": [
+    "S1: SparkFun, Diodes",
+    "S2: Wikipedia, Diode",
+    "S3: Vishay, 1N4001 to 1N4007 Datasheet",
+    "S4: Vishay, 1N5400 to 1N5408 Datasheet",
+    "S5: Vishay, 1N5820 to 1N5822 Schottky Datasheet",
+    "S6: Wikipedia, Rectifier",
+    "S7: Wikipedia, Flyback diode",
+    "S8: Wikipedia, Light-emitting diode",
+    "S9: SparkFun, Light-Emitting Diodes (LEDs)",
+    "S10: Wikipedia, Zener diode",
+    "S11: Atmel (Microchip), ATmega328P Datasheet",
+    "S12: Ảnh nhiều loại đi-ốt, Honina, CC BY-SA 3.0, Wikimedia Commons",
+    "S13: Wikipedia, Schottky diode",
+    "S14: Fluke, How to Test Diodes",
+    "S15: Nobel Prize, The Nobel Prize in Physics 2014",
+    "S16: Vishay, 1N4728A to 1N4761A Zener Datasheet",
+    "S17: Wikipedia, Transient-voltage-suppression diode",
+    "S18: Wikipedia, Photodiode"
+   ],
+   "notes": "Trang này liệt kê mọi nguồn của bài, bấm vào tên để mở trang gốc. Bốn tờ thông số của hãng Vishay cho các con số về từng mã đi-ốt: chịu bao nhiêu ampe, chặn bao nhiêu vôn, hụt bao nhiêu. Tờ của hãng Atmel cho biết chân chip chịu được bao nhiêu vôn. Hai trang SparkFun viết cho người mới, dễ đọc nhất. Trang của hãng Fluke dạy đo bằng đồng hồ. Các trang Wikipedia cho phần khái niệm. Những con số như 1,6 W, 9 mA, 7 mA hay chuyện con tụ 1.000 µF là bài tự tính, không lấy từ nguồn nào. Ảnh có giấy phép CC BY-SA 3.0.",
+   "layout": "references",
+   "tone": "dark",
+   "chapter": "Nguồn tham khảo"
+  }
+ ]
+}

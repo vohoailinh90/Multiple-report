@@ -1,0 +1,3 @@
+Q(18,4,0,'Điện bước xuống bậc, nhả ra ánh sáng','Bậc thềm là so sánh. Độ cao của bậc tùy chất làm ra LED.','[S8]');V5(3);
+[['Bậc thấp: ánh sáng đỏ',110,'#E5352B','khoảng 2 V'],['Bậc cao: ánh sáng xanh dương',250,BL,'khoảng 3 V']].forEach(([t,h,c,v],i)=>{const x=96+i*880,b=630,y=b-h;PN(x,222,848,560);D(x,232,848,70,t,48,c);R(x+4,b,840,148,GY,{s:0,r:16});V(x+270,y,240,h+4,GY);PL([x+6,b,x+270,b,x+270,y,x+510,y,x+510,b,x+842,b],I,10);O(x+70,b-28,24,c);AR(x+200,b-14,x+200,y-20,OT,18);O(x+320,y-28,24,c);AR(x+365,y-28,x+490,y-28,I,9);AR(x+560,y-10,x+560,b-66,c,14);O(x+560,b-28,24,c);for(const k of[0,1,2])WV(x+620,b-h/2-60+k*42,190,11,3,c,10);D(x+20,640,808,130,'phải đẩy lên '+v,50,OT)});
+BR('Nguồn đẩy lên, điện bước xuống. Bậc cao hơn thì phải đẩy mạnh hơn.',42,F5[3]);

@@ -1,0 +1,69 @@
+{
+  "id": "P05",
+  "title": "Đi-ốt, LED và Zener: cho điện đi một chiều thì dùng vào đâu",
+  "topic": "ky-thuat",
+  "sections": [
+    "Tóm tắt",
+    "Bên trong có gì",
+    "Mở cửa cũng tốn sức",
+    "Chặn cắm ngược",
+    "Nắn điện",
+    "Mở lối vòng",
+    "LED: cánh cửa biết sáng",
+    "Zener: cánh cửa có chốt",
+    "Chọn một con đi-ốt",
+    "Khi đi-ốt hỏng",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://learn.sparkfun.com/tutorials/diodes",
+    "https://en.wikipedia.org/wiki/Rectifier",
+    "https://en.wikipedia.org/wiki/Zener_diode",
+    "https://en.wikipedia.org/wiki/Light-emitting_diode"
+  ],
+  "key_terms": [
+    "đi-ốt",
+    "sụt áp",
+    "Schottky",
+    "nắn điện",
+    "cầu nắn",
+    "LED",
+    "Zener",
+    "a-nốt",
+    "ca-tốt",
+    "dòng rò",
+    "TVS",
+    "đi-ốt thu sáng",
+    "pin mặt trời"
+  ],
+  "min_words": 2600,
+  "max_words": 5000,
+  "min_citations": 20,
+  "min_independent_sources": 8,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Mở cửa cũng tốn sức",
+    "Khi đi-ốt hỏng",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "min_images": 2,
+  "language": "vi",
+  "slides": {
+    "min": 26,
+    "max": 34
+  }
+}

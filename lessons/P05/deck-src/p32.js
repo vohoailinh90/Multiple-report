@@ -1,0 +1,4 @@
+Q(32,6,1,'An toàn: cái nào tập, cái nào không','Trị số trong bài là ví dụ tự tính, chưa lắp máy thật. Khi làm, đọc tờ thông số của hãng.','');
+R(96,222,760,710,LX,{s:W});HS(96,222,760,'Được tập',U,W,52,W);R(888,222,936,710,LD,{s:W});HS(888,222,936,'Không làm',DO,W,52,W);
+['pin, cổng USB 5 V','kiểm lại vạch\ntrước khi cấp điện','coi chừng đi-ốt\nvà điện trở nóng'].forEach((t,i)=>{const y=340+i*190;if(i<2)OK(160,y+60,30);else{E(130,y+30,60,60,'#F5A742',{w:4});D(130,y+30,60,60,'!',44)}Z(220,y,620,130,t,46)});
+[['tự nắn điện\nổ cắm','đỉnh khoảng 310 V,\ntụ còn giữ điện sau\nkhi rút phích'],['mở đèn LED đang\ncắm, mở cục nguồn','bên trong có điện 220 V'],['nhìn thẳng vào\nLED công suất lớn','hồng ngoại, cực tím\nhại được mắt dù\nkhông chói']].forEach(([a,b],i)=>{const y=330+i*195;X2(945,y+70,26);Z(1000,y,390,150,a,38,DS);Z(1400,y,420,150,b,34)});

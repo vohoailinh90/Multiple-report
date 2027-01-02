@@ -1,5 +1,5 @@
-Q(6,2,0,'Giắc tròn: xoay kiểu nào cũng lọt, mà không sao','Nhiều đầu nối khác được đúc lệch, có gờ, để chỉ cắm vào một chiều.','[S1], [S2]');V4(0);
-M(96,222,900,394,'JACK',{w:6});
+Q(6,2,0,'Giắc tròn: khỏi lo xoay ngược','Nhiều đầu nối khác được đúc lệch, có gờ, để chỉ cắm vào một chiều.','[S1], [S2]');V4(0);
+M(96,222,900,394,'file_1M51SXHJQ08P3S3QCBCKC26262',{w:6});
 B(96,640,430,90,KL,'ổ cắm: kim ở giữa',38);B(566,640,430,90,KL,'phích: lỗ ở giữa',38);AR(330,636,385,470,OT,10);AR(700,636,600,470,OT,10);
 T(96,742,900,40,'Ảnh: Martin Meise, CC BY-SA 3.0 [S2]',26);
 PN(1040,222,784,560);D(1060,240,744,70,'Cắt ngang một cái giắc tròn',42);

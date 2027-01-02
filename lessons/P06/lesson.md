@@ -23,7 +23,7 @@ Cái ống ấy là **cầu chì**. Nó không đứng một mình. Ở cửa v�
 3. **Cửa một chiều:** cắm ngược thì đóng lại.
 4. **Van xả:** vôn vọt lên thì xả bớt.
 
-Họ cùng lo **ba tai nạn**: cắm ngược, chập, vọt áp.
+Người thứ nhất ngăn cắm nhầm từ đầu. Cái gì lọt qua thì ba người sau lo. Đó là **ba tai nạn**: cắm ngược, chập, vọt áp.
 
 Minh và ông thợ là chuyện do bài đặt ra.
 
@@ -33,7 +33,7 @@ Minh và ông thợ là chuyện do bài đặt ra.
 
 Người gác thứ nhất làm việc trước khi có điện. Nhiều **đầu nối** được đúc lệch, có gờ, để chỉ cắm vào được một chiều [S1]. Xoay ngược thì không lọt.
 
-Máy tưới dùng **giắc tròn**, loại hay gặp ở cục nguồn cắm tường. Xoay kiểu nào cũng lọt, mà cũng chẳng sao: lõi giữa luôn chạm lõi giữa, vỏ ngoài luôn chạm vỏ ngoài.
+Máy tưới dùng **giắc tròn**, loại hay gặp ở cục nguồn cắm tường. Nó tròn nên khỏi lo xoay ngược: lõi luôn chạm lõi, vỏ luôn chạm vỏ.
 
 ![Giắc tròn: ổ cắm bên trái có cây kim ở giữa, phích bên phải có lỗ ở giữa](images/giac-tron.jpg)
 
@@ -41,19 +41,12 @@ Máy tưới dùng **giắc tròn**, loại hay gặp ở cục nguồn cắm t�
 
 Nhưng người gác này có hai điểm mù:
 
-- **Không biết cực.** Đa số cục nguồn để cực dương ở lõi giữa. Một số ít làm ngược lại [S1]. Phích vẫn vừa khít, mà điện thì ngược.
+- **Không biết cực.** Đa số cục nguồn để cực dương ở lõi giữa. Một số ít làm ngược lại [S1]. Lấy nhầm cục ấy thì phích vẫn vừa khít, mà điện thì ngược. Đó chính là tai nạn **cắm ngược**.
 - **Không biết số vôn.** Cục 12 V và cục 19 V có thể chung một cỡ phích.
 
 Vì thế phía sau còn ba người nữa. Trước khi cắm, hãy đọc nhãn: số vôn, và hình vẽ nhỏ chỉ cực nào ở giữa.
 
-**Chọn giắc nào?** Bơm ăn 2 A, bo mạch ăn thêm khoảng 0,1 A. Hai cái giắc sau nhìn gần như nhau:
-
-| Giắc | Chịu được | Kết luận |
-|---|---|---|
-| PJ-002A | 2,5 A [S3] | Sát mép: bơm khởi động hay bị kẹt là vượt |
-| PJ-002AH | 5 A [S4] | **Chọn:** còn dư hơn gấp đôi |
-
-Giắc quá tải thì chỗ chạm nóng lên, nhựa chảy. Đầu nối cũng mòn: loại này chịu khoảng 5.000 lần cắm rút [S4].
+**Chọn giắc nào?** Giắc cũng có mức dòng chịu được. Bơm ăn 2 A, bo mạch ăn thêm khoảng 0,1 A. Con chịu 2,5 A thì sát mép [S3], nên ông thợ lấy con nhìn y hệt mà chịu **5 A** [S4]. Giắc quá tải thì chỗ chạm nóng lên, nhựa chảy.
 
 ## Cầu chì: người chịu chết
 
@@ -63,7 +56,7 @@ Hãy nhớ đường ống nước. Muốn ống không nổ ở chỗ hiểm, n
 
 Cầu chì cũng thế, nhưng nó đứt vì **nóng**. Dòng điện đi qua thì sợi dây ấm lên. Dòng vừa phải, hơi ấm kịp tỏa ra. Dòng quá lớn, sợi dây nóng chảy, mạch đứt [S5].
 
-**Chập thì dòng lớn cỡ nào?** Đỏ chạm đen, điện đi tắt, không qua bơm, không qua bo. Chẳng còn gì cản. Cục nguồn của máy cấp tối đa 10 A, và nó tuôn ra hết 10 A. Tính thử: 12 V × 10 A = **120 W**. Sức nóng ấy dồn vào dây dẫn, cục nguồn và chỗ chạm.
+**Chập thì dòng lớn cỡ nào?** Đỏ chạm đen, điện đi tắt, không qua bơm, không qua bo. Chẳng còn gì cản. Cục nguồn của máy cấp tối đa 10 A, và nó tuôn ra hết 10 A. Mức cao nhất là 12 V × 10 A = **120 W**. Sức nóng ấy chia nhau giữa dây dẫn, cục nguồn và chỗ chạm bé xíu.
 
 ![Chập: dòng điện đi tắt từ dây đỏ sang dây đen; cầu chì nóng chảy, mạch đứt](images/chap.png)
 
@@ -80,15 +73,15 @@ Con số in trên cầu chì là mức nó **chở được lâu dài**, không 
 | 2,1 A (máy chạy thường) | Chở mãi |
 | 4,7 A | Chịu ít nhất một giờ |
 | 6,6 A | Đứt trong vòng hai phút |
-| 12,6 A | Đứt trong khoảng 0,15 tới 3 giây |
+| 8,7 A | Đứt trong khoảng 0,6 tới 10 giây |
 
-Lúc chập, cục nguồn đẩy ra 10 A. Con này đứt sau chừng vài giây, lâu nhất là 10 giây.
+Lúc chập là 10 A, lớn hơn dòng cuối bảng, nên nó đứt trong vòng 10 giây.
 
-**Vì sao là 3,15 A?**
+"Sao không lắp con 10 A cho chắc hả bác?" Minh hỏi. Ông lắc đầu:
 
 | Cầu chì | Chuyện gì xảy ra |
 |---|---|
-| 1 A | Máy chạy bình thường cũng đứt, chừng hai phút là cùng |
+| 1 A | Máy chạy bình thường cũng đứt, tối đa hai phút |
 | 3,15 A | **Vừa đủ:** chạy thường thì yên, chập thì đứt |
 | 10 A | Cục nguồn chỉ cấp tới 10 A, nên nó **không đứt**. Dây cứ nóng mãi |
 
@@ -98,15 +91,15 @@ Quấn giấy bạc còn tệ hơn con 10 A.
 
 ![Một cầu chì loại chậm: bên trong ống thủy tinh có dây nối với lò xo](images/cau-chi-cham.jpg)
 
-*Một kiểu cầu chì loại chậm: nóng lâu thì mối hàn mềm ra, lò xo kéo đứt. Ảnh: DeltaFalcon, CC BY-SA 3.0 [S7].*
+*Một kiểu cầu chì loại chậm: nóng lâu thì mối hàn mềm ra, lò xo kéo đứt [S5]. Con trong ảnh là 0,3 A, không phải con của máy tưới. Ảnh: DeltaFalcon, CC BY-SA 3.0 [S7].*
 
-**Bơm bị kẹt thì sao?** Dòng lên khoảng 5 A. Cầu chì 3,15 A có thể chịu cả giờ, trong khi bơm đã nóng cháy. Vậy cầu chì không lo nổi việc này. Phải có con chip đo dòng rồi tự ngắt, chuyện của một bài sau.
+**Bơm bị kẹt thì sao?** Dòng lên khoảng 5 A. Cầu chì 3,15 A phải vài phút, có khi cả giờ mới đứt, trong khi bơm đã nóng cháy. Cầu chì không lo nổi việc này. Phải có con chip đo dòng rồi tự ngắt, chuyện của một bài sau.
 
 ## Cửa một chiều đỡ nóng
 
-Người gác thứ ba lo việc cắm ngược. Bài P05 đã có một cách: đặt đi-ốt Schottky ở cửa vào. Cửa ấy có lò xo, nên điện đi qua luôn bị hụt.
+Người gác thứ ba lo việc cắm ngược. Cách quen thuộc là đặt một con **đi-ốt** (bài P05). Nó như cánh cửa có lò xo: điện phải tốn sức đẩy mới qua được.
 
-Bo mới của ông thợ dùng cánh cửa khác: một con **MOSFET**, cái van trong bài L19. Cửa này không có lò xo. Nó có **tay kéo**, và chính điện 12 V cầm tay kéo ấy.
+Máy của bà dùng cánh cửa khác, tên là **MOSFET** (cái van trong bài L19). Điện không phải tự đẩy cửa nữa. Cửa có **tay kéo**, và chính điện 12 V cầm tay kéo ấy.
 
 - **Cắm đúng:** 12 V kéo cửa mở toang. Điện đi qua gần như không tốn sức [S8].
 - **Cắm ngược:** tay kéo thả ra, cửa đóng chặt. Máy im, không hỏng.
@@ -117,12 +110,12 @@ Bo mới của ông thợ dùng cánh cửa khác: một con **MOSFET**, cái va
 
 | Cửa một chiều | Hụt | Nhiệt tỏa ra |
 |---|---|---|
-| Schottky (bài P05) | Khoảng 0,5 V | 1 W, nóng vừa |
+| Đi-ốt loại đỡ hụt (Schottky, bài P05) | Khoảng 0,5 V | 1 W, nóng vừa |
 | MOSFET FQP27P06 | Khoảng 0,14 V [S9] | 0,28 W, hơi ấm |
 
 Nhiệt còn chưa tới một phần ba.
 
-**Vậy sao không dùng MOSFET khắp nơi?** Nó đắt hơn, và cần nối thêm tay kéo. Máy nhỏ, ăn ít điện thì đi-ốt là đủ.
+**Sao không dùng MOSFET khắp nơi?** Nó đắt hơn, và cần nối thêm tay kéo. Máy nhỏ, ăn ít điện thì đi-ốt là đủ.
 
 ## Van xả cho cú vọt
 
@@ -130,13 +123,13 @@ Người gác thứ tư lo lúc vôn vọt lên.
 
 Bạn khóa vòi nước thật nhanh, đường ống kêu "cộp". Nước đang chạy bị chặn đột ngột nên dồn lại, đập vào ống. Điện trong sợi dây dài cũng có đà như thế.
 
-Cục nguồn đang cắm sẵn ở tường, ta mới cắm phích vào máy. Dòng điện lao vào nạp các con tụ. Theo đà, nó đẩy vôn lên quá mức. Với 12 V, cú vọt có thể lên **gần gấp đôi** [S10]. Nó ngắn hơn một cái chớp mắt rất nhiều, nhưng đủ hại linh kiện.
+Cục nguồn đang cắm sẵn ở tường, ta mới cắm phích vào máy. Dòng điện lao vào nạp các con **tụ**, những bình chứa điện nhỏ trên bo. Theo đà, nó đẩy vôn lên quá mức. Với 12 V, cú vọt có thể lên **gần gấp đôi** [S10], tức gần 24 V. Mức ấy quá sức nhiều con chip, và sát mép con tụ chỉ chịu 25 V. Gặp cú mạnh hơn, như lúc cuộn dây bị ngắt phụt (bài P04), thì vượt luôn.
 
 Ông thợ gắn một con **TVS**, họ hàng của Zener trong bài P05. Nó là cửa xả, nối từ đường 12 V xuống 0 V. Bình thường nó đóng. Vôn vọt quá mức thì nó mở, xả phần thừa, rồi đóng lại.
 
-![Cú vọt tới gần 24 V: có van xả thì đỉnh bị chặn lại dưới 21,5 V, tụ 25 V phía sau vẫn yên](images/van-xa.png)
+![Cú vọt tới gần 24 V, sát mép tụ 25 V: có van xả thì đỉnh bị chặn thấp hơn, không quá 21,5 V](images/van-xa.png)
 
-**Vì sao chọn loại 13 V?** Con yếu nhất phía sau là tụ chịu 25 V. Van phải đứng yên ở 12 V, và chặn được trước 25 V.
+**Vì sao chọn loại 13 V?** Số 13 V là mức van còn đứng yên, không phải mức nó chặn. Van phải đứng yên ở 12 V, và chặn được trước 25 V.
 
 | TVS | Chuyện gì xảy ra [S11] |
 |---|---|
@@ -144,9 +137,11 @@ Cục nguồn đang cắm sẵn ở tường, ta mới cắm phích vào máy. D
 | Loại 13 V (SMBJ13A) | **Vừa đủ:** 12 V thì yên, cú vọt bị chặn ở mức cao nhất 21,5 V |
 | Loại 30 V | Trên 33 V mới bắt đầu xả: tụ 25 V đã lãnh đủ |
 
-**Nó không đỡ được mọi thứ.** Van xả chỉ nuốt cú vọt ngắn. Cắm nhầm cục nguồn 19 V của máy tính thì van phải xả mãi, nóng lên rồi hỏng. TVS hỏng thường thành chập [S12], và cầu chì đứt theo. Mất hai con rẻ tiền, phần còn lại có nhiều cơ hội sống. Nhưng đó là may mắn, không phải lời hứa.
+**Nó không đỡ được mọi thứ.** Van xả chỉ nuốt cú vọt ngắn. Cắm nhầm cục nguồn 19 V của máy tính thì van phải xả mãi, nóng lên rồi hỏng. TVS hỏng thường thành chập [S12]. Cục nguồn đủ khỏe thì cầu chì đứt theo; cục yếu thì cứ nóng mãi mà cầu chì chưa đứt. Máy sống hay chết là may rủi, nên thấy cắm nhầm thì rút ngay.
 
 ## Tĩnh điện từ ngón tay
+
+Còn một cú vọt nữa, tới từ chính tay ta. Nó không vào bằng đường nguồn, mà vào ở chỗ tay chạm.
 
 Ngày hanh, bạn cởi áo len nghe lách tách, chạm tay nắm cửa thì giật nhói. Đó là **tĩnh điện**: điện tích trên người, chờ dịp phóng ra.
 
@@ -174,7 +169,7 @@ Giờ thử từng tai nạn:
 
 | Tai nạn | Ai ra tay | Ai hy sinh | Làm gì để chạy lại |
 |---|---|---|---|
-| Cắm ngược | Cửa một chiều đóng | Không ai | Đấu lại cho đúng |
+| Cắm ngược | Cửa một chiều đóng | Không ai | Đổi đúng cục nguồn |
 | Chập phía sau | Cầu chì đứt | Cầu chì | Sửa chỗ chập, thay cầu chì |
 | Vọt áp lúc cắm | Van xả mở | Không ai | Không phải làm gì |
 
@@ -182,19 +177,19 @@ Giờ thử từng tai nạn:
 
 **Vì sao cầu chì đứng gần đầu?** Nó chỉ cứu được những gì **đứng sau** nó. Dây trong máy bị chuột cắn, hay chính van xả bị chập, nó đều lo được vì các thứ ấy ở phía sau.
 
-**Vì sao van xả đứng sau cửa một chiều?** Con TVS này giống đi-ốt: đẩy ngược cực thì nó dẫn luôn. Đặt nó trước cửa, hễ cắm ngược là nó dẫn thẳng, cầu chì đứt oan. Đặt sau cửa, cắm ngược chẳng ai hề hấn gì.
+**Vì sao van xả đứng sau cửa một chiều?** Loại van này gặp điện ngược là mở toang. Đặt nó trước cửa thì mỗi lần cắm ngược, cầu chì lại đứt oan. Đặt sau cửa thì cửa đã che cho nó.
 
 ## Khi máy im
 
 Máy im, đừng vội thay. Làm ba bước:
 
 1. **Rút điện.** Chờ một phút cho tụ cạn.
-2. **Tháo cầu chì ra, đo thông mạch.** Kêu bíp là còn tốt. Im là đứt. Đừng chỉ nhìn bằng mắt: có khi chỗ đứt nằm khuất dưới nắp kim loại.
-3. **Cầu chì đứt thì tìm lý do.** Vẫn không có điện, đo giữa đường dương và 0 V của bo. Kêu bíp **mãi không dứt** là còn chập ở đâu đó. Hay gặp: dây chạm nhau, hoặc van xả TVS đã chập.
+2. **Đo cầu chì.** Tháo nó ra. Lấy **đồng hồ đo điện**, vặn sang nấc kêu bíp, chạm hai que vào hai đầu. Kêu là còn tốt, im là đứt. Đừng chỉ nhìn: chỗ đứt có khi nằm khuất dưới nắp kim loại.
+3. **Cầu chì đứt thì tìm chỗ chập.** Vẫn để máy rút điện. Tháo dây bơm ra, vì cuộn dây của nó cũng làm đồng hồ kêu. Chạm hai que vào hai chân van xả. Kêu **mãi không dứt** là còn chập. Kêu một tiếng rồi tắt thường chỉ là tụ đang nạp.
 
-Chỉ kêu một tiếng rồi tắt thì thường là tụ đang nạp, không phải chập.
+Hay gặp nhất: dây chạm nhau, hoặc chính van xả đã chập. Cửa một chiều đang đóng che mất phần phía trước, nên đo thêm một lần ngay sau cầu chì.
 
-Thay con mới mà đứt ngay lần nữa thì **dừng**. Đừng thay con to hơn. Cầu chì đang nói thật: máy còn chập.
+Thay con mới mà đứt ngay lần nữa thì **dừng**. Đừng thay con to hơn.
 
 ## Điều cần nhớ
 
@@ -219,7 +214,7 @@ Minh bỏ tờ giấy bạc vào bếp, và ghi lên nắp máy: "3,15 A, loại
 
 1. Không. Nó có thể chịu hơn một giờ. Vượt càng nhiều mới đứt càng nhanh.
 2. Lúc chập, cục nguồn chỉ cấp tới 10 A. Con 10 A không đứt, dây nóng mãi.
-3. Không gì cả. Cửa một chiều đã đóng. Đấu lại cho đúng là chạy.
+3. Không gì cả. Cửa một chiều đã đóng. Đổi đúng cục nguồn là chạy.
 4. Nó coi 12 V bình thường là cú vọt, xả mãi tới khi hỏng.
 5. Dừng. Rút điện, tìm chỗ chập. Không lắp con to hơn.
 
@@ -227,9 +222,9 @@ Minh bỏ tờ giấy bạc vào bếp, và ghi lên nắp máy: "3,15 A, loại
 
 Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua vẫn hiểu bài, nhưng hãy đọc mục Lưu ý trước khi cắm điện.
 
-**Cầu chì tự hồi.** Còn gọi là PTC hay polyfuse. Đó là miếng nhựa trộn bột than. Dòng quá lớn thì nó nóng, nở ra, các hạt than rời nhau, điện gần như bị chặn [S16]. Rút điện cho nguội, nó dẫn lại. Nó tiện cho cổng USB, nơi không ai muốn mở máy thay cầu chì. Đổi lại, nó cắt chậm, khi cắt vẫn rò một ít, và sau mỗi lần cắt thì cản nhiều hơn trước.
+**Cầu chì tự hồi.** Còn gọi là PTC hay polyfuse. Đó là miếng nhựa trộn bột than. Dòng quá lớn thì nó nóng, nở ra, các hạt than rời nhau, điện gần như bị chặn [S16]. Rút điện cho nguội, nó dẫn lại. Nó hợp với chỗ không ai muốn mở máy thay cầu chì. Đổi lại, nó cắt chậm, khi cắt vẫn rò một ít, và sau mỗi lần cắt thì cản nhiều hơn trước.
 
-Nó còn có hai con số. Con MF-R300 **giữ** được 3 A, nhưng phải tới 6 A mới chắc chắn **cắt** [S17]. Giữa hai mức ấy thì không biết trước được. Trời nóng thì cả hai số đều tụt.
+Nó còn có hai con số. Con MF-R300 **giữ** được 3 A, nhưng phải tới 6 A mới chắc chắn **cắt**, tính ở khoảng 23 °C [S17]. Giữa hai mức ấy thì không biết trước được. Trời nóng thì cả hai số đều tụt.
 
 **Bảng của cầu chì 3,15 A loại chậm** (họ FST 5×20, chuẩn IEC) [S6]:
 
@@ -243,7 +238,7 @@ Nó còn có hai con số. Con MF-R300 **giữ** được 3 A, nhưng phải t�
 
 Cầu chì theo chuẩn Mỹ (UL) có cách ghi số khác: cùng dòng thì con UL đứt sớm hơn. Khi thay, giữ đúng chuẩn cũ.
 
-**Khả năng cắt** (breaking capacity). Đó là dòng lớn nhất mà cầu chì còn cắt được an toàn [S5]. Con ống thủy tinh ở trên cắt được 35 A [S6]. Cục nguồn 10 A thì dư. Nhưng ắc quy có thể tuôn ra hàng trăm ampe khi chập: tia lửa trong ống có thể không tắt, ống có thể nổ. Dùng ắc quy thì phải chọn loại có khả năng cắt lớn, đặt sát cực ắc quy.
+**Khả năng cắt** (breaking capacity). Đó là dòng lớn nhất mà cầu chì còn cắt được an toàn [S5]. Con ống thủy tinh ở trên cắt được 35 A, ghi cho điện xoay chiều 250 V [S6]. Cục nguồn 10 A thì dư. Nhưng ắc quy có thể tuôn ra hàng trăm ampe khi chập: tia lửa trong ống có thể không tắt, ống có thể nổ. Dùng ắc quy thì phải chọn loại có khả năng cắt lớn, đặt sát cực ắc quy.
 
 **Nhiều cục nguồn tự ngắt khi chập.** Nó có thể ngắt trước khi cầu chì kịp đứt. Vẫn cần cầu chì, vì không phải cục nguồn nào cũng làm thế.
 
@@ -251,30 +246,30 @@ Cầu chì theo chuẩn Mỹ (UL) có cách ghi số khác: cùng dòng thì con
 
 **Giới hạn của tay kéo.** Chênh lệch giữa G và S của FQP27P06 không được quá 25 V [S9]. Van xả đứng ngay sau nó, chặn ở mức 21,5 V, nên giữ luôn cho chân này. Đường 24 V thì cần thêm một con Zener ở chân G.
 
-**Phép tính nhiệt.** Lúc mở, MOSFET cản tối đa 0,07 Ω [S9]. Hụt: 2 × 0,07 = 0,14 V. Nhiệt: 2 × 2 × 0,07 = 0,28 W. Khi nóng lên, nó cản nhiều hơn, nên số thật cao hơn một chút.
+**Phép tính nhiệt.** Lúc mở, MOSFET cản tối đa 0,07 Ω [S9]. Hụt: 2 × 0,07 = 0,14 V. Nhiệt: 2 × 2 × 0,07 = 0,28 W. Khi nóng lên, nó cản nhiều hơn, nên số thật có thể cao hơn.
 
 **Nó không chặn điện chảy lui.** Khi cửa đã mở, điện đi được cả hai chiều. Nếu bo có pin dự phòng ở phía sau, phải dùng mạch khác.
 
-**Các con số của TVS** [S11]. Với SMBJ13A: 13 V là mức còn đứng yên, 14,4 tới 15,9 V là mức bắt đầu xả, 21,5 V là mức chặn cao nhất khi nuốt 27,9 A. "600 W" là sức chịu một cú ngắn cỡ một phần nghìn giây, không phải chịu mãi. Ắc quy lúc sạc lên quá 13 V, nên phải chọn loại cao hơn. Đuôi chữ CA là loại hai chiều. Loại một chiều thân có vạch: vạch quay về phía 12 V.
+**Các con số của TVS** [S11]. Với SMBJ13A, 13 V là mức còn đứng yên. Nó bắt đầu xả ở 14,4 tới 15,9 V. Khi nuốt 27,9 A, mức chặn cao nhất là 21,5 V. "600 W" là sức chịu một cú ngắn cỡ một phần nghìn giây, không phải chịu mãi. Ắc quy lúc sạc lên quá 13 V, nên phải chọn loại cao hơn. Đuôi chữ CA là loại hai chiều. Loại một chiều thân có vạch: vạch quay về phía 12 V.
 
 **Có bo đặt TVS ngay sau cầu chì.** Khi ấy người ta dùng loại hai chiều, để cắm ngược không làm đứt cầu chì. Nó che được cả cửa một chiều. Hai cách đều gặp; cái chính là hiểu vì sao.
 
-**Cú vọt khi cắm nóng.** Tụ hóa lớn ở cửa vào làm dịu cú vọt, tụ gốm nhỏ thì không [S10]. Cách đơn giản nhất: cắm phích vào máy trước, cắm cục nguồn vào tường sau.
+**Cú vọt khi cắm nóng.** Tụ hóa lớn ở cửa vào làm dịu cú vọt [S10]. Cách đơn giản nhất: cắm phích vào máy trước, cắm cục nguồn vào tường sau.
 
-**Tĩnh điện tính ra sao?** Người ta mô phỏng cơ thể bằng một con tụ 100 pF nối với điện trở 1.500 Ω [S18]. Ở 3.000 V, năng lượng chỉ khoảng 0,00045 J, nhưng dòng đỉnh tới 2 A trong chưa đầy một phần triệu giây.
+**Tĩnh điện tính ra sao?** Người ta mô phỏng cơ thể bằng một con tụ nối với một điện trở [S18]. Trị số hay dùng là 100 pF và 1.500 Ω. Ở 3.000 V, năng lượng chỉ khoảng 0,00045 J, nhưng dòng đỉnh tới 2 A trong chưa đầy một phần triệu giây.
 
 **Hỏng ngầm.** Cú phóng có thể làm linh kiện yếu đi mà chưa chết hẳn. Chuyện này còn được bàn cãi, và rất khó chứng minh [S13].
 
 **Van tí hon khác van to chỗ nào?** TPD2E001 chỉ thêm khoảng 1,5 pF vào đường tín hiệu [S14], nên không làm méo tín hiệu nhanh. Đổi lại, nó không đỡ nổi cú vọt của đường nguồn.
 
-**Cỡ giắc tròn.** Phích hay gặp có vỏ ngoài 5,5 mm, lỗ trong 2,1 hoặc 2,5 mm. Phích lỗ 2,5 mm cắm vào kim 2 mm vẫn lọt, nhưng lỏng, lúc chạm lúc không.
+**Giắc tròn.** Con 2,5 A là PJ-002A, con 5 A là PJ-002AH. Cả hai chịu khoảng 5.000 lần cắm rút [S4]. Lúc bơm kẹt ở 5 A thì con 5 A cũng vừa chạm mép. Phích hay gặp có vỏ ngoài 5,5 mm, lỗ trong 2,1 hoặc 2,5 mm. Phích lỗ 2,5 mm cắm vào kim 2 mm vẫn lọt, nhưng lỏng, lúc chạm lúc không.
 
-**Đặt ở đâu trên bo?** Cả bốn đứng sát cửa vào, theo đúng hàng. Đường từ van xả xuống 0 V phải ngắn và to. Đi vòng xa thì cú vọt tới chip trước.
+**Đặt ở đâu trên bo?** Cả bốn đứng sát cửa vào, theo đúng hàng. Đường từ van xả xuống 0 V phải ngắn và to. Đi vòng xa thì chính đoạn dây ấy cản cú vọt nhanh, làm vôn ở phía chip vẫn lên cao.
 
 ## Lưu ý
 
 - Chỉ tập với nguồn thấp áp, từ 12 V trở xuống, và rút điện trước khi tháo cầu chì.
-- Thay cầu chì **đúng dòng, đúng loại nhanh hay chậm, đúng số vôn**. Không dùng dây đồng, giấy bạc hay con to hơn.
+- Thay cầu chì **đúng dòng, đúng loại nhanh hay chậm, đúng số vôn**, khả năng cắt không thấp hơn con cũ. Không dùng dây đồng, giấy bạc hay con to hơn.
 - Cầu chì chống cháy, không chống điện giật.
 - Không mở cục nguồn, không tự sửa cầu chì bên trong đồ cắm điện 220 V.
 - Ắc quy chập có thể gây bỏng và cháy nổ. Đừng dùng nó để tập.

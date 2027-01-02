@@ -1,0 +1,70 @@
+{
+  "id": "P02",
+  "title": "Điện trở: vì sao phải cố ý cản dòng điện",
+  "topic": "ky-thuat",
+  "sections": [
+    "Tóm tắt",
+    "Vì sao đèn cháy",
+    "Tính số ôm cần dùng",
+    "Bên trong có gì",
+    "Đọc vạch màu",
+    "Điện trở nóng tới đâu",
+    "Chia điện áp",
+    "Giữ cho nút bấm khỏi lơ lửng",
+    "Đo dòng của máy bơm",
+    "Khi điện trở hỏng",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://learn.sparkfun.com/tutorials/resistors",
+    "https://learn.sparkfun.com/tutorials/voltage-dividers",
+    "https://learn.sparkfun.com/tutorials/pull-up-resistors",
+    "https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds",
+    "https://www.vishay.com/docs/30100/wsl.pdf"
+  ],
+  "key_terms": [
+    "điện trở",
+    "LED",
+    "công suất",
+    "oát",
+    "vạch màu",
+    "sai số",
+    "chia áp",
+    "kéo lên",
+    "đo dòng",
+    "màng than",
+    "màng kim loại",
+    "dây quấn",
+    "biến trở",
+    "datasheet"
+  ],
+  "min_words": 2600,
+  "max_words": 5000,
+  "min_citations": 20,
+  "min_independent_sources": 8,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Bên trong có gì",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "min_images": 2,
+  "language": "vi",
+  "slides": {
+    "min": 26,
+    "max": 34
+  }
+}

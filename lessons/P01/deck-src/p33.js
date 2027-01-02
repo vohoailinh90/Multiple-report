@@ -1,0 +1,7 @@
+Q(33,6,1,'Đọc thêm: bốn điều cho người muốn đi sâu','','[S2], [S6], [S8], [S11], [S12], [S13]');
+const c=['Công suất = điện áp × dòng điện','Electron chạy ngược chiều quy ước','Một chiều và xoay chiều','Cộng lại luôn đủ 9 V'].map((t,i)=>{const x=96+i%2*880,y=190+(i>1)*380;R(x,y,i>2?678:848,i==1||i<1?350:362,W,{s:W,r:26});T(x+28,y+10,800,70,t,42,X[6],{f:1});return[x,y]});
+{const [x,y]=c[0];V(x+30,y+96,20,60,U);Z(x+66,y+90,760,72,'loại nhỏ chịu 0,25 W',38,U);V(x+30,y+176,648,60,DO);Z(x+48,y+176,620,60,'con 10 Ω nối pin 9 V: 8,1 W',38,W);Z(x+30,y+256,800,80,'Mức tỏa nhiệt, tính bằng oát (W). Gấp hơn 30 lần!',32)}
+{const [x,y]=c[1];R(x+60,y+150,728,90,'#E8C9A8',{r:44});for(let i=0;i<5;i++){const a=x+170+i*130;L(a-22,y+195,a-60,y+195,I,6,{a:1,z:18});E(a-22,y+173,44,44,NU,{w:4});D(a-22,y+171,44,44,'−',34)}
+AR(x+200,y+116,x+600,y+116,BL,16);D(x+40,y+244,768,96,'mũi tên xanh: chiều quy ước, từ + về −\nhạt − : electron, tính toán không đổi',32)}
+{const [x,y]=c[2];L(x+40,y+170,x+370,y+170,BL,12);D(x+30,y+196,350,60,'pin: một chiều (DC)',34);const p=[];for(let i=0;i<=40;i++)p.push(x+460+i*8.5,y+150-54*Math.sin(i*Math.PI/10));PL(p,DO,10);L(x+450,y+150,x+810,y+150,GY,4);D(x+440,y+210,390,130,'ổ điện: xoay chiều (AC)\nViệt Nam: 220 V, 50 Hz',32);D(x+30,y+256,350,80,'chỉ chạy một hướng',32,'#3E565A')}
+{const [x,y]=c[3];R(x+40,y+100,598,70,DO,{r:0});D(x+40,y+100,598,70,'pin 9 V',42,W);R(x+40,y+176,299,70,OM,{r:0});R(x+339,y+176,299,70,OM,{r:0});D(x+40,y+176,299,70,'4,5 V',42);D(x+339,y+176,299,70,'4,5 V',42);D(x+20,y+262,638,80,'R1 và R2 của mạch tập',38)}

@@ -1,0 +1,5 @@
+Q(10,2,0,'Dòng điện = điện áp : điện trở','Phép chia này tên là định luật Ôm.','[S1]');
+[['Dòng điện','lượng chảy',BL,W],['Điện áp','sức đẩy',VO,W],['Điện trở','mức cản',OM,I]].forEach(([a,b,f,k],i)=>{const x=96+i*620;R(x,226,488,210,f,{sh:8});T(x,240,488,110,a,66,k,{f:1,c:1});D(x,344,488,70,b,42,k);if(i<2)D(x+500,226,108,210,i?':':'=',100)});
+[['Đẩy gấp đôi: chảy gấp đôi',1],['Cản gấp đôi: chảy còn một nửa',0]].forEach(([t,k],i)=>{const x=96+i*880;R(x,476,848,290,W,{sh:8});D(x,484,848,68,t,44,k?VO:OT);
+for(const j of[0,1]){const a=x+50+j*410,f=k?(j?28:14):(j?14:28);if(k)for(let n=0;n<=j;n++)PU(a+46+n*64,650,56);else for(let n=0;n<=j;n++)R(a+n*76,622,60,56,OM,{r:4,w:4});AR(a+(k?j?166:96:j?160:90),650,a+(j?j&&268:210),650,BL,f);D(a,700,320,54,j?(k?'chảy ×2':'còn một nửa'):'lúc đầu',34)}});
+R(96,802,1558,130,KL,{sh:8});H(395,806,1200,122,`<strong><span style="color:${VO}">9 V</span> : <span style="color:${OT}">1.500 Ω</span> = 0,006 A = <span style="color:${BL}">6 mA</span></strong>`,64);

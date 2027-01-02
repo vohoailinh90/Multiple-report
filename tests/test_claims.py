@@ -426,6 +426,10 @@ class RecordTests(unittest.TestCase):
     def test_the_course_ids_never_move_the_general_numbering(self):
         self.assertEqual(claims.next_id({"L16", "F18", "A18", "J24"}), "L17")
         self.assertEqual(claims.next_id({"F01", "J01"}), "L00")
+        self.assertEqual(claims.next_id({"P01", "K01", "L23"}), "L24")
+        for lesson in ("P01", "K05", "G05", "E06"):  # the electronics course
+            self.assertTrue(claims.LESSON_ID.fullmatch(lesson))
+        self.assertFalse(claims.LESSON_ID.fullmatch("X01"))
 
     def test_freud_adler_jung_ids_are_lesson_ids_and_other_letters_are_not(self):
         for good in ("F03", "A02", "J02", "L17"):

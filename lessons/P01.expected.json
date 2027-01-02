@@ -1,0 +1,68 @@
+{
+  "id": "P01",
+  "title": "Mạch điện, sơ đồ và đồng hồ đo",
+  "topic": "ky-thuat",
+  "sections": [
+    "Tóm tắt",
+    "Điện chạy theo vòng kín",
+    "Điện áp: hai điểm chênh nhau",
+    "Dòng điện và điện trở",
+    "Tính trước dòng điện",
+    "Hai điện trở nối thành một hàng",
+    "Đọc sơ đồ mạch",
+    "Đo điện áp",
+    "Tìm chỗ hỏng",
+    "Ba cách đặt đồng hồ",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law",
+    "https://learn.sparkfun.com/tutorials/what-is-a-circuit",
+    "https://learn.sparkfun.com/tutorials/how-to-read-a-schematic",
+    "https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter",
+    "https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard"
+  ],
+  "key_terms": [
+    "điện áp",
+    "dòng điện",
+    "điện trở",
+    "định luật Ôm",
+    "công suất",
+    "mạch kín",
+    "ngắn mạch",
+    "GND",
+    "nối tiếp",
+    "song song",
+    "bo cắm",
+    "đồng hồ đo",
+    "thông mạch"
+  ],
+  "min_words": 2600,
+  "max_words": 5000,
+  "min_citations": 20,
+  "min_independent_sources": 8,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Tóm tắt",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "min_images": 2,
+  "language": "vi",
+  "slides": {
+    "min": 26,
+    "max": 34
+  }
+}

@@ -17,9 +17,9 @@ const CP=(x,y,s=1,q)=>{for(const i of[-1,1])q?V(x-62*s,y+i*16*s-7*s,124*s,14*s,T
 const CL=(x,y,w,n=4,k=12,c=DG)=>{const r=w/n/2;for(let i=0;i<n;i++)A(x-w/2+r*(2*i+1),y,r,180,360,c,k)};
 const DI=(x,y,s,c=I)=>{G(x-s*.58,y-s*.5,s*1.16,s*1.33,3,W,{s:c,w:8});V(x-s*.5,y-s*.58,s,10,c)};
 // BÁNH XE nặng WH (g: góc quay), CO cuộn cảm thật (trống quấn dây), VA van nước (o: mở), TR biến áp lõi sắt, NM nam châm, SC cục sạc, BU bóng vọt
-const WH=(x,y,r,g=0,c=DG)=>{for(let i=0;i<4;i++){const a=(g+i*45)/57.3,u=r*Math.cos(a),v=r*Math.sin(a);L(x-u,y-v,x+u,y+v,I,r*.2)}E(x-.72*r,y-.72*r,1.44*r,1.44*r,c,{w:r*.09});E(x-.4*r,y-.4*r,.8*r,.8*r,DN,{w:r*.07});O(x,y,.13*r,W)};
+const WH=(x,y,r,g=0,c=DG,v=I)=>{for(let i=0;i<4;i++){const a=(g+i*45)/57.3,u=r*Math.cos(a),w=r*Math.sin(a);L(x-u,y-w,x+u,y+w,v,r*.2)}E(x-.72*r,y-.72*r,1.44*r,1.44*r,c,{w:r*.09});E(x-.4*r,y-.4*r,.8*r,.8*r,DN,{w:r*.07});O(x,y,.13*r,W)};
 const CO=(x,y,s,t)=>{R(x-90*s,y-70*s,180*s,140*s,DG,{r:10*s,w:6*s});for(let i=1;i<7;i++)L(x-84*s,y-64*s+i*18*s,x+84*s,y-64*s+i*18*s,DN,4*s);for(const k of[-1,1])R(x-110*s,y+k*78*s-24*s,220*s,48*s,DE,{r:14*s,w:6*s});if(t)D(x-110*s,y-102*s,220*s,48*s,t,34*s,W)};
-const VA=(x,y,h,o)=>{const d=o?h*.95:0;R(x-13,y-h/2-d-18,26,h+22,o?U:DO,{r:6,w:5});L(x-34,y-h/2-d-24,x+34,y-h/2-d-24,I,12)};
+const VA=(x,y,h,o)=>{const d=o?h*.95:0;R(x-13,y-h/2-d-18,26,h+22,o?U:DO,{r:6,w:5});L(x-34,y-h/2-d-24,x+34,y-h/2-d-24,XA,12)};
 const TR=(x,y,w,h,a,b,ca=DO,cb=U)=>{R(x,y,w,h,'#A9B4B8',{r:10,w:7});R(x+w*.24,y+h*.22,w*.52,h*.56,W,{r:4,w:6});for(const [q,n,c] of[[0,a,ca],[1,b,cb]]){const cx=x+w*(q?.88:.12),m=h*.5/n;for(let i=0;i<n;i++)R(cx-w*.17,y+h*.25+i*m+2,w*.34,m-4,c,{r:m/2,w:3})}};
 const NM=(x,y,w,h)=>{R(x,y,w/2,h,BL,{r:0,w:6});R(x+w/2,y,w/2,h,DO,{r:0,w:6});D(x,y,w/2,h,'N',h*.55,W);D(x+w/2,y,w/2,h,'S',h*.55,W)};
 const SC=(x,y,s,f='#F4F6F7')=>{for(const i of[-1,1])R(x+i*26*s-7*s,y-96*s,14*s,44*s,GY,{r:4*s,w:4*s});R(x-62*s,y-56*s,124*s,130*s,f,{r:18*s,w:6*s})};

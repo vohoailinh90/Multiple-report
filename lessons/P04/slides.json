@@ -1,0 +1,582 @@
+{
+  "title": "Cuộn cảm và biến áp: cuộn dây làm được gì mà dây thẳng không làm được",
+  "subtitle": "Kỹ thuật · Bài P04",
+  "slides": [
+    {
+      "title": "Mục lục",
+      "section": "Tóm tắt",
+      "sources": [],
+      "bullets": [
+        "Bên trong: dây quấn thành nam châm, dòng khó đổi",
+        "Làm êm và cú vọt: răng cưa quanh 0,2 A, lối vòng cho dòng",
+        "Chặn rung: cục phình tròn trên dây cáp",
+        "Biến áp: 220 V thành 12 V, hai dây không chạm",
+        "Chọn và hỏng: ba câu hỏi, lõi quá sức, dây cháy",
+        "Ôn và đi sâu: tự kiểm tra, tra cứu, an toàn"
+      ],
+      "notes": "Cả bài xoay quanh một hình: cái bánh xe nặng nằm giữa ống nước. Chương một cho xem bên trong cuộn dây và vì sao nó không cho dòng điện đổi đột ngột. Chương hai kể việc làm êm và cái tật vọt vôn. Chương ba là chặn điện rung. Chương bốn nói về biến áp, chỗ ấy ta tạm bỏ bánh xe và dùng nam châm. Chương năm dạy chọn một cuộn. Chương cuối để ôn và tra cứu. Dải viên ở góc phải trên cho biết bạn đang học việc nào. Nếu chưa xem bài P01, chỉ cần nhớ: điện là nước, dây là ống, nguồn là cái bơm.",
+      "layout": "contents",
+      "tone": "light",
+      "chapter": "Mục lục"
+    },
+    {
+      "title": "Chỉ là một đoạn dây thôi mà?",
+      "section": "Tóm tắt",
+      "sources": [],
+      "bullets": [
+        "1. Minh đo: gần 0 Ω",
+        "2. “Thay bằng dây thẳng!”",
+        "3. Ông thợ giữ tay lại",
+        "“Thay đi, rồi phần 5 V có thể ăn đủ 12 V. Con chip cháy đấy.”"
+      ],
+      "notes": "Minh lau bụi cho máy tưới cây của bà. Giữa bo mạch có một cục đen, quấn kín dây đồng. Minh đo hai đầu, gần như 0 Ω, điện đi qua thoải mái. Thế thì nó chỉ là một đoạn dây, quấn lại làm gì cho chật chỗ? Minh định thay bằng dây thẳng cho gọn. Ông thợ điện đầu ngõ giữ tay Minh lại: thay đi, rồi phần 5 V của máy có thể ăn đủ 12 V. Cùng một sợi dây đồng, sao quấn lại thì khác? Cả bài sẽ trả lời câu ấy. Minh, bà và ông thợ là chuyện do bài đặt ra.",
+      "layout": "flow",
+      "tone": "light",
+      "chapter": "Bên trong"
+    },
+    {
+      "title": "Ba việc và một tật",
+      "section": "Tóm tắt",
+      "sources": [],
+      "bullets": [
+        "1 · Làm êm: giữ cho dòng điện chảy đều",
+        "2 · Chặn rung: điện đều thì qua, điện rung bị giữ lại",
+        "3 · Đổi vôn: 220 V thành 12 V, hai dây không chạm",
+        "Tật vọt: ngắt phụt thì vôn vọt rất cao"
+      ],
+      "notes": "Cục dây ấy tên là cuộn cảm. Nó làm được ba việc. Việc một, nó làm êm: dòng điện giật cục đi qua thì thành chảy đều. Việc hai, nó chặn rung: điện đi đều thì qua, điện rung nhanh thì bị giữ lại. Việc ba, đặt hai cuộn cạnh nhau thì đổi được vôn mà hai dây không chạm nhau. Nó cũng có một cái tật: ngắt điện đột ngột thì vôn vọt lên rất cao. Hai việc đầu và cái tật đều từ một điều mà ra: cuộn dây không chịu cho dòng điện đổi đột ngột. Việc thứ ba nhờ nam châm. Từ đây, viên màu ở góc phải trên cho biết trang đang nói về việc nào.",
+      "layout": "card-grid",
+      "tone": "dark",
+      "chapter": "Bên trong"
+    },
+    {
+      "title": "Quấn dây lại thì thành nam châm mạnh",
+      "section": "Bên trong có gì",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Dây thẳng: nam châm rất yếu",
+        "Quấn nhiều vòng: các vòng góp sức, mạnh lên",
+        "Thêm lõi sắt hoặc gốm từ: mạnh gấp nhiều lần",
+        "Cuộn cảm: dây bọc cách điện, quấn nhiều vòng, thường có lõi"
+      ],
+      "notes": "Có điện chạy qua, dây nào cũng thành một nam châm yếu. Quấn nhiều vòng thì các vòng góp sức, nam châm mạnh lên. Thêm một cái lõi sắt hay gốm từ ở giữa, nó còn mạnh hơn nhiều lần. Dựng nam châm lên thì tốn sức. Sức ấy không mất đi mà nằm chờ trong nam châm. Khi dòng điện yếu đi, nam châm trả sức lại và cố giữ cho dòng chảy tiếp. Đó là gốc của mọi chuyện trong bài này. Nét xanh trong hình chỉ gợi ý vùng nam châm, không vẽ đúng tỷ lệ. Chỗ dễ nhầm: sợi dây phải có lớp cách điện, nếu không các vòng chạm nhau và điện đi tắt.",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "chapter": "Bên trong"
+    },
+    {
+      "title": "Cuộn cảm như bánh xe nặng giữa ống nước",
+      "section": "Bên trong có gì",
+      "sources": [
+        "S3"
+      ],
+      "bullets": [
+        "Mới đẩy: ì ra, nước qua rất ít",
+        "Đẩy mãi: quay nhanh, nước chảy mạnh",
+        "Thôi đẩy: còn đà, kéo nước đi tiếp"
+      ],
+      "notes": "Nhớ lại vòng nước ở bài P01: điện là nước, dây là ống, nguồn là cái bơm. Cuộn cảm giống một bánh xe rất nặng nằm giữa ống. Nước muốn qua thì phải đẩy nó quay. Mới đẩy, bánh xe ì ra, nước qua rất ít. Đẩy mãi thì nó quay nhanh dần, nước chảy mạnh dần. Thôi đẩy, bánh xe còn đà nên vẫn kéo nước đi tiếp một lúc. Đây là phép so sánh để dễ hình dung, trong cuộn dây thật không có gì quay. Thứ nặng ở đây là nam châm: dựng lên thì tốn sức, bỏ xuống thì trả sức. Ở trang này, mũi tên dài là nước chảy mạnh.",
+      "layout": "flow",
+      "tone": "dark",
+      "chapter": "Bên trong"
+    },
+    {
+      "title": "Bánh xe nặng cỡ nào? Đo bằng henry",
+      "section": "Bên trong có gì",
+      "sources": [
+        "S1"
+      ],
+      "bullets": [
+        "Nhẹ: dòng dễ đổi. Nặng: dòng khó đổi",
+        "1 H, henry: lớn lắm",
+        "1 mH: một phần nghìn henry",
+        "1 µH, micrôhenry: một phần triệu henry",
+        "Trên bo mạch hay gặp cỡ µH. Cuộn của máy tưới: 100 µH"
+      ],
+      "notes": "Bánh xe càng nặng, dòng nước càng khó đổi. Độ nặng ấy của cuộn dây đo bằng henry, viết tắt là H. Một henry lớn lắm, nên trên bo mạch ta hay gặp µH, đọc là micrôhenry, một phần triệu henry. Thỉnh thoảng gặp mH, một phần nghìn henry. Tên kỹ thuật của độ nặng này là độ tự cảm. Quấn nhiều vòng hơn hoặc thêm lõi thì số henry tăng. Cuộn dây trên máy tưới của bà là 100 µH. Chương sau sẽ nói vì sao là 100 mà không phải 10 hay 1.000.",
+      "layout": "layers",
+      "tone": "light",
+      "chapter": "Bên trong"
+    },
+    {
+      "title": "Vì sao Minh đo ra gần 0 Ω?",
+      "section": "Dòng điện không đổi đột ngột",
+      "sources": [],
+      "bullets": [
+        "Lúc dòng đang đổi: khác hẳn dây thẳng",
+        "Lúc dòng đã đều: y như dây thẳng",
+        "Đồng hồ không cho thấy lúc đầu, nên Minh tưởng chỉ là dây"
+      ],
+      "notes": "Qua cuộn cảm, dòng điện chỉ tăng dần hoặc giảm dần, không nhảy bậc. Vậy sao Minh đo được gần 0 Ω? Vì đồng hồ đẩy đều một chiều. Chỉ một thoáng là bánh xe đã quay đều, nước qua thoải mái, và cuộn dây khi ấy y như một đoạn dây thẳng. Nó chỉ khác dây thẳng lúc dòng điện đang đổi. Lúc ấy quá ngắn, đồng hồ không cho thấy. Đây là chỗ dễ nhầm nhất của cả bài: số đo 0 Ω là đúng, nhưng nó chỉ kể một nửa câu chuyện. Nửa còn lại là chuyện của những lúc dòng điện lên xuống.",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "chapter": "Bên trong"
+    },
+    {
+      "title": "Tụ và cuộn cảm: như đứng trước gương",
+      "section": "Dòng điện không đổi đột ngột",
+      "sources": [],
+      "bullets": [
+        "Tụ điện: giữ vôn cho êm",
+        "Cuộn cảm: giữ dòng cho êm",
+        "Nhớ một câu: tụ giữ vôn, cuộn dây giữ dòng"
+      ],
+      "notes": "Đặt cạnh con tụ của bài P03, hai thứ như người đứng trước gương. Tụ là màng cao su chắn ngang ống: nó chứa điện rồi trả, nhờ thế giữ cho vôn khỏi tụt. Cuộn cảm là bánh xe nặng: nó có đà, nhờ thế giữ cho dòng điện khỏi giật. Chưa xem bài P03 thì chỉ cần nhớ vậy là đủ. Nhìn ký hiệu ở dưới: tụ là hai vạch không chạm nhau, cuộn cảm là một hàng vòng cung. Sang chương ba ta sẽ gặp lại cặp soi gương này lần nữa, lúc nói về điện rung.",
+      "layout": "lookup-table",
+      "tone": "dark",
+      "chapter": "Bên trong"
+    },
+    {
+      "title": "Đổi 12 V thành 5 V bằng cách đóng mở",
+      "section": "Làm êm dòng điện",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "12 V, qua cái van, tới con chip 5 V",
+        "Sau van: 12 V, 0 V, 12 V, 0 V... giật cục",
+        "Trung bình ra 5 V, nhưng con chip cần 5 V đều"
+      ],
+      "notes": "Máy bơm của bà chạy 12 V, còn con chip chạy 5 V. Trên bo có một mạch hạ áp để đổi. Trong mạch ấy có một cái van điện. Nó chỉ biết mở hẳn hoặc khóa hẳn, 150 nghìn lần mỗi giây. Van mở thì phía sau nhận 12 V, van khóa thì 0 V. Tính trung bình ra 5 V. Hình vẽ đúng tỷ lệ: trong mỗi nhịp, van mở ngắn hơn khóa. Nhưng trung bình 5 V không phải là 5 V thật. Con chip vẫn bị dội 12 V ở mỗi lần van mở, và nó không chịu được. Vì thế mới cần cục dây đồng nằm ngay sau van.",
+      "layout": "timeline",
+      "tone": "light",
+      "chapter": "Làm êm và cú vọt"
+    },
+    {
+      "title": "Cuộn cảm nối liền những lần giật",
+      "section": "Làm êm dòng điện",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "Van mở: dòng lên dốc. 12 V đẩy, bánh xe quay nhanh dần",
+        "Van khóa: dòng xuống dốc. Bánh xe còn đà, kéo dòng đi tiếp",
+        "Đi-ốt: lối vòng",
+        "Chưa kịp xuống hết thì van lại mở"
+      ],
+      "notes": "Bên trái, van mở: nguồn 12 V đẩy, bánh xe quay nhanh dần, dòng điện lên dốc. Cuộn cảm đỡ phần vôn chênh giữa 12 V và 5 V. Bên phải, van khóa: nguồn không đẩy nữa, nhưng bánh xe còn đà nên kéo dòng đi tiếp, dòng xuống dốc. Dòng ấy cần một đường để chạy vòng. Đường đó là con đi-ốt, một cửa một chiều, bài P05 sẽ nói kỹ. Con màu hồng là tụ điện của bài P03. Chưa kịp xuống hết thì van lại mở, nên dòng không bị đứt đoạn. Hai hình này là bản rút gọn, cả mạch đầy đủ nằm ở bài P07.",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "chapter": "Làm êm và cú vọt"
+    },
+    {
+      "title": "Dòng điện thành răng cưa quanh 0,2 A",
+      "section": "Làm êm dòng điện",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "Van mở: từ 0,1 A lên 0,3 A",
+        "Van khóa: từ 0,3 A xuống 0,1 A",
+        "Ở giữa là 0,2 A",
+        "Con tụ san nốt răng cưa. Dòng đều thì vôn cũng đều: 5 V"
+      ],
+      "notes": "Ghép các lần lên dốc và xuống dốc lại, ta có một đường răng cưa. Nó đi từ 0,1 A lên 0,3 A rồi trở về, quanh mức 0,2 A. Đó đúng bằng mức cả phần 5 V đang ăn lúc bận. Con tụ bên cạnh san nốt phần răng cưa, nên con chip nhận được 5 V gần như phẳng. Các con số này là tự tính, bỏ qua phần hụt nhỏ ở van và đi-ốt. Mỗi nhịp dài khoảng 6,7 phần triệu giây: van mở 2,8 phần, khóa 3,9 phần. Dốc lên đứng hơn dốc xuống vì lúc mở, cuộn dây bị đẩy bằng 7 V, lúc khóa chỉ bị kéo lại bằng 5 V.",
+      "layout": "timeline",
+      "tone": "dark",
+      "chapter": "Làm êm và cú vọt"
+    },
+    {
+      "title": "Vì sao là 100 µH?",
+      "section": "Làm êm dòng điện",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "10 µH, nhẹ quá: giật tới gần 0,9 A, có lúc hết dòng",
+        "100 µH, vừa đủ: từ 0,1 tới 0,3 A",
+        "1.000 µH, nặng quá: rất êm, nhưng to và đắt",
+        "Vừa đủ nặng để dòng chảy liền mạch lúc máy bận"
+      ],
+      "notes": "Vì sao cuộn trên bo là 100 µH? Thử ba cuộn trong cùng mạch. Cuộn 10 µH như bánh xe nhẹ: mỗi nhịp dòng vọt tới gần 0,9 A rồi về 0, có lúc hết dòng, con tụ phải gánh rất mệt. Cuộn 1.000 µH như bánh xe quá nặng: dòng chỉ lên xuống từ 0,19 tới 0,21 A, rất êm, nhưng phải quấn nhiều vòng nên to và đắt. Cuộn 100 µH nằm giữa, dòng từ 0,1 tới 0,3 A, không bị đứt đoạn khi máy bận. Khi máy rảnh, dòng vẫn có lúc về 0, và mạch vẫn chạy được. Số ở đây là ví dụ tự tính; làm thật thì theo bảng chọn của hãng.",
+      "layout": "layers",
+      "tone": "light",
+      "chapter": "Làm êm và cú vọt"
+    },
+    {
+      "title": "Nếu Minh thay bằng dây thẳng",
+      "section": "Làm êm dòng điện",
+      "sources": [],
+      "bullets": [
+        "Có cuộn cảm: con chip nhận 5 V, vẫn ổn",
+        "Dây thẳng: con chip nhận 12 V, có thể cháy",
+        "Van vừa mở, 12 V ập thẳng vào phần 5 V"
+      ],
+      "notes": "Giờ quay lại ý định của Minh. Nếu thay cuộn dây bằng một đoạn dây thẳng, giữa van và con chip không còn bánh xe nào níu lại. Van vừa mở, 12 V ập thẳng vào phần 5 V. Con chip được làm để chạy 5 V có thể cháy. Đó là điều ông thợ sợ. Con tụ ở cạnh đó đỡ được chút ít, nhưng nó sẽ bị nạp rất nhanh tới mức vôn cao. Vậy là câu hỏi mở bài đã có lời giải: hai thứ cùng ra 0 Ω khi đo, nhưng lúc dòng điện đang đổi thì chúng khác nhau một trời một vực.",
+      "layout": "connection-diagram",
+      "tone": "light",
+      "chapter": "Làm êm và cú vọt"
+    },
+    {
+      "title": "Khóa vòi thật nhanh, ống kêu “cộp”",
+      "section": "Ngắt phụt thì vọt",
+      "sources": [
+        "S7"
+      ],
+      "bullets": [
+        "Đang chảy: bánh xe quay, nước đi qua",
+        "Khóa phụt: nước dồn lại, đập vào ống",
+        "Cuộn dây cũng vậy: bịt đường thì bánh xe vẫn đẩy, vôn ở chỗ ngắt tăng vọt"
+      ],
+      "notes": "Trước khi sang việc thứ hai, phải biết cái tật của cuộn dây. Bạn có bao giờ khóa vòi nước thật nhanh và nghe đường ống kêu cộp không? Nước đang chạy mà bị chặn đứng, nó dồn lại và đập vào ống. Ở ống lớn, cú đập ấy có thể làm vỡ ống. Cuộn dây cũng vậy. Bánh xe đang quay thì không dừng ngay được. Bị bịt đường, nó vẫn đẩy, và vôn ở chỗ ngắt tăng cho tới khi điện tìm được lối thoát. Cái đà làm êm dòng điện ở chương trước cũng chính là thứ gây ra cú vọt này.",
+      "layout": "flow",
+      "tone": "dark",
+      "chapter": "Làm êm và cú vọt"
+    },
+    {
+      "title": "Nguồn chỉ 24 V, ngắt một cái lên 300 V",
+      "section": "Ngắt phụt thì vọt",
+      "sources": [
+        "S6"
+      ],
+      "bullets": [
+        "24 V lúc chạy, khoảng 300 V lúc ngắt",
+        "Công tắc điện có thể hỏng",
+        "Có khi điện phóng thành tia lửa"
+      ],
+      "notes": "Cú vọt cao tới đâu? Trong một phép đo trên một cuộn dây, nguồn chỉ 24 V, lúc ngắt vôn vọt tới khoảng 300 V. Hai cột trong hình vẽ đúng tỷ lệ. Vôn cao như thế có thể làm hỏng công tắc điện, dù đó là con transistor, hoặc phóng thành tia lửa ở công tắc. Bài về transistor đã nhắc tới chính phép đo này. Con số 300 V là của cuộn dây trong phép đo ấy, không phải của máy bơm nhà bà. Máy khác sẽ ra số khác, tùy cuộn dây, tùy dòng điện và tùy ngắt nhanh hay chậm. Điều cần nhớ là nó cao hơn nguồn rất nhiều lần.",
+      "layout": "one-big-number",
+      "tone": "light",
+      "chapter": "Làm êm và cú vọt"
+    },
+    {
+      "title": "Cách chữa: mở cho nó một lối vòng",
+      "section": "Ngắt phụt thì vọt",
+      "sources": [
+        "S6"
+      ],
+      "bullets": [
+        "Bơm chạy, cửa đóng: đi-ốt như không có gì",
+        "Vừa ngắt, cửa mở: dòng chạy vòng, yếu dần rồi tắt",
+        "Có máy bơm, rơ-le hay động cơ thì phải có lối vòng"
+      ],
+      "notes": "Máy bơm của bà có cuộn dây bên trong nên cũng có tật này. Cách chữa là mở cho nó một lối vòng: mắc một con đi-ốt ngang hai đầu máy bơm. Đi-ốt là cửa một chiều. Lúc bơm chạy, cửa đóng, như không có gì. Lúc vừa ngắt, cửa mở, dòng điện chạy vòng qua máy bơm và đi-ốt, yếu dần rồi tắt. Nhờ vậy vôn không vọt lên. Chỗ dễ sai là chiều của đi-ốt: đầu có vạch phải quay về phía 12 V. Lắp ngược thì nó thành đường tắt cho điện chạy thẳng. Bài P05 sẽ nói kỹ cách nhìn vạch ấy.",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "chapter": "Làm êm và cú vọt"
+    },
+    {
+      "title": "Đẩy đều thì qua, giật nhanh thì bị giữ lại",
+      "section": "Chặn điện rung",
+      "sources": [],
+      "bullets": [
+        "Điện đi đều: bánh xe quay, nước qua",
+        "Điện rung nhanh: bánh xe gần như đứng yên",
+        "Tụ điện thì ngược lại: chặn điện đều, cho điện rung qua"
+      ],
+      "notes": "Việc thứ hai của cuộn cảm là chặn điện rung. Nhìn lại bánh xe nặng. Nước đẩy đều thì nó quay đều. Nước giật tới giật lui thật nhanh thì nó chưa kịp quay sang bên này đã bị kéo về bên kia. Rốt cuộc nó gần như đứng yên, và cái rung không sang được. Rung càng nhanh thì bị giữ lại càng nhiều. Con tụ ở bài P03 làm ngược lại: chặn điện đi đều, cho cái rung qua. Hai con soi gương nhau là vì thế, và người ta hay đặt chúng cạnh nhau để lọc điện cho sạch.",
+      "layout": "layers",
+      "tone": "light",
+      "chapter": "Chặn rung"
+    },
+    {
+      "title": "Cục phình trên dây cáp để làm gì?",
+      "section": "Chặn điện rung",
+      "sources": [
+        "S5",
+        "S8",
+        "S12"
+      ],
+      "bullets": [
+        "Ống gốm từ, sau khi bóc vỏ nhựa",
+        "Dây dài như cái ăng-ten: bắt hoặc phát điện rung",
+        "Phần rung nhanh biến thành một chút xíu nhiệt",
+        "Điện đi đều vẫn qua thoải mái"
+      ],
+      "notes": "Hãy tìm trên dây cáp máy in hay dây sạc máy tính cũ. Nhiều sợi có một cục phình tròn gần đầu cắm. Bóc vỏ nhựa ra, bên trong là một ống gốm từ lồng quanh dây. Sợi dây dài giống cái ăng-ten: nó có thể bắt hoặc phát ra điện rung rất nhanh, làm phiền máy khác. Ống gốm từ biến phần rung nhanh ấy thành một chút xíu nhiệt, còn điện đi đều thì qua thoải mái. Dây chỉ chạy thẳng qua ống, không cần quấn vòng nào, vì với điện rung cực nhanh thế đã đủ. Tên kỹ thuật của ống này là hạt chống nhiễu.",
+      "layout": "figure",
+      "tone": "dark",
+      "chapter": "Chặn rung",
+      "images": [
+        {
+          "file": "images/hat-tren-cap.jpg",
+          "alt": "Một ống gốm từ màu đen lồng ngoài dây cáp",
+          "credit": "Ảnh: Omegatron, CC BY-SA 3.0 [S12]",
+          "url": "https://commons.wikimedia.org/wiki/File:Ferrite_bead_no_shell.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Nam châm phải thay đổi thì mới có điện",
+      "section": "Hai cuộn dây không chạm nhau",
+      "sources": [
+        "S9"
+      ],
+      "bullets": [
+        "Đưa vào: có điện, đèn sáng",
+        "Giữ yên: hết điện, đèn tắt",
+        "Rút ra: có điện, đèn sáng",
+        "Cắm pin vào biến áp: nam châm đứng yên, bên kia không có gì"
+      ],
+      "notes": "Việc thứ ba là đổi vôn. Mạch hạ áp đổi vôn bằng van, còn biến áp đổi vôn bằng nam châm, nên ta tạm cất bánh xe. Đưa một thanh nam châm vào gần cuộn dây thì cuộn dây có điện. Giữ yên thì hết điện. Rút ra thì lại có điện. Vậy nam châm phải thay đổi thì cuộn dây mới có điện. Nhớ điều này sẽ hiểu vì sao cắm pin vào biến áp thì bên kia không có điện đều: pin đẩy đều một chiều, nam châm đứng yên. Bên kia chỉ nháy một cái lúc cắm và lúc rút. Cái đèn trong hình chỉ để dễ hình dung; nam châm nhỏ đưa bằng tay thường không đủ làm sáng đèn.",
+      "layout": "timeline",
+      "tone": "light",
+      "chapter": "Biến áp"
+    },
+    {
+      "title": "Biến áp: 220 V vào, 12 V ra",
+      "section": "Hai cuộn dây không chạm nhau",
+      "sources": [
+        "S2"
+      ],
+      "bullets": [
+        "Cuộn thứ nhất: 1.100 vòng, 220 V",
+        "Cuộn thứ hai: 60 vòng, 12 V",
+        "Chung một lõi sắt, hai dây không chạm nhau",
+        "Mỗi vòng ứng với 0,2 V. Muốn 12 V: 12 : 0,2 = 60 vòng"
+      ],
+      "notes": "Giờ thay thanh nam châm bằng một cuộn dây khác. Điện ổ cắm chạy tới chạy lui 50 nhịp mỗi giây, nên cuộn thứ nhất thành nam châm lúc mạnh lúc yếu. Cuộn thứ hai nằm trên cùng cái lõi, thế là có điện. Hai cuộn dây cùng một lõi gọi là biến áp. Vôn chia theo số vòng dây. Lấy ví dụ cuộn thứ nhất 1.100 vòng cắm 220 V, mỗi vòng ứng với 0,2 V. Muốn 12 V thì cuộn thứ hai cần 60 vòng. Hình vẽ ít vòng hơn thật. Muốn vôn cao lên thì làm ngược lại: cuộn thứ hai nhiều vòng hơn.",
+      "layout": "connection-diagram",
+      "tone": "dark",
+      "chapter": "Biến áp"
+    },
+    {
+      "title": "Biến áp không cho không điện",
+      "section": "Hai cuộn dây không chạm nhau",
+      "sources": [
+        "S2"
+      ],
+      "bullets": [
+        "Bên ổ cắm: 220 V, 0,055 A",
+        "Bên bạn dùng: 12 V, 1 A",
+        "220 × 0,055 và 12 × 1: hai bên đều khoảng 12 W"
+      ],
+      "notes": "Biến áp có cho không điện không? Không. Vôn xuống bao nhiêu lần thì dòng lấy ra được tăng bấy nhiêu lần. Nhìn hình: bên ổ cắm vôn rất cao mà dòng rất mảnh, bên bạn dùng vôn thấp mà dòng rộng. Lấy ra 12 V, 1 A thì bên ổ cắm phải góp khoảng 220 V, 0,055 A. Nhân vôn với ampe, hai bên đều khoảng 12 oát. Biến áp thật còn hao một ít thành nhiệt, nên bên ổ cắm phải góp nhiều hơn một chút. Vì vậy cục biến áp sờ vào thường thấy ấm khi đang chạy.",
+      "layout": "two-column-comparison",
+      "tone": "light",
+      "chapter": "Biến áp"
+    },
+    {
+      "title": "Hai dây không chạm nhau: an toàn hơn",
+      "section": "Hai cuộn dây không chạm nhau",
+      "sources": [
+        "S10"
+      ],
+      "bullets": [
+        "Phía ổ cắm: 220 V, không mở, không chạm",
+        "Phía bạn cầm: 12 V",
+        "Chỉ sức nam châm đi qua khoảng hở, không có dây nối"
+      ],
+      "notes": "Hai cuộn dây không chạm nhau còn một cái lợi lớn là an toàn hơn. Không có sợi dây nào dẫn điện ổ cắm sang phía bạn cầm. Chỉ sức nam châm đi qua khoảng hở. Tên kỹ thuật của điều này là cách ly. Nhưng nó chỉ đúng khi lớp cách điện giữa hai cuộn còn tốt. Lớp ấy hỏng thì 220 V có thể sang phía bạn. Vì thế đừng dùng cục nguồn nứt vỡ, và đừng tự quấn biến áp điện lưới. Cũng có loại biến áp dùng chung một cuộn dây cho cả hai bên, tên là biến áp tự ngẫu; loại ấy không có lớp bảo vệ này.",
+      "layout": "layers",
+      "tone": "light",
+      "chapter": "Biến áp"
+    },
+    {
+      "title": "Vì sao cục sạc nay nhỏ: xô to hay chén nhỏ",
+      "section": "Vì sao cục sạc nay nhỏ",
+      "sources": [
+        "S11"
+      ],
+      "bullets": [
+        "50 lượt mỗi giây: biến áp cũ, lõi to, nặng",
+        "100 nghìn lượt mỗi giây: cục sạc mới, lõi tí hon",
+        "Múc càng nhiều lượt, mỗi lượt càng ít, nên lõi nhỏ là đủ"
+      ],
+      "notes": "Cục nguồn đời cũ to và nặng như hòn gạch, cục sạc điện thoại bây giờ nằm gọn trong lòng bàn tay. Cả hai đều có biến áp. Hãy hình dung việc múc nước từ bể này sang bể kia. Mỗi giây chỉ múc được 50 lượt thì phải dùng xô to. Múc được 100 nghìn lượt thì một cái chén cũng đủ. Cái lõi của biến áp là cái xô. Biến áp cũ chạy theo nhịp ổ cắm, 50 lượt mỗi giây. Cục sạc mới có van đóng mở hàng chục tới hàng trăm nghìn lượt mỗi giây, mỗi lượt chỉ chuyển một chút, nên lõi nhỏ là đủ.",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "chapter": "Biến áp"
+    },
+    {
+      "title": "Chọn một cuộn cảm: ba câu hỏi",
+      "section": "Chọn một cuộn cảm",
+      "sources": [
+        "S4",
+        "S13",
+        "S14"
+      ],
+      "bullets": [
+        "1. Bao nhiêu µH? Máy tưới: 100. Số in 101 là 100 µH",
+        "2. Chịu bao nhiêu ampe? Quá mức thì lõi quá sức, hết tác dụng",
+        "3. Cản bao nhiêu ôm? Càng ít càng mát, càng ít hụt vôn"
+      ],
+      "notes": "Lỡ cuộn trên bo bị cháy, Minh phải mua cuộn khác. Cầm một cuộn lên, hỏi ba điều. Một, bao nhiêu micrôhenry? Mạch hạ áp của máy tưới cần 100. Nhiều cuộn in mã ba chữ số: 101 nghĩa là số 10 thêm một số 0, tức 100 µH. Hai, chịu được bao nhiêu ampe? Đây là chỗ hay sai nhất, trang sau nói kỹ. Ba, cản bao nhiêu ôm? Dây đồng dài thì vẫn cản một chút, chỗ cản thì nóng. Trong ảnh có cuộn quấn trên vòng gốm từ, cuộn quấn trên thanh gốm từ, và loại bọc kín màu xanh.",
+      "layout": "figure",
+      "tone": "light",
+      "chapter": "Chọn và hỏng",
+      "images": [
+        {
+          "file": "images/nhieu-loai-cuon.jpg",
+          "alt": "Nhiều loại cuộn cảm thật: dây quấn trên vòng gốm từ, trên thanh gốm từ, và loại bọc kín",
+          "credit": "Ảnh: Miguel, CC BY-SA 3.0 [S13]",
+          "url": "https://commons.wikimedia.org/wiki/File:Electronic_component_inductors.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Dòng lớn quá, bánh xe bỗng nhẹ tênh",
+      "section": "Chọn một cuộn cảm",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "Dòng vừa sức: bánh xe nặng, dòng êm",
+        "Dòng quá lớn: lõi quá sức, bánh xe nhẹ đi",
+        "Gần như dây thẳng: không còn gì níu, dòng tăng vọt",
+        "Mỗi cuộn có một mức ampe tối đa. Phải chọn dư"
+      ],
+      "notes": "Vì sao phải xem số ampe? Lõi chỉ giúp nam châm mạnh tới một mức. Dòng lớn quá mức ấy thì lõi quá sức: thêm dòng cũng không làm nam châm mạnh thêm. Khi đó bánh xe bỗng nhẹ tênh, cuộn dây gần như một đoạn dây thẳng, và dòng điện tăng vọt. Lại đúng cái cảnh ông thợ sợ lúc đầu. Dòng lớn còn làm dây nóng, lớp cách điện có thể cháy. Tên kỹ thuật là lõi no từ. Tờ thông số của hãng ghi mức dòng tối đa của từng cuộn. Hãy chọn dư, đừng chọn vừa sát.",
+      "layout": "flow",
+      "tone": "dark",
+      "chapter": "Chọn và hỏng"
+    },
+    {
+      "title": "Vì sao 3 A, vì sao 0,1 Ω?",
+      "section": "Chọn một cuộn cảm",
+      "sources": [
+        "S4"
+      ],
+      "bullets": [
+        "0,3 A lúc chạy êm; 3 A là loại nên lấy",
+        "Lúc mới cắm điện, tụ còn rỗng, hút rất mạnh",
+        "0,1 Ω: hụt 0,02 V. 2 Ω: hụt 0,4 V, ở dòng 0,2 A",
+        "Không có đầu cộng, trừ: lắp xuôi ngược đều chạy"
+      ],
+      "notes": "Lúc chạy êm, dòng cao nhất chỉ 0,3 A. Sao ông thợ lại khuyên lấy loại 3 A? Vì lúc mới cắm điện, mấy con tụ còn rỗng nên hút rất mạnh, gấp nhiều lần lúc chạy êm. Chip hạ áp trong ví dụ này được làm để cho ra tới 3 A. Còn số ôm thì càng nhỏ càng tốt. Ở dòng 0,2 A, loại 0,1 Ω chỉ làm hụt 0,02 V, loại dây mảnh 2 Ω làm hụt tới 0,4 V. Cuộn cảm khác tụ hóa ở chỗ không có đầu cộng, đầu trừ, nên ở mạch này lắp xuôi hay ngược đều chạy.",
+      "layout": "lookup-table",
+      "tone": "light",
+      "chapter": "Chọn và hỏng"
+    },
+    {
+      "title": "Khi cuộn dây hỏng",
+      "section": "Khi cuộn dây hỏng",
+      "sources": [
+        "S2"
+      ],
+      "bullets": [
+        "Cháy: lớp cách điện sém đen, mùi khét. Thường vì dòng quá lớn",
+        "Đo 0 Ω chưa chắc là tốt: vài vòng chập nhau vẫn ra gần 0",
+        "Biến áp kêu ù nhẹ: thường. Ù to dần, mùi khét: rút điện",
+        "Số đo 0 Ω chỉ nói rằng dây chưa đứt"
+      ],
+      "notes": "Cuộn cảm bền hơn tụ hóa, vì bên trong không có chất lỏng để khô. Nó thường hỏng vì nóng: dòng quá lớn, lớp cách điện sém đen, có mùi khét. Đo ra 0 Ω đã chắc là tốt chưa? Chưa. Vài vòng dây chập vào nhau thì vẫn ra gần 0 Ω. Số đo ấy chỉ nói rằng dây chưa đứt. Còn tiếng ù của cục biến áp là do lõi sắt co giãn rất nhẹ theo từng nhịp điện. Ù nhỏ là chuyện thường. Ù to dần kèm mùi khét thì rút điện và đừng mở ra xem.",
+      "layout": "card-grid",
+      "tone": "light",
+      "chapter": "Chọn và hỏng"
+    },
+    {
+      "title": "Cả bài trong một hình",
+      "section": "Điều cần nhớ",
+      "sources": [
+        "S1",
+        "S2",
+        "S6"
+      ],
+      "bullets": [
+        "Bánh xe nặng giữa ống: dòng điện qua nó không đổi đột ngột được",
+        "1 · Làm êm: van giật cục, dòng vẫn êm",
+        "2 · Chặn rung: điện đều qua, điện rung ở lại",
+        "3 · Đổi vôn: vôn chia theo số vòng dây",
+        "Tật vọt: phải có lối vòng lúc ngắt",
+        "Tụ giữ vôn, cuộn dây giữ dòng"
+      ],
+      "notes": "Hãy nhìn hình và thử kể lại. Ở trên là bánh xe nặng nằm giữa ống: dòng điện qua nó không đổi đột ngột được. Từ điều ấy mà ra ba ô làm êm, chặn rung và tật vọt; ô đổi vôn thì nhờ nam châm. Làm êm: van giật cục 12 V, dòng vẫn chảy đều. Chặn rung: điện đi đều thì qua, điện rung nhanh bị giữ lại. Đổi vôn: hai cuộn chung một lõi, vôn chia theo số vòng, hai dây không chạm nhau. Tật vọt: ngắt phụt thì vôn vọt, nên phải có lối vòng. Minh để yên cục dây đồng trên bo mạch. Nếu chỉ nhớ một câu, hãy nhớ: tụ giữ vôn, cuộn dây giữ dòng.",
+      "layout": "layers",
+      "tone": "dark",
+      "chapter": "Ôn và đi sâu"
+    },
+    {
+      "title": "Tự kiểm tra: che bên phải, tự trả lời",
+      "section": "Tự kiểm tra",
+      "sources": [],
+      "bullets": [
+        "Đo gần 0 Ω, sao khác dây thẳng? Khác lúc đổi: đồng hồ chỉ đẩy đều",
+        "1.100 vòng cắm 220 V, 30 vòng ra mấy vôn? 6 V: 0,2 V mỗi vòng",
+        "Biến áp cắm pin: có ra điện đều? Không: nam châm đứng yên",
+        "Vì sao có đi-ốt ngang máy bơm? Lối vòng: khỏi vọt vôn",
+        "Cuộn ghi 0,5 A, cho chạy 3 A? Hỏng: lõi quá sức, dây nóng"
+      ],
+      "notes": "Che cột bên phải rồi trả lời từng câu. Câu một: đồng hồ đẩy đều nên cuộn dây trông như dây thẳng, nó chỉ khác lúc dòng điện đang đổi. Câu hai: 220 chia 1.100 là 0,2 V mỗi vòng, nhân 30 vòng ra 6 V. Câu ba: pin đẩy đều một chiều, nam châm đứng yên, bên kia không có điện đều. Câu bốn: đi-ốt mở lối vòng cho dòng điện lúc ngắt, nhờ thế vôn không vọt lên. Câu năm: dòng gấp sáu lần mức ghi trên cuộn thì lõi quá sức và dây nóng, cuộn dây gần như thành dây thẳng. Sai câu nào thì quay lại chương ấy.",
+      "layout": "numbered-rows",
+      "tone": "light",
+      "chapter": "Ôn và đi sâu"
+    },
+    {
+      "title": "Tra cứu: bốn loại lõi, bốn cái tên",
+      "section": "Đọc thêm",
+      "sources": [
+        "S1",
+        "S2",
+        "S4",
+        "S8"
+      ],
+      "bullets": [
+        "Không khí: không bao giờ quá sức",
+        "Ferit (gốm từ): nguồn đóng cắt, chống nhiễu",
+        "Bột sắt ép: nguồn đóng cắt. Lá thép ghép: biến áp 50 nhịp mỗi giây",
+        "Độ tự cảm: độ “nặng”, đo bằng henry. No từ: lõi quá sức",
+        "Sơ cấp, thứ cấp: cuộn vào, cuộn ra. Cách ly: không có dây dẫn nối hai bên",
+        "Lá thép mỏng ghép lại thì đỡ nóng hơn khối đặc"
+      ],
+      "notes": "Trang này để tra, không cần thuộc. Bên trái là bốn loại lõi. Không khí thì không bao giờ no nhưng nam châm yếu. Ferit, tức gốm từ, hợp với nhịp nhanh. Bột sắt ép cũng hay gặp ở nguồn đóng cắt. Lá thép ghép dùng cho biến áp chạy theo nhịp ổ cắm. Vì sao phải ghép nhiều lá mỏng? Nam châm thay đổi làm chính khối sắt cũng có điện chạy quẩn bên trong, chỉ làm nóng. Cắt mỏng thì phần chạy quẩn ấy yếu hẳn đi. Bên phải là bốn cái tên kỹ thuật bạn sẽ gặp khi đọc sách hoặc tờ thông số. Cách tính từng con số nằm ở mục Đọc thêm của bài viết.",
+      "layout": "lookup-table",
+      "tone": "light",
+      "chapter": "Ôn và đi sâu"
+    },
+    {
+      "title": "An toàn: cái nào tập, cái nào không",
+      "section": "Lưu ý",
+      "sources": [
+        "S6",
+        "S11"
+      ],
+      "bullets": [
+        "Được tập: pin, cổng USB 5 V; máy bơm nhỏ, có đi-ốt làm lối vòng; coi chừng cuộn dây nóng",
+        "Không mở cục sạc, cục nguồn: 220 V, và tụ còn giữ điện sau khi rút phích",
+        "Không tự quấn, tự đấu biến áp điện lưới: lớp cách điện hỏng là 220 V sang phía bạn",
+        "Không chạm hai đầu dây lúc ngắt máy bơm: vôn vọt"
+      ],
+      "notes": "Chỉ tập với pin hoặc nguồn thấp áp như cổng USB 5 V. Máy bơm nhỏ thì nhớ lắp đi-ốt làm lối vòng. Cuộn dây trong mạch nguồn có thể nóng bỏng tay. Ba điều không làm: không mở cục sạc hay cục nguồn, vì phía ổ cắm có điện 220 V và tụ bên trong còn giữ điện sau khi rút phích; không tự quấn hay tự đấu biến áp điện lưới; không chạm tay vào hai đầu dây lúc ngắt máy bơm. Các trị số trong bài là ví dụ tự tính, chưa lắp thành máy thật. Khi làm thật, đọc tờ thông số của đúng linh kiện bạn cầm trên tay.",
+      "layout": "two-column-comparison",
+      "tone": "dark",
+      "chapter": "Ôn và đi sâu"
+    },
+    {
+      "title": "Nguồn: 14 tài liệu và 2 ảnh",
+      "section": "Nguồn tham khảo",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "bullets": [
+        "S1: Wikipedia, Inductor",
+        "S2: Wikipedia, Transformer",
+        "S3: Wikipedia, Hydraulic analogy",
+        "S4: Texas Instruments, LM2596 Datasheet",
+        "S5: Wikipedia, Ferrite bead",
+        "S6: Wikipedia, Flyback diode",
+        "S7: Wikipedia, Water hammer",
+        "S8: Murata, Chip ferrite beads",
+        "S9: OpenStax, Physics: Electromagnetic Induction",
+        "S10: Wikipedia, Galvanic isolation",
+        "S11: Wikipedia, Switched-mode power supply",
+        "S12: Ảnh ống ferit trên dây cáp, Omegatron, CC BY-SA 3.0, Wikimedia Commons",
+        "S13: Ảnh nhiều loại cuộn cảm, Miguel, CC BY-SA 3.0, Wikimedia Commons",
+        "S14: DigiKey, TDK Inductors/Coils FAQ: Part Markings",
+        "S15: Texas Instruments, Basic Calculation of a Buck Converter's Power Stage",
+        "S16: Wikipedia, Inductive charging"
+      ],
+      "notes": "Trang này liệt kê mọi nguồn của bài, bấm vào tên để mở trang gốc. Hai tờ của hãng Texas Instruments là chỗ dựa cho phần mạch hạ áp: nhịp 150 nghìn lần mỗi giây, cách dòng điện lên dốc và xuống dốc, và chuyện lõi quá sức. Trang của hãng Murata nói về hạt chống nhiễu. Trang OpenStax kể thí nghiệm nam châm và cuộn dây. Các trang Wikipedia cho phần khái niệm, tiện đọc nhưng nên xem thêm tài liệu của hãng khi làm thật. Các con số như 0,1 A, 0,3 A, 60 vòng là bài tự tính, không lấy từ nguồn nào. Hai ảnh có giấy phép CC BY-SA 3.0.",
+      "layout": "references",
+      "tone": "dark",
+      "chapter": "Nguồn tham khảo"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Q(32,6,1,'An toàn: cái nào tập, cái nào không','Trị số trong bài là ví dụ tự tính, chưa lắp máy thật. Khi làm, đọc tờ thông số của hãng.','[S6], [S11]');
+R(96,222,760,710,LX,{s:W});HS(96,222,760,'Được tập',U,W,52);R(888,222,936,560,LD,{s:W});R(888,760,766,172,LD,{s:W});V(893,752,756,40,LD);HS(888,222,936,'Không làm',DO,W,52);
+[['pin, cổng USB 5 V'],['máy bơm nhỏ, có đi-ốt\nlàm lối vòng'],['coi chừng cuộn dây nóng']].forEach(([t],i)=>{const y=340+i*190;OK(160,y+60,30);Z(220,y,620,130,t,46)});
+[['mở cục sạc, cục nguồn:','220 V, và tụ còn giữ điện\nsau khi rút phích'],['tự quấn, tự đấu\nbiến áp điện lưới:','lớp cách điện hỏng là\n220 V sang phía bạn'],['chạm hai đầu dây\nlúc ngắt máy bơm:','vôn vọt']].forEach(([a,b],i)=>{const y=330+i*195;X2(945,y+70,26);Z(1000,y,400,150,a,38,DS);Z(1400,y,i>1?240:420,150,b,34)});

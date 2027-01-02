@@ -10,7 +10,7 @@ date: 2027-01-02
 
 Minh lau bụi cho máy tưới cây của bà. Giữa bo mạch có một cục đen, quấn kín dây đồng.
 
-Minh lấy đồng hồ đo hai đầu cục ấy. Gần như **0 Ω**. Điện đi qua thoải mái.
+Minh lấy đồng hồ đo hai đầu cục ấy. Gần như **0 Ω**.
 
 "Thế thì nó chỉ là một đoạn dây," Minh nghĩ. "Quấn lại làm gì cho chật chỗ? Mình thay bằng dây thẳng cho gọn."
 
@@ -26,7 +26,7 @@ Cục ấy tên là **cuộn cảm**. Nó làm được ba việc:
 
 Nó cũng có một **tật**: ngắt điện đột ngột thì vôn vọt lên rất cao.
 
-Cả ba việc và cái tật đều từ một thứ mà ra: cuộn dây **không chịu cho dòng điện đổi đột ngột**.
+Hai việc đầu và cái tật đều từ một thứ mà ra: cuộn dây **không chịu cho dòng điện đổi đột ngột**. Việc thứ ba nhờ nam châm.
 
 Minh và ông thợ là chuyện do bài đặt ra.
 
@@ -54,42 +54,32 @@ Qua cuộn cảm, dòng điện chỉ tăng dần hoặc giảm dần, không nh
 
 Vì sao Minh đo được gần 0 Ω? Đồng hồ đẩy đều một chiều. Chỉ một thoáng là bánh xe quay đều rồi, nước qua thoải mái. Cuộn dây chỉ khác dây thẳng **lúc dòng điện đang đổi**. Đồng hồ không cho thấy lúc ấy.
 
-Đặt cạnh con tụ của bài P03, hai thứ như người đứng trước gương:
-
-| | Tụ điện | Cuộn cảm |
-|---|---|---|
-| Trong ống nước | Màng cao su | Bánh xe nặng |
-| Giữ cho êm | Vôn | Dòng điện |
-| Điện đi đều một chiều | Chặn lại | Cho qua |
-| Điện rung | Cho qua | Chặn lại |
-| Rút nguồn | Vẫn giữ điện | Đẩy dòng đi tiếp rồi hết |
-
-Hai con này hay đứng cạnh nhau. Con này lo phần con kia không làm được.
+Đặt cạnh con tụ của bài P03, hai thứ như người đứng trước gương. Tụ điện giữ cho **vôn** êm. Cuộn cảm giữ cho **dòng điện** êm.
 
 ## Làm êm dòng điện
 
 Việc thứ nhất: cuộn cảm biến dòng điện giật cục thành dòng chảy đều.
 
-Máy bơm của bà chạy 12 V, con chip chạy 5 V. Trên bo có một **mạch hạ áp** đổi 12 V thành 5 V. Trong mạch ấy có một cái van, tức con transistor làm công tắc. Nó chỉ biết mở hẳn hoặc khóa hẳn, 150 nghìn lần mỗi giây [S4].
+Máy bơm của bà chạy 12 V, con chip chạy 5 V. Trên bo có một **mạch hạ áp** đổi 12 V thành 5 V. Trong mạch ấy có một cái van điện. Nó chỉ biết mở hẳn hoặc khóa hẳn, 150 nghìn lần mỗi giây [S4].
 
-Cứ 12 phần thời gian thì van mở 5 phần. Tính trung bình, phía sau nhận được 5 V. Nhưng đó là trung bình của 12 V và 0 V thay nhau. Con chip không chịu được kiểu giật cục ấy.
+Van mở thì phía sau nhận 12 V, van khóa thì 0 V, trung bình ra 5 V. Nhưng con chip cần 5 V đều, không chịu được kiểu giật cục ấy.
 
-Ông thợ chỉ vào cục dây: "Vì thế mới có nó." Cuộn cảm nằm ngay sau van:
+Vì thế mới có cục dây. Nó nằm ngay sau van:
 
 - **Van mở:** nguồn 12 V đẩy, bánh xe quay nhanh dần. Dòng điện **lên dốc**.
 - **Van khóa:** bánh xe còn đà, kéo dòng đi tiếp. Dòng điện **xuống dốc**.
 
-Chưa kịp xuống hết thì van lại mở. Dòng điện thành hình răng cưa, lên xuống một chút quanh mức **0,2 A**, đúng bằng mức cả phần 5 V đang ăn. Con tụ bên cạnh san nốt phần răng cưa.
+Chưa kịp xuống hết thì van lại mở. Dòng điện thành hình răng cưa, lên xuống một chút quanh mức **0,2 A**, đúng bằng mức cả phần 5 V đang ăn. Con tụ bên cạnh san nốt phần răng cưa. Dòng đều thì vôn cũng đều: 5 V.
 
 ![Van mở thì dòng lên dốc, van khóa thì dòng xuống dốc; dòng đi lên xuống quanh 0,2 A](images/rang-cua.png)
 
 Giờ thay cuộn dây bằng dây thẳng. Van vừa mở, 12 V ập thẳng vào phần 5 V. Đó là điều ông thợ sợ.
 
-**Vì sao ông chọn cuộn 100 µH?** Bánh xe nhẹ quá thì dòng giật, nặng quá thì cồng kềnh:
+**Vì sao cuộn trên bo là 100 µH?** Bánh xe nhẹ quá thì dòng giật, nặng quá thì cồng kềnh:
 
 | Cuộn dây | Dòng lên xuống | Nhận xét |
 |---|---|---|
-| 10 µH | Từ 0 tới gần 0,9 A | Nhẹ quá: giật mạnh rồi cạn |
+| 10 µH | Từ 0 tới gần 0,9 A | Nhẹ quá: giật mạnh, có lúc hết dòng |
 | 100 µH | Từ 0,1 tới 0,3 A | **Vừa đủ** |
 | 1.000 µH | Từ 0,19 tới 0,21 A | Êm, nhưng nhiều vòng dây: to và đắt |
 
@@ -97,13 +87,13 @@ Giờ thay cuộn dây bằng dây thẳng. Van vừa mở, 12 V ập thẳng v�
 
 ## Ngắt phụt thì vọt
 
-Cái tật: đang có dòng mà ngắt phụt một cái, cuộn dây sinh ra vôn rất cao.
+Trước khi sang việc thứ hai, phải biết cái tật của nó. Đang có dòng mà ngắt phụt một cái, cuộn dây sinh ra vôn rất cao.
 
 Bạn có bao giờ khóa vòi nước thật nhanh và nghe đường ống kêu "cộp" không? Nước đang chạy mà bị chặn đứng, nó dồn lại và đập vào ống [S7].
 
 Cuộn dây cũng vậy. Bánh xe đang quay thì không dừng ngay được. Bị bịt đường, nó vẫn đẩy. Vôn ở chỗ ngắt tăng cho tới khi điện tìm được lối thoát, có khi phóng thành tia lửa [S6].
 
-Trong một phép đo, nguồn chỉ **24 V**, lúc ngắt vôn vọt tới khoảng **300 V** [S6]. Một con transistor có thể hỏng vì cú ấy.
+Trong một phép đo, nguồn chỉ **24 V**, lúc ngắt vôn vọt tới khoảng **300 V** [S6]. Cú ấy có thể làm hỏng công tắc điện.
 
 Máy bơm của bà có cuộn dây bên trong, nên cũng có tật này. Cách chữa là **mở cho nó một lối vòng**. Người ta mắc một con **đi-ốt** ngang hai đầu máy bơm. Đi-ốt là cửa một chiều, bài P05 sẽ nói kỹ.
 
@@ -122,27 +112,30 @@ Nhìn lại bánh xe nặng. Nước đẩy đều, nó quay đều. Nước gi�
 
 ![Đẩy đều thì bánh xe quay, nước qua; giật tới giật lui thì bánh xe đứng ì, cái rung bị giữ lại](images/chan-rung.png)
 
-Tụ điện thì ngược lại: cho cái rung qua, giữ phần đứng yên.
+Tụ điện thì ngược lại. Hai con soi gương nhau là vì thế:
+
+| | Tụ điện | Cuộn cảm |
+|---|---|---|
+| Điện đi đều | Chặn lại | Cho qua |
+| Điện rung | Cho qua | Chặn lại |
 
 **Dùng vào đâu?** Bạn hãy tìm trên dây cáp máy in, dây sạc máy tính cũ. Nhiều sợi có một cục phình tròn gần đầu cắm.
 
-![Một ống ferit màu đen lồng ngoài dây cáp](images/hat-tren-cap.jpg)
+![Một ống gốm từ màu đen lồng ngoài dây cáp](images/hat-tren-cap.jpg)
 
 *Cục phình sau khi bóc vỏ nhựa. Bên trong là một ống gốm từ lồng quanh dây. Ảnh: Omegatron, CC BY-SA 3.0 [S12].*
 
-Sợi dây dài giống cái ăng-ten. Nó có thể bắt hoặc phát ra điện rung rất nhanh, làm phiền máy khác [S5]. Ống gốm ấy tên là **hạt chống nhiễu**. Nó biến phần rung nhanh thành một chút xíu nhiệt [S5].
-
-Dây chỉ chạy thẳng qua ống, không quấn vòng nào. Với điện rung cực nhanh, thế đã đủ [S8].
+Sợi dây dài giống cái ăng-ten. Nó có thể bắt hoặc phát ra điện rung rất nhanh, làm phiền máy khác [S5]. Ống gốm từ biến phần rung nhanh thành một chút xíu nhiệt [S5].
 
 ## Hai cuộn dây không chạm nhau
 
 Việc thứ ba: đặt hai cuộn dây trên cùng một lõi, điện "nhảy" từ cuộn này sang cuộn kia và đổi được số vôn.
 
-Chỗ này bánh xe không còn giúp được. Ta quay lại với nam châm.
+Mạch hạ áp đổi vôn bằng van, biến áp đổi vôn bằng nam châm. Ta tạm cất bánh xe đi.
 
 Đưa một thanh nam châm vào gần cuộn dây: cuộn dây có điện. Giữ yên: hết điện. Rút ra: lại có điện. **Nam châm phải thay đổi thì cuộn dây mới có điện** [S9].
 
-Giờ thay thanh nam châm bằng một cuộn dây khác. Điện ổ cắm đổi chiều liên tục, 50 lượt mỗi giây. Cuộn thứ nhất thành nam châm lúc mạnh lúc yếu. Cuộn thứ hai nằm cạnh, thế là có điện [S2].
+Giờ thay thanh nam châm bằng một cuộn dây khác. Điện ổ cắm chạy tới chạy lui liên tục, 50 nhịp mỗi giây. Cuộn thứ nhất thành nam châm lúc mạnh lúc yếu. Cuộn thứ hai nằm cạnh, thế là có điện [S2].
 
 Hai cuộn dây ấy cùng một cái lõi gọi là **biến áp**.
 
@@ -150,11 +143,11 @@ Hai cuộn dây ấy cùng một cái lõi gọi là **biến áp**.
 
 ![Biến áp: 1.100 vòng bên 220 V, 60 vòng bên 12 V, chung một lõi sắt, hai dây không chạm nhau](images/bien-ap.png)
 
-Biến áp có cho không điện không? Không. Vôn xuống bao nhiêu lần thì dòng lấy ra được tăng bấy nhiêu lần. Lấy ra 12 V, 1 A thì bên ổ cắm phải góp khoảng 220 V, 0,055 A.
+Biến áp có cho không điện không? Không. Vôn xuống bao nhiêu lần thì dòng lấy ra được tăng bấy nhiêu lần.
 
 **Cắm pin vào biến áp thì sao?** Pin đẩy đều một chiều. Nam châm đứng yên, cuộn bên kia không có gì.
 
-Hai dây không chạm nhau còn một cái lợi lớn: **an toàn hơn**. Không có sợi dây nào dẫn điện ổ cắm sang phía bạn cầm. Đó gọi là **cách ly** [S10].
+Hai dây không chạm nhau còn một cái lợi lớn: **an toàn hơn**. Không có sợi dây nào dẫn điện ổ cắm sang phía bạn cầm [S10].
 
 ## Vì sao cục sạc nay nhỏ
 
@@ -162,7 +155,7 @@ Cục sạc nay nhỏ vì nó đổi nam châm nhanh hơn ổ cắm hàng nghìn
 
 Cục nguồn đời cũ to và nặng như hòn gạch. Cục sạc điện thoại bây giờ nằm gọn trong lòng bàn tay. Cả hai đều có biến áp.
 
-Hãy hình dung việc múc nước từ bể này sang bể kia. Mỗi giây chỉ được múc 50 lượt thì phải dùng **xô to**. Múc được 100 nghìn lượt thì một cái **chén** cũng đủ.
+Hãy hình dung việc múc nước từ bể này sang bể kia. Mỗi giây chỉ múc được 50 lượt thì phải dùng **xô to**. Múc được 100 nghìn lượt thì một cái **chén** cũng đủ.
 
 Cái lõi của biến áp là cái xô. Biến áp cũ chạy theo nhịp ổ cắm, 50 lượt mỗi giây. Cục sạc mới có van đóng mở hàng chục tới hàng trăm nghìn lượt mỗi giây [S11]. Mỗi lượt chỉ chuyển một chút, nên lõi nhỏ là đủ.
 
@@ -170,29 +163,25 @@ Cái lõi của biến áp là cái xô. Biến áp cũ chạy theo nhịp ổ c
 
 ## Chọn một cuộn cảm
 
-Cầm một cuộn cảm lên, hỏi ba điều.
+Lỡ cuộn trên bo bị cháy, Minh phải mua cuộn khác. Cầm một cuộn lên, hỏi ba điều.
 
 ![Nhiều loại cuộn cảm thật: dây quấn trên vòng gốm từ, trên thanh gốm từ, và loại bọc kín](images/nhieu-loai-cuon.jpg)
 
-*Cuộn cảm thật. Phần màu đen là lõi gốm từ, gọi là ferit. Ảnh: Miguel, CC BY-SA 3.0 [S13].*
+*Cuộn cảm thật. Phần màu đen là lõi gốm từ. Ảnh: Miguel, CC BY-SA 3.0 [S13].*
 
-**1. Bao nhiêu micrôhenry?** Tùy việc, như ta vừa tính. Nhiều cuộn in mã ba chữ số: `101` nghĩa là 100 µH [S14].
+**1. Bao nhiêu micrôhenry?** Tùy việc. Mạch hạ áp của máy tưới cần 100. Nhiều cuộn in mã ba chữ số: `101` nghĩa là 100 µH [S14].
 
-**2. Chịu được bao nhiêu ampe?** Đây là chỗ hay sai nhất. Lõi chỉ làm nam châm mạnh tới một mức. Quá mức ấy, nó **no**: thêm dòng cũng không mạnh thêm. Bánh xe bỗng nhẹ tênh. Cuộn dây khi đó gần như một đoạn dây thẳng, dòng điện tăng vọt [S4].
+**2. Chịu được bao nhiêu ampe?** Dòng lớn quá thì lõi quá sức, bánh xe bỗng nhẹ tênh. Cuộn dây khi đó gần như một đoạn dây thẳng, dòng điện tăng vọt [S4].
 
-Lúc chạy êm, dòng cao nhất chỉ 0,3 A. Ông thợ vẫn lấy loại **3 A**. Vì lúc mới cắm điện, mấy con tụ còn rỗng và hút rất mạnh. Con chip hạ áp này có thể đưa ra tới 3 A hoặc hơn.
+Lúc chạy êm, dòng cao nhất chỉ 0,3 A. Ông thợ vẫn khuyên lấy loại **3 A**. Vì lúc mới cắm điện, mấy con tụ còn rỗng nên hút rất mạnh, gấp nhiều lần lúc chạy êm.
 
-**3. Cản bao nhiêu ôm?** Dây đồng dài thì vẫn cản một chút, và chỗ cản thì nóng. Ông lấy loại khoảng **0,1 Ω**. Ở 0,2 A, nó chỉ làm hụt 0,02 V. Loại dây mảnh cản 2 Ω thì hụt tới 0,4 V.
+**3. Cản bao nhiêu ôm?** Dây đồng dài thì vẫn cản một chút, và chỗ cản thì nóng. Cản càng ít, dây càng mát và càng ít hụt vôn. Loại khoảng **0,1 Ω** chỉ làm hụt 0,02 V.
 
 Cuộn cảm **không có đầu cộng, đầu trừ**. Ở mạch này, lắp xuôi hay ngược đều chạy.
 
 ## Khi cuộn dây hỏng
 
-Cuộn cảm bền hơn tụ hóa, vì bên trong không có chất lỏng để khô. Nó thường hỏng vì nóng hoặc vì va đập.
-
-- **Cháy:** dòng quá lớn, dây nóng, lớp cách điện sém đen và khét.
-- **Đứt:** đồng hồ đo hai đầu không thấy thông.
-- **Vỡ lõi:** ferit là gốm, rơi là mẻ. Vỡ rồi thì cuộn dây "nhẹ" đi, số µH giảm.
+Cuộn cảm bền hơn tụ hóa, vì bên trong không có chất lỏng để khô. Nó thường hỏng vì nóng: dòng quá lớn, lớp cách điện sém đen, có mùi khét.
 
 **Đo ra 0 Ω đã chắc là tốt chưa?** Chưa. Vài vòng dây chập vào nhau thì vẫn ra gần 0 Ω. Số đo ấy chỉ nói rằng dây chưa đứt.
 
@@ -205,7 +194,7 @@ Còn tiếng "ù" của cục biến áp? Lõi sắt co giãn rất nhẹ theo t
 - **Chặn rung:** điện đi đều thì qua, điện rung nhanh bị giữ lại.
 - **Đổi vôn:** hai cuộn chung một lõi, vôn chia theo số vòng, hai dây không chạm nhau.
 - **Một tật:** ngắt phụt thì vôn vọt. Phải có lối vòng.
-- Quá dòng thì lõi no, cuộn dây thành dây thẳng.
+- Dòng lớn quá thì lõi quá sức, cuộn dây gần như thành dây thẳng.
 
 Minh để yên cục dây đồng trên bo mạch. Nếu chỉ nhớ một câu, hãy nhớ: **tụ giữ vôn, cuộn dây giữ dòng**.
 
@@ -223,13 +212,15 @@ Minh để yên cục dây đồng trên bo mạch. Nếu chỉ nhớ một câu
 2. 6 V. Mỗi vòng 0,2 V, nhân 30.
 3. Không. Pin đẩy đều, nam châm đứng yên.
 4. Để dòng điện có lối vòng lúc ngắt, vôn không vọt lên.
-5. Lõi có thể no và dây nóng. Cuộn dây gần như thành dây thẳng.
+5. Lõi quá sức và dây nóng. Cuộn dây gần như thành dây thẳng.
 
 ## Đọc thêm
 
 Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua vẫn hiểu bài, nhưng hãy đọc mục Lưu ý trước khi cắm điện.
 
-**Tên kỹ thuật.** "Độ nặng" đo bằng henry có tên là **độ tự cảm** (inductance). Vùng ảnh hưởng quanh nam châm là **từ trường** (magnetic field), nơi cuộn dây cất năng lượng [S1]. Lõi no gọi là **no từ** (saturation). Mức cản của sợi đồng là **điện trở dây**, datasheet ghi DCR.
+**Tên kỹ thuật.** "Độ nặng" đo bằng henry có tên là **độ tự cảm** (inductance). Vùng ảnh hưởng quanh nam châm là **từ trường** (magnetic field), nơi cuộn dây cất năng lượng [S1]. Lõi quá sức gọi là **no từ** (saturation): thêm dòng mà nam châm không mạnh thêm. Gốm từ tên là **ferit** (ferrite). Ống gốm từ trên dây cáp là **hạt chống nhiễu** (ferrite bead). Hai bên không có dây dẫn nối nhau gọi là **cách ly** (isolation) [S10]. Cái van trong mạch hạ áp là một con transistor. Mức cản của sợi đồng là **điện trở dây**, datasheet ghi DCR.
+
+**Van mở bao lâu?** Cứ 12 phần thời gian thì mở 5 phần: 12 V × 5/12 = 5 V.
 
 **Tính độ dốc.** Dòng đổi = vôn trên cuộn dây × thời gian : độ tự cảm [S4]. Một nhịp dài 1 : 150.000 = 6,7 phần triệu giây. Ta bỏ qua phần hụt ở van và đi-ốt.
 
@@ -250,6 +241,8 @@ Trung bình 0,2 A, nên dòng đi từ khoảng 0,1 tới 0,3 A.
 
 **Chặn rung mạnh tới đâu?** Với điện rung, cuộn 100 µH cản khác nhau tùy nhịp. Ở 50 nhịp mỗi giây, nó chỉ cản khoảng 0,03 Ω. Ở 1 triệu nhịp, nó cản khoảng 630 Ω. Cách tính: 2 × 3,14 × số nhịp × độ tự cảm.
 
+**Sao ống gốm từ trên dây cáp không cần quấn vòng?** Dây chỉ chạy thẳng qua ống. Với điện rung cực nhanh, thế đã đủ [S8].
+
 **Hạt chống nhiễu dán trên bo.** Loại này bé như tụ gốm. Hãng ghi mức cản ở 100 triệu nhịp mỗi giây, ví dụ 600 Ω [S8]. Với điện một chiều nó gần như không cản. Nó không thay được cuộn 100 µH của mạch hạ áp: nhịp 150 nghìn còn quá chậm với nó.
 
 **Các loại lõi.**
@@ -262,6 +255,14 @@ Trung bình 0,2 A, nên dòng đi từ khoảng 0,1 tới 0,3 A.
 | Lá thép | Nhiều lá thép mỏng ghép lại | Biến áp 50 nhịp mỗi giây [S2] |
 
 **Vì sao ghép nhiều lá thép mỏng?** Nam châm thay đổi làm chính khối sắt cũng có điện chạy quẩn bên trong, gọi là dòng xoáy. Nó chỉ làm nóng. Cắt thành lá mỏng có lớp cách điện thì dòng xoáy yếu hẳn đi [S2].
+
+**Biến áp không tạo thêm điện.** Lấy ra 12 V, 1 A thì bên ổ cắm góp khoảng 220 V, 0,055 A. Hai bên đều khoảng 12 W, chưa kể phần hao nóng.
+
+**Vì sao lấy cuộn 3 A?** Chip này cho ra được tới 3 A. Có lúc dòng cao hơn một chút rồi nó mới tự ghìm lại [S4]. Cuộn cảm chịu ít hơn thì có thể no đúng lúc khởi động.
+
+**Tính vôn hụt trên dây.** Lấy dòng nhân số ôm. Ở 0,2 A, loại 0,1 Ω hụt 0,02 V, loại dây mảnh 2 Ω hụt 0,4 V.
+
+**Hai kiểu hỏng khác.** Dây đứt thì đồng hồ báo không thông. Ferit là gốm, rơi là mẻ; vỡ rồi thì số µH giảm.
 
 **Cuộn sơ cấp, cuộn thứ cấp.** Cuộn nối với nguồn là **cuộn sơ cấp** (primary). Cuộn cho điện ra là **cuộn thứ cấp** (secondary). Thứ cấp nhiều vòng hơn thì vôn tăng, ít vòng hơn thì vôn giảm [S2].
 

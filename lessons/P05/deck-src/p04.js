@@ -1,4 +1,4 @@
-Q(4,1,1,'Ba việc và hai người họ hàng','Cùng một cánh cửa một chiều, đặt ở năm chỗ khác nhau.','');V5(9);
+Q(4,1,1,'Ba việc và hai người họ hàng','Ba việc dùng chung một cánh cửa, chỉ khác chỗ đặt. Hai họ hàng có thêm tài riêng.','');V5(9);
 const c=(i,x,y,w,h,t)=>{R(x,y,w,h,W,{s:W,r:24});R(x,y,w,78,F5[i],{s:W,r:24});T(x,y,w,78,N5[i],44,I,{f:1,c:1});D(x+10,y+h-112,w-20,100,t,38)};
 c(0,96,222,560,370,'đấu nhầm dây,\nmáy vẫn an toàn');c(1,680,222,560,370,'điện tới lui\nthành một chiều');c(2,1264,222,560,370,'ngắt máy bơm,\nvôn không vọt');
 DT(370,390,1.1);X2(190,390,26);WV(710,390,200,46,2,BL,11);AR(925,390,985,390,I,12);CV(1010,346,200,90,t=>Math.abs(Math.sin(t*12.566)),BL,11,32);

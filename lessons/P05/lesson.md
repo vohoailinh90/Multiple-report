@@ -69,7 +69,7 @@ Một con đi-ốt bé bằng hạt lạc mà tỏa 1,6 W thì có thể bỏng 
 
 ![Cắm đúng: cửa mở, máy chạy. Cắm ngược: cửa sập, máy im nhưng không hỏng](images/cam-nguoc.png)
 
-**Vì sao là loại 3 A, không phải 1 A?** Bơm đã ăn 2 A, con 1 A không kham nổi. Con 3 A chạy lâu dài còn dư. Lúc bơm khởi động, dòng vọt cao hơn nhiều trong chốc lát. Con này chịu được cú vọt rất ngắn tới 80 A [S5].
+**Vì sao là loại 3 A, không phải 1 A?** Bơm đã ăn 2 A, con 1 A không kham nổi. Con 3 A chạy lâu dài còn dư. Lúc bơm khởi động, dòng vọt cao hơn nhiều trong chốc lát. Con này chịu được cú vọt ngắn ấy [S5].
 
 ## Nắn điện
 
@@ -83,9 +83,9 @@ Cục nguồn đời cũ có biến áp, đổi 220 V thành 12 V. Điện ra v�
 
 ![Ba bước nắn điện: một đi-ốt còn nửa nhịp, bốn đi-ốt lật nửa nhịp kia lên, thêm tụ thì gần phẳng](images/nan-dien.png)
 
-**Hai cửa nên mất hai lần phí.** Điện phải qua hai cánh cửa nối nhau, hụt khoảng 1,4 V [S6].
+**Qua hai cửa nên hụt hai lần.** Tổng cộng khoảng 1,4 V [S6].
 
-**Vì sao con tụ là 1.000 µF?** Giả sử bo mạch ăn 0,2 A và cần trên 7 V. Giữa hai lần nhô, tụ phải nuôi nó một mình. Con 100 µF quá nhỏ: vôn từ hơn 15 V tụt còn khoảng 4,5 V, bo mạch tắt. Con 1.000 µF tụt chưa tới 2 V. To hơn nữa thì đắt, chiếm chỗ, và lúc cắm điện hút rất mạnh. Tụ ở đây phải là loại chịu **25 V** trở lên, vì đỉnh đã hơn 15 V.
+**Vì sao con tụ là 1.000 µF?** Giữa hai lần nhô, tụ phải nuôi bo mạch một mình. Con 100 µF quá nhỏ: vôn tụt sâu, bo mạch tắt. Con 1.000 µF chỉ tụt chưa tới 2 V. To hơn nữa thì đắt, chiếm chỗ, và lúc cắm điện hút rất mạnh. Cách tính, và vì sao phải chọn tụ chịu 25 V, nằm ở `Đọc thêm`.
 
 ## Mở lối vòng
 
@@ -95,7 +95,7 @@ Bài P04 đã kể cái tật của cuộn dây. Đang có dòng mà ngắt ph�
 
 Máy bơm có cuộn dây bên trong. Ông thợ mắc một đi-ốt ngang hai đầu máy bơm, **vạch quay về phía dương**.
 
-- **Bơm đang chạy:** nguồn đẩy vào đúng chiều ngược của đi-ốt. Cửa sập, như không có nó.
+- **Bơm đang chạy:** nguồn đẩy vào đầu có vạch, tức là đẩy ngược. Cửa sập, như không có nó.
 - **Vừa ngắt:** cuộn dây còn đà, đẩy điện đi tiếp. Lần này là chiều xuôi, cửa mở. Dòng chạy vòng qua máy bơm và đi-ốt, yếu dần rồi tắt.
 
 Cũng phép đo ấy, có thêm đi-ốt thì cú vọt ở hai đầu cuộn dây chỉ còn khoảng 1,4 V [S7].
@@ -123,7 +123,7 @@ Muốn bước xuống từ bậc cao thì trước đó phải đẩy điện l
 
 **Còn LED trắng?** Đó thường là LED xanh dương phủ một lớp bột vàng. Xanh dương trộn với vàng, mắt ta thấy trắng [S8].
 
-**Vì sao LED luôn đi với một điện trở?** Cửa đã mở thì nhích thêm chút vôn là dòng tăng vọt. LED không tự ghìm được, nên phải có người ghìm giúp. Minh lấy nguồn 5 V, LED đỏ ăn 2 V, còn 3 V để cho điện trở, như ở bài P02. Con **330 Ω** giữ dòng ở 9 mA. Cản ít quá, 33 Ω, thì dòng lên khoảng 90 mA: LED hỏng. Cản nhiều quá, 3.300 Ω, thì chỉ còn 0,9 mA: đèn mờ.
+**Vì sao LED luôn đi với một điện trở?** Cửa đã mở thì nhích thêm chút vôn là dòng tăng vọt. LED không tự ghìm được, nên phải có người ghìm giúp. Minh lấy nguồn 5 V, LED đỏ ăn 2 V, còn 3 V để cho điện trở, như ở bài P02. Con **330 Ω** giữ dòng ở 9 mA. Cản nhỏ hơn mười lần thì LED hỏng. Cản lớn hơn mười lần thì đèn mờ.
 
 LED mới mua có hai chân. **Chân dài là đầu cộng** [S9]. Lắp ngược ở mạch 5 V có điện trở thì nó thường chỉ không sáng.
 
@@ -138,7 +138,7 @@ Máy tưới có một sợi dây dài đi ra cảm biến độ ẩm ngoài vư
 Ông thợ gắn hai con ở trước chân chip:
 
 - **Điện trở 1 kΩ**, đoạn ống hẹp, nằm trên đường vào.
-- **Zener 5,1 V**, cửa xả, nối từ chân chip xuống 0 V, **vạch quay về phía chân chip**. Zener làm việc ở chiều ngược, nên lắp ngược với đi-ốt thường.
+- **Zener 5,1 V**, cửa xả, nối từ chân chip xuống 0 V, **vạch quay về phía chân chip**. Lắp thế để điện đẩy ngược vào cái chốt.
 
 Bình thường tín hiệu từ 0 tới 5 V, chốt gần như đóng. Lỡ chạm 12 V, chốt bật. Zener giữ chân chip quanh 5 V. Phần thừa 7 V nằm lại trên điện trở.
 
@@ -183,7 +183,7 @@ Thử bằng đồng hồ. Tắt máy, rút nguồn, chờ tụ cạn. Nhấc m�
 | Gần 0 | Gần 0 | Chập |
 | OL | OL | Đứt [S14] |
 
-Đo LED thì nó có thể sáng mờ. Riêng LED xanh, trắng có khi hiện OL cả hai chiều dù còn tốt.
+Hai chiều cùng hiện một số thấp thì cũng là hỏng [S14]. Đo LED thì nó có thể sáng mờ. Riêng LED xanh, trắng có khi hiện OL cả hai chiều dù còn tốt.
 
 ## Điều cần nhớ
 
@@ -193,9 +193,9 @@ Thử bằng đồng hồ. Tắt máy, rút nguồn, chờ tụ cạn. Nhấc m�
 - **Nắn điện:** bốn cửa lật nửa nhịp lui, tụ lấp chỗ trũng.
 - **Mở lối vòng:** mắc ngang máy bơm, vạch về phía dương.
 - **LED** biết sáng, màu do chất làm ra nó, luôn cần điện trở.
-- **Zener** có chốt, giữ vôn không vượt một mức, cũng luôn cần điện trở.
+- **Zener** có chốt, giữ vôn không vượt một mức. Vạch về phía chân chip, và cũng luôn cần điện trở.
 
-Minh dán một mẩu băng đỏ vào đầu dây dương. Nếu chỉ nhớ một câu, hãy nhớ: **đi-ốt là cửa một chiều, và vạch là đầu điện đi ra**. Riêng Zener giữ vôn thì lắp ngược lại: vạch quay về phía dương.
+Minh dán một mẩu băng đỏ vào đầu dây dương. Nếu chỉ nhớ một câu, hãy nhớ: **đi-ốt là cửa một chiều, và vạch là đầu điện đi ra**.
 
 ## Tự kiểm tra
 
@@ -219,6 +219,8 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 
 **Tên kỹ thuật.** Đầu điện đi vào là **a-nốt** (anode), đầu có vạch là **ca-tốt** (cathode) [S1]. Nắn điện còn gọi là **chỉnh lưu** (rectification). Lối vòng cho cuộn dây là **đi-ốt dập xung** (flyback diode) [S7]. Bốn đi-ốt ghép lại để nắn điện gọi là **cầu nắn** (bridge rectifier). Phần vôn hụt ở cửa là **sụt áp**, tờ thông số ghi VF. Mức vôn ngược lớn nhất ghi VRRM.
 
+**Dòng vọt lúc khởi động.** Tờ thông số có hai con số: dòng chịu lâu dài, và dòng vọt rất ngắn. Con Schottky 3 A của ông thợ chịu được cú vọt tới 80 A trong chừng 8 phần nghìn giây [S5].
+
 **0,7 V có phải con số cứng không?** Không. Dòng tăng dần rất nhanh, không có điểm mở đột ngột. Cùng một con đi-ốt thường cỡ 3 A, ở 0,1 A nó hụt gần 0,7 V, ở 10 A nó hụt khoảng 1 V [S4]. Nóng lên thì nó hụt ít đi.
 
 **Cửa đóng có kín hẳn không?** Không. Luôn có một **dòng rò** rất nhỏ. Con thường cỡ 3 A rò tối đa 0,005 mA ở 25 °C [S4]. Con Schottky cùng cỡ rò tới 2 mA, và tới 20 mA khi nóng 100 °C [S5]. Các số này đo ở mức vôn ngược lớn nhất.
@@ -227,7 +229,7 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 
 **Bên trong cánh cửa.** Hai lớp silicon của đi-ốt pha khác nhau, giống hai lớp kề nhau của transistor ở bài L19. Chỗ giáp tự thành một hàng rào. Đẩy xuôi thì hàng rào thấp xuống, điện qua. Đẩy ngược thì hàng rào dày thêm, điện dừng [S2].
 
-**Tính vôn tụt của tụ.** Vôn tụt = dòng × thời gian : điện dung. Với 1.000 µF: 0,2 × 0,01 : 0,001 = 2 V. Đây là mức nhiều nhất. Thực tế tụt ít hơn, vì nhịp sau lên lại sớm và nạp thêm cho tụ. Bảng dưới đã tính cả chuyện ấy. Bơm 12 V thì không nối thẳng vào mức hơn 15 V này; nó cần nguồn 12 V ổn định.
+**Tính vôn tụt của tụ.** Giả sử bo mạch ăn 0,2 A. Vôn tụt = dòng × thời gian : điện dung. Với 1.000 µF: 0,2 × 0,01 : 0,001 = 2 V. Đây là mức nhiều nhất. Thực tế tụt ít hơn, vì nhịp sau lên lại sớm và nạp thêm cho tụ. Bảng dưới đã tính cả chuyện ấy. Bơm 12 V thì không nối thẳng vào mức hơn 15 V này; nó cần nguồn 12 V ổn định.
 
 | Con tụ | Lúc thấp nhất còn |
 |---|---|

@@ -1,14 +1,14 @@
 const ID='P05',N=33,VO='#6B3FC9',BL='#1F5FE0',OM='#F5A742',OT='#8F4300',DO='#D42A20',U='#0A7F57',Y='#FFD23F',DK='#12303A',GY='#CFD8DA',NU='#8CD3FF',DE='#2B3338',XA='#7E8B90',KL='#FFF1C9',TU='#F27DB5',TT='#A3195B',LX='#DDF3E4',LD='#FFD5CE',DS='#9B1C14',DG='#D9702B',DN='#93420B';
 const X=['','#8A5A00','#8F3A0E','#14606B','#9B1C5A','#2D4A9E','#4A3FA0'],BG=['','#FFF6DC','#FDEADB','#E0F1F1','#FBE7F0','#E6ECFB','#ECEAFB'],TC=['','Cánh cửa','Chặn và nắn','Lối vòng','LED và Zener','Chọn và thử','Ôn và đi sâu'];
 // BA VIỆC và HAI HỌ HÀNG (V5), BA CÂU HỎI (V3): dải viên ở góc phải trên, k là việc đang học, 9 là tất cả
-const F5=[Y,'#9FE3DC','#FFB38A','#FFC2DA','#CDBBFF'],N5=['1 · CHẶN NGƯỢC','2 · NẮN ĐIỆN','3 · LỐI VÒNG','LED','ZENER'],F3=[Y,'#FF8E85','#9FE3DC'],N3=['BAO NHIÊU AMPE?','CHẶN BAO NHIÊU VÔN?','ĐÓNG NHANH KHÔNG?'];
+const F5=[Y,'#9FE3DC','#FFB38A','#FFC2DA','#CDBBFF'],N5=['1 · CHẶN NGƯỢC','2 · NẮN ĐIỆN','3 · LỐI VÒNG','LED','ZENER'],F3=['#A9C4FF','#FF8E85','#C9DE8C'],N3=['BAO NHIÊU AMPE?','CHẶN BAO NHIÊU VÔN?','ĐÓNG NHANH KHÔNG?'];
 const D=(x,y,w,h,t,z=36,c=I)=>T(x,y,w,h,t,z,c,{b:1,c:1}),Z=(x,y,w,h,t,z=36,c=I)=>T(x,y,w,h,t,z,c,{b:1}),V=(x,y,w,h,f)=>R(x,y,w,h,f,{s:0,r:0}),O=(x,y,r,f)=>E(x-r,y-r,2*r,2*r,f,{s:0});
 const Q=(n,c,k,t,s,f)=>S('PAGE',n,k?DK:BG[c],'CHƯƠNG '+c+' · '+TC[c],X[c],t,s||'',f?'Nguồn: '+f:'',{k});
 const AR=(a,b,c,d,k=I,w=12)=>L(a,b,c,d,k,w,{a:1,z:w*2.8});
 const X2=(x,y,s,w=16)=>{L(x-s,y-s,x+s,y+s,DO,w);L(x+s,y-s,x-s,y+s,DO,w)},OK=(x,y,s,w=14)=>PL([x-s,y,x-.3*s,y+.7*s,x+s,y-.8*s],U,w);
 const SO=(x,y,n,f=I,c=W)=>{E(x-30,y-30,60,60,f,{w:4});D(x-30,y-30,60,60,''+n,36,c)};
 const PG=(a,f,k)=>{let x=1834;for(let i=a.length;i--;){const w=a[i].length*16+44,m=i==k||k>8;x-=w+10;R(x,22,w,46,m?f[i]:'#DFE5E6',{r:23,w:4,s:m?I:0});D(x,22,w,46,a[i],22,m?I:'#55606B')}},V5=k=>PG(N5,F5,k),V3=k=>PG(N3,F3,k);
-const BR=(t,z=46,f=KL,c=I)=>{R(96,816,1558,118,f,{sh:8});D(110,820,1530,110,t,z,c)},PN=(x,y,w,h,f=W)=>R(x,y,w,h,f,{sh:8}),HS=(x,y,w,t,f,c=I,z=44)=>{R(x,y,w,82,f);T(x,y,w,82,t,z,c,{f:1,c:1})};
+const BR=(t,z=46,f=KL,c=I)=>{R(96,816,1558,118,f,{sh:8});D(110,820,1530,110,t,z,c)},PN=(x,y,w,h,f=W)=>R(x,y,w,h,f,{sh:8}),HS=(x,y,w,t,f,c=I,z=44,s=I)=>{R(x,y,w,82,f,{s});T(x,y,w,82,t,z,c,{f:1,c:1})};
 // GN đất, ND nút, VT nhãn vôn, CP tụ điện, CL cuộn cảm (ký hiệu: n vòng cung rộng w), DI đi-ốt (q: đứng, mũi hướng lên)
 const GN=(x,y,s=1)=>{L(x,y,x,y+34*s,I,8*s);[56,36,16].forEach((w,i)=>V(x-w*s,y+(34+i*18)*s,2*w*s,8*s,I))};
 const ND=(x,y,c=I,r=16)=>E(x-r,y-r,2*r,2*r,c,{w:5});
@@ -37,4 +37,4 @@ r(-36,-60,30,60,'#4A5A78',6);r(6,-60,30,60,'#4A5A78',6);TAY(x,y,u,f,-1,o.l||[-82
 e(-52,-306,104,112,h);e(-44,-290,88,98,'#F3CDA9');if(g)r(-24,-232,48,13,h,6,1);
 e(-23,-256,12,16,I,1);e(11,-256,12,16,I,1);if(o.m)e(-10,-226,20,20,'#7A2B2B',1);else PL([-15,-219,-6,-211,6,-211,15,-219].map((v,i)=>i%2?y+v*u:x+v*u),'#7A2B2B',5*u);
 r(-40,-336,80,56,g?'#55606B':'#F2D28B',24);r(-68,-292,136,16,g?'#55606B':'#F2D28B',8)};
-const tok=(x,y,k)=>{R(x-44,y-13,88,26,NU,{w:4,s:k?W:I,r:13});L(x,y-11,x+14,y+6,Y,7);O(x,y-11,4,I)};
+const tok=(x,y,k)=>{x=140+(x-128)*.88;R(x-44,y-13,88,26,NU,{w:4,s:k?W:I,r:13});L(x,y-11,x+14,y+6,Y,7);O(x,y-11,4,I)};

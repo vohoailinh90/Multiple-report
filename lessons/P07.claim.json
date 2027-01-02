@@ -1,7 +1,8 @@
 {
   "claimed_at": "2027-01-02T13:31:09Z",
-  "heartbeat_at": "2027-01-02T13:43:31Z",
+  "done_at": "2027-01-02T13:57:26Z",
+  "heartbeat_at": "2027-01-02T13:57:26Z",
   "id": "P07",
   "owner": "claude/jolly-gates-ryyiu3",
-  "status": "doing"
+  "status": "done"
 }

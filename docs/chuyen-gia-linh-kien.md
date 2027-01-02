@@ -3,9 +3,11 @@
 Chủ repo (2027-01-02): mỗi bài giải thích **một chi tiết riêng lẻ** (điện trở, tụ điện, cuộn cảm, đi-ốt, IC nguồn...) có một agent chuyên gia của riêng linh kiện đó,
 để đánh giá độ chính xác của nội dung. `document-expert` chấm dễ hiểu, `ppt-design` chấm hình; không agent nào trong hai agent ấy thay được việc này.
 
+Mỗi agent trong bảng có file `.claude/agents/<tên>.md` trong repo.
+
 | Linh kiện | Agent | Bài |
 |---|---|---|
-| Transistor, chip | `transistor-expert` | L19, CHIP |
+| Transistor, chip | `transistor-expert` | L19, bài chip (mã tạm CHIP trong `docs/ban-thao/giao-an-pcb.md`) |
 | Tụ điện | `capacitor-expert` | P03 |
 | Cuộn cảm, biến áp | `inductor-expert` | P04 |
 

@@ -1,0 +1,64 @@
+{
+  "id": "P06",
+  "title": "Cửa vào của bo mạch: ai đỡ đòn khi cắm ngược, chập, vọt áp",
+  "topic": "ky-thuat",
+  "sections": [
+    "Tóm tắt",
+    "Đầu nối: chỉ vừa một kiểu",
+    "Cầu chì: người chịu chết",
+    "Chọn cầu chì",
+    "Cửa một chiều đỡ nóng",
+    "Van xả cho cú vọt",
+    "Tĩnh điện từ ngón tay",
+    "Diễn lại ba tai nạn",
+    "Khi máy im",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "required_urls": [
+    "https://learn.sparkfun.com/tutorials/connector-basics",
+    "https://en.wikipedia.org/wiki/Fuse_%28electrical%29",
+    "https://en.wikipedia.org/wiki/Electrostatic_discharge",
+    "https://www.ti.com/lit/ds/symlink/tpd2e001.pdf"
+  ],
+  "key_terms": [
+    "đầu nối",
+    "cầu chì",
+    "chập",
+    "cắm ngược",
+    "MOSFET",
+    "TVS",
+    "vọt áp",
+    "tĩnh điện",
+    "loại chậm",
+    "tự hồi",
+    "khả năng cắt"
+  ],
+  "min_words": 2600,
+  "max_words": 5000,
+  "min_citations": 20,
+  "min_independent_sources": 8,
+  "min_layouts": 8,
+  "section_min_slides": 2,
+  "section_min_exempt": [
+    "Khi máy im",
+    "Điều cần nhớ",
+    "Tự kiểm tra",
+    "Đọc thêm",
+    "Lưu ý",
+    "Nguồn tham khảo"
+  ],
+  "notes_words": [
+    80,
+    200
+  ],
+  "min_images": 2,
+  "language": "vi",
+  "slides": {
+    "min": 26,
+    "max": 34
+  }
+}

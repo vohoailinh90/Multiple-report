@@ -1,5 +1,7 @@
-Q(8,1,1,'Thời hằng: tụ đầy nhanh hay chậm','Thời hằng = số ôm × số fara. Ống càng hẹp (càng nhiều ôm), tụ càng lâu đầy. kΩ là nghìn ôm.','[S4]');
-[['10 kΩ','ống hẹp: điện trở',OM,400],['100 nF','màng: tụ điện',TU,400],['1 phần nghìn giây','thời hằng',W,720]].forEach(([a,b,f,w],i)=>{const x=[96,600,1104][i];R(x,222,w,180,f);T(x,230,w,104,a,i>1?66:76,I,{f:1,c:1});D(x,332,w,60,b,38);if(i<2)D(x+w,222,104,180,i?'=':'×',88,W)});
-R(96,426,1728,92,KL);D(110,430,1700,84,'Vì sao hai số này? Nút bấm của máy tưới dùng đúng cặp này.',44);
-R(96,542,1558,390,W);Z(130,552,1100,66,'Vẫn con 10 kΩ, đổi con tụ thì sao?',44,X[1]);
-[['1 nF','0,01 phần nghìn giây: đầy ngay',5],['100 nF','1 phần nghìn giây',100],['1 µF','10 phần nghìn giây: lâu gấp mười',1000]].forEach(([a,b,w],i)=>{const y=630+i*98;Z(130,y,220,80,a,48,TT);V(360,y+6,w,68,TU);i>1?D(360,y,1000,80,b,44):Z(390+w,y,700,80,b,44)});L(360,624,360,912,I,8);
+Q(8,1,0,'Tấm rộng, nằm sát nhau: chứa được nhiều','Chứa được nhiều hay ít gọi là điện dung, đo bằng fara (F).','[S1]');
+PN(96,222,848,560);PN(976,222,848,560);
+L(120,478,920,478,GY,5);
+const g=(y,h,d,n,t,c)=>{for(const s of[-1,1]){L(300+s*d,y,300+s*190,y,XA,12);R(300+s*d-15,y-h/2,30,h,GY,{r:0})}for(let i=0;i<n;i++){const t=y-h/2+14+i*(h-28)/(n-1);O(300-d,t,7,BL);E(294+d,t-6,12,12,W,{s:BL,w:3})}Z(520,y-60,410,120,t,42,c)};
+g(350,90,60,3,'tấm hẹp, nằm xa:\nchứa ít',I);g(630,260,24,14,'tấm rộng, nằm sát:\nchứa nhiều',TT);
+[['F','fara: lớn lắm',170,W,72],['µF','micrôfara:\nphần triệu fara',140,TU,58],['nF','nanôfara:\nphần tỉ fara',100,'#FAC6DE',44]].forEach(([a,b,s,f,z],i)=>{const y=[328,510,670][i];R(1110-s/2,y-s/2,s,s,f);D(1110-s/2,y-s/2,s,s,a,z);Z(1250,y-60,550,120,b,44)});
+BR('1.000 nF = 1 µF',60);

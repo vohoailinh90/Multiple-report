@@ -1,7 +1,9 @@
-Q(14,2,0,'Vì sao con cạnh chip là 100 nF?','Thanh tím: vôn còn lại sau một ngụm điện của chip (ví dụ tự tính). nF là phần tỉ fara.','[S1]');V4(1);
-[['1 nF','nhỏ quá:\ntụt mất 2 V',LD,DS],['100 nF','vừa đủ:\nchỉ tụt 0,02 V',LX,U],['1.000 µF','to quá:\ntrả điện chậm',KL,OT]].forEach(([a,b,f,c],i)=>{const y=222+i*192;PN(96,y,1728,176,i==1?LX:W);
-i<2?HG(210,y+88,i?1.25:.8):LN(210,y+92,.72,'','',1);Z(310,y+20,300,136,a,i>1?56:64,TT);
-if(i<2){const k=i?598:360;R(640,y+44,600,88,W,{r:0,d:1});V(640,y+44,k,88,VO);D(640,y+44,k,88,i?'gần như đủ 5 V':'còn 3 V',44,W);if(!i)D(1000,y+44,240,88,'mất 2 V',42,DS)}
-else{L(660,y+88,1160,y+88,XA,12,{d:1,a:1,z:36});D(640,y+16,560,56,'tới trễ',42,OT)}
-R(1290,y+20,500,136,f);D(1290,y+20,500,136,b,42,c)});
-BR('Đủ một ngụm, lại nhanh: người ta quen đặt 100 nF.',50,F4[1]);
+Q(14,2,0,'Chip đòi điện rất gấp, nguồn ở xa không kịp','Chip: mảnh điện tử có rất nhiều công tắc tí hon. Mỗi ngụm điện chỉ vài chục phần tỉ giây.','[S3]');V4(1);
+[0,1].forEach(i=>{const y=222+i*284,m=y+120;PN(96,y,1728,264);VT(190,m,'5 V',44);D(110,m+50,160,50,'nguồn',36);
+WV(260,m,660,34,3,I,10);L(920,m,1290,m,I,10);D(430,m+50,400,50,'dây dài',34);
+IC(1290,m-70,200,130);L(1390,m+66,1390,m+84,I,8);GN(1390,m+84,.7);AR(520,m-74,660,m-74,i?BL:XA,i?10:12);
+if(i){ND(1130,m);L(1130,m,1130,m+38,I,10);CP(1130,m+54,.8,1);L(1130,m+70,1130,m+84,I,10);GN(1130,m+84,.7);AR(1160,m-44,1262,m-44,TT,20);D(900,m+14,170,90,'con tụ\nsát chip',36,TT)}
+Z(1530,m-80,285,180,i?'tụ đưa trước,\nnguồn nạp\nlại sau':'điện tới trễ,\nvôn tụt,\nchip có thể sai',38,i?U:DS)});
+BR('Con nhỏ đứng sát chân chip, càng gần càng tốt.',50,F4[1]);
+
+for(const y of[424,708])D(1436,y,80,44,'0 V',34,U);

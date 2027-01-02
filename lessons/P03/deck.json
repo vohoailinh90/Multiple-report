@@ -1,9 +1,9 @@
 {
-  "slides_sha256": "ae50a9b115463055de4c444bd877b319bafd3776ebc50cc0a54649cc127ac02f",
-  "pptx_sha256": "0453876f2ab6e54fa602f3a268e6b5563f1a75ef954fa19138609728470e138c",
+  "slides_sha256": "e8fb593622313ef87869749fad65845d6b742d988a9998bfc0a5061a1d1b0ed5",
+  "pptx_sha256": "e028ecfef7e7fe247d43a66c0d87557170f82ccd22d3c150cc746a4e02e29cd6",
   "canvas": "https://moda.app/canvas/e0a86ebc-941f-4681-bf7a-40995107b592",
   "built": "2027-01-02",
-  "slide_count": 33,
+  "slide_count": 34,
   "layouts": [
     "cover",
     "contents",
@@ -11,6 +11,7 @@
     "card-grid",
     "connection-diagram",
     "two-column-comparison",
+    "flow",
     "layers",
     "lookup-table",
     "timeline",

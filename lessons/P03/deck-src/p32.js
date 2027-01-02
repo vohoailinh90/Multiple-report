@@ -1,6 +1,6 @@
-Q(32,6,0,'Tập với 5 V, đừng mở đồ cắm điện','Trị số trong bài là ví dụ tự tính, chưa lắp máy thật. Làm thật: đọc datasheet (tờ thông số của hãng).');
-PN(96,222,700,710,LX);T(96,232,700,80,'Nên',54,U,{f:1,c:1});UB(240,456,160);Z(390,350,390,130,'pin hoặc\ncổng USB 5 V',46);L(130,530,762,530,'#A9D8BC',5);
-LN(240,646,.68);Z(390,580,390,160,'kiểm chiều tụ\ntrước khi\ncấp điện',42);L(130,790,762,790,'#A9D8BC',5);for(const d of[0,1])E(160+d*96,826,84,70,NU,{w:8});L(244,860,256,860,I,8);Z(390,794,390,124,'đeo kính,\nđứng lùi ra',42);
-PN(828,222,996,420,LD);T(850,232,950,80,'Không mở, kể cả khi đã rút điện',46,DS,{f:1,c:1});
-['cục\nnguồn','đèn\nflash','lò\nvi sóng','tivi\ncũ'].forEach((t,i)=>{const x=856+i*238;R(x,330,222,170,W);D(x,330,222,170,t,46);X2(x+192,360,14,8)});D(840,512,972,124,'Có thể giết người.',56,DS);
-PN(828,670,826,262,KL);LN(930,830,.8,'','',1);E(870,712,120,62,'#8FA3E8',{w:6});Z(1040,690,600,220,'Phồng, rỉ nước, mùi lạ:\nngắt nguồn,\nkhông chạm tay',46);
+Q(32,6,1,'Vài loại tụ khác','Lớp ngăn có tên là điện môi. Nhiều loại tụ gọi tên theo nó.','[S6], [S14], [S15], [S16]');
+[['Tụ màng','lớp ngăn là màng nhựa;\ntrị số ổn định','#F7DC9A'],['Tantalum','gọn mà chứa nhiều;\nquá vôn có thể cháy','#F5B183'],['Siêu tụ','tới hàng fara,\nnhưng chịu vôn thấp','#B9C8F5'],['Tụ gốm','nhiều loại: đặt vôn lên\nlà chứa ít hơn số ghi','#E9BE92']].forEach(([a,b,f],i)=>{const r=i%2,x=96+r*880,y=222+(i>1)*362,w=i==3?678:848;R(x,y,w,338,W,{s:W});HS(x,y,w,a,f);Z(x+(i==3?230:280),y+(i==1?84:110),560-(i==3?120:0),i==1?120:200,b,i==3?38:42)});
+for(const k of[190,270])L(k,480,k,540,XA,9);R(150,370,160,120,'#2F8F4E',{r:14});
+R(1030,350,160,92,'#E3A33A',{r:8});V(1034,354,34,84,DS);V(1010,376,18,40,GY);V(1194,376,18,40,GY);AR(1050,500,1050,456,DO,10);Z(1080,458,730,88,'phân cực (có cộng, có trừ): loại khô\nthường vạch ở đầu CỘNG',34,DS);
+E(140,740,190,150,TO,{w:7});D(140,740,190,150,'F',76,W);
+for(const [k,h] of[[1020,120],[1110,74]]){R(k,880-h,64,h,TU,{r:0});}L(1000,884,1190,884,I,7);VT(1142,760,'vôn',26,VO);

@@ -4,4 +4,4 @@ BM(262,540,105);MA(400,420,200,1);for(const i of[0,1])A(262,540,128+i*16,120,200
 MI(820,682,1.05,{m:1,l:[-60,-60]});MA(960,420,220,0);D(930,290,280,100,'quên sạch\ngiờ tưới',38,DS);
 MI(1700,682,1.05,{g:1,l:[-96,-170]});MA(1376,262,190,1);LN(1370,570,.55);HG(1490,620,.8);
 [['Máy bơm quay',I],['Màn hình tắt phụt',DS],['Gắn hai con tụ: vẫn sáng',U]].forEach(([t,c],i)=>D(106+i*592,700,524,70,t,i>1?38:42,c));
-BR('“Bên trong chỉ có hai tấm kim loại, không chạm vào nhau.”',46);
+BR('“Hai tấm kim loại không chạm nhau, điện đi qua sao được?”',46);

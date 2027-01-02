@@ -1,6 +1,6 @@
-Q(19,3,1,'Màng chặn cái đẩy đều, truyền cái rung','Lần này màng chắn ngang đường đi. Điện một chiều là điện đẩy đều về một phía.','[S1]');V4(3);
-[['Đẩy đều một chiều','màng căng hết\nrồi dừng hẳn','điện một chiều: bị chặn',DO],['Đẩy rồi kéo liên tục','màng rung,\nbên kia rung theo','tín hiệu thay đổi: đi qua',U]].forEach(([t,a,b,c],i)=>{const x=96+i*880,m=430;R(x,222,848,560,W,{s:W});HS(x,222,848,t,c,W);
-PU(x+100,m,140);ON([x+200,m,x+770,m],110);MG(x+470,m,116,76,18);if(i)MG(x+470,m,116,-76,18);
-i?[x+260,x+620].forEach(k=>L(k,m,k+80,m,W,14,{a:1,b:1,z:38})):AR(x+230,m,x+370,m,W,18);if(!i)D(x+570,m-36,200,72,'đứng yên',40);
-D(x+10,520,828,120,a,46);R(x+60,660,728,96,i?LX:LD);D(x+60,660,728,96,b,46,i?U:DS)});
-BR('Không giọt nào chui qua. Chỉ cái rung được truyền sang.',48,F4[3]);
+Q(19,3,0,'Vì sao con thứ ba cũng là 100 nF?','Ví dụ tự tính, đi với con 10 kΩ có sẵn. Đường hồng: vôn ở chân nghe, vẽ để dễ hình dung.');V4(2);
+[['1 nF','đầy quá nhanh:\nkhông lọc được',LD,DS,t=>t<.3||t>.72?0:1-Math.exp(-14*(t-.3055))],['100 nF','đầy chậm hơn hẳn\nmột lần nảy',LX,U,t=>t<.3||t>.72?0:(t-.3055)*.23],['Con to quá','nhả tay rồi, máy\nvẫn tưởng đang bấm',KL,OT,t=>t<.3?0:(t-.3055)*.3]].forEach(([a,b,f,c,q],i)=>{const y=222+i*192,x=640,w=560,h=80;PN(96,y,1728,176,i==1?LX:W);
+i<2?HG(200,y+88,i?1.2:.8):LN(200,y+92,.72,'','',1);Z(300,y+20,250,136,a,i>1?46:60,TT);
+V(x+w*.3,y+42,w*(i>1?.68:.42),h,F4[2]);HE(x,y+42,w,h);D(x+w*.3-60,y+126,i>1?500:w*.42+120,44,i>1?'sau khi nhả tay':'một lần nảy hở',30);VT(x-46,y+46,'5 V',26);CU(x,y+42,w,h,q,TT,11,36);
+R(1290,y+20,500,136,f);D(1290,y+20,500,136,b,40,c)});
+BR('Có con 100 nF: một lần bấm chỉ tính là một lần.',50,F4[2]);

@@ -1,8 +1,5 @@
-Q(9,1,0,'Đầy nhanh lúc đầu, rồi chậm dần','Nguồn 5 V, vẫn cặp 10 kΩ và 100 nF của nút bấm. Mỗi nấc là một thời hằng: 1 phần nghìn giây.','[S4]');
-PN(96,222,1140,560);PN(1268,222,556,560);
-const x=230,y=280,w=930,h=390,f=t=>1-Math.exp(-5*t);HE(x,y,w,h);L(x,y,x+w,y,DO,5,{d:1});VT(160,y,'5 V',34);VT(160,y+h,'0 V',34);
-[[1,'63%','3,2 V'],[2,'86%','4,3 V'],[3,'95%','4,8 V'],[5,'99%','5 V']].forEach(([i,p,v])=>{const a=x+w*i/5,b=y+h-h*f(i/5),c=a+(i<2?68:i>4?-24:0);L(a,b,a,y+h,GY,5,{d:1});V(c-42,b+88,84,50,W);VT(c,b+54,v,34,VO);D(c-60,b+84,120,54,p,40,TT);D(a-60,y+h+10,120,50,''+i,38)});
-CU(x,y,w,h,f,TT,14,30);[1,2,3,5].forEach(i=>ND(x+w*i/5,y+h-h*f(i/5),Y,14));
-D(x,y+h+54,w,48,'phần nghìn giây',32);
-D(1280,236,532,60,'Lúc xả cũng vậy',44,X[1]);HE(1340,330,400,300);CU(1340,350,380,280,t=>Math.exp(-5*t),TT,14,24);D(1280,660,532,100,'nhanh trước,\nchậm dần về sau',40);
-BR('Chờ năm lần thời hằng: coi như đầy, hoặc coi như cạn.',48);
+Q(9,1,1,'Thời hằng: tụ đầy nhanh hay chậm','Thời hằng là thời gian để tụ đầy khoảng 63%. Ống càng hẹp, tụ càng to thì càng lâu. kΩ là nghìn ôm.','[S4]');
+[['10 kΩ','ống hẹp: điện trở',OM,400],['100 nF','màng: tụ điện',TU,400],['1 phần nghìn giây','thời hằng',W,720]].forEach(([a,b,f,w],i)=>{const x=[96,600,1104][i];R(x,222,w,180,f);T(x,230,w,104,a,i>1?66:76,I,{f:1,c:1});D(x,332,w,60,b,38);if(i<2)D(x+w,222,104,180,i?'=':'×',88,W)});
+R(96,426,1728,92,KL);D(110,430,1700,84,'Vì sao hai số này? Lát nữa ta gặp lại đúng cặp này ở nút bấm.',44);
+R(96,542,1558,390,W);Z(130,552,1100,66,'Vẫn con 10 kΩ, đổi con tụ thì sao?',44,X[1]);
+[['1 nF','0,01 phần nghìn giây: đầy ngay',5],['100 nF','1 phần nghìn giây',100],['1 µF','10 phần nghìn giây: lâu gấp mười',1000]].forEach(([a,b,w],i)=>{const y=630+i*98;Z(130,y,220,80,a,48,TT);V(360,y+6,w,68,TU);i>1?D(360,y,1000,80,b,44):Z(390+w,y,700,80,b,44)});L(360,624,360,912,I,8);

@@ -1,0 +1,323 @@
+---
+id: P07
+title: IC nguồn: 12 vôn thành 5 vôn mà không phí điện
+topic: ky-thuat
+date: 2027-01-02
+---
+# IC nguồn: 12 vôn thành 5 vôn mà không phí điện
+
+## Tóm tắt
+
+Minh tự ráp một hộp tưới cây thứ hai. Cục nguồn cho 12 V, bo mạch cần 5 V. Minh mua một con chip ba chân, gắn vào giữa. Bo sáng đèn ngay.
+
+Mười phút sau, Minh sờ thử con chip, rồi rụt tay lại. Bỏng rát.
+
+Ông thợ điện đầu ngõ mở máy tưới của bà ra. Cũng 12 V vào, cũng 5 V ra, cũng nuôi một bo mạch y như thế. Vậy mà chỗ ấy chỉ hơi ấm.
+
+"Cùng một việc, sao của cháu nóng thế hả bác?"
+
+"Vì con của cháu đang **nướng** điện. Bo ăn một phần, nó nướng hơn một phần."
+
+Con chip chuyên giữ cho vôn ra đứng yên gọi là **IC nguồn**. Hãy tưởng tượng trong nó có một **người canh vòi nước**: mắt nhìn đồng hồ phía sau vòi, tay giữ vòi. Nước vào mạnh, nước ra phải vừa. Người ấy có hai cách:
+
+1. **Mở hé:** bóp vòi lại cho nước yếu đi. Dễ làm, nhưng nóng.
+2. **Đóng mở thật nhanh:** mở toang rồi khóa chặt, liên tục. Mát, nhưng cần người phụ.
+
+Con chip của Minh dùng cách một. Máy của bà dùng cách hai.
+
+Minh và ông thợ là chuyện do bài đặt ra.
+
+![Người canh vòi nước nhìn đồng hồ 5 V: bên trái mở hé và nóng, bên phải đóng mở liên tục và mát](images/hai-cach.png)
+
+## Cách một: mở hé
+
+Người canh giữ vòi mở hé suốt ngày, vừa đủ để phía sau luôn là 5 V.
+
+Con chip của Minh tên là **7805**. Hai số cuối cho biết vôn ra: 05 là 5 V [S1]. Nó có ba chân: điện vào, 0 V, điện ra.
+
+![Con chip 7805: chân trái điện vào, chân giữa 0 V, chân phải điện ra, sau lưng có miếng kim loại](images/chip-7805.png)
+
+Bên trong có một con transistor làm cái vòi (bài L19). Nguồn mạnh lên, người canh khép bớt lại. Nguồn yếu đi, người canh mở thêm ra.
+
+Trước vòi là 12 V, sau vòi là 5 V. Còn 7 V nữa đi đâu? Nó mất ngay tại chỗ hé. Nước chen qua khe hẹp thì cọ xát. Điện chen qua chỗ hé thì sinh **nhiệt** [S1].
+
+Kiểu chip này tên là **ổn áp tuyến tính**.
+
+## Nóng tới đâu
+
+Nhiệt bằng số vôn bị mất nhân với dòng điện.
+
+Lúc bận nhất, phần 5 V của máy ăn **0,2 A** (bài P04). Ta tính:
+
+- Bo nhận được: 5 V × 0,2 A = **1 W**.
+- Con chip nướng mất: 7 V × 0,2 A = **1,4 W**.
+
+Phần điện được dùng thật gọi là **hiệu suất**. Ở đây lấy vào 2,4 W mà dùng được 1 W, tức khoảng 42%.
+
+1,4 W nghe nhỏ, nhưng dồn vào một con chip bằng móng tay:
+
+| Bo ăn | Chip nướng | Trong lõi nóng hơn phòng |
+|---|---|---|
+| 0,01 A | 0,07 W | 4 °C, chẳng thấy gì |
+| 0,2 A | 1,4 W | Khoảng 76 °C, **bỏng tay** |
+| 0,35 A | 2,45 W | Khoảng 132 °C, chip **tự ngắt** |
+
+*Số ước tính cho con chip để trần, không gắn nhôm [S3].*
+
+Phòng 30 °C thì con chip của Minh nóng hơn 100 °C ở trong lõi.
+
+**Mua con 7805 xịn hơn có đỡ không?** Không. Vẫn phải bỏ đi 7 V. Gắn tấm nhôm thì chip mát hơn, nhưng điện vẫn phí y như cũ. Muốn hết phí thì phải đổi cách.
+
+## Cách hai: đóng mở thật nhanh
+
+Hãy để ý: vòi chỉ nóng lúc **mở hé**.
+
+- **Mở toang:** nước qua thoải mái, gần như không cọ xát.
+- **Khóa chặt:** không có nước qua, lấy gì mà cọ xát.
+
+Thế thì đừng bao giờ mở hé. Chỉ mở toang hoặc khóa chặt, đổi qua đổi lại. Cứ 12 phần thời gian thì mở 5 phần. Trung bình ra đúng 5 V.
+
+![Van mở 5 phần, khóa 7 phần, lặp lại: trung bình ra 5 V](images/dong-mo.png)
+
+Đó là **mạch hạ áp** ta đã gặp ở bài P04. Con chip trong máy của bà tên là **LM2596**. Nó đóng mở 150 nghìn lần mỗi giây [S4].
+
+Đỡ phí bao nhiêu? Ta tính với hiệu suất 80%. Hãng ghi con số ấy cho lúc tải nặng, 3 A [S4]. Tải nhẹ như máy này thì có thể lệch đi ít nhiều.
+
+| | Mở hé (7805) | Đóng mở (LM2596) |
+|---|---|---|
+| Bo nhận được | 1 W | 1 W |
+| Nướng thành nhiệt | 1,4 W | **0,25 W** |
+| Dòng lấy từ cục nguồn | 0,2 A | **Khoảng 0,1 A** |
+
+**Lấy vào 0,1 A mà cho ra 0,2 A. Có phải nó sinh thêm điện không?** Không. Vôn giảm xuống thì dòng tăng lên, giống biến áp ở bài P04. Nhân hai số với nhau, phần ra vẫn ít hơn phần vào.
+
+## Bốn người phụ
+
+Cách hai có một cái khó: nước ra giật cục. Bo mạch cần 5 V đều, nên phải có một đội bốn người:
+
+1. **Van:** đóng và mở. Nó nằm sẵn trong con chip.
+2. **Bánh xe nặng:** cuộn cảm (bài P04). Nó có đà, giữ cho dòng chảy êm.
+3. **Cửa vòng:** đi-ốt (bài P05). Van khóa thì cửa này mở, cho dòng đi tiếp.
+4. **Bình chứa:** tụ điện (bài P03). Nó san nốt phần còn gợn.
+
+![Van mở: nước từ nguồn đẩy bánh xe và vào bình. Van khóa: bánh xe còn đà, kéo nước qua cửa vòng](images/bon-nguoi-phu.png)
+
+Xem họ làm việc trong một nhịp:
+
+- **Van mở:** nguồn 12 V đẩy. Nước làm bánh xe quay nhanh dần, chảy vào bình.
+- **Van khóa:** nguồn nghỉ. Bánh xe còn đà, nó **tự kéo nước** qua cửa vòng, đưa tiếp vào bình.
+
+Nhờ nhịp thứ hai mà dòng ra nhiều hơn dòng vào: nguồn được nghỉ, nước vẫn chảy.
+
+**Vì sao chọn những con này?**
+
+| Người phụ | Trị số | Vì sao | Bỏ đi thì sao |
+|---|---|---|---|
+| Cuộn cảm | 100 µH, 3 A | Vừa đủ nặng để dòng chảy êm | 12 V ập thẳng vào bo |
+| Đi-ốt | 1N5822, Schottky 3 A | Đóng mở kịp, ít hụt vôn | Van khóa là vôn vọt, hỏng chip |
+| Tụ phía ra | 1.000 µF | Lo luôn lúc nguồn hụt | Vôn ra giật cục |
+| Tụ phía vào | 470 µF, chịu 25 V | Chịu gấp đôi 12 V, dư cho cú vọt lúc cắm | Vôn vào giật, chip chạy lỗi |
+
+![Ba mạch nguồn bán sẵn: thấy rõ chip, cuộn cảm, đi-ốt và các tụ lon](images/mach-ban-san.jpg)
+
+*Mạch nguồn bán sẵn. Tấm trên cùng dùng LM2596: cục vuông đen là cuộn cảm, miếng đen ghi SS34 là đi-ốt, hai lon bạc là tụ. Ảnh: Matthew Berardi, CC BY-SA 4.0 [S5].*
+
+## Giữ đúng 5 vôn
+
+Cục nguồn không phải lúc nào cũng đúng 12 V. Bo mạch lúc ăn nhiều, lúc ăn ít. Sao vôn ra vẫn là 5 V?
+
+Nhờ người canh. Từ đầu ra có một sợi dây nối ngược về con chip. Con chip lấy vôn ấy so với một **mốc** cố định bên trong, rồi tự sửa:
+
+- Vôn ra vừa chớm tụt: mở **lâu hơn** một chút.
+- Vôn ra vừa chớm cao: mở **ngắn hơn** một chút.
+
+![Vòng canh: đo vôn ra, so với mốc, sửa thời gian mở van, rồi lại đo](images/nguoi-canh.png)
+
+Số nhịp mỗi giây gần như không đổi. Chỉ thời gian mở trong mỗi nhịp thay đổi:
+
+| Vôn vào | Mở bao lâu trong một nhịp |
+|---|---|
+| 10 V | Một nửa |
+| 12 V | 5 phần trong 12 |
+| 20 V | Một phần tư |
+
+Con 7805 cũng có người canh như thế. Khác ở chỗ nó sửa **độ hé**, còn LM2596 sửa **thời gian mở**.
+
+Bo bất ngờ ăn mạnh thì sao? Người canh cần một thoáng mới kịp sửa. Trong thoáng ấy, bình chứa gánh thay.
+
+## Phải dư bao nhiêu vôn
+
+Người canh chỉ biết làm nước **yếu đi**. Vì thế phía trước phải dư hơn phía sau một khoảng, nếu không thì mở hết cỡ vẫn thiếu. Khoảng ấy gọi là **khoảng chênh tối thiểu**.
+
+Trên bo có con cảm biến nhiệt chỉ chịu tới 3,6 V [S6]. Cắm vào 5 V là hỏng. Phải làm thêm một đường **3,3 V**, lấy từ đường 5 V. Như vậy chỉ dư 5 − 3,3 = **1,7 V**.
+
+| Kiểu chip | Cần dư | Có 1,7 V thì sao |
+|---|---|---|
+| Kiểu cũ như 7805 | Khoảng 2 V [S3] | Thiếu, không giữ nổi 3,3 V |
+| LM1117 | Khoảng 1,2 V [S7] | **Đủ** |
+
+Ông thợ chọn **LM1117**.
+
+"Con này cũng mở hé mà bác. Không sợ nóng à?" Minh hỏi.
+
+Không. Cảm biến ăn rất ít. Cứ tính rộng cả đường ấy là 0,01 A, thì nhiệt chỉ 1,7 V × 0,01 A = 0,017 W. Dùng cách hai ở đây lại phải thêm cuộn cảm, đi-ốt, tốn tiền mà chẳng lợi gì.
+
+## Đẩy vôn lên cao hơn
+
+Đèn pin một viên pin chỉ có 1,5 V. Bóng LED trắng cần khoảng 3,4 V [S8]. Sao nó vẫn sáng?
+
+Nhớ cái tật của cuộn dây ở bài P04: ngắt phụt thì vôn vọt lên. Lần này người ta **cố ý** dùng cái tật ấy:
+
+- **Lấy đà:** van mở, nước chạy vòng qua bánh xe. Bánh xe quay nhanh dần.
+- **Bật lên:** van khóa phụt. Nước đang chạy bị chặn, nó dồn lên cao hơn, đẩy qua cửa một chiều vào bình chứa.
+
+Cửa một chiều giữ nước lại trong bình. Làm thật nhanh, thật nhiều lần, bình luôn ở mức cao.
+
+![Lấy đà rồi bật lên: nước vọt qua cửa một chiều vào bình chứa ở cao hơn](images/tang-ap.png)
+
+Mạch này tên là **mạch tăng áp**. Nó vẫn dùng van, bánh xe, cửa, bình chứa, chỉ đổi chỗ đứng. Người ta có một loại máy bơm nước chạy đúng kiểu ấy, không cần điện [S9].
+
+**Có được thêm điện không?** Không. Vôn lên hơn gấp đôi thì dòng lấy từ pin cũng hơn gấp đôi. Viên pin cạn nhanh hơn.
+
+## Chọn cách nào
+
+Đứng trước một chỗ cần đổi vôn, hỏi ba câu:
+
+1. **Vôn ra cao hơn vôn vào?** Dùng mạch tăng áp.
+2. **Mở hé thì nóng bao nhiêu?** Lấy số vôn phải bỏ nhân với dòng. Dưới khoảng **0,5 W** thì cứ mở hé cho gọn. Trên mức ấy thì đóng mở.
+3. **Có đủ khoảng dư không?** Chọn con chip có khoảng chênh tối thiểu nhỏ hơn số vôn đang dư.
+
+Mốc 0,5 W do bài này chọn: con 7805 để trần khi ấy nóng hơn phòng khoảng 27 °C.
+
+| Việc | Nhiệt nếu mở hé | Chọn |
+|---|---|---|
+| 12 V xuống 5 V, ăn 0,2 A | 1,4 W | **Đóng mở** |
+| 12 V xuống 5 V, ăn 0,01 A | 0,07 W | Mở hé |
+| 5 V xuống 3,3 V, ăn 0,01 A | 0,017 W | Mở hé, LM1117 |
+| 1,5 V lên 3,4 V | Không làm được | Tăng áp |
+
+Máy của bà dùng **cả hai**: đóng mở trước để bỏ bớt 7 V cho mát, mở hé sau để ra 3,3 V.
+
+Mở hé còn một điểm hay: nó êm. Van đóng mở liên tục thì điện ra luôn còn hơi gợn. Chỗ cần thật êm như cảm biến, loa thì mở hé hợp hơn [S10].
+
+## Khi đường 5 vôn hỏng
+
+Cả hai loại chip đều biết tự cứu. Nóng quá hoặc dòng lớn quá, nó **tự ngắt** hoặc ghìm lại [S3][S4]. Vì thế có một triệu chứng rất hay gặp: máy **chạy vài phút rồi tắt, để nguội lại chạy**. Gặp vậy thì tìm chỗ quá nóng, đừng bật đi bật lại.
+
+Còn lại, lấy đồng hồ đo vôn ở hai chỗ, trước và sau IC nguồn:
+
+| Trước | Sau | Nghĩ tới |
+|---|---|---|
+| 0 V | 0 V | Điện chưa tới: xem cửa vào (bài P06) |
+| 12 V | 5 V | Khối nguồn tốt, tìm chỗ khác |
+| 12 V | Gần 0 V | Phía sau bị chập, hoặc chip đã ngắt hay hỏng |
+| 12 V | **Gần 12 V** | Van đã chập. **Rút điện ngay** |
+
+Dòng cuối đáng sợ nhất. Van chập thì coi như một đoạn dây: 12 V đi thẳng vào những con chip chỉ chịu 5 V.
+
+## Điều cần nhớ
+
+- IC nguồn là **người canh vòi**: nhìn vôn ra, sửa vòi, giữ cho nó đứng yên.
+- **Mở hé:** phần vôn thừa thành nhiệt. Gọn, êm, hợp khi bỏ ít vôn hoặc ăn ít dòng.
+- **Đóng mở:** không bao giờ mở hé nên mát. Cần bốn người phụ: van, bánh xe, cửa vòng, bình chứa.
+- Mở hé cần **dư vôn**. Dư ít thì chọn chip cần ít.
+- Muốn vôn **cao hơn**: lấy đà rồi bật lên.
+- Không mạch nào sinh thêm điện.
+
+Minh tháo con chip ba chân ra, lắp một tấm mạch LM2596. Lần này sờ vào chỉ hơi ấm. Nếu chỉ nhớ một câu, hãy nhớ: **nhiệt bằng số vôn phải bỏ nhân với dòng; nhiều quá thì đừng mở hé**.
+
+## Tự kiểm tra
+
+1. Con 7805 hạ 9 V xuống 5 V, bo ăn 0,1 A. Nó nướng mất bao nhiêu oát?
+2. Gắn tấm nhôm vào 7805 thì có bớt phí điện không?
+3. Van khóa rồi, sao nước vẫn chảy vào bình?
+4. Có pin 6 V, muốn ra 5 V. Dùng 7805 được không?
+5. Đo thấy trước 12 V, sau cũng 12 V. Làm gì?
+
+**Đáp án:**
+
+1. (9 − 5) × 0,1 = 0,4 W. Để trần được.
+2. Không. Chip mát hơn, nhưng phần phí vẫn thế.
+3. Bánh xe còn đà, kéo nước qua cửa vòng.
+4. Không. Chỉ dư 1 V, mà nó cần khoảng 2 V.
+5. Rút điện ngay. Van đã chập.
+
+## Đọc thêm
+
+Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua vẫn hiểu bài, nhưng hãy đọc mục Lưu ý trước khi cắm điện.
+
+**Tên kỹ thuật.**
+
+| Trong bài | Tên gọi | Tiếng Anh |
+|---|---|---|
+| Mở hé | Ổn áp tuyến tính | linear regulator |
+| Đóng mở để giảm vôn | Mạch hạ áp | buck converter |
+| Lấy đà rồi bật lên | Mạch tăng áp | boost converter |
+| Khoảng chênh tối thiểu | Sụt áp tối thiểu | dropout voltage |
+| Dây đo ngược về chip | Phản hồi | feedback |
+| Phần thời gian van mở | Tỷ lệ mở | duty cycle |
+
+Loại mở hé cần ít khoảng dư gọi là **LDO** (low-dropout regulator). Nhiều con LDO đời mới còn cần ít hơn LM1117.
+
+**Tính nhiệt độ của lõi.** Nhiệt độ lõi = nhiệt độ phòng + số oát × số °C cho mỗi oát. Với 7805 để trần, tờ thông số ghi 54 °C cho mỗi oát [S3]. 1,4 × 54 = 76 °C. Phòng 30 °C thì lõi khoảng 106 °C. Lõi chạm 150 °C thì chip tự ngắt [S3]. Con số 54 đổi theo cách gắn: hàn lên bo có nhiều đồng, bắt nhôm, có gió thì thấp hơn. Vì vậy đây chỉ là ước lượng.
+
+**Con chip cũng ăn một ít cho mình.** 7805 ăn tới 6 mA [S3], ở 12 V là khoảng 0,07 W. Bài đã bỏ qua. Tính cả vào thì hiệu suất còn khoảng 40%.
+
+**Trần của cách mở hé.** Dòng vào gần bằng dòng ra, nên hiệu suất không thể vượt vôn ra chia vôn vào. 12 V xuống 5 V: tối đa 42%. 5 V xuống 3,3 V: tối đa 66%.
+
+**LM2596 mất 0,25 W ở đâu?** Ở cái van, vì nó là transistor đời cũ, mở hết cỡ vẫn hụt gần 1 V. Ở đi-ốt. Ở phần con chip tự ăn, khoảng 5 mA [S4]. Chip đời mới dùng MOSFET làm van và thay luôn đi-ốt bằng một MOSFET nữa. Nhiều mạch như thế đạt trên 90% [S10].
+
+**Tải rất nhẹ thì sao?** Phần con chip tự ăn vẫn còn đó. Bo ăn 0,005 A thì chỉ nhận 0,025 W, trong khi LM2596 tự ăn đã 0,06 W. Lúc ấy nó không còn hơn gì cách mở hé.
+
+**Thời gian mở, tính kỹ hơn.** Van hụt gần 1 V, đi-ốt hụt gần 0,4 V. Muốn ra đủ 5 V, van phải mở khoảng 46% thời gian thay vì 42%. Con chip tự làm việc này, ta không phải chỉnh.
+
+**Điện ra còn gợn bao nhiêu?** Dòng qua cuộn lên xuống 0,2 A (bài P04). Cách tính độ dốc của dòng có trong hướng dẫn của hãng [S2]. Tụ nào cũng có một chút điện trở bên trong, gọi là **ESR**. Nếu ESR là 0,1 Ω thì vôn ra gợn khoảng 0,2 × 0,1 = 0,02 V. Chip 5 V không để ý mức ấy.
+
+**Chọn tụ phía ra.** Với LM2596, hãng khuyên phần lớn trường hợp dùng tụ hóa loại ESR thấp, 82 tới 820 µF [S4]. Máy này lấy 1.000 µF vì nó còn phải gánh lúc nguồn hụt. ESR cao thì gợn nhiều. ESR thấp quá thì người canh có thể sửa quá tay, vôn ra dao động [S4].
+
+**Chọn tụ phía vào.** Tụ phải chịu vôn cao hơn nguồn. Hãng khuyên khoảng 1,5 lần [S4], tức 18 V, nên lấy cỡ bán sẵn kế tiếp là 25 V. Đặt sát chân chip, dây ngắn.
+
+**LM1117 kén tụ.** Nó cần tụ tantalum từ 10 µF ở đầu ra, với ESR từ 0,3 tới 22 Ω [S7]. Gắn tụ gốm, ESR gần bằng 0, có thể làm nó dao động. Loại LDO mới thường chịu được tụ gốm. Cứ đọc tờ thông số của đúng con đang cầm.
+
+**Sao không cho LM1117 hạ thẳng từ 12 V?** Nó chịu được tối đa 20 V [S7] nên không hỏng ngay. Nhưng phải bỏ 8,7 V thay vì 1,7 V, nóng gấp năm lần.
+
+**Loại chỉnh được.** Có loại LM2596 cho tự chọn vôn ra bằng hai điện trở. Mốc bên trong là 1,23 V. Vôn ra = 1,23 × (1 + R2 : R1) [S4]. Với R1 = 1 kΩ, R2 = 3,09 kΩ thì ra khoảng 5 V. Tấm mạch bán sẵn thường thay R2 bằng một ốc vặn.
+
+**Vì sao phải 150 nghìn nhịp?** Nhịp càng nhanh thì mỗi nhịp chuyển càng ít, cuộn cảm và tụ càng nhỏ được. Nhưng mỗi lần đóng mở cũng mất một chút, nên nhanh quá thì lại phí [S10]. Mạch hạ áp ngày nay thường chạy từ 100 nghìn tới vài triệu nhịp mỗi giây [S10].
+
+**Sao lấy chip 3 A cho máy ăn 0,2 A?** Vì dễ mua, rẻ, và khỏe hơn hẳn mức cần. Một con nhỏ hơn cũng làm được. Cuộn cảm và đi-ốt cũng phải khỏe theo chip. Lúc chập, chip cho dòng lên khoảng 4,5 A rồi mới ghìm [S4].
+
+**Tính mạch tăng áp.** LED ăn 0,02 A ở 3,4 V là 0,068 W. Nếu hiệu suất là 80% (con số giả định), pin 1,5 V phải cấp 0,068 : 0,8 : 1,5 = khoảng 0,057 A. Phần thời gian van mở, khi chưa kể hao hụt, là 1 − vôn vào : vôn ra [S11].
+
+**Van của mạch tăng áp chập thì sao?** Nó nối thẳng nguồn xuống 0 V qua cuộn cảm: chập mạch. Còn khi van chỉ nằm yên không chạy, điện vẫn đi qua cuộn và cửa một chiều tới tải. Nên tắt mạch tăng áp không chắc là tắt hẳn điện ra.
+
+**Đặt trên bo.** Chip, tụ phía vào, đi-ốt và cuộn cảm đứng sát nhau, dây ngắn và rộng [S4]. Sợi dây đo ngược về chip thì đi xa cuộn cảm, để khỏi bắt nhiễu.
+
+**Cục sạc điện thoại** cũng dùng cách đóng mở, thêm biến áp để cách ly với điện 220 V [S12]. Mạch trong bài này **không** cách ly.
+
+## Lưu ý
+
+- Chỉ tập với cục nguồn cắm tường từ 12 V trở xuống, hoặc pin nhỏ.
+- Không mở cục sạc, cục nguồn 220 V. Mạch trong bài không dùng được cho điện ổ cắm.
+- Lắp xong, **đo vôn ra trước** khi nối vào bo. Tấm mạch có ốc vặn thì vặn cho ra đúng 5 V, rồi mới nối.
+- Chip và tấm nhôm có thể bỏng tay. Rút điện, chờ nguội rồi mới sờ.
+- Khi đo, đừng để que chạm hai chân cạnh nhau. Chập chân vào với chân ra là 12 V sang thẳng đường 5 V.
+- Tụ hóa lắp đúng cực. Cắm ngược nguồn cũng làm hỏng IC nguồn, nên vẫn cần cửa vào của bài P06.
+- Tự ngắt là lớp đỡ cuối cùng. Đừng để chip chạy hằng ngày ở mức đó.
+
+Các trị số trong bài là ví dụ tự tính, chưa lắp thành máy thật. Khi làm thật, đọc datasheet, tức tờ thông số của hãng, cho đúng linh kiện bạn cầm trên tay.
+
+## Nguồn tham khảo
+
+- [S1] [Wikipedia, Linear regulator](https://en.wikipedia.org/wiki/Linear_regulator)
+- [S2] [Texas Instruments, Basic Calculation of a Buck Converter's Power Stage](https://www.ti.com/lit/an/slva477b/slva477b.pdf)
+- [S3] [Texas Instruments, LM340 and LM7805 Datasheet](https://www.ti.com/lit/ds/symlink/lm340.pdf)
+- [S4] [Texas Instruments, LM2596 Datasheet](https://www.ti.com/lit/ds/symlink/lm2596.pdf)
+- [S5] [Ảnh ba mạch nguồn bán sẵn, Matthew Berardi, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LM2596_buck_converter_module,_MP1584_buck_converter_module,_and_SDB628_boost_converter_module.jpg)
+- [S6] [Texas Instruments, TMP102 Datasheet](https://www.ti.com/lit/ds/symlink/tmp102.pdf)
+- [S7] [Texas Instruments, LM1117 Datasheet](https://www.ti.com/lit/ds/symlink/lm1117.pdf)
+- [S8] [Wikipedia, Flashlight](https://en.wikipedia.org/wiki/Flashlight)
+- [S9] [Wikipedia, Hydraulic ram](https://en.wikipedia.org/wiki/Hydraulic_ram)
+- [S10] [Wikipedia, Buck converter](https://en.wikipedia.org/wiki/Buck_converter)
+- [S11] [Texas Instruments, Basic Calculation of a Boost Converter's Power Stage](https://www.ti.com/lit/an/slva372c/slva372c.pdf)
+- [S12] [Wikipedia, Switched-mode power supply](https://en.wikipedia.org/wiki/Switched-mode_power_supply)

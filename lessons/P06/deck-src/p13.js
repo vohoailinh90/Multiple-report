@@ -1,0 +1,4 @@
+Q(13,3,1,'Vì sao 3,15 A mà không phải 1 A, 10 A?','Máy chạy thường ăn 2,1 A. Cục nguồn chỉ cấp được tới 10 A.','[S6]');V4(1);
+const sx=v=>230+v*145;R(96,222,1728,560,W,{s:W});V(sx(0),640,1450,26,GY);V(sx(0),640,sx(2.1)-sx(0),26,U);V(sx(10)-6,600,12,106,DO);V(sx(2.1)-6,600,12,106,U);Z(sx(2.1)+16,690,420,70,'2,1 A: chạy thường',36,U);T(sx(10)-450,690,436,70,'10 A: nguồn hết sức',36,DO,{b:1,r:1});
+[[1,'1 A','đứt oan\nkhi chạy thường',LD,DS,96],[3.15,'3,15 A','thường thì yên,\nchập thì đứt',LX,U,0],[10,'10 A','chập cũng\nkhông đứt',LD,DS,0]].forEach(([v,t,s,f,c],i)=>{const x=[116,620,1290][i],w=[440,560,500][i];R(x,250,w,270,f);D(x,262,w,96,t,64,c);D(x,360,w,140,s,42);AR(Math.min(Math.max(sx(v),x+60),x+w-60),524,sx(v),626,c,12)});
+R(96,816,1558,118,F4[1],{s:W});D(110,820,1530,110,'Con 10 A: dây cứ nóng mãi. Quấn giấy bạc còn tệ hơn.',50);

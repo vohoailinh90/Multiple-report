@@ -1,0 +1,3 @@
+Q(12,3,0,'Số in trên cầu chì: mức chở lâu dài','Con 3,15 A loại chậm. Vượt càng nhiều, đứt càng nhanh.','[S6]');V4(1);
+[['2,1 A','chở mãi','máy chạy thường',1,LX,U],['4,7 A','ít nhất 1 giờ','vẫn cố chịu',.8,KL,OT],['6,6 A','trong 2 phút','nóng chảy dần',.42,'#FFE0CC',OT],['8,7 A','0,6 tới 10 giây','đứt nhanh hơn hẳn',.1,LD,DS]].forEach(([a,t,s,w,f,c],i)=>{const y=222+i*146;R(96,y,1728,130,f,{sh:6});Z(130,y,240,130,a,60,c);FU(500,y+65,.8,i>1);V(660,y+38,520,54,W);V(660,y+38,520*w,54,c);Z(1220,y+4,590,66,t,46,c);Z(1220,y+66,590,54,s,34)});
+BR('Lúc chập là 10 A, hơn dòng cuối: đứt trong vòng 10 giây.',46,F4[1]);

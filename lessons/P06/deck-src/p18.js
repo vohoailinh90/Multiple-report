@@ -1,0 +1,4 @@
+Q(18,4,0,'Vì sao cắm phích mà vôn lại vọt?','Dòng điện trong sợi dây dài có đà, như nước trong ống. Tụ là bình chứa điện nhỏ trên bo.','[S10]');V4(3);
+PN(96,222,850,560);HS(96,222,850,'So sánh: khóa vòi thật nhanh',KL,I,46);ON([180,480,760,480],110);R(760,400,50,160,XA);AR(220,480,420,480,W,20);AR(460,480,700,480,W,20);for(const i of[-1,0,1])L(840,480+i*40,890,480+i*66,DO,12);D(800,330,140,70,'cộp!',50,DO);D(110,610,820,150,'nước đang chạy bị chặn,\ndồn lại, đập vào ống',46);
+PN(974,222,850,560);HS(974,222,850,'Cắm phích khi nguồn đang bật',F3[2],I,46);VT(1060,480,'12 V',40);PL([1125,480,1200,440,1290,520,1380,440,1450,480],DO,14);AR(1450,480,1590,480,BL,18);CU(1680,480,1,'');D(1230,540,360,56,'dây dài',36);D(984,610,830,150,'dòng lao vào nạp con tụ,\ntheo đà đẩy vôn lên gần gấp đôi',46);
+BR('Dễ làm nhất: cắm phích vào máy trước, cắm tường sau.',50,F4[3]);

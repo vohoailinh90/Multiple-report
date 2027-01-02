@@ -1,0 +1,4 @@
+Q(20,4,0,'Vì sao chọn TVS loại 13 V?','Số 13 V là mức van còn đứng yên. Nó phải yên ở 12 V, và chặn được trước 25 V.','[S11]');V4(3);
+[['Loại 5 V','xả luôn cả 12 V bình thường:\nvan cháy, cầu chì đứt',5,LD,DS,1],['Loại 13 V','12 V thì yên, cú vọt bị chặn\ncao nhất ở 21,5 V',13,LX,U,0],['Loại 30 V','trên 33 V mới xả:\ntụ 25 V đã lãnh đủ',33,LD,DS,0]].forEach(([t,s,v,f,c],i)=>{const y=222+i*192,sx=k=>420+k*16;PN(96,y,1728,176,i==1?'#F3FFF6':W);R(96,y,290,176,f);D(100,y,282,176,t,50,c);V(sx(0),y+76,sx(36)-sx(0),30,GY);V(sx(12)-5,y+46,10,90,BL);V(sx(25)-5,y+46,10,90,DO);
+const a=[5,14.4,33.3][i],b=[9.2,21.5,36][i];V(sx(a),y+66,sx(b)-sx(a),50,c);D(sx(12)-60,y+4,120,42,'12 V',30,BL);D(sx(25)-60,y+4,120,42,'25 V',30,DO);D((sx(a)+sx(b))/2-80,y+124,160,46,'xả ở đây',28,c);Z(1040,y+8,770,160,s,44,c)});
+BR('Con yếu nhất phía sau quyết định: ở đây là tụ chịu 25 V.',48,F4[3]);

@@ -39,7 +39,7 @@ Nhớ lại vòng nước ở bài P01: điện là nước, dây là ống, ngu
 - Thôi đẩy và có đường cho nước chảy về, màng co lại. Nó đẩy nước trở ra.
 - Không giọt nào chui qua được màng.
 
-![Màng cao su chắn ngang ống: lúc đẩy thì màng căng ra chứa nước, thôi đẩy thì màng co lại trả nước](images/mang-cao-su.png)
+![Màng cao su chắn ngang ống: lúc đẩy thì màng căng ra chứa nước; thôi đẩy và có đường về thì màng co lại trả nước](images/mang-cao-su.png)
 
 Tụ điện cũng thế, và đây là lời đáp cho Minh: **điện không chui qua lớp ngăn** [S1][S2].
 
@@ -66,7 +66,7 @@ Màng cao su lúc còn chùng thì dễ đẩy. Càng căng, nó càng đẩy ng
 
 Ta thử với cặp linh kiện sẽ gặp lại ở nút bấm. Nguồn 5 V, một điện trở **10 kΩ** (10 nghìn ôm), rồi tới một con tụ **100 nF**. Điện trở là đoạn ống hẹp của bài P02. Ống càng hẹp, tụ càng lâu đầy.
 
-Với hai con này, tụ cần **1 phần nghìn giây** để đầy hơn nửa [S4]. Khoảng ấy gọi là **thời hằng**. Cách tính nằm ở `Đọc thêm`.
+Với hai con này, tụ cần **1 phần nghìn giây** để đầy khoảng 63% [S4]. Khoảng ấy gọi là **thời hằng**. Cách tính nằm ở `Đọc thêm`.
 
 ![Đường nạp: điện áp trên tụ tăng nhanh lúc đầu, rồi chậm dần tới 5 V](images/duong-nap.png)
 
@@ -260,7 +260,7 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 
 **Vì sao tụ phải đứng sát chip?** Dây dài không làm điện "đi lâu hơn". Dây nào cũng cưỡng lại sự thay đổi đột ngột của dòng điện [S3], như cuộn cảm ở bài P04. Dây càng dài, dòng tăng càng chậm, nên tụ phải đứng ngay cạnh chân chip.
 
-**Tụ đầy có còn dòng không?** Tụ thật vẫn rò một dòng rất nhỏ. Tụ hóa rò nhiều hơn tụ gốm.
+**Tụ đầy có còn dòng không?** Tụ thật vẫn rò một dòng rất nhỏ. Tụ hóa rò nhiều hơn tụ gốm [S1].
 
 **ESR** là tên của mức cản bên trong con tụ [S12]. Khi rút 1 A qua mức cản 0,5 Ω, vôn tụt ngay 0,5 V. Tụ hóa già thì ESR tăng.
 
@@ -316,7 +316,7 @@ Phần này dành cho người muốn đi sâu hoặc cần tra cứu. Bỏ qua 
 
 ## Lưu ý
 
-- Chỉ tập với pin hoặc nguồn thấp áp, như cổng USB 5 V. Tụ lớn như 1.000 µF thì nạp qua một điện trở, đừng cắm thẳng vào cổng USB máy tính.
+- Chỉ tập với pin hoặc nguồn thấp áp, như cổng USB 5 V. Tụ lớn như 1.000 µF thì nạp qua một điện trở, ví dụ 100 Ω, đừng cắm thẳng vào cổng USB máy tính.
 - Không mở cục nguồn, đèn flash, lò vi sóng, tivi cũ. Tụ trong đó có thể giết người, kể cả khi đã rút điện.
 - Kiểm chiều tụ hóa **trước** khi cấp điện. Lần cấp điện đầu tiên, đeo kính và đứng lùi ra.
 - Không đặt tụ quá mức vôn ghi trên thân.

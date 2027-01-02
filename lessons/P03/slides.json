@@ -125,7 +125,7 @@
         "S4"
       ],
       "bullets": [
-        "Thời hằng: thời gian để tụ đầy hơn nửa. Ống càng hẹp, tụ càng to thì càng lâu",
+        "Thời hằng: thời gian để tụ đầy khoảng 63%. Ống càng hẹp, tụ càng to thì càng lâu",
         "10 kΩ (ống hẹp) × 100 nF (màng) = 1 phần nghìn giây",
         "Vì sao hai số này? Lát nữa ta gặp lại đúng cặp này ở nút bấm",
         "1 nF: 0,01 phần nghìn giây, đầy ngay",
@@ -546,7 +546,7 @@
         "Không mở, kể cả khi đã rút điện: cục nguồn, đèn flash, lò vi sóng, tivi cũ. Có thể giết người",
         "Phồng, rỉ nước, mùi lạ: ngắt nguồn, không chạm tay"
       ],
-      "notes": "Muốn tập thì chỉ dùng pin hoặc nguồn thấp áp như cổng USB 5 V. Kiểm chiều tụ hóa trước khi cấp điện, đừng để sau. Lần cấp điện đầu tiên, đeo kính và đứng lùi ra. Không đặt tụ quá mức vôn ghi trên thân. Không mở cục nguồn, đèn flash, lò vi sóng hay tivi cũ, vì tụ trong đó có thể giết người, kể cả khi đã rút điện. Thấy tụ phồng, rỉ nước hay có mùi lạ thì ngắt nguồn và không chạm tay vào chất rỉ ra. Các trị số trong bài là ví dụ tự tính, chưa lắp thành máy thật. Khi làm thật, hãy đọc datasheet, tức tờ thông số của hãng, cho đúng linh kiện bạn cầm trên tay.",
+      "notes": "Muốn tập thì chỉ dùng pin hoặc nguồn thấp áp như cổng USB 5 V. Tụ lớn như 1.000 µF thì nạp qua một điện trở, đừng cắm thẳng vào cổng USB máy tính. Kiểm chiều tụ hóa trước khi cấp điện, đừng để sau. Lần cấp điện đầu tiên, đeo kính và đứng lùi ra. Không đặt tụ quá mức vôn ghi trên thân. Không mở cục nguồn, đèn flash, lò vi sóng hay tivi cũ, vì tụ trong đó có thể giết người, kể cả khi đã rút điện. Thấy tụ phồng, rỉ nước hay có mùi lạ thì ngắt nguồn và không chạm tay vào chất rỉ ra. Các trị số trong bài là ví dụ tự tính, chưa lắp thành máy thật. Khi làm thật, hãy đọc datasheet, tức tờ thông số của hãng, cho đúng linh kiện bạn cầm trên tay.",
       "layout": "two-column-comparison",
       "tone": "light",
       "chapter": "Ôn và đi sâu"

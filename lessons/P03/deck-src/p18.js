@@ -1,6 +1,11 @@
-Q(18,3,0,'Vì sao con thứ ba cũng là 100 nF?','Ví dụ tự tính, đi với con 10 kΩ có sẵn. Đường hồng: vôn ở chân nghe, vẽ để dễ hình dung.');V4(2);
-[['1 nF','đầy quá nhanh:\nkhông lọc được',LD,DS,t=>t<.3||t>.72?0:1-Math.exp(-14*(t-.3055))],['100 nF','đầy chậm hơn hẳn\nmột lần nảy',LX,U,t=>t<.3||t>.72?0:(t-.3055)*.23],['Con to quá','nhả tay rồi, máy\nvẫn tưởng đang bấm',KL,OT,t=>t<.3?0:(t-.3055)*.3]].forEach(([a,b,f,c,q],i)=>{const y=222+i*192,x=640,w=560,h=80;PN(96,y,1728,176,i==1?LX:W);
-i<2?HG(200,y+88,i?1.2:.8):LN(200,y+92,.72,'','',1);Z(300,y+20,250,136,a,i>1?46:60,TT);
-V(x+w*.3,y+42,w*(i>1?.68:.42),h,F4[2]);HE(x,y+42,w,h);D(x+w*.3-60,y+126,i>1?500:w*.42+120,44,i>1?'sau khi nhả tay':'một lần nảy hở',30);VT(x-46,y+46,'5 V',26);CU(x,y+42,w,h,q,TT,11,36);
-R(1290,y+20,500,136,f);D(1290,y+20,500,136,b,40,c)});
-BR('Có con 100 nF: một lần bấm chỉ tính là một lần.',50,F4[2]);
+Q(18,3,0,'Con tụ thứ ba nuốt mất những lần nảy','Ông thợ nối nó từ chân nghe xuống 0 V. Ô đứng cạnh tụ cho biết tụ đang đầy tới đâu.','[S10]');V4(2);
+['Nút chạm','Nút nảy hở','Nút chạm lại'].forEach((t,i)=>{const x=96+i*584,a=x+230,b=x+390,o=i==1;PN(x,222,560,560);HS(x,222,560,(i+1)+' · '+t,F4[2]);
+L(a,360,a,560,I,9);VT(a,346,'5 V',34);RZ(a,424,90,'','',32,1);Z(a+30,400,130,50,'10 kΩ',32,OT);L(x+150,510,b,510,I,9);R(x+18,466,140,88,'#1E6B52',{w:4});D(x+18,466,140,88,'chân\nnghe',32,W);ND(a,510,VO,13);
+L(b,510,b,576,I,9);CP(b,590,.8,1);L(b,604,b,650,I,9);GN(b,650,.5);
+ND(a,560,I,9);ND(a,620,I,9);o?L(a,620,a-44,566,I,9):L(a,560,a,620,I,9);L(a,620,a,650,I,9);GN(a,650,.5);NB(a-76,588,64,!o);
+R(x+476,510,44,130,W,{r:4});D(x+458,462,80,44,'tụ',32,TT);const k=o?16:0;if(k)V(x+479,637-k,38,k,TU);
+o?AR(a-34,380,a-34,460,BL,7):AR(b-20,545,a+28,545,BL,i?9:15);
+D(x+10,694,540,80,['đang đầy, cạn ngay','đầy lại rất chậm qua 10 kΩ','chưa kịp đầy đã cạn'][i],o?38:42,TT)});
+BR('Tụ chưa kịp đầy, chân nghe vẫn gần 0 V: chỉ đếm một lần.',46,F4[2]);
+
+V(575,513,38,124,TU);AR(594,535,594,615,W,10);for(const x of[366,950,1534])D(x,646,80,44,'0 V',32,U);

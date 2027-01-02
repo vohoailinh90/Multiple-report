@@ -1,9 +1,6 @@
-Q(20,3,0,'Tụ giữ lại 2,5 V, cho tiếng “bíp” đi qua','Tiếng bíp là điện áp lên xuống từ 1 V tới 4 V. Mức đứng yên ở chính giữa: 2,5 V.');V4(3);
-PN(96,222,1728,560);const q=v=>622-80*v;
-D(200,226,520,54,'Trước tụ',42,X[3]);HE(250,304,450,318);[[4,'4 V'],[2.5,'2,5 V'],[1,'1 V']].forEach(([v,t])=>{L(250,q(v),700,q(v),v==2.5?VO:GY,v==2.5?8:4,{d:1});VT(170,q(v),t,32,VO)});WV(250,q(2.5),430,120,3,BL,11);
-D(200,640,520,130,'đứng yên 2,5 V:\nchỉ làm loa nóng',40,DS);
-L(730,422,904,422,I,12);L(936,422,1110,422,I,12);CP(920,422,1.3);D(750,230,340,104,'con tụ thứ tư,\nchắn ngang',38,TT);D(750,640,340,130,'giữ 2,5 V\nở lại',42,TT);
-D(1120,226,400,54,'Sau tụ',42,X[3]);L(1110,422,1560,422,I,8);WV(1140,422,330,120,2,BL,11);VT(1180,590,'0 V',32);L(1180,560,1180,432,U,5,{d:1});
-R(1560,372,60,100,DE,{r:4});G(1540,312,230,220,3,GY,{a:270,w:6});for(const i of[0,1])A(1712,422,40+i*34,-45,45,BL,10);
-D(1120,640,660,130,'rung lên xuống 1,5 V:\nloa kêu bíp',40,U);
-BR('Việc 1, 2, 3: tụ ở nhánh rẽ. Riêng việc 4: chắn ngang đường đi.',44,F4[3]);
+Q(20,3,1,'Màng chặn cái đẩy đều, truyền cái rung','Nhớ trang 7: đầy thì dừng, đẩy kéo thì chạy mãi. Lần này tụ chắn ngang đường đi.','[S1]');V4(3);
+[['Đẩy đều một chiều','màng đã căng hết:\nhai bên đều đứng yên','điện một chiều: bị chặn',DO],['Đẩy rồi kéo liên tục','màng rung,\nbên kia rung theo','tín hiệu thay đổi: đi qua',U]].forEach(([t,a,b,c],i)=>{const x=96+i*880,m=430;R(x,222,848,560,W,{s:W});HS(x,222,848,t,c,W);
+PU(x+100,m,140);ON([x+200,m,x+770,m],110);MG(x+470,m,116,76,18);if(i)MG(x+470,m,116,-76,18);
+i?[x+260,x+620].forEach(k=>L(k,m,k+80,m,W,14,{a:1,b:1,z:38})):[x+235,x+570].forEach(k=>D(k,m-36,200,72,'đứng yên',40));
+D(x+10,520,828,120,a,46);R(x+60,660,728,96,i?LX:LD);D(x+60,660,728,96,b,46,i?U:DS)});
+BR('Không giọt nào chui qua. Chỉ cái rung được truyền sang.',48,F4[3]);

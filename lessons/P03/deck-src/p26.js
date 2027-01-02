@@ -1,6 +1,8 @@
-Q(26,5,0,'Tụ hóa già đi vì khô dần','Bên trong có một chất lỏng dẫn điện. Chất ấy bay hơi dần, càng nóng càng nhanh.','[S5], [S8], [S12]');
-PN(96,222,640,560);PN(768,222,496,560);PN(1296,222,528,560);
-[[240,0,'lúc mới'],[560,150,'nhiều năm sau']].forEach(([x,d,t],i)=>{R(x-90,330,180,270,W,{r:20,w:8});V(x-84,360+d,168,232-d,NU);D(x-140,620,280,60,t,36);if(i)for(const k of[-45,0,45])L(x+k,318,x+k,262,BL,9,{a:1,z:24})});AR(355,470,435,470,I,14);D(106,690,620,76,'chất lỏng cạn dần',44,X[5]);
-D(778,236,476,110,'Mát hơn 10 °C:\nsống lâu gấp đôi',42,X[5]);R(840,540,130,110,LD,{r:0});R(1060,430,130,220,LX,{r:0});D(840,540,130,110,'1',60,DS);D(1060,430,130,220,'2',76,U);L(800,652,1232,652,I,8);D(790,664,230,100,'nóng\nhơn',38,DS);D(1010,664,230,100,'mát hơn\n10 °C',38,U);
-D(1306,236,508,56,'Dấu hiệu',44,X[5]);LN(1400,480,.85,'','',1);E(1336,352,128,66,'#8FA3E8',{w:6});O(1380,576,20,NA);O(1412,584,15,NA);Z(1490,340,320,60,'đỉnh phồng',42);Z(1490,530,320,60,'rỉ nâu ở chân',42);D(1306,640,508,130,'máy khởi động lại\nvô cớ',42);
-BR('Tụ già chứa ít, trả chậm. Có con yếu mà nhìn vẫn đẹp.',48);
+Q(26,4,0,'Lắp ngược, tụ hóa có thể nổ','Lớp ngăn của nó rất mỏng, chỉ bền khi điện đẩy đúng chiều.','[S5], [S8]');V3(2);
+['Vạch trừ nối\nvào 5 V: ngược','Lớp ngăn\nhỏng dần','Điện lọt qua,\nnóng, sinh hơi','Phồng, xì hơi,\nthậm chí nổ'].forEach((t,i)=>{const x=96+i*446,c=x+194,y=470;PN(x,222,388,560,['#FFFFFF','#FFF0EC','#FFDCD5','#FFB9AE'][i]);SO(x+46,268,i+1,DO);if(i<3)L(x+400,500,x+420,500,I,12,{a:1,z:26});
+if(i==0){LN(c,y-40,.95);VT(c-60,y+130,'5 V',34);VT(c+62,y+160,'0 V',34)}
+if(i==1){V(c-96,y-110,60,240,GY);V(c+36,y-110,60,240,GY);V(c-36,y-110,72,240,KL);for(const q of[-70,0,70])PL([c-30,y+q-14,c-6,y+q+10,c+8,y+q-8,c+32,y+q+16],DO,8)}
+if(i==2){LN(c,y,.85);NV(c,y-110,90);AR(c-130,y,c+130,y,BL,12)}
+if(i==3){LN(c,y+10,.95);E(c-67,y-124,134,60,'#8FA3E8',{w:7});for(let k=0;k<5;k++){const a=(-150+k*30)/57.3;L(c+110*Math.cos(a),y-60+110*Math.sin(a),c+160*Math.cos(a),y-60+150*Math.sin(a),DO,11)}}
+D(x+4,670,380,106,t,42,i?DS:I)});
+BR('Đỉnh lon có khía để xì hơi: đừng cúi mặt trên tụ vừa cấp điện.',44);

@@ -1,6 +1,6 @@
-Q(29,6,0,'Tự kiểm tra: che bên phải, tự trả lời','','');
-R(1096,190,728,592,LX,{sh:8});R(1096,790,558,142,LX,{sh:8});
-[['Vì sao cần cả con to\nlẫn con nhỏ?','Lâu và nhanh','to gánh lâu,\nnhỏ đưa nhanh'],['10 kΩ đi với 1 µF:\nthời hằng bao nhiêu?','10','phần nghìn giây'],['Vì sao tụ chặn được\nđiện một chiều?','Màng dừng','căng hết thì\nbên kia đứng yên'],['Bên có vạch dấu trừ\nnối vào đâu?','0 V','đó là đầu trừ'],['Đèn flash đã tháo pin,\nmở ra được chưa?','Chưa','có thể còn\nhơn 300 V']].forEach(([a,b,c],i)=>{const y=190+i*150,m=y+68;PN(96,y,968,136);SO(146,m,i+1,X[6]);Z(430,y+4,626,128,a,40);
-const w=i%2?180:330;Z(1116,y+4,w,128,b,i%2?58:44,U);Z(1122+w,y+4,(i>3?526:700)-w,128,c,34);if(i&&i<4)L(1116,y-7,1804,y-7,'#A9D8BC',4)});
-LN(270,262,.5,'','',1);HG(360,258,.8);RZ(260,408,110);CP(370,408,.75);ON([232,558,388,558],48);MG(310,558,52,26,11);
-R(268,650,84,110,TO,{r:10});V(271,666,24,84,'#DDE5F5');for(const d of[676,700,724])V(275,d,16,7,I);R(250,830,130,76,DE,{r:10});E(286,838,58,58,NU,{w:5});R(330,810,40,24,Y,{r:4,w:4});
+Q(29,6,0,'Cả bài: một cái màng, bốn việc','Việc 1, 2, 3: màng nằm ở nhánh rẽ. Việc 4: màng chắn ngang đường đi.');V4(9);
+ON([[136,270,1370,270],[303,270,303,440],[741,270,741,440],[1179,270,1179,440]],56);ON([1440,270,1800,270],56);
+for(const x of[190,530,960,1290])AR(x-30,270,x+30,270,W,12);for(const x of[303,741,1179])MG(x,360,64,36,16,1);
+MG(1617,270,62,38,16);MG(1617,270,62,-38,16);for(const x of[1480,1700])L(x,270,x+50,270,W,11,{a:1,b:1,z:26});
+['con to\n1.000 µF:\ngánh lâu','con nhỏ\n100 nF:\nđưa nhanh','100 nF:\nđầy chậm hơn\nmột lần nảy','trước loa:\nchỉ truyền\ncái rung'].forEach((t,i)=>{const x=96+i*438;PN(x,474,414,308);HS(x,474,414,(i+1)+' · '+N4[i],F4[i],I,i>2?34:38);D(x+8,564,398,210,t,44)});
+BR('Tụ chứa rồi trả, nên rút phích rồi vẫn có thể còn điện.',48,TU);

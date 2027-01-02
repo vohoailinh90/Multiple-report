@@ -1,4 +1,4 @@
-const ID='P03',N=33,VO='#6B3FC9',BL='#1F5FE0',OM='#F5A742',OT='#8F4300',DO='#D42A20',U='#0A7F57',Y='#FFD23F',DK='#12303A',GY='#CFD8DA',NU='#8CD3FF',DE='#2B3338',XA='#7E8B90',KL='#FFF1C9',NA='#7A4F35',VK='#C79A2E',TU='#F27DB5',TT='#A3195B',LX='#DDF3E4',LD='#FFD5CE',DS='#9B1C14',TO='#2F4FB0';
+const ID='P03',N=34,VO='#6B3FC9',BL='#1F5FE0',OM='#F5A742',OT='#8F4300',DO='#D42A20',U='#0A7F57',Y='#FFD23F',DK='#12303A',GY='#CFD8DA',NU='#8CD3FF',DE='#2B3338',XA='#7E8B90',KL='#FFF1C9',NA='#7A4F35',VK='#C79A2E',TU='#F27DB5',TT='#A3195B',LX='#DDF3E4',LD='#FFD5CE',DS='#9B1C14',TO='#2F4FB0';
 const X=['','#8A5A00','#8F3A0E','#4A3FA0','#14606B','#9B1C14','#5B2A4E'],BG=['','#FFF6DC','#FDEADB','#ECEAFB','#E0F1F1','#FCE7E4','#F1E6EE'],TC=['','Bên trong','Gánh và nuôi','Hẹn giờ và chặn','Chọn và lắp','Coi chừng','Ôn và đi sâu'];
 // BỐN VIỆC (V4) và BA CÂU HỎI (V3): dải viên ở góc phải trên, k là việc đang học, 9 là tất cả
 const F4=[Y,'#D3C4F7','#9FE3DC','#BFD7FF'],N4=['GÁNH NGUỒN','NUÔI CHIP','HẸN GIỜ','CHẶN ĐỨNG YÊN'],F3=[TU,'#FF8E85','#B7E08A'],N3=['BAO NHIÊU µF?','BAO NHIÊU VÔN?','CÓ CHIỀU KHÔNG?'];
@@ -22,6 +22,7 @@ const MG=(x,y,h,d,w=16,q)=>{const p=[];for(let i=0;i<=12;i++){const t=i/6-1,a=d*
 const LN=(x,y,s,t,v,n)=>{if(!n){L(x-26*s,y+90*s,x-26*s,y+150*s,XA,9*s);L(x+26*s,y+90*s,x+26*s,y+190*s,XA,9*s)}R(x-70*s,y-110*s,140*s,206*s,'#2F4FB0',{r:16*s,w:6*s});V(x-66*s,y-84*s,34*s,172*s,'#DDE5F5');for(const i of[-50,10,60])V(x-60*s,y+i*s-4*s,22*s,8*s,I);if(t)D(x-34*s,y-60*s,102*s,60*s,t,26*s,W);if(v)D(x-34*s,y+4*s,102*s,60*s,v,30*s,W)};
 const LR=(x,y,s,t)=>{R(x-88*s,y-104*s,176*s,206*s,TO,{r:20*s,w:8*s});V(x-83*s,y+48*s,166*s,46*s,'#DDE5F5');for(const i of[-1,0,1])V(x+i*46*s-14*s,y+66*s,28*s,10*s,I);if(t)D(x-88*s,y-90*s,176*s,130*s,t,40*s,W);for(const [b,c] of[[-158,'+'],[136,'−']]){R(x+20*s,y+b*s,56*s,44*s,W,{r:10*s,w:4});D(x+20*s,y+b*s,56*s,44*s,c,34*s)}};
 const HG=(x,y,s)=>{R(x-50*s,y-26*s,100*s,52*s,'#D9A066',{r:6*s,w:5*s});V(x-46*s,y-22*s,20*s,44*s,GY);V(x+26*s,y-22*s,20*s,44*s,GY)};
+const HV=(x,y,s)=>{R(x-26*s,y-50*s,52*s,100*s,'#D9A066',{r:6*s,w:5*s});V(x-22*s,y-46*s,44*s,20*s,GY);V(x-22*s,y+26*s,44*s,20*s,GY)};
 const DG=(x,y,s,t)=>{L(x-22*s,y+40*s,x-22*s,y+130*s,XA,8*s);L(x+22*s,y+40*s,x+22*s,y+130*s,XA,8*s);E(x-60*s,y-60*s,120*s,120*s,'#E98A2B',{w:5*s});if(t)D(x-60*s,y-40*s,120*s,80*s,t,40*s)};
 // máy bơm điện, nút bấm (p: đang bấm), cổng USB, bo mạch, MA máy tưới (k: màn hình sáng), IC con chip, hơi nóng, khói
 const BM=(x,y,r)=>{R(x-.8*r,y+.75*r,1.6*r,.35*r,DE,{r:6});R(x+.35*r,y-1.35*r,.5*r,1.1*r,'#A9BECA',{r:4});E(x-r,y-r,2*r,2*r,'#A9BECA');for(const t of[30,150,270])L(x,y,x+.66*r*Math.cos(t/57.3),y+.66*r*Math.sin(t/57.3),W,.24*r);O(x,y,.17*r,I)};

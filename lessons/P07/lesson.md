@@ -96,7 +96,7 @@ Thế thì đừng bao giờ mở hé. Chỉ mở toang hoặc khóa chặt, đ�
 Cách hai có một cái khó: nước ra giật cục. Bo mạch lại cần 5 V đều. Cái vòi đóng mở ấy, từ đây gọi là **van**, nằm sẵn trong con chip. Nó cần thêm **ba người phụ** đứng ngoài:
 
 1. **Bánh xe nặng:** cuộn cảm (bài P04). Nó có đà, giữ cho dòng chảy êm.
-2. **Cửa vòng:** đi-ốt (bài P05). Van khóa thì cửa này mở, cho dòng đi tiếp.
+2. **Cửa vòng:** đi-ốt, cánh cửa lò xo một chiều của bài P05, nay đặt ở lối vòng. Van khóa thì cửa này mở, cho dòng đi tiếp.
 3. **Bình chứa:** tụ điện (bài P03). Nó san nốt phần còn gợn.
 
 ![Van mở: nước từ nguồn đẩy bánh xe và vào bình. Van khóa: bánh xe còn đà, kéo nước qua cửa vòng](images/bon-nguoi-phu.png)

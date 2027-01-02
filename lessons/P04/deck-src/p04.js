@@ -1,5 +1,5 @@
-Q(4,1,1,'Ba việc và một tật','Cuộn dây không chịu cho dòng điện đổi đột ngột. Riêng việc đổi vôn là nhờ nam châm.','');V4(9);
-['giữ cho dòng điện\nchảy đều','điện đều thì qua,\nđiện rung bị giữ lại','220 V thành 12 V,\nhai dây không chạm','ngắt phụt thì vôn\nvọt rất cao'].forEach((t,i)=>{const r=i%2,x=96+r*880,y=222+(i>1)*364;R(x,y,848,344,W,{s:W,r:26});R(x,y,848,84,F4[i],{s:W,r:26});
+Q(4,1,1,'Ba việc và một tật','Cuộn dây không chịu cho dòng điện đổi đột ngột. Đổi vôn thì cần hai cuộn, gọi là biến áp, và nhờ nam châm.','');V4(9);
+['giữ cho dòng điện\nchảy đều','điện đều thì qua,\nđiện rung bị giữ lại','hai cuộn, là biến áp:\n220 V thành 12 V','ngắt phụt thì vôn\nvọt rất cao'].forEach((t,i)=>{const r=i%2,x=96+r*880,y=222+(i>1)*364;R(x,y,848,344,W,{s:W,r:26});R(x,y,848,84,F4[i],{s:W,r:26});
 T(r&&i>1?x+230:x,y,i>1?618:848,84,N4[i],48,I,{f:1,c:1});Z(r?x+330:x+30,y+(i>1?190:106),r?450:510,120,t,42)});
 PL([640,480,700,380,760,480,820,380],BL,14);L(1010,352,1160,352,DO,16,{a:1,b:1,z:40});L(1010,416,1160,416,BL,16,{a:1,z:40});TR(600,720,230,150,7,3);VT(1100,800,'300 V',44);
-E(690,466,540,230,DK,{s:W,w:6});L(780,566,850,566,W,10);CL(960,574,220,4,14);L(1070,566,1140,566,W,10);D(760,600,400,60,'cuộn cảm',44,'#FFB37A');
+E(690,466,540,230,DK,{s:W,w:6});L(780,566,850,566,W,10);CL(960,574,220,4,14);L(1070,566,1140,566,W,10);D(760,600,400,60,'cuộn dây',44,'#FFB37A');

@@ -18,13 +18,13 @@ Minh lấy đồng hồ đo hai đầu cục ấy. Gần như **0 Ω**.
 
 Minh ngạc nhiên. Cùng một sợi dây đồng, sao quấn lại thì khác?
 
-Cục ấy tên là **cuộn cảm**. Nó làm được ba việc:
+Cục ấy tên là **cuộn cảm**. Dây đồng quấn thành cuộn làm được ba việc:
 
 1. **Làm êm:** giữ cho dòng điện chảy đều.
 2. **Chặn rung:** cho điện đi đều qua, giữ điện rung lại.
-3. **Đổi vôn:** đặt hai cuộn cạnh nhau, 220 V thành 12 V mà hai dây không chạm nhau.
+3. **Đổi vôn:** việc này cần hai cuộn chung một lõi, gọi là **biến áp**. 220 V thành 12 V mà hai dây không chạm nhau.
 
-Nó cũng có một **tật**: ngắt điện đột ngột thì vôn vọt lên rất cao.
+Cuộn dây cũng có một **tật**: ngắt điện đột ngột thì vôn vọt lên rất cao.
 
 Hai việc đầu và cái tật đều từ một thứ mà ra: cuộn dây **không chịu cho dòng điện đổi đột ngột**. Việc thứ ba nhờ nam châm.
 

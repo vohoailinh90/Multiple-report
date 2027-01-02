@@ -41,10 +41,10 @@
       "bullets": [
         "1 · Làm êm: giữ cho dòng điện chảy đều",
         "2 · Chặn rung: điện đều thì qua, điện rung bị giữ lại",
-        "3 · Đổi vôn: 220 V thành 12 V, hai dây không chạm",
+        "3 · Đổi vôn: hai cuộn, là biến áp: 220 V thành 12 V",
         "Tật vọt: ngắt phụt thì vôn vọt rất cao"
       ],
-      "notes": "Cục dây ấy tên là cuộn cảm. Nó làm được ba việc. Việc một, nó làm êm: dòng điện giật cục đi qua thì thành chảy đều. Việc hai, nó chặn rung: điện đi đều thì qua, điện rung nhanh thì bị giữ lại. Việc ba, đặt hai cuộn cạnh nhau thì đổi được vôn mà hai dây không chạm nhau. Nó cũng có một cái tật: ngắt điện đột ngột thì vôn vọt lên rất cao. Hai việc đầu và cái tật đều từ một điều mà ra: cuộn dây không chịu cho dòng điện đổi đột ngột. Việc thứ ba nhờ nam châm. Từ đây, viên màu ở góc phải trên cho biết trang đang nói về việc nào.",
+      "notes": "Cục dây ấy tên là cuộn cảm. Dây đồng quấn thành cuộn làm được ba việc. Việc một, nó làm êm: dòng điện giật cục đi qua thì thành chảy đều. Việc hai, nó chặn rung: điện đi đều thì qua, điện rung nhanh thì bị giữ lại. Việc ba, đổi vôn, thì một cuộn không làm được: phải có hai cuộn chung một lõi, gọi là biến áp, và hai dây không chạm nhau. Cuộn dây cũng có một cái tật: ngắt điện đột ngột thì vôn vọt lên rất cao. Hai việc đầu và cái tật đều từ một điều mà ra: cuộn dây không chịu cho dòng điện đổi đột ngột. Việc thứ ba nhờ nam châm. Từ đây, viên màu ở góc phải trên cho biết trang đang nói về việc nào.",
       "layout": "card-grid",
       "tone": "dark",
       "chapter": "Bên trong"

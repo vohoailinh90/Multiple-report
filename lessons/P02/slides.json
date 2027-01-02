@@ -279,12 +279,12 @@
     "S3"
    ],
    "bullets": [
-    "12 V, 3 phần: 20 kΩ nhận 2 phần, 10 kΩ nhận 1 phần",
-    "Chia áp: cản nhiều hơn thì nhận phần nhiều hơn",
-    "Chân đo chịu tối đa 5 V. Thẳng 12 V: hỏng. 4 V: vừa sức",
-    "Muốn lấy 4 V trong 12 V: con trên cản gấp đôi con dưới"
+    "12 V, 3 phần: 20 kΩ nhận 2 phần, 10 kΩ nhận 1 phần. Chân đo chịu tối đa 5 V",
+    "Vì sao là 20 và 10? Con trên cản gấp đôi: chân đo nhận 4 V",
+    "Vì sao hàng nghìn ôm? 20 Ω và 10 Ω: 400 mA, nóng quá, cháy. 20 kΩ và 10 kΩ: 0,4 mA, hao rất ít, không nóng",
+    "Chia áp: con nào cản nhiều hơn thì nhận nhiều vôn hơn"
    ],
-   "notes": "Vườn rộng ra, Minh đổi sang máy bơm lớn và nguồn 12 V. Tấm mạch điều khiển máy gọi là bo mạch. Nó cần biết nguồn ấy còn khỏe hay đã yếu, nhưng chân đo của bo chỉ chịu được tối đa 5 V. Ông thợ đặt hai điện trở nối thành một hàng: 20 kΩ rồi 10 kΩ. Chữ k nghĩa là nghìn. Nước qua hai đoạn ống hẹp thì sức đẩy phải chia ra, đoạn nào cản nhiều hơn thì nhận phần nhiều hơn. Muốn chân đo nhận 4 V, tức một phần ba của 12 V, thì con trên phải cản gấp đôi con dưới. Chân đo nối vào điểm giữa nên thấy 4 V. Cách này tên là chia áp. Vì sao hàng nghìn ôm? Cặp 200 và 100 ôm cũng ra 4 V, nhưng để dòng lớn gấp trăm lần chạy suốt, hao điện và nóng.",
+   "notes": "Minh đổi sang nguồn 12 V. Bo mạch, tức tấm mạch điều khiển máy, cần biết nguồn còn khỏe không, nhưng chân đo chỉ chịu tối đa 5 V. Ông thợ nối hai điện trở thành một hàng. Con nào cản nhiều hơn thì nhận nhiều vôn hơn; cách này gọi là chia áp. Vì sao là 20 và 10? Con trên cản gấp đôi con dưới, nên 12 V chia làm ba phần: trên 8 V, dưới 4 V. Chân đo nối vào điểm giữa, thấy 4 V. Vì sao hàng nghìn ôm? Cặp 20 ôm và 10 ôm cũng ra 4 V, nhưng dòng là 12 chia 30, tức 400 mA. Con 20 ôm phải tỏa 3,2 W, loại 0,25 W cháy ngay. Thêm chữ k, dòng nhỏ đi một nghìn lần. Cặp 10 kΩ và 5 kΩ cũng dùng được, vì vẫn đúng tỉ lệ và vẫn là hàng nghìn ôm.",
    "layout": "connection-diagram",
    "tone": "light",
    "chapter": "Ba việc còn lại"

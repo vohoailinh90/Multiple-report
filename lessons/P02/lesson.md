@@ -128,7 +128,11 @@ Vườn rộng ra, Minh đổi sang máy bơm lớn và nguồn 12 V. Tấm mạ
 
 Chân đo nối vào điểm giữa hai con. Nó thấy 4 V, vừa sức chịu. Nguồn tụt còn 9 V thì mỗi phần còn 3 V, chân đo thấy 3 V. Cách này tên là **chia áp** [S3].
 
-**Vì sao là 20 và 10?** Muốn lấy 4 V trong 12 V, tức 1 phần trong 3, thì con trên phải cản gấp đôi con dưới. Còn hàng nghìn ôm là để ít hao điện: cặp này chỉ cho 0,4 mA chạy qua.
+**Vì sao là 20 và 10?** Muốn lấy 4 V trong 12 V, tức 1 phần trong 3, thì con trên phải cản gấp đôi con dưới.
+
+**Vì sao hàng nghìn ôm?** Cặp 20 Ω và 10 Ω cũng ra 4 V. Nhưng chúng cản quá ít: dòng lên tới 12 : 30 = 0,4 A, tức 400 mA, và điện trở cháy. Thêm chữ `k`, dòng nhỏ đi một nghìn lần, còn 0,4 mA. Hao rất ít, không nóng.
+
+Vậy cặp 10 kΩ và 5 kΩ cũng dùng được: vẫn gấp đôi, vẫn hàng nghìn ôm.
 
 ![Hai điện trở 20 kΩ và 10 kΩ chia 12 V, điểm giữa 4 V](images/chia-ap.png)
 
@@ -266,7 +270,7 @@ Vạch sai số hay gặp: vàng kim 5%, bạc 10%, nâu 1%, đỏ 2%. Loại ch
 
 **Vì sao chia áp không nuôi được máy.** Dòng của máy bơm phải chui qua con đầu. Con 20 kΩ nối vào 12 V cho qua chưa tới 1 mA. Thay bằng con cản ít hơn thì con ấy lại nóng, có thể cháy [S3].
 
-**Chọn cặp nhỏ hơn được không?** Cặp 200 Ω và 100 Ω cũng ra 4 V. Nhưng dòng chạy suốt ngày đêm là 12 : 300 = 0,04 A, tức 40 mA. Con 200 Ω nhận 8 V nên tỏa 8 × 0,04 = 0,32 W, quá sức loại 0,25 W. Cặp 20 kΩ và 10 kΩ chỉ cho 12 : 30.000 = 0,0004 A, tức 0,4 mA. Chọn lớn quá cũng dở: chân đo lấy bớt một chút dòng là số đo đã lệch.
+**Chia áp nóng tới đâu?** Với cặp 20 Ω và 10 Ω, con 20 Ω nhận 8 V nên tỏa 8 × 0,4 = 3,2 W, gấp gần 13 lần sức chịu của loại 0,25 W. Với cặp 20 kΩ và 10 kΩ, con đầu chỉ tỏa 8 × 0,0004 = 0,0032 W. Chọn lớn quá cũng dở: chân đo lấy bớt một chút dòng là số đo đã lệch.
 
 **Vì sao chia áp sợ tải.** Thứ gì nối vào điểm giữa cũng lấy bớt dòng. Giả sử nối thêm một con 10 kΩ từ điểm giữa xuống GND. Nó nằm song song với con sau, nên hai con chỉ còn cản 5 kΩ. Điểm giữa tụt từ 4 V xuống 2,4 V.
 
